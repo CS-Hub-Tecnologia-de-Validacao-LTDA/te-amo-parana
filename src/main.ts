@@ -45,7 +45,7 @@ import {
   urlWhatsAppTexto,
 } from './data/catalogo';
 import { distanciaKm, formatarDistancia } from './lib/geo';
-import { escapeHtml, safeStorageGet } from './lib/html';
+import { escapeHtml } from './lib/html';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
 import { alternarCarimbo, carregarPassaporte } from './lib/passaporte';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
@@ -99,6 +99,9 @@ const estado: EstadoApp = {
 };
 
 // Elementos do DOM
+// O atlas só aparece depois que seu CSS chega e antes de medir o mapa.
+document.querySelector('.preparar-guia')?.remove();
+document.getElementById('app')!.hidden = false;
 const elWorkspace = document.getElementById('workspace')!;
 const elBarraRegioes = document.getElementById('barra-regioes')!;
 const elPainelLateral = document.getElementById('painel-lateral')!;
@@ -1100,7 +1103,7 @@ function renderizarAbaRoteiros(): void {
     btn.addEventListener('click', async () => {
       const r = ROTEIROS.find((x) => x.id === btn.dataset.shareRoteiro);
       if (!r) return;
-      const urlRoteiro = `${window.location.origin}${window.location.pathname}?roteiro=${encodeURIComponent(r.id)}`;
+      const urlRoteiro = `${window.location.origin}/roteiro/${encodeURIComponent(r.id)}/`;
       const textoShare = `Rota no Te Amo Paraná: ${r.nome} (${r.duracao}, ${r.distanciaAprox}) — ${r.subtitulo} ${urlRoteiro}`;
       if (typeof navigator.share === 'function') {
         try {
@@ -1386,7 +1389,7 @@ function inicializarEventosGlobais(): void {
   }
   document.getElementById('btn-viagem')?.addEventListener('click', () => void viajar());
   if (!temDeepLink && !params.has('cidade') && !params.has('mapa') && !params.has('origem') && !params.has('satelite') &&
-      (params.has('viagem') || !safeStorageGet('session', 'te-amo-parana-travessia'))) {
+      params.has('viagem')) {
     void viajar(params.get('viagem') || undefined);
   }
 

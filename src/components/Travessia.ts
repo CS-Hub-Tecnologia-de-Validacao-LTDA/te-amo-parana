@@ -1,3 +1,4 @@
+import { memoriaDaFicha } from '../lib/memoria';
 import etapas from '../data/travessia.json';
 import { ATRATIVOS_POR_ID, FOTOS_POR_ID, thumbDaFoto } from '../data/catalogo';
 import { escapeHtml as h, safeHttpsUrl } from '../lib/html';
@@ -48,7 +49,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
       <button class="via-fundo" type="button" data-cena aria-label="Ampliar a fotografia"></button>
       <img class="via-carimbo" src="./carimbo.svg" alt="" />
       <header class="via-topo">
-        <div class="via-marca">${marcaParanaSvg(43)}<div>Te Amo Paraná<small><a href="https://teamolondrina.com.br/?viagem=estacao">Nascido em Londrina ${icon('arrowRight',12)}</a></small></div></div>
+        <div class="via-marca">${marcaParanaSvg(43)}<div><a href="/" class="via-capa" aria-label="Voltar à capa de Te Amo Paraná">Te Amo Paraná</a><small><a href="https://teamolondrina.com.br/?viagem=estacao">Nascido em Londrina ${icon('arrowRight',12)}</a></small></div></div>
         <div class="via-acoes">
           <button data-municipios aria-label="Encontrar meu município">${icon('search',18)}<span>Minha cidade</span></button>
           <button class="via-dupla" data-dupla>${icon('layers',18)} Dois olhares</button>
@@ -128,6 +129,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
       <div class="via-serie"><b>${numero(idx)} / ${etapas.length.toString().padStart(2,'0')}</b> Do cais aos trilhos</div>
       <h2 class="${a.cidade.length > 13 ? 'via-longa' : ''}">${h(a.cidade)}</h2>
       <div class="via-assunto">
+        ${memoriaDaFicha(a.id) ? `<a class="via-memoria" href="${memoriaDaFicha(a.id)}">Memórias</a>` : ''}
         <button data-lugar>${icon('pin',16)} ${h(outra ? a.nomeCurto : e.assunto)} ${icon('external',14)}</button>
         ${e.outra ? `<button data-virar>${icon('layers',16)} ${h((outra ? e.depois : e.antes)!)}</button>` : ''}
       </div>
@@ -135,6 +137,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
     </div>`;
     el('.via-fundo').setAttribute('aria-label','Ampliar foto. ' + f.legenda);
     el('.via-legenda').innerHTML = `<button data-inteira>${icon('camera',15)} ${h(f.autor)} · ${h(f.id === 'sms-pery-historico' ? 'década de 1920' : f.dataTexto)}</button>
+        <button data-enviar aria-label="Compartilhar esta parada" title="Compartilhar esta parada">${icon('share',17)}</button>
         <a href="${h(safeHttpsUrl(f.licencaUrl) || '#')}" target="_blank" rel="noopener noreferrer">${h(f.licenca)}</a>`;
     el('[data-seguir]').innerHTML = `${idx < etapas.length-1 ? 'Próxima parada' : 'Seguir em Londrina'} ${icon('arrowRight',20)}`;
     el<HTMLButtonElement>('[data-voltar]').disabled = idx === 0;
@@ -189,6 +192,18 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
         b.setAttribute('aria-pressed','true');
         try { await trilha.ligar(); }
         catch { pararSom(); el('.via-noticia').textContent = 'O som está indisponível neste navegador.'; }
+      }
+    }
+    if ('enviar' in d) {
+      const link = new URL('/viagem/' + e.slug + (outra ? '/verso/' : '/'), location.origin);
+      try {
+        if (navigator.share) await navigator.share({title: e.assunto, url: link.href});
+        else {
+          await navigator.clipboard.writeText(link.href);
+          el('.via-noticia').textContent = 'Link da parada copiado!';
+        }
+      } catch (err) {
+        if (!(err instanceof Error && err.name === 'AbortError')) el('.via-noticia').textContent = link.href;
       }
     }
     if ('postal' in d) {
