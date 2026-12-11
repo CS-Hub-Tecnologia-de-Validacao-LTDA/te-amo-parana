@@ -441,6 +441,19 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   // Valida ficha-estudos.json
   assert.ok(Object.keys(fichaEstudos).length >= 30, 'ficha-estudos.json deve cobrir as cidades catalogadas');
 
+  // Rodada 5 (site no ar, 11/12/2026)
+  const editorialR5 = ['src/data/atrativos.json', 'src/data/atrativos-detalhes.json', 'src/data/roteiros.json', 'src/data/eixos-escola.json']
+    .map((rel) => lerTexto(rel))
+    .join('\n');
+  assert.ok(!/Irokos/i.test(editorialR5), 'Praça Tiradentes: as árvores sagradas são as gameleiras (morada do orixá Irôko), não "Irokos"');
+  assert.ok(/74979/.test(JSON.stringify(atrativosDetalhes['cwb-catedral-curitiba'].fontes)), 'Gameleiras citam a Prefeitura de Curitiba (18/11/2024)');
+  assert.ok(!/Memorial (da Imigra[çc][ãa]o )?Africana?/i.test(editorialR5), 'O marco da Praça Zumbi dos Palmares é o Portal Africano');
+  assert.equal(porId.get('cwb-memorial-africano')?.nomeCurto, 'Portal Africano');
+  assert.ok(!/at[ée] os 100 anos/i.test(editorialR5) && /99 anos/.test(atrativosDetalhes['lnd-praca-tomi-nakagawa'].voceSabia), 'Tomi Nakagawa morreu em 2006 aos 99 anos');
+  assert.ok(!/1833 no Paran[áa]/i.test(editorialR5), 'Imigração alemã no Paraná não começou em 1833 (Rio Negro, 1829)');
+  assert.ok(!/inaugurad[ao] em 2009/i.test(JSON.stringify(atrativosDetalhes['pg-catedral-santana'])), 'Data da Catedral Sant\'Ana sem fonte foi retirada');
+  assert.ok(!/melhor p[ôo]r do sol/i.test(editorialR5) && !/Burle Marx/i.test(JSON.stringify(atrativosDetalhes['lnd-lago-igapo'])), 'Igapó sem superlativo e sem atribuição a Burle Marx sem fonte');
+
   const licMd = lerTexto('LICENSE.md');
   assert.ok(licMd.includes('122 fotografias'), 'LICENSE.md deve refletir 122 fotografias');
 });
