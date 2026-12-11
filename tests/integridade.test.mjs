@@ -458,6 +458,28 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(licMd.includes('122 fotografias'), 'LICENSE.md deve refletir 122 fotografias');
 });
 
+test('Open Graph e Twitter refletem os números atuais do atlas', () => {
+  const html = lerTexto('index.html');
+  const meta = (attr, nome) => {
+    const m = new RegExp(`<meta\\s+${attr}="${nome}"\\s+content="([^"]*)"`).exec(html.replace(/\n\s+/g, ' '));
+    return m ? m[1] : '';
+  };
+  const ogDesc = meta('property', 'og:description');
+  const nFotos = (fotosPayload.fotos || fotosPayload).length;
+  assert.ok(ogDesc.includes(`${atrativos.length} lugares`), `og:description deve citar ${atrativos.length} lugares`);
+  assert.ok(ogDesc.includes(`${roteiros.length} rotas`), `og:description deve citar ${roteiros.length} rotas`);
+  assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
+  assert.ok(ogDesc.includes(`${acervoAcademico.totalCatalogado} trabalhos`), 'og:description deve citar o total do acervo');
+  assert.ok(ogDesc.includes('32 cidades') && ogDesc.includes('7 eixos'), 'og:description deve citar 32 cidades e 7 eixos');
+  assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
+  assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
+  const ogImg = meta('property', 'og:image');
+  assert.ok(/^https:\/\/teamoparana\.com\.br\/og-te-amo-parana\.png(\?v=\d{8})?$/.test(ogImg), 'og:image absoluto no domínio do atlas');
+  assert.ok(fs.existsSync(path.join(root, 'public', 'og-te-amo-parana.png')), 'imagem OG existe em public/');
+  assert.equal(meta('name', 'twitter:image'), ogImg);
+  assert.equal(meta('property', 'og:locale'), 'pt_BR');
+});
+
 test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performance 60fps', () => {
   for (const cssRel of ['src/style.css', 'src/styles/modais.css', 'src/styles/mapa2d.css']) {
     const css = lerTexto(cssRel);
