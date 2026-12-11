@@ -4566,7 +4566,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 8 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "cia-cinturao-verde-pista"
   },
   {
     "id": "umu-praca-santos-dumont",
@@ -5133,7 +5134,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 9 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "pit-erval-araucarias"
   },
   {
     "id": "sar-memoria-migrantes-leitura",
@@ -5191,7 +5193,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 8 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "pr-canoas-rio-parana"
   },
   {
     "id": "mdt-centro-mandirituba",
@@ -5488,7 +5491,8 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "nlo-matriz-sao-pio-x"
   },
   {
     "id": "pcd-praca-central",
