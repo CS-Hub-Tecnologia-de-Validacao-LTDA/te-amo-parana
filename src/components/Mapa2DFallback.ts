@@ -217,7 +217,7 @@ export class Mapa2DFallback {
 
     this.canvas = document.createElement('canvas');
     this.canvas.className = 'mapa2d-canvas';
-    const ctx = this.canvas.getContext('2d', { alpha: false });
+    const ctx = this.canvas.getContext('2d', { alpha: false }) || this.canvas.getContext('2d');
     if (!ctx) {
       throw new Error('Contexto 2D indisponível');
     }

@@ -254,6 +254,9 @@ export class MapaInterativo {
   private hoverRafId: number | null = null;
   private hoverPontoPendente: { x: number; y: number } | null = null;
   private canvasMouseLeaveHandler: (() => void) | null = null;
+  private webglLostHandler: ((ev: Event) => void) | null = null;
+  private webglRestoredHandler: (() => void) | null = null;
+  private webglLostTimer: number | null = null;
   private resizeHandler: (() => void) | null = null;
   private viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1280;
 
@@ -296,9 +299,30 @@ export class MapaInterativo {
   private temSuporteWebGL(): boolean {
     try {
       const c = document.createElement('canvas');
-      const gl = c.getContext('webgl2') || c.getContext('webgl');
+      const gl = c.getContext('webgl2') || c.getContext('webgl') || c.getContext('experimental-webgl');
       if (!gl) return false;
-      gl.getExtension('WEBGL_lose_context')?.loseContext();
+      (gl as WebGLRenderingContext).getExtension('WEBGL_lose_context')?.loseContext();
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  private static ehErroDeChunk(erro: unknown): boolean {
+    const msg = String((erro as { message?: string } | null)?.message || erro || '');
+    return /Failed to fetch dynamically imported module|Importing a module script failed|ChunkLoadError|Unable to preload CSS|error loading dynamically imported module/i.test(
+      msg,
+    );
+  }
+
+  private static tentarRecarregarPorNovaVersao(): boolean {
+    try {
+      const chave = 'te-amo-parana:chunk-reload-ts';
+      const agora = Date.now();
+      const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
+      if (agora - ultimo < 30_000) return false;
+      window.sessionStorage.setItem(chave, String(agora));
+      window.location.reload();
       return true;
     } catch {
       return false;
@@ -348,6 +372,9 @@ export class MapaInterativo {
       estiloInicial = estilo;
     } catch (erro) {
       console.warn('[Te Amo Paraná] Falha ao carregar motor WebGL; ativando motor 2D:', erro);
+      if (MapaInterativo.ehErroDeChunk(erro) && MapaInterativo.tentarRecarregarPorNovaVersao()) {
+        return;
+      }
       if (!this.destruido) this.ativarFallback2D();
       return;
     }
@@ -456,6 +483,56 @@ export class MapaInterativo {
     map.on('movestart', () => {
       this.ocultarHoverTooltip();
     });
+
+    // Se o sistema operacional/Chrome encerrar o contexto WebGL durante a sessão, migra para o motor 2D sem tela em branco
+    const canvasGl = map.getCanvas();
+    this.webglLostHandler = (ev: Event) => {
+      ev.preventDefault();
+      if (this.webglLostTimer !== null) window.clearTimeout(this.webglLostTimer);
+      this.webglLostTimer = window.setTimeout(() => {
+        this.webglLostTimer = null;
+        if (this.destruido || this.usandoFallback2D) return;
+        console.warn('[Te Amo Paraná] Contexto WebGL perdido; alternando automaticamente para motor 2D.');
+        this.desmontarWebGLParaFallback2D();
+      }, 1500);
+    };
+    this.webglRestoredHandler = () => {
+      if (this.webglLostTimer !== null) {
+        window.clearTimeout(this.webglLostTimer);
+        this.webglLostTimer = null;
+      }
+    };
+    canvasGl.addEventListener('webglcontextlost', this.webglLostHandler, false);
+    canvasGl.addEventListener('webglcontextrestored', this.webglRestoredHandler, false);
+  }
+
+  private desmontarWebGLParaFallback2D(): void {
+    if (this.map) {
+      const canvas = this.map.getCanvas();
+      if (this.canvasMouseLeaveHandler) {
+        canvas.removeEventListener('mouseleave', this.canvasMouseLeaveHandler);
+        this.canvasMouseLeaveHandler = null;
+      }
+      if (this.webglLostHandler) {
+        canvas.removeEventListener('webglcontextlost', this.webglLostHandler);
+        this.webglLostHandler = null;
+      }
+      if (this.webglRestoredHandler) {
+        canvas.removeEventListener('webglcontextrestored', this.webglRestoredHandler);
+        this.webglRestoredHandler = null;
+      }
+      this.selectedLabelMarker?.remove();
+      this.selectedLabelMarker = null;
+      this.userMarker?.remove();
+      this.userMarker = null;
+      this.hoverTooltipEl?.remove();
+      this.hoverTooltipEl = null;
+      this.map.remove();
+      this.map = null;
+    }
+    this.camadasProntas = false;
+    this.eventosGpuVinculados = false;
+    this.ativarFallback2D();
   }
 
   public destroy(): void {
@@ -471,9 +548,24 @@ export class MapaInterativo {
       window.cancelAnimationFrame(this.hoverRafId);
       this.hoverRafId = null;
     }
-    if (this.map && this.canvasMouseLeaveHandler) {
-      this.map.getCanvas().removeEventListener('mouseleave', this.canvasMouseLeaveHandler);
-      this.canvasMouseLeaveHandler = null;
+    if (this.webglLostTimer !== null) {
+      window.clearTimeout(this.webglLostTimer);
+      this.webglLostTimer = null;
+    }
+    if (this.map) {
+      const canvas = this.map.getCanvas();
+      if (this.canvasMouseLeaveHandler) {
+        canvas.removeEventListener('mouseleave', this.canvasMouseLeaveHandler);
+        this.canvasMouseLeaveHandler = null;
+      }
+      if (this.webglLostHandler) {
+        canvas.removeEventListener('webglcontextlost', this.webglLostHandler);
+        this.webglLostHandler = null;
+      }
+      if (this.webglRestoredHandler) {
+        canvas.removeEventListener('webglcontextrestored', this.webglRestoredHandler);
+        this.webglRestoredHandler = null;
+      }
     }
     if (this.fallback2d) {
       this.fallback2d.destroy();
@@ -533,19 +625,41 @@ export class MapaInterativo {
         }
         return mapa2d;
       })
-      .catch(() => {
-        if (!this.destruido) this.renderizarFallbackSemWebGL();
+      .catch((erro: unknown) => {
+        console.error('[Te Amo Paraná] Falha ao iniciar o motor cartográfico 2D:', erro);
+        if (MapaInterativo.ehErroDeChunk(erro) && MapaInterativo.tentarRecarregarPorNovaVersao()) {
+          return null;
+        }
+        if (!this.destruido) {
+          this.renderizarFallbackSemWebGL(MapaInterativo.ehErroDeChunk(erro) ? 'atualizacao' : 'navegador');
+        }
         return null;
       });
   }
 
-  private renderizarFallbackSemWebGL(): void {
+  private renderizarFallbackSemWebGL(motivo: 'atualizacao' | 'navegador' = 'navegador'): void {
+    const titulo =
+      motivo === 'atualizacao'
+        ? 'Nova versão do Atlas publicada'
+        : 'Não foi possível carregar o mapa interativo';
+    const descricao =
+      motivo === 'atualizacao'
+        ? 'Recarregue a página para baixar os arquivos atualizados do mapa. Todos os atrativos, roteiros e fotos seguem disponíveis no painel ao lado.'
+        : 'Seu navegador bloqueou ou não conseguiu inicializar os motores gráficos (WebGL e Canvas 2D). Você pode tentar recarregar ou explorar todos os atrativos, roteiros, fotos e "Como chegar" pelo painel ao lado.';
+
     this.container.innerHTML = `
-      <div class="mapa-sem-webgl">
-        <h2>Mapa interativo indisponível neste navegador</h2>
-        <p>Seu dispositivo está com WebGL desativado. Você ainda pode explorar todos os atrativos, roteiros, fotos e o botão "Como chegar" pelo painel ao lado.</p>
+      <div class="mapa-sem-webgl" role="status">
+        <h2>${titulo}</h2>
+        <p>${descricao}</p>
+        <div class="mapa-sem-webgl-acoes">
+          <button type="button" class="btn-primario" id="btn-recarregar-mapa">Recarregar o Atlas</button>
+          <a class="btn-secundario" href="./?modo=2d">Tentar Modo 2D leve</a>
+        </div>
       </div>
     `;
+    this.container.querySelector<HTMLButtonElement>('#btn-recarregar-mapa')?.addEventListener('click', () => {
+      window.location.reload();
+    });
   }
 
   /**

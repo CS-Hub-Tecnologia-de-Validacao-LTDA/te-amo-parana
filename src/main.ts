@@ -2,6 +2,22 @@ import './maplibre-minimal.css';
 import './style.css';
 import { FichaAtrativo } from './components/FichaAtrativo';
 
+// Recupera automaticamente de cache de HTML antigo após novo deploy (chunk hash substituído no Cloudflare Pages)
+window.addEventListener('vite:preloadError', (ev) => {
+  try {
+    const chave = 'te-amo-parana:chunk-reload-ts';
+    const agora = Date.now();
+    const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
+    if (agora - ultimo >= 30_000) {
+      ev.preventDefault();
+      window.sessionStorage.setItem(chave, String(agora));
+      window.location.reload();
+    }
+  } catch {
+    // segue fluxo normal de erro
+  }
+});
+
 // Ativa a folha de estilos de fontes Google sem bloqueio de renderização e sem inline onload (CSP estrita)
 const fontsLink = document.getElementById('google-fonts-css') as HTMLLinkElement | null;
 if (fontsLink) {
