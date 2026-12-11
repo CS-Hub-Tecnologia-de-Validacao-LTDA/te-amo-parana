@@ -184,7 +184,7 @@ export class PortfolioComturModal {
           </p>
           <p class="comtur-nota-fase">
             <strong>Implantação por fases (mapa com a rede inteira de 79 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
-            <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais, com sequências didáticas completas para fundamental e médio);
+            <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais);
             <strong>Fase 2</strong> (Eixo 1 — Porto e Serra do Mar, Eixo 7 — Grande Curitiba e Eixo 3 — Caminhos do Peabiru em modo leitura);
             <strong>Fase 3</strong> (Eixo 6 — Oeste, Lago e Fronteira com o Sudoeste);
             <strong>Fase 4</strong> (Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu).
@@ -235,7 +235,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Ativos práticos para Escolas, IGRs, COMTURs e Prefeituras</h3>
           <ul class="ativos-lista">
-            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os Eixos 5 e 2 (fundamental e médio), 6 linhas norteadoras e o acervo de 570 trabalhos catalogados sem fins comerciais.</li>
+            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de 1098 trabalhos catalogados sem fins comerciais.</li>
             <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
             <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>

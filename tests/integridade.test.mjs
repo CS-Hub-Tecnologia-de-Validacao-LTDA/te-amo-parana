@@ -71,9 +71,9 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná v2.2 possui 215 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
-  assert.equal(atrativos.length, 215);
-  assert.equal(Object.keys(atrativosDetalhes).length, 215, 'atrativos-detalhes.json deve ter entrada 1:1 para os 215 lugares');
+test('catálogo do Paraná v2.2 possui 216 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 216);
+  assert.equal(Object.keys(atrativosDetalhes).length, 216, 'atrativos-detalhes.json deve ter entrada 1:1 para os 216 lugares');
   assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
   assert.equal(ods.length, 6, 'Devem existir 6 ODS unificados (incluindo ODS 4)');
@@ -375,7 +375,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
   }
 });
 
-test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1090 trabalhos e 9 eixos)', () => {
+test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1098 trabalhos e 9 eixos)', () => {
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão em restauro não consta como ponto aberto');
   assert.ok(!porId.has('clb-igreja-caravaggio'), 'Igreja Caravaggio sem fonte/templo definido removida (Rodada 4)');
@@ -420,8 +420,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalCatalogado, 1090);
-  assert.equal(acervoAcademico.totalPrioridadeA, 408);
+  assert.equal(acervoAcademico.totalCatalogado, 1098);
+  assert.equal(acervoAcademico.totalPrioridadeA, 413);
   assert.equal(acervoAcademico.cidadesCatalogadas, 79);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
@@ -432,10 +432,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (1090 URLs válidas ou vazias, zero tx em conferir!)
+  // Valida eixos-escola.json (1098 URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 1090, 'eixos-escola.json deve indexar todos os 1090 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.total, 1098, 'eixos-escola.json deve indexar todos os 1098 trabalhos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
