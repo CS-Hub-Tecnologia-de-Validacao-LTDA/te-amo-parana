@@ -12,8 +12,10 @@ import { nivelViajante } from '../lib/passaporte';
 import type { Atrativo, EstadoPassaporte } from '../types';
 
 const NOMES_CURTOS_SELO_ROTA: Record<string, string> = {
-  'linha-do-cafe-catedrais': 'Linha do Café & Catedrais',
-  'caminho-das-tropas': 'Caminho das Tropas',
+  'linha-do-cafe-catedrais': 'Eixo 5 · Norte do Café',
+  'caminho-das-tropas': 'Eixo 2 · Caminho das Tropas',
+  'porto-serra-do-mar': 'Eixo 1 · Porto & Serra do Mar',
+  'caminhos-do-peabiru-leitura': 'Eixo 3 · Caminhos do Peabiru',
   'aguas-e-geopatrimonio': 'Águas & Geopatrimônio',
   'terra-de-todas-as-gentes': 'Terra de Todas as Gentes',
   'memoria-negra-parana': 'Memória Negra no PR',
@@ -117,7 +119,7 @@ export class PassaporteModal {
             .join('')
         : `
           <div class="pass-vazio">
-            <p><strong>Nenhum carimbo ainda.</strong> Abra qualquer lugar no mapa e toque em <em>“Carimbar visita no Passaporte”</em> para colecionar selos do Paraná no seu navegador — sem login.</p>
+            <p><strong>Nenhum carimbo ainda.</strong> Abra qualquer lugar no mapa e toque em <strong>Carimbar visita no Passaporte</strong> para colecionar selos do Paraná no seu navegador — sem login.</p>
           </div>
         `;
 
@@ -149,7 +151,7 @@ export class PassaporteModal {
           </div>
 
           <section class="pass-secao">
-            <h4>Progresso nas ${REGIOES.length} regiões do Paraná</h4>
+            <h4>Progresso nos ${REGIOES.length} eixos do Paraná</h4>
             <div class="pass-regioes-grid">${progressoRegioes}</div>
           </section>
 

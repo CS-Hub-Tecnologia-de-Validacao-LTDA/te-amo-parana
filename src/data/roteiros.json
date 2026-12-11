@@ -1,64 +1,70 @@
 [
   {
     "id": "linha-do-cafe-catedrais",
-    "nome": "Linha do Café & Rota das Catedrais",
-    "subtitulo": "De Londrina a Maringá pela terra roxa, ferrovia e modernismo",
+    "nome": "Eixo 5 — Norte do Café & Ferrovia",
+    "subtitulo": "De Londrina a Maringá por Rolândia e Mandaguari: terra roxa, ferrovia e modernismo (Fase 1)",
     "escala": "estadual",
     "cor": "#B55D1B",
     "duracao": "2 dias (ou 1 dia de carro / cicloturismo)",
     "perfil": "História, arquitetura moderna e cicloturismo",
     "modo": "Carro ou bicicleta (Rota das Catedrais)",
-    "descricao": "Conecta os dois grandes polos do Norte do Paraná — nascidos da Companhia de Terras Norte do Paraná — ligando a antiga estação ferroviária, o Museu de Arte e a Praça Tomi Nakagawa em Londrina à Catedral cônica de 124 metros, ao urbanismo cidade-jardim e aos antigos armazéns cafeeiros de Maringá.",
+    "descricao": "Rota-piloto da Fase 1 (Eixo 5): liga os acervos ferroviários e modernistas de Londrina às memórias de colonização e refúgio em Rolândia, à formação cafeeira de Mandaguari e ao plano cidade-jardim de Maringá.",
     "avisoPratico": "Em Londrina, explore o guia municipal completo e autônomo em teamolondrina.com.br. O evento oficial Rota das Catedrais (cicloturismo ~120 km) possui calendário próprio anual.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11"
     ],
     "paradas": [
       "lnd-museu-historico",
       "lnd-museu-de-arte",
-      "lnd-catedral-londrina",
-      "lnd-praca-tomi-nakagawa",
-      "mga-catedral-maringa",
+      "lnd-sesc-cadeiao",
+      "rld-estacao-museu",
+      "mdg-cafe-mandaguari",
       "mga-praca-raposo-tavares",
-      "mga-mercadao-maringa",
-      "mga-uem-laee-cpdp"
+      "mga-catedral-maringa",
+      "mga-parque-do-japao"
     ],
     "cidades": [
       "Londrina",
+      "Rolândia",
+      "Mandaguari",
       "Maringá"
     ],
     "distanciaAprox": "~108 km"
   },
   {
     "id": "caminho-das-tropas",
-    "nome": "Caminho das Tropas & Campos Gerais",
-    "subtitulo": "De Curitiba e Lapa a Ponta Grossa, Carambeí e Castro pelo histórico eixo tropeiro",
+    "nome": "Eixo 2 — Caminho das Tropas & Campos Gerais",
+    "subtitulo": "Da Lapa e Palmeira a Ponta Grossa, Carambeí, Castro e Tibagi pelo eixo tropeiro (Fase 1)",
     "escala": "estadual",
     "cor": "#9A3F23",
     "duracao": "2 a 3 dias",
     "perfil": "História do Paraná, patrimônio IPHAN e colônias",
     "modo": "Carro pela BR-476, BR-376 e PR-151",
-    "descricao": "Percorre a espinha dorsal histórica que integrou o Sul ao Sudeste do Brasil nos séculos XVIII e XIX: do Largo da Ordem e do conjunto colonial da Lapa (IPHAN) às fazendas jesuíticas de Pitangui, museus dos Campos Gerais e moinhos holandeses de Carambeí e Castro.",
+    "descricao": "Rota-piloto da Fase 1 (Eixo 2): atravessa o conjunto tombado da Lapa, a Ponte dos Papagaios em Palmeira, os arenitos e museus de Ponta Grossa, o Parque Histórico de Carambeí, Castrolanda em Castro e o Cânion Guartelá em Tibagi.",
     "avisoPratico": "Confirme os dias de abertura do Moinho Castrolanda (Sex–Dom) e do Parque Histórico de Carambeí (Ter–Dom) antes de viajar pela PR-151.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11"
     ],
     "paradas": [
-      "cwb-largo-da-ordem",
       "lpa-centro-historico-lapa",
+      "plm-ponte-papagaios",
+      "pg-vila-velha",
       "pg-museu-campos-gerais",
-      "pg-capela-santa-barbara",
       "cmb-parque-historico-carambei",
-      "cst-moinho-castrolanda"
+      "cst-moinho-castrolanda",
+      "tbg-canion-guartela"
     ],
     "cidades": [
-      "Curitiba",
       "Lapa",
+      "Palmeira",
       "Ponta Grossa",
       "Carambeí",
-      "Castro"
+      "Castro",
+      "Tibagi"
     ],
     "distanciaAprox": "~245 km"
   },
@@ -74,6 +80,7 @@
     "descricao": "Atravessa a diversidade geológica do Paraná de leste a oeste pelos três planaltos: o Aquífero Carste na Gruta do Bacaetava, os arenitos e furnas da Escarpa Devoniana em Ponta Grossa, o Salto São Francisco (196 m), o Lago Municipal de Cascavel e o encerramento nas Cataratas do Iguaçu.",
     "avisoPratico": "Agende previamente a Gruta do Bacaetava (aberta em obras de acessibilidade), compre ingressos online para Vila Velha e Cataratas, e nunca desça à base do Salto São Francisco sem guia credenciado.",
     "ods": [
+      "ODS4",
       "ODS11",
       "ODS15"
     ],
@@ -107,6 +114,7 @@
     "descricao": "Percorre em eixo contínuo leste–oeste o mosaico humano do Paraná: Colônia Murici e Bosque do Papa (poloneses), Praça do Japão (nikkeis), Santa Felicidade (italianos), Carambeí (holandeses), Prudentópolis (ucranianos), Entre Rios (suábios), Praça do Migrante em Cascavel e Mesquita Omar em Foz.",
     "avisoPratico": "Respeito às famílias: em colônias como Murici e Entre Rios, o guia direciona apenas a museus, praças e espaços públicos, sem publicar endereços de residências privadas ou abrigos de migrantes.",
     "ods": [
+      "ODS4",
       "ODS10",
       "ODS11"
     ],
@@ -134,35 +142,36 @@
   },
   {
     "id": "memoria-negra-parana",
-    "nome": "Memória Negra no Paraná — Marcos Públicos & Acervos",
-    "subtitulo": "Clubes negros históricos (1888–1956), irmandades, memoriais e arquivos universitários",
+    "nome": "Memória Negra no Paraná — Leitura, Marcos Públicos & Acervos",
+    "subtitulo": "Clubes negros históricos, irmandades, museus públicos e acervos universitários (Lei 10.639/2003)",
     "escala": "estadual",
     "cor": "#7A2844",
     "duracao": "Roteiro modular por cidade (ou 3 dias no eixo estadual)",
-    "perfil": "Afroturismo, escolas (Lei 10.639/2003) e pesquisa",
+    "perfil": "Educação (Lei 10.639/2003), leitura histórica e museus públicos",
     "modo": "A pé nos centros históricos + deslocamento intermunicipal",
-    "descricao": "Confronta o apagamento histórico e conecta a presença negra em todo o Paraná: Nhô Zaca em São José dos Pinhais; Memorial Africano, Paço da Liberdade, Igreja do Rosário e Sociedade 13 de Maio (1888) em Curitiba; Clube 13 de Maio (1890) em Ponta Grossa; CEDOC/Unicentro em Guarapuava; AROL em Londrina e Casa Luanda em Maringá.",
-    "avisoPratico": "ÉTICA & CO-CURADORIA: este roteiro indica exclusivamente marcos públicos, clubes históricos e arquivos universitários — NENHUM endereço de terreiro ou família quilombola é publicado. Em Curitiba, apoie e agende as visitas oficiais da Rota Afro (SMIR/CREAFRO) e da caminhada Linha Preta (Centro Cultural Humaitá).",
+    "descricao": "Percurso de leitura histórica e visitação ética a marcos públicos e museus ligados à presença negra no Paraná — incluindo a série \"Personalidades Negras\" do Museu Municipal Atílio Rocco (São José dos Pinhais), a Igreja do Rosário e Sociedade 13 de Maio (Curitiba), a Igreja de São Benedito (Antonina), o Clube 13 de Maio (Ponta Grossa), a memória da AROL (Londrina) e a Casa Luanda (Maringá).",
+    "avisoPratico": "MODO LEITURA E VISITAÇÃO ÉTICA: visitas a entidades associativas ou comunidades quilombolas dependem sempre de acordo prévio com cada coletivo. Nenhum endereço de terreiro ou território quilombola é publicado neste atlas.",
     "ods": [
+      "ODS4",
       "ODS10",
       "ODS11"
     ],
     "paradas": [
+      "ant-igreja-sao-benedito",
       "sjp-museu-atilio-rocco",
-      "cwb-memorial-africano",
-      "cwb-paco-da-liberdade",
       "cwb-igreja-rosario",
       "cwb-sociedade-13-de-maio",
       "pg-clube-13-de-maio",
-      "gpv-cedoc-unicentro",
+      "pg-museu-campos-gerais",
+      "lnd-museu-historico",
       "lnd-arol-memoria-negra",
       "mga-casa-luanda"
     ],
     "cidades": [
+      "Antonina",
       "São José dos Pinhais",
       "Curitiba",
       "Ponta Grossa",
-      "Guarapuava",
       "Londrina",
       "Maringá"
     ],
@@ -170,34 +179,35 @@
   },
   {
     "id": "povos-indigenas-acervos",
-    "nome": "Povos Indígenas: Território, Acervos & Leitura",
+    "nome": "Povos Indígenas — Leitura, Acervos & Museus Públicos (Lei 11.645)",
     "subtitulo": "Kaingang, Guarani e Xetá através de museus públicos, universidades e paisagens",
     "escala": "estadual",
     "cor": "#5A6B29",
     "duracao": "Roteiro modular educativo (Lei 11.645/2008)",
     "perfil": "Escolas, universidades e visitantes interessados em história originária",
     "modo": "Visitas a museus públicos e centros universitários",
-    "descricao": "Reúne seis acervos abertos ao público de etnologia e arqueologia no estado — MUPA e MAI (Curitiba), Museu de Ciências da UEPG (Ponta Grossa), Museu Histórico de Londrina (UEL), acervos da UEM (Maringá) e Ecomuseu de Itaipu (Foz) — para narrar o Paraná como território originário milenar.",
-    "avisoPratico": "PROTEÇÃO ÉTICA: nenhum endereço de aldeia, tekoha, acampamento ou sítio arqueológico vulnerável é publicado. Qualquer visita a terras indígenas (como Apucaraninha, Kakané Porã, Marrecas ou Ocoy) depende exclusivamente de convite prévio da comunidade e autorização da FUNAI.",
+    "descricao": "Percurso educativo e documental dedicado à presença Guarani, Kaingang, Xetá e dos povos sambaquieiros por meio de museus universitários e públicos (MAE-UFPR em Paranaguá, MUPA em Curitiba, Museu Visconde de Guarapuava e Museu Histórico de Londrina), do Museu de Arte Indígena (MAI — museu privado aberto à visitação em Curitiba) e do marco de leitura documental em Peabiru.",
+    "avisoPratico": "MODO LEITURA E ACERVOS: prioriza museus universitários e públicos (MAE-UFPR, MUPA, Museu Visconde de Guarapuava e Museu Histórico de Londrina) além do Museu de Arte Indígena (MAI, museu privado aberto à visitação). Terras indígenas (como a TI Kaingang Apucaraninha) nunca devem ser visitadas sem acordo prévio comunitário e autorização da FUNAI.",
     "ods": [
+      "ODS4",
       "ODS10",
       "ODS11",
       "ODS15"
     ],
     "paradas": [
+      "pgu-colegio-jesuitas",
       "cwb-museu-paranaense",
       "cwb-museu-arte-indigena",
-      "pg-museu-ciencias-uepg",
-      "lnd-museu-historico",
-      "mga-uem-laee-cpdp",
-      "foz-ecomuseu-itaipu"
+      "gpv-museu-visconde",
+      "pbr-marco-peabiru",
+      "lnd-museu-historico"
     ],
     "cidades": [
+      "Paranaguá",
       "Curitiba",
-      "Ponta Grossa",
-      "Londrina",
-      "Maringá",
-      "Foz do Iguaçu"
+      "Guarapuava",
+      "Peabiru",
+      "Londrina"
     ],
     "distanciaAprox": "~880 km"
   },
@@ -213,6 +223,7 @@
     "descricao": "Transforma o principal corredor rodoviário do estado em uma viagem panorâmica com paradas estratégicas de descanso e descoberta: do Jardim Botânico de Curitiba aos arenitos de Vila Velha, Parque do Lago de Guarapuava, Catedral e Lago de Cascavel, fechando em Itaipu e no Marco das Três Fronteiras.",
     "avisoPratico": "Planeje paradas diurnas na Serra da Esperança (entre Ponta Grossa e Guarapuava) em dias de neblina. Ideal para quem vai a Foz do Iguaçu de carro e quer conhecer o interior paranaense.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11",
       "ODS15"
@@ -282,8 +293,9 @@
     "perfil": "Primeira visita à capital, arquitetura, parques e famílias",
     "modo": "A pé no Centro Histórico + Linha Turismo ou aplicativo nos parques",
     "descricao": "Integra o centro histórico caminhável (Praça Tiradentes, Largo da Ordem, MUPA, Paço da Liberdade e Mercado Municipal) aos grandes cartões-postais da capital: Jardim Botânico, Museu Oscar Niemeyer, Ópera de Arame e pôr do sol no Parque Tanguá.",
-    "avisoPratico": "Lembrete atualizado: o Solar do Barão está fechado para restauração (2026–2028), com os museus da Fotografia e da Gravura funcionando no Memorial de Curitiba (Largo da Ordem).",
+    "avisoPratico": "Lembrete atualizado: o Solar do Barão está fechado para restauração (em andamento — Prefeitura de Curitiba), com os museus da Fotografia e da Gravura funcionando no Memorial de Curitiba (Largo da Ordem).",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11",
       "ODS15"
@@ -313,9 +325,10 @@
     "duracao": "1 a 2 dias",
     "perfil": "Turismo metropolitano, famílias e memória da RMC",
     "modo": "Carro ou van (+18 nas vinícolas)",
-    "descricao": "Dá protagonismo às cidades-polo da Região Metropolitana de Curitiba: o legado vêneto e os memoriais gratuitos de Colombo, o Caminho do Vinho (ACAVIM) e o centro histórico de São José dos Pinhais e a energia urbana contemporânea de Fazenda Rio Grande.",
-    "avisoPratico": "Festa da Uva 2027 de Colombo cancelada (retomada prevista para 2028); Parque Verde em Fazenda Rio Grande em reforma parcial. Se degustar vinhos em Colombo ou SJP (+18), não dirija.",
+    "descricao": "Percorre o Caminho do Vinho e a herança polonesa da Colônia Murici em São José dos Pinhais, a Igreja Matriz Nossa Senhora do Rosário e o Parque da Uva em Colombo (comunicado oficial da Prefeitura de Colombo em 23/11/2026: 60ª Festa da Uva de fev/2027 cancelada preventivamente por alertas climáticos do El Niño) e o Parque Verde em Fazenda Rio Grande.",
+    "avisoPratico": "ATENÇÃO: a Prefeitura de Colombo (colombo.pr.gov.br, 23/11/2026) cancelou preventivamente a 60ª Festa da Uva (fev/2027) por alertas do Simepar/Defesa Civil; confirme abertura da Gruta do Bacaetava em turismo.colombo.pr.gov.br. Em Fazenda Rio Grande, o RVS Miro Siqueirense entra em modo leitura ambiental. Consumo de vinhos restrito a +18.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS10",
       "ODS11"
@@ -347,9 +360,10 @@
     "duracao": "1 a 2 dias",
     "perfil": "Geoturismo, história urbana e famílias",
     "modo": "A pé no centro + carro até Vila Velha e Itaiacoca",
-    "descricao": "Une o centro histórico de Ponta Grossa — Catedral Sant'Ana, Museu Campos Gerais, Mansão Vila Hilda, Igreja dos Polacos e Sesc Estação Saudade — aos monumentos naturais da Escarpa Devoniana no Parque Estadual de Vila Velha e no Buraco do Padre.",
+    "descricao": "Une o centro histórico de Ponta Grossa — Catedral Sant'Ana, Museu Campos Gerais, Villa Hilda, Igreja dos Polacos e Sesc Estação Saudade — aos monumentos naturais da Escarpa Devoniana no Parque Estadual de Vila Velha e no Buraco do Padre.",
     "avisoPratico": "O Parque Estadual de Vila Velha fecha às terças-feiras e encerra a bilheteria às 15h; recomenda-se reservar um dia dedicado só ao eixo natural (Vila Velha + Buraco do Padre).",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11",
       "ODS15"
@@ -371,15 +385,16 @@
   {
     "id": "eixo-norte-urbanismo",
     "nome": "Norte Verde: Artigas, Macedo Vieira & Floresta",
-    "subtitulo": "Arquitetura moderna, lagos e reservas de Mata Atlântica entre Londrina e Maringá",
+    "subtitulo": "Compara a arquitetura moderna de Vilanova Artigas em Londrina com o plano urbanístico de Jorge de Macedo Vieira em Maringá",
     "escala": "regional",
     "cor": "#2A6049",
     "duracao": "2 dias",
     "perfil": "Arquitetura, natureza urbana e observação de aves",
     "modo": "A pé nos centros + carro entre parques e cidades",
-    "descricao": "Compara lado a lado os dois planos urbanísticos modernos do Norte do Paraná: as obras de Vilanova Artigas, o Lago Igapó, o Jardim Botânico e a Mata dos Godoy em Londrina com o eixo monumental de Jorge de Macedo Vieira, o Bosque das Grevíleas e o Parque do Ingá em Maringá.",
+    "descricao": "Compara a arquitetura moderna projetada por Vilanova Artigas em Londrina (antiga rodoviária e Cine Ouro Verde) com o plano urbanístico de cidade-jardim desenhado por Jorge de Macedo Vieira em Maringá, integrando Rolândia e reservas de Mata Atlântica.",
     "avisoPratico": "Em Maringá, após o tornado de novembro/2026, o Parque do Ingá reabre gradualmente apenas aos fins de semana a partir de 13/12/2026 (Gruta interditada desde dez/2025).",
     "ods": [
+      "ODS4",
       "ODS11",
       "ODS15"
     ],
@@ -389,28 +404,31 @@
       "lnd-lago-igapo",
       "lnd-jardim-botanico",
       "lnd-mata-dos-godoy",
+      "rld-estacao-museu",
       "mga-parque-do-inga",
       "mga-catedral-maringa",
       "mga-bosque-das-grevileas"
     ],
     "cidades": [
       "Londrina",
+      "Rolândia",
       "Maringá"
     ],
     "distanciaAprox": "~132 km"
   },
   {
     "id": "guarapuava-entre-rios-malte",
-    "nome": "Guarapuava & Entre Rios: Araucárias, Suábios & Malte",
-    "subtitulo": "Do centro histórico e Parque do Lago às colônias suábias e cervejarias do Terceiro Planalto",
+    "nome": "Guarapuava & Entre Rios: Araucárias, Suábios & Bierweg",
+    "subtitulo": "Do centro histórico e Salto São Francisco às colônias suábias e à Bierweg (Rota da Cerveja · Lei 14.956)",
     "escala": "regional",
     "cor": "#2A6049",
     "duracao": "1 a 2 dias",
     "perfil": "Cultura, natureza de planalto e turismo cervejeiro",
     "modo": "A pé no centro + carro até Entre Rios (+18 nas cervejarias)",
-    "descricao": "Começa na floresta nativa do Parque das Araucárias, passa pela Lagoa das Lágrimas, Catedral de Belém, Museu Visconde e Parque do Lago, e segue cerca de 20 km ao sul pela PR-170 até o distrito de Entre Rios para conhecer a cultura dos Suábios do Danúbio e o polo cervejeiro da Capital do Malte.",
+    "descricao": "Combina o centro histórico e parques de Guarapuava às cinco colônias suábias de Entre Rios e ao roteiro oficial Bierweg (oito cervejarias parceiras na Capital Nacional da Cevada e do Malte — Lei 14.956, AEN). Consumo de álcool restrito a +18.",
     "avisoPratico": "Distrito de Entre Rios fica a cerca de 20 km do centro pela PR-170. Defina motorista da rodada se incluir degustação (+18) nas cervejarias artesanais da rota em Guarapuava e Entre Rios.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11",
       "ODS12",
@@ -433,15 +451,16 @@
   {
     "id": "cascavel-lago-cultura",
     "nome": "Cascavel: Marco Zero, Cultura & Parque do Lago",
-    "subtitulo": "Da Encruzilhada dos Gomes e da Catedral brutalista ao maior lago urbano do Oeste",
+    "subtitulo": "Da Encruzilhada dos Gomes e da Catedral (Gustavo Gama Monteiro; Dirceu Rosa) ao Parque Paulo Gorski",
     "escala": "regional",
     "cor": "#2E6A88",
     "duracao": "1 dia",
     "perfil": "Visitantes de negócios, famílias e turismo cultural urbano",
     "modo": "A pé na Av. Brasil + carro ou bicicleta até o Parque Paulo Gorski",
-    "descricao": "Apresenta Cascavel em fluxo oeste–leste para quem chega pela BR-277: começa na Praça do Migrante, segue pela Av. Brasil até a Praça Getúlio Vargas, Catedral de Dirceu Rosa, MIS e Teatro Sefrin Filho, e termina no verde do Lago Municipal e da Igreja do Lago (1960).",
+    "descricao": "Percorre o marco zero da Encruzilhada dos Gomes, a Catedral Metropolitana (projeto de Gustavo Gama Monteiro, esculturas da Última Ceia de Dirceu Rosa), o Teatro Sefrin Filho (sede satélite do MAC-PR em Cascavel), o Museu Histórico & MIS e o Parque Ecológico Paulo Gorski.",
     "avisoPratico": "O Zoológico Municipal (anexo ao Parque do Lago) fecha às segundas-feiras e o Centro Cultural Gilberto Mayer tem atendimento concentrado em dias úteis — confirme antes de ir.",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS11",
       "ODS15"
@@ -470,8 +489,9 @@
     "perfil": "Primeira visita a Foz do Iguaçu, famílias e turismo multicultural",
     "modo": "Carro, transporte por aplicativo ou ônibus turístico",
     "descricao": "Equilibra os grandes atrativos naturais e de engenharia (Cataratas do Iguaçu, Parque das Aves, Itaipu e Refúgio Bela Vista) com a riqueza humana e religiosa da Tríplice Fronteira: Marco das Três Fronteiras, Matriz São João Batista, Mesquita Omar e Templo Budista Chen Tien.",
-    "avisoPratico": "Agende previamente a visita gratuita à Mesquita Omar (fechada aos domingos) e lembre que o Templo Budista Chen Tien fecha às segundas e no 1º domingo do mês. Roteiro complementar à oferta oficial do Visit Iguassu.",
+    "avisoPratico": "Agende previamente a visita gratuita à Mesquita Omar (fechada aos domingos) e lembre que o Templo Budista Chen Tien fecha às segundas e no 1º domingo do mês. Confirme ingressos, horários e regras diretamente nos portais oficiais de cada equipamento (ICMBio, Itaipu, Parque das Aves e Marco das Três Fronteiras).",
     "ods": [
+      "ODS4",
       "ODS8",
       "ODS10",
       "ODS11",
@@ -495,20 +515,20 @@
   {
     "id": "fe-e-arquitetura-parana",
     "nome": "Fé & Arquitetura Sacra no Paraná",
-    "subtitulo": "Do neogótico e da madeira colonial ao rito bizantino-ucraniano, ao budismo e ao brutalismo",
+    "subtitulo": "Do neogótico e da madeira do século XX ao rito bizantino-ucraniano, ao budismo e ao brutalismo",
     "escala": "estadual",
     "cor": "#7A2844",
     "duracao": "Roteiro temático modular por todo o estado",
     "perfil": "Turismo religioso, arquitetura e patrimônio cultural",
     "modo": "Visitação respeitosa (confirmar horários de celebrações)",
-    "descricao": "Compara a evolução da arquitetura sacra no eixo leste–oeste em oito templos emblemáticos: Caravaggio (Colombo), Catedral da Luz (Curitiba), Catedral Sant'Ana (Ponta Grossa), Igreja bizantino-ucraniana São Josafat (Prudentópolis), Catedral de Belém (Guarapuava), Igreja de madeira do Lago (Cascavel), Templo Budista Chen Tien e Catedral de Guadalupe (Foz).",
+    "descricao": "Conecta sete templos emblemáticos de fé e arquitetura no Paraná: da Catedral Basílica de Curitiba à Catedral Sant'Ana (Ponta Grossa), à Igreja de São Josafat (rito bizantino-ucraniano, Prudentópolis), à Catedral Nossa Senhora de Belém (Guarapuava), à Igreja do Lago (madeira do século XX, Cascavel), ao Templo Budista Chen Tien e à Catedral Nossa Senhora de Guadalupe (Foz do Iguaçu).",
     "avisoPratico": "Visite sempre com respeito às celebrações em curso. O guia também reconhece a diversidade das religiões afro-brasileiras no Paraná, sem divulgar endereços de terreiros por respeito e segurança comunitária.",
     "ods": [
+      "ODS4",
       "ODS10",
       "ODS11"
     ],
     "paradas": [
-      "clb-igreja-caravaggio",
       "cwb-catedral-curitiba",
       "pg-catedral-santana",
       "pru-igreja-sao-josafat",
@@ -518,7 +538,6 @@
       "foz-catedral-guadalupe"
     ],
     "cidades": [
-      "Colombo",
       "Curitiba",
       "Ponta Grossa",
       "Prudentópolis",
@@ -527,5 +546,80 @@
       "Foz do Iguaçu"
     ],
     "distanciaAprox": "~720 km"
+  },
+  {
+    "id": "porto-serra-do-mar",
+    "nome": "Eixo 1 — Porto & Serra do Mar: Da Graciosa à Ilha do Mel",
+    "subtitulo": "Descida da Serra do Mar por Morretes e Antonina até Paranaguá, Ilha do Mel e Superagui (Fase 2)",
+    "escala": "estadual",
+    "cidades": [
+      "Curitiba",
+      "Morretes",
+      "Antonina",
+      "Paranaguá",
+      "Guaraqueçaba"
+    ],
+    "cor": "#0B5D7A",
+    "duracao": "2 a 3 dias",
+    "distanciaAprox": "~140 km",
+    "perfil": "Escolas, patrimônio IPHAN, natureza atlântica e história litorânea",
+    "modo": "Carro/ônibus + caminhadas urbanas + travessia marítima oficial",
+    "descricao": "Liga a capital ao litoral pela Estrada da Graciosa (PR-410), passando pelo Rio Nhundiaquara em Morretes (IG Cachaça 2023), pelo conjunto IPHAN de Antonina, pelo MAE-UFPR e Rua da Praia em Paranaguá, pela Fortaleza da Ilha do Mel e pelo Parque Nacional do Superagui (1989).",
+    "avisoPratico": "Confira condições da Estrada da Graciosa no DER/PR em dias de chuva e tábua de marés / capacidade de carga da Ilha do Mel e Superagui no IAT e ICMBio.",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS12",
+      "ODS15"
+    ],
+    "paradas": [
+      "cwb-mercado-municipal",
+      "mrt-estrada-graciosa",
+      "mrt-centro-nhundiaquara",
+      "ant-estacao-trem-caicara",
+      "ant-centro-pilar",
+      "pgu-colegio-jesuitas",
+      "pgu-centro-historico",
+      "pgu-ilha-do-mel",
+      "grq-superagui-salto-morato"
+    ]
+  },
+  {
+    "id": "caminhos-do-peabiru-leitura",
+    "nome": "Eixo 3 — Caminhos do Peabiru: Leitura, Memória & Acervos",
+    "subtitulo": "Espinha dorsal estadual em modo leitura e pesquisa (Lei 21.046/2022 · Decreto 8.025/2024 · 97 municípios)",
+    "escala": "estadual",
+    "cidades": [
+      "Paranaguá",
+      "Curitiba",
+      "Ponta Grossa",
+      "Peabiru",
+      "Campo Mourão",
+      "Guaíra",
+      "Foz do Iguaçu"
+    ],
+    "cor": "#5B4B2A",
+    "duracao": "Leitura escolar / travessia documental Leste–Oeste",
+    "distanciaAprox": "~740 km (modo leitura)",
+    "perfil": "Escolas, pesquisa histórica, museus públicos e leitura de território",
+    "modo": "Leitura cartográfica, visita virtual 2D e museus públicos",
+    "descricao": "Acompanha a espinha dorsal Leste–Oeste associada aos Caminhos do Peabiru (Patrimônio Cultural Imaterial pela Lei Estadual 21.046/2022) conectando museus públicos do litoral, capital, Campos Gerais, Peabiru, Campo Mourão, Guaíra e Foz do Iguaçu.",
+    "avisoPratico": "MODO LEITURA E ACERVO: por proteção arqueológica e respeito aos povos Guarani, Kaingang e Xetá, nenhuma coordenada de sítio arqueológico vulnerável ou terra indígena é divulgada.",
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "pgu-colegio-jesuitas",
+      "cwb-museu-paranaense",
+      "pg-museu-campos-gerais",
+      "pbr-marco-peabiru",
+      "cmr-catedral-museu",
+      "gur-museu-sete-quedas",
+      "foz-cataratas-iguacu"
+    ]
   }
 ]

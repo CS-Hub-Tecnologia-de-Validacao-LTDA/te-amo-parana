@@ -1,5 +1,16 @@
 [
   {
+    "codigo": "ODS4",
+    "numero": 4,
+    "titulo": "Educação de Qualidade",
+    "metaTurismo": "Meta 4.7 — Educação para o desenvolvimento sustentável, direitos humanos e diversidade cultural",
+    "cor": "#A5192B",
+    "corTextoClaro": "#8B1222",
+    "corFundoSuave": "#FDEEEF",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Organiza sequências didáticas (fundamental e médio), o bloco \"O que estudar aqui\" e a leitura crítica das Leis 10.639/2003 e 11.645/2008 em todos os 7 eixos."
+  },
+  {
     "codigo": "ODS8",
     "numero": 8,
     "titulo": "Trabalho Decente e Crescimento Econômico",
@@ -8,7 +19,7 @@
     "corTextoClaro": "#821233",
     "corFundoSuave": "#FCEEF2",
     "corTextoNoFundo": "#FFFFFF",
-    "descricaoCurta": "Fortalece circuitos regionais, mercados municipais, agricultura familiar, artesanato e economias criativas nas cidades-polo e entornos."
+    "descricaoCurta": "Valoriza circuitos regionais, mercados municipais, agricultura familiar, artesanato e as 27 Indicações Geográficas do Paraná (junho de 2026 — AEN)."
   },
   {
     "codigo": "ODS10",
@@ -19,7 +30,7 @@
     "corTextoClaro": "#9A0B47",
     "corFundoSuave": "#FDECF3",
     "corTextoNoFundo": "#FFFFFF",
-    "descricaoCurta": "Dá visibilidade ética e verificada às memórias negra, indígena e de imigrantes e migrantes sem apagar periferias nem cidades novas."
+    "descricaoCurta": "Dá visibilidade ética e referenciada às memórias negra, indígena e de imigrantes e migrantes sem apagar periferias nem comunidades tradicionais."
   },
   {
     "codigo": "ODS11",
@@ -30,7 +41,7 @@
     "corTextoClaro": "#824500",
     "corFundoSuave": "#FDF3E3",
     "corTextoNoFundo": "#FFFFFF",
-    "descricaoCurta": "Conecta centros históricos, bens tombados, parques urbanos, fundos de vale e acervos universitários em rotas acessíveis e transparentes."
+    "descricaoCurta": "Conecta centros históricos, bens tombados, parques urbanos, fundos de vale e acervos universitários com fontes nomeadas e leitura transparente."
   },
   {
     "codigo": "ODS12",
@@ -41,17 +52,17 @@
     "corTextoClaro": "#69480C",
     "corFundoSuave": "#FAF4E4",
     "corTextoNoFundo": "#FFFFFF",
-    "descricaoCurta": "Incentiva visitação consciente, horários conferidos, transporte coletivo ou compartilhado, consumo responsável (+18) e respeito às comunidades."
+    "descricaoCurta": "Incentiva visitação consciente, confirmação prévia de horários, transporte coletivo ou compartilhado, consumo responsável (+18) e respeito às comunidades."
   },
   {
     "codigo": "ODS15",
     "numero": 15,
     "titulo": "Vida Terrestre",
-    "metaTurismo": "Meta 15.1 — Conservação da Floresta com Araucária, Mata Atlântica e mananciais",
+    "metaTurismo": "Meta 15.1 — Conservação da Mata Atlântica, Floresta com Araucária e mananciais",
     "cor": "#256B2A",
     "corTextoClaro": "#1E5922",
     "corFundoSuave": "#EAF6EB",
     "corTextoNoFundo": "#FFFFFF",
-    "descricaoCurta": "Valoriza unidades de conservação, aquífero cárstico, bacia do Rio Iguaçu, campos nativos e trilhas com gestão ambiental e guia credenciado."
+    "descricaoCurta": "Valoriza parques nacionais e estaduais, o Aquífero Carste, a bacia do Rio Iguaçu, o litoral atlântico e a proteção de áreas sensíveis."
   }
 ]

@@ -8,16 +8,16 @@ export const LIMITES_PARANA: [[number, number], [number, number]] = [
   [-47.3, -21.8],
 ];
 
-/** BBox folgada para maxBounds do MapLibre (permite enquadrar Foz do Iguaçu mesmo com a sidebar aberta à esquerda). */
+/** BBox folgada para maxBounds do MapLibre (permite enquadrar o Paraná inteiro em mobile portrait 390×844 e Foz com sidebar aberta). */
 export const LIMITES_PAN_PARANA: [[number, number], [number, number]] = [
-  [-63.5, -30.0],
-  [-45.0, -19.5],
+  [-65.0, -35.0],
+  [-42.0, -14.5],
 ];
 
-/** Enquadramento ideal do território estadual do Paraná com folga para o cluster de Foz (mobile 390px) e Litoral. */
+/** Enquadramento ideal do território estadual do Paraná com folga simétrica para Foz (oeste) e Litoral/Superagui (leste). */
 export const ENQUADRAMENTO_PARANA: [[number, number], [number, number]] = [
-  [-55.65, -26.85],
-  [-47.75, -22.35],
+  [-55.35, -26.85],
+  [-47.65, -22.35],
 ];
 
 export function estaNoParana(coords: [number, number]): boolean {

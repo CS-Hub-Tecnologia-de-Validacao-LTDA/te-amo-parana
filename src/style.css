@@ -1879,7 +1879,32 @@ a {
 .ficha-acessibilidade {
   margin-top: 7px !important;
   font-size: 0.81rem !important;
-  color: var(--araucaria) !important;
+  color: var(--araucaria-dark) !important;
+}
+
+.ficha-acessibilidade.is-nao-conferida {
+  color: var(--ink-muted) !important;
+}
+
+.ficha-modo-leitura-box {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-suave);
+  border: 1px solid var(--borda-forte);
+  border-left: 3px solid var(--araucaria);
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--ink-sec);
+}
+
+.vinheta-acao-nota {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-sec);
+  text-decoration: none;
 }
 
 .ficha-ods-lista {
@@ -1969,6 +1994,14 @@ a {
   transform: translate(-50%, 0);
 }
 
+@media (min-width: 960px) {
+  .workspace.is-sidebar-visivel ~ .toast,
+  .workspace.is-sidebar-visivel ~ .toast[popover] {
+    left: calc(50% + var(--sidebar-w) / 2);
+    max-width: min(500px, calc(100vw - var(--sidebar-w) - 56px));
+  }
+}
+
 /* ===== RESPONSIVO MOBILE (<960px) ===== */
 @media (max-width: 959px) {
   .topbar {
@@ -1998,7 +2031,7 @@ a {
   }
 
   .brand-title {
-    font-size: 0.96rem;
+    font-size: 0.9rem;
     white-space: nowrap;
   }
 
@@ -2006,11 +2039,18 @@ a {
     order: 2;
     margin-left: auto;
     gap: 4px;
+    flex-shrink: 0;
   }
 
   .pass-texto,
   .sobre-extra {
     display: none;
+  }
+
+  .btn-topbar-escola {
+    min-height: 40px;
+    padding: 6px 10px;
+    font-size: 0.76rem;
   }
 
   .btn-topbar-link {
@@ -2026,7 +2066,15 @@ a {
   .topbar-regioes {
     order: 3;
     flex-basis: 100%;
-    padding: 2px 0;
+    padding: 2px 24px 2px 0;
+    gap: 4px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent 100%);
+  }
+
+  .topbar-regioes .regiao-pill {
+    padding: 4px 7px;
+    font-size: 0.74rem;
   }
 
   .painel-lateral {
@@ -2322,12 +2370,6 @@ a {
 }
 
 @media (max-width: 959px) {
-  .topbar-regioes {
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent 100%);
-    mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent 100%);
-    padding-right: 26px;
-  }
-
   .chip-mini {
     min-height: 42px;
     padding: 6px 13px;
@@ -2337,4 +2379,157 @@ a {
   .toast[popover] {
     inset: auto auto calc(114px + env(safe-area-inset-bottom)) 50%;
   }
+
+  .escola-prefix {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .topbar-acoes .btn-topbar-link {
+    display: none;
+  }
+}
+
+/* === Extensões v2.2: Botão Para a Escola + Blocos de Situação, Fontes e O que estudar aqui === */
+.btn-topbar-escola {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(27, 94, 66, 0.35);
+  background: var(--araucaria-soft);
+  color: var(--araucaria-dark);
+  font-size: 0.79rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 959px) {
+  .btn-topbar-escola {
+    min-height: 40px;
+    padding: 6px 10px;
+    font-size: 0.76rem;
+  }
+}
+
+.topbar-regioes .regiao-pill {
+  padding: 5px 8px;
+  font-size: 0.75rem;
+}
+
+.btn-topbar-escola:hover {
+  background: var(--araucaria);
+  border-color: var(--araucaria);
+  color: #fffdf8;
+}
+
+.ficha-situacao-alerta {
+  margin: 10px 0 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: #fdf3e3;
+  border: 1px solid #dfb671;
+  border-left: 3px solid #9a5200;
+  font-size: 0.81rem;
+  line-height: 1.48;
+  color: #543200;
+}
+
+.ficha-fontes-pe {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--borda-forte);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.ficha-fontes-label {
+  display: block;
+  font-weight: 700;
+  color: var(--ink-sec);
+  margin-bottom: 4px;
+}
+
+.ficha-fontes-pe ul {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ficha-fontes-pe a {
+  color: var(--araucaria-dark);
+  font-weight: 600;
+}
+
+.ficha-estudar-aqui {
+  margin-top: 14px;
+  padding: 12px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-suave);
+  border: 1px solid var(--borda);
+}
+
+.ficha-estudar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.ficha-estudar-head h3 {
+  margin: 0;
+}
+
+.ficha-estudar-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ficha-estudar-lista li {
+  background: var(--bg-card);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.ficha-estudar-lista p {
+  margin: 4px 0 6px;
+  color: var(--ink-sec);
+}
+
+.ficha-estudar-cred {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.ficha-estudar-cred a {
+  color: var(--araucaria-dark);
+  font-weight: 600;
+}
+
+.ficha-estudar-cuidado {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.73rem;
+  color: #7c4716;
+}
+
+.ficha-estudar-nota,
+.ficha-estudar-carregando {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-sec);
+  line-height: 1.45;
 }

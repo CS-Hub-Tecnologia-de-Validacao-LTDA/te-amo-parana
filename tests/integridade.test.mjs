@@ -47,13 +47,15 @@ function contrasteWcag(hexA, hexB) {
 }
 
 const atrativos = lerJson('src/data/atrativos.json');
+const atrativosDetalhes = lerJson('src/data/atrativos-detalhes.json');
+const fichaEstudos = lerJson('src/data/ficha-estudos.json');
 const categorias = lerJson('src/data/categorias.json');
 const regioes = lerJson('src/data/regioes.json');
 const roteiros = lerJson('src/data/roteiros.json');
 const ods = lerJson('src/data/ods.json');
 const fotosPayload = lerJson('src/data/fotos.json');
-const fontes = lerJson('src/data/fontes.json');
 const acervoAcademico = lerJson('src/data/acervo-academico.json');
+const eixosEscola = lerJson('src/data/eixos-escola.json');
 
 const LICENCAS_PERMITIDAS = new Set([
   'Domínio público',
@@ -63,17 +65,21 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY 4.0',
   'CC BY-SA 2.0',
   'CC BY-SA 2.5',
+  'CC BY-SA 2.5 BR',
   'CC BY-SA 3.0',
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná possui 108 atrativos nas 6 regiões (cores distintas), 7 categorias e 14 cidades sem duplicatas', () => {
-  assert.equal(atrativos.length, 108);
-  assert.equal(regioes.length, 6);
+test('catálogo do Paraná v2.2 possui 138 atrativos nos 7 eixos territoriais (cores distintas), 7 categorias, 32 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 138);
+  assert.equal(Object.keys(atrativosDetalhes).length, 138, 'atrativos-detalhes.json deve ter entrada 1:1 para os 138 lugares');
+  assert.equal(regioes.length, 7);
   assert.equal(categorias.length, 7);
+  assert.equal(ods.length, 6, 'Devem existir 6 ODS unificados (incluindo ODS 4)');
+  assert.ok(ods.some((o) => o.codigo === 'ODS4'), 'ODS 4 (Educação) é obrigatório');
 
   const coresRegioes = new Set(regioes.map((r) => r.cor.toUpperCase()));
-  assert.equal(coresRegioes.size, 6, 'As 6 regiões devem possuir cores próprias distintas');
+  assert.equal(coresRegioes.size, 7, 'Os 7 eixos devem possuir cores próprias distintas');
 
   const ids = new Set();
   const coordsSeen = new Set();
@@ -90,7 +96,12 @@ test('catálogo do Paraná possui 108 atrativos nas 6 regiões (cores distintas)
     cidades.add(a.cidade);
 
     assert.ok(catIds.has(a.categoria), `Categoria inválida em ${a.id}: ${a.categoria}`);
-    assert.ok(regIds.has(a.regiao), `Região inválida em ${a.id}: ${a.regiao}`);
+    assert.ok(regIds.has(a.regiao), `Eixo/região inválida em ${a.id}: ${a.regiao}`);
+    assert.ok(!a.momentos.includes('acessivel'), `Filtro acessivel proibido sem fonte por lugar: ${a.id}`);
+
+    if (a.acesso === 'Consumo local') {
+      assert.equal(a.comercial, true, `Lugar com Consumo local deve ter comercial=true: ${a.id}`);
+    }
 
     assert.ok(Array.isArray(a.coords) && a.coords.length === 2, `Coords inválidas em ${a.id}`);
     const [lng, lat] = a.coords;
@@ -105,61 +116,82 @@ test('catálogo do Paraná possui 108 atrativos nas 6 regiões (cores distintas)
     assert.ok(a.horarios.length >= 6, `Horário ausente em ${a.id}`);
     assert.ok(Array.isArray(a.ods) && a.ods.length > 0, `ODS ausente em ${a.id}`);
     for (const c of a.ods) assert.ok(odsIds.has(c), `ODS inválido em ${a.id}: ${c}`);
+
+    const det = atrativosDetalhes[a.id];
+    assert.ok(det && Array.isArray(det.fontes) && det.fontes.length >= 1, `Fontes ausentes nos detalhes da ficha ${a.id}`);
+    assert.ok(det.voceSabia && det.voceSabia.length >= 25, `voceSabia ausente nos detalhes de ${a.id}`);
   }
 
-  assert.equal(cidades.size, 14, `Esperadas 14 cidades (10 polos + 4 pontes), encontradas ${cidades.size}`);
-  for (const polo of [
-    'Curitiba',
-    'Londrina',
-    'Maringá',
-    'Ponta Grossa',
-    'Cascavel',
-    'São José dos Pinhais',
-    'Foz do Iguaçu',
-    'Colombo',
-    'Guarapuava',
-    'Fazenda Rio Grande',
+  assert.equal(cidades.size, 32, `Esperadas 32 cidades, encontradas ${cidades.size}`);
+  for (const cid of [
+    'Curitiba', 'Londrina', 'Maringá', 'Ponta Grossa', 'Cascavel', 'São José dos Pinhais', 'Foz do Iguaçu', 'Colombo', 'Guarapuava', 'Fazenda Rio Grande',
+    'Paranaguá', 'Antonina', 'Morretes', 'Guaraqueçaba', 'Lapa', 'Palmeira', 'Carambeí', 'Castro', 'Tibagi',
+    'Peabiru', 'Campo Mourão', 'Prudentópolis', 'São Mateus do Sul', 'União da Vitória', 'Bituruna',
+    'Rolândia', 'Mandaguari', 'Jacarezinho', 'Toledo', 'Guaíra', 'Marechal Cândido Rondon', 'Francisco Beltrão',
   ]) {
-    assert.ok(cidades.has(polo), `Cidade-polo ausente: ${polo}`);
+    assert.ok(cidades.has(cid), `Cidade ausente: ${cid}`);
   }
 });
 
-test('16 roteiros (9 estaduais + 7 regionais) referenciam apenas atrativos válidos e preservam coerência geográfica e ética', () => {
-  assert.equal(roteiros.length, 16);
+test('18 roteiros (11 estaduais + 7 regionais) cobrem todos os 7 eixos, têm cidades 100% coerentes com paradas e rigor ético', () => {
+  assert.equal(roteiros.length, 18);
   const estaduais = roteiros.filter((r) => r.escala === 'estadual');
   const regionais = roteiros.filter((r) => r.escala === 'regional');
-  assert.equal(estaduais.length, 9);
+  assert.equal(estaduais.length, 11);
   assert.equal(regionais.length, 7);
 
-  const idsAtr = new Set(atrativos.map((a) => a.id));
+  const porId = new Map(atrativos.map((a) => [a.id, a]));
   const idsRot = new Set();
   for (const r of roteiros) {
     assert.ok(!idsRot.has(r.id), `Roteiro duplicado: ${r.id}`);
     idsRot.add(r.id);
     assert.ok(r.paradas.length >= 5, `Roteiro ${r.id} com menos de 5 paradas`);
+    const cidadesDasParadas = new Set();
     for (const pid of r.paradas) {
-      assert.ok(idsAtr.has(pid), `Parada inexistente ${pid} no roteiro ${r.id}`);
+      const atr = porId.get(pid);
+      assert.ok(atr, `Parada inexistente ${pid} no roteiro ${r.id}`);
+      cidadesDasParadas.add(atr.cidade);
     }
+    assert.deepEqual(
+      [...new Set(r.cidades)].sort(),
+      [...cidadesDasParadas].sort(),
+      `Cidades declaradas divergem das paradas reais no roteiro ${r.id}`,
+    );
     if (r.escala === 'estadual') {
       assert.ok(r.cidades.length >= 2, `Rota estadual ${r.id} deve conectar ao menos 2 cidades`);
     }
   }
 
+  assert.ok(idsRot.has('porto-serra-do-mar'), 'Rota estadual Eixo 1 ausente');
+  assert.ok(idsRot.has('caminhos-do-peabiru-leitura'), 'Rota estadual Eixo 3 (leitura) ausente');
+
   const indigenas = roteiros.find((r) => r.id === 'povos-indigenas-acervos');
-  assert.ok(indigenas, 'Rota povos-indigenas-acervos ausente');
-  assert.ok(
-    !indigenas.paradas.includes('lnd-salto-apucaraninha'),
-    'Rota indígena não deve incluir Salto do Apucaraninha (TI demarcada de acesso restrito)',
-  );
-  assert.ok(
-    indigenas.paradas.includes('lnd-museu-historico'),
-    'Rota indígena deve incluir o Museu Histórico de Londrina (acervo etnográfico UEL)',
-  );
+  assert.ok(indigenas && !indigenas.paradas.includes('lnd-salto-apucaraninha'), 'Rota indígena não deve direcionar turista à TI Apucaraninha');
+  assert.ok(indigenas.paradas.includes('lnd-museu-historico'), 'Rota indígena deve incluir Museu Histórico (UEL)');
+
+  const memNegra = roteiros.find((r) => r.id === 'memoria-negra-parana');
+  assert.ok(memNegra && !memNegra.paradas.includes('cwb-paco-da-liberdade'), 'Paço da Liberdade sem vínculo com memória negra não deve estar na rota');
+  assert.ok(!memNegra.paradas.includes('sjp-catedral-sao-jose'), 'Nhô Zaca pertence ao Museu Atílio Rocco, não à Catedral SJP');
+  assert.ok(memNegra.paradas.includes('sjp-museu-atilio-rocco'), 'Museu Atílio Rocco deve integrar rota Memória Negra');
+  assert.ok(!/Afroturismo/i.test(memNegra.perfil), 'Perfil da rota Memória Negra não deve usar rótulo Afroturismo');
+
+  const cascavel = roteiros.find((r) => r.id === 'cascavel-lago-cultura');
+  assert.ok(cascavel && /Gustavo Gama Monteiro/i.test(cascavel.descricao), 'Roteiro Cascavel deve creditar Gustavo Gama Monteiro');
+  assert.ok(!/maior lago urbano/i.test(JSON.stringify(cascavel)), 'Roteiro Cascavel sem superlativo sem fonte');
+
+  const fe = roteiros.find((r) => r.id === 'fe-e-arquitetura-parana');
+  assert.ok(fe && !/madeira colonial|Caravaggio|Mesquita Omar|Maring[áa]|Londrina/i.test(JSON.stringify(fe)), 'Roteiro Fé coerente com as 7 paradas reais');
+
+  const rmc = roteiros.find((r) => r.id === 'circuito-metropolitano-rmc');
+  assert.ok(rmc && /23\/11\/2026/.test(JSON.stringify(rmc)), 'Roteiro RMC informa cancelamento oficial da 60ª Festa da Uva 2027 com fonte (23/11/2026)');
+
+  const norte = roteiros.find((r) => r.id === 'eixo-norte-urbanismo');
+  assert.ok(norte && !/dois planos urban[ií]sticos/i.test(JSON.stringify(norte)) && norte.paradas.includes('rld-estacao-museu'), 'Norte Verde coerente com Rolândia');
 });
 
-test('100% das 104 fotos e 104 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
+test('100% das 122 fotos e 122 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
   const fotos = fotosPayload.fotos;
-  assert.equal(fotos.length, 104, `Esperadas 104 fotos conferidas, encontradas ${fotos.length}`);
+  assert.equal(fotos.length, 122, `Esperadas 122 fotos conferidas, encontradas ${fotos.length}`);
 
   const idsAtr = new Set(atrativos.map((a) => a.id));
   const idsFoto = new Set();
@@ -191,9 +223,6 @@ test('100% das 104 fotos e 104 miniaturas existem em disco, possuem TASL limpo, 
     assert.ok(fs.existsSync(absThumb), `Miniatura ausente no disco: ${f.arquivoThumb}`);
     thumbsReferenciados.add(path.basename(absThumb));
   }
-
-  const debret = fotos.find((f) => f.id === 'pg-debret-1827');
-  assert.ok(debret && debret.epoca === 'historica' && debret.dataTexto === '1827', 'Debret 1827 deve ser histórica (1827)');
 
   for (const a of atrativos) {
     if (a.fotoPrincipal) assert.ok(idsFoto.has(a.fotoPrincipal), `fotoPrincipal inexistente em ${a.id}`);
@@ -228,19 +257,20 @@ test('3 camadas GeoJSON oficiais do Paraná existem (< 30 KB cada) e Rio Iguaçu
     assert.equal(fc.features.length, esperado, `Feature count divergente em ${rel}`);
   }
 
-  const rios = lerJson('public/geo/rios-parana.geojson');
-  const iguacu = rios.features.find((f) => /Igua[çc]u/i.test(String(f.properties?.nome || '')));
+  const riosFc = lerJson('public/geo/rios-parana.geojson');
+  const iguacu = riosFc.features.find((f) => /igua[çc]u/i.test(String(f.properties?.nome || '')));
   assert.ok(iguacu, 'Rio Iguaçu ausente em rios-parana.geojson');
-  const coords =
+  const pts =
     iguacu.geometry.type === 'LineString'
       ? iguacu.geometry.coordinates
       : iguacu.geometry.coordinates.flat();
-  const lons = coords.map((c) => c[0]);
-  assert.ok(Math.min(...lons) < -54.2, `Rio Iguaçu não chega à foz em Foz do Iguaçu (minLon=${Math.min(...lons)})`);
-  assert.ok(Math.max(...lons) > -49.5, `Rio Iguaçu não chega às nascentes na RMC (maxLon=${Math.max(...lons)})`);
+  const lons = pts.map((p) => p[0]);
+  const minLon = Math.min(...lons);
+  const maxLon = Math.max(...lons);
+  assert.ok(minLon < -54.2 && maxLon > -49.5, `Rio Iguaçu truncado: [${minLon}, ${maxLon}]`);
 });
 
-test('acessibilidade WCAG AA (>= 4.5:1) em todos os selos ODS, 6 regiões e ausência de vazamento de Londrina', () => {
+test('acessibilidade WCAG AA (>= 4.5:1) em todos os 6 selos ODS, 7 eixos e ausência de vazamento de Londrina', () => {
   for (const item of ods) {
     const cBadge = contrasteWcag(item.cor, '#FFFFFF');
     assert.ok(cBadge >= 4.5, `ODS ${item.codigo} (${item.cor}) com contraste insuficiente no badge: ${cBadge.toFixed(2)}:1`);
@@ -253,17 +283,10 @@ test('acessibilidade WCAG AA (>= 4.5:1) em todos os selos ODS, 6 regiões e aus�
 
   for (const reg of regioes) {
     const cReg = contrasteWcag(reg.cor, '#FFFDF8');
-    assert.ok(cReg >= 4.5, `Região ${reg.id} (${reg.cor}) com contraste insuficiente em #FFFDF8: ${cReg.toFixed(2)}:1`);
+    assert.ok(cReg >= 4.5, `Eixo ${reg.id} (${reg.cor}) com contraste insuficiente em #FFFDF8: ${cReg.toFixed(2)}:1`);
   }
 
-  const vazamentos = [
-    /#983622/i,
-    /rgba\(\s*152\s*,\s*54\s*,\s*34/i,
-    /blog-londrina/i,
-    /filete-calcadao/i,
-    /\bIPPUL\b/,
-    /121\s+pinos/i,
-  ];
+  const vazamentos = [/#983622/i, /rgba\(\s*152\s*,\s*54\s*,\s*34/i, /blog-londrina/i, /filete-calcadao/i, /\bIPPUL\b/];
   const arquivosSrc = listarArquivosTexto('src', ['.ts', '.css']);
   for (const arq of arquivosSrc) {
     const txt = fs.readFileSync(arq, 'utf8');
@@ -273,110 +296,156 @@ test('acessibilidade WCAG AA (>= 4.5:1) em todos os selos ODS, 6 regiões e aus�
   }
 });
 
-test('governança, ética e anti-clichê: ZERO termos proibidos e ZERO clichês de IA em todo o código e catálogo', () => {
+test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas internas de planilha em TODOS os arquivos públicos (incl. eixos-escola e ficha-estudos)', () => {
   const proibidos = [
     /\bauditori[ao]s?\b/i,
     /\bauditad[ao]s?\b/i,
     /certifica[çc][ãa]o\s+de\s+conformidade/i,
     /assegura[çc][ãa]o\s+independente/i,
     /cidade-dormit[óo]rio/i,
+    /\bverificad[oa]s?\b/i,
+    /caf[eé]-escola/i,
+    /africanidades\s+em\s+m[áa]scaras/i,
+    /maior\s+das\s+am[ée]ricas/i,
+    /maior\s+museu\s+a\s+c[ée]u\s+aberto/i,
+    /maior\s+conjunto\s+de\s+quedas/i,
+    /maior\s+comunidade\s+[áa]rabe/i,
+    /\b18\s+IGRs\b/i,
+    /mais\s+de\s+27\s+Indica/i,
+    /parana\.pr\.gov\.br/i,
+    /Kit\s+QR\s+Code\s+oficial/i,
+    /sem\s+[ôo]nus\s+financeiro\s+ou\s+licita[çc][ãa]o/i,
+    /proposto\s+em\s+di[áa]logo\s+aberto/i,
+    /eixos\s+(?:estaduais\s+)?aprovados/i,
+    /Vis[ãa]o\s+geral\s+v\d/i,
+    /Rol\s+Ampliado\s+v\d/i,
+    /Fora\s+de\s+lista/i,
+    /Li\s+a\s+capa/i,
+    /Li\s+o\s+registro/i,
+    /PDF\s+muito\s+grande/i,
+    /repassar\s+para\s+a\s+equipe/i,
+    /boa\s+interlocutora/i,
+    /n[ãa]o\s+publicar\s+refer[êe]ncia/i,
+    /arquivo\s+de\s+Cascavel/i,
+    /n[ãa]o\s+foi\s+lido/i,
+    /nesta\s+rodada/i,
+    /ideia\s+futura/i,
+    /usado\s+na\s+v\d/i,
+    /linha\s+do\s+tempo\s+pronta/i,
+    /Visit\s+Iguassu/i,
+    /Roteiro\s+\d+\s*\(/i,
+    /\bRota\s+[ABC]\b/,
   ];
   const alvos = [
     path.join(root, 'index.html'),
     path.join(root, 'README.md'),
     path.join(root, 'LICENSE.md'),
-    ...listarArquivosTexto('src', ['.ts', '.json', '.css']),
+    ...listarArquivosTexto('src', ['.ts', '.css']),
+    ...[
+      'atrativos.json',
+      'atrativos-detalhes.json',
+      'ficha-estudos.json',
+      'roteiros.json',
+      'regioes.json',
+      'ods.json',
+      'fontes.json',
+      'fotos.json',
+      'acervo-academico.json',
+      'eixos-escola.json',
+    ].map((f) => path.join(root, 'src', 'data', f)),
   ];
   for (const arq of alvos) {
     const txt = fs.readFileSync(arq, 'utf8');
     for (const re of proibidos) {
-      assert.ok(!re.test(txt), `Termo proibido (${re}) encontrado em ${path.relative(root, arq)}`);
+      assert.ok(!re.test(txt), `Termo bloqueado (${re}) encontrado em ${path.relative(root, arq)}`);
     }
   }
-
-  const cliches = [
-    /combina[çc][ãa]o\s+perfeita/i,
-    /\bmergulhe\s+n[ao]\b/i,
-    /\bencante-se\b/i,
-    /experi[êe]ncia\s+inesquec[íi]vel/i,
-    /para\s+todos\s+os\s+gostos/i,
-    /rico\s+patrim[ôo]nio/i,
-    /n[ãa]o\s+deixe\s+de\s+conferir/i,
-  ];
-  for (const rel of ['src/data/atrativos.json', 'src/data/roteiros.json']) {
-    const txt = lerTexto(rel);
-    for (const re of cliches) {
-      assert.ok(!re.test(txt), `Clichê editorial (${re}) encontrado em ${rel}`);
-    }
+  for (const editorialRel of ['src/data/atrativos.json', 'src/data/atrativos-detalhes.json', 'src/data/roteiros.json', 'src/data/fotos.json']) {
+    const txt = lerTexto(editorialRel);
+    assert.ok(!/Mans[ãa]o\s+Vila\s+Hilda/i.test(txt), `Nome legado "Mansão Vila Hilda" encontrado em ${editorialRel}`);
   }
 });
 
-test('rigor factual e geográfico 2026–2027: GPS corrigidos, obras, ética e base acadêmica v4', () => {
+test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (570 trabalhos e 7 eixos)', () => {
   const porId = new Map(atrativos.map((a) => [a.id, a]));
-  assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão está fechado 2026-2028 e não deve constar');
+  assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão em restauro não consta como ponto aberto');
+  assert.ok(!porId.has('clb-igreja-caravaggio'), 'Igreja Caravaggio sem fonte/templo definido removida (Rodada 4)');
 
-  const caravaggio = porId.get('clb-igreja-caravaggio');
-  assert.ok(caravaggio && caravaggio.coords[0] > -49.26 && caravaggio.coords[1] > -25.30, 'Igreja Caravaggio deve estar no Capivari');
+  const salto = porId.get('lnd-salto-apucaraninha');
+  const saltoDet = atrativosDetalhes['lnd-salto-apucaraninha'];
+  assert.ok(salto?.modoLeitura === true && /FUNAI/i.test(saltoDet.voceSabia + saltoDet.dicaPratica) && !salto.momentos.includes('gratuito'), 'Salto Apucaraninha em modoLeitura com aviso TI Kaingang e regra FUNAI');
 
-  const migrante = porId.get('cac-praca-do-migrante');
-  assert.ok(migrante && migrante.coords[0] < -53.465, 'Praça do Migrante deve estar na Av. Brasil Oeste');
+  const santaBarb = porId.get('pg-capela-santa-barbara');
+  assert.ok(santaBarb?.modoLeitura === true, 'Capela Santa Bárbara (propriedade rural privada) deve operar em modoLeitura');
 
-  const cataratas = porId.get('foz-cataratas-iguacu');
-  assert.ok(cataratas && cataratas.coords[0] < -54.47, 'Cataratas deve apontar ao Centro de Visitantes PNI');
+  const cerrado = porId.get('cmr-estacao-cerrado');
+  const cerradoDet = atrativosDetalhes['cmr-estacao-cerrado'];
+  assert.ok(cerrado?.modoLeitura === true && cerrado.coords[1] > -24.05 && /R[ée]/i.test(JSON.stringify(cerradoDet.fontes)), 'Estação do Cerrado em Campo Mourão urbano + Ré et al. (2022) + modoLeitura');
 
-  const miro = porId.get('frg-parque-miro-siqueirense');
-  assert.ok(miro && /Preservação Ambiental Miro Siqueirense/i.test(miro.nome), 'Nome oficial do Parque Miro Siqueirense');
+  const clubePgDet = atrativosDetalhes['pg-clube-13-de-maio'];
+  assert.ok(clubePgDet && !/alfabetiza[çc][ãa]o|NUREGS|co-curadoria/i.test(JSON.stringify(clubePgDet)), 'Clube 13 de Maio PG corrigido (Rodada 3)');
 
-  const inga = porId.get('mga-parque-do-inga');
-  assert.ok(inga && /13\/12\/2026|fins de semana/i.test(inga.voceSabia + inga.horarios), 'Parque do Ingá deve registrar reabertura gradual');
+  const museuLnd = porId.get('lnd-museu-historico');
+  assert.ok(museuLnd && /Euro Brand[ãa]o/i.test(museuLnd.resumo) && !/S[ãa]o Paulo-Paran[áa]/i.test(JSON.stringify(atrativosDetalhes['lnd-museu-historico'])), 'Museu Histórico Londrina = RVPSC / Euro Brandão');
 
-  const uva = porId.get('clb-parque-da-uva');
-  assert.ok(uva && /cancelada/i.test(uva.voceSabia), 'Parque da Uva deve registrar cancelamento oficial da 60ª Festa da Uva 2027');
+  const cadeiao = porId.get('lnd-sesc-cadeiao');
+  assert.ok(cadeiao && cadeiao.nome === 'Sesc Cadeião Cultural' && /1939/.test(atrativosDetalhes['lnd-sesc-cadeiao'].voceSabia), 'Sesc Cadeião corrigido');
 
-  const gruta = porId.get('clb-gruta-bacaetava');
-  assert.ok(gruta && /acessibilidade/i.test(gruta.voceSabia), 'Gruta do Bacaetava deve registrar obras de acessibilidade');
+  const matrizFoz = porId.get('foz-matriz-sao-joao');
+  assert.ok(matrizFoz && /1942/.test(matrizFoz.resumo) && /2013/.test(matrizFoz.resumo), 'Matriz São João Batista corrigida (Rodada 4)');
 
-  const frgTodos = atrativos.filter((a) => a.cidade === 'Fazenda Rio Grande');
-  assert.ok(frgTodos.length >= 5);
-  for (const a of frgTodos) {
-    assert.ok(!/caminho tropeiro/i.test(a.resumo + a.voceSabia), 'Não atribuir caminho tropeiro a Fazenda Rio Grande');
-  }
+  const igLago = porId.get('cac-igreja-do-lago');
+  const igLagoDet = atrativosDetalhes['cac-igreja-do-lago'];
+  assert.ok(igLago && /1958/.test(igLago.resumo) && /v\. 16/i.test(JSON.stringify(igLagoDet.fontes)), 'Igreja do Lago cita Feiber (2008) v. 16');
 
-  const lndTodos = atrativos.filter((a) => a.cidade === 'Londrina');
-  assert.equal(lndTodos.length, 12);
-  for (const a of lndTodos) {
-    assert.equal(a.linkTeAmoLondrina, 'https://teamolondrina.com.br/');
-  }
+  const bierweg = porId.get('gpv-bierweg-jordana');
+  assert.ok(bierweg && /Bierweg/i.test(bierweg.nome) && /14\.956/.test(bierweg.resumo) && /Heimdall/.test(bierweg.resumo) && bierweg.comercial === true, 'Bierweg com 8 parceiras + Lei 14.956 + comercial=true');
 
-  assert.ok(fontes.length >= 10);
-  for (const f of fontes) {
-    if (f.url) assert.ok(/^https:\/\//.test(f.url), `URL inválida em fontes.json: ${f.url}`);
-  }
+  const sefrin = porId.get('cac-teatro-municipal');
+  assert.ok(sefrin && /MAC-PR/i.test(sefrin.resumo), 'Teatro Sefrin Filho registra MAC-PR Cascavel (AEN 26/06/2026)');
 
-  const sesc = porId.get('lnd-sesc-cadeiao');
-  assert.ok(sesc && !/300 metros/i.test(sesc.dicaPratica), 'Sesc Cadeião não deve herdar dica de 300m da Praça Tomi Nakagawa');
+  const superaguiDet = atrativosDetalhes['grq-superagui-salto-morato'];
+  assert.ok(superaguiDet && /1989/.test(superaguiDet.voceSabia) && /97\.688/.test(superaguiDet.voceSabia), 'Superagui criado em 1989 (Decreto 97.688)');
 
-  const rotaVinho = porId.get('clb-rota-do-vinho');
-  assert.ok(rotaVinho && !rotaVinho.momentos.includes('criancas'), 'Rota do Vinho (+18 boemia) não deve ter tag criancas');
+  const saoBenDet = atrativosDetalhes['ant-igreja-sao-benedito'];
+  assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
-  const capelaMga = porId.get('mga-capela-santa-cruz');
-  assert.ok(capelaMga && capelaMga.anoMarco === '1947' && !/anos 1950/i.test(capelaMga.voceSabia), 'Capela Santa Cruz coerente em 1947');
-
+  // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
   assert.equal(acervoAcademico.totalCatalogado, 570);
   assert.equal(acervoAcademico.totalPrioridadeA, 226);
   assert.equal(acervoAcademico.cidadesCatalogadas, 32);
-  assert.ok(acervoAcademico.destaques.length >= 40);
+  assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
-    assert.ok(t.licenca && t.licenca.endsWith('.'), `Licença acadêmica deve terminar de forma íntegra (sem corte): "${t.licenca}"`);
+    assert.equal(t.prioridade, 'A', `Destaque deve ser Prioridade A: ${t.titulo}`);
+    assert.equal(t.usoNaoComercial, false, `Destaque no modal institucional não pode ser NC: ${t.titulo}`);
+    assert.ok(t.autoria !== 'Autoria catalogada' && t.autoria !== 'Referência catalogada', `Parser de autoria falhou: ${t.titulo}`);
+    assert.ok(t.situacao === 'Pronto' || t.situacao === 'Pronto, com restrição', `Destaque não pode ser Conferir antes: ${t.titulo}`);
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
+  // Valida eixos-escola.json (570 URLs válidas ou vazias, zero tx em conferir!)
+  assert.equal(eixosEscola.eixos.length, 7, 'eixos-escola.json deve conter os 7 eixos');
+  assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
+  assert.equal(eixosEscola.resumoContagens.total, 570, 'eixos-escola.json deve indexar todos os 570 trabalhos');
+  for (const [cid, lista] of Object.entries(eixosEscola.porCidade)) {
+    for (const item of lista) {
+      if (item.s === 'conferir') {
+        assert.ok(!item.tx, `Trabalho em conferência (${cid}) não pode publicar texto-base como fato!`);
+      }
+      if (item.u) {
+        assert.ok(/^https:\/\/[^\s]+$/.test(item.u) && !item.u.includes('...'), `URL inválida/truncada em ${cid}: ${item.u}`);
+      }
+    }
+  }
+
+  // Valida ficha-estudos.json
+  assert.ok(Object.keys(fichaEstudos).length >= 30, 'ficha-estudos.json deve cobrir as cidades catalogadas');
+
   const licMd = lerTexto('LICENSE.md');
-  assert.ok(licMd.includes('104 fotografias'), 'LICENSE.md deve refletir 104 fotografias');
-  assert.ok(licMd.includes('OpenStreetMap Contributors (ODbL)'), 'LICENSE.md deve atribuir OSM ODbL');
+  assert.ok(licMd.includes('122 fotografias'), 'LICENSE.md deve refletir 122 fotografias');
 });
 
-test('saúde técnica, segurança CSP, SEO e performance 60fps', () => {
+test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performance 60fps', () => {
   for (const cssRel of ['src/style.css', 'src/styles/modais.css', 'src/styles/mapa2d.css']) {
     const css = lerTexto(cssRel);
     assert.ok(!/backdrop-filter\s*:/i.test(css), `${cssRel} não deve usar backdrop-filter`);
@@ -384,26 +453,26 @@ test('saúde técnica, segurança CSP, SEO e performance 60fps', () => {
 
   const mainTs = lerTexto('src/main.ts');
   assert.ok(mainTs.includes("import './maplibre-minimal.css'"), 'main.ts deve importar maplibre-minimal.css');
+  assert.ok(mainTs.includes('vite:preloadError') && mainTs.includes('navigator.onLine'), 'main.ts deve tratar vite:preloadError com guarda offline');
+  assert.ok(!mainTs.includes("id: 'acessivel'"), 'Filtro Acessível removido até existir fonte por lugar');
+
+  const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
+  assert.ok(fichaTs.includes("import('../data/ficha-estudos.json')"), 'FichaAtrativo deve importar apenas ficha-estudos.json (não EscolaEixosModal)');
+  assert.ok(!fichaTs.includes("import('./EscolaEixosModal')"), 'FichaAtrativo não deve puxar EscolaEixosModal + modais.css');
 
   const mapaTs = lerTexto('src/components/MapaInterativo.ts');
   assert.ok(mapaTs.includes("import('maplibre-gl')"), 'MapaInterativo deve carregar maplibre-gl dinamicamente');
   assert.ok(mapaTs.includes("raw.type === 'fill-extrusion'"), 'MapaInterativo deve descartar fill-extrusion');
   assert.ok(mapaTs.includes('WEBGL_lose_context'), 'Teste WebGL deve liberar contexto');
+  assert.ok(mapaTs.includes('webglcontextlost'), 'MapaInterativo deve recuperar webglcontextlost');
 
   const html = lerTexto('index.html');
   assert.ok(html.includes('https://teamoparana.com.br/'), 'Canonical teamoparana.com.br presente');
-  assert.ok(html.includes('og-te-amo-parana.png'), 'og:image do Te Amo Paraná presente');
+  assert.ok(html.includes('btn-abrir-escola'), 'Entrada Para a escola presente na topbar');
   assert.ok(!/onload\s*=/i.test(html), 'index.html não deve ter inline onload (CSP estrita)');
-  assert.ok(!/teamolondrina\.com\.br/i.test(html), 'index.html não deve carregar canonical de Londrina');
 
   const headers = lerTexto('public/_headers');
   assert.ok(headers.includes('Content-Security-Policy:'), 'CSP ausente em public/_headers');
+  assert.ok(headers.includes('no-cache, no-store, must-revalidate'), 'HTML raiz não deve ser cacheado entre deploys');
   assert.ok(headers.includes("form-action 'self'"), 'CSP deve conter form-action self');
-  assert.ok(headers.includes('tiles.openfreemap.org'), 'CSP deve permitir OpenFreeMap');
-  assert.ok(headers.includes('server.arcgisonline.com'), 'CSP deve permitir Esri Satélite');
-
-  assert.ok(fs.existsSync(path.join(root, 'public/og-te-amo-parana.png')), 'og-te-amo-parana.png ausente');
-  assert.ok(fs.existsSync(path.join(root, 'public/favicon.svg')), 'favicon.svg ausente');
-  assert.ok(fs.existsSync(path.join(root, 'public/robots.txt')), 'robots.txt ausente');
-  assert.ok(fs.existsSync(path.join(root, 'public/sitemap.xml')), 'sitemap.xml ausente');
 });

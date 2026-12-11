@@ -6,12 +6,12 @@
     <title>Te Amo Paraná — Atlas &amp; Guia Turístico Interativo</title>
     <meta
       name="description"
-      content="Atlas turístico e patrimonial aberto do Estado do Paraná: 108 lugares verificados em 14 cidades (das 10 cidades-polo às pontes históricas), 16 rotas estaduais e regionais integradas, 104 fotografias de licença livre conferida, Mapa e Visão de Satélite e Passaporte Paraná."
+      content="Atlas educativo, cultural e turístico aberto do Paraná: 138 lugares mapeados em 32 cidades e 7 eixos estaduais (em implantação por fases), 18 rotas, 122 fotografias de licença livre conferida, sequências didáticas Para a Escola e acervo de 570 trabalhos catalogados."
     />
-    <meta property="og:title" content="Te Amo Paraná — Atlas &amp; Guia Turístico Interativo" />
+    <meta property="og:title" content="Te Amo Paraná — Atlas &amp; Guia Educativo e Turístico Interativo" />
     <meta
       property="og:description"
-      content="Curitiba, Londrina, Maringá, Ponta Grossa, Cascavel, São José dos Pinhais, Foz do Iguaçu, Colombo, Guarapuava e Fazenda Rio Grande conectados em rotas estaduais vivas pelo Paraná."
+      content="32 cidades em 7 eixos territoriais no Paraná: sequências didáticas (fundamental e médio), 18 rotas estaduais e regionais, 122 fotos livres e 570 trabalhos acadêmicos catalogados."
     />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://teamoparana.com.br/" />
@@ -54,9 +54,12 @@
           </h1>
         </div>
 
-        <nav class="topbar-regioes" id="barra-regioes" aria-label="Navegação rápida por regiões do Paraná"></nav>
+        <nav class="topbar-regioes" id="barra-regioes" aria-label="Navegação rápida pelos 7 eixos do Paraná"></nav>
 
         <div class="topbar-acoes">
+          <button type="button" class="btn-topbar-escola" id="btn-abrir-escola" aria-label="Abrir Para a escola — 7 eixos, sequências didáticas e acervo">
+            <span class="escola-prefix">Para a&nbsp;</span>Escola
+          </button>
           <button type="button" class="btn-topbar-link" id="btn-abrir-galeria">
             Galeria
           </button>
@@ -101,7 +104,7 @@
                 <p class="camadas-titulo">Camadas do Atlas</p>
                 <label class="camada-toggle">
                   <input type="checkbox" id="chk-mesorregioes" />
-                  <span>10 Mesorregiões <small>(IBGE)</small></span>
+                  <span>10 Mesorregiões <small>(IBGE, div. histórica)</small></span>
                 </label>
                 <label class="camada-toggle">
                   <input type="checkbox" id="chk-rios" />
@@ -114,14 +117,14 @@
           <!-- Boas-vindas compactas na 1ª visita -->
           <div class="boas-vindas-card" id="boas-vindas-card" hidden>
             <button type="button" class="boas-vindas-fechar" id="btn-fechar-boas-vindas" aria-label="Fechar boas-vindas"></button>
-            <span class="boas-vindas-kicker">Atlas aberto · Edição Fundadora</span>
-            <h2>Paraná em rotas vivas — de Curitiba às Cataratas</h2>
+            <span class="boas-vindas-kicker">Atlas aberto · 32 cidades em 7 eixos · Em implantação por fases</span>
+            <h2>Aprender o Paraná — da escola às rotas pelo estado</h2>
             <p id="boas-vindas-texto">
-              108 lugares verificados em 14 cidades (10 polos + 4 cidades-ponte) e 16 rotas estaduais e regionais — com Mapa e Visão de Satélite, 104 fotos livres e Passaporte Paraná.
+              138 lugares mapeados em 32 cidades e 7 eixos territoriais (Fase 1: Eixos 5 e 2 com sequências didáticas completas), 18 rotas estaduais e regionais, 122 fotos livres e 570 trabalhos catalogados.
             </p>
             <div class="boas-vindas-acoes">
-              <button type="button" class="btn-primario" id="btn-comecar-roteiro">Explorar 16 Rotas</button>
-              <button type="button" class="btn-secundario" id="btn-comecar-explorar">Explorar o Paraná</button>
+              <button type="button" class="btn-primario" id="btn-comecar-escola">Para a escola (7 Eixos)</button>
+              <button type="button" class="btn-secundario" id="btn-comecar-roteiro">Explorar 18 Rotas</button>
             </div>
           </div>
         </section>
@@ -185,6 +188,7 @@
       </main>
 
       <!-- Modais nativos <dialog> -->
+      <dialog class="modal-dialog" id="dialog-escola" aria-label="Para a Escola — 7 Eixos, Sequências Didáticas e Acervo"></dialog>
       <dialog class="modal-dialog" id="dialog-passaporte" aria-label="Passaporte Paraná"></dialog>
       <dialog class="modal-dialog" id="dialog-comtur" aria-label="Sobre o Atlas Te Amo Paraná e Parcerias"></dialog>
       <dialog class="modal-dialog" id="dialog-galeria" aria-label="Galeria de Fotografias do Paraná"></dialog>

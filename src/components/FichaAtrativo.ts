@@ -10,21 +10,129 @@ import {
 import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
-import type { Atrativo, FotoRegistro } from '../types';
+import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
 export interface CallbacksFicha {
   onFechar: () => void;
   onAlternarCarimbo: (atrativoId: string) => void;
   onAbrirColaboracao: (assuntoInicial?: string) => void;
   onAbrirAgenda2030: () => void;
+  onAbrirEscola: (cidade: string, eixoId: RegiaoId) => void;
   onAbrirLightbox: (foto: FotoRegistro) => void;
   onToast: (msg: string) => void;
 }
 
+interface EstudoFichaItem {
+  pt: string;
+  tx?: string;
+  cr: string;
+  u: string;
+  nc: boolean;
+  cu?: string;
+}
+
+// Cache em memória dos chunks lazy (0 bytes no boot inicial; 0 ms nas fichas seguintes!)
+let cacheDetalhes: Record<string, AtrativoDetalhe> | null = null;
+let promessaDetalhes: Promise<Record<string, AtrativoDetalhe>> | null = null;
+let cacheEstudos: Record<string, EstudoFichaItem[]> | null = null;
+let promessaEstudos: Promise<Record<string, EstudoFichaItem[]>> | null = null;
+
+function carregarDetalhes(): Promise<Record<string, AtrativoDetalhe>> {
+  if (cacheDetalhes) return Promise.resolve(cacheDetalhes);
+  if (!promessaDetalhes) {
+    promessaDetalhes = import('../data/atrativos-detalhes.json')
+      .then((mod) => {
+        cacheDetalhes = (mod.default || mod) as unknown as Record<string, AtrativoDetalhe>;
+        return cacheDetalhes;
+      })
+      .catch((err) => {
+        promessaDetalhes = null;
+        throw err;
+      });
+  }
+  return promessaDetalhes;
+}
+
+function carregarEstudosFicha(): Promise<Record<string, EstudoFichaItem[]>> {
+  if (cacheEstudos) return Promise.resolve(cacheEstudos);
+  if (!promessaEstudos) {
+    promessaEstudos = import('../data/ficha-estudos.json')
+      .then((mod) => {
+        cacheEstudos = (mod.default || mod) as unknown as Record<string, EstudoFichaItem[]>;
+        return cacheEstudos;
+      })
+      .catch((err) => {
+        promessaEstudos = null;
+        throw err;
+      });
+  }
+  return promessaEstudos;
+}
+
 function formatarCidadeRegiao(cidade: string, regiaoCurta: string): string {
-  if (cidade === 'Curitiba' && regiaoCurta === 'Curitiba & RMC') return 'Curitiba · RMC';
-  if (cidade === 'Foz do Iguaçu' && regiaoCurta === 'Foz & Fronteira') return 'Foz do Iguaçu · Fronteira';
+  if (cidade === 'Curitiba' && regiaoCurta === 'Grande Curitiba') return 'Curitiba · Eixo 7';
+  if (cidade === 'Peabiru' && regiaoCurta.includes('Peabiru')) return 'Peabiru · Eixo 3 (Leitura)';
   return `${cidade} · ${regiaoCurta}`;
+}
+
+function renderBlocoDetalhes(d: AtrativoDetalhe, modoLeitura = false): string {
+  const temFonteAcess = Boolean(d.acessibilidadeFonte && d.acessibilidade);
+  const textoAcessLimpo = (d.acessibilidade || '').trim();
+  const jaPedeConfirmar = /confirm|verif|consult/i.test(textoAcessLimpo);
+  const htmlAcess = temFonteAcess
+    ? `${escapeHtml(textoAcessLimpo)} <em>(fonte: ${escapeHtml(d.acessibilidadeFonte!)})</em>`
+    : textoAcessLimpo
+      ? jaPedeConfirmar
+        ? `${escapeHtml(textoAcessLimpo)} (informação não conferida em campo).`
+        : `${escapeHtml(textoAcessLimpo)} — informação não conferida; confirme antes de ir.`
+      : 'Informação não conferida; confirme com o local antes de ir.';
+
+  return `
+    ${
+      d.porQueVisitar
+        ? `<section class="ficha-secao">
+            <h3>${modoLeitura ? 'Por que estudar' : 'Por que ir'}</h3>
+            <p>${escapeHtml(d.porQueVisitar)}</p>
+          </section>`
+        : ''
+    }
+
+    <section class="ficha-secao ficha-nota-editorial">
+      <h3>História do lugar</h3>
+      <p>${escapeHtml(d.voceSabia || '')}</p>
+      ${
+        d.depoimento
+          ? `<blockquote class="ficha-depoimento">
+              “${escapeHtml(d.depoimento.texto)}”
+              <footer>— ${escapeHtml(d.depoimento.autoria)}</footer>
+            </blockquote>`
+          : ''
+      }
+      ${
+        d.fontes && d.fontes.length > 0
+          ? `<div class="ficha-fontes-pe">
+              <span class="ficha-fontes-label">Fontes e créditos desta ficha:</span>
+              <ul>
+                ${d.fontes
+                  .map((ft) => {
+                    const u = safeHttpsUrl(ft.url);
+                    return `<li>${escapeHtml(ft.label)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">acessar ${uiIconSvg('external', 11)}</a>` : ''}</li>`;
+                  })
+                  .join('')}
+              </ul>
+            </div>`
+          : ''
+      }
+    </section>
+
+    <section class="ficha-secao">
+      <h3>Dica prática</h3>
+      <p>${escapeHtml(d.dicaPratica || '')}</p>
+      <p class="ficha-acessibilidade ${temFonteAcess ? 'is-conferida' : 'is-nao-conferida'}">
+        <strong>Acessibilidade:</strong> ${htmlAcess}
+      </p>
+    </section>
+  `;
 }
 
 export class FichaAtrativo {
@@ -32,6 +140,8 @@ export class FichaAtrativo {
   private callbacks: CallbacksFicha;
   private atrativoAtual: Atrativo | null = null;
   private fotoIndex = 0;
+  private renderSeq = 0;
+  private estudosTimer: number | null = null;
   private elementoRetornoFoco: HTMLElement | null = null;
 
   constructor(container: HTMLElement, callbacks: CallbacksFicha) {
@@ -79,14 +189,28 @@ export class FichaAtrativo {
     btn.classList.toggle('is-carimbado', carimbado);
     btn.setAttribute('aria-pressed', String(carimbado));
     const dataTxt = dataCarimbo ? ` (${escapeHtml(dataCarimbo.split('-').reverse().join('/'))})` : '';
+    const ehLeitura = Boolean(this.atrativoAtual.modoLeitura);
     btn.innerHTML = `
       ${uiIconSvg(carimbado ? 'check' : 'passport', 17)}
-      <span>${carimbado ? `Carimbado no Passaporte${dataTxt}` : 'Carimbar visita no Passaporte'}</span>
+      <span>${
+        carimbado
+          ? ehLeitura
+            ? `Leitura registrada no Passaporte${dataTxt}`
+            : `Carimbado no Passaporte${dataTxt}`
+          : ehLeitura
+            ? 'Marcar leitura estudada no Passaporte'
+            : 'Carimbar visita no Passaporte'
+      }</span>
     `;
   }
 
   public fechar(): void {
     if (!this.atrativoAtual) return;
+    this.renderSeq += 1;
+    if (this.estudosTimer !== null) {
+      window.clearTimeout(this.estudosTimer);
+      this.estudosTimer = null;
+    }
     this.atrativoAtual = null;
     this.container.classList.remove('is-open');
     this.container.setAttribute('aria-hidden', 'true');
@@ -140,6 +264,13 @@ export class FichaAtrativo {
     const a = this.atrativoAtual;
     if (!a) return;
 
+    const seq = ++this.renderSeq;
+    if (this.estudosTimer !== null) {
+      window.clearTimeout(this.estudosTimer);
+      this.estudosTimer = null;
+    }
+
+    const detalheEmCache: AtrativoDetalhe | null = cacheDetalhes ? cacheDetalhes[a.id] || {} : null;
     const cat = CATEGORIAS_POR_ID.get(a.categoria);
     const regiao = REGIOES_POR_ID.get(a.regiao);
     const fotos = todasFotosDoAtrativo(a);
@@ -157,11 +288,15 @@ export class FichaAtrativo {
         ${vinhetaCartograficaSvg(a, cor, a.subtipo || cat?.nome || 'Paraná')}
       </div>
       <div class="ficha-vinheta-bar">
-        <a href="${escapeHtml(urlMapsFotos)}" target="_blank" rel="noopener noreferrer" class="vinheta-acao-link">
-          ${uiIconSvg('camera', 13)} Ver fotos no Google Maps
-        </a>
+        ${
+          a.modoLeitura
+            ? `<span class="vinheta-acao-nota">Referência territorial em modo leitura</span>`
+            : `<a href="${escapeHtml(urlMapsFotos)}" target="_blank" rel="noopener noreferrer" class="vinheta-acao-link">
+                ${uiIconSvg('camera', 13)} Ver fotos no Google Maps
+              </a>`
+        }
         <a href="${escapeHtml(urlEnviarFotoWa)}" target="_blank" rel="noopener noreferrer" class="vinheta-acao-link">
-          Enviar foto do local
+          ${a.modoLeitura ? 'Sugerir atualização / foto autorizada' : 'Enviar foto do local'}
         </a>
       </div>
     `;
@@ -243,6 +378,29 @@ export class FichaAtrativo {
     const linkOficialSeguro = safeHttpsUrl(a.linkOficial);
     const linkLondrinaSeguro = safeHttpsUrl(a.linkTeAmoLondrina);
     const dataTxt = dataCarimbo ? ` (${escapeHtml(dataCarimbo.split('-').reverse().join('/'))})` : '';
+    const coordsTexto = a.modoLeitura ? 'Modo leitura · referência territorial' : formatarCoordsDms(a.coords);
+
+    const situacaoHtml = detalheEmCache?.situacaoConferencia
+      ? `<div class="ficha-situacao-alerta" role="note">
+          <strong>Situação / aviso de acesso:</strong> ${escapeHtml(detalheEmCache.situacaoConferencia)}
+        </div>`
+      : '';
+
+    const blocoNavegacao = a.modoLeitura
+      ? `<div class="ficha-modo-leitura-box" role="note">
+          <strong>Modo leitura e pesquisa:</strong> este ponto não exibe rota de navegação GPS por proteção ambiental, patrimonial, de propriedade privada ou comunitária.
+        </div>`
+      : `<div class="ficha-rotas-externas" aria-label="Abrir rota no aplicativo de GPS">
+          <a class="btn-chegar" href="${escapeHtml(urlComoChegar(a, 'google'))}" target="_blank" rel="noopener noreferrer">
+            ${uiIconSvg('route', 15)} Como chegar (Maps)
+          </a>
+          <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'waze'))}" target="_blank" rel="noopener noreferrer">
+            Waze
+          </a>
+          <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'osm'))}" target="_blank" rel="noopener noreferrer">
+            OSM
+          </a>
+        </div>`;
 
     this.container.innerHTML = `
       <div class="ficha-shell">
@@ -253,7 +411,7 @@ export class FichaAtrativo {
             <span>Mapa</span>
           </button>
           <span class="ficha-topo-regiao-desktop mono-inline">
-            ${escapeHtml(formatarCoordsDms(a.coords))}
+            ${escapeHtml(coordsTexto)}
           </span>
           <div class="ficha-topo-acoes">
             <button
@@ -290,7 +448,7 @@ export class FichaAtrativo {
             <span class="ficha-meta-item ficha-cidade-tag">${escapeHtml(formatarCidadeRegiao(a.cidade, regiao?.nomeCurto || a.regiao))}</span>
             ${a.faixaPreco ? `<span class="ficha-meta-item ficha-preco-tag mono-inline">${escapeHtml(a.faixaPreco)}</span>` : ''}
             ${a.seloEspecial ? `<span class="selo-editorial">${escapeHtml(a.seloEspecial)}</span>` : ''}
-            ${dist ? `<span class="ficha-meta-item meta-dist">a ${escapeHtml(dist)}</span>` : ''}
+            ${dist && !a.modoLeitura ? `<span class="ficha-meta-item meta-dist">a ${escapeHtml(dist)}</span>` : ''}
           </div>
 
           <h2 class="ficha-titulo">${escapeHtml(a.nome)}</h2>
@@ -301,6 +459,8 @@ export class FichaAtrativo {
 
           <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
 
+          <div id="ficha-situacao-slot">${situacaoHtml}</div>
+
           <div class="ficha-acoes-primarias">
             <button
               type="button"
@@ -309,20 +469,18 @@ export class FichaAtrativo {
               data-carimbar
             >
               ${uiIconSvg(carimbado ? 'check' : 'passport', 17)}
-              <span>${carimbado ? `Carimbado no Passaporte${dataTxt}` : 'Carimbar visita no Passaporte'}</span>
+              <span>${
+                carimbado
+                  ? a.modoLeitura
+                    ? `Leitura registrada no Passaporte${dataTxt}`
+                    : `Carimbado no Passaporte${dataTxt}`
+                  : a.modoLeitura
+                    ? 'Marcar leitura estudada no Passaporte'
+                    : 'Carimbar visita no Passaporte'
+              }</span>
             </button>
 
-            <div class="ficha-rotas-externas" aria-label="Abrir rota no aplicativo de GPS">
-              <a class="btn-chegar" href="${escapeHtml(urlComoChegar(a, 'google'))}" target="_blank" rel="noopener noreferrer">
-                ${uiIconSvg('route', 15)} Como chegar (Maps)
-              </a>
-              <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'waze'))}" target="_blank" rel="noopener noreferrer">
-                Waze
-              </a>
-              <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'osm'))}" target="_blank" rel="noopener noreferrer">
-                OSM
-              </a>
-            </div>
+            ${blocoNavegacao}
           </div>
 
           <div class="ficha-grade-pratica">
@@ -332,7 +490,7 @@ export class FichaAtrativo {
             </div>
             <div class="info-item">
               <span class="info-label">${uiIconSvg('ticket', 13)} Acesso e duração</span>
-              <strong>${escapeHtml(a.acesso)} · ${escapeHtml(a.tempoVisita)}</strong>
+              <strong>${a.modoLeitura ? 'Modo leitura · sem visitação livre' : `${escapeHtml(a.acesso)} · ${escapeHtml(a.tempoVisita)}`}</strong>
             </div>
           </div>
 
@@ -345,36 +503,20 @@ export class FichaAtrativo {
               : ''
           }
 
-          ${
-            a.porQueVisitar
-              ? `<section class="ficha-secao">
-                  <h3>Por que ir</h3>
-                  <p>${escapeHtml(a.porQueVisitar)}</p>
-                </section>`
-              : ''
-          }
+          <div id="ficha-detalhes-slot">
+            ${detalheEmCache ? renderBlocoDetalhes(detalheEmCache, Boolean(a.modoLeitura)) : '<p class="ficha-estudar-carregando">Carregando histórico e fontes desta ficha…</p>'}
+          </div>
 
-          <section class="ficha-secao ficha-nota-editorial">
-            <h3>História do lugar</h3>
-            <p>${escapeHtml(a.voceSabia || '')}</p>
-            ${
-              a.depoimento
-                ? `<blockquote class="ficha-depoimento">
-                    “${escapeHtml(a.depoimento.texto)}”
-                    <footer>— ${escapeHtml(a.depoimento.autoria)}</footer>
-                  </blockquote>`
-                : ''
-            }
-          </section>
-
-          <section class="ficha-secao">
-            <h3>Dica prática</h3>
-            <p>${escapeHtml(a.dicaPratica || '')}</p>
-            ${
-              a.acessibilidade
-                ? `<p class="ficha-acessibilidade"><strong>Acessibilidade:</strong> ${escapeHtml(a.acessibilidade)}</p>`
-                : ''
-            }
+          <section class="ficha-secao ficha-estudar-aqui" id="ficha-estudar-slot" aria-label="O que estudar aqui">
+            <div class="ficha-estudar-head">
+              <h3>O que estudar em ${escapeHtml(a.cidade)}</h3>
+              <button type="button" class="link-editorial-sutil" data-abrir-escola>
+                Abrir Para a escola ${uiIconSvg('arrowRight', 12)}
+              </button>
+            </div>
+            <div class="ficha-estudar-corpo" id="ficha-estudar-corpo">
+              <p class="ficha-estudar-carregando">Carregando leituras de pesquisa para ${escapeHtml(a.cidade)}…</p>
+            </div>
           </section>
 
           <section class="ficha-rodape-links">
@@ -412,6 +554,99 @@ export class FichaAtrativo {
         </div>
       </div>
     `;
+
+    // Hidrata detalhes lazy (101 KB raw -> ~35 KB gzip, cacheado em RAM após o 1º clique)
+    if (!detalheEmCache) {
+      void carregarDetalhes()
+        .then((mapa) => {
+          if (this.renderSeq !== seq) return;
+          const det = mapa[a.id] || {};
+          const slotDet = this.container.querySelector<HTMLElement>('#ficha-detalhes-slot');
+          const slotSit = this.container.querySelector<HTMLElement>('#ficha-situacao-slot');
+          if (slotSit && slotSit.isConnected && det.situacaoConferencia) {
+            slotSit.innerHTML = `<div class="ficha-situacao-alerta" role="note"><strong>Situação / aviso de acesso:</strong> ${escapeHtml(det.situacaoConferencia)}</div>`;
+          }
+          if (slotDet && slotDet.isConnected) {
+            slotDet.innerHTML = renderBlocoDetalhes(det, Boolean(a.modoLeitura));
+          }
+        })
+        .catch(() => {
+          if (this.renderSeq !== seq) return;
+          const slotDet = this.container.querySelector<HTMLElement>('#ficha-detalhes-slot');
+          if (slotDet && slotDet.isConnected) {
+            slotDet.innerHTML = '<p class="ficha-estudar-nota">Detalhes históricos indisponíveis offline no momento.</p>';
+          }
+        });
+    }
+
+    // Carrega o bloco leve "O que estudar aqui" (ficha-estudos.json ~15 KB gzip, SEM modais.css!)
+    // Somente após o flyTo estabilizar (420 ms), preservando 60fps durante a animação da câmera!
+    const alvoCidade = a.cidade;
+    const ehComercial = Boolean(a.comercial);
+    const slotCorpo = this.container.querySelector<HTMLElement>('#ficha-estudar-corpo');
+    if (slotCorpo) {
+      if (alvoCidade === 'Londrina') {
+        slotCorpo.innerHTML = `
+          <p class="ficha-estudar-nota">
+            O material pedagógico de Londrina integra a base autônoma do
+            <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>
+            e a sequência didática do <strong>Eixo 5 (Norte do Café)</strong> em <em>Para a escola</em>.
+          </p>
+        `;
+      } else {
+        const preencherEstudos = (dados: Record<string, EstudoFichaItem[]>) => {
+          if (this.renderSeq !== seq || !slotCorpo.isConnected) return;
+          const brutos = dados[alvoCidade] || [];
+          const lista = brutos.filter((t) => !ehComercial || !t.nc).slice(0, 3);
+          if (lista.length === 0) {
+            slotCorpo.innerHTML = `
+              <p class="ficha-estudar-nota">
+                ${
+                  ehComercial
+                    ? 'Trabalhos de licença não comercial ficam disponíveis exclusivamente na aba educativa <em>Para a escola</em> (sem conteúdo comercial).'
+                    : 'Confira o levantamento bibliográfico e as sequências didáticas completas na aba <em>Para a escola</em>.'
+                }
+              </p>
+            `;
+            return;
+          }
+          slotCorpo.innerHTML = `
+            <ul class="ficha-estudar-lista">
+              ${lista
+                .map((t) => {
+                  const u = safeHttpsUrl(t.u);
+                  return `
+                    <li>
+                      <strong>${escapeHtml(t.pt)}</strong>
+                      ${t.tx ? `<p>${escapeHtml(t.tx)}</p>` : ''}
+                      <span class="ficha-estudar-cred">
+                        Crédito: ${escapeHtml(t.cr)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">ler ${uiIconSvg('external', 11)}</a>` : ''}
+                      </span>
+                      ${t.cu ? `<span class="ficha-estudar-cuidado">Cuidado de uso: ${escapeHtml(t.cu)}</span>` : ''}
+                    </li>`;
+                })
+                .join('')}
+            </ul>
+          `;
+        };
+
+        if (cacheEstudos) {
+          preencherEstudos(cacheEstudos);
+        } else {
+          this.estudosTimer = window.setTimeout(() => {
+            this.estudosTimer = null;
+            if (this.renderSeq !== seq || !slotCorpo.isConnected) return;
+            void carregarEstudosFicha()
+              .then(preencherEstudos)
+              .catch(() => {
+                if (this.renderSeq === seq && slotCorpo.isConnected) {
+                  slotCorpo.innerHTML = `<p class="ficha-estudar-nota">Leituras disponíveis na aba <em>Para a escola</em>.</p>`;
+                }
+              });
+          }, 420);
+        }
+      }
+    }
 
     const img = this.container.querySelector<HTMLImageElement>('#ficha-img-ativa');
     img?.addEventListener('error', () => {
@@ -471,6 +706,10 @@ export class FichaAtrativo {
 
     this.container.querySelector('[data-ver-ods]')?.addEventListener('click', () => {
       this.callbacks.onAbrirAgenda2030();
+    });
+
+    this.container.querySelector('[data-abrir-escola]')?.addEventListener('click', () => {
+      this.callbacks.onAbrirEscola(a.cidade, a.regiao);
     });
 
     this.container.querySelector('[data-sugerir-melhoria]')?.addEventListener('click', () => {

@@ -1,25 +1,31 @@
-# Te Amo Paraná — Atlas & Guia Turístico Interativo
+# Te Amo Paraná — Atlas & Guia Educativo, Cultural e Turístico Interativo
 
 **Domínio oficial:** [teamoparana.com.br](https://teamoparana.com.br/) · **Projeto irmão municipal autônomo:** [teamolondrina.com.br](https://teamolondrina.com.br/)
 
-Atlas turístico e patrimonial aberto concebido em **Edição Fundadora (Fase 1)** para apresentar o **Paraná como território integrado** — unindo as 10 cidades-polo (*Curitiba, Londrina, Maringá, Ponta Grossa, Cascavel, São José dos Pinhais, Foz do Iguaçu, Colombo, Guarapuava e Fazenda Rio Grande*) e 4 cidades-ponte históricas (*Carambeí, Castro, Lapa e Prudentópolis*) em rotas estaduais contínuas e circuitos regionais, em diálogo com a estratégia **“18 Territórios, Um Só Destino”** (SETU-PR / Viaje Paraná) e com o mapa de expansão da **Fase 2** (+18 municípios previstos, do Litoral Histórico ao Norte Pioneiro e Sudoeste).
+Atlas educativo, cultural e turístico aberto concebido com **a escola como público principal**, integrando **32 cidades em 7 eixos territoriais** em implantação por fases:
+
+- **Fase 1 (piloto com sequências didáticas completas — fundamental e médio):** Eixo 5 (*Norte do Café e da Ferrovia*) e Eixo 2 (*Caminho das Tropas e Campos Gerais*).
+- **Fase 2:** Eixo 1 (*Porto e Serra do Mar*), Eixo 7 (*Grande Curitiba, a Encruzilhada*) e Eixo 3 (*Caminhos do Peabiru — em modo leitura e acervo*).
+- **Fase 3:** Eixo 6 (*Oeste, Lago e Fronteira com o Sudoeste*).
+- **Fase 4:** Eixo 4 (*Araucária, Erva-Mate e Vale do Iguaçu*).
+
+O projeto é **pensado para dialogar com** escolas, universidades, a **SETU-PR**, o **Viaje Paraná** (Lei Estadual 21.355/2023), os **Caminhos do Peabiru** (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 97 municípios), as **19 Instâncias de Governança Regional (IGRs) de turismo** (AEN, 2023), o **Sebrae/PR**, a **AMP**, associações regionais e **COMTURs**. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
 
 ## Principais Recursos
 
-- **108 lugares verificados** nas 6 grandes regiões territoriais e 14 cidades paranaenses, com coordenadas conferidas no OpenStreetMap, horários, avisos reais de 2026–2027 (obras, reaberturas graduais e cancelamentos), selo de curadoria editorial em equipamentos privados/pagos e direções em 1 toque (Google Maps, Waze, OSM).
-- **16 rotas prontas (9 Rotas Estaduais Integradas + 7 Circuitos Regionais):** *Linha do Café & Rota das Catedrais*, *Caminho das Tropas & Campos Gerais*, *Águas & Geopatrimônio*, *Terra de Todas as Gentes*, *Memória Negra no Paraná*, *Povos Indígenas: Território & Acervos*, *Travessia da BR-277*, *Sabores do Paraná*, *Fé & Arquitetura Sacra* e circuitos de Curitiba, Anel Metropolitano (RMC), Ponta Grossa, Norte Verde, Guarapuava & Entre Rios, Cascavel e Foz do Iguaçu.
-- **Motor Cartográfico 60 fps em GPU (MapLibre GL dinâmico + Sprites HiDPI):** zero DOM markers para os 108 pinos, carregamento sob demanda do chunk `maplibre` e folhas de estilo de modais/2D, contorno oficial do Paraná (IBGE), camadas opcionais das **10 Mesorregiões (IBGE)** e **6 Grandes Rios do Paraná** (curso integral do Rio Iguaçu + Tibagi, Piquiri, Paraná, Paranapanema e Ivaí via OSM + Natural Earth), **Visão de Satélite (Esri + malha viária vetorial)** e **Modo 2D automático** sem WebGL.
-- **104 fotografias de licença livre conferida** via API do Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA) convertidas para WebP + 104 miniaturas dedicadas de 280 px (`public/fotos/thumbs/`) com atribuição TASL completa.
-- **Base Acadêmica & IGs Catalogada (v4.1):** referência a **570 trabalhos acadêmicos e dossiês oficiais do INPI catalogados** (**226 de Prioridade A em 32 cidades**, envolvendo as 11 instituições públicas de ensino superior com presença no Paraná — 7 estaduais: UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP e UNESPAR; 3 federais: UFPR, UTFPR e UNILA; e IFPR — com **40 destaques** acessíveis diretamente no modal *Sobre o Atlas*).
-- **Passaporte Paraná & Cartão-Postal PNG (3:2 e Stories 9:16):** sem cadastro, salvo localmente no navegador, com selos por cidade e desbloqueio de Rotas Estaduais.
-- **Display QR Code imprimível em 300 DPI (1748 × 2480 px, A5/A4):** gerado na hora para hotéis, CATs, COMTURs, IGRs, museus e eventos, com escolha de destino (Atlas da Fase 1, Região ou Rota).
+- **138 lugares mapeados em 32 cidades e 7 eixos territoriais:** coordenadas conferidas via OpenStreetMap/Nominatim, bloco de fontes e créditos de pesquisa na própria ficha, avisos datados de situação/acesso (como regras da Terra Indígena Kaingang Apucaraninha/FUNAI, obras no Solar do Barão, restauro da Igreja São Benedito em Antonina, situação do Parque do Ingá e alertas de cheias em União da Vitória) e direções em 1 toque (Google Maps, Waze, OSM — suprimidas em pontos em modo leitura/proteção).
+- **Camada "Para a escola" (ODS 4 · Leis 10.639/2003 & 11.645/2008):** janela educativa sem fins comerciais nem patrocinadores reunindo as sequências didáticas completas (anos finais do fundamental e ensino médio) dos Eixos 5 e 2, a estrutura dos 7 eixos, as 6 linhas temáticas e o explorador interativo dos **570 trabalhos catalogados** de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI (299 prontos — 93 texto-base + 206 leitura complementar —, 128 prontos com restrição e 143 em conferência, cobrindo 32 cidades — mais o bloco *"O que estudar aqui"* nas fichas).
+- **18 rotas (11 Estaduais + 7 Regionais):** cobrindo todos os 7 eixos, incluindo *Porto & Serra do Mar*, *Caminho das Tropas & Campos Gerais*, *Caminhos do Peabiru (Modo Leitura)*, *Norte do Café & Ferrovia*, *Memória Negra* e *Povos Indígenas* (em modo leitura e museus públicos).
+- **Motor Cartográfico 60 fps em GPU (MapLibre GL dinâmico + Sprites HiDPI):** zero DOM markers para os 138 pinos, carregamento sob demanda do chunk `maplibre` e folhas de estilo/dados de modais e 2D, contorno oficial do Paraná (IBGE), camadas opcionais das **10 Mesorregiões (divisão histórica do IBGE anterior a 2017)** e **6 Grandes Rios do Paraná**, **Visão de Satélite (Esri + malha viária vetorial)**, recuperação automática de `webglcontextlost` / atualização de chunks e **Modo 2D automático** sem WebGL.
+- **122 fotografias de licença livre conferida** via API do Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA) em WebP + 122 miniaturas de 280 px (`public/fotos/thumbs/`) com atribuição TASL completa.
+- **Passaporte Paraná, Cartão-Postal PNG (3:2 e 9:16) e Display QR Code 300 DPI (A5/A4):** sem login nem cookies (LGPD), gerados localmente no navegador para escolas, CATs, museus, hotéis e eventos.
 
-## Governança, Ética e Autoria
+## Governança, Ética e Proteção de Comunidades
 
-- **Tecnologia:** [Simprax](https://www.simprax.ai) (CS Hub Tecnologia de Validação Ltda., detentora da plataforma aberta, engenharia cartográfica e validação de boas práticas baseada em evidências).
-- **Uso Público Gratuito & Editais:** [Nossa Comunidade Sustentável (NCS)](https://www.ncs.org.br).
-- **Parceria Metodológica Fundadora:** Prof.ª Eliane Aparecida Candoti, em diálogo aberto com **SETU-PR** (formulação de políticas públicas), **Viaje Paraná** (serviço social autônomo de promoção), IGRs, COMTURs, associações de municípios (ASSOMEC, AMEPAR, AMUSEP, AMCG, AMOCENTRO, AMCESPAR, AMOP, AMP), Sebrae-PR e universidades públicas paranaenses.
-- **Proteção Ética e Cláusula de Devolução:** nenhum endereço de terreiro ou casa de matriz africana, tekoha/aldeia indígena, residência quilombola, casa privada em colônia, abrigo de migrantes ou sítio arqueológico vulnerável é publicado; toda comunidade ou instituição referenciada dispõe de canal aberto de correção e remoção imediata.
+- **Tecnologia:** [Simprax](https://www.simprax.ai) (CS Hub Tecnologia de Validação Ltda. — forma jurídica em atualização).
+- **Uso Público Gratuito & Editais:** [Nossa Comunidade Sustentável (NCS)](https://www.ncs.org.br) (termo escrito entre parceiros em formalização).
+- **Parceria Metodológica:** Prof.ª Eliane Aparecida Candoti (parceira fundamental da metodologia nascida em Londrina).
+- **Proteção Ética e LGPD/ECA:** nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, pintura rupestre, garimpo em atividade ou sítio arqueológico vulnerável é publicado. Produções estudantis são anônimas (sem PII nem fotos de menores). Trabalhos com licença não comercial permanecem fora de fichas/páginas comerciais ou patrocinadas.
 
 ## Desenvolvimento Local
 
@@ -35,4 +41,4 @@ pnpm dev
 
 - Código-fonte sob licença **MIT** (veja `LICENSE.md`).
 - Dados cartográficos sob **IBGE (dados abertos)**, **OpenStreetMap (ODbL)**, **OpenFreeMap** e **Natural Earth (Domínio Público)**.
-- Fotografias sob licenças individuais registradas em `src/data/fotos.json`.
+- Fotografias sob licenças livres individuais registradas em `src/data/fotos.json`.

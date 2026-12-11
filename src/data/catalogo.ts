@@ -24,10 +24,11 @@ export const CATEGORIAS = categoriasRaw as unknown as CategoriaMeta[];
 export const REGIOES = regioesRaw as unknown as Regiao[];
 export const ROTEIROS = roteirosRaw as unknown as Roteiro[];
 export const ODS_LISTA = odsRaw as unknown as OdsInfo[];
-export const FOTOS = (fotosRaw as { nota?: string; fotos: FotoRegistro[] }).fotos;
+export const FOTOS = (fotosRaw as { politica?: string; nota?: string; fotos: FotoRegistro[] }).fotos;
 export const POLITICA_FOTOS =
-  (fotosRaw as { nota?: string }).nota ||
-  '100% das fotografias publicadas possuem licença aberta verificada no Wikimedia Commons (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo TASL e link direto para o registro original.';
+  (fotosRaw as { politica?: string; nota?: string }).politica ||
+  (fotosRaw as { politica?: string; nota?: string }).nota ||
+  'Todas as fotografias publicadas possuem licença livre conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo TASL e link direto para o registro original.';
 
 export const ATRATIVOS_IDS = new Set<string>(ATRATIVOS.map((a) => a.id));
 export const ATRATIVOS_POR_ID = new Map<string, Atrativo>(ATRATIVOS.map((a) => [a.id, a]));

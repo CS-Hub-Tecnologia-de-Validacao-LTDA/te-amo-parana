@@ -193,7 +193,7 @@ function calcularOffsetsTelaRoteiro(roteiroAtivo: Roteiro | null): Map<string, [
       }
     }
     if (!precisaSeparar) continue;
-    const raioPx = grp.length === 2 ? 15 : 18;
+    const raioPx = grp.length === 2 ? 19 : 23;
     grp.forEach((p, idx) => {
       const ang = grp.length === 2 ? (idx === 0 ? Math.PI : 0) : (idx / grp.length) * Math.PI * 2 - Math.PI / 2;
       offsets.set(p.id, [Math.round(Math.cos(ang) * raioPx), Math.round(5 + Math.sin(ang) * raioPx * 0.85)]);
@@ -317,6 +317,7 @@ export class MapaInterativo {
 
   private static tentarRecarregarPorNovaVersao(): boolean {
     try {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
       const chave = 'te-amo-parana:chunk-reload-ts';
       const agora = Date.now();
       const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
@@ -507,6 +508,12 @@ export class MapaInterativo {
   }
 
   private desmontarWebGLParaFallback2D(): void {
+    this.estiloVersao++;
+    if (this.hoverRafId !== null) {
+      window.cancelAnimationFrame(this.hoverRafId);
+      this.hoverRafId = null;
+    }
+    this.hoverPontoPendente = null;
     if (this.map) {
       const canvas = this.map.getCanvas();
       if (this.canvasMouseLeaveHandler) {
@@ -678,8 +685,8 @@ export class MapaInterativo {
     if (this.viewportWidth < 960) {
       top = 58;
       bottom = 118;
-      left = 40;
-      right = 24;
+      left = 30;
+      right = 30;
     } else {
       top = 66;
       bottom = 52;
@@ -1901,10 +1908,10 @@ export class MapaInterativo {
       const pad = this.obterPaddingCamera(fichaAberta);
       const cw = Math.max(200, this.container.clientWidth || this.viewportWidth || 800);
       const ch = Math.max(200, this.container.clientHeight || window.innerHeight || 600);
-      const padLeft = Math.min(pad.left + 16, Math.max(0, cw - 160));
-      const padRight = Math.min(pad.right + 16, Math.max(0, cw - padLeft - 140));
-      const padTop = Math.min(pad.top + 16, Math.max(0, ch - 150));
-      const padBottom = Math.min(pad.bottom + 14, Math.max(0, ch - padTop - 130));
+      const padLeft = Math.min(pad.left + 44, Math.max(0, cw - 160));
+      const padRight = Math.min(pad.right + 28, Math.max(0, cw - padLeft - 140));
+      const padTop = Math.min(pad.top + 26, Math.max(0, ch - 150));
+      const padBottom = Math.min(pad.bottom + 22, Math.max(0, ch - padTop - 130));
       try {
         // Zera eventual padding persistido por flyTo anterior (ex.: ficha fechada) antes de fitBounds!
         map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });

@@ -5,6 +5,7 @@ import { FichaAtrativo } from './components/FichaAtrativo';
 // Recupera automaticamente de cache de HTML antigo após novo deploy (chunk hash substituído no Cloudflare Pages)
 window.addEventListener('vite:preloadError', (ev) => {
   try {
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
     const chave = 'te-amo-parana:chunk-reload-ts';
     const agora = Date.now();
     const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
@@ -82,7 +83,6 @@ const MOMENTOS_OPCOES: Array<{ id: MomentoTag; label: string; icone: UiIconNome 
   { id: 'criancas', label: 'Com crianças', icone: 'kids' },
   { id: 'chuva', label: 'Dia de chuva', icone: 'rain' },
   { id: 'por-do-sol', label: 'Pôr do sol', icone: 'sunset' },
-  { id: 'acessivel', label: 'Acessível', icone: 'check' },
 ];
 
 const LIMITE_AUTO_RECOLHER_SIDEBAR = 1560;
@@ -115,6 +115,7 @@ const elMapaContainer = document.getElementById('mapa-container')!;
 const elMapaControles = document.getElementById('mapa-controles-stack')!;
 const elRoteiroBanner = document.getElementById('roteiro-banner')!;
 const elFichaDrawer = document.getElementById('ficha-drawer')!;
+const elDialogEscola = document.getElementById('dialog-escola') as HTMLDialogElement;
 const elDialogPassaporte = document.getElementById('dialog-passaporte') as HTMLDialogElement;
 const elDialogComtur = document.getElementById('dialog-comtur') as HTMLDialogElement;
 const elDialogGaleria = document.getElementById('dialog-galeria') as HTMLDialogElement;
@@ -203,9 +204,50 @@ function sincronizarEstadoSidebar(): void {
 }
 
 // Lazy loaders com proteção single-flight + try/catch offline
+let escolaModalPromise: Promise<import('./components/EscolaEixosModal').EscolaEixosModal> | null = null;
 let passaporteModalPromise: Promise<import('./components/PassaporteModal').PassaporteModal> | null = null;
 let comturModalPromise: Promise<import('./components/PortfolioComturModal').PortfolioComturModal> | null = null;
 let galeriaModalPromise: Promise<import('./components/GaleriaModal').GaleriaModal> | null = null;
+
+async function abrirEscola(opts?: {
+  aba?: import('./components/EscolaEixosModal').AbaEscola;
+  cidade?: string;
+  eixoId?: RegiaoId;
+}): Promise<void> {
+  try {
+    if (!escolaModalPromise) {
+      escolaModalPromise = import('./components/EscolaEixosModal').then(
+        ({ EscolaEixosModal }) =>
+          new EscolaEixosModal(
+            elDialogEscola,
+            (regiaoId) => {
+              estado.roteiroAtivoId = null;
+              estado.regiaoAtiva = regiaoId;
+              estado.abaPainel = 'explorar';
+              atualizarAbasPainelUI();
+              renderizarBarraRegioes();
+              montarAbaExplorar();
+              sincronizarMapa();
+              const reg = REGIOES_POR_ID.get(regiaoId);
+              if (reg) mapa.voarParaRegiao(reg, ficha.estaAberta());
+              atualizarUrl(true);
+            },
+            (rotaId) => {
+              estado.abaPainel = 'roteiros';
+              atualizarAbasPainelUI();
+              ativarRoteiro(rotaId, true);
+            },
+            (assunto) => void abrirSobre('colaborar', assunto),
+          ),
+      );
+    }
+    const inst = await escolaModalPromise;
+    inst.abrir(opts);
+  } catch {
+    escolaModalPromise = null;
+    mostrarToast('Não foi possível abrir a área Para a escola offline. Verifique sua conexão e tente novamente.');
+  }
+}
 
 async function abrirPassaporte(): Promise<void> {
   try {
@@ -232,7 +274,10 @@ async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<voi
   try {
     if (!comturModalPromise) {
       comturModalPromise = import('./components/PortfolioComturModal').then(
-        ({ PortfolioComturModal }) => new PortfolioComturModal(elDialogComtur, mostrarToast),
+        ({ PortfolioComturModal }) =>
+          new PortfolioComturModal(elDialogComtur, mostrarToast, (abaEscola = 'sequencias') =>
+            void abrirEscola({ aba: abaEscola }),
+          ),
       );
     }
     const inst = await comturModalPromise;
@@ -332,6 +377,9 @@ const ficha = new FichaAtrativo(elFichaDrawer, {
   onAbrirAgenda2030: () => {
     void abrirSobre('agenda2030');
   },
+  onAbrirEscola: (cidade, eixoId) => {
+    void abrirEscola({ aba: 'acervo', cidade, eixoId });
+  },
   onAbrirLightbox: (foto) => {
     void abrirGaleria(foto);
   },
@@ -360,12 +408,13 @@ const INDICE_BUSCA = new Map<string, string>(
 );
 
 const ORDEM_REGIOES_VITRINE: RegiaoId[] = [
-  'fronteira-iguacu',
-  'curitiba-rmc',
-  'campos-gerais',
-  'norte-cafe',
-  'centro-sul',
-  'oeste-aguas',
+  'eixo-5-norte-cafe',
+  'eixo-2-tropas-campos',
+  'eixo-1-porto-serra',
+  'eixo-7-grande-curitiba',
+  'eixo-6-oeste-fronteira',
+  'eixo-4-araucaria-iguacu',
+  'eixo-3-peabiru',
 ];
 
 function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
@@ -414,7 +463,7 @@ function filtrarAtrativos(): Atrativo[] {
       const score = (x: Atrativo) => (ATRATIVOS_COM_FOTO.has(x.id) ? 2 : 0) + (x.destaque ? 3 : 0);
       return score(b) - score(a);
     });
-    // Quando exibindo o estado inteiro (Todas), intercala destaques entre as 6 regiões na primeira dobra!
+    // Quando exibindo o estado inteiro (Todas), intercala destaques entre os 7 eixos na primeira dobra!
     if (estado.regiaoAtiva === 'todas') {
       return intercalarPorRegiao(ordenado);
     }
@@ -460,7 +509,7 @@ function ativarRoteiro(roteiroId: string | null, atualizarHist = true): void {
     }
     sincronizarMapa();
     mapa.enquadrarRoteiro(r, ficha.estaAberta());
-    mostrarToast(`Roteiro ativo: ${r.nome} (${r.paradas.length} paradas · ${r.distanciaAprox})`);
+    mostrarToast(`Rota ativa: ${r.nome} (${r.paradas.length} paradas)`);
   } else {
     sincronizarMapa();
   }
@@ -471,7 +520,7 @@ function ativarRoteiro(roteiroId: string | null, atualizarHist = true): void {
       window.requestAnimationFrame(() => {
         const cardAtivo = elPainelConteudo.querySelector<HTMLElement>('.roteiro-card.is-active');
         if (cardAtivo) {
-          elPainelConteudo.scrollTop = Math.max(0, cardAtivo.offsetTop - 10);
+          cardAtivo.scrollIntoView({ block: 'nearest' });
         }
       });
     }
@@ -539,6 +588,7 @@ function renderizarBarraRegioes(): void {
       class="regiao-pill ${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId ? 'is-active' : ''}"
       aria-pressed="${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId}"
       data-regiao="todas"
+      title="Ver todos os ${ATRATIVOS.length} lugares nos 7 eixos do Paraná"
     >
       Todas (${ATRATIVOS.length})
     </button>
@@ -550,10 +600,12 @@ function renderizarBarraRegioes(): void {
           class="regiao-pill ${ativo ? 'is-active' : ''}"
           aria-pressed="${ativo}"
           data-regiao="${r.id}"
+          title="${escapeHtml(r.nome)}"
+          aria-label="${escapeHtml(r.nome)}"
           style="--reg-cor: ${r.cor}"
         >
           <span class="regiao-dot" style="background:${r.cor}" aria-hidden="true"></span>
-          ${escapeHtml(r.nomeCurto)}
+          ${escapeHtml(r.nomePill || r.nomeCurto)}
         </button>`;
     }).join('')}
   `;
@@ -611,8 +663,8 @@ function atualizarAbasPainelUI(): void {
 }
 
 function formatarRegiaoCard(cidade: string, regiaoCurta: string): string {
-  if (cidade === 'Curitiba' && regiaoCurta === 'Curitiba & RMC') return 'RMC';
-  if (cidade === 'Foz do Iguaçu' && regiaoCurta === 'Foz & Fronteira') return 'Fronteira';
+  if (cidade === 'Curitiba' && regiaoCurta === 'Grande Curitiba') return 'Eixo 7';
+  if (cidade === 'Peabiru' && regiaoCurta.includes('Peabiru')) return 'Eixo 3 (Leitura)';
   return regiaoCurta;
 }
 
@@ -1174,6 +1226,7 @@ function inicializarEventosGlobais(): void {
     atualizarUrl(false);
   });
 
+  document.getElementById('btn-abrir-escola')?.addEventListener('click', () => void abrirEscola({ aba: 'sequencias' }));
   document.getElementById('btn-abrir-galeria')?.addEventListener('click', () => void abrirGaleria(null));
   document.getElementById('btn-abrir-passaporte')?.addEventListener('click', () => void abrirPassaporte());
   document.getElementById('btn-abrir-sobre')?.addEventListener('click', () => void abrirSobre('projeto'));
@@ -1232,7 +1285,8 @@ function inicializarEventosGlobais(): void {
 
   // Boas-vindas opcionais na 1ª visita
   const params = new URLSearchParams(window.location.search);
-  const temDeepLink = params.has('lugar') || params.has('roteiro') || params.has('regiao');
+  const temDeepLink =
+    params.has('lugar') || params.has('roteiro') || params.has('regiao') || params.get('escola') === '1';
   const jaViu = safeStorageGet('session', 'te-amo-parana-boas-vindas-v1') === '1';
 
   const fecharBoasVindas = () => {
@@ -1246,6 +1300,10 @@ function inicializarEventosGlobais(): void {
   }
 
   document.getElementById('btn-fechar-boas-vindas')?.addEventListener('click', fecharBoasVindas);
+  document.getElementById('btn-comecar-escola')?.addEventListener('click', () => {
+    fecharBoasVindas();
+    void abrirEscola({ aba: 'sequencias' });
+  });
   document.getElementById('btn-comecar-explorar')?.addEventListener('click', fecharBoasVindas);
   document.getElementById('btn-comecar-roteiro')?.addEventListener('click', () => {
     fecharBoasVindas();
@@ -1304,7 +1362,7 @@ function inicializarEventosGlobais(): void {
   // Escape em pilha (devolvendo foco ao botão de Camadas quando fechado)
   window.addEventListener('keydown', (ev) => {
     if (ev.key !== 'Escape') return;
-    if (elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open) return;
+    if (elDialogEscola.open || elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open) return;
     if (!popoverCamadas.hidden) {
       const focoNoPopover = popoverCamadas.contains(document.activeElement);
       popoverCamadas.hidden = true;
@@ -1345,6 +1403,10 @@ function aplicarDeepLinksIniciais(): void {
   if (lugarParam) {
     const a = ATRATIVOS_POR_ID.get(lugarParam);
     if (a) selecionarAtrativo(a, true, false);
+  }
+
+  if (params.get('escola') === '1') {
+    void abrirEscola({ aba: 'sequencias' });
   }
 
   if (origemParam) {

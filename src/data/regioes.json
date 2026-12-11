@@ -1,74 +1,108 @@
 [
   {
-    "id": "curitiba-rmc",
-    "nome": "Curitiba & Região Metropolitana",
-    "nomeCurto": "Curitiba & RMC",
-    "cor": "#1B5E42",
-    "resumo": "Capital paranaense, São José dos Pinhais, Colombo, Fazenda Rio Grande e Lapa — patrimônio histórico, parques de araucária, colônias vênetas e polonesas e cidade nova.",
-    "centro": [
-      -49.26,
-      -25.43
-    ],
-    "zoom": 10.6
-  },
-  {
-    "id": "campos-gerais",
-    "nome": "Campos Gerais",
-    "nomeCurto": "Campos Gerais",
-    "cor": "#9A3F23",
-    "resumo": "Ponta Grossa, Carambeí e Castro — arenitos de Vila Velha, furnas de Itaiacoca, memória tropeira, ferrovia e colônias holandesas.",
-    "centro": [
-      -50.09,
-      -25.05
-    ],
-    "zoom": 9.8
-  },
-  {
-    "id": "norte-cafe",
-    "nome": "Norte do Café (Londrina & Maringá)",
+    "id": "eixo-5-norte-cafe",
+    "eixoNumero": 5,
+    "faseLabel": "Fase 1",
+    "nome": "Eixo 5 — Norte do Café e da Ferrovia",
     "nomeCurto": "Norte do Café",
-    "cor": "#9E590E",
-    "resumo": "Londrina e Maringá — terra roxa, urbanismo moderno de Vilanova Artigas e Jorge de Macedo Vieira, Rota das Catedrais, cultura nikkei e reservas de mata.",
+    "cor": "#9A3B26",
+    "resumo": "Londrina, Rolândia, Mandaguari, Maringá e Jacarezinho — colonização cafeeira, ferrovia, urbanismo moderno, memória indígena/negra e imigrações.",
     "centro": [
-      -51.55,
-      -23.38
+      -51.32,
+      -23.34
     ],
-    "zoom": 9.5
+    "zoom": 8.9,
+    "nomePill": "Café"
   },
   {
-    "id": "centro-sul",
-    "nome": "Centro-Sul & Pinheirais",
-    "nomeCurto": "Centro-Sul",
-    "cor": "#5E3D7A",
-    "resumo": "Guarapuava, Entre Rios e Prudentópolis — terceiro planalto, Serra da Esperança, Salto São Francisco (196 m), colônias suábias, rito ucraniano e Capital do Malte.",
+    "id": "eixo-2-tropas-campos",
+    "eixoNumero": 2,
+    "faseLabel": "Fase 1",
+    "nome": "Eixo 2 — Caminho das Tropas e Campos Gerais",
+    "nomeCurto": "Tropas & Campos",
+    "cor": "#7C4716",
+    "resumo": "Ponta Grossa, Palmeira, Lapa, Carambeí, Castro e Tibagi — tropeirismo, geopatrimônio da Escarpa Devoniana, fazendas históricas, congada e imigração holandesa e alemã.",
     "centro": [
-      -51.35,
-      -25.35
+      -50.05,
+      -25.15
     ],
-    "zoom": 9.7
+    "zoom": 8.9,
+    "nomePill": "Tropas"
   },
   {
-    "id": "oeste-aguas",
-    "nome": "Oeste das Águas (Cascavel)",
-    "nomeCurto": "Oeste",
-    "cor": "#2B6A8E",
-    "resumo": "Cascavel — portal do Oeste paranaense na BR-277, Lago Municipal, arquitetura brutalista, memória dos migrantes e parques lineares.",
+    "id": "eixo-1-porto-serra",
+    "eixoNumero": 1,
+    "faseLabel": "Fase 2",
+    "nome": "Eixo 1 — Porto e Serra do Mar",
+    "nomeCurto": "Porto & Serra",
+    "cor": "#0B5D7A",
+    "resumo": "Paranaguá, Antonina, Morretes e Guaraqueçaba — conjuntos tombados pelo IPHAN, Serra do Mar, Estrada da Graciosa, Caminho do Itupava, Ilha do Mel e Superagui.",
     "centro": [
-      -53.455,
-      -24.96
+      -48.58,
+      -25.44
     ],
-    "zoom": 12.2
+    "zoom": 9.8,
+    "nomePill": "Litoral"
   },
   {
-    "id": "fronteira-iguacu",
-    "nome": "Fronteira & Iguaçu (Foz do Iguaçu)",
-    "nomeCurto": "Foz & Fronteira",
-    "cor": "#0E6B6B",
-    "resumo": "Foz do Iguaçu — Cataratas do Iguaçu (UNESCO), Itaipu Binacional, Marco das Três Fronteiras e convivência multicultural árabe, budista, latina e paranaense.",
+    "id": "eixo-7-grande-curitiba",
+    "eixoNumero": 7,
+    "faseLabel": "Fase 2",
+    "nome": "Eixo 7 — Grande Curitiba, a Encruzilhada",
+    "nomeCurto": "Grande Curitiba",
+    "cor": "#1B5E42",
+    "resumo": "Curitiba, São José dos Pinhais, Colombo e Fazenda Rio Grande — capital estadual, parques de araucária, colônias italianas e polonesas, memória negra e cidade jovem.",
     "centro": [
-      -54.54,
-      -25.56
+      -49.25,
+      -25.44
     ],
-    "zoom": 11.2
+    "zoom": 10.4,
+    "nomePill": "Curitiba"
+  },
+  {
+    "id": "eixo-3-peabiru",
+    "eixoNumero": 3,
+    "faseLabel": "Fase 2 · Leitura",
+    "modoLeitura": true,
+    "nome": "Eixo 3 — Caminhos do Peabiru (Modo Leitura)",
+    "nomeCurto": "Peabiru (Leitura)",
+    "cor": "#5B4B2A",
+    "resumo": "Peabiru e Campo Mourão — espinha dorsal de leitura histórica (Lei Estadual 21.046/2022 e Decreto 8.025/2024), sem localização de sítios arqueológicos vulneráveis.",
+    "centro": [
+      -52.36,
+      -24.02
+    ],
+    "zoom": 10.6,
+    "nomePill": "Peabiru"
+  },
+  {
+    "id": "eixo-6-oeste-fronteira",
+    "eixoNumero": 6,
+    "faseLabel": "Fase 3",
+    "nome": "Eixo 6 — Oeste, Lago e Fronteira (com o Sudoeste)",
+    "nomeCurto": "Oeste & Fronteira",
+    "cor": "#14665E",
+    "resumo": "Foz do Iguaçu, Cascavel, Toledo, Guaíra, Marechal Cândido Rondon e Francisco Beltrão — Cataratas (UNESCO), Itaipu, memória de Sete Quedas, parques e fronteira.",
+    "centro": [
+      -53.85,
+      -25.08
+    ],
+    "zoom": 8.2,
+    "nomePill": "Oeste"
+  },
+  {
+    "id": "eixo-4-araucaria-iguacu",
+    "eixoNumero": 4,
+    "faseLabel": "Fase 4",
+    "nome": "Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu",
+    "nomeCurto": "Araucária & Iguaçu",
+    "cor": "#5D3B6E",
+    "resumo": "Guarapuava, Prudentópolis, São Mateus do Sul, União da Vitória e Bituruna — Floresta com Araucária, erva-mate, memória do Contestado, rito ucraniano e suábios.",
+    "centro": [
+      -51.12,
+      -25.68
+    ],
+    "zoom": 8.5,
+    "nomePill": "Iguaçu"
   }
 ]

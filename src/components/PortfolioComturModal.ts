@@ -18,17 +18,28 @@ import type { FonteReferencia } from '../types';
 const FONTES = fontesRaw as unknown as FonteReferencia[];
 interface TrabalhoAcademico {
   cidade: string;
+  fase?: string;
+  eixo?: string;
+  prioridade?: string;
+  situacao?: string;
   autoria: string;
   titulo: string;
   ano: string;
-  tipo: string;
   instituicao: string;
   url: string;
   licenca: string;
+  usoNaoComercial?: boolean;
+  cuidado?: string;
 }
 const ACERVO_ACADEMICO = acervoAcademicoRaw as {
   totalCatalogado: number;
+  totalPronto: number;
+  totalProntoTextoBase?: number;
+  totalComplementar?: number;
+  totalProntoComRestricao: number;
+  totalConferirAntes: number;
   totalPrioridadeA: number;
+  totalUsoNaoComercial?: number;
   cidadesCatalogadas: number;
   destaques: TrabalhoAcademico[];
 };
@@ -40,13 +51,19 @@ export class PortfolioComturModal {
   private abaAtiva: AbaComtur = 'projeto';
   private assuntoColaboracao = '';
   private onToast: (msg: string) => void;
+  private onAbrirEscola?: (aba?: 'sequencias' | 'acervo') => void;
   private shellMontado = false;
   private nomeHostQr = '';
   private destinoQr = '';
 
-  constructor(dialog: HTMLDialogElement, onToast: (msg: string) => void) {
+  constructor(
+    dialog: HTMLDialogElement,
+    onToast: (msg: string) => void,
+    onAbrirEscola?: (aba?: 'sequencias' | 'acervo') => void,
+  ) {
     this.dialog = dialog;
     this.onToast = onToast;
+    this.onAbrirEscola = onAbrirEscola;
 
     this.dialog.addEventListener('click', (ev) => {
       if (ev.target === this.dialog) this.fechar();
@@ -96,7 +113,7 @@ export class PortfolioComturModal {
       <div class="dialog-card modal-comtur">
         <div class="modal-header">
           <div>
-            <span class="modal-kicker">Bem Público Digital Aberto · Edição Fundadora (Fase 1) · Paraná</span>
+            <span class="modal-kicker">Bem Público Digital Aberto · 32 Cidades em 7 Eixos · Em implantação por fases</span>
             <h2>Te Amo Paraná — Atlas &amp; Rede Estadual</h2>
           </div>
           <button type="button" class="modal-fechar" aria-label="Fechar janela institucional" data-fechar>
@@ -163,61 +180,67 @@ export class PortfolioComturModal {
       body.innerHTML = `
         <section class="comtur-hero">
           <p class="comtur-lead">
-            <strong>Edição Fundadora (Fase 1)</strong> do atlas turístico e patrimonial aberto em <strong>teamoparana.com.br</strong>, integrando os <strong>10 maiores municípios-polo</strong> e <strong>4 cidades-ponte históricas</strong> (${CIDADES_ORDENADAS.length} cidades) em 6 grandes eixos territoriais — proposto em diálogo aberto com a <strong>SETU-PR</strong> (programa <em>18 Territórios, Um Só Destino</em>), o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), a rota estadual <strong>Caminhos do Peabiru</strong> (SEPL/SETU, 97 municípios), as <strong>18 IGRs (CEPATUR)</strong>, o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais (<strong>ASSOMEC, AMEPAR, AMUSEP, AMCG, AMOCENTRO, AMCESPAR, AMOP</strong>) e os <strong>COMTURs</strong>.
+            <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 97 municípios), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
-            <strong>Expansão colaborativa (Fase 2 — 7 Eixos Estaduais, 32 cidades):</strong> arquitetura aberta pronta para receber em co-curadoria verificada as 18 cidades do rol ampliado — <em>Paranaguá, Antonina, Morretes e Guaraqueçaba (Litoral); Palmeira e Tibagi (Campos Gerais); Peabiru e Campo Mourão; São Mateus do Sul, União da Vitória e Bituruna (Vale do Iguaçu); Rolândia, Mandaguari e Jacarezinho (Norte/Rota do Rosário); Toledo, Guaíra, Marechal Cândido Rondon e Francisco Beltrão (Oeste/Sudoeste)</em> — além das <strong>mais de 27 Indicações Geográficas do Paraná (2026)</strong>.
+            <strong>Implantação por fases (32 cidades, 7 eixos territoriais e 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais, com sequências didáticas completas para fundamental e médio);
+            <strong>Fase 2</strong> (Eixo 1 — Porto e Serra do Mar, Eixo 7 — Grande Curitiba e Eixo 3 — Caminhos do Peabiru em modo leitura);
+            <strong>Fase 3</strong> (Eixo 6 — Oeste, Lago e Fronteira com o Sudoeste);
+            <strong>Fase 4</strong> (Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu).
           </p>
           <div class="comtur-strip-editorial" aria-label="Indicadores do guia">
-            <div class="strip-metric"><strong>${ATRATIVOS.length}</strong><span>Lugares verificados</span></div>
-            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades (Fase 1)</span></div>
+            <div class="strip-metric"><strong>${ATRATIVOS.length}</strong><span>Lugares mapeados</span></div>
+            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades · 7 eixos</span></div>
             <div class="strip-metric"><strong>${ROTEIROS.length}</strong><span>Rotas (${rotasEstaduais} estaduais)</span></div>
             <div class="strip-metric"><strong>${FOTOS.length}</strong><span>Fotos livres</span></div>
           </div>
         </section>
 
         <section class="comtur-secao">
-          <h3>Governança &amp; Quem assina o Te Amo Paraná</h3>
+          <h3>Governança &amp; Quem constrói o Te Amo Paraná</h3>
           <div class="parceiros-grid">
             <article class="parceiro-card">
               <span class="parceiro-tag">Tecnologia &amp; Cartografia Aberta</span>
               <h4>Simprax</h4>
-              <p>Detentora da plataforma tecnológica (razão social <em>CS Hub Tecnologia de Validação Ltda.</em>), do motor cartográfico vetorial 60 fps em GPU (OpenStreetMap), da visão de satélite com ruas e da validação de boas práticas baseada em evidências.</p>
+              <p>Plataforma tecnológica (razão social <em>CS Hub Tecnologia de Validação Ltda.</em> — forma jurídica em atualização), motor cartográfico vetorial 60 fps em GPU (OpenStreetMap), visão de satélite com ruas e camada 2D automática.</p>
               <a href="https://www.simprax.ai" target="_blank" rel="noopener noreferrer">simprax.ai ${uiIconSvg('external', 13)}</a>
             </article>
             <article class="parceiro-card">
               <span class="parceiro-tag">OSC · Uso Público Gratuito &amp; Editais</span>
               <h4>Nossa Comunidade Sustentável (NCS)</h4>
-              <p>Organização da Sociedade Civil que recebe a licença de uso gratuito de interesse público para articulação com editais MROSC (Lei 13.019/2014), conselhos municipais, escolas e projetos alinhados à Agenda 2030.</p>
+              <p>Organização da Sociedade Civil voltada ao uso público gratuito, articulação com escolas, conselhos municipais e editais MROSC (Lei 13.019/2014) alinhados à Agenda 2030 (termo escrito entre parceiros em formalização).</p>
               <a href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">ncs.org.br ${uiIconSvg('external', 13)}</a>
             </article>
             <article class="parceiro-card">
-              <span class="parceiro-tag">Parceria Metodológica Fundadora</span>
+              <span class="parceiro-tag">Parceria Metodológica</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
-              <p>Historiadora, educadora patrimonial e referência fundadora da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), referenciada na produção acadêmica e aberta à extensão e co-curadoria em rede com pesquisadores das 11 instituições públicas de ensino superior com presença no Paraná (UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA e IFPR).</p>
+              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de 570 trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI.</p>
             </article>
           </div>
         </section>
 
         <section class="comtur-secao neutralidade-box">
-          <h3>Rigor Factual, Ética Comunitária &amp; Independência Editorial</h3>
+          <h3>Rigor Documental, Ética Comunitária &amp; Independência Editorial</h3>
           <p>
-            O <strong>Te Amo Paraná</strong> nasce como projeto autônomo irmão do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (teamolondrina.com.br) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão e ancora sua <strong>validação de boas práticas baseada em evidências</strong> em critérios verificáveis: fontes primárias datadas, coordenadas OSM conferidas, licenças abertas TASL no Wikimedia Commons, avisos reais de obras/fechamentos e privacidade zero-cookie (LGPD).
+            O <strong>Te Amo Paraná</strong> nasce como projeto autônomo irmão do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (teamolondrina.com.br) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão, cita fontes nomeadas nas fichas, publica fotografias apenas com licença livre conferida (padrão TASL) e opera sem cookies de rastreamento (LGPD).
           </p>
           <p>
-            <strong>Proteção ética &amp; cláusula de devolução:</strong> nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, família quilombola, faxinal, residência privada em colônia, abrigo de migrantes ou sítio arqueológico vulnerável é publicado. Qualquer comunidade tradicional ou associação cultural pode revisar, corrigir ou solicitar retirada imediata de sua menção a qualquer momento. Rotas de memória negra e indígena priorizam marcos públicos, museus e arquivos universitários e apoiam iniciativas locais existentes (<em>Rota Afro Curitibana</em>, <em>Linha Preta</em>, <em>Rota das Catedrais</em> e <em>Visit Iguassu</em>).
+            <strong>Proteção ética &amp; devolução comunitária:</strong> nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, abrigo de migrantes, pintura rupestre, garimpo ou sítio arqueológico vulnerável é publicado. Qualquer comunidade tradicional ou associação cultural pode revisar, corrigir ou solicitar retirada imediata de sua menção.
+            Rotas de <strong>memória negra e povos indígenas</strong> operam em modo leitura, museus públicos e acervos universitários — visitas a entidades, terreiros, quilombos ou terras indígenas dependem sempre de acordo prévio com a comunidade (e autorização da FUNAI quando aplicável).
           </p>
         </section>
 
         <section class="comtur-secao">
-          <h3>Ativos práticos para IGRs, COMTURs, Prefeituras e Trade</h3>
+          <h3>Ativos práticos para Escolas, IGRs, COMTURs e Prefeituras</h3>
           <ul class="ativos-lista">
-            <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões e 6 Grandes Rios do Paraná (incluindo o curso completo do Rio Iguaçu) e imagem aérea com rodovias e ruas legíveis.</li>
-            <li><strong>Integração real entre cidades:</strong> ${rotasEstaduais} Rotas Estaduais cruzando os três planaltos (Linha do Café &amp; Catedrais, Caminho das Tropas, Geopatrimônio, Terra de Todas as Gentes, Memória Negra, Povos Indígenas, Travessia BR-277, Sabores e Fé) + 7 Circuitos Regionais.</li>
-            <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> secretarias de turismo, hotéis, CATs, rodoviárias, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para uma região ou para uma rota específica.</li>
+            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os Eixos 5 e 2 (fundamental e médio), 6 linhas norteadoras e o acervo de 570 trabalhos catalogados sem fins comerciais.</li>
+            <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
+            <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 7 eixos ou para uma rota específica.</li>
           </ul>
           <div class="comtur-cta-linha">
-            <button type="button" class="btn-primario" data-ir-aba="parceiros">Gerar Display QR e ver trilhas de parceria ${uiIconSvg('arrowRight', 14)}</button>
+            <button type="button" class="btn-primario" data-abrir-escola-modal>Abrir Para a Escola &amp; 7 Eixos ${uiIconSvg('arrowRight', 14)}</button>
+            <button type="button" class="btn-secundario" data-ir-aba="parceiros">Gerar Display QR e ver parcerias</button>
             <button type="button" class="btn-secundario" data-ir-aba="colaborar">Sugerir atualização ou foto</button>
           </div>
         </section>
@@ -234,23 +257,23 @@ export class PortfolioComturModal {
 
           <div class="apoiadores-slots">
             <article class="slot-card">
-              <span class="slot-etiqueta">100% Gratuito · Sem ônus ao erário</span>
+              <span class="slot-etiqueta">100% Gratuito · Sem custo para o município</span>
               <h4>Adesão de Municípios, IGRs &amp; COMTURs</h4>
-              <p>Inclusão de novos municípios, atualização de fichas e uso de Displays QR nos CATs são <strong>gratuitos e sem ônus financeiro ou licitação</strong> para prefeituras e conselhos.</p>
+              <p>Inclusão de novos municípios, atualização de fichas e uso de Displays QR nos CATs são <strong>gratuitos, sem custo para o município</strong>, para prefeituras, escolas e conselhos.</p>
               <ul class="slot-entregas">
                 <li>Co-curadoria aberta de novos pontos e rotas intermunicipais</li>
-                <li>Kit QR Code oficial para Centros de Atendimento ao Turista</li>
+                <li>Kit QR Code do projeto para Centros de Atendimento ao Turista e escolas</li>
                 <li>Código aberto (MIT) replicável como guia municipal autônomo</li>
               </ul>
             </article>
             <article class="slot-card">
               <span class="slot-etiqueta">Editais, MROSC &amp; Apoio ESG</span>
               <h4>Fomento Cultural &amp; Patrocínio de Rota</h4>
-              <p>Projetos de expansão territorial ou pesquisa podem ser fomentados via editais públicos / MROSC (Lei 13.019/2014) pela <strong>OSC NCS</strong> ou patrocínio ESG privado, sem interferência editorial.</p>
+              <p>Projetos de expansão territorial ou pesquisa podem ser fomentados via editais públicos / MROSC (Lei 13.019/2014) pela <strong>OSC NCS</strong> ou apoio ESG privado, sem interferência editorial (páginas com obras de uso não comercial permanecem sempre livres de patrocinadores).</p>
               <ul class="slot-entregas">
                 <li>Assinatura institucional transparente na rota apoiada e displays</li>
                 <li>Métricas agregadas privacy-first (Cloudflare Web Analytics, zero cookies)</li>
-                <li>Enquadramento direto aos ODS 8, 10, 11, 12 e 15 da Agenda 2030</li>
+                <li>Enquadramento unificado aos ODS 4, 8, 10, 11, 12 e 15 da Agenda 2030</li>
               </ul>
             </article>
             <article class="slot-card">
@@ -284,11 +307,11 @@ export class PortfolioComturModal {
               <label>
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
-                  <option value="">Atlas do Paraná — Fase 1 (${ATRATIVOS.length} lugares)</option>
-                  <optgroup label="Abrir direto em uma Região do Paraná">
+                  <option value="">Atlas do Paraná — 32 cidades e 7 eixos (${ATRATIVOS.length} lugares)</option>
+                  <optgroup label="Abrir direto em um dos 7 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>
-                        `<option value="regiao:${escapeHtml(reg.id)}" ${this.destinoQr === `regiao:${reg.id}` ? 'selected' : ''}>Região: ${escapeHtml(reg.nome)}</option>`,
+                        `<option value="regiao:${escapeHtml(reg.id)}" ${this.destinoQr === `regiao:${reg.id}` ? 'selected' : ''}>${escapeHtml(reg.nome)}</option>`,
                     ).join('')}
                   </optgroup>
                   <optgroup label="Abrir direto em uma Rota Temática">
@@ -335,7 +358,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Alinhamento à Agenda 2030 (ONU) no Paraná</h3>
           <p>
-            A conexão com os <strong>Objetivos de Desenvolvimento Sustentável (ODS)</strong> orienta a governança do <strong>Te Amo Paraná</strong>, apoia projetos de extensão universitária e editais públicos (SETU-PR, PNAB, Lei de Incentivo, Sebrae/PR) e organiza indicadores territoriais sem sobrecarregar a experiência do viajante.
+            A conexão com os <strong>Objetivos de Desenvolvimento Sustentável (ODS)</strong> orienta a governança editorial do <strong>Te Amo Paraná</strong>, pensada para dialogar com projetos de extensão universitária e futuras chamadas públicas (sem vínculo formal vigente com órgãos ou editais), organizando indicadores territoriais sem sobrecarregar a experiência do viajante.
           </p>
           <div class="ods-cards-grid">
             ${ODS_LISTA.map((o) => {
@@ -347,7 +370,7 @@ export class PortfolioComturModal {
                     <h4>${escapeHtml(o.titulo)}</h4>
                     <p class="ods-meta">${escapeHtml(o.metaTurismo)}</p>
                     <p>${escapeHtml(o.descricaoCurta)}</p>
-                    <span class="ods-contagem" style="background: ${o.corFundoSuave || '#FAF5EB'}; color: ${o.corTextoClaro}">${qtd} lugares mapeados na Fase 1</span>
+                    <span class="ods-contagem" style="background: ${o.corFundoSuave || '#FAF5EB'}; color: ${o.corTextoClaro}">${qtd} lugares mapeados nos 7 eixos</span>
                   </div>
                 </article>
               `;
@@ -379,7 +402,7 @@ export class PortfolioComturModal {
 
       body.innerHTML = `
         <section class="comtur-secao">
-          <h3>Fontes Primárias, Referências e Base Cartográfica</h3>
+          <h3>Páginas Públicas Consultadas, Referências e Base Cartográfica</h3>
           <ul class="fontes-lista">
             ${FONTES.map((f) => {
               const u = safeHttpsUrl(f.url);
@@ -393,21 +416,28 @@ export class PortfolioComturModal {
         </section>
 
         <section class="comtur-secao">
-          <h3>Quem estudou este caminho — Acervo Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados)</h3>
+          <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} teses, dissertações, artigos, cadernos técnicos do INPI e cartilhas verificados</strong> (${ACERVO_ACADEMICO.totalPrioridadeA} de prioridade A, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades paranaenses) das 11 instituições públicas de ensino superior com presença no Paraná (UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA e IFPR). Abaixo, uma seleção de trabalhos de acesso aberto por cidade com crédito direto:
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com restrição e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+          </p>
+          <p class="comtur-cta-linha">
+            <button type="button" class="btn-secundario" data-abrir-escola-acervo>
+              Explorar todos os ${ACERVO_ACADEMICO.totalCatalogado} trabalhos por cidade em Para a Escola ${uiIconSvg('arrowRight', 13)}
+            </button>
           </p>
           <details class="acervo-academico-details">
-            <summary>Ver ${ACERVO_ACADEMICO.destaques.length} trabalhos prioritários por cidade (referência, universidade e link)</summary>
+            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} referências de Prioridade A sem restrição comercial (Pronto / Pronto com restrição)</summary>
             <ul class="fontes-lista acervo-academico-lista">
               ${ACERVO_ACADEMICO.destaques
+                .filter((t) => !t.usoNaoComercial)
                 .map((t) => {
                   const u = safeHttpsUrl(t.url);
                   return `
                     <li>
-                      <strong>${escapeHtml(t.cidade)} · ${escapeHtml(t.titulo)}</strong>
+                      <strong>${escapeHtml(t.cidade)}${t.fase ? ` (${escapeHtml(t.fase)})` : ''} · ${escapeHtml(t.titulo)}</strong>
                       <span>(${escapeHtml(t.ano)} · ${escapeHtml(t.autoria)} — ${escapeHtml(t.instituicao)})</span>
                       <p class="mono-inline">${escapeHtml(t.licenca)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">Ler trabalho ${uiIconSvg('external', 12)}</a>` : ''}</p>
+                      ${t.cuidado ? `<p class="acervo-cuidado-inline"><strong>Cuidado de uso:</strong> ${escapeHtml(t.cuidado)}</p>` : ''}
                     </li>`;
                 })
                 .join('')}
@@ -449,7 +479,7 @@ export class PortfolioComturModal {
             </table>
           </div>
           <p class="creditos-codigo-nota">
-            Projeto aberto (Simprax / razão social <em>CS Hub Tecnologia de Validação Ltda.</em> · código sob licença MIT · uso gratuito de interesse público pela NCS) com revisão documental transparente no
+            Projeto aberto (Simprax / razão social <em>CS Hub Tecnologia de Validação Ltda.</em> · código sob licença MIT · licença de uso público gratuito em formalização com a Nossa Comunidade Sustentável — NCS) com revisão documental transparente no
             <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana" target="_blank" rel="noopener noreferrer">repositório aberto no GitHub ${uiIconSvg('external', 12)}</a>.
           </p>
         </section>
@@ -480,7 +510,7 @@ export class PortfolioComturModal {
             </label>
             <label>
               <span>Detalhes, endereço, fonte ou link da fotografia</span>
-              <textarea id="colab-detalhes" rows="4" required placeholder="Informe cidade, endereço, horários verificados, link de fonte oficial ou autoria e licença da fotografia."></textarea>
+              <textarea id="colab-detalhes" rows="4" required placeholder="Informe cidade, endereço, horários conferidos, link de fonte oficial ou autoria e licença da fotografia."></textarea>
             </label>
             <label>
               <span>Seu nome / cidade ou instituição (opcional)</span>
@@ -504,6 +534,20 @@ export class PortfolioComturModal {
       btn.addEventListener('click', () => {
         const alvo = btn.dataset.irAba as AbaComtur;
         this.selecionarAba(alvo, true);
+      });
+    });
+
+    body.querySelectorAll<HTMLButtonElement>('[data-abrir-escola-modal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        this.fechar();
+        this.onAbrirEscola?.('sequencias');
+      });
+    });
+
+    body.querySelectorAll<HTMLButtonElement>('[data-abrir-escola-acervo]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        this.fechar();
+        this.onAbrirEscola?.('acervo');
       });
     });
   }

@@ -12,14 +12,15 @@ export type FaixaPreco = 'Gratuito' | '$' | '$$' | '$$$';
 export type TipoCuradoria = 'patrimonio-publico' | 'curadoria-editorial' | 'anfitriao-parceiro';
 
 export type RegiaoId =
-  | 'curitiba-rmc'
-  | 'campos-gerais'
-  | 'norte-cafe'
-  | 'centro-sul'
-  | 'oeste-aguas'
-  | 'fronteira-iguacu';
+  | 'eixo-5-norte-cafe'
+  | 'eixo-2-tropas-campos'
+  | 'eixo-1-porto-serra'
+  | 'eixo-7-grande-curitiba'
+  | 'eixo-3-peabiru'
+  | 'eixo-6-oeste-fronteira'
+  | 'eixo-4-araucaria-iguacu';
 
-export type OdsCodigo = 'ODS8' | 'ODS10' | 'ODS11' | 'ODS12' | 'ODS15';
+export type OdsCodigo = 'ODS4' | 'ODS8' | 'ODS10' | 'ODS11' | 'ODS12' | 'ODS15';
 
 export type MomentoTag =
   | 'gratuito'
@@ -27,8 +28,7 @@ export type MomentoTag =
   | 'noite'
   | 'criancas'
   | 'chuva'
-  | 'por-do-sol'
-  | 'acessivel';
+  | 'por-do-sol';
 
 export interface CategoriaMeta {
   id: CategoriaId;
@@ -41,8 +41,12 @@ export interface CategoriaMeta {
 
 export interface Regiao {
   id: RegiaoId;
+  eixoNumero?: number;
+  faseLabel?: string;
+  modoLeitura?: boolean;
   nome: string;
   nomeCurto: string;
+  nomePill?: string;
   cor: string;
   resumo: string;
   centro: [number, number]; // [lng, lat]
@@ -85,6 +89,22 @@ export interface DepoimentoLocal {
   autoria: string;
 }
 
+export interface FonteFicha {
+  label: string;
+  url?: string;
+}
+
+export interface AtrativoDetalhe {
+  porQueVisitar?: string;
+  voceSabia?: string;
+  dicaPratica?: string;
+  acessibilidade?: string;
+  acessibilidadeFonte?: string;
+  situacaoConferencia?: string;
+  fontes?: FonteFicha[];
+  depoimento?: DepoimentoLocal;
+}
+
 export interface Atrativo {
   id: string;
   nome: string;
@@ -96,10 +116,12 @@ export interface Atrativo {
   endereco: string;
   anoMarco: string;
   destaque?: boolean;
+  comercial?: boolean;
+  modoLeitura?: boolean;
   resumo: string;
-  porQueVisitar: string;
-  voceSabia: string;
-  dicaPratica: string;
+  porQueVisitar?: string;
+  voceSabia?: string;
+  dicaPratica?: string;
   horarios: string;
   tempoVisita: string;
   acesso:
@@ -109,6 +131,9 @@ export interface Atrativo {
     | 'Consumo local'
     | 'Ingressos / agendamento';
   acessibilidade?: string;
+  acessibilidadeFonte?: string;
+  situacaoConferencia?: string;
+  fontes?: FonteFicha[];
   momentos: MomentoTag[];
   ods: OdsCodigo[];
   depoimento?: DepoimentoLocal;

@@ -1340,39 +1340,82 @@ export class Mapa2DFallback {
         else buckets.set(key, [a]);
       }
 
+      // Funde clusters com centróides próximos (< 44 px) para evitar sobreposição em Foz, Curitiba e Maringá
+      interface GrupoCluster {
+        itens: Atrativo[];
+        wx: number;
+        wy: number;
+      }
+      const gruposBrutos: GrupoCluster[] = [];
       for (const grupo of buckets.values()) {
         if (grupo.length === 1) {
           avulsos.push(grupo[0]);
         } else {
-          let sumLng = 0;
-          let sumLat = 0;
+          let sx = 0;
+          let sy = 0;
           for (const g of grupo) {
-            sumLng += g.coords[0];
-            sumLat += g.coords[1];
+            const [gx, gy] = lngLatToWorld(g.coords[0], g.coords[1], zoomGrade);
+            sx += gx;
+            sy += gy;
           }
-          const centro: [number, number] = [sumLng / grupo.length, sumLat / grupo.length];
-          const root = document.createElement('div');
-          root.className = 'mapa-marker-root mapa2d-marker mapa-cluster-root';
-          root.style.zIndex = '15';
-
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = `mapa-cluster-btn${grupo.length >= 10 ? ' is-large' : ''}`;
-          btn.setAttribute('aria-label', `Agrupamento com ${grupo.length} lugares — clique para aproximar`);
-          btn.title = `${grupo.length} lugares nesta área — clique para aproximar`;
-          btn.innerHTML = `<span class="mono-inline">${grupo.length}</span>`;
-          btn.addEventListener('click', (ev) => {
-            ev.stopPropagation();
-            const destinoZoom = Math.min(15.6, Math.max(this.zoom + 2.0, ZOOM_CLUSTER_LIMITE + 0.35));
-            const centroAjustado = this.aplicarPaddingCentro(centro, destinoZoom, Boolean(this.selecionadoId));
-            this.animarCamera(centroAjustado, destinoZoom, 460);
-          });
-
-          root.appendChild(btn);
-          this.markersLayer.appendChild(root);
-          const [cmx0, cmy0] = lngLatToWorld(centro[0], centro[1], 0);
-          this.clusters.push({ root, coords: centro, mx0: cmx0, my0: cmy0 });
+          gruposBrutos.push({ itens: [...grupo], wx: sx / grupo.length, wy: sy / grupo.length });
         }
+      }
+
+      const DIST_MERGE_SQ = 44 * 44;
+      let fundiu = true;
+      while (fundiu) {
+        fundiu = false;
+        for (let i = 0; i < gruposBrutos.length; i++) {
+          for (let j = i + 1; j < gruposBrutos.length; j++) {
+            const dx = gruposBrutos[i].wx - gruposBrutos[j].wx;
+            const dy = gruposBrutos[i].wy - gruposBrutos[j].wy;
+            if (dx * dx + dy * dy < DIST_MERGE_SQ) {
+              const n1 = gruposBrutos[i].itens.length;
+              const n2 = gruposBrutos[j].itens.length;
+              const tot = n1 + n2;
+              gruposBrutos[i].wx = (gruposBrutos[i].wx * n1 + gruposBrutos[j].wx * n2) / tot;
+              gruposBrutos[i].wy = (gruposBrutos[i].wy * n1 + gruposBrutos[j].wy * n2) / tot;
+              gruposBrutos[i].itens.push(...gruposBrutos[j].itens);
+              gruposBrutos.splice(j, 1);
+              fundiu = true;
+              break;
+            }
+          }
+          if (fundiu) break;
+        }
+      }
+
+      for (const grp of gruposBrutos) {
+        const grupo = grp.itens;
+        let sumLng = 0;
+        let sumLat = 0;
+        for (const g of grupo) {
+          sumLng += g.coords[0];
+          sumLat += g.coords[1];
+        }
+        const centro: [number, number] = [sumLng / grupo.length, sumLat / grupo.length];
+        const root = document.createElement('div');
+        root.className = 'mapa-marker-root mapa2d-marker mapa-cluster-root';
+        root.style.zIndex = '15';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `mapa-cluster-btn${grupo.length >= 10 ? ' is-large' : ''}`;
+        btn.setAttribute('aria-label', `Agrupamento com ${grupo.length} lugares — clique para aproximar`);
+        btn.title = `${grupo.length} lugares nesta área — clique para aproximar`;
+        btn.innerHTML = `<span class="mono-inline">${grupo.length}</span>`;
+        btn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          const destinoZoom = Math.min(15.6, Math.max(this.zoom + 2.0, ZOOM_CLUSTER_LIMITE + 0.35));
+          const centroAjustado = this.aplicarPaddingCentro(centro, destinoZoom, Boolean(this.selecionadoId));
+          this.animarCamera(centroAjustado, destinoZoom, 460);
+        });
+
+        root.appendChild(btn);
+        this.markersLayer.appendChild(root);
+        const [cmx0, cmy0] = lngLatToWorld(centro[0], centro[1], 0);
+        this.clusters.push({ root, coords: centro, mx0: cmx0, my0: cmy0 });
       }
       individuais = avulsos;
     }

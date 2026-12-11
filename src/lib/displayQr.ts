@@ -199,7 +199,7 @@ export async function renderizarDisplayQr(
   const sub = roteiro
     ? `Rota: ${roteiro.nome} · ${roteiro.duracao}`
     : regiao
-      ? `Região: ${regiao.nome}`
+      ? `Eixo: ${regiao.nome}`
       : `${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades · ${ROTEIROS.length} rotas no Paraná`;
   // Quebra natural em 2 linhas se exceder a largura útil (ZERO compressão horizontal de glifos!)
   const maxLarguraSub = W - 180;
@@ -269,7 +269,7 @@ export async function renderizarDisplayQr(
   ctx.fillText(dominioLimpo, W / 2, 1334, W - 160);
   ctx.fillStyle = '#574A3E';
   ctx.font = '500 15.5px "Plus Jakarta Sans", system-ui, sans-serif';
-  ctx.fillText('Te Amo Paraná (Fase 1) · Simprax · NCS · Prof.ª Eliane Aparecida Candoti', W / 2, 1378, W - 160);
+  ctx.fillText('Te Amo Paraná — 32 cidades e 7 eixos · Simprax · NCS · Prof.ª Eliane Aparecida Candoti', W / 2, 1378, W - 160);
 
   ctx.restore();
   return urlDestino;
