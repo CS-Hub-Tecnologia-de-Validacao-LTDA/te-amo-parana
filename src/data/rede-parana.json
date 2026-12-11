@@ -1,0 +1,792 @@
+{
+  "versao": "Rede de 62 cidades · atualização de 11/12/2026",
+  "resumo": {
+    "cidades": 62,
+    "eixos": 9,
+    "territorios": 18,
+    "cidadesNoMapa": 32
+  },
+  "papeis": {
+    "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
+    "trecho": "Trecho: cidade com fontes e pontos conferidos, ligada a um eixo e a uma linha temática.",
+    "parada": "Parada: cidade que entra em um roteiro de eixo, como leitura e acervo, até ter parceiro local e mais fontes."
+  },
+  "eixos": [
+    {
+      "numero": 1,
+      "nome": "Porto e Serra do Mar"
+    },
+    {
+      "numero": 2,
+      "nome": "Caminho das Tropas e Campos Gerais"
+    },
+    {
+      "numero": 3,
+      "nome": "Caminhos do Peabiru"
+    },
+    {
+      "numero": 4,
+      "nome": "Araucária, Erva-Mate e Vale do Iguaçu"
+    },
+    {
+      "numero": 5,
+      "nome": "Norte do Café e da Ferrovia"
+    },
+    {
+      "numero": 6,
+      "nome": "Oeste, Lago e Fronteira (com o Sudoeste)"
+    },
+    {
+      "numero": 7,
+      "nome": "Grande Curitiba, a Encruzilhada"
+    },
+    {
+      "numero": 8,
+      "nome": "Noroeste: Arenito, Colonização e Rio Paraná"
+    },
+    {
+      "numero": 9,
+      "nome": "Centro: Vale do Ivaí"
+    }
+  ],
+  "fonteTerritorios": {
+    "titulo": "Territórios do Turismo do Paraná (SETU)",
+    "url": "https://www.turismo.pr.gov.br/Pagina/Territorios-do-Turismo-do-Parana",
+    "norma": "Decreto Estadual nº 10.256/2025",
+    "consultadoEm": "11/12/2026",
+    "nota": "A página oficial estabelece 18 territórios turísticos e lista os municípios de cada um. O Sul do Paraná aparece como território a ser implementado em 2025, e a página não diz se já foi implantado. A lista completa de municípios está na página oficial."
+  },
+  "territorios": [
+    {
+      "nome": "Águas do Arenito Caiuá",
+      "municipiosNaPagina": 15,
+      "cidadesDaRede": [
+        "Paranavaí"
+      ]
+    },
+    {
+      "nome": "Caminho das Águas",
+      "municipiosNaPagina": 21,
+      "cidadesDaRede": [
+        "Umuarama"
+      ]
+    },
+    {
+      "nome": "Campos Gerais",
+      "municipiosNaPagina": 19,
+      "cidadesDaRede": [
+        "Ponta Grossa",
+        "Palmeira",
+        "Castro",
+        "Carambeí",
+        "Tibagi",
+        "Telêmaco Borba"
+      ]
+    },
+    {
+      "nome": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "municipiosNaPagina": 20,
+      "cidadesDaRede": [
+        "Foz do Iguaçu",
+        "Guaíra",
+        "Marechal Cândido Rondon"
+      ]
+    },
+    {
+      "nome": "Cinturão Verde",
+      "municipiosNaPagina": 11,
+      "cidadesDaRede": [
+        "Cianorte"
+      ]
+    },
+    {
+      "nome": "Ecoaventuras, Histórias e Sabores",
+      "municipiosNaPagina": 24,
+      "cidadesDaRede": [
+        "Campo Mourão",
+        "Peabiru",
+        "Goioerê"
+      ]
+    },
+    {
+      "nome": "Encantos dos Ipês",
+      "municipiosNaPagina": 31,
+      "cidadesDaRede": [
+        "Maringá",
+        "Mandaguari",
+        "Sarandi"
+      ]
+    },
+    {
+      "nome": "Encontro das Águas e Biomas",
+      "municipiosNaPagina": 12,
+      "cidadesDaRede": [
+        "Porto Rico",
+        "Loanda"
+      ]
+    },
+    {
+      "nome": "Entre Matas, Morros e Rios",
+      "municipiosNaPagina": 19,
+      "cidadesDaRede": [
+        "Pitanga",
+        "Laranjeiras do Sul"
+      ]
+    },
+    {
+      "nome": "Litoral do Paraná",
+      "municipiosNaPagina": 7,
+      "cidadesDaRede": [
+        "Paranaguá",
+        "Antonina",
+        "Morretes",
+        "Guaraqueçaba"
+      ]
+    },
+    {
+      "nome": "Norte do Paraná",
+      "municipiosNaPagina": 37,
+      "cidadesDaRede": [
+        "Londrina",
+        "Rolândia",
+        "Arapongas",
+        "Cambé",
+        "Ibiporã"
+      ]
+    },
+    {
+      "nome": "Norte Pioneiro",
+      "municipiosNaPagina": 29,
+      "cidadesDaRede": [
+        "Jacarezinho",
+        "Cornélio Procópio",
+        "Ibaiti",
+        "Wenceslau Braz"
+      ]
+    },
+    {
+      "nome": "Riquezas do Oeste",
+      "municipiosNaPagina": 30,
+      "cidadesDaRede": [
+        "Cascavel",
+        "Toledo",
+        "Assis Chateaubriand"
+      ]
+    },
+    {
+      "nome": "Rotas do Pinhão",
+      "municipiosNaPagina": 29,
+      "cidadesDaRede": [
+        "Curitiba",
+        "São José dos Pinhais",
+        "Colombo",
+        "Fazenda Rio Grande",
+        "Lapa",
+        "Adrianópolis",
+        "Araucária",
+        "Campo Largo",
+        "Pinhais",
+        "Piraquara",
+        "Almirante Tamandaré",
+        "Cerro Azul"
+      ]
+    },
+    {
+      "nome": "Sul do Paraná",
+      "municipiosNaPagina": 10,
+      "cidadesDaRede": [
+        "São Mateus do Sul",
+        "União da Vitória",
+        "Bituruna"
+      ],
+      "situacao": "a implantar, segundo a página oficial"
+    },
+    {
+      "nome": "Terra dos Pinheirais",
+      "municipiosNaPagina": 11,
+      "cidadesDaRede": [
+        "Guarapuava",
+        "Prudentópolis",
+        "Irati"
+      ]
+    },
+    {
+      "nome": "Vale do Ivaí",
+      "municipiosNaPagina": 26,
+      "cidadesDaRede": [
+        "Apucarana",
+        "Ivaiporã"
+      ]
+    },
+    {
+      "nome": "Vales do Iguaçu",
+      "municipiosNaPagina": 47,
+      "cidadesDaRede": [
+        "Francisco Beltrão",
+        "Pato Branco",
+        "Dois Vizinhos",
+        "Palmas"
+      ]
+    }
+  ],
+  "cidades": [
+    {
+      "nome": "Antonina",
+      "eixo": 1,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 17
+    },
+    {
+      "nome": "Guaraqueçaba",
+      "eixo": 1,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Morretes",
+      "eixo": 1,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 18
+    },
+    {
+      "nome": "Paranaguá",
+      "eixo": 1,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 25
+    },
+    {
+      "nome": "Ponta Grossa",
+      "eixo": 2,
+      "papel": "porta",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 37
+    },
+    {
+      "nome": "Campo Largo",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 18
+    },
+    {
+      "nome": "Carambeí",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Castro",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 18
+    },
+    {
+      "nome": "Lapa",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 17
+    },
+    {
+      "nome": "Palmeira",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Telêmaco Borba",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": false,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Tibagi",
+      "eixo": 2,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Palmas",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 16
+    },
+    {
+      "nome": "Wenceslau Braz",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Campo Mourão",
+      "eixo": 3,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Peabiru",
+      "eixo": 3,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Goioerê",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Guarapuava",
+      "eixo": 4,
+      "papel": "porta",
+      "fase": "Fase 4",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 23
+    },
+    {
+      "nome": "Bituruna",
+      "eixo": 4,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 7
+    },
+    {
+      "nome": "Irati",
+      "eixo": 4,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 17
+    },
+    {
+      "nome": "Prudentópolis",
+      "eixo": 4,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 17
+    },
+    {
+      "nome": "São Mateus do Sul",
+      "eixo": 4,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "União da Vitória",
+      "eixo": 4,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Londrina",
+      "eixo": 5,
+      "papel": "porta",
+      "fase": "Fase 1",
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 0
+    },
+    {
+      "nome": "Maringá",
+      "eixo": 5,
+      "papel": "porta",
+      "fase": "Fase 1",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 27
+    },
+    {
+      "nome": "Apucarana",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 14
+    },
+    {
+      "nome": "Arapongas",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Cambé",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Cornélio Procópio",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Ibaiti",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Ibiporã",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 10
+    },
+    {
+      "nome": "Jacarezinho",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Mandaguari",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Rolândia",
+      "eixo": 5,
+      "papel": "trecho",
+      "fase": "Fase 1",
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 16
+    },
+    {
+      "nome": "Sarandi",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Fase 1",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Cascavel",
+      "eixo": 6,
+      "papel": "porta",
+      "fase": "Fase 3",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 27
+    },
+    {
+      "nome": "Foz do Iguaçu",
+      "eixo": 6,
+      "papel": "porta",
+      "fase": "Fase 3",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 45
+    },
+    {
+      "nome": "Assis Chateaubriand",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Francisco Beltrão",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Guaíra",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 14
+    },
+    {
+      "nome": "Laranjeiras do Sul",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Marechal Cândido Rondon",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Pato Branco",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 14
+    },
+    {
+      "nome": "Toledo",
+      "eixo": 6,
+      "papel": "trecho",
+      "fase": "Fase 3",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 19
+    },
+    {
+      "nome": "Dois Vizinhos",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Colombo",
+      "eixo": 7,
+      "papel": "porta",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 16
+    },
+    {
+      "nome": "Curitiba",
+      "eixo": 7,
+      "papel": "porta",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 32
+    },
+    {
+      "nome": "Fazenda Rio Grande",
+      "eixo": 7,
+      "papel": "porta",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 18
+    },
+    {
+      "nome": "São José dos Pinhais",
+      "eixo": 7,
+      "papel": "porta",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 37
+    },
+    {
+      "nome": "Araucária",
+      "eixo": 7,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Cerro Azul",
+      "eixo": 7,
+      "papel": "trecho",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 8
+    },
+    {
+      "nome": "Piraquara",
+      "eixo": 7,
+      "papel": "trecho",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Adrianópolis",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Almirante Tamandaré",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Pinhais",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Cianorte",
+      "eixo": 8,
+      "papel": "trecho",
+      "fase": "Fase 1b",
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Loanda",
+      "eixo": 8,
+      "papel": "trecho",
+      "fase": "Fase 1b",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Paranavaí",
+      "eixo": 8,
+      "papel": "trecho",
+      "fase": "Fase 1b",
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": false,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Porto Rico",
+      "eixo": 8,
+      "papel": "trecho",
+      "fase": "Fase 1b",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Umuarama",
+      "eixo": 8,
+      "papel": "trecho",
+      "fase": "Fase 1b",
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Ivaiporã",
+      "eixo": 9,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 14
+    },
+    {
+      "nome": "Pitanga",
+      "eixo": 9,
+      "papel": "trecho",
+      "fase": "Fase 4",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 13
+    }
+  ]
+}

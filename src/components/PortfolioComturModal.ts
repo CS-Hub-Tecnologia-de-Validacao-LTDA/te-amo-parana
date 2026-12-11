@@ -183,11 +183,12 @@ export class PortfolioComturModal {
             <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 97 municípios), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
-            <strong>Implantação por fases (32 cidades, 7 eixos territoriais e 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            <strong>Implantação por fases (mapa com 32 cidades e 7 eixos territoriais, numa rede de 62 cidades em 9 eixos que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
             <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais, com sequências didáticas completas para fundamental e médio);
             <strong>Fase 2</strong> (Eixo 1 — Porto e Serra do Mar, Eixo 7 — Grande Curitiba e Eixo 3 — Caminhos do Peabiru em modo leitura);
             <strong>Fase 3</strong> (Eixo 6 — Oeste, Lago e Fronteira com o Sudoeste);
             <strong>Fase 4</strong> (Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu).
+            As 30 cidades novas da rede e os Eixos 8 (Noroeste) e 9 (Vale do Ivaí) entram primeiro com o acervo de pesquisas, na aba Para a escola.
           </p>
           <div class="comtur-strip-editorial" aria-label="Indicadores do guia">
             <div class="strip-metric"><strong>${ATRATIVOS.length}</strong><span>Lugares mapeados</span></div>
@@ -307,7 +308,7 @@ export class PortfolioComturModal {
               <label>
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
-                  <option value="">Atlas do Paraná — 32 cidades e 7 eixos (${ATRATIVOS.length} lugares)</option>
+                  <option value="">Atlas do Paraná — 32 cidades no mapa e 7 eixos (${ATRATIVOS.length} lugares)</option>
                   <optgroup label="Abrir direto em um dos 7 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>

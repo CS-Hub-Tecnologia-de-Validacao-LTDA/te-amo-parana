@@ -66,9 +66,17 @@
   {
     "id": "rede-academica-pr",
     "categoria": "bibliografia",
-    "titulo": "Levantamento de 570 Trabalhos Catalogados (Universidades Públicas, Privadas e INPI)",
+    "titulo": "Levantamento de 957 Trabalhos Catalogados (Universidades Públicas, Privadas e INPI)",
     "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), além de registros do INPI",
-    "descricao": "Levantamento de 570 trabalhos catalogados em 32 cidades paranaenses: 299 prontos (93 texto-base + 206 leitura complementar), 128 prontos com restrições de cuidado comunitário/autoral e 143 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
+    "descricao": "Levantamento de 957 trabalhos catalogados nas cidades da rede de 62 cidades (Londrina tem base própria no Te Amo Londrina): 455 prontos (132 texto-base + 323 leitura complementar), 252 prontos com restrições de cuidado comunitário/autoral e 250 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
+  },
+  {
+    "id": "territorios-turismo-pr",
+    "categoria": "bibliografia",
+    "titulo": "Territórios do Turismo do Paraná (Decreto Estadual nº 10.256/2025)",
+    "autoria": "Secretaria de Estado do Turismo do Paraná (SETU)",
+    "descricao": "Página oficial que estabelece 18 territórios turísticos e lista os municípios de cada um; base da aba Rede & Territórios. O Sul do Paraná aparece como território a ser implementado em 2025. Consultada em 11/12/2026.",
+    "url": "https://www.turismo.pr.gov.br/Pagina/Territorios-do-Turismo-do-Parana"
   },
   {
     "id": "agenda-2030-onu",
