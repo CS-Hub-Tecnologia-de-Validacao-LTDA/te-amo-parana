@@ -1,5 +1,6 @@
 import './maplibre-minimal.css';
 import './style.css';
+import './styles/caderno.css';
 import { FichaAtrativo } from './components/FichaAtrativo';
 import { ehErroDeChunk, tentarRecarregarPorNovaVersao } from './lib/chunkRecovery';
 
@@ -32,6 +33,7 @@ import {
   ATRATIVOS_COM_FOTO,
   ATRATIVOS_IDS,
   ATRATIVOS_POR_ID,
+  FOTOS_POR_ID,
   CATEGORIAS,
   CATEGORIAS_POR_ID,
   REGIOES,
@@ -290,7 +292,7 @@ async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<voi
   }
 }
 
-async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<void> {
+async function abrirGaleria(fotoInicial: FotoRegistro | null = null, ensaio?: string): Promise<void> {
   try {
     if (!galeriaModalPromise) {
       galeriaModalPromise = import('./components/GaleriaModal').then(
@@ -304,7 +306,7 @@ async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<vo
       );
     }
     const inst = await galeriaModalPromise;
-    inst.abrir(fotoInicial);
+    inst.abrir(fotoInicial, ensaio);
   } catch (err) {
     galeriaModalPromise = null;
     if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
@@ -985,7 +987,7 @@ function renderizarAbaRoteiros(): void {
 
   elPainelConteudo.innerHTML = `
     <div class="roteiros-intro">
-      <p>Rotas integrando o Paraná de leste a oeste e circuitos regionais prontos. Trace no mapa ou abra direto no Google Maps:</p>
+      <p>Uma tarde por perto ou uma viagem pelo estado? Escolha um percurso para ver suas paradas.</p>
       <div class="roteiros-escala-filtros" role="group" aria-label="Filtrar por escala da rota">
         <button type="button" class="chip-mini ${estado.filtroEscalaRoteiro === 'todos' ? 'is-active' : ''}" aria-pressed="${estado.filtroEscalaRoteiro === 'todos'}" data-escala="todos">
           Todas (${ROTEIROS.length})
@@ -1001,6 +1003,7 @@ function renderizarAbaRoteiros(): void {
     <div class="roteiros-lista">
       ${filtrados.map((r) => {
         const ativo = estado.roteiroAtivoId === r.id;
+        const capa = r.paradas.map(id => ATRATIVOS_POR_ID.get(id)).map(a => a && fotoDoAtrativo(a)).find(Boolean);
         const estudo = r.somenteLeitura || r.paradas.some((id) => ATRATIVOS_POR_ID.get(id)?.modoLeitura);
         const urlMaps = estudo ? null : urlRoteiroGoogleMaps(r);
         const concluidas = r.paradas.filter((id) => Boolean(estado.passaporte.visitados[id])).length;
@@ -1013,6 +1016,10 @@ function renderizarAbaRoteiros(): void {
 
         return `
           <article class="roteiro-card ${ativo ? 'is-active' : ''}" style="--rot-cor: ${r.cor}">
+            ${capa ? `<button class="rota-capa" type="button" data-capa="${escapeHtml(capa.id)}" aria-label="Ver foto e créditos. ${escapeHtml(capa.legenda)}">
+              <img loading="lazy" src="./${escapeHtml(capa.arquivo)}" alt="${escapeHtml(capa.legenda)}" />
+              <span>${escapeHtml(capa.autor)} · ${escapeHtml(capa.licenca)} · adaptada</span>
+            </button>` : ''}
             <div class="roteiro-topo-badges">
               <span class="roteiro-escala-badge ${ehEstadual ? 'is-estadual' : 'is-regional'}">${escapeHtml(etiquetaEscala)}</span>
             </div>
@@ -1338,7 +1345,15 @@ function inicializarEventosGlobais(): void {
 
   // Boas-vindas opcionais na 1ª visita
   const params = new URLSearchParams(window.location.search);
-  const temDeepLink =
+  elPainelConteudo.addEventListener('click', ev => {
+    const capa = (ev.target as HTMLElement).closest<HTMLButtonElement>('[data-capa]');
+    if (capa) void abrirGaleria(FOTOS_POR_ID.get(capa.dataset.capa || '') || null);
+  });
+  const abreAlbum = params.has('foto') || params.has('olhares') || params.has('galeria');
+  if (abreAlbum && !params.has('lugar') && !params.has('aula') && !params.has('roteiro')) {
+    void abrirGaleria(FOTOS_POR_ID.get(params.get('foto') || '') || null, params.get('olhares') || undefined);
+  }
+  const temDeepLink = abreAlbum ||
     params.has('lugar') || params.has('roteiro') || params.has('regiao') || params.has('aula') || params.get('escola') === '1';
   async function abrirMinhaCidade(id?: string) {
     const abrir = await import('./components/MinhaCidade');
@@ -1360,7 +1375,7 @@ function inicializarEventosGlobais(): void {
       const { montarTravessia } = await import('./components/Travessia');
       abrirViagem ??= montarTravessia(travessia, {
         lugar: (a) => selecionarAtrativo(a, true),
-        galeria: (f) => void abrirGaleria(f),
+        galeria: (f, ensaio) => void abrirGaleria(f, ensaio),
         aula: (aula) => void abrirEscola({ aba: 'aulas', aula }),
         municipios: () => void abrirMinhaCidade(),
       });

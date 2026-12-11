@@ -781,3 +781,24 @@ test('Minha cidade inclui as 399 opções do IBGE e todas as cidades com ficha',
   const aulas = new Set(lerJson('src/data/aulas.json').map(a => a.id));
   for (const e of lerJson('src/data/travessia.json')) assert.ok(e.aula === 'livre' || aulas.has(e.aula));
 });
+
+test('Dois olhares conserva a autoria e o endereço das imagens entre os atlas', () => {
+  const olhares = lerJson('src/data/olhares.json');
+  const porId = new Map(lerJson('src/data/fotos.json').fotos.map(f => [f.id, f]));
+  assert.equal(new Set(olhares.map(e => e.slug)).size, olhares.length);
+  assert.ok(olhares.length >= 8);
+  for (const ensaio of olhares) {
+    assert.equal(ensaio.imagens.length, 2);
+    assert.ok(ensaio.titulo && ensaio.pergunta);
+    const local = ensaio.imagens[0];
+    const ficha = porId.get(local.id);
+    assert.ok(ficha, local.id);
+    for (const campo of ['espaco','arquivo','legenda','autor','dataTexto','licenca','licencaUrl','origem','alterada']) {
+      assert.equal(local[campo], ficha[campo], local.id + ' ' + campo);
+    }
+    for (const f of ensaio.imagens) {
+      assert.match(f.arquivo, /^fotos\/[\w.-]+\.webp$/);
+      assert.match(f.origem, /^https:\/\//);
+    }
+  }
+});

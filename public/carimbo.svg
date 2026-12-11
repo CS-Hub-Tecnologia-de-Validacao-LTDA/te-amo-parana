@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" stroke="#126052" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <path id="norte" d="M20 81a60 60 0 0 1 120 0"/>
+  <path id="sul" d="M10 80a70 70 0 0 0 140 0"/>
+  <clipPath id="b"><circle cx="80" cy="80" r="51"/></clipPath>
+ </defs>
+ <circle cx="80" cy="80" r="76" stroke-width="2.8"/>
+ <circle cx="80" cy="80" r="72.5" stroke-width=".8" stroke-dasharray="1 2"/>
+ <circle cx="80" cy="80" r="53"/>
+ <g font-family="Georgia,serif" font-weight="bold" font-size="16" letter-spacing="3.1" text-anchor="middle" fill="#126052" stroke="none">
+  <text><textPath href="#norte" startOffset="50%">TE AMO PARANÁ</textPath></text>
+  <text font-size="14" letter-spacing="3.5"><textPath href="#sul" startOffset="50%">SUL DO BRASIL</textPath></text>
+  <path d="m17 75 1.6 4.4 4.4 1.6-4.4 1.6L17 87l-1.6-4.4L11 81l4.4-1.6ZM143 75l1.6 4.4 4.4 1.6-4.4 1.6L143 87l-1.6-4.4L137 81l4.4-1.6Z"/>
+ </g>
+ <g clip-path="url(#b)">
+<circle cx="99" cy="68" r="14" stroke="none" fill="#da6836"/>
+  <path d="M18 96Q32 93 54 82L83 94 118 78 144 89M16 92Q50 96 68 105Q101 87 139 91M31 107Q87 102 139 123M42 112Q79 107 127 126M34 119Q61 114 96 129M41 126Q64 122 74 131M80 103Q102 96 142 99M91 107Q113 102 139 105M103 110Q118 108 134 111"/>
+  <path d="M65 105 64 50h3l2 55Z" fill="#126052"/>
+  <path d="M65 76C41 72 43 59 34 59Q44 60 51 68Q55 70 65 71M65 67Q59 52 46 49C55 48 60 53 63 59M66 68C74 50 84 58 96 42Q95 51 86 56C79 60 73 61 67 72M67 76Q83 75 88 62Q85 80 67 79"/>
+  <path d="M22 58Q25 53 32 54Q35 50 40 54L47 54L48 58L56 61L43 63L27 61ZM32 49Q37 42 44 43L49 40L56 43L62 51L40 51ZM51 42Q54 35 61 36L66 32L79 35L83 42L71 45L75 49L59 52ZM75 49L80 44L86 44L90 41L100 42L104 46L97 47L92 51ZM72 63Q78 58 86 60Q91 56 94 59L99 63L81 66Z" fill="#126052" stroke-width="1"/>
+ </g>
+</svg>
