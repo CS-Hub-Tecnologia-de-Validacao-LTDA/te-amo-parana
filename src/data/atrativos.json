@@ -4323,5 +4323,875 @@
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "fbl-torre-concatedral-foto",
     "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "apu-cidade-alta-leitura",
+    "nome": "Apucarana — memória da Cidade Alta (Modo Leitura)",
+    "nomeCurto": "Apucarana (Leitura)",
+    "cidade": "Apucarana",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.46108,
+      -23.55253
+    ],
+    "endereco": "Centro urbano de Apucarana — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1944",
+    "resumo": "Emancipada em 1944 sobre o traçado da companhia colonizadora, Apucarana é chamada de Cidade Alta por ficar num espigão a cerca de 988 m de altitude.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "cp-catedral-cristo-rei",
+    "nome": "Catedral Diocesana Cristo Rei",
+    "nomeCurto": "Catedral Cristo Rei",
+    "cidade": "Cornélio Procópio",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.65078,
+      -23.18229
+    ],
+    "endereco": "Centro, Cornélio Procópio (localização pelo OpenStreetMap)",
+    "anoMarco": "1943-1948",
+    "resumo": "A nova matriz de Cornélio Procópio foi construída de 1943 a 1948 em estilo neorromânico com influência bizantina e virou catedral em 1973, com a criação da diocese.",
+    "horarios": "Templo religioso: confirmar horários de missas e de visita com a paróquia",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cp-antiga-estacao",
+    "nome": "Antiga estação ferroviária de Cornélio Procópio",
+    "nomeCurto": "Estação de Cornélio Procópio",
+    "cidade": "Cornélio Procópio",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.65099,
+      -23.17969
+    ],
+    "endereco": "Av. Marechal Deodoro da Fonseca — Cornélio Procópio (localização pelo OpenStreetMap)",
+    "anoMarco": "1930",
+    "resumo": "A ferrovia São Paulo-Paraná chegou em 01/12/1930 e a estação ficou a cerca de 300 m do alinhamento da Avenida 15 de Novembro; por um tempo a cidade foi fim de linha.",
+    "horarios": "Área externa; o transporte de passageiros acabou até meados dos anos 1980, confirmar o uso atual do prédio na prefeitura",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "iba-praca-julio-farah",
+    "nome": "Praça Júlio Farah",
+    "nomeCurto": "Praça Júlio Farah",
+    "cidade": "Ibaiti",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "lazer",
+    "coords": [
+      -50.19067,
+      -23.85019
+    ],
+    "endereco": "Centro, Ibaiti (localização pelo OpenStreetMap)",
+    "anoMarco": "2016 (inventário)",
+    "resumo": "Praça do centro de Ibaiti com 83 palmeiras, segundo o Plano Municipal de Arborização Urbana (2016), que contou 4.216 árvores de 111 espécies na cidade.",
+    "horarios": "Praça pública; a fonte não informa horários",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "wb-espaco-chico-ferreira",
+    "nome": "Espaço de Lazer Chico Ferreira (antiga estação)",
+    "nomeCurto": "Antiga estação de Wenceslau Braz",
+    "cidade": "Wenceslau Braz",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.80299,
+      -23.88
+    ],
+    "endereco": "Rua 7 de Setembro — Wenceslau Braz (localização pelo OpenStreetMap)",
+    "anoMarco": "1919",
+    "resumo": "A estação do Ramal do Paranapanema abriu em 01/01/1919; depois do fim da ferrovia, o local virou o Espaço de Lazer Chico Ferreira, inaugurado em 2011, que mantém trilhos e a rampa da plataforma.",
+    "horarios": "Espaço público de lazer; a fonte não informa horários",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pnh-parque-da-ciencia",
+    "nome": "Parque da Ciência Newton Freire Maia",
+    "nomeCurto": "Parque da Ciência",
+    "cidade": "Pinhais",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "cultura",
+    "coords": [
+      -49.12181,
+      -25.38002
+    ],
+    "endereco": "Estrada da Graciosa, 7400 — Canguiri, Pinhais (APA do Iraí; endereço pelo OpenStreetMap)",
+    "anoMarco": "2002",
+    "resumo": "Museu de ciências ligado à SEED-PR, criado em 2002 no antigo parque de exposições agropecuárias, dentro da APA do Iraí; o acervo se organiza em quatro temas e cinco pavilhões.",
+    "horarios": "Visitas guiadas por monitores; confirmar horários e agendamento de turmas com o Parque (SEED-PR)",
+    "tempoVisita": "Sob agendamento educativo",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "adr-pe-lauraceas-leitura",
+    "nome": "Parque Estadual das Lauráceas (Modo Leitura)",
+    "nomeCurto": "PE das Lauráceas (Leitura)",
+    "cidade": "Adrianópolis",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -48.67097,
+      -24.84855
+    ],
+    "endereco": "Adrianópolis — unidade de conservação estadual (pino de referência pelo OpenStreetMap; sem visitação aberta)",
+    "anoMarco": "1979",
+    "resumo": "Criado pelo Decreto Estadual 729, de 27/06/1979, e ampliado até cerca de 27.524 ha; o plano de manejo o descreve como o maior parque estadual do Paraná, com cavernas, cachoeiras e nascentes.",
+    "horarios": "Sem visitação aberta ao público: qualquer visita depende de autorização do órgão ambiental estadual (IAT)",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS15",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "pal-rvs-campos-de-palmas",
+    "nome": "Refúgio de Vida Silvestre dos Campos de Palmas (Modo Leitura)",
+    "nomeCurto": "Campos de Palmas (Leitura)",
+    "cidade": "Palmas",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -51.60001,
+      -26.52572
+    ],
+    "endereco": "Palmas e General Carneiro — unidade federal de conservação (pino de referência pelo OpenStreetMap)",
+    "anoMarco": "2006",
+    "resumo": "Unidade federal de proteção integral criada em 03/04/2006, com cerca de 16.582 ha em Palmas e General Carneiro, para proteger campos nativos dentro da floresta com araucária, banhados e várzeas.",
+    "horarios": "Proteção integral: educação ambiental e turismo só de forma controlada; confirmar as regras com o ICMBio",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS15",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "cia-cinturao-verde",
+    "nome": "Parque Municipal Cinturão Verde",
+    "nomeCurto": "Cinturão Verde",
+    "cidade": "Cianorte",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "natureza",
+    "coords": [
+      -52.61817,
+      -23.67667
+    ],
+    "endereco": "Área urbana de Cianorte — módulos de mata (localização pelo OpenStreetMap)",
+    "anoMarco": "2000",
+    "resumo": "Criado pela Lei Municipal 2.067, de 28/04/2000, o parque reúne cinco módulos de mata (Uruçora/Perobas, Cristalino, Mandhuy, Fantasminha e Corujinha) que contornam parte da área urbana.",
+    "horarios": "Unidade de conservação municipal; confirmar trilhas e horários abertos na Prefeitura de Cianorte",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 8 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "umu-praca-santos-dumont",
+    "nome": "Praça Santos Dumont (Praça dos Bancos)",
+    "nomeCurto": "Praça Santos Dumont",
+    "cidade": "Umuarama",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.31162,
+      -23.76211
+    ],
+    "endereco": "Centro, Umuarama (localização pelo OpenStreetMap)",
+    "anoMarco": "1972",
+    "resumo": "A maior rotatória do plano de Umuarama, com cerca de 12.000 m², foi projetada pelo arquiteto Ícaro de Castro Mello e inaugurada em 31/01/1972; tem um obelisco sobre espelho d'água.",
+    "horarios": "Praça pública; a fonte não informa horários",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "loa-matriz-aparecida",
+    "nome": "Igreja Matriz Nossa Senhora Aparecida (Loanda)",
+    "nomeCurto": "Matriz de Loanda",
+    "cidade": "Loanda",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.1328,
+      -22.92929
+    ],
+    "endereco": "Rua Castro Alves — Loanda (localização pelo OpenStreetMap)",
+    "anoMarco": "Anos 1950",
+    "resumo": "Os registros de casamento da matriz de 1955 a 1960 são fonte de uma pesquisa (UFU) sobre os trabalhadores nortistas que derrubaram a mata e trabalharam no café do Noroeste.",
+    "horarios": "Templo religioso: confirmar horários com a paróquia",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pvi-projeto-memoria",
+    "nome": "Projeto Memória do Noroeste (Unespar, Paranavaí)",
+    "nomeCurto": "Projeto Memória (Paranavaí)",
+    "cidade": "Paranavaí",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "cultura",
+    "coords": [
+      -52.4712,
+      -23.05017
+    ],
+    "endereco": "Unespar, Av. Gabriel Esperidião — Paranavaí (localização pelo OpenStreetMap)",
+    "anoMarco": "1998",
+    "resumo": "Criado em 1998 no Departamento de História da antiga Fafipa, hoje Unespar de Paranavaí, o projeto arquiva entrevistas com moradores antigos, histórias municipais, documentos pessoais e fotos de família.",
+    "horarios": "Acervo de pesquisa universitário; confirmar com a Unespar se e como pode ser consultado",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 8 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "ibp-museu-do-cafe",
+    "nome": "Museu do Café (antiga estação de Ibiporã)",
+    "nomeCurto": "Museu do Café",
+    "cidade": "Ibiporã",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.04356,
+      -23.27127
+    ],
+    "endereco": "Rua São Vicente de Paulo — Centro, Ibiporã (localização pelo OpenStreetMap)",
+    "anoMarco": "1936",
+    "resumo": "A estação de madeira abriu em 15/07/1936; o prédio de alvenaria que a substituiu por volta de 1952 é o único da cidade tombado pelo Estado e, restaurado de 2010 a 2012, reabriu como Museu do Café.",
+    "horarios": "Confirmar horários de visita do museu com a Prefeitura de Ibiporã",
+    "tempoVisita": "45 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cl-rondinha-leitura",
+    "nome": "Rondinha: colônia italiana de Campo Largo (Modo Leitura)",
+    "nomeCurto": "Rondinha (Leitura)",
+    "cidade": "Campo Largo",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -49.47796,
+      -25.44719
+    ],
+    "endereco": "Bairro Rondinha, Campo Largo — referência territorial (pino no bairro, não marca um imóvel)",
+    "anoMarco": "1878",
+    "resumo": "Rondinha foi uma das cinco colônias de imigrantes italianos de Campo Largo, com Antônio Rebouças, Mariana, Campina e Caratuva, e sede da paróquia de São Sebastião.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "ivp-largo-dom-pedro",
+    "nome": "Largo Dom Pedro II e memória do Sapecado",
+    "nomeCurto": "Largo Dom Pedro II",
+    "cidade": "Ivaiporã",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "cultura",
+    "coords": [
+      -51.6713,
+      -24.24543
+    ],
+    "endereco": "Centro, Ivaiporã (localização pelo OpenStreetMap)",
+    "anoMarco": "1960",
+    "resumo": "A primeira capela de madeira da cidade ficava onde hoje é o Largo Dom Pedro II; Ivaiporã, antes chamada Sapecado, foi criada em 25/07/1960, desmembrada de Manoel Ribas.",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "ara-estacao-e-avenida",
+    "nome": "Antiga estação e avenida central de Arapongas",
+    "nomeCurto": "Estação de Arapongas",
+    "cidade": "Arapongas",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.42922,
+      -23.41511
+    ],
+    "endereco": "Rua Rouxinol — Arapongas (localização pelo OpenStreetMap)",
+    "anoMarco": "1935",
+    "resumo": "Fundada por volta de 1935, Arapongas tem uma avenida central de 20 m de largura que nasce obliquamente diante da estação e se abre em avenidas radiais, no motivo do tridente.",
+    "horarios": "Área externa; confirmar o uso atual do prédio da estação na prefeitura",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "tb-monte-alegre-leitura",
+    "nome": "Telêmaco Borba — memória da Fazenda Monte Alegre (Modo Leitura)",
+    "nomeCurto": "Telêmaco Borba (Leitura)",
+    "cidade": "Telêmaco Borba",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -50.6318,
+      -24.32829
+    ],
+    "endereco": "Centro urbano de Telêmaco Borba — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1964",
+    "resumo": "A cidade nasceu da colonização da Fazenda Monte Alegre pela Klabin a partir dos anos 1930, como cidade de empresa, com a vila operária de Harmonia e a Cidade Nova; a emancipação veio em 1964.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "goi-cafe-e-cooperativa",
+    "nome": "Goioerê — café, geada e cooperativa (Modo Leitura)",
+    "nomeCurto": "Goioerê (Leitura)",
+    "cidade": "Goioerê",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "rural",
+    "coords": [
+      -53.02506,
+      -24.18519
+    ],
+    "endereco": "Centro urbano de Goioerê — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1955",
+    "resumo": "A ocupação começou em 1950 com a família Scarpari; o município foi criado em 1955, cresceu com café, menta e algodão e mudou depois da geada negra de 18/07/1975.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 3 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "iri-cine-theatro-leitura",
+    "nome": "Irati — Cine Theatro Central e imigração polonesa (Modo Leitura)",
+    "nomeCurto": "Irati (Leitura)",
+    "cidade": "Irati",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "cultura",
+    "coords": [
+      -50.64929,
+      -25.46966
+    ],
+    "endereco": "Centro urbano de Irati — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1920",
+    "resumo": "O Cine Theatro Central, fundado pelo imigrante polonês João Wasilewski, foi inaugurado em 28/08/1920 e fechou em 1983; o prédio virou loja porque não foi reconhecido como patrimônio a tempo.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 4 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "cmb-estrada-mestre-leitura",
+    "nome": "Cambé — Nova Dantzig e a Estrada Mestre (Modo Leitura)",
+    "nomeCurto": "Cambé (Leitura)",
+    "cidade": "Cambé",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.27796,
+      -23.2782
+    ],
+    "endereco": "Centro urbano de Cambé — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "Anos 1920",
+    "resumo": "Cambé nasceu como Nova Dantzig no projeto da companhia colonizadora de meados dos anos 1920; dentro da cidade, a Estrada Mestre se chamou Rua Alemanha e, na Segunda Guerra, virou Rua Belo Horizonte.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "ach-colonizacao-leitura",
+    "nome": "Assis Chateaubriand — memória da colonização (Modo Leitura)",
+    "nomeCurto": "Assis Chateaubriand (Leitura)",
+    "cidade": "Assis Chateaubriand",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -53.51205,
+      -24.40548
+    ],
+    "endereco": "Centro urbano de Assis Chateaubriand — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1966",
+    "resumo": "O antigo distrito de Tupãssi, em Toledo, virou município em 1966 com o nome do jornalista Assis Chateaubriand; a colonização foi feita pela Colonizadora Norte do Paraná, com 10 alqueires paulistas por colono.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS10",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "lds-curso-normal-leitura",
+    "nome": "Laranjeiras do Sul — Território do Iguaçu e o Curso Normal (Modo Leitura)",
+    "nomeCurto": "Laranjeiras do Sul (Leitura)",
+    "cidade": "Laranjeiras do Sul",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.41501,
+      -25.40732
+    ],
+    "endereco": "Centro urbano de Laranjeiras do Sul — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1946",
+    "resumo": "Como Iguaçu, capital do Território Federal do Iguaçu, a cidade recebeu em abril de 1946 o Curso Normal Regional, com 90 selecionados entre 103 candidatos.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "pb-levante-1957-leitura",
+    "nome": "Pato Branco — o levante de 1957 (Modo Leitura)",
+    "nomeCurto": "Pato Branco (Leitura)",
+    "cidade": "Pato Branco",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.67125,
+      -26.2296
+    ],
+    "endereco": "Centro urbano de Pato Branco — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1957",
+    "resumo": "Em 9/10/1957 a Rádio Colmeia chamou colonos e posseiros à praça de Pato Branco e formou-se uma Junta Governativa; no dia seguinte houve piquetes nas estradas e o comércio fechou.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS10",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "dv-terra-e-colonizacao-leitura",
+    "nome": "Dois Vizinhos — terra e colonização (Modo Leitura)",
+    "nomeCurto": "Dois Vizinhos (Leitura)",
+    "cidade": "Dois Vizinhos",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "rural",
+    "coords": [
+      -53.05544,
+      -25.74647
+    ],
+    "endereco": "Centro urbano de Dois Vizinhos — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1962-1973",
+    "resumo": "Ocupada antes por caboclos, a área foi colonizada a partir de 1940 por gaúchos e catarinenses; o GETSOP emitiu 6.492 títulos de terra no município entre 1962 e 1973.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "arc-colonia-e-emancipacao-leitura",
+    "nome": "Araucária — memória da colônia e da emancipação (Modo Leitura)",
+    "nomeCurto": "Araucária (Leitura)",
+    "cidade": "Araucária",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "cultura",
+    "coords": [
+      -49.40512,
+      -25.58611
+    ],
+    "endereco": "Centro urbano de Araucária — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1890",
+    "resumo": "Antiga Tindiquera, Araucária se emancipou pelo Decreto estadual 40, de 11/02/1890; a colônia Thomaz Coelho (1876) teve Sociedades-Escola que juntavam ensino, teatro, música e técnica agrícola.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "cza-ponkan-leitura",
+    "nome": "Cerro Azul — Capital Nacional da Ponkan (Modo Leitura)",
+    "nomeCurto": "Cerro Azul (Leitura)",
+    "cidade": "Cerro Azul",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "rural",
+    "coords": [
+      -49.26152,
+      -24.82451
+    ],
+    "endereco": "Centro urbano de Cerro Azul — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "2025",
+    "resumo": "A Indicação de Procedência Cerro Azul foi concedida em 29/07/2025 para a tangerina ponkan; a diferença de temperatura entre dia e noite, o relevo e o solo dão uma fruta mais doce e firme.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS12"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "piq-mananciais-leitura",
+    "nome": "Piraquara — mananciais e Colônia Santa Maria do Novo Tirol (Modo Leitura)",
+    "nomeCurto": "Piraquara (Leitura)",
+    "cidade": "Piraquara",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -49.06045,
+      -25.44233
+    ],
+    "endereco": "Centro urbano de Piraquara — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1878",
+    "resumo": "Piraquara tem 93% do território em área de manancial; a Colônia Imperial Santa Maria do Novo Tirol foi criada em 1878, perto dos mananciais da Serra do Mar.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS15",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "at-tranqueira-leitura",
+    "nome": "Almirante Tamandaré — Tranqueira e escolas rurais (Modo Leitura)",
+    "nomeCurto": "Almirante Tamandaré (Leitura)",
+    "cidade": "Almirante Tamandaré",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "cultura",
+    "coords": [
+      -49.29978,
+      -25.3133
+    ],
+    "endereco": "Centro urbano de Almirante Tamandaré — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "Século XIX",
+    "resumo": "No século XIX a Tranqueira, hoje bairro de Almirante Tamandaré, era entreposto e pouso de tropeiros que levavam rebanhos do Vale do Ribeira até Curitiba.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "pit-campo-e-serrarias-leitura",
+    "nome": "Pitanga — erva-mate, porcos e serrarias (Modo Leitura)",
+    "nomeCurto": "Pitanga (Leitura)",
+    "cidade": "Pitanga",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "rural",
+    "coords": [
+      -51.75924,
+      -24.75768
+    ],
+    "endereco": "Centro urbano de Pitanga — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1930-2017",
+    "resumo": "Com 74 entrevistas de camponeses, uma pesquisa conta os ciclos do campo de Pitanga: o declínio da erva-mate por volta de 1930, as safras de porcos, 117 serrarias entre 1935 e 1974 e a chegada da soja.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 9 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "sar-memoria-migrantes-leitura",
+    "nome": "Sarandi — memória dos migrantes (Modo Leitura)",
+    "nomeCurto": "Sarandi (Leitura)",
+    "cidade": "Sarandi",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.87602,
+      -23.44412
+    ],
+    "endereco": "Centro urbano de Sarandi — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1981",
+    "resumo": "Fundado pela companhia colonizadora em 1948 com 40 quadras, o patrimônio de Sarandi, hoje Sarandi Velho, recebeu o primeiro trem em 1954; o município se emancipou em 14/10/1981.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "pr-pescadores-rio-parana-leitura",
+    "nome": "Porto Rico — pescadores e o Rio Paraná (Modo Leitura)",
+    "nomeCurto": "Porto Rico (Leitura)",
+    "cidade": "Porto Rico",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "natureza",
+    "coords": [
+      -53.26773,
+      -22.77474
+    ],
+    "endereco": "Centro urbano de Porto Rico — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1982/83",
+    "resumo": "Porto Rico fica entre a foz do Paranapanema e o reservatório de Itaipu, num trecho do Rio Paraná que a pesquisa, citando Agostinho e Zalewski (1996), descreve como o único sem barragem em território brasileiro.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS15",
+      "ODS8"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 8 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
   }
 ]

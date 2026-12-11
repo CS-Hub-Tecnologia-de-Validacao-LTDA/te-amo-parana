@@ -104,5 +104,35 @@
     ],
     "zoom": 8.5,
     "nomePill": "Iguaçu"
+  },
+  {
+    "id": "eixo-8-noroeste",
+    "eixoNumero": 8,
+    "faseLabel": "Fase 1b",
+    "nome": "Eixo 8 — Noroeste: Arenito, Colonização e Rio Paraná",
+    "nomeCurto": "Noroeste",
+    "cor": "#2F5D8C",
+    "resumo": "Cianorte, Loanda, Paranavaí, Porto Rico e Umuarama — cidades planejadas por companhia colonizadora, matas urbanas, o Rio Paraná e a memória dos trabalhadores que derrubaram a mata.",
+    "centro": [
+      -52.96,
+      -23.24
+    ],
+    "zoom": 8.3,
+    "nomePill": "Noroeste"
+  },
+  {
+    "id": "eixo-9-vale-ivai",
+    "eixoNumero": 9,
+    "faseLabel": "Fase 4",
+    "nome": "Eixo 9 — Centro: Vale do Ivaí",
+    "nomeCurto": "Vale do Ivaí",
+    "cor": "#8A2D52",
+    "resumo": "Ivaiporã e Pitanga — ocupação do Vale do Ivaí, campo camponês, serrarias e memória dos conflitos pela terra.",
+    "centro": [
+      -51.72,
+      -24.5
+    ],
+    "zoom": 9.0,
+    "nomePill": "Ivaí"
   }
 ]
