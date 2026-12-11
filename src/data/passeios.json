@@ -1,0 +1,233 @@
+[
+  {
+    "id": "porto-serra-do-mar",
+    "grupo": "Até 3 dias",
+    "tempo": "2 a 3 dias",
+    "capa": "pgu-centro-historico-foto",
+    "titulo": "Da serra ao cais",
+    "convite": "A Graciosa desce entre as árvores. Em Antonina, procure a estação. Em Paranaguá, siga com os olhos as fachadas que o Itiberê vira de cabeça para baixo.",
+    "irma": "centro-historico-a-pe",
+    "outra": "A cidade a pé",
+    "pergunta": "Que cor o Itiberê devolveu às casas da Rua da Praia?"
+  },
+  {
+    "id": "caminho-das-tropas",
+    "grupo": "Até 3 dias",
+    "tempo": "2 a 3 dias",
+    "capa": "tbg-canion-guartela-foto",
+    "titulo": "No alto dos Campos Gerais",
+    "convite": "Da Lapa ao Guartelá, pare diante dos arenitos de Vila Velha. Depois, compare a escala das pedras com a das pás do moinho de Castrolanda.",
+    "irma": "norte-colonial",
+    "outra": "Uma manhã ao norte",
+    "pergunta": "Se as pedras de Vila Velha tivessem nomes seus, como se chamariam?"
+  },
+  {
+    "id": "linha-do-cafe-catedrais",
+    "grupo": "Até 3 dias",
+    "tempo": "2 dias",
+    "capa": "lnd-museu-de-arte-2026-nakai",
+    "titulo": "Pelos trilhos do café",
+    "convite": "Em Londrina, a antiga estação de trem e a rodoviária viraram museus. A cada parada, descubra o que ficou dos lugares onde se esperava uma partida. Maringá fecha a viagem.",
+    "irma": "centro-historico-a-pe",
+    "outra": "A cidade a pé",
+    "pergunta": "O que você levaria na mala se embarcasse nessa estação?"
+  },
+  {
+    "id": "cascavel-lago-cultura",
+    "grupo": "Até 3 dias",
+    "tempo": "1 dia",
+    "capa": "cac-lago-municipal",
+    "titulo": "Cascavel à beira do lago",
+    "convite": "Comece pelo encontro das avenidas. Depois das praças, da catedral e do teatro, procure o ponto em que o verde se duplica na água do lago.",
+    "irma": "orla-dos-lagos-bike",
+    "outra": "Uma volta no Igapó",
+    "pergunta": "Como se desenha o encontro de duas avenidas?"
+  },
+  {
+    "id": "foz-cataratas-fronteiras",
+    "grupo": "Até 3 dias",
+    "tempo": "2 a 3 dias",
+    "capa": "foz-cataratas-garganta",
+    "titulo": "O som de Foz",
+    "convite": "O que você escuta primeiro, as quedas ou as aves? Guarde um pouco de silêncio para o jardim do templo e volte à água diante de Itaipu.",
+    "irma": "parques-mata-atlantica",
+    "outra": "O barulho das folhas",
+    "pergunta": "Se você gravasse dez segundos de Foz, que som guardaria?"
+  },
+  {
+    "id": "ponta-grossa-geopatrimonio",
+    "grupo": "Até 3 dias",
+    "tempo": "1 a 2 dias",
+    "capa": "pg-buraco-padre-cach",
+    "titulo": "Por dentro da pedra",
+    "convite": "Em Ponta Grossa, olhe os telhados do centro e a cobertura da Estação Saudade. No Buraco do Padre, o teto é de pedra e a luz entra junto com a água.",
+    "irma": "expedicao-sul-rural",
+    "outra": "A estrada fica vermelha",
+    "pergunta": "Por onde entrou a luz? Trace o caminho dela."
+  },
+  {
+    "id": "curitiba-setor-parques",
+    "grupo": "Até 3 dias",
+    "tempo": "1 a 2 dias",
+    "capa": "cwb-opera-arame",
+    "titulo": "As curvas de Curitiba",
+    "convite": "Do vidro da estufa às armações da Ópera de Arame, leve uma pergunta para o caminho. Onde termina a construção e começa o jardim?",
+    "irma": "um-dia-em-londrina",
+    "outra": "Da estação ao lago",
+    "pergunta": "Desenhe uma linha que você encontrou tanto no jardim quanto no prédio."
+  },
+  {
+    "id": "eixo-norte-urbanismo",
+    "grupo": "Até 3 dias",
+    "tempo": "2 dias",
+    "capa": "lnd-lago-igapo-2-2026-prado",
+    "titulo": "Duas cidades sob as árvores",
+    "convite": "Siga as curvas do antigo terminal de Londrina até a margem do Igapó. Em Maringá, mude de escala e procure a catedral por entre as copas.",
+    "irma": "parques-mata-atlantica",
+    "outra": "O barulho das folhas",
+    "pergunta": "Que árvore você plantaria no caminho de casa?"
+  },
+  {
+    "id": "guarapuava-entre-rios-malte",
+    "grupo": "Até 3 dias",
+    "tempo": "1 a 2 dias",
+    "capa": "gpv-parque-lago",
+    "titulo": "As águas de Guarapuava",
+    "convite": "Comece entre araucárias. Compare o reflexo das luzes na Lagoa das Lágrimas com a linha da ponte no Parque do Lago. Em Entre Rios, entre na história das famílias suábias.",
+    "irma": "orla-dos-lagos-bike",
+    "outra": "Uma volta no Igapó",
+    "pergunta": "Desenhe a ponte e o que apareceu debaixo dela."
+  },
+  {
+    "id": "circuito-metropolitano-rmc",
+    "grupo": "Até 3 dias",
+    "tempo": "1 a 2 dias",
+    "capa": "clb-rodovia-uva",
+    "titulo": "À sombra das parreiras",
+    "convite": "A estrada da uva dá uma pista. Nas praças de Colombo e nos caminhos de São José dos Pinhais, procure o que as famílias trouxeram para o quintal e para a mesa.",
+    "irma": "norte-colonial",
+    "outra": "Uma manhã ao norte",
+    "pergunta": "Que sabor desse quintal você gostaria de levar para casa?"
+  },
+  {
+    "id": "aguas-e-geopatrimonio",
+    "grupo": "Viagem longa",
+    "tempo": "4 a 5 dias",
+    "capa": "gpv-salto-sao-francisco",
+    "titulo": "Por onde a água passa",
+    "convite": "Da gruta de Colombo à névoa das Cataratas, colecione os sons que a água faz ao atravessar a rocha, cair de uma borda ou repousar num lago.",
+    "irma": "orla-dos-lagos-bike",
+    "outra": "Uma volta no Igapó",
+    "pergunta": "Escreva três palavras para três sons de água."
+  },
+  {
+    "id": "rota-do-oeste-br277",
+    "grupo": "Viagem longa",
+    "tempo": "3 a 5 dias",
+    "capa": "foz-marco-tres-fronteiras",
+    "titulo": "De Curitiba à fronteira",
+    "convite": "A estufa do Jardim Botânico fica no começo. Do outro lado do estado, dois rios se encontram. Entre eles, reserve tempo para as pedras de Vila Velha e o lago de Cascavel.",
+    "irma": "expedicao-sul-rural",
+    "outra": "A estrada fica vermelha",
+    "pergunta": "Que mudança na paisagem faria você pedir para parar?"
+  },
+  {
+    "id": "terra-de-todas-as-gentes",
+    "grupo": "Viagem longa",
+    "tempo": "3 a 5 dias",
+    "capa": "cmb-parque-carambei",
+    "titulo": "O que viaja com a gente",
+    "convite": "Uma casa de troncos, uma cúpula de igreja, uma praça. Que lembranças de outros lugares as pessoas reconstruíram no Paraná?",
+    "irma": "terra-de-todas-as-gentes",
+    "outra": "Uma cidade, muitas casas",
+    "pergunta": "Que lugar do Paraná lembra um lugar distante? Por quê?"
+  },
+  {
+    "id": "sabores-vinho-cafe-malte",
+    "grupo": "Por tema",
+    "tempo": "Por região",
+    "capa": "cwb-mercado-municipal",
+    "titulo": "O Paraná à mesa",
+    "convite": "Comece com uma banca de mercado. De Colombo a Foz, escolha uma região e pergunte por um ingrediente que só se encontra ali.",
+    "irma": "capital-do-cafe-sabores",
+    "outra": "Da tulha à xícara",
+    "pergunta": "Anote o nome de quem lhe ensinou uma receita e o ingrediente que faz diferença."
+  },
+  {
+    "id": "fe-e-arquitetura-parana",
+    "grupo": "Por tema",
+    "tempo": "Por cidade",
+    "capa": "pru-sao-josafat",
+    "titulo": "Torres no horizonte",
+    "convite": "Uma igreja à beira do lago, uma cúpula em Prudentópolis, um templo em Foz. Escolha uma cidade e descubra de onde se vê o edifício pela primeira vez.",
+    "irma": "terra-de-todas-as-gentes",
+    "outra": "Uma cidade, muitas casas",
+    "pergunta": "Trace o contorno de uma torre sem tirar o lápis do papel."
+  },
+  {
+    "id": "memoria-negra-parana",
+    "grupo": "Por tema",
+    "tempo": "Por cidade",
+    "capa": "cwb-igreja-rosario",
+    "titulo": "Lugares da memória negra",
+    "convite": "Em Curitiba, procure o nome da igreja do Rosário. Em Londrina, conheça a escola da AROL no álbum do Dr. Oscar. Quem guardou as imagens que chegaram até nós?",
+    "irma": "rota-negra-e-indigena",
+    "outra": "Histórias sob os pés",
+    "pergunta": "Qual nome do álbum da AROL merece ser lembrado na sua escola?"
+  },
+  {
+    "id": "povos-indigenas-acervos",
+    "grupo": "Por tema",
+    "tempo": "Por acervo",
+    "capa": "lnd-museu-historico-2026-prado",
+    "titulo": "Quem conta essa história?",
+    "convite": "Entre Paranaguá e Londrina, leia as legendas dos museus. Procure o nome do povo, a autoria e as palavras de quem produziu o objeto.",
+    "irma": "rota-negra-e-indigena",
+    "outra": "Histórias sob os pés",
+    "pergunta": "O que você perguntaria a quem fez a peça?"
+  },
+  {
+    "id": "caminhos-do-peabiru-leitura",
+    "grupo": "Com a turma",
+    "tempo": "Leitura",
+    "capa": "cwb-museu-paranaense",
+    "titulo": "Os caminhos do Peabiru",
+    "convite": "Percorra os acervos da costa ao oeste e compare as pistas dos caminhos indígenas. O que um mapa consegue mostrar e o que fica nas narrativas?",
+    "irma": "rota-negra-e-indigena",
+    "outra": "Histórias sob os pés",
+    "pergunta": "Anote uma pista do mapa e uma pergunta que ele deixou em aberto."
+  },
+  {
+    "id": "noroeste-mata-e-rio",
+    "grupo": "Com a turma",
+    "tempo": "2 aulas",
+    "capa": "nlo-matriz-sao-pio-x",
+    "titulo": "Quando o rio vira horizonte",
+    "convite": "Praças, matas e portos do Noroeste. Investigue como a presença do rio muda o trabalho e o desenho das cidades.",
+    "irma": "orla-dos-lagos-bike",
+    "outra": "Uma volta no Igapó",
+    "pergunta": "Que trabalho deixaria de existir aqui se o rio mudasse de curso?"
+  },
+  {
+    "id": "vale-ivai-terra-trabalho",
+    "grupo": "Com a turma",
+    "tempo": "2 aulas",
+    "capa": "apu-vista-apucarana",
+    "titulo": "Quem fez a praça?",
+    "convite": "De Pitanga a Apucarana, leia a paisagem de cada praça. Que trabalhos aparecem nos monumentos e quais ficaram de fora?",
+    "irma": "centro-historico-a-pe",
+    "outra": "A cidade a pé",
+    "pergunta": "Para quem você faria um monumento nessa praça?"
+  },
+  {
+    "id": "conhecendo-o-parana",
+    "grupo": "Com a turma",
+    "tempo": "2 aulas",
+    "capa": "sms-pery-historico",
+    "titulo": "O Paraná pela janela",
+    "convite": "Saia do casario de Paranaguá, suba a bordo do vapor Pery pela fotografia e chegue aos trilhos de Londrina. Oito lugares para investigar como se viajava.",
+    "irma": "centro-historico-a-pe",
+    "outra": "A cidade a pé",
+    "pergunta": "Escolha uma janela. O que se via dela quando a viagem começava?"
+  }
+]
