@@ -183,16 +183,16 @@ export class PortfolioComturModal {
             <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 97 municípios), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
-            <strong>Implantação por fases (mapa com 32 cidades e 7 eixos territoriais, numa rede de 62 cidades em 9 eixos que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            <strong>Implantação por fases (mapa com a rede inteira de 62 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
             <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais, com sequências didáticas completas para fundamental e médio);
             <strong>Fase 2</strong> (Eixo 1 — Porto e Serra do Mar, Eixo 7 — Grande Curitiba e Eixo 3 — Caminhos do Peabiru em modo leitura);
             <strong>Fase 3</strong> (Eixo 6 — Oeste, Lago e Fronteira com o Sudoeste);
             <strong>Fase 4</strong> (Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu).
-            As 30 cidades novas da rede e os Eixos 8 (Noroeste) e 9 (Vale do Ivaí) entram primeiro com o acervo de pesquisas, na aba Para a escola.
+            As 30 cidades que entraram por último, incluindo as dos Eixos 8 (Noroeste) e 9 (Vale do Ivaí), começam com um lugar de leitura por cidade, com fonte, e com o acervo de pesquisas na aba Para a escola.
           </p>
           <div class="comtur-strip-editorial" aria-label="Indicadores do guia">
             <div class="strip-metric"><strong>${ATRATIVOS.length}</strong><span>Lugares mapeados</span></div>
-            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades · 7 eixos</span></div>
+            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades · 9 eixos</span></div>
             <div class="strip-metric"><strong>${ROTEIROS.length}</strong><span>Rotas (${rotasEstaduais} estaduais)</span></div>
             <div class="strip-metric"><strong>${FOTOS.length}</strong><span>Fotos livres</span></div>
           </div>
@@ -237,7 +237,7 @@ export class PortfolioComturModal {
           <ul class="ativos-lista">
             <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os Eixos 5 e 2 (fundamental e médio), 6 linhas norteadoras e o acervo de 570 trabalhos catalogados sem fins comerciais.</li>
             <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
-            <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 7 eixos ou para uma rota específica.</li>
+            <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>
           <div class="comtur-cta-linha">
             <button type="button" class="btn-primario" data-abrir-escola-modal>Abrir Para a Escola &amp; 7 Eixos ${uiIconSvg('arrowRight', 14)}</button>
@@ -308,7 +308,7 @@ export class PortfolioComturModal {
               <label>
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
-                  <option value="">Atlas do Paraná — 32 cidades no mapa e 7 eixos (${ATRATIVOS.length} lugares)</option>
+                  <option value="">Atlas do Paraná — 62 cidades no mapa e 9 eixos (${ATRATIVOS.length} lugares)</option>
                   <optgroup label="Abrir direto em um dos 7 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>
@@ -371,7 +371,7 @@ export class PortfolioComturModal {
                     <h4>${escapeHtml(o.titulo)}</h4>
                     <p class="ods-meta">${escapeHtml(o.metaTurismo)}</p>
                     <p>${escapeHtml(o.descricaoCurta)}</p>
-                    <span class="ods-contagem" style="background: ${o.corFundoSuave || '#FAF5EB'}; color: ${o.corTextoClaro}">${qtd} lugares mapeados nos 7 eixos</span>
+                    <span class="ods-contagem" style="background: ${o.corFundoSuave || '#FAF5EB'}; color: ${o.corTextoClaro}">${qtd} lugares mapeados nos 9 eixos</span>
                   </div>
                 </article>
               `;

@@ -450,6 +450,8 @@ const ORDEM_REGIOES_VITRINE: RegiaoId[] = [
   'eixo-7-grande-curitiba',
   'eixo-6-oeste-fronteira',
   'eixo-4-araucaria-iguacu',
+  'eixo-8-noroeste',
+  'eixo-9-vale-ivai',
   'eixo-3-peabiru',
 ];
 
@@ -499,7 +501,7 @@ function filtrarAtrativos(): Atrativo[] {
       const score = (x: Atrativo) => (ATRATIVOS_COM_FOTO.has(x.id) ? 2 : 0) + (x.destaque ? 3 : 0);
       return score(b) - score(a);
     });
-    // Quando exibindo o estado inteiro (Todas), intercala destaques entre os 7 eixos na primeira dobra!
+    // Quando exibindo o estado inteiro (Todas), intercala destaques entre os 9 eixos na primeira dobra!
     if (estado.regiaoAtiva === 'todas') {
       return intercalarPorRegiao(ordenado);
     }
@@ -624,7 +626,7 @@ function renderizarBarraRegioes(): void {
       class="regiao-pill ${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId ? 'is-active' : ''}"
       aria-pressed="${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId}"
       data-regiao="todas"
-      title="Ver todos os ${ATRATIVOS.length} lugares nos 7 eixos do Paraná"
+      title="Ver todos os ${ATRATIVOS.length} lugares nos ${REGIOES.length} eixos do Paraná"
     >
       Todas (${ATRATIVOS.length})
     </button>

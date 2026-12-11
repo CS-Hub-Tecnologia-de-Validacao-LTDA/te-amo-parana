@@ -86,7 +86,7 @@ export class GaleriaModal {
 
         <div class="modal-content" id="galeria-scroll-area">
           <p class="galeria-intro">
-            Acervo fotográfico sob licenças abertas cobrindo os 7 eixos do Paraná. Clique em qualquer registro para ampliar em alta resolução e ver a ficha completa TASL (autoria, data, licença e adaptações).
+            Acervo fotográfico sob licenças abertas cobrindo 7 dos 9 eixos do Paraná (os Eixos 8 e 9 ainda não têm fotos de licença livre). Clique em qualquer registro para ampliar em alta resolução e ver a ficha completa TASL (autoria, data, licença e adaptações).
           </p>
 
           <div class="galeria-prancha" id="galeria-prancha"></div>

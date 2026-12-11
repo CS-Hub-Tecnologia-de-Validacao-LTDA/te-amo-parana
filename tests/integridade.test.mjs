@@ -71,16 +71,16 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná v2.2 possui 138 atrativos nos 7 eixos territoriais (cores distintas), 7 categorias, 32 cidades e detalhes lazy 1:1', () => {
-  assert.equal(atrativos.length, 138);
-  assert.equal(Object.keys(atrativosDetalhes).length, 138, 'atrativos-detalhes.json deve ter entrada 1:1 para os 138 lugares');
-  assert.equal(regioes.length, 7);
+test('catálogo do Paraná v2.2 possui 169 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 62 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 169);
+  assert.equal(Object.keys(atrativosDetalhes).length, 169, 'atrativos-detalhes.json deve ter entrada 1:1 para os 169 lugares');
+  assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
   assert.equal(ods.length, 6, 'Devem existir 6 ODS unificados (incluindo ODS 4)');
   assert.ok(ods.some((o) => o.codigo === 'ODS4'), 'ODS 4 (Educação) é obrigatório');
 
   const coresRegioes = new Set(regioes.map((r) => r.cor.toUpperCase()));
-  assert.equal(coresRegioes.size, 7, 'Os 7 eixos devem possuir cores próprias distintas');
+  assert.equal(coresRegioes.size, 9, 'Os 9 eixos devem possuir cores próprias distintas');
 
   const ids = new Set();
   const coordsSeen = new Set();
@@ -123,18 +123,22 @@ test('catálogo do Paraná v2.2 possui 138 atrativos nos 7 eixos territoriais (c
     assert.ok(det.voceSabia && det.voceSabia.length >= 25, `voceSabia ausente nos detalhes de ${a.id}`);
   }
 
-  assert.equal(cidades.size, 32, `Esperadas 32 cidades, encontradas ${cidades.size}`);
+  assert.equal(cidades.size, 62, `Esperadas 62 cidades, encontradas ${cidades.size}`);
   for (const cid of [
     'Curitiba', 'Londrina', 'Maringá', 'Ponta Grossa', 'Cascavel', 'São José dos Pinhais', 'Foz do Iguaçu', 'Colombo', 'Guarapuava', 'Fazenda Rio Grande',
     'Paranaguá', 'Antonina', 'Morretes', 'Guaraqueçaba', 'Lapa', 'Palmeira', 'Carambeí', 'Castro', 'Tibagi',
     'Peabiru', 'Campo Mourão', 'Prudentópolis', 'São Mateus do Sul', 'União da Vitória', 'Bituruna',
     'Rolândia', 'Mandaguari', 'Jacarezinho', 'Toledo', 'Guaíra', 'Marechal Cândido Rondon', 'Francisco Beltrão',
+    'Apucarana', 'Arapongas', 'Cambé', 'Cornélio Procópio', 'Ibaiti', 'Ibiporã', 'Sarandi', 'Campo Largo', 'Telêmaco Borba', 'Palmas',
+    'Wenceslau Braz', 'Goioerê', 'Irati', 'Assis Chateaubriand', 'Laranjeiras do Sul', 'Pato Branco', 'Dois Vizinhos', 'Araucária',
+    'Cerro Azul', 'Piraquara', 'Adrianópolis', 'Almirante Tamandaré', 'Pinhais', 'Cianorte', 'Loanda', 'Paranavaí', 'Porto Rico',
+    'Umuarama', 'Ivaiporã', 'Pitanga',
   ]) {
     assert.ok(cidades.has(cid), `Cidade ausente: ${cid}`);
   }
 });
 
-test('18 roteiros (11 estaduais + 7 regionais) cobrem todos os 7 eixos, têm cidades 100% coerentes com paradas e rigor ético', () => {
+test('18 roteiros (11 estaduais + 7 regionais) cobrem os Eixos 1 a 7, têm cidades 100% coerentes com paradas e rigor ético', () => {
   assert.equal(roteiros.length, 18);
   const estaduais = roteiros.filter((r) => r.escala === 'estadual');
   const regionais = roteiros.filter((r) => r.escala === 'regional');
@@ -271,7 +275,7 @@ test('3 camadas GeoJSON oficiais do Paraná existem (< 30 KB cada) e Rio Iguaçu
   assert.ok(minLon < -54.2 && maxLon > -49.5, `Rio Iguaçu truncado: [${minLon}, ${maxLon}]`);
 });
 
-test('acessibilidade WCAG AA (>= 4.5:1) em todos os 6 selos ODS, 7 eixos e ausência de vazamento de Londrina', () => {
+test('acessibilidade WCAG AA (>= 4.5:1) em todos os 6 selos ODS, 9 eixos e ausência de vazamento de Londrina', () => {
   for (const item of ods) {
     const cBadge = contrasteWcag(item.cor, '#FFFFFF');
     assert.ok(cBadge >= 4.5, `ODS ${item.codigo} (${item.cor}) com contraste insuficiente no badge: ${cBadge.toFixed(2)}:1`);
@@ -478,7 +482,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
   assert.ok(ogDesc.includes(`${roteiros.length} rotas`), `og:description deve citar ${roteiros.length} rotas`);
   assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
   assert.ok(ogDesc.includes(`${acervoAcademico.totalCatalogado} trabalhos`), 'og:description deve citar o total do acervo');
-  assert.ok(ogDesc.includes('32 cidades') && ogDesc.includes('7 eixos'), 'og:description deve citar 32 cidades e 7 eixos do mapa');
+  assert.ok(ogDesc.includes(`${new Set(atrativos.map((a) => a.cidade)).size} cidades`) && ogDesc.includes(`${regioes.length} eixos`), 'og:description deve citar as cidades e os eixos do mapa');
   assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de 62 cidades em 9 eixos');
   assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
   assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
@@ -523,7 +527,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
 });
 
-test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), 7 eixos cobertos, isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
+test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1 a 7 cobertos (8 e 9 pendentes de panorama livre), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
   const pontosXr = lerJson('src/data/pontos-xr.json');
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   const fotosIds = new Set(fotosPayload.fotos.map((f) => f.id));
@@ -590,7 +594,17 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), 7 eixos
   assert.ok(total360Real >= 2, `Esperados >= 2 panoramas 360° reais, encontrados ${total360Real}`);
   assert.ok(totalCilindrico >= 13, `Esperados >= 13 panoramas curvos 3D validados, encontrados ${totalCilindrico}`);
   assert.ok(totalGaleria3d >= 4, `Esperados >= 4 câmaras panorâmicas 3D curadas, encontrados ${totalGaleria3d}`);
-  assert.equal(eixosCobertos.size, regioes.length, `Todos os ${regioes.length} eixos territoriais devem ter ao menos 1 ponto curado em pontos-xr.json`);
+  // Eixos 8 e 9 entraram no mapa sem panorama de licença livre conferido: ficam numa lista explícita de pendência,
+  // e o teste falha se a lista sair de sincronia (eixo coberto que continua listado, ou eixo novo sem ponto e fora da lista).
+  const EIXOS_XR_PENDENTES = new Set(['eixo-8-noroeste', 'eixo-9-vale-ivai']);
+  for (const reg of regioes) {
+    if (EIXOS_XR_PENDENTES.has(reg.id)) {
+      assert.ok(!eixosCobertos.has(reg.id), `Eixo ${reg.id} já tem ponto XR: retire-o de EIXOS_XR_PENDENTES`);
+    } else {
+      assert.ok(eixosCobertos.has(reg.id), `Eixo ${reg.id} deve ter ao menos 1 ponto curado em pontos-xr.json`);
+    }
+  }
+  assert.equal(eixosCobertos.size + EIXOS_XR_PENDENTES.size, regioes.length, 'Cobertura XR + pendências explícitas = todos os eixos');
 
   // Confirma sincronia 1:1 entre IDS_PILOTO_360_REAL e IDS_PILOTO_CILINDRICO em FichaAtrativo.ts e pontos-xr.json
   const fichaTs = lerTexto('src/components/FichaAtrativo.ts');

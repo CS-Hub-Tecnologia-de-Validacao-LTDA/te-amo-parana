@@ -18,7 +18,9 @@ export type RegiaoId =
   | 'eixo-7-grande-curitiba'
   | 'eixo-3-peabiru'
   | 'eixo-6-oeste-fronteira'
-  | 'eixo-4-araucaria-iguacu';
+  | 'eixo-4-araucaria-iguacu'
+  | 'eixo-8-noroeste'
+  | 'eixo-9-vale-ivai';
 
 export type OdsCodigo = 'ODS4' | 'ODS8' | 'ODS10' | 'ODS11' | 'ODS12' | 'ODS15';
 
