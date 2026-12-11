@@ -2,6 +2,7 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { quartoAno } from './quarto-ano.mjs';
+import { passeios } from './passeios.mjs';
 import { imprimir } from './gravura.mjs';
 import assert from 'node:assert/strict';
 
@@ -21,9 +22,10 @@ const raiz = 'dist/previas';
 mkdirSync(raiz,{recursive:true});
 
 async function publicar(tipo, slug, serie, titulo, descricao, etiqueta, foto, {verso=false,html='',chamada=titulo}={}) {
-  assert.match(slug,/^[a-z0-9_-]+$/);
+  const indice = tipo === 'passeios' && slug === '';
+  if (!indice) assert.match(slug,/^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo,slug,titulo,descricao,etiqueta].join(' '));
-  const path = '/'+tipo+'/'+slug+(verso?'/verso/':'/');
+  const path = indice ? '/passeios/' : '/'+tipo+'/'+slug+(verso?'/verso/':'/');
   assert(!links.has(path),path);
   links.add(path);
   const destino = tipo+'='+slug+(verso?'&verso=1':'');
@@ -90,6 +92,8 @@ if (!ld) for (const a of ler('aulas')) {
   await publicar('aula',a.id,'Para a escola',a.titulo,a.contexto,a.tema,fotos.get(a.fotos[0]));
 }
 if (!ld) await quartoAno({ler,h,fotos,lugares,publicar});
+
+await passeios({ler,h,fotos,lugares,publicar,ld,dominio,local});
 
 for (const m of pagina.matchAll(/href="(\/[a-z-]+\/[^"]+)"/g)) {
   const path = m[1].split('?')[0];

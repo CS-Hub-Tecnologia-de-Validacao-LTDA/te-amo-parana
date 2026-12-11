@@ -3,6 +3,8 @@ import { abreAtlas, lerEndereco } from './lib/destino';
 import '@fontsource/fraunces/latin-700.css';
 import '@fontsource/ibm-plex-mono/latin-500.css';
 import './styles/capa.css';
+import './styles/passeios.css';
+import { montarPasseios } from './passeios';
 import './styles/quarto-ano.css';
 
 // As páginas de compartilhamento já chegam com título, foto e texto no HTML.
@@ -57,6 +59,8 @@ if (document.getElementById('app') && abreAtlas(url.searchParams)) {
       pistas.open = certa;
     }));
   }
+  const bilhetes = document.querySelector<HTMLElement>('[data-passeios]');
+  if (bilhetes) montarPasseios(bilhetes);
   const compartilhar = document.querySelector<HTMLButtonElement>('#enviar');
   const mensagem = document.getElementById('aviso-envio');
   if (compartilhar && mensagem && (navigator.share || navigator.clipboard)) {
