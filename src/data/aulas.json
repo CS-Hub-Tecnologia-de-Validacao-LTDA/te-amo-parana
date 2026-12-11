@@ -1,0 +1,250 @@
+[
+  {
+    "id": "passeio",
+    "tema": "Cidade e natureza",
+    "titulo": "Quem desenhou o lago?",
+    "fotos": [
+      "cwb-passeio-1900",
+      "cwb-passeio-ponte"
+    ],
+    "contexto": "O Passeio Público abriu em 1886 em um terreno alagadiço de Curitiba. A cidade mudou a circulação da água e criou um espaço de lazer. As duas fotos mostram pontes, mas não necessariamente a mesma ponte.",
+    "ver": "Cubra as legendas. Aponte duas pistas de intervenção humana na água ou nas margens. Qual imagem parece mais antiga? Por quê?",
+    "fundamental": "Consulte a série do Arquivo Público. Encontre um elemento que desapareceu ou mudou de função. Como você sabe?",
+    "medio": "Teste a ideia de que a fotografia documenta a recuperação da natureza. Que decisão de urbanização a fonte municipal registra? Que informação ambiental ainda falta?",
+    "produto": "Escreva duas legendas de museu. Em cada uma, separe o que é visível do que você aprendeu na fonte.",
+    "fontes": [
+      {
+        "nome": "Arquivo Público de Curitiba · série fotográfica",
+        "url": "https://www.curitiba.pr.gov.br/noticias/arquivo-publico-mostra-o-passeio-publico-em-serie-de-imagens-da-curitiba-de-antigamente/76569"
+      },
+      {
+        "nome": "Prefeitura · história do parque",
+        "url": "https://www.curitiba.pr.gov.br/conteudo/passeio-publico/324"
+      }
+    ]
+  },
+  {
+    "id": "castro",
+    "tema": "Memória negra e tropeirismo",
+    "titulo": "Quem cabe na história de Castro?",
+    "fotos": [
+      "cst-emilia-erichsen",
+      "cst-moinho-castrolanda"
+    ],
+    "contexto": "As fachadas remetem à educação e à imigração. A história dos Campos Gerais também passa pelos pousos das tropas e pelo trabalho de pessoas escravizadas na Fazenda Capão Alto. A memória quilombola da Serra do Apon registra resistência à escravização.",
+    "ver": "Quais materiais, trabalhos e técnicas aparecem nos edifícios? Anote um trabalho que você supõe ter existido, mas não consegue ver.",
+    "fundamental": "Compare o que o patrimônio estadual conta sobre a fazenda com o relato da Serra do Apon. Quem toma decisões em cada narrativa?",
+    "medio": "Discuta a expressão “cidade-mãe do Paraná”. Quem recebe reconhecimento? Confronte a memória monumental com os relatos sobre o conflito de 1864 e a formação de comunidades quilombolas.",
+    "produto": "Redija uma placa de até 60 palavras que inclua uma ação de resistência. Cite uma fonte. Preserve a localização das comunidades.",
+    "fontes": [
+      {
+        "nome": "Patrimônio Cultural · Fazenda Capão Alto",
+        "url": "https://www.patrimoniocultural.pr.gov.br/Bem-Tombado/Fazenda-Capao-Alto-Castro"
+      },
+      {
+        "nome": "Arquivo Público · memória da Serra do Apon",
+        "url": "https://www.administracao.pr.gov.br/ArquivoPublico/Pagina/Microrregiao-de-Ponta-Grossa-Castro-CRQ-Serra-do-Apon"
+      },
+      {
+        "nome": "Souza, 2018 · narrativas e fotografias",
+        "url": "https://ri.uepg.br/items/18d3bcfe-6280-4f10-8903-c6501e526f8c"
+      },
+      {
+        "nome": "Caderno 7 · pousos, p. 46–47",
+        "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=47"
+      }
+    ]
+  },
+  {
+    "id": "peabiru",
+    "tema": "Caminhos indígenas",
+    "titulo": "Uma linha no mapa é uma prova?",
+    "fotos": [
+      "fnx-vila-rica-1992",
+      "fnx-vila-rica-lago"
+    ],
+    "contexto": "Antes das cidades coloniais, povos indígenas já circulavam por uma rede de caminhos. As fotos de Fênix mostram paisagens do parque de Vila Rica. Nenhuma comprova a passagem de um ramal do Peabiru.",
+    "ver": "Descreva a borda entre mata e área cultivada na primeira foto. Que parte da paisagem fica fora do enquadramento na segunda?",
+    "fundamental": "Leia “Rota suposta” no caderno. Por que um caminho antigo pode deixar de ser visível? Dê duas explicações.",
+    "medio": "Compare as hipóteses do caderno com a cronologia colonial do Museu Paranaense. Como distinguir circulação indígena, apropriação colonial e reconstrução posterior?",
+    "produto": "Monte uma legenda com três categorias, evidência, hipótese e dúvida. Não marque aldeias ou vestígios no mapa.",
+    "fontes": [
+      {
+        "nome": "Caderno 7 · Peabiru, p. 27–31",
+        "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=30"
+      },
+      {
+        "nome": "Museu Paranaense · arqueologia do Paraná",
+        "url": "https://www.museuparanaense.pr.gov.br/Pagina/Arqueologia-do-Parana-memorias-de-povos-em-paisagens-transformadas"
+      }
+    ]
+  },
+  {
+    "id": "serra",
+    "tema": "Serra do Mar",
+    "titulo": "Quanto trabalho cabe em uma estrada?",
+    "fotos": [
+      "mrt-estrada-graciosa-foto",
+      "mrt-porto-de-cima"
+    ],
+    "contexto": "A Graciosa e o Itupava ligaram o planalto ao litoral em diferentes condições de transporte. Os núcleos de comércio, descanso e devoção ajudam a ler a circulação de pessoas pela serra.",
+    "ver": "Compare o portal da estrada com a fachada da igreja. Que materiais e formas de construção você reconhece?",
+    "fundamental": "Leia sobre o Itupava. Que diferença faz transportar uma carga em lombo de animal ou em uma carroça? Onde seria preciso parar?",
+    "medio": "Use a disputa entre portos apresentada no caderno para explicar por que uma obra viária muda o poder econômico entre localidades.",
+    "produto": "Faça um esquema entre planalto e litoral com uma carga, dois trabalhadores e um interesse econômico. Use setas sem desenhar trilhas.",
+    "fontes": [
+      {
+        "nome": "Caderno 7 · Itupava e Graciosa, p. 17–19",
+        "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=18"
+      },
+      {
+        "nome": "Patrimônio Cultural · Porto de Cima",
+        "url": "https://www.patrimoniocultural.pr.gov.br/Bem-Tombado/Igreja-de-Sao-Sebastiao-de-Porto-de-Cima-Morretes"
+      }
+    ]
+  },
+  {
+    "id": "vapores",
+    "tema": "Trabalho e transporte",
+    "titulo": "O que viajava pelo Iguaçu?",
+    "fotos": [
+      "pam-vapor-iguassu",
+      "sms-pery-historico"
+    ],
+    "contexto": "Dois barcos diferentes ajudam a investigar uma hidrovia. A data do Pery diverge entre o título e a descrição da fotografia. A década é uma referência mais segura do que um ano exato.",
+    "ver": "Localize tripulantes, carga, chaminés e margens. O que a posição das pessoas sugere sobre a produção dessas fotografias?",
+    "fundamental": "Procure no caderno duas mercadorias e explique por que os portos importavam para quem as produzia.",
+    "medio": "Compare a narrativa de progresso do caderno com o estudo de Guimarães sobre memória. Quem decide o que preservar quando muda o meio de transporte?",
+    "produto": "Escreva uma ficha de inventário do Pery. Registre a incerteza da data e indique outra fonte capaz de esclarecê-la.",
+    "fontes": [
+      {
+        "nome": "Caderno 7 · navegação, p. 64–68",
+        "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=65"
+      },
+      {
+        "nome": "Guimarães, 2017 · memória da hidrovia",
+        "url": "https://memoria-spu.gestao.gov.br/publicacoes/estado-e-patrimonio-cultural-a-memoria-da-hidrovia-do-rio-iguacu-pr/"
+      }
+    ]
+  },
+  {
+    "id": "estacoes",
+    "tema": "Patrimônio industrial",
+    "titulo": "De que lado o trem chegava?",
+    "fotos": [
+      "cp-estacao-rua",
+      "cp-estacao-trilhos"
+    ],
+    "contexto": "As duas imagens mostram a estação de Cornélio Procópio na mesma data, de lados opostos. Em Jaguariaíva, a estação e a antiga fábrica Matarazzo ganharam novos usos.",
+    "ver": "Encontre uma parte do edifício que possa ser identificada nos dois lados. Siga com o dedo o trajeto de alguém que chegasse da rua.",
+    "fundamental": "Compare as estações de Cornélio e Jaguariaíva. Que detalhe você preservaria se o prédio passasse a ter outra função?",
+    "medio": "Proponha um uso público do edifício. Confronte a preservação da memória do trabalho com as necessidades atuais de acesso e circulação.",
+    "produto": "Desenhe a planta que você imagina. Marque com linha pontilhada as partes que as fotografias não permitem confirmar.",
+    "fontes": [
+      {
+        "nome": "Arquivo Público · ferrovias",
+        "url": "https://www.administracao.pr.gov.br/Noticia/Ferrovias-do-Parana-sao-tema-da-primeira-exposicao-do-Arquivo-Publico-em-2026"
+      },
+      {
+        "nome": "Acosta, 2024 · patrimônio de Jaguariaíva",
+        "url": "https://ri.uepg.br/handle/123456789/3246"
+      }
+    ]
+  },
+  {
+    "id": "campos",
+    "tema": "Campos Gerais",
+    "titulo": "O que a rocha conta sobre a paisagem?",
+    "fotos": [
+      "pg-vila-velha-taca",
+      "tbg-canion-guartela-foto"
+    ],
+    "contexto": "Vila Velha e Guartelá permitem observar o relevo em escalas distintas. Os Campos Gerais também guardam registros de circulação de tropas, de imigração e do trabalho nas fazendas.",
+    "ver": "Compare a borda, a altura aparente e a vegetação das duas formações. Há algum elemento que sirva de escala?",
+    "fundamental": "Leia sobre a escolha de um pouso. Que informação sobre água, pastagem ou abrigo ainda seria necessária para decidir onde parar?",
+    "medio": "Confronte as condições do terreno com a organização social de uma viagem de tropas. Por que o relevo, sozinho, não explica a formação de uma cidade?",
+    "produto": "Prepare duas notas de campo, uma sobre formas naturais e outra sobre decisões humanas. Identifique uma limitação de cada fotografia.",
+    "fontes": [
+      {
+        "nome": "Caderno 7 · tropas e pousos, p. 42–47",
+        "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=43"
+      },
+      {
+        "nome": "Patrimônio Cultural · Capão Alto",
+        "url": "https://www.patrimoniocultural.pr.gov.br/Bem-Tombado/Fazenda-Capao-Alto-Castro"
+      }
+    ]
+  },
+  {
+    "id": "matas",
+    "tema": "Noroeste e Vale do Ivaí",
+    "titulo": "Toda área verde tem a mesma função?",
+    "fotos": [
+      "cia-cinturao-verde-pista",
+      "pit-erval-araucarias"
+    ],
+    "contexto": "Em Cianorte, uma pista acompanha a mata urbana. Em Pitanga, um erval cresce entre araucárias. A presença de árvores pode resultar de histórias de trabalho e ocupação muito diferentes.",
+    "ver": "Descreva a distribuição das árvores e as marcas de intervenção nas duas imagens. Onde você encontra sinais de circulação ou cultivo?",
+    "fundamental": "Classifique duas funções de cada paisagem. Que pergunta você faria a quem cuida da mata ou cultiva erva-mate?",
+    "medio": "Discuta quem controla o uso da terra e quem pode circular em cada espaço. Separe as inferências visuais das informações trazidas pelos estudos.",
+    "produto": "Produza uma tabela de duas linhas com uso do solo, trabalho e evidência. Deixe em aberto o que as fontes não permitem concluir.",
+    "fontes": [
+      {
+        "nome": "Pesquisa sobre o Cinturão Verde",
+        "url": "https://sites.uem.br/pge/documentos-para-publicacao/teses/teses-2015-pdfs/NadirLeandro.pdf/at_download/file"
+      },
+      {
+        "nome": "Pesquisa sobre a história de Pitanga",
+        "url": "https://rima.ufrrj.br/jspui/handle/20.500.14407/10067?mode=simple"
+      }
+    ]
+  },
+  {
+    "id": "litoral",
+    "tema": "Patrimônio imaterial",
+    "titulo": "Uma fotografia consegue guardar uma dança?",
+    "fotos": [
+      "pgu-centro-historico-foto",
+      "mrt-nhundiaquara-foto"
+    ],
+    "contexto": "O casario e o rio ajudam a situar a vida no litoral. O fandango caiçara reúne música, dança e modos de aprender com outras pessoas. Seu registro exige ouvir os detentores desse saber.",
+    "ver": "Identifique espaços de encontro. Que sons ou movimentos você imagina? Separe a imaginação do que a imagem mostra.",
+    "fundamental": "Consulte o registro do Iphan. Procure um instrumento, uma prática e uma forma de transmitir o fandango.",
+    "medio": "Compare o tombamento de um edifício com o registro de um bem imaterial. Quem precisa decidir sobre a continuidade da prática?",
+    "produto": "Escreva um roteiro de áudio de 30 segundos que inclua uma pergunta aos detentores do saber, sem atribuir falas a eles.",
+    "fontes": [
+      {
+        "nome": "Iphan · Fandango Caiçara",
+        "url": "https://bcr.iphan.gov.br/bens-culturais/fandango-caicara/"
+      },
+      {
+        "nome": "Iphan · bens culturais do Paraná",
+        "url": "https://bcr.iphan.gov.br/unidades-iphan/superintendencia-do-iphan-no-estado-do-parana-iphan-pr/"
+      }
+    ]
+  },
+  {
+    "id": "fronteira",
+    "tema": "Água e fronteira",
+    "titulo": "Quem vê o rio como local de trabalho?",
+    "fotos": [
+      "foz-cataratas-garganta",
+      "pr-canoas-rio-parana"
+    ],
+    "contexto": "As fotografias mostram rios diferentes. Nas Cataratas, a água é vista de uma estrutura turística. Em Porto Rico, canoas remetem ao trabalho da pesca no Paraná.",
+    "ver": "Compare a escala das embarcações ou passarelas com a água. De onde foi possível fotografar cada cena?",
+    "fundamental": "Anote duas profissões ligadas a cada lugar. Qual delas quase não aparece nas imagens?",
+    "medio": "Explique como o enquadramento de uma imagem turística seleciona usos do rio. Que conflitos poderiam desaparecer na publicidade?",
+    "produto": "Crie uma legenda voltada a turistas e outra a estudantes. Justifique a diferença com um detalhe observado.",
+    "fontes": [
+      {
+        "nome": "Arquivo Público · galerias",
+        "url": "https://www.administracao.pr.gov.br/ArquivoPublico/Galerias"
+      },
+      {
+        "nome": "Secretaria da Educação · acervo digital",
+        "url": "https://acervodigital.educacao.pr.gov.br/pages/home.php?login=true"
+      }
+    ]
+  }
+]

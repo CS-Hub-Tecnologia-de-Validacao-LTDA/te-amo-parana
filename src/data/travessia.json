@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "paranagua",
+    "foto": "pgu-centro-historico-foto",
+    "ponto": 64,
+    "assunto": "Rio Itiberê",
+    "texto": "Antes de ver a rua, quem chega de barco vê as janelas. Conte as portas voltadas para a água. Imagine o som dos remos, das vozes e de uma dança que a fotografia não guardou.",
+    "aula": "litoral"
+  },
+  {
+    "slug": "curitiba",
+    "foto": "cwb-passeio-ponte",
+    "ponto": 49,
+    "assunto": "Passeio Público",
+    "texto": "A ponte tem um desenho. O lago também. Em 1886, um terreno alagadiço virou parque. Volte a 1900 e procure, nas margens, os sinais de quem redesenhou a água.",
+    "aula": "passeio",
+    "outra": "cwb-passeio-1900",
+    "reverso": "Pessoas se alinham sobre uma ponte. A fotografia não diz se é a mesma da imagem de 2010. Que pistas nas árvores e nas margens ajudariam a descobrir?",
+    "antes": "1900",
+    "depois": "2010"
+  },
+  {
+    "slug": "sao-mateus",
+    "foto": "sms-pery-historico",
+    "ponto": 52,
+    "assunto": "Vapor Pery",
+    "texto": "Dá para ler uma fotografia como se lê um documento. O ano no título desta imagem do Pery diverge do ano na descrição. Ficamos com a década de 1920. O que viajava pelo Iguaçu junto com essas pessoas?",
+    "aula": "vapores"
+  },
+  {
+    "slug": "guarapuava",
+    "foto": "gpv-parque-lago",
+    "ponto": 53,
+    "assunto": "Parque do Lago",
+    "texto": "Do alto, a ponte parece uma linha. Experimente apagá-la com um dedo. Quanto aumenta o caminho de quem mora de um lado do lago e trabalha do outro?",
+    "aula": "livre",
+    "outra": "gpv-lagoa-lagrimas",
+    "reverso": "Agora você está ao nível das árvores, na Lagoa das Lágrimas. A noite acende outros caminhos em Guarapuava. Onde terminaria seu passeio se não houvesse luz?",
+    "antes": "Outra lagoa",
+    "depois": "Vista aérea"
+  },
+  {
+    "slug": "ponta-grossa",
+    "foto": "pg-buraco-padre-cach",
+    "ponto": 55,
+    "assunto": "Buraco do Padre",
+    "texto": "Uma cachoeira de 30 metros cai dentro da rocha. A claridade lá em cima é uma abertura no arenito. Para imaginar o tamanho dessa sala de pedra, comece pela altura de uma pessoa.",
+    "aula": "campos",
+    "outra": "pg-debret-1827",
+    "reverso": "Saímos da furna. Em 1827, Debret pintou um pouso em Ponta Grossa. Procure o casario no alto. O que um viajante precisava encontrar ali para passar a noite?",
+    "antes": "Debret, 1827",
+    "depois": "Voltar à furna"
+  },
+  {
+    "slug": "castro",
+    "foto": "cst-moinho-castrolanda",
+    "ponto": 50,
+    "assunto": "Castrolanda",
+    "texto": "O moinho anuncia de longe a memória da imigração holandesa. Para conhecer outra história de Castro, leia sobre o trabalho escravizado em Capão Alto e a resistência quilombola. Quem ganha um monumento?",
+    "aula": "castro",
+    "outra": "cst-emilia-erichsen",
+    "reverso": "Uma casa térrea, janelas altas, uma calçada. Diante da Casa da Cultura Emília Erichsen, pense em quem pôde estudar e em quem ficou fora das salas de aula.",
+    "antes": "Outra fachada",
+    "depois": "O moinho"
+  },
+  {
+    "slug": "tibagi",
+    "foto": "tbg-canion-guartela-foto",
+    "ponto": 55,
+    "assunto": "Cânion do Guartelá",
+    "texto": "Procure o rio Iapó. Quase escondido no fundo do vale, ele escavou o cânion que toma a fotografia inteira. Qual é a menor coisa que você consegue ver nesta paisagem?",
+    "aula": "campos"
+  },
+  {
+    "slug": "londrina",
+    "foto": "lnd-museu-historico-2026-prado",
+    "ponto": 59,
+    "assunto": "Museu Histórico da UEL",
+    "texto": "Em 1950, por estas portas passavam passageiros. Desde 1986, aqui funciona o Museu Histórico. A viagem que começou no cais termina numa estação. Que objeto da sua família entraria nesse acervo?",
+    "aula": "estacoes",
+    "outra": "lnd-museu-de-arte-2026-nakai",
+    "antes": "Outro museu",
+    "depois": "A estação",
+    "reverso": "O Museu de Arte ocupa uma antiga rodoviária. Uma cidade guardou dois espaços de partida para abrigar suas memórias. Que histórias um bilhete de ônibus poderia contar?"
+  }
+]

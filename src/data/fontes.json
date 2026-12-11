@@ -50,9 +50,9 @@
   {
     "id": "wikimedia-commons",
     "categoria": "base-aberta",
-    "titulo": "Acervo Fotográfico de Licença Livre Conferida (126 fotografias WebP)",
+    "titulo": "Acervo Fotográfico de Licença Livre Conferida (160 fotografias WebP)",
     "autoria": "Autores individuais no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY e CC BY-SA)",
-    "descricao": "Todas as 126 fotografias do guia passaram por conferência direta na API do Wikimedia Commons e inspeção visual, preservando autor, licença, data padronizada e link direto à página original (padrão TASL).",
+    "descricao": "Todas as 160 fotografias do guia passaram por conferência direta no Wikimedia Commons e inspeção visual, preservando autor, licença, data padronizada e link direto à página original (padrão TASL).",
     "url": "https://commons.wikimedia.org/"
   },
   {
@@ -66,9 +66,9 @@
   {
     "id": "rede-academica-pr",
     "categoria": "bibliografia",
-    "titulo": "Levantamento de 1098 Trabalhos Catalogados (Universidades Públicas, Privadas e INPI)",
+    "titulo": "Levantamento de 1109 Trabalhos Catalogados (Universidades, INPI e arquivos públicos)",
     "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), além de registros do INPI",
-    "descricao": "Levantamento de 1098 trabalhos catalogados nas cidades da rede de 79 cidades (Londrina tem base própria no Te Amo Londrina): 905 prontos (331 texto-base + 574 leitura complementar), 16 prontos com ressalva de dados divergentes entre fontes e 177 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
+    "descricao": "Levantamento de 1109 registros de pesquisa e recortes catalogados nas cidades da rede de 79 cidades (Londrina tem base própria no Te Amo Londrina): 919 prontos (333 texto-base + 586 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 177 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
   },
   {
     "id": "territorios-turismo-pr",

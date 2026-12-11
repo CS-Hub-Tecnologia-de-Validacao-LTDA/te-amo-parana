@@ -216,7 +216,7 @@ export class PortfolioComturModal {
             <article class="parceiro-card">
               <span class="parceiro-tag">Parceria Metodológica</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
-              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de 570 trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI.</p>
+              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de 570 registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos.</p>
             </article>
           </div>
         </section>
@@ -224,7 +224,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao neutralidade-box">
           <h3>Rigor Documental, Ética Comunitária &amp; Independência Editorial</h3>
           <p>
-            O <strong>Te Amo Paraná</strong> nasce como projeto autônomo irmão do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (teamolondrina.com.br) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão, cita fontes nomeadas nas fichas, publica fotografias apenas com licença livre conferida (padrão TASL) e opera sem cookies de rastreamento (LGPD).
+            O <strong>Te Amo Paraná</strong> forma uma rede de atlas integrados com o <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (teamolondrina.com.br) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão, cita fontes nomeadas nas fichas, publica fotografias apenas com licença livre conferida (padrão TASL) e opera sem cookies de rastreamento (LGPD).
           </p>
           <p>
             <strong>Proteção ética &amp; devolução comunitária:</strong> nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, abrigo de migrantes, pintura rupestre, garimpo ou sítio arqueológico vulnerável é publicado. Qualquer comunidade tradicional ou associação cultural pode revisar, corrigir ou solicitar retirada imediata de sua menção.
@@ -235,7 +235,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Ativos práticos para Escolas, IGRs, COMTURs e Prefeituras</h3>
           <ul class="ativos-lista">
-            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de 1098 trabalhos catalogados sem fins comerciais.</li>
+            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de ${ACERVO_ACADEMICO.totalCatalogado} registros catalogados sem fins comerciais.</li>
             <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
             <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>
@@ -417,13 +417,13 @@ export class PortfolioComturModal {
         </section>
 
         <section class="comtur-secao">
-          <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados)</h3>
+          <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} registros catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>
-              Explorar todos os ${ACERVO_ACADEMICO.totalCatalogado} trabalhos por cidade em Para a Escola ${uiIconSvg('arrowRight', 13)}
+              Explorar todos os ${ACERVO_ACADEMICO.totalCatalogado} registros por cidade em Para a Escola ${uiIconSvg('arrowRight', 13)}
             </button>
           </p>
           <details class="acervo-academico-details">
@@ -450,7 +450,7 @@ export class PortfolioComturModal {
           <h3>Política de Imagens, Cobertura e Atribuição TASL</h3>
           <p>${escapeHtml(POLITICA_FOTOS)}</p>
           <div class="licencas-compromisso-nota">
-            <strong>Compromisso de licenças conferidas (${FOTOS.length} fotos abertas em ${comFoto} de ${ATRATIVOS.length} lugares):</strong> publicamos exclusivamente fotografias de licença aberta conferida na API do Wikimedia Commons (CC0 1.0, Domínio público, CC BY e CC BY-SA), com atribuição TASL completa. Nos lugares ainda sem foto livre, exibimos a <strong>Placa Editorial</strong> com link para fotos no Google Maps e convite gratuito para fotógrafos locais, prefeituras e responsáveis cederem registros autorizados.
+            <strong>Compromisso de licenças conferidas (${FOTOS.length} fotos abertas em ${comFoto} de ${ATRATIVOS.length} lugares):</strong> publicamos exclusivamente fotografias de licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY e CC BY-SA), com atribuição TASL completa. Nos lugares ainda sem foto livre, exibimos a <strong>Placa Editorial</strong> com link para fotos no Google Maps e convite gratuito para fotógrafos locais, prefeituras e responsáveis cederem registros autorizados.
           </div>
           <div class="creditos-tabela-wrap">
             <table class="creditos-tabela">

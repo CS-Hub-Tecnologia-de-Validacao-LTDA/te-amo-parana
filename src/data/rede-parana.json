@@ -272,7 +272,7 @@
       "fase": "Fase 2",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
-      "trabalhos": 18
+      "trabalhos": 19
     },
     {
       "nome": "Paranaguá",
@@ -317,7 +317,7 @@
       "fase": "Fase 1",
       "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 18
+      "trabalhos": 19
     },
     {
       "nome": "Lapa",
@@ -389,7 +389,7 @@
       "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 14
     },
     {
       "nome": "Campo Mourão",
@@ -407,7 +407,7 @@
       "fase": "Fase 2",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
-      "trabalhos": 12
+      "trabalhos": 13
     },
     {
       "nome": "Fênix",
@@ -416,7 +416,7 @@
       "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 11
     },
     {
       "nome": "Goioerê",
@@ -479,7 +479,7 @@
       "fase": "Fase 4",
       "territorio": "Sul do Paraná",
       "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 10
     },
     {
       "nome": "União da Vitória",
@@ -515,7 +515,7 @@
       "fase": "Fase 1",
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
-      "trabalhos": 27
+      "trabalhos": 28
     },
     {
       "nome": "Apucarana",
@@ -605,7 +605,7 @@
       "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
-      "trabalhos": 10
+      "trabalhos": 11
     },
     {
       "nome": "Paiçandu",
@@ -758,7 +758,7 @@
       "fase": "Fase 2",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 32
+      "trabalhos": 33
     },
     {
       "nome": "Fazenda Rio Grande",
@@ -848,7 +848,7 @@
       "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 6
+      "trabalhos": 7
     },
     {
       "nome": "Cianorte",

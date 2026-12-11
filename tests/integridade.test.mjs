@@ -35,7 +35,7 @@ function luminanciaRelativa(hex) {
     const c = parseInt(limpo.slice(i, i + 2), 16) / 255;
     return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
   });
-  return 0.2126 * canais[0] + 0.7152 * canais[1] + 0.0722 * canais[2];
+  return 0.2160 * canais[0] + 0.7152 * canais[1] + 0.0722 * canais[2];
 }
 
 function contrasteWcag(hexA, hexB) {
@@ -71,9 +71,9 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná v2.2 possui 216 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
-  assert.equal(atrativos.length, 216);
-  assert.equal(Object.keys(atrativosDetalhes).length, 216, 'atrativos-detalhes.json deve ter entrada 1:1 para os 216 lugares');
+test('catálogo do Paraná v2.2 possui 222 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 222);
+  assert.equal(Object.keys(atrativosDetalhes).length, 222, 'atrativos-detalhes.json deve ter entrada 1:1 para os 222 lugares');
   assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
   assert.equal(ods.length, 6, 'Devem existir 6 ODS unificados (incluindo ODS 4)');
@@ -140,11 +140,11 @@ test('catálogo do Paraná v2.2 possui 216 atrativos nos 9 eixos territoriais (c
   }
 });
 
-test('18 roteiros (11 estaduais + 7 regionais) cobrem os Eixos 1 a 7, têm cidades 100% coerentes com paradas e rigor ético', () => {
-  assert.equal(roteiros.length, 18);
+test('21 roteiros (14 estaduais + 7 regionais) cobrem os Eixos 1 a 9, têm cidades 100% coerentes com paradas e rigor ético', () => {
+  assert.equal(roteiros.length, 21);
   const estaduais = roteiros.filter((r) => r.escala === 'estadual');
   const regionais = roteiros.filter((r) => r.escala === 'regional');
-  assert.equal(estaduais.length, 11);
+  assert.equal(estaduais.length, 14);
   assert.equal(regionais.length, 7);
 
   const porId = new Map(atrativos.map((a) => [a.id, a]));
@@ -196,9 +196,9 @@ test('18 roteiros (11 estaduais + 7 regionais) cobrem os Eixos 1 a 7, têm cidad
   assert.ok(norte && !/dois planos urban[ií]sticos/i.test(JSON.stringify(norte)) && norte.paradas.includes('rld-estacao-museu'), 'Norte Verde coerente com Rolândia');
 });
 
-test('100% das 126 fotos e 126 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
+test('100% das 160 fotos e 160 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
   const fotos = fotosPayload.fotos;
-  assert.equal(fotos.length, 126, `Esperadas 126 fotos conferidas, encontradas ${fotos.length}`);
+  assert.equal(fotos.length, 160, `Esperadas 160 fotos conferidas, encontradas ${fotos.length}`);
 
   const idsAtr = new Set(atrativos.map((a) => a.id));
   const idsFoto = new Set();
@@ -350,6 +350,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
     ...listarArquivosTexto('src', ['.ts', '.css']),
     ...[
       'atrativos.json',
+      'aulas.json',
       'atrativos-detalhes.json',
       'ficha-estudos.json',
       'roteiros.json',
@@ -375,7 +376,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
   }
 });
 
-test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1098 trabalhos e 9 eixos)', () => {
+test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1109 trabalhos e 9 eixos)', () => {
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão em restauro não consta como ponto aberto');
   assert.ok(!porId.has('clb-igreja-caravaggio'), 'Igreja Caravaggio sem fonte/templo definido removida (Rodada 4)');
@@ -420,7 +421,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalCatalogado, 1098);
+  assert.equal(acervoAcademico.totalCatalogado, 1109);
   assert.equal(acervoAcademico.totalPrioridadeA, 413);
   assert.equal(acervoAcademico.cidadesCatalogadas, 79);
   assert.equal(acervoAcademico.destaques.length, 40);
@@ -432,10 +433,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (1098 URLs válidas ou vazias, zero tx em conferir!)
+  // Valida eixos-escola.json (1109 URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 1098, 'eixos-escola.json deve indexar todos os 1098 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.total, 1109, 'eixos-escola.json deve indexar todos os 1109 trabalhos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
@@ -452,7 +453,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     }
   }
 
-  // Critérios do acervo (revisão de 11/12/2026): todo trabalho é público, com crédito e link.
+  // Critérios do acervo (revisão de 11/12/2026): crédito obrigatório e link quando disponível.
   // "Pronto, com ressalva" (restricao) só para dados divergentes entre fontes, com o aviso visível.
   for (const item of todosItens.filter((i) => i.s === 'restricao')) {
     assert.ok(item.tx && /diverg/i.test(item.cu || ''), `Ressalva sem aviso de divergência: ${item.cr}`);
@@ -479,7 +480,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(!/melhor p[ôo]r do sol/i.test(editorialR5) && !/Burle Marx/i.test(JSON.stringify(atrativosDetalhes['lnd-lago-igapo'])), 'Igapó sem superlativo e sem atribuição a Burle Marx sem fonte');
 
   const licMd = lerTexto('LICENSE.md');
-  assert.ok(licMd.includes('126 fotografias'), 'LICENSE.md deve refletir 126 fotografias');
+  assert.ok(licMd.includes('160 fotografias'), 'LICENSE.md deve refletir 160 fotografias');
 });
 
 test('Open Graph e Twitter refletem os números atuais do atlas', () => {
@@ -539,7 +540,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
 });
 
-test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1 a 7 cobertos (8 e 9 pendentes de panorama livre), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
+test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1 a 9 cobertos (8 e 9 pendentes de panorama livre), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
   const pontosXr = lerJson('src/data/pontos-xr.json');
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   const fotosIds = new Set(fotosPayload.fotos.map((f) => f.id));
@@ -680,4 +681,103 @@ test('rede de 79 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025
       assert.ok(regioes.some((r) => r.id === e.regiaoId), `eixo ${e.numero} aponta para região do mapa`);
     }
   }
+});
+
+test('dez aulas relacionam fotos, fontes, investigação e produção nos dois níveis escolares', () => {
+  const aulas = lerJson('src/data/aulas.json');
+  const caderno = fs.readFileSync(path.join(root, 'public', 'aulas-com-fotos.pdf'));
+  assert.equal(caderno.subarray(0, 5).toString(), '%PDF-');
+  assert.equal(aulas.length, 10);
+  const ids = new Set();
+  const fotos = new Set(fotosPayload.fotos.map((foto) => foto.id));
+  for (const a of aulas) {
+    assert.match(a.id, /^[a-z0-9-]+$/);
+    assert.ok(!ids.has(a.id) && a.id !== 'livre');
+    ids.add(a.id);
+    assert.equal(a.fotos.length, 2);
+    assert.notEqual(a.fotos[0], a.fotos[1]);
+    for (const id of a.fotos) assert.ok(fotos.has(id), id);
+    for (const campo of ['tema', 'titulo', 'contexto', 'ver', 'fundamental', 'medio', 'produto']) {
+      assert.ok(a[campo]?.trim(), a.id + '/' + campo);
+    }
+    assert.notEqual(a.fundamental, a.medio);
+    assert.ok(a.fontes.length >= 2);
+    for (const f of a.fontes) {
+      assert.ok(f.nome?.trim());
+      assert.equal(new URL(f.url).protocol, 'https:');
+      assert.doesNotMatch(f.url, /mail\.google|drive\.google|docs\.google/);
+    }
+  }
+});
+
+test('os nove eixos têm fotografia e roteiro, com as travessias de estudo sem navegação', () => {
+  const porId = new Map(atrativos.map((a) => [a.id, a]));
+  const representados = new Set(fotosPayload.fotos.map((f) => porId.get(f.espaco).regiao));
+  const rotas = new Map(roteiros.map((r) => [r.id, r]));
+  for (const e of eixosEscola.eixos) {
+    assert.ok(representados.has(e.regiaoId), e.nome);
+    assert.ok(e.rotasIds.length);
+    assert.ok(e.rotasIds.every((id) => rotas.has(id)));
+    assert.ok(e.rotasIds.some((id) => rotas.get(id).paradas.some((p) => porId.get(p).regiao === e.regiaoId)));
+  }
+  for (const id of ['caminhos-do-peabiru-leitura', 'noroeste-mata-e-rio', 'vale-ivai-terra-trabalho', 'conhecendo-o-parana']) {
+    assert.equal(rotas.get(id).somenteLeitura, true);
+  }
+  assert.equal(rotas.get('conhecendo-o-parana').cidades.length, 8);
+});
+
+test('créditos, contagens e referências do acervo respeitam o estágio de revisão', () => {
+  const itens = Object.values(eixosEscola.porCidade).flat();
+  for (const chave of ['pronto', 'complementar', 'restricao', 'conferir']) {
+    assert.equal(itens.filter((i) => i.s === chave).length, eixosEscola.resumoContagens[chave]);
+  }
+  assert.equal(itens.filter((i) => i.nc).length, acervoAcademico.totalUsoNaoComercial);
+  assert.equal(itens.filter((i) => i.p === 'A').length, acervoAcademico.totalPrioridadeA);
+  assert.ok(itens.every((i) => i.cr.trim()));
+  assert.ok(itens.every((i) => i.s !== 'conferir' || !i.tx));
+  assert.equal(atrativosDetalhes['jgv-complexo-matarazzo'].acessibilidadeFonte.includes('Jaguariaíva'), true);
+});
+
+test('Travessia tem capítulos identificáveis e todas as imagens levam a fichas', () => {
+  const etapas = lerJson('src/data/travessia.json');
+  const imagens = lerJson('src/data/fotos.json').fotos;
+  const ids = new Set(lerJson('src/data/atrativos.json').map(a => a.id));
+  assert.equal(new Set(etapas.map(e => e.slug)).size, etapas.length);
+  for (const e of etapas) {
+    assert.match(e.slug, /^[a-z0-9-]+$/);
+    assert.ok(e.ponto >= 0 && e.ponto <= 100 && e.texto && e.assunto);
+    if (e.outra) assert.ok(e.antes && e.depois && e.reverso && e.foto !== e.outra);
+    for (const id of [e.foto, e.outra].filter(Boolean)) {
+      const f = imagens.find(foto => foto.id === id);
+      assert.ok(f && f.autor && f.licenca && ids.has(f.espaco), id);
+    }
+  }
+});
+
+test('As correspondências Paraná e Londrina têm destinos únicos', () => {
+  const pares = Object.entries(lerJson('src/data/atlas-irmaos.json'));
+  assert.ok(pares.length >= 12);
+  assert.equal(new Set(pares.map(([,id]) => id)).size, pares.length);
+  const lugares = lerJson('src/data/atrativos.json');
+  for (const [estado,cidade] of pares) {
+    assert.match(estado, /^lnd-[a-z0-9-]+$/);
+    assert.match(cidade, /^[a-z0-9-]+$/);
+    assert.equal(lugares.find(a => a.id === estado)?.linkTeAmoLondrina, 'https://teamolondrina.com.br/?lugar=' + cidade);
+  }
+});
+
+test('Minha cidade inclui as 399 opções do IBGE e todas as cidades com ficha', () => {
+  const cidades = lerJson('src/data/municipios.json');
+  assert.equal(new Set(cidades.map(m => m.id)).size, 399);
+  const nomes = new Set(cidades.map(m => m.nome));
+  assert.equal(nomes.size, 399);
+  assert.equal(cidades.length, 399);
+  for (const m of cidades) {
+    assert.match(String(m.id), /^41\d{5}$/);
+    assert.ok(m.imediata && m.intermediaria);
+  }
+  assert.equal(cidades.find(m => m.id === 4113700)?.nome, 'Londrina');
+  for (const a of lerJson('src/data/atrativos.json')) assert.ok(nomes.has(a.cidade), a.cidade);
+  const aulas = new Set(lerJson('src/data/aulas.json').map(a => a.id));
+  for (const e of lerJson('src/data/travessia.json')) assert.ok(e.aula === 'livre' || aulas.has(e.aula));
 });

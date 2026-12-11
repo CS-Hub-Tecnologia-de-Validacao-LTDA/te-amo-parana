@@ -24,6 +24,7 @@ export class GaleriaModal {
     dialog: HTMLDialogElement,
     onIrParaAtrativo: (atrativo: Atrativo) => void,
     onAbrirColaboracao: (assunto?: string) => void,
+    private readonly onAulaFoto: (fotoId: string) => void,
   ) {
     this.dialog = dialog;
     this.onIrParaAtrativo = onIrParaAtrativo;
@@ -86,9 +87,13 @@ export class GaleriaModal {
 
         <div class="modal-content" id="galeria-scroll-area">
           <p class="galeria-intro">
-            Acervo fotográfico sob licenças abertas cobrindo 7 dos 9 eixos do Paraná (os Eixos 8 e 9 ainda não têm fotos de licença livre). Clique em qualquer registro para ampliar em alta resolução e ver a ficha completa TASL (autoria, data, licença e adaptações).
+            Explore os nove eixos. Abra uma fotografia para ver a autoria, consultar a licença ou montar uma atividade com outra imagem.
           </p>
 
+          <div class="galeria-busca">
+            <input type="search" id="galeria-busca" aria-label="Buscar fotografias" placeholder="Cidade, lugar, autoria ou ano" />
+            <span role="status" id="galeria-total"></span>
+          </div>
           <div class="galeria-prancha" id="galeria-prancha"></div>
 
           <div class="galeria-rodape-cta">
@@ -120,6 +125,8 @@ export class GaleriaModal {
         btn.focus();
       });
     });
+
+    this.dialog.querySelector('#galeria-busca')?.addEventListener('input', () => this.renderizarGrade());
 
     // Delegação única de eventos em #galeria-prancha (substitui ~312 listeners individuais!)
     const elPrancha = this.dialog.querySelector<HTMLElement>('#galeria-prancha');
@@ -196,11 +203,21 @@ export class GaleriaModal {
     if (!elPrancha) return;
     this.ultimoFiltroRenderizado = this.regiaoFiltro;
 
+    const normalizar = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const consulta = this.dialog.querySelector<HTMLInputElement>('#galeria-busca')?.value || '';
+    const termos = normalizar(consulta).split(/\s+/).filter(Boolean);
     const filtradas = FOTOS.filter((f) => {
-      if (this.regiaoFiltro === 'todas') return true;
       const a = ATRATIVOS_POR_ID.get(f.espaco);
-      return a?.regiao === this.regiaoFiltro;
+      if (this.regiaoFiltro !== 'todas' && a?.regiao !== this.regiaoFiltro) return false;
+      const indice = normalizar(`${a?.cidade} ${a?.nome} ${f.legenda} ${f.autor} ${f.dataTexto} ${f.licenca} ${f.epoca}`);
+      return termos.every((termo) => indice.includes(termo));
     });
+    const total = this.dialog.querySelector('#galeria-total');
+    if (total) total.textContent = `${filtradas.length} de ${FOTOS.length}`;
+    if (!filtradas.length) {
+      elPrancha.innerHTML = '<p>Nenhuma foto encontrada. Confira o eixo selecionado ou altere a busca.</p>';
+      return;
+    }
 
     elPrancha.innerHTML = filtradas
       .map((f, idx) => {
@@ -259,6 +276,7 @@ export class GaleriaModal {
         <button type="button" class="ficha-voltar" data-voltar-galeria>
           ${uiIconSvg('back', 16)} <span>Todas as fotos</span>
         </button>
+        <button type="button" class="btn-secundario btn-sm" data-galeria-aula>Criar aula</button>
         <button type="button" class="modal-fechar" aria-label="Fechar ampliação" data-fechar-light>
           ${uiIconSvg('close', 18)}
         </button>
@@ -299,6 +317,10 @@ export class GaleriaModal {
       if (palco) palco.innerHTML = `<p class="galeria-fallback-txt">Não foi possível carregar esta fotografia agora.</p>`;
     });
 
+    elLight.querySelector('[data-galeria-aula]')?.addEventListener('click', () => {
+      this.fechar();
+      this.onAulaFoto(f.id);
+    });
     elLight.querySelector('[data-fechar-light]')?.addEventListener('click', () => this.fechar());
     elLight.querySelector('[data-voltar-galeria]')?.addEventListener('click', () => {
       this.fotoAmpliada = null;

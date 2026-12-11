@@ -1,0 +1,75 @@
+.aula { max-width: 820px; margin: 0 auto; }
+.aula-controles, .aula-par { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.aula-controles { grid-template-columns: minmax(0, 2fr) minmax(200px, 1fr); }
+.aula-controles label { font-weight: 700; font-size: .82rem; color: var(--ink-sec); min-width: 0; }
+.aula-controles select, .aula-status input {
+  display: block; width: 100%; background: var(--bg-card); border: 1px solid var(--borda-forte);
+  color: var(--ink); border-radius: 8px; padding: 9px; margin-top: 4px; font-size: .9rem; font-weight: 500;
+  text-overflow: ellipsis; min-height: 42px;
+}
+.aula-acoes, .acervo-paginas { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0 18px; }
+.aula-status { color: var(--araucaria-dark); font-size: .85rem; min-width: 0; }
+.aula-folha { background: var(--bg-card); border-radius: 12px; border: 1px solid var(--borda); padding: clamp(14px,3vw,28px); }
+.aula-folha h3 { font: 700 clamp(1.5rem,3vw,2.25rem)/1.12 var(--font-display); margin: 5px 0 17px; text-wrap: balance; }
+.aula-linha, .aula-folha li strong { color: var(--araucaria); font: 700 .77rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.aula-foto { margin: 0; }
+.aula-moldura { position: relative; background: #282a24; border-radius: 8px; overflow: hidden; }
+.aula-moldura img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: contain; }
+.aula-moldura span { position: absolute; left: 8px; top: 8px; font: bold .84rem var(--font-mono); padding: 3px 8px; color: white; background: #16412f; border-radius: 4px; }
+.aula-foto figcaption { display: grid; gap: 3px; margin-top: 9px; font-size: .86rem; overflow-wrap: anywhere; }
+.aula-foto small, .aula-fontes small { color: var(--ink-muted); font-size: .76rem; }
+.aula a { color: var(--araucaria-dark); text-underline-offset: 2px; }
+.aula-contexto { background: var(--araucaria-soft); border-left: 3px solid var(--araucaria); margin: 20px 0; padding: 13px 17px; }
+.aula-folha ol { padding-left: 1.5em; }
+.aula-folha li { padding-left: 6px; margin: 13px 0; }
+.aula-folha li::marker { font-family: var(--font-mono); color: var(--araucaria); font-weight: 700; }
+.aula-folha li strong { margin-right: 5px; }
+.aula-folha footer { display: flex; justify-content: space-between; gap: 10px; padding-top: 13px; border-top: 1px solid var(--borda); }
+.aula-fontes { display: grid; gap: 4px; font-size: .85rem; min-width: 0; overflow-wrap: anywhere; }
+.aula-qr { width: 108px; flex-shrink: 0; align-self: center; }
+.aula-qr svg { display: block; width: 100%; }
+.aula-endereco { font: .73rem var(--font-mono); }
+.aula-identificacao, .aula-resposta { display: none; }
+@media (max-width: 620px) {
+  .aula-controles, .aula-par { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .aula-qr { width: 76px; }
+  .modal-escola:has(.aula) .modal-kicker { display: none; }
+  .modal-escola:has(.aula) .modal-header h2 { font-size: 1.1rem; }
+  .aula-controles select { font-size: 1rem; }
+  .aula-acoes { gap: 6px; }
+  .aula-acoes button { font-size: .8rem; padding: 9px; }
+  .aula-folha footer { flex-wrap: wrap; }
+  .aula-moldura img { max-height: 260px; }
+}
+@media print {
+  @page { size: A4 portrait; margin: 12mm; }
+  html:has(#dialog-escola[open] .aula), body:has(#dialog-escola[open] .aula), body:has(#dialog-escola[open] .aula) #app,
+  #dialog-escola[open]:has(.aula), #dialog-escola[open]:has(.aula) :is(.dialog-card,.modal-content,.aula,.aula-folha) {
+    display: block !important; position: static !important; inset: auto !important; transform: none !important;
+    height: auto !important; max-height: none !important; overflow: visible !important;
+    width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important;
+    background: white; color: black; border: none; box-shadow: none;
+  }
+  body:has(#dialog-escola[open] .aula) :is(header,main,.modal-header,.friso-parana,.comtur-tabs,.aula-tela,.toast,.toast-container),
+  #dialog-escola:has(.aula)::backdrop { display: none !important; }
+  .aula-folha { font: 11pt/1.28 Arial, sans-serif; break-inside: avoid; }
+  .aula-identificacao { display: block; font-size: 10pt; margin-bottom: 5mm; }
+  .aula-linha { font-size: 8pt; }
+  .aula-folha h3 { font-size: 20pt; margin: 1.5mm 0 3mm; }
+  .aula-par { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4mm; }
+  .aula-moldura img { height: 53mm; }
+  .aula-moldura span { background: white; color: black; }
+  .aula-foto figcaption { font-size: 9pt; line-height: 1.18; margin-top: 1.4mm; }
+  .aula-foto small,.aula-fontes small,.aula-endereco { font-size: 8pt; }
+  .aula-contexto { margin: 3mm 0; padding: 1mm 3mm; }
+  .aula-folha li { margin: 2mm 0; }
+  .aula-folha ol { margin: 2mm 0 3mm; padding-left: 8mm; }
+  .aula-resposta, .aula-resposta::before { display: block; content: ""; height: 16mm; border-bottom: .2mm solid #888; }
+  .aula-resposta::before { height: 8mm; }
+  .aula-folha footer { padding-top: 2mm; flex-wrap: nowrap; }
+  .aula-fontes { font-size: 8pt; gap: .5mm; }
+  .aula-qr { width: 25mm; }
+}
+
+.aula-caderno { font-size: .87rem; padding: 8px 0; }
+.acervo-paginas button:disabled { opacity: .5; cursor: default; }

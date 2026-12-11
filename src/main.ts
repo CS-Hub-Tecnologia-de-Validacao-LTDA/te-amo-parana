@@ -43,7 +43,7 @@ import {
   urlWhatsAppTexto,
 } from './data/catalogo';
 import { distanciaKm, formatarDistancia } from './lib/geo';
-import { escapeHtml, safeStorageGet, safeStorageSet } from './lib/html';
+import { escapeHtml, safeStorageGet } from './lib/html';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
 import { alternarCarimbo, carregarPassaporte } from './lib/passaporte';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
@@ -116,7 +116,7 @@ const elContadorPassaporte = document.getElementById('contador-passaporte')!;
 const elMobileSheetLabel = document.getElementById('mobile-sheet-label')!;
 const elBtnToggleSheet = document.getElementById('btn-toggle-sheet') as HTMLButtonElement;
 const elToast = document.getElementById('toast')!;
-const elBoasVindas = document.getElementById('boas-vindas-card')!;
+const travessia = document.getElementById('travessia') as HTMLDialogElement;
 
 let listaMobileRenderizada = false;
 
@@ -129,7 +129,7 @@ document.getElementById('ico-satelite')!.innerHTML = uiIconSvg('satellite', 15);
 document.getElementById('ico-layers')!.innerHTML = uiIconSvg('layers', 15);
 document.getElementById('ico-recolher')!.innerHTML = uiIconSvg('back', 15);
 document.getElementById('ico-reabrir')!.innerHTML = uiIconSvg('list', 15);
-document.getElementById('btn-fechar-boas-vindas')!.innerHTML = uiIconSvg('close', 15);
+document.getElementById('ico-viagem')!.innerHTML = uiIconSvg('route', 17);
 document.getElementById('tab-roteiros')!.textContent = `Roteiros (${ROTEIROS.length})`;
 
 // Toast no Top Layer via Popover API
@@ -203,7 +203,12 @@ let comturModalPromise: Promise<import('./components/PortfolioComturModal').Port
 let galeriaModalPromise: Promise<import('./components/GaleriaModal').GaleriaModal> | null = null;
 let xrModalPromise: Promise<import('./xr/xrModal').XrModal> | null = null;
 
+function abrirAulaFoto(primeira: string) {
+  void abrirEscola({ aba: 'aulas', aula: { id: 'livre', primeira } });
+}
+
 async function abrirEscola(opts?: {
+  aula?: import('./components/Aulas').EscolhaAula;
   aba?: import('./components/EscolaEixosModal').AbaEscola;
   cidade?: string;
   eixoId?: RegiaoId;
@@ -294,6 +299,7 @@ async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<vo
             elDialogGaleria,
             (atrativo) => selecionarAtrativo(atrativo, true),
             (assunto) => void abrirSobre('colaborar', assunto || ''),
+            abrirAulaFoto,
           ),
       );
     }
@@ -413,8 +419,9 @@ const ficha = new FichaAtrativo(elFichaDrawer, {
   onAbrirAgenda2030: () => {
     void abrirSobre('agenda2030');
   },
+  onAulaFoto: abrirAulaFoto,
   onAbrirEscola: (cidade, eixoId) => {
-    void abrirEscola({ aba: 'acervo', cidade, eixoId });
+    void abrirEscola({ aba: cidade === 'Londrina' ? 'sequencias' : 'acervo', cidade, eixoId });
   },
   onAbrirLightbox: (foto) => {
     void abrirGaleria(foto);
@@ -715,6 +722,7 @@ function montarAbaExplorar(): void {
         <input type="search" id="input-busca" autocomplete="off" placeholder="Buscar cidade, parque, museu, café..." />
       </label>
 
+      <button class="rede-municipio" type="button" id="btn-municipios">${uiIconSvg('pin',15)} Minha cidade · 399 municípios ${uiIconSvg('arrowRight',14)}</button>
       <div class="filtros-cat" id="filtros-cat" role="group" aria-label="Filtrar por categoria"></div>
       <div class="filtros-momento" id="filtros-momento" role="group" aria-label="Filtrar por momento ou proximidade"></div>
       <div id="regiao-resumo-slot"></div>
@@ -993,6 +1001,8 @@ function renderizarAbaRoteiros(): void {
     <div class="roteiros-lista">
       ${filtrados.map((r) => {
         const ativo = estado.roteiroAtivoId === r.id;
+        const estudo = r.somenteLeitura || r.paradas.some((id) => ATRATIVOS_POR_ID.get(id)?.modoLeitura);
+        const urlMaps = estudo ? null : urlRoteiroGoogleMaps(r);
         const concluidas = r.paradas.filter((id) => Boolean(estado.passaporte.visitados[id])).length;
         const ehEstadual = r.escala === 'estadual';
         const etiquetaEscala = ehEstadual
@@ -1019,7 +1029,7 @@ function renderizarAbaRoteiros(): void {
                 : ''
             }
             <div class="roteiro-foot">
-              <span class="roteiro-prog mono-inline">${concluidas}/${r.paradas.length} carimbadas</span>
+              <span class="roteiro-prog mono-inline">${urlMaps ? `${concluidas}/${r.paradas.length} carimbadas` : `Estudo · ${r.paradas.length} paradas`}</span>
               <div class="roteiro-btns">
                 <button
                   type="button"
@@ -1030,16 +1040,16 @@ function renderizarAbaRoteiros(): void {
                 >
                   ${uiIconSvg('share', 15)}
                 </button>
-                <a
+                ${urlMaps ? `<a
                   class="btn-icone-discreto"
-                  href="${escapeHtml(urlRoteiroGoogleMaps(r))}"
+                  href="${escapeHtml(urlMaps)}"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Abrir sequência no Google Maps"
                   aria-label="Abrir rota de ${escapeHtml(r.nome)} no Google Maps"
                 >
                   ${uiIconSvg('route', 15)}
-                </a>
+                </a>` : ''}
                 <button type="button" class="${ativo ? 'btn-secundario' : 'btn-primario'} btn-sm" data-roteiro-btn="${escapeHtml(r.id)}">
                   ${ativo ? 'Ocultar' : 'Traçar no mapa'}
                 </button>
@@ -1118,6 +1128,7 @@ function renderizarAbaRoteiros(): void {
 
 function atualizarUrl(empurrarHistorico: boolean): void {
   const url = new URL(window.location.href);
+  for (const chave of ['aula','a','b','nivel','escola','cidade','municipio']) url.searchParams.delete(chave);
   if (estado.atrativoSelecionadoId) url.searchParams.set('lugar', estado.atrativoSelecionadoId);
   else url.searchParams.delete('lugar');
 
@@ -1266,8 +1277,10 @@ function inicializarEventosGlobais(): void {
     atualizarUrl(false);
   });
 
-  document.getElementById('btn-abrir-escola')?.addEventListener('click', () => void abrirEscola({ aba: 'sequencias' }));
-  document.getElementById('btn-abrir-galeria')?.addEventListener('click', () => void abrirGaleria(null));
+  document.getElementById('btn-abrir-escola')?.addEventListener('click', () => void abrirEscola({ aba: 'aulas' }));
+  const botaoGaleria = document.getElementById('btn-abrir-galeria');
+  botaoGaleria?.insertAdjacentHTML('afterbegin', uiIconSvg('camera', 18));
+  botaoGaleria?.addEventListener('click', () => void abrirGaleria(null));
   document.getElementById('btn-abrir-passaporte')?.addEventListener('click', () => void abrirPassaporte());
   document.getElementById('btn-abrir-sobre')?.addEventListener('click', () => void abrirSobre('projeto'));
 
@@ -1326,32 +1339,41 @@ function inicializarEventosGlobais(): void {
   // Boas-vindas opcionais na 1ª visita
   const params = new URLSearchParams(window.location.search);
   const temDeepLink =
-    params.has('lugar') || params.has('roteiro') || params.has('regiao') || params.get('escola') === '1';
-  const jaViu = safeStorageGet('session', 'te-amo-parana-boas-vindas-v1') === '1';
-
-  const fecharBoasVindas = () => {
-    if (elBoasVindas.hidden) return;
-    elBoasVindas.hidden = true;
-    safeStorageSet('session', 'te-amo-parana-boas-vindas-v1', '1');
-  };
-
-  if (!temDeepLink && !jaViu) {
-    elBoasVindas.hidden = false;
+    params.has('lugar') || params.has('roteiro') || params.has('regiao') || params.has('aula') || params.get('escola') === '1';
+  async function abrirMinhaCidade(id?: string) {
+    const abrir = await import('./components/MinhaCidade');
+    abrir.mostrarCidades(document.getElementById('minha-cidade') as HTMLDialogElement, (a) => {
+      travessia.close();
+      selecionarAtrativo(a, true);
+    }, (aula) => {
+      travessia.close();
+      void abrirEscola({ aba: 'aulas', aula });
+    }, id);
   }
-
-  document.getElementById('btn-fechar-boas-vindas')?.addEventListener('click', fecharBoasVindas);
-  document.getElementById('btn-comecar-escola')?.addEventListener('click', () => {
-    fecharBoasVindas();
-    void abrirEscola({ aba: 'sequencias' });
+  elPainelConteudo.addEventListener('click', (ev) => {
+    if ((ev.target as HTMLElement).closest('#btn-municipios')) void abrirMinhaCidade();
   });
-  document.getElementById('btn-comecar-explorar')?.addEventListener('click', fecharBoasVindas);
-  document.getElementById('btn-comecar-roteiro')?.addEventListener('click', () => {
-    fecharBoasVindas();
-    estado.abaPainel = 'roteiros';
-    atualizarAbasPainelUI();
-    renderizarAbaRoteiros();
-    if (window.innerWidth < 960) definirSheetMobile(true);
-  });
+  if (params.has('cidade') && !temDeepLink) void abrirMinhaCidade(params.get('cidade') || undefined);
+  let abrirViagem: ((slug?: string, verso?: boolean) => void) | undefined;
+  async function viajar(slug?: string) {
+    try {
+      const { montarTravessia } = await import('./components/Travessia');
+      abrirViagem ??= montarTravessia(travessia, {
+        lugar: (a) => selecionarAtrativo(a, true),
+        galeria: (f) => void abrirGaleria(f),
+        aula: (aula) => void abrirEscola({ aba: 'aulas', aula }),
+        municipios: () => void abrirMinhaCidade(),
+      });
+      if (!document.querySelector('dialog[open]')) abrirViagem(slug, params.get('verso') === '1' && !!slug);
+    } catch {
+      mostrarToast('A viagem fotográfica precisa de conexão. O mapa continua disponível.');
+    }
+  }
+  document.getElementById('btn-viagem')?.addEventListener('click', () => void viajar());
+  if (!temDeepLink && !params.has('cidade') && !params.has('mapa') && !params.has('origem') && !params.has('satelite') &&
+      (params.has('viagem') || !safeStorageGet('session', 'te-amo-parana-travessia'))) {
+    void viajar(params.get('viagem') || undefined);
+  }
 
   // Botão Voltar do navegador sincroniza ?lugar=, ?roteiro=, ?regiao= e ?satelite= (limpando IDs inválidos!)
   window.addEventListener('popstate', () => {
@@ -1401,7 +1423,7 @@ function inicializarEventosGlobais(): void {
 
   // Escape em pilha (devolvendo foco ao botão de Camadas quando fechado)
   window.addEventListener('keydown', (ev) => {
-    if (ev.key !== 'Escape') return;
+    if (ev.key !== 'Escape' || travessia.open || document.querySelector('#minha-cidade[open]')) return;
     if (elDialogEscola.open || elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open || elDialogXr.open) return;
     if (!popoverCamadas.hidden) {
       const focoNoPopover = popoverCamadas.contains(document.activeElement);
@@ -1414,9 +1436,7 @@ function inicializarEventosGlobais(): void {
       fecharFichaLimpa(true);
       return;
     }
-    if (!elBoasVindas.hidden) {
-      fecharBoasVindas();
-    }
+
   });
 }
 
@@ -1450,7 +1470,15 @@ function aplicarDeepLinksIniciais(): void {
     }
   }
 
-  if (params.get('escola') === '1') {
+  if (params.has('aula')) {
+    void abrirEscola({ aba: 'aulas', aula: {
+      id: params.get('aula') || undefined,
+      primeira: params.get('a') || undefined,
+      segunda: params.get('b') || undefined,
+      medio: params.get('nivel') === 'medio',
+      municipio: params.get('municipio') || undefined,
+    } });
+  } else if (params.get('escola') === '1') {
     void abrirEscola({ aba: 'sequencias' });
   }
 

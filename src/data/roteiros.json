@@ -587,6 +587,7 @@
   },
   {
     "id": "caminhos-do-peabiru-leitura",
+    "somenteLeitura": true,
     "nome": "Eixo 3 — Caminhos do Peabiru: Leitura, Memória & Acervos",
     "subtitulo": "Espinha dorsal estadual em modo leitura e pesquisa (Lei 21.046/2022 · Decreto 8.025/2024 · 97 municípios)",
     "escala": "estadual",
@@ -620,6 +621,118 @@
       "cmr-catedral-museu",
       "gur-museu-sete-quedas",
       "foz-cataratas-iguacu"
+    ]
+  },
+  {
+    "id": "noroeste-mata-e-rio",
+    "nome": "Noroeste, da mata urbana ao rio Paraná",
+    "subtitulo": "Trabalho, traçado das cidades e vida nas margens",
+    "escala": "estadual",
+    "cidades": [
+      "Cianorte",
+      "Umuarama",
+      "Paranavaí",
+      "Loanda",
+      "Nova Londrina",
+      "São Pedro do Paraná",
+      "Porto Rico",
+      "Marilena"
+    ],
+    "cor": "#2F5D8C",
+    "duracao": "2 aulas de 50 min",
+    "distanciaAprox": "Percurso virtual",
+    "perfil": "Anos finais e ensino médio",
+    "modo": "Leitura de mapas e documentos",
+    "somenteLeitura": true,
+    "descricao": "Compare a mata que permanece em Cianorte com os centros de Umuarama, Paranavaí e Loanda. Nas últimas paradas, examine o papel dos portos e das canoas. Quem trabalhou para abrir essas cidades e quem depende hoje do rio?",
+    "avisoPratico": "Percurso de estudo. As linhas ligam temas e lugares no mapa, sem indicar estradas, trilhas ou autorização para visita.",
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "paradas": [
+      "cia-cinturao-verde",
+      "cia-praca-26-julho",
+      "umu-praca-da-biblia",
+      "pvi-projeto-memoria",
+      "loa-matriz-aparecida",
+      "nlo-igreja-matriz",
+      "spp-orla-porto-sao-jose",
+      "pr-pescadores-rio-parana-leitura",
+      "mrl-porto-maringa"
+    ]
+  },
+  {
+    "id": "vale-ivai-terra-trabalho",
+    "nome": "Vale do Ivaí, terra e trabalho",
+    "subtitulo": "Do erval de Pitanga às praças do vale e à paisagem urbana de Apucarana",
+    "escala": "estadual",
+    "cidades": [
+      "Pitanga",
+      "Manoel Ribas",
+      "Ivaiporã",
+      "São João do Ivaí",
+      "Apucarana"
+    ],
+    "cor": "#8A2D52",
+    "duracao": "2 aulas de 50 min",
+    "distanciaAprox": "Percurso virtual",
+    "perfil": "Anos finais e ensino médio",
+    "modo": "Leitura de mapas e documentos",
+    "somenteLeitura": true,
+    "descricao": "Em Pitanga, investigue os usos da mata. Compare os nomes e monumentos das praças de Manoel Ribas, Ivaiporã e São João do Ivaí. Termine com uma comparação entre o vale e Apucarana, no Eixo 5. Que histórias sobre a posse da terra aparecem nas fontes e quais ficam fora das homenagens?",
+    "avisoPratico": "Percurso de estudo. As linhas ligam temas e lugares no mapa, sem indicar estradas, trilhas ou autorização para visita.",
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "paradas": [
+      "pit-campo-e-serrarias-leitura",
+      "mrb-praca-igreja-santo-antonio",
+      "ivp-largo-dom-pedro",
+      "sji-praca-da-biblia",
+      "apu-cidade-alta-leitura"
+    ]
+  },
+  {
+    "id": "conhecendo-o-parana",
+    "nome": "Conhecendo o Paraná",
+    "subtitulo": "Do litoral ao norte, pelos rios, campos e ferrovias",
+    "escala": "estadual",
+    "cidades": [
+      "Paranaguá",
+      "Curitiba",
+      "São Mateus do Sul",
+      "Guarapuava",
+      "Ponta Grossa",
+      "Castro",
+      "Tibagi",
+      "Londrina"
+    ],
+    "cor": "#775333",
+    "duracao": "2 aulas de 50 min",
+    "distanciaAprox": "Percurso virtual",
+    "perfil": "Anos finais e ensino médio",
+    "modo": "Leitura de mapas e documentos",
+    "somenteLeitura": true,
+    "descricao": "Parta de Paranaguá. Passe por Curitiba, São Mateus do Sul, Guarapuava, Ponta Grossa, Castro e Tibagi até Londrina. Em cada parada registre um meio de circulação, um trabalho e uma pergunta que o monumento deixa em aberto. Compare os caminhos históricos com o traçado atual. Para ampliar a pesquisa fora da rede do atlas, localize Tamarana e Santo Inácio em um mapa político do estado.",
+    "avisoPratico": "Percurso de estudo. As linhas ligam temas e lugares no mapa, sem indicar estradas, trilhas ou autorização para visita.",
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "paradas": [
+      "pgu-centro-historico",
+      "cwb-museu-paranaense",
+      "sms-vapor-pery",
+      "gpv-museu-visconde",
+      "pg-vila-velha",
+      "cst-museu-do-tropeiro",
+      "tbg-canion-guartela",
+      "lnd-museu-historico"
     ]
   }
 ]

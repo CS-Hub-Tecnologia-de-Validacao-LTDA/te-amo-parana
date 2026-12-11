@@ -1,0 +1,17 @@
+#minha-cidade { border:0; border-radius:18px; padding:0; color:var(--ink); background:var(--bg-card); width:min(92vw,645px); max-height:92dvh; }
+#minha-cidade::backdrop { background:#071914bf; }
+.mun-corpo { padding:clamp(18px,4vw,36px); }
+.mun-kicker, .mun-par small { font:600 .8rem/1.4 var(--font-mono); color:var(--araucaria); }
+.mun-corpo h2,.mun-corpo h3 { font:700 2rem/1.2 var(--font-display); margin:7px 0 15px; }
+.mun-corpo h3 { font-size:1.5rem; margin:20px 0 2px; }
+.mun-corpo p { margin:5px 0 12px; }
+.mun-corpo [data-sair] { float:right; }
+.mun-corpo label { display:block; font-size:.95rem; font-weight:bold; }
+.mun-corpo input,.mun-corpo select { display:block; width:100%; margin-top:6px; font:inherit; font-weight:500; font-size:1.07rem; border:1px solid var(--borda-forte); border-radius:9px; padding:10px; background:var(--bg-papel); color:var(--ink); }
+.mun-par { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.mun-par button { border:0; background:none; font:inherit; font-size:.92rem; padding:0; color:inherit; text-align:left; display:flex; flex-direction:column; justify-content:flex-start; gap:2px; }
+.mun-par img { width:100%; border-radius:9px; aspect-ratio:16/9; object-fit:cover; margin-bottom:5px; }
+.mun-par b { font-size:1.1rem; }
+.mun-botoes { display:flex; gap:12px; flex-wrap:wrap; margin:17px 0; align-items:center; }
+.mun-corpo footer { font-size:.82rem; color:var(--ink-sec); }
+.mun-corpo a { color:var(--araucaria-dark); }

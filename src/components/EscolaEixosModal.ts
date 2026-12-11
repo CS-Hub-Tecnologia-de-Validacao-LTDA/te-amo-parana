@@ -6,7 +6,9 @@ import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { uiIconSvg } from '../lib/icones';
 import type { RegiaoId } from '../types';
 
-export type AbaEscola = 'sequencias' | 'rede' | 'acervo' | 'linhas' | 'calendario';
+import { renderAula, type EscolhaAula } from './Aulas';
+
+export type AbaEscola = 'aulas' | 'sequencias' | 'rede' | 'acervo' | 'linhas' | 'calendario';
 
 interface PassoDidatico {
   etapa: string;
@@ -132,11 +134,12 @@ export class EscolaEixosModal {
   private onAbrirColaboracao: (assunto: string) => void;
   private shellMontado = false;
 
+  private escolhaAula: EscolhaAula = {};
   private abaAtiva: AbaEscola = 'sequencias';
   private eixoAtivoId: string = 'eixo-5-norte-cafe';
   private nivelAtivo: 'fundamental' | 'medio' = 'fundamental';
   private cidadeFiltro = 'todas';
-  private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'prontos';
+  private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'todos';
   private buscaAcervo = '';
 
   constructor(
@@ -155,9 +158,12 @@ export class EscolaEixosModal {
     });
   }
 
-  public abrir(opts?: { aba?: AbaEscola; cidade?: string; eixoId?: string }): void {
+  public abrir(opts?: { aba?: AbaEscola; cidade?: string; eixoId?: string; aula?: EscolhaAula }): void {
+    if (opts?.aula) this.escolhaAula = opts.aula;
     if (opts?.aba) this.abaAtiva = opts.aba;
     if (opts?.cidade) {
+      this.buscaAcervo = '';
+      this.situacaoFiltro = 'todos';
       this.cidadeFiltro = DADOS.porCidade[opts.cidade] ? opts.cidade : 'todas';
     }
     if (opts?.eixoId && DADOS.eixos.some((e) => e.id === opts.eixoId)) {
@@ -193,11 +199,12 @@ export class EscolaEixosModal {
   private renderShell(): void {
     this.shellMontado = true;
     const abas: Array<{ id: AbaEscola; label: string }> = [
-      { id: 'sequencias', label: `${DADOS.eixos.length} Eixos & Sequências` },
-      { id: 'rede', label: `${REDE.resumo.cidades} Cidades & ${REDE.resumo.territorios} Territórios` },
+      { id: 'aulas', label: 'Aulas com fotos' },
+      { id: 'sequencias', label: `${DADOS.eixos.length} eixos` },
+      { id: 'rede', label: 'Rede e territórios' },
       { id: 'acervo', label: `Acervo (${DADOS.resumoContagens.total})` },
-      { id: 'linhas', label: '6 Linhas & Regras' },
-      { id: 'calendario', label: 'Calendário & Ética' },
+      { id: 'linhas', label: 'Temas e regras' },
+      { id: 'calendario', label: 'Calendário' },
     ];
 
     this.dialog.innerHTML = `
@@ -264,11 +271,13 @@ export class EscolaEixosModal {
     const body = this.dialog.querySelector<HTMLElement>('#panel-escola-conteudo');
     if (!body) return;
 
-    if (this.abaAtiva === 'sequencias') {
+    if (this.abaAtiva === 'aulas') {
+      renderAula(body, this.escolhaAula, (op) => { this.escolhaAula = op; });
+    } else if (this.abaAtiva === 'sequencias') {
       const eixo = DADOS.eixos.find((e) => e.id === this.eixoAtivoId) || DADOS.eixos[0];
       const versao = this.nivelAtivo === 'fundamental' ? eixo.fundamental : eixo.medio;
       const cidadesNovas = eixo.cidadesRede || [];
-      const cidadeAcervoPadrao = [...eixo.cidades, ...cidadesNovas].find((cid) => Boolean(DADOS.porCidade[cid])) || 'todas';
+
       const sequenciaPronta = versao.passos.length > 0;
       const rotasButtons = eixo.rotasIds
         .map((rid) => {
@@ -362,8 +371,8 @@ export class EscolaEixosModal {
                   : ''
               }
               ${rotasButtons}
-              <button type="button" class="btn-secundario" data-ir-acervo-eixo="${escapeHtml(cidadeAcervoPadrao)}">
-                Ver textos e pesquisas das cidades
+              <button type="button" class="btn-secundario" data-ir-acervo-eixo="${escapeHtml(eixo.id)}">
+                Pesquisar neste eixo
               </button>
             </div>
           </article>
@@ -398,7 +407,9 @@ export class EscolaEixosModal {
       });
       body.querySelector<HTMLButtonElement>('[data-ir-acervo-eixo]')?.addEventListener('click', (ev) => {
         const c = (ev.currentTarget as HTMLButtonElement).dataset.irAcervoEixo || 'todas';
-        this.cidadeFiltro = DADOS.porCidade[c] ? c : 'todas';
+        this.cidadeFiltro = c;
+        this.buscaAcervo = '';
+        this.situacaoFiltro = 'todos';
         this.selecionarAba('acervo', false);
       });
 
@@ -417,9 +428,9 @@ export class EscolaEixosModal {
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
             <p>
-              <strong>Acervo educativo sem fins comerciais (${c.total} trabalhos catalogados):</strong>
+              <strong>Acervo educativo sem fins comerciais (${c.total} registros catalogados):</strong>
               ${c.pronto} prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
-              Todos são de acesso público e aparecem com crédito e link; “em conferência” quer dizer que nosso resumo ainda não foi conferido no texto completo.
+              Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
               <strong>Londrina</strong> integra a base própria do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
             </p>
@@ -427,9 +438,12 @@ export class EscolaEixosModal {
 
           <div class="escola-filtros-bar">
             <label>
-              <span>Cidade ou recorte</span>
+              <span>Eixo, cidade ou recorte</span>
               <select id="escola-cidade-select">
                 <option value="todas" ${this.cidadeFiltro === 'todas' ? 'selected' : ''}>Todas (${municipios.length} municípios${temRecorteOeste ? ' + recorte Oeste' : ''})</option>
+                <optgroup label="Eixos do atlas">
+                  ${DADOS.eixos.map((e) => `<option value="${escapeHtml(e.id)}" ${this.cidadeFiltro === e.id ? 'selected' : ''}>${escapeHtml(e.nome)}</option>`).join('')}
+                </optgroup>
                 <optgroup label="${municipios.length} municípios catalogados">
                   ${municipios
                     .map(
@@ -452,7 +466,7 @@ export class EscolaEixosModal {
               <select id="escola-sit-select">
                 <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Prontos (${c.pronto + c.restricao})</option>
                 <option value="complementar" ${this.situacaoFiltro === 'complementar' ? 'selected' : ''}>Leitura complementar (${c.complementar})</option>
-                <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência — só crédito e link (${c.conferir})</option>
+                <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência (${c.conferir})</option>
                 <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.total})</option>
               </select>
             </label>
@@ -466,26 +480,30 @@ export class EscolaEixosModal {
         </section>
       `;
 
-      const renderLista = () => {
+      const renderLista = (pagina = 0) => {
         const container = body.querySelector<HTMLElement>('#escola-acervo-lista');
         if (!container) return;
-        const termo = normalizarBusca(this.buscaAcervo.trim());
+        const termos = normalizarBusca(this.buscaAcervo.trim()).split(/\s+/).filter(Boolean);
 
         const pares: Array<{ cidade: string; item: TrabalhoCidadeEscola }> = [];
-        const alvoCidades = this.cidadeFiltro === 'todas' ? todasChaves : [this.cidadeFiltro];
+        const eixo = DADOS.eixos.find((e) => e.id === this.cidadeFiltro);
+        const alvoCidades = eixo
+          ? todasChaves.filter((c) => eixo.cidades.includes(c) || eixo.cidadesRede?.includes(c))
+          : this.cidadeFiltro === 'todas' ? todasChaves : [this.cidadeFiltro];
 
         for (const cid of alvoCidades) {
           for (const item of DADOS.porCidade[cid] || []) {
             if (this.situacaoFiltro === 'prontos' && item.s !== 'pronto' && item.s !== 'restricao') continue;
             if (this.situacaoFiltro === 'complementar' && item.s !== 'complementar') continue;
             if (this.situacaoFiltro === 'conferir' && item.s !== 'conferir') continue;
-            if (termo && !obterIndiceBuscaItem(cid, item).includes(termo)) continue;
+            if (!termos.every((t) => obterIndiceBuscaItem(cid, item).includes(t))) continue;
             pares.push({ cidade: cid, item });
           }
         }
 
         const limite = 60;
-        const visiveis = pares.slice(0, limite);
+        const inicio = pagina * limite;
+        const visiveis = pares.slice(inicio, inicio + limite);
 
         if (visiveis.length === 0) {
           container.innerHTML = `<p class="escola-vazio" role="status" aria-live="polite">Nenhum trabalho encontrado com esses filtros. Tente outra cidade ou limpe a busca.</p>`;
@@ -500,7 +518,13 @@ export class EscolaEixosModal {
         };
 
         container.innerHTML = `
-          <p class="escola-contagem mono-inline" role="status" aria-live="polite">Exibindo ${visiveis.length} de ${pares.length} trabalhos${pares.length > limite ? ' (filtre por cidade ou palavra-chave para refinar)' : ''}</p>
+          <nav class="acervo-paginas" aria-label="Páginas do acervo">
+            <span class="escola-contagem mono-inline" tabindex="-1" role="status" aria-live="polite">${inicio + 1}–${inicio + visiveis.length} de ${pares.length} registros</span>
+            ${pares.length > limite ? `
+              <button type="button" class="btn-secundario btn-sm" data-pagina="${pagina - 1}" ${pagina ? '' : 'disabled'}>Anterior</button>
+              <button type="button" class="btn-secundario btn-sm" data-pagina="${pagina + 1}" ${inicio + limite < pares.length ? '' : 'disabled'}>Próxima</button>
+            ` : ''}
+          </nav>
           ${visiveis
             .map(({ cidade, item }) => {
               const linkSeguro = safeHttpsUrl(item.u);
@@ -516,7 +540,7 @@ export class EscolaEixosModal {
                   ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)} · <em>${escapeHtml(item.l)}</em></p>` : ''}
                   ${
                     item.s === 'conferir'
-                      ? `<p class="escola-aviso-conferir"><em>Em conferência:</em> o trabalho é público e pode ser lido pelo link. Nosso resumo só entra depois de conferirmos datas, números e nomes no texto completo; até lá, use o original.</p>`
+                      ? `<p class="escola-aviso-conferir"><em>Em conferência:</em> consulte o original antes de usar nomes, datas e números.</p>`
                       : item.tx
                         ? `<p class="escola-resumo-tx">${escapeHtml(item.tx)}</p>`
                         : ''
@@ -535,6 +559,13 @@ export class EscolaEixosModal {
             })
             .join('')}
         `;
+        container.querySelectorAll<HTMLButtonElement>('[data-pagina]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            renderLista(Number(btn.dataset.pagina));
+            container.scrollIntoView({ block: 'start' });
+            container.querySelector<HTMLElement>('[role=status]')?.focus({ preventScroll: true });
+          });
+        });
       };
 
       renderLista();
@@ -699,6 +730,7 @@ export class EscolaEixosModal {
       btn.addEventListener('click', () => {
         const c = btn.dataset.redeAcervo || 'todas';
         this.cidadeFiltro = DADOS.porCidade[c] ? c : 'todas';
+        this.buscaAcervo = '';
         this.situacaoFiltro = 'todos';
         this.selecionarAba('acervo', false);
       });
