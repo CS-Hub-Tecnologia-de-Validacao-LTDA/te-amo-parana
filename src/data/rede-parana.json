@@ -1,10 +1,10 @@
 {
-  "versao": "Rede de 62 cidades · atualização de 11/12/2026",
+  "versao": "Rede de 79 cidades · atualização de 11/12/2026",
   "resumo": {
-    "cidades": 62,
+    "cidades": 79,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 62
+    "cidadesNoMapa": 79
   },
   "papeis": {
     "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
@@ -80,7 +80,10 @@
         "Castro",
         "Carambeí",
         "Tibagi",
-        "Telêmaco Borba"
+        "Telêmaco Borba",
+        "Porto Amazonas",
+        "Jaguariaíva",
+        "Arapoti"
       ]
     },
     {
@@ -105,7 +108,9 @@
       "cidadesDaRede": [
         "Campo Mourão",
         "Peabiru",
-        "Goioerê"
+        "Goioerê",
+        "Fênix",
+        "Mamborê"
       ]
     },
     {
@@ -114,7 +119,9 @@
       "cidadesDaRede": [
         "Maringá",
         "Mandaguari",
-        "Sarandi"
+        "Sarandi",
+        "Paiçandu",
+        "Marialva"
       ]
     },
     {
@@ -122,7 +129,10 @@
       "municipiosNaPagina": 12,
       "cidadesDaRede": [
         "Porto Rico",
-        "Loanda"
+        "Loanda",
+        "São Pedro do Paraná",
+        "Marilena",
+        "Nova Londrina"
       ]
     },
     {
@@ -130,7 +140,8 @@
       "municipiosNaPagina": 19,
       "cidadesDaRede": [
         "Pitanga",
-        "Laranjeiras do Sul"
+        "Laranjeiras do Sul",
+        "Manoel Ribas"
       ]
     },
     {
@@ -161,7 +172,9 @@
         "Jacarezinho",
         "Cornélio Procópio",
         "Ibaiti",
-        "Wenceslau Braz"
+        "Wenceslau Braz",
+        "Santa Mariana",
+        "Tomazina"
       ]
     },
     {
@@ -188,7 +201,9 @@
         "Pinhais",
         "Piraquara",
         "Almirante Tamandaré",
-        "Cerro Azul"
+        "Cerro Azul",
+        "Mandirituba",
+        "Quatro Barras"
       ]
     },
     {
@@ -215,7 +230,8 @@
       "municipiosNaPagina": 26,
       "cidadesDaRede": [
         "Apucarana",
-        "Ivaiporã"
+        "Ivaiporã",
+        "São João do Ivaí"
       ]
     },
     {
@@ -225,7 +241,8 @@
         "Francisco Beltrão",
         "Pato Branco",
         "Dois Vizinhos",
-        "Palmas"
+        "Palmas",
+        "Clevelândia"
       ]
     }
   ],
@@ -339,6 +356,24 @@
       "trabalhos": 12
     },
     {
+      "nome": "Arapoti",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 6
+    },
+    {
+      "nome": "Jaguariaíva",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 10
+    },
+    {
       "nome": "Palmas",
       "eixo": 2,
       "papel": "parada",
@@ -375,6 +410,15 @@
       "trabalhos": 12
     },
     {
+      "nome": "Fênix",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
       "nome": "Goioerê",
       "eixo": 3,
       "papel": "parada",
@@ -382,6 +426,15 @@
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
       "trabalhos": 13
+    },
+    {
+      "nome": "Mamborê",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 8
     },
     {
       "nome": "Guarapuava",
@@ -436,6 +489,15 @@
       "territorio": "Sul do Paraná",
       "noMapa": true,
       "trabalhos": 9
+    },
+    {
+      "nome": "Porto Amazonas",
+      "eixo": 4,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 8
     },
     {
       "nome": "Londrina",
@@ -537,6 +599,33 @@
       "trabalhos": 16
     },
     {
+      "nome": "Marialva",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 10
+    },
+    {
+      "nome": "Paiçandu",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Santa Mariana",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 8
+    },
+    {
       "nome": "Sarandi",
       "eixo": 5,
       "papel": "parada",
@@ -544,6 +633,15 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 12
+    },
+    {
+      "nome": "Tomazina",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 8
     },
     {
       "nome": "Cascavel",
@@ -625,6 +723,15 @@
       "territorio": "Riquezas do Oeste",
       "noMapa": true,
       "trabalhos": 19
+    },
+    {
+      "nome": "Clevelândia",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 10
     },
     {
       "nome": "Dois Vizinhos",
@@ -717,6 +824,15 @@
       "trabalhos": 15
     },
     {
+      "nome": "Mandirituba",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
       "nome": "Pinhais",
       "eixo": 7,
       "papel": "parada",
@@ -724,6 +840,15 @@
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 13
+    },
+    {
+      "nome": "Quatro Barras",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 6
     },
     {
       "nome": "Cianorte",
@@ -771,6 +896,33 @@
       "trabalhos": 12
     },
     {
+      "nome": "Marilena",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Nova Londrina",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 6
+    },
+    {
+      "nome": "São Pedro do Paraná",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 8
+    },
+    {
       "nome": "Ivaiporã",
       "eixo": 9,
       "papel": "trecho",
@@ -787,6 +939,24 @@
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
       "trabalhos": 13
+    },
+    {
+      "nome": "Manoel Ribas",
+      "eixo": 9,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": true,
+      "trabalhos": 10
+    },
+    {
+      "nome": "São João do Ivaí",
+      "eixo": 9,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vale do Ivaí",
+      "noMapa": true,
+      "trabalhos": 4
     }
   ]
 }

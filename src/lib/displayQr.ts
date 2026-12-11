@@ -269,7 +269,7 @@ export async function renderizarDisplayQr(
   ctx.fillText(dominioLimpo, W / 2, 1334, W - 160);
   ctx.fillStyle = '#574A3E';
   ctx.font = '500 15.5px "Plus Jakarta Sans", system-ui, sans-serif';
-  ctx.fillText('Te Amo Paraná — rede de 62 cidades em 9 eixos · Simprax · NCS · Prof.ª Eliane Aparecida Candoti', W / 2, 1378, W - 160);
+  ctx.fillText('Te Amo Paraná — rede de 79 cidades em 9 eixos · Simprax · NCS · Prof.ª Eliane Aparecida Candoti', W / 2, 1378, W - 160);
 
   ctx.restore();
   return urlDestino;

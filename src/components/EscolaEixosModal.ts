@@ -22,7 +22,7 @@ interface EixoPedagogico {
   numero: number;
   id: string;
   regiaoId: RegiaoId | null; // null: eixo da rede ainda sem lugares no mapa
-  cidadesRede?: string[]; // cidades novas da rede de 62 (acervo; ainda sem lugares no mapa)
+  cidadesRede?: string[]; // cidades novas da rede (acervo; ainda sem lugares no mapa)
   fase: string;
   statusSequencia: string;
   nome: string;
