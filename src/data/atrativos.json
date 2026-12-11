@@ -5193,5 +5193,1209 @@
     "seloEspecial": "Eixo 8 · Modo Leitura",
     "faixaPreco": "Gratuito",
     "modoLeitura": true
+  },
+  {
+    "id": "mdt-centro-mandirituba",
+    "nome": "Centro de Mandirituba: camomila, tropeiros e região metropolitana",
+    "nomeCurto": "Centro de Mandirituba",
+    "cidade": "Mandirituba",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "rural",
+    "coords": [
+      -49.32791,
+      -25.77725
+    ],
+    "endereco": "Centro urbano de Mandirituba — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1960",
+    "resumo": "Mandirituba foi distrito de São José dos Pinhais e virou município pela Lei estadual 4.245, de 25/07/1960, instalado em 15/11/1961, segundo o IBGE. Uma pesquisa publicada pela UFPR em 2002 contou cerca de 40 produtores de camomila no município, em aproximadamente 700 ha.",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS11",
+      "ODS12"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "qbr-centro-quatro-barras",
+    "nome": "Centro de Quatro Barras: Borda do Campo, Itupava e Graciosa",
+    "nomeCurto": "Centro de Quatro Barras",
+    "cidade": "Quatro Barras",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.07457,
+      -25.3709
+    ],
+    "endereco": "Centro urbano de Quatro Barras — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1961",
+    "resumo": "Quatro Barras virou município pela Lei estadual 4.338, de 25/01/1961, e foi instalado em 09/11/1961, segundo o IBGE. Pelo território passam o Caminho do Itupava e a Estrada da Graciosa, aberta definitivamente em 1873.",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "pam-centro-porto-amazonas",
+    "nome": "Porto Amazonas: memória da navegação a vapor no rio Iguaçu",
+    "nomeCurto": "Porto Amazonas e o rio Iguaçu",
+    "cidade": "Porto Amazonas",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.89738,
+      -25.54942
+    ],
+    "endereco": "Centro urbano de Porto Amazonas — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1882-1953",
+    "resumo": "Porto Amazonas foi distrito de Palmeira desde 1915 e virou município pela Lei estadual 2, de 10/10/1947, segundo o IBGE. A cidade fez parte da hidrovia do rio Iguaçu, ativa de 1882 a 1953, segundo Guimarães e Monastirsky (2018).",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 4 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "jgv-parque-estadual-cerrado",
+    "nome": "Parque Estadual do Cerrado",
+    "nomeCurto": "Parque do Cerrado",
+    "cidade": "Jaguariaíva",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -49.66332,
+      -24.17697
+    ],
+    "endereco": "Bairro Pesqueiro, Jaguariaíva (localização pelo OpenStreetMap; ponto central da área do parque)",
+    "anoMarco": "1992",
+    "resumo": "Unidade de conservação estadual criada pelo Decreto 1.232, de 27/03/1992, com 420,40 ha no Bairro Pesqueiro, a cerca de 12 km da sede, segundo o plano de manejo. Protege cerrado, campos e floresta de galeria com araucária, entre o rio Jaguariaíva e o ribeirão Santo Antônio.",
+    "horarios": "O plano de manejo cita visita em fins de semana e feriados e agendamento para escolas; confirmar as regras atuais com o IAT antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "apt-centro-arapoti",
+    "nome": "Arapoti: ferrovia e imigração holandesa",
+    "nomeCurto": "Centro de Arapoti",
+    "cidade": "Arapoti",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -49.82246,
+      -24.1458
+    ],
+    "endereco": "Centro urbano de Arapoti — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1955",
+    "resumo": "Arapoti se separou de Jaguariaíva pela Lei estadual 253, de 26/11/1954, e foi instalado em 18/12/1955, segundo o IBGE. A partir de 1960 recebeu famílias de imigrantes holandeses, que fundaram a cooperativa CAPAL em setembro de 1960, segundo Camargo e Benatte (2014).",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "clv-centro-clevelandia",
+    "nome": "Clevelândia: Campos de Palmas, fronteira e primeiras escolas",
+    "nomeCurto": "Centro de Clevelândia",
+    "cidade": "Clevelândia",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.3514,
+      -26.40406
+    ],
+    "endereco": "Centro urbano de Clevelândia — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1892",
+    "resumo": "A antiga Boa Vista de Palmas virou vila em 1892, separada de Palmas, e recebeu o nome Clevelândia em homenagem a Grover Cleveland, presidente dos Estados Unidos que arbitrou a Questão das Missões em 1895, segundo o IBGE. Entre 1943 e 1946 o município fez parte do Território Federal do Iguaçu.",
+    "horarios": "Espaço público; a fonte não informa horários",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "fnx-parque-vila-rica",
+    "nome": "Parque Estadual de Vila Rica do Espírito Santo",
+    "nomeCurto": "Parque Vila Rica",
+    "cidade": "Fênix",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "natureza",
+    "coords": [
+      -51.95455,
+      -23.91659
+    ],
+    "endereco": "Estrada Porto Velho — zona rural, Fênix (sede indicada no plano de manejo do IAT; pino no centro da área do parque pelo OpenStreetMap)",
+    "anoMarco": "1955 (criação do parque, Decreto nº 17.790)",
+    "resumo": "Unidade de conservação estadual de 353,86 ha em Fênix, na confluência dos rios Ivaí e Corumbataí. Protege Floresta Estacional Semidecidual e a área da antiga cidade espanhola de Villa Rica del Espíritu Santo (1589-1632).",
+    "horarios": "A fonte não informa horários. Confirmar horários, condições de acesso e agendamento de grupos com o IAT antes de ir.",
+    "tempoVisita": "1h de trilha (segundo o Viaje Paraná), mais o tempo do museu",
+    "acesso": "Confirmar condições de acesso com o IAT",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mam-praca-das-flores",
+    "nome": "Praça das Flores (antigo acampamento Natividad)",
+    "nomeCurto": "Praça das Flores",
+    "cidade": "Mamborê",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.53026,
+      -24.30457
+    ],
+    "endereco": "Praça das Flores — perímetro urbano de Mamborê (localização pelo OpenStreetMap)",
+    "anoMarco": "Por volta de 1918 (acampamento Natividad; as fontes citadas pelo artigo divergem na data)",
+    "resumo": "Praça no perímetro urbano de Mamborê. Segundo Morigi e Hahn (2011), ali ficava o acampamento Natividad, base da exploração de erva-mate nativa por trabalhadores argentinos e paraguaios ligados ao obragero Júlio Thomas Allica.",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "spp-orla-porto-sao-jose",
+    "nome": "Orla do Porto São José (praia de água doce do Rio Paraná)",
+    "nomeCurto": "Orla do Porto São José",
+    "cidade": "São Pedro do Paraná",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "lazer",
+    "coords": [
+      -53.17828,
+      -22.71893
+    ],
+    "endereco": "Avenida Paraná — Porto São José, São Pedro do Paraná (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Orla do Rio Paraná no distrito de Porto São José, indicada pelo Viaje Paraná para banho, pesca, mergulho e esportes aquáticos. O município tem cerca de 18 km de margem do rio, segundo o IBGE e o Viaje Paraná.",
+    "horarios": "Espaço público; a fonte não informa horários. A praia muda com o nível do rio.",
+    "tempoVisita": "1h",
+    "acesso": "Área externa (orla do rio)",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mrl-porto-maringa",
+    "nome": "Porto Maringá (prainhas do Rio Paraná)",
+    "nomeCurto": "Porto Maringá",
+    "cidade": "Marilena",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "lazer",
+    "coords": [
+      -53.0783,
+      -22.66883
+    ],
+    "endereco": "Porto Maringá, Marilena (localização pelo OpenStreetMap; pino na localidade, não numa praia)",
+    "anoMarco": "",
+    "resumo": "Localidade de Marilena à beira do Rio Paraná. O Viaje Paraná cita ali dez prainhas de água doce, área de lazer e pesca esportiva permitida.",
+    "horarios": "Espaço público; a fonte não informa horários. As prainhas mudam com o nível do rio.",
+    "tempoVisita": "1h",
+    "acesso": "Área externa (orla do rio)",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "nlo-igreja-matriz",
+    "nome": "Igreja Matriz de Nova Londrina (Praça Matriz)",
+    "nomeCurto": "Igreja Matriz",
+    "cidade": "Nova Londrina",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.9892,
+      -22.76239
+    ],
+    "endereco": "Praça Matriz — Nova Londrina (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Igreja matriz católica na Praça Matriz de Nova Londrina. O Viaje Paraná a lista entre os lugares mais visitados do município.",
+    "horarios": "Visita por fora; a fonte não informa horários. Confirmar horários de missa e de visita com a paróquia.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pcd-praca-central",
+    "nome": "Praça Luzia Roberto Francoso e igreja do centro de Paiçandu",
+    "nomeCurto": "Praça central de Paiçandu",
+    "cidade": "Paiçandu",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.04899,
+      -23.45755
+    ],
+    "endereco": "Avenida Santo Berloffa — Centro, Paiçandu (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça do centro de Paiçandu onde fica a igreja católica Paróquia Santo Cura D'Ars, segundo o OpenStreetMap. Rego e Meneguetti (2006) descrevem que, no plano do patrimônio de Paiçandu, as duas avenidas se cruzam diante da praça principal, onde se instalou a igreja.",
+    "horarios": "Espaço público; a fonte não informa horários. Igreja: visita por fora.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "mrv-parque-da-uva",
+    "nome": "Parque da Uva de Marialva",
+    "nomeCurto": "Parque da Uva",
+    "cidade": "Marialva",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "sabores",
+    "coords": [
+      -51.77322,
+      -23.49976
+    ],
+    "endereco": "Parque da Uva, Marialva (localização pelo OpenStreetMap)",
+    "anoMarco": "2005",
+    "resumo": "Parque criado em 2005, com 127.615 m², ligado à cultura da uva fina que marca a economia de Marialva, segundo Almeida e Serra (2012). O mesmo artigo registra a inauguração da Casa da Uva em 7 de agosto de 2008.",
+    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura (a fonte não informa regras de acesso)",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11",
+      "ODS12"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "stm-mata-sao-francisco",
+    "nome": "Parque Estadual Mata São Francisco",
+    "nomeCurto": "Mata São Francisco",
+    "cidade": "Santa Mariana",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -50.56696,
+      -23.16047
+    ],
+    "endereco": "Parque Estadual Mata São Francisco — área rural de Santa Mariana, na divisa com Cornélio Procópio (localização pelo OpenStreetMap)",
+    "anoMarco": "1994",
+    "resumo": "Unidade de conservação estadual que protege um trecho de Floresta Estacional Semidecidual nos municípios de Santa Mariana e Cornélio Procópio, criada pelo Decreto Estadual 4.333/1994. O plano de manejo (IAP, 2015) prevê lazer e educação ambiental, com centro de visitantes e trilha.",
+    "horarios": "Confirmar dias, horários e regras de visita com o Instituto Água e Terra (IAT) antes de ir.",
+    "tempoVisita": "1h a 2h (confirmar trilha aberta)",
+    "acesso": "Confirmar regras de visita com o IAT",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "tmz-nucleo-rio-das-cinzas-leitura",
+    "nome": "Tomazina — núcleo antigo na curva do Rio das Cinzas (Modo Leitura)",
+    "nomeCurto": "Núcleo antigo de Tomazina",
+    "cidade": "Tomazina",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.95465,
+      -23.77779
+    ],
+    "endereco": "Centro urbano de Tomazina — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1867",
+    "resumo": "O povoado foi fundado em dezembro de 1867 pelo major Tomaz Pereira da Silva, vindo de Itajubá (MG) com parentes, agregados e pessoas escravizadas, segundo o IBGE. O centro fica numa curva do Rio das Cinzas e se organiza pela ponte com a Rua Major Tomás e pela praça da Igreja Matriz, segundo Frank e Berbet (2020).",
+    "horarios": "Leitura em sala; o pino não marca um local de visita.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Leitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "mrb-praca-igreja-santo-antonio",
+    "nome": "Praça da Igreja Matriz Santo Antônio",
+    "nomeCurto": "Praça da Matriz",
+    "cidade": "Manoel Ribas",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.66913,
+      -24.5167
+    ],
+    "endereco": "Praça Igreja Santo Antônio, Manoel Ribas (localização pelo OpenStreetMap)",
+    "anoMarco": "1951 (criação da paróquia)",
+    "resumo": "Praça da Paróquia Santo Antônio, criada em 25 de setembro de 1951. Segundo a Diocese de Guarapuava, a primeira igreja foi erguida em mutirão pelos moradores, ganhou duas torres em 1961 e, depois de um vendaval em 1976, deu lugar à matriz atual, feita com trabalho voluntário.",
+    "horarios": "Praça pública; a fonte não informa horários da igreja. Visita à igreja por fora.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "sji-praca-da-biblia",
+    "nome": "Praça da Bíblia",
+    "nomeCurto": "Praça da Bíblia",
+    "cidade": "São João do Ivaí",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "lazer",
+    "coords": [
+      -51.81928,
+      -23.9942
+    ],
+    "endereco": "Praça da Bíblia, São João do Ivaí (localização pelo OpenStreetMap)",
+    "anoMarco": "1964",
+    "resumo": "Ponto de encontro da comunidade, com parquinho infantil, barracas de alimentação, academia ao ar livre e quadras de basquete e futsal, segundo o Viaje Paraná (2019).",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "ant-porto-barao-teffe-leitura",
+    "nome": "Porto Barão de Teffé (Modo Leitura)",
+    "nomeCurto": "Porto Barão de Teffé",
+    "cidade": "Antonina",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.69283,
+      -25.44715
+    ],
+    "endereco": "Terminal Barão de Tefé — Penha, Antonina (localização pelo OpenStreetMap; área portuária, não é ponto de visita)",
+    "anoMarco": "None",
+    "resumo": "O Porto Barão de Teffé faz parte da paisagem cultural de Antonina estudada por Beatriz Furlanetto. Segundo o artigo, foi o quarto porto do Brasil no início do século XX.",
+    "horarios": "Ponto de leitura histórica e pesquisa. Área portuária: não é ponto de visita.",
+    "tempoVisita": "Leitura / 30 min",
+    "acesso": "Somente leitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 1 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "mrt-igreja-porto-de-cima",
+    "nome": "Igreja de São Sebastião de Porto de Cima",
+    "nomeCurto": "Igreja de Porto de Cima",
+    "cidade": "Morretes",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.87653,
+      -25.43715
+    ],
+    "endereco": "Rua Marumbi — Porto de Cima, Morretes (localização pelo OpenStreetMap)",
+    "anoMarco": "1779",
+    "resumo": "Igreja construída em 1779 na antiga vila de Porto de Cima, a cerca de 6 km do centro de Morretes. A vila nasceu da mineração de ouro de aluvião no início do século XVIII e virou entreposto entre o litoral e o planalto.",
+    "horarios": "A fonte não informa horários. Confirmar com a paróquia ou a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pgu-estacao-ferroviaria",
+    "nome": "Estação Ferroviária de Paranaguá",
+    "nomeCurto": "Estação de Paranaguá",
+    "cidade": "Paranaguá",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.50659,
+      -25.51674
+    ],
+    "endereco": "Avenida Maximiliano de Fonseca — Centro Histórico, Paranaguá (localização pelo OpenStreetMap)",
+    "anoMarco": "None",
+    "resumo": "Prédio da estação ferroviária no Centro Histórico de Paranaguá. Uma pesquisa de 2026 mostra como a Serra do Mar e o terreno do litoral pesaram nos debates políticos sobre a construção da Estrada de Ferro Paranaguá-Curitiba (1870-1885).",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cst-museu-do-tropeiro",
+    "nome": "Museu do Tropeiro",
+    "nomeCurto": "Museu do Tropeiro",
+    "cidade": "Castro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -50.00584,
+      -24.78863
+    ],
+    "endereco": "Praça Getúlio Vargas, 11 — Centro, Castro (localização pelo OpenStreetMap)",
+    "anoMarco": "1977",
+    "resumo": "Prédio de meados do século XVIII na Praça Getúlio Vargas, tombado pelo Estado e aberto como museu em 1977. É apresentado como o primeiro museu do Brasil dedicado ao tropeirismo.",
+    "horarios": "Situação a confirmar: a pesquisa de 2015 registrava o museu fechado desde outubro de 2013 por danos. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cst-casa-de-sinhara",
+    "nome": "Casa de Sinhara",
+    "nomeCurto": "Casa de Sinhara",
+    "cidade": "Castro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.00547,
+      -24.78766
+    ],
+    "endereco": "Praça Getúlio Vargas, 6 — Centro, Castro (localização pelo OpenStreetMap)",
+    "anoMarco": "Primeira metade do século XIX",
+    "resumo": "Casa da primeira metade do século XIX na Praça Getúlio Vargas, tombada pelo Estado. Funciona como museu desde 2004, segundo a pesquisa de 2015.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cst-casa-emilia-erichsen-leitura",
+    "nome": "Casa de Cultura Emília Erichsen (Modo Leitura)",
+    "nomeCurto": "Casa Emília Erichsen",
+    "cidade": "Castro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -49.99729,
+      -24.79407
+    ],
+    "endereco": "Centro urbano de Castro — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "c. 1850",
+    "resumo": "Casa de cerca de 1850, tombada pelo Estado, que funciona como casa de cultura desde 1992, segundo a pesquisa de 2015.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "cst-matriz-santana",
+    "nome": "Igreja Matriz de Santana",
+    "nomeCurto": "Matriz de Santana",
+    "cidade": "Castro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.00586,
+      -24.7881
+    ],
+    "endereco": "Rua Pandiá Calógeras — Centro, Castro (localização pelo OpenStreetMap)",
+    "anoMarco": "None",
+    "resumo": "Igreja matriz de Castro. Segundo Liccardo e Piekarz, a matriz de Santana do Iapó liga-se à fazenda dos carmelitas, e a Fazenda Capão Alto é o marco da fundação da cidade.",
+    "horarios": "A fonte não informa horários. Confirmar com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lpa-casa-lacerda",
+    "nome": "Casa Lacerda e Casa do Patrimônio da Lapa",
+    "nomeCurto": "Casa Lacerda",
+    "cidade": "Lapa",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -49.71615,
+      -25.76846
+    ],
+    "endereco": "Rua XV de Novembro — Centro Histórico, Lapa (localização pelo OpenStreetMap)",
+    "anoMarco": "None",
+    "resumo": "Casa do Centro Histórico da Lapa que abriga a Casa do Patrimônio da Lapa. Num estudo de 2013, foi o prédio que melhor explicava a história ao visitante, entre três prédios comparados.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lpa-gruta-do-monge",
+    "nome": "Gruta do Monge e Serra do Monge (Parque Estadual do Monge)",
+    "nomeCurto": "Gruta do Monge",
+    "cidade": "Lapa",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -49.69685,
+      -25.78055
+    ],
+    "endereco": "Parque Estadual do Monge — Lapa (pino na recepção do parque, localização pelo OpenStreetMap)",
+    "anoMarco": "1960",
+    "resumo": "A Gruta do Monge e uma fonte são as principais atrações do Parque Estadual do Monge, criado pela Lei 4.170, de 22 de fevereiro de 1960. A serra é de Arenito Lapa, segundo Liccardo e Piekarz.",
+    "horarios": "A fonte não informa horários. Confirmar com o Instituto Água e Terra (IAT) se o parque está aberto antes de ir.",
+    "tempoVisita": "1h30",
+    "acesso": "Confirmar com o IAT",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "plm-colonia-cecilia-leitura",
+    "nome": "Colônia Cecília e Memorial (Modo Leitura)",
+    "nomeCurto": "Colônia Cecília (Leitura)",
+    "cidade": "Palmeira",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -49.99878,
+      -25.42697
+    ],
+    "endereco": "Centro urbano de Palmeira — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "None",
+    "resumo": "Palmeira passou a lembrar a Colônia Cecília em três momentos: o centenário (1990-1991), a criação da rota rural 'Caminhos da Cecília' (2003) e a inauguração do Memorial com a retomada da rota (2015-2016).",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários do Memorial e da rota com a prefeitura.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "clg-parque-historico-mate",
+    "nome": "Parque Histórico do Mate (Antigo Engenho de Mate da Rondinha)",
+    "nomeCurto": "Parque Histórico do Mate",
+    "cidade": "Campo Largo",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.46728,
+      -25.44304
+    ],
+    "endereco": "Rondinha, Campo Largo (localização pelo OpenStreetMap)",
+    "anoMarco": "c. 1870",
+    "resumo": "Parque de 317.000 m² com o Museu do Mate num engenho de erva-mate de cerca de 1870, movido a água desviada do rio Rondinha. O engenho foi tombado pelo Estado em 1968 e pelo IPHAN em 1985.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h30",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "clg-parque-cambui",
+    "nome": "Parque Cambuí - Newton Puppi",
+    "nomeCurto": "Parque Cambuí",
+    "cidade": "Campo Largo",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -49.52805,
+      -25.47546
+    ],
+    "endereco": "Nossa Senhora Aparecida, Campo Largo (localização pelo OpenStreetMap, 'Parque Newton Puppi')",
+    "anoMarco": "None",
+    "resumo": "Parque numa área antiga de Campo Largo, onde funcionaram os primeiros engenhos hidráulicos de erva-mate, segundo o texto da prefeitura no portal Viaje Paraná.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sjp-casa-garibaldi-leitura",
+    "nome": "Casa Garibaldi: primeira casa comercial (Modo Leitura)",
+    "nomeCurto": "Casa Garibaldi (Leitura)",
+    "cidade": "São José dos Pinhais",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.20722,
+      -25.53382
+    ],
+    "endereco": "Centro urbano de São José dos Pinhais — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "c. 1890",
+    "resumo": "Pedro Chiuratto abriu a Casa Garibaldi por volta de 1890 na Rua XV, ao lado da Matriz. A loja vendia de tecidos a combustível e foi o primeiro posto de gasolina da cidade.",
+    "horarios": "Ponto de leitura histórica e pesquisa. Os prédios de hoje são lojas particulares.",
+    "tempoVisita": "Leitura / 30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "atm-parque-anibal-khury",
+    "nome": "Parque Ambiental Aníbal Khury",
+    "nomeCurto": "Parque Aníbal Khury",
+    "cidade": "Almirante Tamandaré",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -49.29017,
+      -25.32411
+    ],
+    "endereco": "Varova, Almirante Tamandaré (localização pelo OpenStreetMap)",
+    "anoMarco": "None",
+    "resumo": "Parque com 220 ha de floresta nativa, lagos, trilhas e centro de eventos, segundo o livro Curitiba Açu (2024).",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h30",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "piq-sao-roque-leitura",
+    "nome": "Memória do Hospital São Roque e da hanseníase (Modo Leitura)",
+    "nomeCurto": "São Roque (Leitura)",
+    "cidade": "Piraquara",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.09867,
+      -25.44935
+    ],
+    "endereco": "Hospital de Dermatologia Sanitária do Paraná — Avenida Brasília, Piraquara (localização pelo OpenStreetMap; hospital público em funcionamento, não é ponto de visita)",
+    "anoMarco": "1926",
+    "resumo": "O antigo Lazareto São Roque abriu em 1926 para isolar as pessoas atingidas pela hanseníase no Paraná. Hoje é o Hospital de Dermatologia Sanitária do Paraná, referência do SUS em dermatologia e hanseníase.",
+    "horarios": "Não é ponto de visita: hospital em funcionamento. Conteúdo só para leitura e estudo em sala.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Somente leitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "sms-casa-memoria-padre-bauer",
+    "nome": "Casa da Memória Padre Bauer",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "São Mateus do Sul",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "cultura",
+    "coords": [
+      -50.38382,
+      -25.8738
+    ],
+    "endereco": "Rua 21 de Setembro, São Mateus do Sul (localização pelo OpenStreetMap; a fonte cita a Praça São José)",
+    "anoMarco": "1995",
+    "resumo": "Espaço de memória aberto em 1995 na antiga casa paroquial, na Praça São José. A cidade guarda a memória da navegação a vapor no rio Iguaçu, que funcionou de 1882 a 1953.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sms-vapor-pery",
+    "nome": "Vapor Pery e memória do porto do Iguaçu",
+    "nomeCurto": "Vapor Pery",
+    "cidade": "São Mateus do Sul",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.38668,
+      -25.87688
+    ],
+    "endereco": "Rua João Gabriel Martins, São Mateus do Sul (localização pelo OpenStreetMap)",
+    "anoMarco": "1912",
+    "resumo": "O vapor Pery foi lançado no rio Iguaçu em 1912 e restaurado em 1996-1997. Ele lembra o porto e os estaleiros do Lloyd Paranaense, que se mudou para São Mateus em 1918 e funcionou até 1953.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "uva-ponte-dos-arcos-cheias-leitura",
+    "nome": "Ponte dos Arcos e as cheias do Iguaçu (Modo Leitura)",
+    "nomeCurto": "Ponte dos Arcos (Leitura)",
+    "cidade": "União da Vitória",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "natureza",
+    "coords": [
+      -51.08698,
+      -26.2286
+    ],
+    "endereco": "Centro urbano de União da Vitória — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1944",
+    "resumo": "A Ponte dos Arcos foi aberta em 1944, o que levou a cidade para a várzea do Iguaçu. Na cheia de julho de 1983 o rio passou de 10 m (10,42 m) e mais de 80% da cidade ficou submersa.",
+    "horarios": "Ponto de leitura histórica e pesquisa; confirmar informações com a prefeitura.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 4 · Modo Leitura",
+    "faixaPreco": "Gratuito",
+    "modoLeitura": true
+  },
+  {
+    "id": "pru-salto-sao-joao",
+    "nome": "Monumento Natural Salto São João",
+    "nomeCurto": "Salto São João",
+    "cidade": "Prudentópolis",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "natureza",
+    "coords": [
+      -50.99989,
+      -25.07484
+    ],
+    "endereco": "Prudentópolis (localização pelo OpenStreetMap, 'Salto São João')",
+    "anoMarco": "None",
+    "resumo": "Cachoeira protegida como Monumento Natural, um dos principais pontos de visitação de Prudentópolis. O município tem mais de 100 cachoeiras catalogadas, segundo Rogoski.",
+    "horarios": "A fonte não informa horários. Confirmar com a secretaria municipal de turismo antes de ir.",
+    "tempoVisita": "1h30",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pru-museu-do-milenio",
+    "nome": "Museu do Milênio",
+    "nomeCurto": "Museu do Milênio",
+    "cidade": "Prudentópolis",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "cultura",
+    "coords": [
+      -50.97619,
+      -25.21425
+    ],
+    "endereco": "Rua Cândido de Abreu, Prudentópolis (localização pelo OpenStreetMap)",
+    "anoMarco": "None",
+    "resumo": "Museu de Prudentópolis com acervo histórico, cultural e religioso, segundo o Viaje Paraná. A pesquisa de Hauresko, Gomes e Gomes (2016) cita o museu ao tratar da paisagem e do território ucraíno-brasileiro do município.",
+    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cia-praca-26-julho",
+    "nome": "Praça 26 de Julho",
+    "nomeCurto": "Praça 26 de Julho",
+    "cidade": "Cianorte",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.60643,
+      -23.65672
+    ],
+    "endereco": "Praça 26 de Julho — Cianorte (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça citada como lugar da primeira rodoviária de Cianorte. A fundação da cidade é datada de 26/07/1953, com um churrasco numa clareira da mata.",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cia-casa-da-memoria",
+    "nome": "Casa da Memória de Cianorte",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "Cianorte",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "cultura",
+    "coords": [
+      -52.6095,
+      -23.6655
+    ],
+    "endereco": "Avenida Amazonas — Cianorte (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A pesquisa sobre a história oficial de Cianorte cita a Casa da Memória como o prédio da primeira matriz da cidade.",
+    "horarios": "A fonte não informa horários; confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "umu-praca-da-biblia",
+    "nome": "Praça da Bíblia",
+    "nomeCurto": "Praça da Bíblia",
+    "cidade": "Umuarama",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.31758,
+      -23.76375
+    ],
+    "endereco": "Praça da Bíblia — Umuarama (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça do plano original de Umuarama que ficaria em frente à estação de trem. A ferrovia era peça central do plano, mas nunca foi construída, e a área da estação virou lotes.",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "tld-parque-dos-pioneiros",
+    "nome": "Parque dos Pioneiros",
+    "nomeCurto": "Parque dos Pioneiros",
+    "cidade": "Toledo",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.72893,
+      -24.73236
+    ],
+    "endereco": "Parque dos Pioneiros — Jardim Bandeirantes, Toledo (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Lugar de memória do centro de Toledo com o Marco Zero, a estátua da família pioneira, turbinas da antiga usina Carlos Aloysio Mathias Becker (1956), uma locomóvel a vapor e a estátua do Padre Antônio Patuí.",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "lds-casa-da-memoria",
+    "nome": "Casa da Memória e Cultura Território do Iguaçu",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "Laranjeiras do Sul",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.41002,
+      -25.40249
+    ],
+    "endereco": "Rua Otávio Amaral — Laranjeiras do Sul (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Casa da Memória mantida pela Prefeitura de Laranjeiras do Sul. Em 2024 virou parceira de um projeto de extensão da UFFS que prevê visitas guiadas de escolas e do público.",
+    "horarios": "A fonte não informa horários; confirmar visitas com a Prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar visitas com a Prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pbr-igreja-matriz",
+    "nome": "Igreja Matriz de Peabiru",
+    "nomeCurto": "Igreja Matriz",
+    "cidade": "Peabiru",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.34672,
+      -23.9139
+    ],
+    "endereco": "Avenida Doutor Didio Boscardin Bello — Peabiru (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Igreja Matriz em estilo semigótico, com esculturas e vitrais. O padroeiro de Peabiru é São João.",
+    "horarios": "A fonte não informa horários; confirmar com a paróquia antes de entrar com a turma.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "goi-parque-danilo-moura",
+    "nome": "Parque Ecológico Municipal Danilo Marques Moura (Modo Leitura)",
+    "nomeCurto": "Parque Danilo Moura (Leitura)",
+    "cidade": "Goioerê",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "natureza",
+    "coords": [
+      -53.04712,
+      -24.19099
+    ],
+    "endereco": "Parque Ecológico Danilo Moura — área suburbana de Goioerê (localização pelo OpenStreetMap)",
+    "anoMarco": "1994",
+    "resumo": "Parque municipal em terreno doado em 1990 por Danilo Marques Moura e inaugurado em 1994. Tem mata de Floresta Estacional Semidecidual, nascentes que alimentam um afluente do rio Água Bela, trilhas, pontes e um viveiro de mudas.",
+    "horarios": "Ponto de leitura; a fonte não informa horários nem regras de visita. Confirmar com a Prefeitura de Goioerê.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Confirmar com a Prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 3 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "ibp-parque-estadual-leitura",
+    "nome": "Parque Estadual de Ibiporã (Modo Leitura)",
+    "nomeCurto": "Parque Estadual (Leitura)",
+    "cidade": "Ibiporã",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -51.04759,
+      -23.26841
+    ],
+    "endereco": "Centro urbano de Ibiporã — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1980",
+    "resumo": "Parque de cerca de 74 ha, remanescente de terras devolutas da antiga Concessão Beltrão. Virou parque estadual em 1980 pela Lei Estadual 2.301, e o Decreto 3.741 (2012) o ajustou ao SNUC.",
+    "horarios": "Segundo o trabalho de 2024, o parque abre nos dias úteis em horário comercial e fecha nos fins de semana; confirme antes de ir.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Confirmar com o órgão gestor",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5 · Modo Leitura",
+    "modoLeitura": true
+  },
+  {
+    "id": "adr-chumbo-vila-mota-leitura",
+    "nome": "Adrianópolis — o chumbo da antiga Plumbum e Vila Mota (Modo Leitura)",
+    "nomeCurto": "Chumbo em Adrianópolis (Leitura)",
+    "cidade": "Adrianópolis",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -48.99128,
+      -24.65579
+    ],
+    "endereco": "Centro urbano de Adrianópolis — referência documental (pino no centro do município, não marca um imóvel)",
+    "anoMarco": "1945–1995",
+    "resumo": "A Plumbum Mineração e Metalurgia refinou chumbo de 1945 a 1995 na área de Vila Mota, zona rural, e por cerca de 50 anos lançou partículas ricas em chumbo que caíram no solo. Estudo da Unicamp achou cerca de 60% das amostras de sangue de Vila Mota e Capelinha acima de 10 µg/dL.",
+    "horarios": "Ponto só de leitura; não é convite para visitar Vila Mota nem a área da antiga fábrica.",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Somente leitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS12",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "modoLeitura": true
   }
 ]
