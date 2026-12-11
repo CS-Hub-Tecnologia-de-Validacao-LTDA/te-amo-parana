@@ -76,7 +76,8 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
   const op = { id: aula.id, municipio: cidadeLocal ? String(cidadeLocal.id) : undefined, primeira: fotos[0].id, segunda: fotos[1].id, medio: !!escolha.medio };
   guardar(op);
   const url = new URL(baseAtlas);
-  url.searchParams.set('aula', aula.id);
+  if (livre) url.searchParams.set('aula', aula.id);
+  else url.pathname = '/aula/' + aula.id + '/';
   if (livre) {
     url.searchParams.set('a', op.primeira);
     url.searchParams.set('b', op.segunda);
@@ -98,6 +99,7 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
       <button type="button" class="btn-primario" data-imprimir>Imprimir ou salvar PDF</button>
       <button type="button" class="btn-secundario" data-copiar>Copiar link</button>
       ${livre ? '' : '<button type="button" class="link-editorial-sutil" data-personalizar>Trocar as fotos</button>'}
+      <a class="aula-caderno" href="/quarto-ano/rotulo/">4º ano · História e Geografia →</a>
       <a class="aula-caderno" href="./aulas-com-fotos.pdf" download="Te-Amo-Parana-Aulas.pdf">Baixar as 10 aulas (PDF)</a>
       <span role="status" class="aula-status"></span>
     </div>

@@ -1,3 +1,4 @@
+import { lerEndereco, linkDoGuia } from './lib/destino';
 import './maplibre-minimal.css';
 import './style.css';
 import './styles/caderno.css';
@@ -1137,7 +1138,7 @@ function renderizarAbaRoteiros(): void {
 }
 
 function atualizarUrl(empurrarHistorico: boolean): void {
-  const url = new URL(window.location.href);
+  const url = lerEndereco();
   for (const chave of ['aula','a','b','nivel','escola','cidade','municipio']) url.searchParams.delete(chave);
   if (estado.atrativoSelecionadoId) url.searchParams.set('lugar', estado.atrativoSelecionadoId);
   else url.searchParams.delete('lugar');
@@ -1153,7 +1154,7 @@ function atualizarUrl(empurrarHistorico: boolean): void {
 
   if (!elDialogXr.open) url.searchParams.delete('xr');
 
-  const destino = url.toString();
+  const destino = linkDoGuia(url).href;
   if (destino === window.location.href) return;
   const payload = {
     lugar: estado.atrativoSelecionadoId,
@@ -1321,7 +1322,7 @@ function inicializarEventosGlobais(): void {
     atualizarUrl(false);
   });
 
-  if (new URLSearchParams(window.location.search).get('satelite') === '1') {
+  if (lerEndereco().searchParams.get('satelite') === '1') {
     aplicarEstadoSateliteUI(true, false);
   }
 
@@ -1347,7 +1348,7 @@ function inicializarEventosGlobais(): void {
   chkRios.addEventListener('change', () => mapa.alternarRios(chkRios.checked));
 
   // Boas-vindas opcionais na 1ª visita
-  const params = new URLSearchParams(window.location.search);
+  const params = lerEndereco().searchParams;
   elPainelConteudo.addEventListener('click', ev => {
     const capa = (ev.target as HTMLElement).closest<HTMLButtonElement>('[data-capa]');
     if (capa) void abrirGaleria(FOTOS_POR_ID.get(capa.dataset.capa || '') || null);
@@ -1395,7 +1396,7 @@ function inicializarEventosGlobais(): void {
 
   // Botão Voltar do navegador sincroniza ?lugar=, ?roteiro=, ?regiao= e ?satelite= (limpando IDs inválidos!)
   window.addEventListener('popstate', () => {
-    const p = new URLSearchParams(window.location.search);
+    const p = lerEndereco().searchParams;
     const lugarId = p.get('lugar');
     const roteiroId = p.get('roteiro');
     const regiaoId = p.get('regiao') as RegiaoId | null;
@@ -1459,7 +1460,7 @@ function inicializarEventosGlobais(): void {
 }
 
 function aplicarDeepLinksIniciais(): void {
-  const params = new URLSearchParams(window.location.search);
+  const params = lerEndereco().searchParams;
   const roteiroParam = params.get('roteiro');
   const regiaoParam = params.get('regiao') as RegiaoId | null;
   const lugarParam = params.get('lugar');
