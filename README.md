@@ -48,3 +48,9 @@ pnpm dev
 - Código-fonte sob licença **MIT** (veja `LICENSE.md`).
 - Dados cartográficos sob **IBGE (dados abertos)**, **OpenStreetMap (ODbL)**, **OpenFreeMap** e **Natural Earth (Domínio Público)**.
 - Fotografias sob licenças livres individuais registradas em `src/data/fotos.json`.
+
+## Edição fotográfica
+
+A galeria em `?galeria=1` aceita uma obra por `?foto=ID`. A exposição [Dois olhares](https://teamoparana.com.br/?olhares=agua) tem oito pares. Cada site hospeda as próprias fotografias. A exposição consulta apenas imagens públicas da pasta `/fotos/` do domínio irmão, sem enviar o endereço de origem. A autoria, a licença e a fonte ficam ao lado da imagem. Ao editar uma obra exposta, sincronize as duas cópias de `src/data/olhares.json` e valide ambas com `pnpm test`.
+
+A tipografia manuscrita Caveat é distribuída com a licença SIL Open Font License em `public/fontes/OFL-Caveat.txt`. Os carimbos são desenhos vetoriais do projeto.
