@@ -419,7 +419,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com restrição e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>
@@ -427,7 +427,7 @@ export class PortfolioComturModal {
             </button>
           </p>
           <details class="acervo-academico-details">
-            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} referências de Prioridade A sem restrição comercial (Pronto / Pronto com restrição)</summary>
+            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} referências de Prioridade A sem restrição comercial (Pronto / Pronto com ressalva)</summary>
             <ul class="fontes-lista acervo-academico-lista">
               ${ACERVO_ACADEMICO.destaques
                 .filter((t) => !t.usoNaoComercial)

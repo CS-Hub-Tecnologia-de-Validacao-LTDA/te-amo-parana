@@ -60,7 +60,7 @@ export interface TrabalhoCidadeEscola {
   u: string; // Link
   nc: boolean; // Uso não comercial
   us?: string; // Nota especial de uso (quando difere da regra padrão)
-  tx?: string; // Texto-base (somente para pronto / restricao!)
+  tx?: string; // Texto-base (pronto, complementar e restricao; nunca em conferir)
   cu?: string; // Cuidados de uso e ética (somente avisos públicos)
 }
 
@@ -418,7 +418,8 @@ export class EscolaEixosModal {
           <div class="escola-acervo-nota">
             <p>
               <strong>Acervo educativo sem fins comerciais (${c.total} trabalhos catalogados):</strong>
-              ${c.pronto} prontos + ${c.restricao} prontos com restrição + ${c.complementar} leituras complementares + ${c.conferir} em conferência.
+              ${c.pronto} prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
+              Todos são de acesso público e aparecem com crédito e link; “em conferência” quer dizer que nosso resumo ainda não foi conferido no texto completo.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
               <strong>Londrina</strong> integra a base própria do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
             </p>
@@ -449,9 +450,9 @@ export class EscolaEixosModal {
             <label>
               <span>Situação</span>
               <select id="escola-sit-select">
-                <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Prontos &amp; Prontos com restrição (${c.pronto + c.restricao})</option>
+                <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Prontos (${c.pronto + c.restricao})</option>
                 <option value="complementar" ${this.situacaoFiltro === 'complementar' ? 'selected' : ''}>Leitura complementar (${c.complementar})</option>
-                <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência — somente referência (${c.conferir})</option>
+                <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência — só crédito e link (${c.conferir})</option>
                 <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.total})</option>
               </select>
             </label>
@@ -493,7 +494,7 @@ export class EscolaEixosModal {
 
         const badgeSit = (s: TrabalhoCidadeEscola['s']) => {
           if (s === 'pronto') return '<span class="escola-badge is-ok">Pronto</span>';
-          if (s === 'restricao') return '<span class="escola-badge is-warn">Pronto, com restrição</span>';
+          if (s === 'restricao') return '<span class="escola-badge is-warn">Pronto, com ressalva</span>';
           if (s === 'complementar') return '<span class="escola-badge is-comp">Leitura complementar</span>';
           return '<span class="escola-badge is-hold">Em conferência</span>';
         };
@@ -515,7 +516,7 @@ export class EscolaEixosModal {
                   ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)} · <em>${escapeHtml(item.l)}</em></p>` : ''}
                   ${
                     item.s === 'conferir'
-                      ? `<p class="escola-aviso-conferir"><em>Em conferência bibliográfica:</em> entra apenas como referência — confira datas, números e nomes diretamente no original antes de usar como fato.</p>`
+                      ? `<p class="escola-aviso-conferir"><em>Em conferência:</em> o trabalho é público e pode ser lido pelo link. Nosso resumo só entra depois de conferirmos datas, números e nomes no texto completo; até lá, use o original.</p>`
                       : item.tx
                         ? `<p class="escola-resumo-tx">${escapeHtml(item.tx)}</p>`
                         : ''
