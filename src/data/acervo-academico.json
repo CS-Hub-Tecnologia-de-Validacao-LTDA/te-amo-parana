@@ -1,8 +1,38 @@
 {
-  "totalCatalogado": 270,
-  "totalPrioridadeA": 97,
-  "cidadesCatalogadas": 11,
+  "totalCatalogado": 570,
+  "totalPrioridadeA": 226,
+  "cidadesCatalogadas": 32,
   "destaques": [
+    {
+      "cidade": "Carambeí",
+      "autoria": "Ana Cristina Costa Siqueira; Bruna Iara Lorian Chagas; Almir Nabozny",
+      "titulo": "Vaarwel Nederland? Uma análise sobre a relação entre paisagem, memória e turismo do Parque Histórico de Carambeí",
+      "ano": "2020",
+      "tipo": "Artigo",
+      "instituicao": "Ateliê do Turismo (UFMS), v. 4, n. 2",
+      "url": "https://periodicos.ufms.br/index.php/adturismo/article/download/12084/8544",
+      "licenca": "Periódico de acesso aberto (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Carambeí",
+      "autoria": "Associação dos Produtores das Tortas de Carambeí (APTC); INPI",
+      "titulo": "Ficha técnica da Indicação de Procedência Carambeí (Tortas de Carambeí)",
+      "ano": "2026",
+      "tipo": "Dossiê oficial de Indicação Geográfica (INPI)",
+      "instituicao": "Instituto Nacional da Propriedade Industrial (INPI)",
+      "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Carambe.pdf",
+      "licenca": "Documento público do INPI de acesso aberto (citar a fonte oficial e a associação titular)."
+    },
+    {
+      "cidade": "Cascavel",
+      "autoria": "Daniele Brocardo (orientação: Marcos Nestor Stein)",
+      "titulo": "Memórias sobre a ação de madereiras: o processo de extração da floresta no município de Cascavel/PR",
+      "ano": "2015",
+      "tipo": "Dissertação (Mestrado em História)",
+      "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon",
+      "url": "https://tede.unioeste.br/handle/tede/1716",
+      "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
+    },
     {
       "cidade": "Cascavel",
       "autoria": "Claudia Ferreira de Melo (orientação: Geni Rosa Duarte)",
@@ -24,24 +54,24 @@
       "licenca": "Acesso aberto institucional (citar e resumir com crédito)."
     },
     {
-      "cidade": "Cascavel",
-      "autoria": "Daniele Brocardo (orientação: Marcos Nestor Stein)",
-      "titulo": "Memórias sobre a ação de madereiras: o processo de extração da floresta no município de Cascavel/PR",
-      "ano": "2015",
-      "tipo": "Dissertação (Mestrado em História)",
-      "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon",
-      "url": "https://tede.unioeste.br/handle/tede/1716",
-      "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
+      "cidade": "Castro",
+      "autoria": "Samara Hevelize de Lima (orientação: Maria Julieta Weber Cordova)",
+      "titulo": "Representações de espaços de memória: musealização da memória da identidade da colônia holandesa de Castrolanda",
+      "ano": "2021",
+      "tipo": "Dissertação de mestrado (História)",
+      "instituicao": "UEPG, Programa de Pós-Graduação em História",
+      "url": "https://ri.uepg.br/items/898b36fc-5e72-49ce-a99d-4d1b665341f8",
+      "licenca": "Acesso aberto · CC BY-NC-ND 3.0 BR (citar e resumir com crédito)."
     },
     {
-      "cidade": "Colombo",
-      "autoria": "Eliza Mara Arruda Dias",
-      "titulo": "Políticas públicas para o desenvolvimento municipal sustentável: um estudo de caso no Circuito Italiano de Turismo Rural (CITUR) – Colombo/PR",
-      "ano": "2016",
-      "tipo": "Dissertação de mestrado",
-      "instituicao": "PUCPR, Programa de Pós-Graduação em Gestão Urbana",
-      "url": "https://archivum.grupomarista.org.br/pergamumweb/vinculos/tede/elizamara.pdf",
-      "licenca": "Acesso aberto na biblioteca digital da PUCPR (citar e resumir com crédito)."
+      "cidade": "Castro",
+      "autoria": "Milena Santos Mayer (orientação: Fabiana Lopes da Cunha)",
+      "titulo": "Museu, historiografia e patrimônio: a trajetória do Museu do Tropeiro e a institucionalização de um espaço de memória",
+      "ano": "2022",
+      "tipo": "Tese de doutorado (História)",
+      "instituicao": "Unesp, câmpus de Assis",
+      "url": "https://repositorio.unesp.br/items/3ae3ed40-9d6b-4f9f-90e4-35c7495ead01",
+      "licenca": "Acesso aberto no Repositório Unesp (citar e resumir com crédito)."
     },
     {
       "cidade": "Colombo",
@@ -64,14 +94,24 @@
       "licenca": "PDF de acesso aberto pela autora (citar e resumir com crédito)."
     },
     {
+      "cidade": "Colombo",
+      "autoria": "Eliza Mara Arruda Dias",
+      "titulo": "Políticas públicas para o desenvolvimento municipal sustentável: um estudo de caso no Circuito Italiano de Turismo Rural (CITUR) – Colombo/PR",
+      "ano": "2016",
+      "tipo": "Dissertação de mestrado",
+      "instituicao": "PUCPR, Programa de Pós-Graduação em Gestão Urbana",
+      "url": "https://archivum.grupomarista.org.br/pergamumweb/vinculos/tede/elizamara.pdf",
+      "licenca": "Acesso aberto na biblioteca digital da PUCPR (citar e resumir com crédito)."
+    },
+    {
       "cidade": "Curitiba",
-      "autoria": "Murad Jorge Mussi Vaz; Ana Sophia Daufenbach Pryplotsky",
-      "titulo": "Territórios afro-brasileiros em Curitiba: considerações sobre arquiteturas, territorialidades e cidades",
-      "ano": "2024",
+      "autoria": "Pedro Rodolfo Bodê de Moraes; Marcilene Garcia de Souza",
+      "titulo": "Invisibilidade, preconceito e violência racial em Curitiba",
+      "ano": "1999",
       "tipo": "Artigo",
-      "instituicao": "urbe. Revista Brasileira de Gestão Urbana (PUCPR), v. 16, e20230263",
-      "url": "https://www.scielo.br/j/urbe/a/8nTjxssRz4Xqv39TgxQfYWK/?lang=pt",
-      "licenca": "Acesso aberto · CC BY 4.0 (reprodução e adaptação permitidas com crédito)."
+      "instituicao": "Revista de Sociologia e Política (UFPR), n. 13, p. 7-16",
+      "url": "https://revistas.ufpr.br/rsp/article/view/39234",
+      "licenca": "Acesso aberto · CC BY-NC 4.0 (tratar como uso não comercial com crédito)."
     },
     {
       "cidade": "Curitiba",
@@ -85,13 +125,13 @@
     },
     {
       "cidade": "Curitiba",
-      "autoria": "Pedro Rodolfo Bodê de Moraes; Marcilene Garcia de Souza",
-      "titulo": "Invisibilidade, preconceito e violência racial em Curitiba",
-      "ano": "1999",
+      "autoria": "Murad Jorge Mussi Vaz; Ana Sophia Daufenbach Pryplotsky",
+      "titulo": "Territórios afro-brasileiros em Curitiba: considerações sobre arquiteturas, territorialidades e cidades",
+      "ano": "2024",
       "tipo": "Artigo",
-      "instituicao": "Revista de Sociologia e Política (UFPR), n. 13, p. 7-16",
-      "url": "https://revistas.ufpr.br/rsp/article/view/39234",
-      "licenca": "Acesso aberto · CC BY-NC 4.0 (tratar como uso não comercial com crédito)."
+      "instituicao": "urbe. Revista Brasileira de Gestão Urbana (PUCPR), v. 16, e20230263",
+      "url": "https://www.scielo.br/j/urbe/a/8nTjxssRz4Xqv39TgxQfYWK/?lang=pt",
+      "licenca": "Acesso aberto · CC BY 4.0 (reprodução e adaptação permitidas com crédito)."
     },
     {
       "cidade": "Fazenda Rio Grande",
@@ -125,22 +165,22 @@
     },
     {
       "cidade": "Foz do Iguaçu",
-      "autoria": "Mac Donald Fernandes Bernal (orientação: Samuel Klauck)",
-      "titulo": "Igreja matriz São João Batista de Foz do Iguaçu: da igreja histórica à igreja alegórica",
-      "ano": "2021",
-      "tipo": "Tese (Doutorado em Sociedade, Cultura e Fronteiras)",
-      "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu",
-      "url": "https://tede.unioeste.br/handle/tede/5883",
-      "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
-    },
-    {
-      "cidade": "Foz do Iguaçu",
       "autoria": "Milena Costa Mascarenhas (orientação: Samuel Klauck)",
       "titulo": "Memórias da ponte internacional da amizade: representações de um espaço binacional",
       "ano": "2020",
       "tipo": "Tese (Doutorado em Sociedade, Cultura e Fronteiras)",
       "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu",
       "url": "https://tede.unioeste.br/handle/tede/5339",
+      "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Foz do Iguaçu",
+      "autoria": "Mac Donald Fernandes Bernal (orientação: Samuel Klauck)",
+      "titulo": "Igreja matriz São João Batista de Foz do Iguaçu: da igreja histórica à igreja alegórica",
+      "ano": "2021",
+      "tipo": "Tese (Doutorado em Sociedade, Cultura e Fronteiras)",
+      "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu",
+      "url": "https://tede.unioeste.br/handle/tede/5883",
       "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
     },
     {
@@ -174,14 +214,44 @@
       "licenca": "Acesso aberto no repositório PPGH/Unicentro (citar e resumir com crédito)."
     },
     {
-      "cidade": "Maringá",
-      "autoria": "Marcela Santos Carvalho",
-      "titulo": "Memórias de resistência: a história dos Movimentos Negros de Maringá (1985–2019)",
+      "cidade": "Lapa",
+      "autoria": "Maria Julieta Weber Cordova",
+      "titulo": "O patrimônio tombado e a narrativa preservacionista na Lapa/PR: a identidade regional entre a memória e o esquecimento",
+      "ano": "2013",
+      "tipo": "Artigo",
+      "instituicao": "Patrimônio e Memória (Unesp), v. 9, n. 1",
+      "url": "https://pem.assis.unesp.br/index.php/pem/en/article/view/3584",
+      "licenca": "Periódico de acesso aberto (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Lapa",
+      "autoria": "Guilherme Rodrigues",
+      "titulo": "Entre o visível e o invisível: um estudo sobre as Congadas da Lapa-PR",
       "ano": "2021",
+      "tipo": "Dissertação de mestrado profissional (ProfHistória)",
+      "instituicao": "UEPG, Mestrado Profissional em Ensino de História",
+      "url": "https://ri.uepg.br/handle/123456789/3217",
+      "licenca": "Acesso aberto · CC BY-NC-ND 3.0 BR (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Litoral do Paraná (Fase 2)",
+      "autoria": "INPI; Associação de Restaurantes e Similares de Morretes e Região",
+      "titulo": "Ficha técnica da Indicação Geográfica Litoral do Paraná (Barreado — registro BR402021000004-6)",
+      "ano": "2022",
+      "tipo": "Dossiê oficial de Indicação Geográfica (INPI)",
+      "instituicao": "Instituto Nacional da Propriedade Industrial (INPI)",
+      "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/LitoraldoParan.pdf",
+      "licenca": "Documento público do INPI de acesso aberto (citar a fonte oficial e a associação titular)."
+    },
+    {
+      "cidade": "Maringá",
+      "autoria": "Alessandra Corsato Hoffmann",
+      "titulo": "Registrar para preservar: a arquitetura religiosa em madeira na cidade de Maringá-PR",
+      "ano": "2015",
       "tipo": "Dissertação de mestrado",
-      "instituicao": "Unespar, Programa de Pós-Graduação em História (PPGHP)",
-      "url": "https://repositorio.unespar.edu.br/handle/123456789/580",
-      "licenca": "Acesso aberto no Repositório Unespar (citar e resumir com crédito)."
+      "instituicao": "UEM/UEL, Programa Associado de Pós-Graduação em Arquitetura e Urbanismo",
+      "url": "https://bdtd.ibict.br/vufind/Record/UEM-10_7d6ee11203e6294f98090eacce7397b4",
+      "licenca": "Acesso aberto catalogado na BDTD/IBICT (citar e resumir com crédito)."
     },
     {
       "cidade": "Maringá",
@@ -195,13 +265,13 @@
     },
     {
       "cidade": "Maringá",
-      "autoria": "Alessandra Corsato Hoffmann",
-      "titulo": "Registrar para preservar: a arquitetura religiosa em madeira na cidade de Maringá-PR",
-      "ano": "2015",
+      "autoria": "Marcela Santos Carvalho",
+      "titulo": "Memórias de resistência: a história dos Movimentos Negros de Maringá (1985–2019)",
+      "ano": "2021",
       "tipo": "Dissertação de mestrado",
-      "instituicao": "UEM/UEL, Programa Associado de Pós-Graduação em Arquitetura e Urbanismo",
-      "url": "https://bdtd.ibict.br/vufind/Record/UEM-10_7d6ee11203e6294f98090eacce7397b4",
-      "licenca": "Acesso aberto catalogado na BDTD/IBICT (citar e resumir com crédito)."
+      "instituicao": "Unespar, Programa de Pós-Graduação em História (PPGHP)",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/580",
+      "licenca": "Acesso aberto no Repositório Unespar (citar e resumir com crédito)."
     },
     {
       "cidade": "Oeste do Paraná",
@@ -212,6 +282,26 @@
       "instituicao": "Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon",
       "url": "https://tede.unioeste.br/handle/tede/6761",
       "licenca": "Acesso aberto · CC BY-NC-ND 4.0 (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Palmeira (Fase 2)",
+      "autoria": "Associação dos Produtores de Pão no Bafo de Palmeira (APAFO); INPI",
+      "titulo": "Caderno de especificações técnicas da Indicação de Procedência Palmeira (Pão no Bafo)",
+      "ano": "2026",
+      "tipo": "Dossiê oficial de Indicação Geográfica (INPI)",
+      "instituicao": "Instituto Nacional da Propriedade Industrial (INPI)",
+      "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/Palmeira.pdf",
+      "licenca": "Documento público do INPI de acesso aberto (citar a fonte oficial e a associação titular)."
+    },
+    {
+      "cidade": "Paranaguá (Fase 2)",
+      "autoria": "Vinícius Assis",
+      "titulo": "Ressignificações do patrimônio cultural no Paraná: do Colégio dos Jesuítas ao Museu de Arqueologia e Artes Populares de Paranaguá (1938–1963)",
+      "ano": "2016",
+      "tipo": "Artigo",
+      "instituicao": "Revista Cadernos de Clio (UFPR), v. 7, n. 1",
+      "url": "https://revistas.ufpr.br/clio/article/view/47374",
+      "licenca": "Acesso aberto · CC BY 3.0 (reprodução e adaptação permitidas com crédito)."
     },
     {
       "cidade": "Ponta Grossa",
@@ -242,6 +332,36 @@
       "instituicao": "UEPG, Mestrado em Gestão do Território",
       "url": "https://tede2.uepg.br/jspui/bitstream/prefix/3586/1/Kathleen%20Alessandra%20Coelho%20de%20Andrade%20Villela%20de%20Biassio.pdf",
       "licenca": "Acesso aberto no TEDE/UEPG (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Prudentópolis",
+      "autoria": "Odinei Fabiano Ramos; Beatriz Anselmo Olinto (orgs.)",
+      "titulo": "Prudentópolis: cultura, história e identidade (coletânea aberta)",
+      "ano": "2020",
+      "tipo": "Livro (coletânea, 238 p.)",
+      "instituicao": "Editora Unicentro, Guarapuava",
+      "url": "https://www.prudentopolis.pr.gov.br/uploads/pagina/arquivos/04prudentopolis-(1).pdf",
+      "licenca": "PDF aberto institucional; direitos da edição reservados à Editora Unicentro (citar com crédito)."
+    },
+    {
+      "cidade": "Prudentópolis",
+      "autoria": "Nikolas Corrent",
+      "titulo": "Lugares de memória ucraniana em Prudentópolis (1985–1995)",
+      "ano": "2025",
+      "tipo": "Tese de doutorado (História)",
+      "instituicao": "Unioeste, PPGH, câmpus Marechal Cândido Rondon",
+      "url": "https://tede.unioeste.br/bitstream/tede/7960/2/Nikolas_Corrent_2025_compressed.pdf",
+      "licenca": "Acesso aberto no TEDE/Unioeste (citar e resumir com crédito)."
+    },
+    {
+      "cidade": "Prudentópolis",
+      "autoria": "Associação dos Produtores de Embutidos de Prudentópolis (APEP); INPI",
+      "titulo": "Indicação de Procedência Prudentópolis: cracóvia (RPI 2820, pedido BR402023000016-5)",
+      "ano": "2025",
+      "tipo": "Dossiê oficial de Indicação Geográfica (INPI)",
+      "instituicao": "Instituto Nacional da Propriedade Industrial (INPI)",
+      "url": "https://pr.agenciasebrae.com.br/wp-content/uploads/sites/16/2025/01/Indicacoes_Geograficas2820-Cracovia-de-Prudentopolis.pdf",
+      "licenca": "Documento público do INPI de acesso aberto (citar a fonte oficial e a associação titular)."
     },
     {
       "cidade": "São José dos Pinhais",

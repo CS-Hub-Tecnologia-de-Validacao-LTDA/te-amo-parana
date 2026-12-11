@@ -395,7 +395,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Acervo Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} trabalhos catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} teses, dissertações, artigos e cartilhas verificados</strong> (${ACERVO_ACADEMICO.totalPrioridadeA} de prioridade A) das 11 instituições públicas de ensino superior com presença no Paraná (UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA e IFPR). Abaixo, uma seleção de trabalhos de acesso aberto por cidade com crédito direto:
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} teses, dissertações, artigos, cadernos técnicos do INPI e cartilhas verificados</strong> (${ACERVO_ACADEMICO.totalPrioridadeA} de prioridade A, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades paranaenses) das 11 instituições públicas de ensino superior com presença no Paraná (UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA e IFPR). Abaixo, uma seleção de trabalhos de acesso aberto por cidade com crédito direto:
           </p>
           <details class="acervo-academico-details">
             <summary>Ver ${ACERVO_ACADEMICO.destaques.length} trabalhos prioritários por cidade (referência, universidade e link)</summary>

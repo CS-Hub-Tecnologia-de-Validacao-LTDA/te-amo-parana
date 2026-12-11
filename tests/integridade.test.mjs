@@ -362,9 +362,10 @@ test('rigor factual e geográfico 2026–2027: GPS corrigidos, obras, ética e b
   const capelaMga = porId.get('mga-capela-santa-cruz');
   assert.ok(capelaMga && capelaMga.anoMarco === '1947' && !/anos 1950/i.test(capelaMga.voceSabia), 'Capela Santa Cruz coerente em 1947');
 
-  assert.equal(acervoAcademico.totalCatalogado, 270);
-  assert.equal(acervoAcademico.totalPrioridadeA, 97);
-  assert.ok(acervoAcademico.destaques.length >= 25);
+  assert.equal(acervoAcademico.totalCatalogado, 570);
+  assert.equal(acervoAcademico.totalPrioridadeA, 226);
+  assert.equal(acervoAcademico.cidadesCatalogadas, 32);
+  assert.ok(acervoAcademico.destaques.length >= 40);
   for (const t of acervoAcademico.destaques) {
     assert.ok(t.licenca && t.licenca.endsWith('.'), `Licença acadêmica deve terminar de forma íntegra (sem corte): "${t.licenca}"`);
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
