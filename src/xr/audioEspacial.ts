@@ -3,31 +3,31 @@ import type { PaisagemSonoraXR } from './types';
 
 /**
  * Motor de Áudio Espacial 3D (Web Audio API + PannerNode HRTF) — Custo R$ 0, 0 KB de MP3.
- *
- * Sintetiza paisagens sonoras sutis e orgânicas dos biomas do Paraná diretamente na GPU/CPU de áudio:
- * - cachoeira: rugido grave de queda d'água à frente + névoa difusa nos flancos
- * - litoral: vaivém rítmico de maré/baía + brisa suave costeira
- * - mata: vento nas copas de araucárias + pios esparsos suaves no dossel superior
- * - campos: brisa aberta sobre os Campos Gerais com harmônico suave de planalto
- * - patrimonio / urbano: ambiência acústica serena com ressonância leve
- *
- * O AudioListener acompanha em tempo real a rotação da cabeça (mouse, giroscópio ou 6DoF VR).
- * Só inicializa após gesto explícito do usuário (zero warning de autoplay).
+ * - Buffers de ruído pink/brown cacheados por AudioContext (zero reconstrução síncrona de PCM).
+ * - PannerNode único reutilizado para os pios da mata + limpeza de osc/gain em `onended` (0 vazamentos).
+ * - Dirty-checking angular (>= 0,05°) no AudioListener + `ctx.suspend()` ao silenciar.
  */
 export class AudioEspacialXR {
   private ctx: AudioContext | null = null;
   private masterGain: GainNode | null = null;
   private nosAtivos: AudioNode[] = [];
+  private pannerPios: PannerNode | null = null;
+  private bufferPink: AudioBuffer | null = null;
+  private bufferBrown: AudioBuffer | null = null;
   private timers: number[] = [];
+  private fadeTimer: number | null = null;
   private ativo = false;
   private yawAtual = 0;
   private pitchAtual = 0;
+  private ultimoYawAplicado = Number.NaN;
+  private ultimoPitchAplicado = Number.NaN;
 
   public estaAtivo(): boolean {
     return this.ativo;
   }
 
   public async ativar(paisagem: PaisagemSonoraXR): Promise<boolean> {
+    this.cancelarFadeTimer();
     const AudioCtx =
       window.AudioContext ||
       (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
@@ -36,6 +36,8 @@ export class AudioEspacialXR {
     try {
       if (!this.ctx || this.ctx.state === 'closed') {
         this.ctx = new AudioCtx();
+        this.bufferPink = null;
+        this.bufferBrown = null;
       }
       if (this.ctx.state === 'suspended') {
         await this.ctx.resume();
@@ -43,7 +45,9 @@ export class AudioEspacialXR {
       this.limparCenas();
       this.montarCena(paisagem);
       this.ativo = true;
-      this.atualizarOrientacao(this.yawAtual, this.pitchAtual);
+      this.ultimoYawAplicado = Number.NaN;
+      this.ultimoPitchAplicado = Number.NaN;
+      this.atualizarOrientacao(this.yawAtual, this.pitchAtual, true);
       return true;
     } catch {
       this.ativo = false;
@@ -53,31 +57,49 @@ export class AudioEspacialXR {
 
   public trocarPaisagem(paisagem: PaisagemSonoraXR): void {
     if (!this.ativo || !this.ctx) return;
+    this.cancelarFadeTimer();
     this.limparCenas();
     this.montarCena(paisagem);
-    this.atualizarOrientacao(this.yawAtual, this.pitchAtual);
+    this.ultimoYawAplicado = Number.NaN;
+    this.atualizarOrientacao(this.yawAtual, this.pitchAtual, true);
   }
 
   public desativar(): void {
     this.ativo = false;
-    if (this.masterGain && this.ctx && this.ctx.state !== 'closed') {
+    this.cancelarFadeTimer();
+    if (this.masterGain && this.ctx && this.ctx.state === 'running') {
       const agora = this.ctx.currentTime;
       try {
         this.masterGain.gain.cancelScheduledValues(agora);
-        this.masterGain.gain.setTargetAtTime(0.0001, agora, 0.08);
+        this.masterGain.gain.setTargetAtTime(0.0001, agora, 0.06);
       } catch {
         // silencioso
       }
     }
-    window.setTimeout(() => {
-      if (!this.ativo) this.limparCenas();
-    }, 260);
+    this.fadeTimer = window.setTimeout(() => {
+      this.fadeTimer = null;
+      if (this.ativo) return;
+      this.limparCenas();
+      if (this.ctx && this.ctx.state === 'running') {
+        void this.ctx.suspend().catch(() => {});
+      }
+    }, 240);
   }
 
-  public atualizarOrientacao(yawDeg: number, pitchDeg: number): void {
+  public atualizarOrientacao(yawDeg: number, pitchDeg: number, forcar = false): void {
     this.yawAtual = yawDeg;
     this.pitchAtual = pitchDeg;
-    if (!this.ctx || !this.ativo) return;
+    if (!this.ctx || !this.ativo || this.ctx.state !== 'running') return;
+
+    if (
+      !forcar &&
+      Math.abs(yawDeg - this.ultimoYawAplicado) < 0.05 &&
+      Math.abs(pitchDeg - this.ultimoPitchAplicado) < 0.05
+    ) {
+      return;
+    }
+    this.ultimoYawAplicado = yawDeg;
+    this.ultimoPitchAplicado = pitchDeg;
 
     const listener = this.ctx.listener;
     const y = yawDeg * DEG2RAD;
@@ -91,7 +113,7 @@ export class AudioEspacialXR {
     const uz = Math.cos(y) * Math.sin(p);
 
     try {
-      if (listener.forwardX && typeof listener.forwardX.setValueAtTime === 'function') {
+      if (listener.forwardX && typeof listener.forwardX.setTargetAtTime === 'function') {
         const t = this.ctx.currentTime;
         listener.forwardX.setTargetAtTime(fx, t, 0.04);
         listener.forwardY.setTargetAtTime(fy, t, 0.04);
@@ -109,12 +131,22 @@ export class AudioEspacialXR {
 
   public destroy(): void {
     this.ativo = false;
+    this.cancelarFadeTimer();
     this.limparCenas();
+    this.bufferPink = null;
+    this.bufferBrown = null;
     if (this.ctx && this.ctx.state !== 'closed') {
       void this.ctx.close().catch(() => {});
     }
     this.ctx = null;
     this.masterGain = null;
+  }
+
+  private cancelarFadeTimer(): void {
+    if (this.fadeTimer !== null) {
+      window.clearTimeout(this.fadeTimer);
+      this.fadeTimer = null;
+    }
   }
 
   private limparCenas(): void {
@@ -135,13 +167,19 @@ export class AudioEspacialXR {
       }
     }
     this.nosAtivos = [];
+    this.pannerPios = null;
     this.masterGain = null;
   }
 
-  private criarBufferRuido(ctx: AudioContext, tipo: 'pink' | 'brown', duracaoSeg = 4): AudioBuffer {
+  private obterBufferRuido(ctx: AudioContext, tipo: 'pink' | 'brown'): AudioBuffer {
+    if (tipo === 'pink' && this.bufferPink) return this.bufferPink;
+    if (tipo === 'brown' && this.bufferBrown) return this.bufferBrown;
+
+    const duracaoSeg = 4;
     const len = Math.floor(ctx.sampleRate * duracaoSeg);
     const buf = ctx.createBuffer(1, len, ctx.sampleRate);
     const data = buf.getChannelData(0);
+
     if (tipo === 'brown') {
       let last = 0;
       for (let i = 0; i < len; i++) {
@@ -149,14 +187,9 @@ export class AudioEspacialXR {
         last = (last + 0.02 * white) / 1.02;
         data[i] = clamp(last * 3.2, -1, 1);
       }
+      this.bufferBrown = buf;
     } else {
-      let b0 = 0;
-      let b1 = 0;
-      let b2 = 0;
-      let b3 = 0;
-      let b4 = 0;
-      let b5 = 0;
-      let b6 = 0;
+      let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
       for (let i = 0; i < len; i++) {
         const w = Math.random() * 2 - 1;
         b0 = 0.99886 * b0 + w * 0.0555179;
@@ -168,8 +201,19 @@ export class AudioEspacialXR {
         data[i] = clamp((b0 + b1 + b2 + b3 + b4 + b5 + b6 + w * 0.5362) * 0.06, -1, 1);
         b6 = w * 0.115926;
       }
+      this.bufferPink = buf;
     }
     return buf;
+  }
+
+  private definirPosicaoPanner(panner: PannerNode, x: number, y: number, z: number): void {
+    if (panner.positionX) {
+      panner.positionX.value = x;
+      panner.positionY.value = y;
+      panner.positionZ.value = z;
+    } else {
+      panner.setPosition(x, y, z);
+    }
   }
 
   private criarPanner(ctx: AudioContext, x: number, y: number, z: number): PannerNode {
@@ -179,13 +223,7 @@ export class AudioEspacialXR {
     panner.refDistance = 2;
     panner.maxDistance = 30;
     panner.rolloffFactor = 0.8;
-    if (panner.positionX) {
-      panner.positionX.value = x;
-      panner.positionY.value = y;
-      panner.positionZ.value = z;
-    } else {
-      panner.setPosition(x, y, z);
-    }
+    this.definirPosicaoPanner(panner, x, y, z);
     this.nosAtivos.push(panner);
     return panner;
   }
@@ -205,7 +243,8 @@ export class AudioEspacialXR {
     },
   ): void {
     const src = ctx.createBufferSource();
-    src.buffer = this.criarBufferRuido(ctx, opts.tipo, 4);
+    const buf = this.obterBufferRuido(ctx, opts.tipo);
+    src.buffer = buf;
     src.loop = true;
 
     const filter = ctx.createBiquadFilter();
@@ -235,7 +274,8 @@ export class AudioEspacialXR {
       this.nosAtivos.push(lfo, lfoGain);
     }
 
-    src.start();
+    // Offset aleatório evita fase idêntica entre camadas que compartilham o mesmo buffer
+    src.start(0, Math.random() * Math.max(0.1, buf.duration - 0.2));
     this.nosAtivos.push(src, filter, gain);
   }
 
@@ -251,143 +291,81 @@ export class AudioEspacialXR {
     this.nosAtivos.push(master);
 
     if (paisagem === 'cachoeira') {
-      // Queda principal à frente (0, -0.5, -4) + névoa lateral estéreo
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'brown',
-        filtroTipo: 'lowpass',
-        freq: 380,
-        q: 0.7,
-        ganho: 0.72,
-        pos: [0, -0.5, -4.2],
-        lfoHz: 0.22,
-        lfoProfundidade: 0.08,
+        tipo: 'brown', filtroTipo: 'lowpass', freq: 380, q: 0.7, ganho: 0.72,
+        pos: [0, -0.5, -4.2], lfoHz: 0.22, lfoProfundidade: 0.08,
       });
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'pink',
-        filtroTipo: 'bandpass',
-        freq: 1450,
-        q: 0.5,
-        ganho: 0.26,
-        pos: [-3.2, 0.4, -2.6],
+        tipo: 'pink', filtroTipo: 'bandpass', freq: 1450, q: 0.5, ganho: 0.26, pos: [-3.2, 0.4, -2.6],
       });
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'pink',
-        filtroTipo: 'bandpass',
-        freq: 1750,
-        q: 0.5,
-        ganho: 0.22,
-        pos: [3.2, 0.4, -2.6],
+        tipo: 'pink', filtroTipo: 'bandpass', freq: 1750, q: 0.5, ganho: 0.22, pos: [3.2, 0.4, -2.6],
       });
       return;
     }
 
     if (paisagem === 'litoral') {
-      // Maré do Rio Itiberê / Baía à frente com LFO lento (~7s por onda)
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'brown',
-        filtroTipo: 'lowpass',
-        freq: 340,
-        q: 0.8,
-        ganho: 0.46,
-        pos: [0, -1, -4.5],
-        lfoHz: 0.14,
-        lfoProfundidade: 0.22,
+        tipo: 'brown', filtroTipo: 'lowpass', freq: 340, q: 0.8, ganho: 0.46,
+        pos: [0, -1, -4.5], lfoHz: 0.14, lfoProfundidade: 0.22,
       });
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'pink',
-        filtroTipo: 'bandpass',
-        freq: 920,
-        q: 0.9,
-        ganho: 0.18,
-        pos: [2.8, 0.8, -3.0],
-        lfoHz: 0.14,
-        lfoProfundidade: 0.09,
+        tipo: 'pink', filtroTipo: 'bandpass', freq: 920, q: 0.9, ganho: 0.18,
+        pos: [2.8, 0.8, -3.0], lfoHz: 0.14, lfoProfundidade: 0.09,
       });
       return;
     }
 
     if (paisagem === 'mata') {
-      // Vento nas copas + pios esparsos sutis no alto das araucárias
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'pink',
-        filtroTipo: 'bandpass',
-        freq: 520,
-        q: 1.1,
-        ganho: 0.28,
-        pos: [-2.5, 2.5, -3.0],
-        lfoHz: 0.18,
-        lfoProfundidade: 0.12,
+        tipo: 'pink', filtroTipo: 'bandpass', freq: 520, q: 1.1, ganho: 0.28,
+        pos: [-2.5, 2.5, -3.0], lfoHz: 0.18, lfoProfundidade: 0.12,
       });
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'brown',
-        filtroTipo: 'lowpass',
-        freq: 260,
-        q: 0.7,
-        ganho: 0.22,
-        pos: [2.8, 1.8, 2.2],
+        tipo: 'brown', filtroTipo: 'lowpass', freq: 260, q: 0.7, ganho: 0.22, pos: [2.8, 1.8, 2.2],
       });
       this.agendarPiosMata(ctx, master);
       return;
     }
 
     if (paisagem === 'campos') {
-      // Vento aberto sobre os Campos Gerais
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'pink',
-        filtroTipo: 'bandpass',
-        freq: 430,
-        q: 1.4,
-        ganho: 0.34,
-        pos: [-3.5, 1.2, -2.5],
-        lfoHz: 0.12,
-        lfoProfundidade: 0.16,
+        tipo: 'pink', filtroTipo: 'bandpass', freq: 430, q: 1.4, ganho: 0.34,
+        pos: [-3.5, 1.2, -2.5], lfoHz: 0.12, lfoProfundidade: 0.16,
       });
       this.conectarCamadaRuido(ctx, master, {
-        tipo: 'brown',
-        filtroTipo: 'lowpass',
-        freq: 240,
-        q: 0.7,
-        ganho: 0.26,
-        pos: [3.2, 0.6, 2.8],
-        lfoHz: 0.09,
-        lfoProfundidade: 0.1,
+        tipo: 'brown', filtroTipo: 'lowpass', freq: 240, q: 0.7, ganho: 0.26,
+        pos: [3.2, 0.6, 2.8], lfoHz: 0.09, lfoProfundidade: 0.1,
       });
       return;
     }
 
-    // patrimonio / urbano: brisa calma e ambiência serena
     this.conectarCamadaRuido(ctx, master, {
-      tipo: 'brown',
-      filtroTipo: 'lowpass',
-      freq: 220,
-      q: 0.6,
-      ganho: 0.24,
-      pos: [0, 0.8, -3.5],
-      lfoHz: 0.11,
-      lfoProfundidade: 0.06,
+      tipo: 'brown', filtroTipo: 'lowpass', freq: 220, q: 0.6, ganho: 0.24,
+      pos: [0, 0.8, -3.5], lfoHz: 0.11, lfoProfundidade: 0.06,
     });
     this.conectarCamadaRuido(ctx, master, {
-      tipo: 'pink',
-      filtroTipo: 'bandpass',
-      freq: 640,
-      q: 1.3,
-      ganho: 0.1,
-      pos: [2.4, 1.4, 2.4],
+      tipo: 'pink', filtroTipo: 'bandpass', freq: 640, q: 1.3, ganho: 0.1, pos: [2.4, 1.4, 2.4],
     });
   }
 
   private agendarPiosMata(ctx: AudioContext, destino: AudioNode): void {
+    // Reutiliza 1 único PannerNode HRTF (0 vazamento de convolvers na thread de áudio!)
+    const panner = this.criarPanner(ctx, 2.5, 3.2, -3.0);
+    panner.connect(destino);
+    this.pannerPios = panner;
+
     const notas = [1760, 2093, 2349, 2637];
     const id = window.setInterval(() => {
-      if (!this.ativo || ctx.state !== 'running') return;
+      if (!this.ativo || ctx.state !== 'running' || !this.pannerPios) return;
       if (Math.random() > 0.55) return;
       try {
         const agora = ctx.currentTime;
+        const ang = Math.random() * Math.PI * 2;
+        this.definirPosicaoPanner(this.pannerPios, Math.cos(ang) * 4.2, 2.8 + Math.random() * 1.5, Math.sin(ang) * 4.2);
+
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
-        const ang = Math.random() * Math.PI * 2;
-        const panner = this.criarPanner(ctx, Math.cos(ang) * 4.2, 2.8 + Math.random() * 1.5, Math.sin(ang) * 4.2);
-
         const base = notas[Math.floor(Math.random() * notas.length)] || 2093;
         osc.type = 'sine';
         osc.frequency.setValueAtTime(base, agora);
@@ -399,8 +377,15 @@ export class AudioEspacialXR {
         gain.gain.exponentialRampToValueAtTime(0.0001, agora + 0.22);
 
         osc.connect(gain);
-        gain.connect(panner);
-        panner.connect(destino);
+        gain.connect(this.pannerPios);
+        osc.onended = () => {
+          try {
+            osc.disconnect();
+            gain.disconnect();
+          } catch {
+            // já desconectado
+          }
+        };
         osc.start(agora);
         osc.stop(agora + 0.24);
       } catch {

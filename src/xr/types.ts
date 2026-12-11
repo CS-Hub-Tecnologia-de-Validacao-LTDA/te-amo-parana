@@ -1,6 +1,6 @@
 export type ProvedorXR = 'panoramax' | 'wikimedia' | 'mapillary' | 'galeria-3d' | 'autoral-r2';
 
-export type FormatoXR = 'equirectangular' | 'galeria-3d' | 'splat-spz';
+export type FormatoXR = 'equirectangular' | 'cilindrico' | 'galeria-3d' | 'splat-spz';
 
 export type PaisagemSonoraXR = 'cachoeira' | 'litoral' | 'mata' | 'campos' | 'urbano' | 'patrimonio';
 
@@ -38,6 +38,9 @@ export interface PainelGaleria3D {
   licenca: string;
   licencaUrl: string;
   origemUrl: string;
+  largura: number;
+  altura: number;
+  objectPosition?: string;
   atrativoId?: string;
 }
 
@@ -47,10 +50,14 @@ export interface VistaXR {
   subtitulo?: string;
   provedor: ProvedorXR;
   formato: FormatoXR;
-  /** URL da textura equiretangular 2:1 (CORS habilitado) */
+  /** URL 4K (3840px) da textura equiretangular 2:1 (desktop / headsets VR) */
   panoramaUrl?: string;
-  /** URL alternativa menor (ex.: 960px/1920px) para fallback em GPUs limitadas */
+  /** URL intermediária otimizada para mobile (ex.: 1920px = ~7,4 MB VRAM) */
+  panoramaUrlMobile?: string;
+  /** URL de fallback leve (ex.: 1280px/960px) para redes lentas ou GPUs restritas */
   panoramaUrlFallback?: string;
+  /** Arco horizontal em graus (130..260) para panoramas cilíndricos amplos */
+  arcoCilindroDeg?: number;
   /** URL futura de 3D Gaussian Splat (.spz) no Cloudflare R2 */
   splatUrl?: string;
   /** IDs de fotos reais de src/data/fotos.json para a Câmara Panorâmica 3D */

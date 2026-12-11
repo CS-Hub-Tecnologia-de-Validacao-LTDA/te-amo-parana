@@ -1,21 +1,13 @@
 import './maplibre-minimal.css';
 import './style.css';
 import { FichaAtrativo } from './components/FichaAtrativo';
+import { ehErroDeChunk, tentarRecarregarPorNovaVersao } from './lib/chunkRecovery';
 
 // Recupera automaticamente de cache de HTML antigo após novo deploy (chunk hash substituído no Cloudflare Pages)
 window.addEventListener('vite:preloadError', (ev) => {
-  try {
-    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
-    const chave = 'te-amo-parana:chunk-reload-ts';
-    const agora = Date.now();
-    const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
-    if (agora - ultimo >= 30_000) {
-      ev.preventDefault();
-      window.sessionStorage.setItem(chave, String(agora));
-      window.location.reload();
-    }
-  } catch {
-    // segue fluxo normal de erro
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+  if (tentarRecarregarPorNovaVersao()) {
+    ev.preventDefault();
   }
 });
 
@@ -245,8 +237,9 @@ async function abrirEscola(opts?: {
     }
     const inst = await escolaModalPromise;
     inst.abrir(opts);
-  } catch {
+  } catch (err) {
     escolaModalPromise = null;
+    if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
     mostrarToast('Não foi possível abrir a área Para a escola offline. Verifique sua conexão e tente novamente.');
   }
 }
@@ -266,8 +259,9 @@ async function abrirPassaporte(): Promise<void> {
     }
     const inst = await passaporteModalPromise;
     inst.abrir(estado.passaporte);
-  } catch {
+  } catch (err) {
     passaporteModalPromise = null;
+    if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
     mostrarToast('Não foi possível abrir o Passaporte offline. Verifique sua conexão e tente novamente.');
   }
 }
@@ -284,8 +278,9 @@ async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<voi
     }
     const inst = await comturModalPromise;
     inst.abrir(aba, assunto);
-  } catch {
+  } catch (err) {
     comturModalPromise = null;
+    if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
     mostrarToast('Não foi possível abrir esta janela offline. Verifique sua conexão e tente novamente.');
   }
 }
@@ -304,8 +299,9 @@ async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<vo
     }
     const inst = await galeriaModalPromise;
     inst.abrir(fotoInicial);
-  } catch {
+  } catch (err) {
     galeriaModalPromise = null;
+    if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
     mostrarToast('Não foi possível abrir a Galeria offline. Verifique sua conexão e tente novamente.');
   }
 }
@@ -315,23 +311,33 @@ async function abrirXR(atrativo: Atrativo): Promise<void> {
     mostrarToast('Este ponto opera em modo leitura e pesquisa, sem tour 360° aberto.');
     return;
   }
+
+  let inst: import('./xr/xrModal').XrModal;
   try {
     if (!xrModalPromise) {
       xrModalPromise = import('./xr/xrModal').then(
         ({ XrModal }) =>
-          new XrModal(elDialogXr, mostrarToast, (novoId) => {
-            const dest = ATRATIVOS_POR_ID.get(novoId);
-            if (dest && dest.id !== estado.atrativoSelecionadoId) {
-              selecionarAtrativo(dest, false, false);
+          new XrModal(elDialogXr, mostrarToast, (atrativoFinalId, mudouAtrativo) => {
+            if (mudouAtrativo && atrativoFinalId && atrativoFinalId !== estado.atrativoSelecionadoId) {
+              const dest = ATRATIVOS_POR_ID.get(atrativoFinalId);
+              if (dest) selecionarAtrativo(dest, false, false);
             }
+            atualizarUrl(false);
           }),
       );
     }
-    const inst = await xrModalPromise;
+    inst = await xrModalPromise;
+  } catch (err) {
+    xrModalPromise = null;
+    if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
+    mostrarToast('Não foi possível baixar o motor 360° / VR. Verifique sua conexão e tente novamente.');
+    return;
+  }
+
+  try {
     await inst.abrir(atrativo);
   } catch {
-    xrModalPromise = null;
-    mostrarToast('Não foi possível carregar o motor 360° / VR. Verifique sua conexão e tente novamente.');
+    mostrarToast('Não foi possível iniciar o visualizador 360° neste navegador.');
   }
 }
 
@@ -1121,6 +1127,8 @@ function atualizarUrl(empurrarHistorico: boolean): void {
 
   if (estado.modoSatelite) url.searchParams.set('satelite', '1');
   else url.searchParams.delete('satelite');
+
+  if (!elDialogXr.open) url.searchParams.delete('xr');
 
   const destino = url.toString();
   if (destino === window.location.href) return;

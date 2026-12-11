@@ -1,5 +1,5 @@
 {
-  "versao": "1.0",
+  "versao": "2.0",
   "atualizadoEm": "2026-12-11",
   "pontos": [
     {
@@ -14,7 +14,8 @@
           "provedor": "wikimedia",
           "formato": "equirectangular",
           "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/3840px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
-          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/960px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/1920px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/1280px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
           "fotosGaleriaIds": [
             "foz-cataratas-garganta",
             "foz-parque-aves",
@@ -118,7 +119,8 @@
           "provedor": "wikimedia",
           "formato": "equirectangular",
           "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/3840px-Uma_vis%C3%A3o_360_aberta.jpg",
-          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/960px-Uma_vis%C3%A3o_360_aberta.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/1920px-Uma_vis%C3%A3o_360_aberta.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/1280px-Uma_vis%C3%A3o_360_aberta.jpg",
           "fotosGaleriaIds": [
             "pgu-centro-historico-foto",
             "pgu-ilha-do-mel-foto",
@@ -181,6 +183,593 @@
       ]
     },
     {
+      "atrativoId": "pgu-ilha-do-mel",
+      "destaquePiloto": true,
+      "tituloCurto": "Ilha do Mel (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "ilhamel-farol-cilindrico",
+          "titulo": "Istmo & Praias do Farol das Conchas",
+          "subtitulo": "Ilha do Mel · Paranaguá · Eixo 1 · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 200,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Panorama_-_Ilha_do_Mel.jpg/3840px-Panorama_-_Ilha_do_Mel.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Panorama_-_Ilha_do_Mel.jpg/1920px-Panorama_-_Ilha_do_Mel.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Panorama_-_Ilha_do_Mel.jpg/960px-Panorama_-_Ilha_do_Mel.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "litoral",
+          "paletaCeu": ["#2C3E4A", "#7A8C96", "#1C292F"],
+          "credito": {
+            "autor": "Zzrafz",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (11488×3050)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Panorama_-_Ilha_do_Mel.jpg",
+            "dataCaptura": "19/11/2017"
+          },
+          "hotspots": [
+            {
+              "id": "imel-istmo",
+              "titulo": "Istmo da Ilha do Mel (Mar de Fora × Baía)",
+              "texto": "Estreitamento de areia que separa as ondas do Atlântico aberto (à esquerda) das águas abrigadas da Baía de Paranaguá (à direita), com circulação restrita a trilhas a pé.",
+              "yaw": 12,
+              "pitch": -6,
+              "direcaoCardeal": "Centro do Istmo"
+            },
+            {
+              "id": "imel-salto-pgu",
+              "titulo": "Atravessar para Paranaguá 360°",
+              "texto": "Retorne pela baía até a esfera 360° real no cais do Rio Itiberê.",
+              "yaw": -78,
+              "pitch": 2,
+              "destinoAtrativoId": "pgu-centro-historico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "tbg-canion-guartela",
+      "destaquePiloto": true,
+      "tituloCurto": "Cânion Guartelá (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "guartela-mirante-cilindrico",
+          "titulo": "Mirante da Escarpa do Cânion Guartelá",
+          "subtitulo": "Parque Estadual do Guartelá · Tibagi · Eixo 2 (Tropas & Campos Gerais)",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 180,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg/3840px-Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg/1920px-Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg/960px-Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_%2803%29.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "campos",
+          "paletaCeu": ["#1B598A", "#8BB8D6", "#374225"],
+          "credito": {
+            "autor": "Alessandro Augusto Alves Pinto",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (12506×3823)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Parque_Estadual_do_Guartela_Alessandro_Augusto_Alves_Pinto_(03).jpg",
+            "dataCaptura": "16/01/2015"
+          },
+          "hotspots": [
+            {
+              "id": "grt-escarpa",
+              "titulo": "Paredões do Rio Iapó (Escarpa Devoniana)",
+              "texto": "Um dos mais extensos cânions em arenito do Brasil, escavado pelo Rio Iapó na transição entre o Primeiro e o Segundo Planalto Paranaense, abrigando campos nativos e pinturas rupestres.",
+              "yaw": -8,
+              "pitch": 4,
+              "direcaoCardeal": "Vale do Rio Iapó"
+            },
+            {
+              "id": "grt-salto-vv",
+              "titulo": "Seguir para Vila Velha (Mirante 3D)",
+              "texto": "Continue pelo Eixo 2 (Tropas & Campos Gerais) até os arenitos de Vila Velha e Buraco do Padre.",
+              "yaw": 64,
+              "pitch": -4,
+              "destinoAtrativoId": "pg-vila-velha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "ant-centro-pilar",
+      "tituloCurto": "Antonina · Baía (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "antonina-baia-cilindrico",
+          "titulo": "Baía de Paranaguá a partir de Antonina",
+          "subtitulo": "Antonina · Eixo 1 (Porto & Serra) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 240,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg/3840px-Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg/1920px-Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg/960px-Paranagua_Bay_from_Antonina%2C_PR%2C_Brazil.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "litoral",
+          "paletaCeu": ["#344757", "#8FA2B2", "#202D36"],
+          "credito": {
+            "autor": "Rafaelpietsch",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (16686×3022)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Paranagua_Bay_from_Antonina,_PR,_Brazil.jpg",
+            "dataCaptura": "05/01/2014"
+          },
+          "hotspots": [
+            {
+              "id": "ant-baia-hs",
+              "titulo": "Baía de Antonina & Histórico Porto Ervateiro",
+              "texto": "Na cabeceira da Baía de Paranaguá, Antonina foi um dos principais portos exportadores de erva-mate e madeira do século XIX, preservando núcleo tombado pelo IPHAN.",
+              "yaw": -18,
+              "pitch": -6,
+              "direcaoCardeal": "Baía de Antonina"
+            },
+            {
+              "id": "ant-salto-mrt",
+              "titulo": "Seguir para Morretes & Serra do Mar",
+              "texto": "Suba o vale litorâneo até Morretes e a vista panorâmica da Serra do Mar.",
+              "yaw": 74,
+              "pitch": 0,
+              "destinoAtrativoId": "mrt-estrada-graciosa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "mrt-estrada-graciosa",
+      "tituloCurto": "Morretes & Serra do Mar (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "morretes-serra-cilindrico",
+          "titulo": "Morretes aos Pés da Serra do Mar (Pico Marumbi)",
+          "subtitulo": "Eixo 1 (Porto & Serra) · Panorama aberto em domínio público (CC0)",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 220,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Panorama_Morretes_Serra_do_Mar.jpg/3840px-Panorama_Morretes_Serra_do_Mar.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Panorama_Morretes_Serra_do_Mar.jpg/1920px-Panorama_Morretes_Serra_do_Mar.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Panorama_Morretes_Serra_do_Mar.jpg/960px-Panorama_Morretes_Serra_do_Mar.jpg",
+          "yawInicial": -18,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "mata",
+          "paletaCeu": ["#18538A", "#7EB3E0", "#2A3A2B"],
+          "credito": {
+            "autor": "Saturnalia0",
+            "licenca": "CC0 1.0",
+            "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "origemLabel": "Wikimedia Commons (6301×1450)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Morretes_Serra_do_Mar.jpg",
+            "dataCaptura": "07/11/2020"
+          },
+          "hotspots": [
+            {
+              "id": "mrt-marumbi",
+              "titulo": "Conjunto Marumbi & Escarpa da Serra do Mar",
+              "texto": "Muralha de Mata Atlântica vencida historicamente pela Estrada da Graciosa (século XIX) e pela Ferrovia Paranaguá–Curitiba (1885).",
+              "yaw": -54,
+              "pitch": 6,
+              "direcaoCardeal": "Oeste · Serra do Mar"
+            },
+            {
+              "id": "mrt-ir-rio",
+              "titulo": "Ir à margem do Rio Nhundiaquara",
+              "texto": "Explore o panorama curvo do centro histórico às margens do Rio Nhundiaquara.",
+              "yaw": 36,
+              "pitch": -4,
+              "destinoAtrativoId": "mrt-centro-nhundiaquara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "mrt-centro-nhundiaquara",
+      "tituloCurto": "Morretes · Rio Nhundiaquara (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "morretes-nhundiaquara-cilindrico",
+          "titulo": "Curva do Rio Nhundiaquara & Centro Histórico",
+          "subtitulo": "Morretes · Eixo 1 (Porto & Serra) · Panorama aberto CC0",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 205,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Panorama_Morretes_Nhundiaquara.jpg/3840px-Panorama_Morretes_Nhundiaquara.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Panorama_Morretes_Nhundiaquara.jpg/1920px-Panorama_Morretes_Nhundiaquara.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Panorama_Morretes_Nhundiaquara.jpg/960px-Panorama_Morretes_Nhundiaquara.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "litoral",
+          "paletaCeu": ["#1E5E96", "#87B9DF", "#293A2B"],
+          "credito": {
+            "autor": "Saturnalia0",
+            "licenca": "CC0 1.0",
+            "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "origemLabel": "Wikimedia Commons (5009×1293)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Morretes_Nhundiaquara.jpg",
+            "dataCaptura": "07/11/2020"
+          },
+          "hotspots": [
+            {
+              "id": "mrt-rio-hs",
+              "titulo": "Rio Nhundiaquara & Tradição do Barreado",
+              "texto": "O rio que nasce na Serra do Mar atravessa o centro histórico colonial de Morretes, famoso pelo casario preservado, artesanato e gastronomia caiçara.",
+              "yaw": 0,
+              "pitch": -6,
+              "direcaoCardeal": "Margem do Nhundiaquara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "grq-superagui-salto-morato",
+      "tituloCurto": "Guaraqueçaba · Mata Atlântica (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "guaraquecaba-reserva-cilindrico",
+          "titulo": "Vale da Reserva Natural de Guaraqueçaba",
+          "subtitulo": "Guaraqueçaba · Eixo 1 · Corredor de Mata Atlântica preservada",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 200,
+          "panoramaUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg/1920px-Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg/960px-Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "mata",
+          "paletaCeu": ["#34464C", "#8C9CA1", "#1B2B20"],
+          "credito": {
+            "autor": "Luiz Eduardo Milani Zech",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (2608×688)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_Guaraque%C3%A7aba_reserve.jpg",
+            "dataCaptura": "02/01/2018"
+          },
+          "hotspots": [
+            {
+              "id": "grq-mata-hs",
+              "titulo": "Mosaico de Conservação de Guaraqueçaba",
+              "texto": "Integra a Reserva da Biosfera da Mata Atlântica e o Sítio Patrimônio Mundial Natural (UNESCO), conectando serras, manguezais, Salto Morato e Parque Nacional de Superagui.",
+              "yaw": 0,
+              "pitch": -2,
+              "direcaoCardeal": "Vale e Baía ao fundo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "cwb-parque-barigui",
+      "destaquePiloto": true,
+      "tituloCurto": "Curitiba · Barigui (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "barigui-lago-cilindrico",
+          "titulo": "Lago do Parque Barigui & Horizonte de Curitiba",
+          "subtitulo": "Curitiba · Eixo 7 (Grande Curitiba) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 190,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Barigui_Panorama_05_2015_CWB_3460.JPG/3840px-Barigui_Panorama_05_2015_CWB_3460.JPG",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Barigui_Panorama_05_2015_CWB_3460.JPG/1920px-Barigui_Panorama_05_2015_CWB_3460.JPG",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Barigui_Panorama_05_2015_CWB_3460.JPG/960px-Barigui_Panorama_05_2015_CWB_3460.JPG",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "mata",
+          "paletaCeu": ["#1D5687", "#8ABAE0", "#1E3947"],
+          "credito": {
+            "autor": "Mariordo (Mario Roberto Duran Ortiz)",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (5171×1500)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Barigui_Panorama_05_2015_CWB_3460.JPG",
+            "dataCaptura": "29/05/2015"
+          },
+          "hotspots": [
+            {
+              "id": "brg-lago-hs",
+              "titulo": "Lago de Contenção & Capivaras do Barigui",
+              "texto": "Inaugurado em 1972 sobre a várzea do Rio Barigui, o parque combina drenagem urbana natural, mata ciliar e áreas de lazer onde vivem grupos livres de capivaras.",
+              "yaw": 6,
+              "pitch": -6,
+              "direcaoCardeal": "Espelho d'água"
+            },
+            {
+              "id": "brg-salto-jb",
+              "titulo": "Abrir Mirante 3D de Curitiba (6 marcos)",
+              "texto": "Visite a Câmara Panorâmica 3D reunindo Jardim Botânico, MON, Ópera de Arame, Tanguá e Largo da Ordem.",
+              "yaw": 68,
+              "pitch": 2,
+              "destinoAtrativoId": "cwb-jardim-botanico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "cwb-parque-tangua",
+      "tituloCurto": "Curitiba · Tanguá (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "tangua-belvedere-cilindrico",
+          "titulo": "Mirante do Belvedere do Parque Tanguá",
+          "subtitulo": "Curitiba · Eixo 7 (Grande Curitiba) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 175,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Parque_Tangu%C3%A1_Panorama.jpg/3840px-Parque_Tangu%C3%A1_Panorama.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Parque_Tangu%C3%A1_Panorama.jpg/1920px-Parque_Tangu%C3%A1_Panorama.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Parque_Tangu%C3%A1_Panorama.jpg/960px-Parque_Tangu%C3%A1_Panorama.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "mata",
+          "paletaCeu": ["#475358", "#9CA5A8", "#222E24"],
+          "credito": {
+            "autor": "Vittau",
+            "licenca": "CC BY-SA 3.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "origemLabel": "Wikimedia Commons (4914×1570)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Parque_Tangu%C3%A1_Panorama.jpg",
+            "dataCaptura": "02/07/2009"
+          },
+          "hotspots": [
+            {
+              "id": "tng-vale",
+              "titulo": "Vale do Rio Barigui & Recuperação de Pedreiras",
+              "texto": "Inaugurado em 1996, o Parque Tanguá transformou duas antigas pedreiras em belvedere panorâmico, jardim suspenso e corredor verde na zona norte de Curitiba.",
+              "yaw": -10,
+              "pitch": -4,
+              "direcaoCardeal": "Mirante Superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "foz-usina-itaipu",
+      "tituloCurto": "Itaipu · Barragem (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "itaipu-topo-cilindrico",
+          "titulo": "Topo da Barragem & Reservatório de Itaipu",
+          "subtitulo": "Foz do Iguaçu · Eixo 6 (Oeste & Fronteira) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 240,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Topo_itaipu_panorama.jpg/3840px-Topo_itaipu_panorama.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Topo_itaipu_panorama.jpg/1920px-Topo_itaipu_panorama.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Topo_itaipu_panorama.jpg/960px-Topo_itaipu_panorama.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "cachoeira",
+          "paletaCeu": ["#1A568C", "#83B7DF", "#26332D"],
+          "credito": {
+            "autor": "John Seb Barber",
+            "licenca": "CC BY 2.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "origemLabel": "Wikimedia Commons (3975×723)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Topo_itaipu_panorama.jpg",
+            "dataCaptura": "08/05/2015"
+          },
+          "hotspots": [
+            {
+              "id": "itp-lago",
+              "titulo": "Reservatório de Itaipu & Integração Binacional",
+              "texto": "Construída entre Brasil e Paraguai no Rio Paraná (início de operação em 1984), a barragem tem quase 8 km de extensão e recebe visitas técnicas e panorâmicas.",
+              "yaw": 56,
+              "pitch": -2,
+              "direcaoCardeal": "Reservatório · Leste"
+            },
+            {
+              "id": "itp-salto-cataratas",
+              "titulo": "Saltar para Cataratas do Iguaçu 360°",
+              "texto": "Vá direto à esfera 360° real da passarela do Parque Nacional do Iguaçu.",
+              "yaw": -70,
+              "pitch": 0,
+              "destinoAtrativoId": "foz-cataratas-iguacu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "mga-catedral-maringa",
+      "destaquePiloto": true,
+      "tituloCurto": "Maringá · Catedral (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "maringa-catedral-cilindrico",
+          "titulo": "Catedral Basílica & Cidade-Jardim de Maringá",
+          "subtitulo": "Maringá · Eixo 5 (Norte do Café) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 165,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maring%C3%A1_Panorama.jpg/3840px-Maring%C3%A1_Panorama.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maring%C3%A1_Panorama.jpg/1920px-Maring%C3%A1_Panorama.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maring%C3%A1_Panorama.jpg/960px-Maring%C3%A1_Panorama.jpg",
+          "yawInicial": -12,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "urbano",
+          "paletaCeu": ["#1B5587", "#8AB4D8", "#233627"],
+          "credito": {
+            "autor": "Mariordo (Mario Roberto Durán Ortiz)",
+            "licenca": "CC BY-SA 3.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "origemLabel": "Wikimedia Commons (4331×1500)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Maring%C3%A1_Panorama.jpg",
+            "dataCaptura": "01/02/2007"
+          },
+          "hotspots": [
+            {
+              "id": "mga-cone",
+              "titulo": "Catedral Nossa Senhora da Glória (124 m)",
+              "texto": "Marco cônico de concreto projetado por José Augusto Bellucci e inaugurado em 1972 no eixo cívico do plano urbanístico desenhado por Jorge de Macedo Vieira.",
+              "yaw": -48,
+              "pitch": 8,
+              "direcaoCardeal": "Centro Cívico"
+            },
+            {
+              "id": "mga-salto-lnd",
+              "titulo": "Seguir para Londrina (Panorama 3D)",
+              "texto": "Percorra o Eixo 5 (Norte do Café) até a Praça da Catedral de Londrina.",
+              "yaw": 54,
+              "pitch": 0,
+              "destinoAtrativoId": "lnd-catedral-londrina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "lnd-catedral-londrina",
+      "tituloCurto": "Londrina · Catedral (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "londrina-catedral-cilindrico",
+          "titulo": "Catedral Metropolitana & Praça Marechal Floriano",
+          "subtitulo": "Londrina · Eixo 5 (Norte do Café) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 195,
+          "panoramaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg/1920px-Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg/960px-Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg",
+          "yawInicial": 18,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "patrimonio",
+          "paletaCeu": ["#1A4E85", "#7EAEE0", "#332C24"],
+          "credito": {
+            "autor": "Isack Ryuji Minowa",
+            "licenca": "CC BY-SA 3.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "origemLabel": "Wikimedia Commons (3474×960)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Catedral_e_pra%C3%A7a_-_panorama_-_Isack_-_panoramio.jpg"
+          },
+          "hotspots": [
+            {
+              "id": "lnd-cat-hs",
+              "titulo": "Catedral Metropolitana & Calçadão de Londrina",
+              "texto": "No ponto mais alto do espigão central de Londrina, a Catedral Sagrado Coração de Jesus (projeto de Eduardo Rosso e Yoshimasi Kimati, inaugurada em 1972) dialoga com a Praça da Bandeira.",
+              "yaw": 48,
+              "pitch": 6,
+              "direcaoCardeal": "Praça da Bandeira"
+            },
+            {
+              "id": "lnd-salto-museu",
+              "titulo": "Abrir Mirante 3D de Londrina (6 marcos)",
+              "texto": "Veja a Câmara Panorâmica 3D com Museu Histórico (UEL), Cine Ouro Verde, Museu de Arte e Mata dos Godoy.",
+              "yaw": -48,
+              "pitch": 0,
+              "destinoAtrativoId": "lnd-museu-historico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "gpv-parque-do-lago",
+      "tituloCurto": "Guarapuava · Parque do Lago (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "guarapuava-lago-cilindrico",
+          "titulo": "Parque do Lago & Araucárias de Guarapuava",
+          "subtitulo": "Guarapuava · Eixo 4 (Araucária & Iguaçu) · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 250,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Parque_do_Lago_Guarapuava.jpg/3840px-Parque_do_Lago_Guarapuava.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Parque_do_Lago_Guarapuava.jpg/1920px-Parque_do_Lago_Guarapuava.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Parque_do_Lago_Guarapuava.jpg/960px-Parque_do_Lago_Guarapuava.jpg",
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "campos",
+          "paletaCeu": ["#3A5E82", "#A9BDD1", "#24352A"],
+          "credito": {
+            "autor": "Harald Essert",
+            "licenca": "CC BY-SA 3.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "origemLabel": "Wikimedia Commons (5981×900)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Parque_do_Lago_Guarapuava.jpg",
+            "dataCaptura": "25/11/2011"
+          },
+          "hotspots": [
+            {
+              "id": "gpv-lago-hs",
+              "titulo": "Parque do Lago · Terceiro Planalto (1.120 m)",
+              "texto": "Principal cartão-postal urbano de Guarapuava, cercado por araucárias e campos de altitude que marcam a paisagem do Eixo 4 (Araucária & Iguaçu).",
+              "yaw": -14,
+              "pitch": -4,
+              "direcaoCardeal": "Espelho do Lago"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "fbl-torre-concatedral",
+      "tituloCurto": "Francisco Beltrão · Sudoeste (Panorama 3D)",
+      "vistas": [
+        {
+          "id": "beltrao-sudoeste-cilindrico",
+          "titulo": "Horizonte de Francisco Beltrão & Torre da Concatedral",
+          "subtitulo": "Sudoeste do Paraná · Eixo 6 · Panorama curvo amplo em 3D",
+          "provedor": "wikimedia",
+          "formato": "cilindrico",
+          "arcoCilindroDeg": 235,
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Panorama_de_Francisco_Beltr%C3%A3o.jpg/3840px-Panorama_de_Francisco_Beltr%C3%A3o.jpg",
+          "panoramaUrlMobile": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Panorama_de_Francisco_Beltr%C3%A3o.jpg/1920px-Panorama_de_Francisco_Beltr%C3%A3o.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Panorama_de_Francisco_Beltr%C3%A3o.jpg/960px-Panorama_de_Francisco_Beltr%C3%A3o.jpg",
+          "yawInicial": -10,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "urbano",
+          "paletaCeu": ["#3C6384", "#A4BDD1", "#283529"],
+          "credito": {
+            "autor": "Ricardo Toseto Ciquelero",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (17002×3212)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Panorama_de_Francisco_Beltr%C3%A3o.jpg",
+            "dataCaptura": "12/06/2016"
+          },
+          "hotspots": [
+            {
+              "id": "fbl-torre-hs",
+              "titulo": "Torre da Concatedral & Morro do Calvário",
+              "texto": "Polo regional do Sudoeste paranaense emoldurado pelas colinas da Bacia do Rio Marrecas, com a Torre da Concatedral ao centro e o mirante do Cristo no alto da serra.",
+              "yaw": -28,
+              "pitch": 2,
+              "direcaoCardeal": "Centro Histórico"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "atrativoId": "cwb-jardim-botanico",
       "destaquePiloto": true,
       "tituloCurto": "Curitiba · Mirante 3D",
@@ -235,7 +824,8 @@
               "texto": "Duas antigas pedreiras conectadas por túnel escavado na rocha, cascata artificial e jardim superior voltado ao pôr do sol do Primeiro Planalto.",
               "yaw": 180,
               "pitch": -16,
-              "direcaoCardeal": "Painel 4 · Sul"
+              "direcaoCardeal": "Painel 4 · Sul",
+              "destinoAtrativoId": "cwb-parque-tangua"
             },
             {
               "id": "cwb-hs-largo",
@@ -260,7 +850,6 @@
     },
     {
       "atrativoId": "pg-vila-velha",
-      "destaquePiloto": true,
       "tituloCurto": "Campos Gerais · Mirante 3D",
       "vistas": [
         {
@@ -316,6 +905,15 @@
               "direcaoCardeal": "Painel 4 · Buraco do Padre"
             },
             {
+              "id": "pg-hs-guartela",
+              "titulo": "Saltar para Cânion Guartelá (Panorama 3D)",
+              "texto": "Explore o panorama curvo de 12K sobre a escarpa do Rio Iapó em Tibagi.",
+              "yaw": -120,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 5 · Tibagi",
+              "destinoAtrativoId": "tbg-canion-guartela"
+            },
+            {
               "id": "pg-hs-museu",
               "titulo": "Museu Campos Gerais (UEPG)",
               "texto": "Instalado no antigo Fórum de Ponta Grossa, salvaguarda acervos arqueológicos, paleontológicos e da história tropeira da região.",
@@ -329,7 +927,6 @@
     },
     {
       "atrativoId": "lnd-museu-historico",
-      "destaquePiloto": true,
       "tituloCurto": "Londrina · Mirante 3D",
       "vistas": [
         {
@@ -369,12 +966,57 @@
               "direcaoCardeal": "Painéis 2 e 3 · Modernismo"
             },
             {
+              "id": "lnd-hs-catedral",
+              "titulo": "Ver Panorama 3D da Praça da Catedral",
+              "texto": "Abra o panorama curvo da Catedral Metropolitana e Praça Marechal Floriano.",
+              "yaw": 180,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 4 · Catedral",
+              "destinoAtrativoId": "lnd-catedral-londrina"
+            },
+            {
               "id": "lnd-hs-godoy",
               "titulo": "Parque Estadual Mata dos Godoy",
               "texto": "Um dos mais importantes remanescentes preservados de Floresta Estacional Semidecidual (Mata Atlântica de interior) no Norte do Paraná.",
               "yaw": -60,
               "pitch": -16,
               "direcaoCardeal": "Painel 6 · Mata Nativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "cmr-catedral-museu",
+      "tituloCurto": "Peabiru & Campo Mourão · Mirante 3D",
+      "vistas": [
+        {
+          "id": "peabiru-mirante-3d",
+          "titulo": "Câmara Panorâmica 3D · Eixo 3 (Caminhos do Peabiru)",
+          "subtitulo": "Campo Mourão & Peabiru · Território de transição entre Cerrado, Campos e Mata Atlântica",
+          "provedor": "galeria-3d",
+          "formato": "galeria-3d",
+          "yawInicial": 0,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "campos",
+          "paletaCeu": ["#2F473C", "#C09A6B", "#312820"],
+          "hotspots": [
+            {
+              "id": "cmr-hs-peabiru",
+              "titulo": "Eixo 3 · Caminhos do Peabiru (Centro-Oeste)",
+              "texto": "Região que conecta Campo Mourão e Peabiru nas antigas rotas indígenas transcontinentais, preservando memória local no Museu Municipal Deolindo Mendes Pereira.",
+              "yaw": 0,
+              "pitch": -16,
+              "direcaoCardeal": "Centro-Oeste · PR"
+            },
+            {
+              "id": "cmr-hs-foz",
+              "titulo": "Seguir para Cataratas do Iguaçu 360°",
+              "texto": "Viaje rumo ao oeste até a esfera 360° das Cataratas do Iguaçu.",
+              "yaw": 120,
+              "pitch": -16,
+              "destinoAtrativoId": "foz-cataratas-iguacu"
             }
           ]
         }

@@ -489,7 +489,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
 
   const mainTs = lerTexto('src/main.ts');
   assert.ok(mainTs.includes("import './maplibre-minimal.css'"), 'main.ts deve importar maplibre-minimal.css');
-  assert.ok(mainTs.includes('vite:preloadError') && mainTs.includes('navigator.onLine'), 'main.ts deve tratar vite:preloadError com guarda offline');
+  assert.ok(mainTs.includes('vite:preloadError') && mainTs.includes('navigator.onLine') && mainTs.includes('ehErroDeChunk'), 'main.ts deve tratar vite:preloadError e recuperação de chunks com guarda offline');
   assert.ok(!mainTs.includes("id: 'acessivel'"), 'Filtro Acessível removido até existir fonte por lugar');
 
   const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
@@ -515,32 +515,44 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
 });
 
-test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
+test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), 7 eixos cobertos, isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
   const pontosXr = lerJson('src/data/pontos-xr.json');
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   const fotosIds = new Set(fotosPayload.fotos.map((f) => f.id));
   const provedoresValidos = new Set(['panoramax', 'wikimedia', 'mapillary', 'galeria-3d', 'autoral-r2']);
-  const formatosValidos = new Set(['equirectangular', 'galeria-3d', 'splat-spz']);
+  const formatosValidos = new Set(['equirectangular', 'cilindrico', 'galeria-3d', 'splat-spz']);
 
-  assert.ok(Array.isArray(pontosXr.pontos) && pontosXr.pontos.length >= 5, 'Catálogo XR deve conter pilotos 360° e Mirantes 3D');
+  assert.ok(Array.isArray(pontosXr.pontos) && pontosXr.pontos.length >= 19, 'Catálogo XR deve conter cobertura estadual (>= 19 pontos curados)');
 
   let total360Real = 0;
+  let totalCilindrico = 0;
   let totalGaleria3d = 0;
+  const eixosCobertos = new Set();
 
   for (const p of pontosXr.pontos) {
     const atr = porId.get(p.atrativoId);
     assert.ok(atr, `Ponto XR aponta para atrativo inexistente: ${p.atrativoId}`);
     assert.ok(!atr.modoLeitura, `Ponto em modoLeitura não pode ter tour XR aberto: ${p.atrativoId}`);
     assert.ok(Array.isArray(p.vistas) && p.vistas.length >= 1, `Ponto XR sem vistas: ${p.atrativoId}`);
+    eixosCobertos.add(atr.regiao);
 
     for (const v of p.vistas) {
       assert.ok(provedoresValidos.has(v.provedor), `Provedor XR inválido em ${v.id}: ${v.provedor}`);
       assert.ok(formatosValidos.has(v.formato), `Formato XR inválido em ${v.id}: ${v.formato}`);
 
-      if (v.formato === 'equirectangular') {
-        total360Real++;
+      if (v.formato === 'equirectangular' || v.formato === 'cilindrico') {
+        if (v.formato === 'equirectangular') total360Real++;
+        else {
+          totalCilindrico++;
+          assert.ok(
+            typeof v.arcoCilindroDeg === 'number' && v.arcoCilindroDeg >= 90 && v.arcoCilindroDeg <= 330,
+            `arcoCilindroDeg inválido em ${v.id}: ${v.arcoCilindroDeg}`,
+          );
+        }
         assert.ok(/^https:\/\//.test(v.panoramaUrl || ''), `panoramaUrl HTTPS obrigatória em ${v.id}`);
         assert.ok(!/googleapis\.com|streetview|maps\.google/i.test(v.panoramaUrl || ''), `Proibido usar API paga do Google em ${v.id}`);
+        assert.ok(/^https:\/\//.test(v.panoramaUrlMobile || ''), `panoramaUrlMobile HTTPS obrigatória (tier 1920px) em ${v.id}`);
+        assert.ok(/^https:\/\//.test(v.panoramaUrlFallback || ''), `panoramaUrlFallback HTTPS obrigatória em ${v.id}`);
         assert.ok(v.credito && v.credito.autor && v.credito.autor.length >= 2, `Crédito de autor ausente em ${v.id}`);
         assert.ok(LICENCAS_PERMITIDAS.has(v.credito.licenca), `Licença não aberta em ${v.id}: ${v.credito.licenca}`);
         assert.ok(/^https:\/\//.test(v.credito.licencaUrl), `licencaUrl inválida em ${v.id}`);
@@ -549,6 +561,7 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), isolame
         totalGaleria3d++;
       }
 
+      const vistasIdsDoPonto = new Set(p.vistas.map((x) => x.id));
       for (const fid of v.fotosGaleriaIds || []) {
         assert.ok(fotosIds.has(fid), `Foto inexistente em fotosGaleriaIds de ${v.id}: ${fid}`);
       }
@@ -559,20 +572,44 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), isolame
           const dest = porId.get(hs.destinoAtrativoId);
           assert.ok(dest && !dest.modoLeitura, `Destino XR inválido/restrito no hotspot ${hs.id}: ${hs.destinoAtrativoId}`);
         }
+        if (hs.destinoVistaId) {
+          assert.ok(vistasIdsDoPonto.has(hs.destinoVistaId), `destinoVistaId inexistente no mesmo ponto XR (${hs.id}): ${hs.destinoVistaId}`);
+        }
       }
     }
   }
 
-  assert.ok(total360Real >= 2, `Esperados >= 2 panoramas 360° reais no piloto, encontrados ${total360Real}`);
-  assert.ok(totalGaleria3d >= 3, `Esperados >= 3 câmaras panorâmicas 3D piloto, encontrados ${totalGaleria3d}`);
+  assert.ok(total360Real >= 2, `Esperados >= 2 panoramas 360° reais, encontrados ${total360Real}`);
+  assert.ok(totalCilindrico >= 13, `Esperados >= 13 panoramas curvos 3D validados, encontrados ${totalCilindrico}`);
+  assert.ok(totalGaleria3d >= 4, `Esperados >= 4 câmaras panorâmicas 3D curadas, encontrados ${totalGaleria3d}`);
+  assert.equal(eixosCobertos.size, regioes.length, `Todos os ${regioes.length} eixos territoriais devem ter ao menos 1 ponto curado em pontos-xr.json`);
+
+  // Confirma sincronia 1:1 entre IDS_PILOTO_360_REAL e IDS_PILOTO_CILINDRICO em FichaAtrativo.ts e pontos-xr.json
+  const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
+  assert.ok(!/pontos-xr|src\/xr|\.\.\/xr/.test(fichaTs), 'FichaAtrativo não deve importar motor XR nem pontos-xr.json estaticamente');
+
+  const set360Match = /IDS_PILOTO_360_REAL\s*=\s*new Set\(\[([^\]]+)\]\)/.exec(fichaTs);
+  assert.ok(set360Match, 'IDS_PILOTO_360_REAL deve existir em FichaAtrativo.ts');
+  const idsFicha360 = [...set360Match[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).sort();
+  const idsJson360 = pontosXr.pontos
+    .filter((p) => p.vistas.some((v) => v.formato === 'equirectangular'))
+    .map((p) => p.atrativoId)
+    .sort();
+  assert.deepEqual(idsFicha360, idsJson360, 'IDS_PILOTO_360_REAL em FichaAtrativo.ts divergiu de pontos-xr.json');
+
+  const setCilMatch = /IDS_PILOTO_CILINDRICO\s*=\s*new Set\(\[([^\]]+)\]\)/.exec(fichaTs);
+  assert.ok(setCilMatch, 'IDS_PILOTO_CILINDRICO deve existir em FichaAtrativo.ts');
+  const idsFichaCil = [...setCilMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).sort();
+  const idsJsonCil = pontosXr.pontos
+    .filter((p) => p.vistas.some((v) => v.formato === 'cilindrico'))
+    .map((p) => p.atrativoId)
+    .sort();
+  assert.deepEqual(idsFichaCil, idsJsonCil, 'IDS_PILOTO_CILINDRICO em FichaAtrativo.ts divergiu de pontos-xr.json');
 
   // Confirma isolamento 100% lazy (0 B de motor XR ou pontos-xr.json no bundle inicial)
   const mainTs = lerTexto('src/main.ts');
   assert.ok(mainTs.includes("import('./xr/xrModal')"), 'main.ts deve carregar src/xr/xrModal exclusivamente via import() dinâmico');
   assert.ok(!/from\s+['"]\.\/xr/.test(mainTs), 'main.ts não pode importar src/xr estaticamente');
-
-  const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
-  assert.ok(!/pontos-xr|src\/xr|\.\.\/xr/.test(fichaTs), 'FichaAtrativo não deve importar motor XR nem pontos-xr.json estaticamente');
 
   const viteCfg = lerTexto('vite.config.ts');
   assert.ok(viteCfg.includes('xrModal'), 'vite.config.ts deve excluir xrModal do modulePreload inicial');

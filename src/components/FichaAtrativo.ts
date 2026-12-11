@@ -23,8 +23,23 @@ export interface CallbacksFicha {
   onToast: (msg: string) => void;
 }
 
-// Lookup mínimo (0 B do motor XR no boot) apenas para distinguir visualmente o selo "360° real" de "Mirante 3D"
+// Lookup mínimo (0 B do motor XR no boot) apenas para distinguir visualmente o selo "360° real", "Panorama 3D" ou "Mirante 3D"
 const IDS_PILOTO_360_REAL = new Set(['foz-cataratas-iguacu', 'pgu-centro-historico']);
+const IDS_PILOTO_CILINDRICO = new Set([
+  'pgu-ilha-do-mel',
+  'ant-centro-pilar',
+  'mrt-estrada-graciosa',
+  'mrt-centro-nhundiaquara',
+  'grq-superagui-salto-morato',
+  'tbg-canion-guartela',
+  'gpv-parque-do-lago',
+  'lnd-catedral-londrina',
+  'mga-catedral-maringa',
+  'foz-usina-itaipu',
+  'fbl-torre-concatedral',
+  'cwb-parque-barigui',
+  'cwb-parque-tangua',
+]);
 
 interface EstudoFichaItem {
   pt: string;
@@ -489,13 +504,13 @@ export class FichaAtrativo {
                 ? ''
                 : `<button
                     type="button"
-                    class="btn-explorar-xr ${IDS_PILOTO_360_REAL.has(a.id) ? 'is-360-real' : ''}"
+                    class="btn-explorar-xr ${IDS_PILOTO_360_REAL.has(a.id) ? 'is-360-real' : IDS_PILOTO_CILINDRICO.has(a.id) ? 'is-cilindrico' : ''}"
                     data-abrir-xr
                     aria-label="Explorar ${escapeHtml(a.nome)} em 360 graus, Modo Óculos ou Realidade Virtual"
                   >
                     ${uiIconSvg('vr360', 17)}
                     <span>Explorar em 360° / VR</span>
-                    <em class="btn-xr-tag">${IDS_PILOTO_360_REAL.has(a.id) ? '360° real' : 'Mirante 3D'}</em>
+                    <em class="btn-xr-tag">${IDS_PILOTO_360_REAL.has(a.id) ? '360° real' : IDS_PILOTO_CILINDRICO.has(a.id) ? 'Panorama 3D' : 'Mirante 3D'}</em>
                   </button>`
             }
 

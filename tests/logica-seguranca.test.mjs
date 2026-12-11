@@ -17,11 +17,13 @@ import { escapeHtml, safeHttpsUrl, safeStorageGet, safeStorageSet } from '../src
 import { alternarCarimbo, carregarPassaporte, nivelViajante } from '../src/lib/passaporte.ts';
 import {
   angularDistanceDeg,
+  calcularUvCover,
   deviceOrientationToYawPitch,
   mat4Multiply,
   mat4Perspective,
   mat4ViewFromYawPitch,
   projectToViewport,
+  rayHitsSphere,
   rotuloCardeal,
   sphericalToCartesian,
 } from '../src/xr/math3d.ts';
@@ -173,8 +175,25 @@ test('matemática 3D do motor XR: projeção esférica centrada, paralaxe estér
   assert.equal(rotuloCardeal(180), 'S');
   assert.equal(rotuloCardeal(270), 'O');
 
-  // Conversão de orientação do giroscópio retorna ângulos finitos nos limites válidos
-  const g = deviceOrientationToYawPitch(45, 90, 0, 0);
-  assert.ok(Number.isFinite(g.yaw) && Number.isFinite(g.pitch));
-  assert.ok(g.yaw >= -180 && g.yaw <= 180 && g.pitch >= -82 && g.pitch <= 82);
+  // Conversão de orientação do giroscópio em retrato (0°) e paisagem (90°/270° + gamma ±90°)
+  for (const [a, b, gm, ang] of [
+    [45, 90, 0, 0],
+    [120, 15, -88, 90],
+    [210, 10, 88, 270],
+    [0, 90, 90, 90],
+  ]) {
+    const g = deviceOrientationToYawPitch(a, b, gm, ang);
+    assert.ok(Number.isFinite(g.yaw) && Number.isFinite(g.pitch) && Number.isFinite(g.roll));
+    assert.ok(g.yaw >= -180 && g.yaw <= 180 && g.pitch >= -82 && g.pitch <= 82 && g.roll >= -35 && g.roll <= 35);
+  }
+
+  // Interseção raio-esfera para controles WebXR 6DoF
+  assert.ok(rayHitsSphere([0, 0, 0], [0, 0, -1], [0, 0, -3], 0.24) > 2.5);
+  assert.equal(rayHitsSphere([0, 0, 0], [1, 0, 0], [0, 0, -3], 0.24), -1);
+
+  // Enquadramento UV cover (sem esticar fotos verticais na Câmara 3D)
+  const uvVert = calcularUvCover(430, 640, 1.0, 'center 20%');
+  assert.equal(uvVert.scale[0], 1);
+  assert.ok(uvVert.scale[1] > 0.65 && uvVert.scale[1] < 0.7);
+  assert.ok(uvVert.offset[1] >= 0 && uvVert.offset[1] < 0.1);
 });

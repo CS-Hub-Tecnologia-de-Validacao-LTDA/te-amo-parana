@@ -11,6 +11,7 @@ import type { Atrativo, FotoRegistro, RegiaoId } from '../types';
 import { normalizarAngulo180 } from './math3d';
 import type {
   CatalogoXRArquivo,
+  FormatoXR,
   HotspotXR,
   PainelGaleria3D,
   PaisagemSonoraXR,
@@ -21,11 +22,18 @@ import type {
 const CATALOGO = catalogoBruto as unknown as CatalogoXRArquivo;
 const PONTOS_POR_ATRATIVO = new Map<string, PontoXR>(CATALOGO.pontos.map((p) => [p.atrativoId, p]));
 
-export const IDS_360_REAIS_XR = new Set<string>(
-  CATALOGO.pontos
-    .filter((p) => p.vistas.some((v) => v.formato === 'equirectangular'))
-    .map((p) => p.atrativoId),
-);
+export interface ItemMenuXR {
+  atrativoId: string;
+  rotulo: string;
+  cidade: string;
+  formato: FormatoXR;
+}
+
+export interface GruposMenuEstadualXR {
+  esferas360: ItemMenuXR[];
+  panoramasCurvos: ItemMenuXR[];
+  cidadesMirante3D: ItemMenuXR[];
+}
 
 function inferirPaisagemSonora(a: Atrativo): PaisagemSonoraXR {
   const txt = `${a.nome} ${a.resumo} ${a.subtipo || ''}`.toLowerCase();
@@ -62,6 +70,9 @@ function fotoParaPainel(foto: FotoRegistro): PainelGaleria3D {
     licenca: foto.licenca,
     licencaUrl: foto.licencaUrl,
     origemUrl: foto.origem,
+    largura: foto.largura,
+    altura: foto.altura,
+    objectPosition: foto.objectPosition,
     atrativoId: atr?.id,
   };
 }
@@ -76,15 +87,9 @@ function coletarPaineisDaVista(vista: VistaXR, atrativo: Atrativo): PainelGaleri
     saida.push(fotoParaPainel(foto));
   };
 
-  for (const id of vista.fotosGaleriaIds || []) {
-    adicionar(FOTOS_POR_ID.get(id));
-  }
+  for (const id of vista.fotosGaleriaIds || []) adicionar(FOTOS_POR_ID.get(id));
+  for (const f of todasFotosDoAtrativo(atrativo)) adicionar(f);
 
-  for (const f of todasFotosDoAtrativo(atrativo)) {
-    adicionar(f);
-  }
-
-  // Completa com fotos da mesma cidade (atrativos públicos)
   const idsCidade = new Set(
     ATRATIVOS.filter((x) => !x.modoLeitura && x.cidade === atrativo.cidade).map((x) => x.id),
   );
@@ -92,7 +97,6 @@ function coletarPaineisDaVista(vista: VistaXR, atrativo: Atrativo): PainelGaleri
     if (idsCidade.has(f.espaco)) adicionar(f);
   }
 
-  // Se a cidade tiver menos de 4 fotos locais, completa com marcos do mesmo Eixo territorial
   if (saida.length < 4) {
     const idsEixo = new Set(
       ATRATIVOS.filter((x) => !x.modoLeitura && x.regiao === atrativo.regiao).map((x) => x.id),
@@ -105,25 +109,98 @@ function coletarPaineisDaVista(vista: VistaXR, atrativo: Atrativo): PainelGaleri
   return saida;
 }
 
-export function obterPilotosXR(): Array<{ atrativoId: string; rotulo: string; eh360Real: boolean }> {
+export function obterPilotosXR(): Array<{ atrativoId: string; rotulo: string; formato: FormatoXR }> {
   return CATALOGO.pontos
     .filter((p) => p.destaquePiloto)
     .map((p) => {
       const atr = ATRATIVOS_POR_ID.get(p.atrativoId);
-      const eh360Real = p.vistas.some((v) => v.formato === 'equirectangular');
+      const formato = p.vistas[0]?.formato || 'galeria-3d';
       return {
         atrativoId: p.atrativoId,
         rotulo: p.tituloCurto || atr?.nomeCurto || p.atrativoId,
-        eh360Real,
+        formato,
       };
     });
 }
 
+let menuEstadualCache: GruposMenuEstadualXR | null = null;
+
 /**
- * Resolve o PontoXR hidratado para qualquer atrativo público do Paraná:
- * - Se estiver em pontos-xr.json (360° aberto, R2 autoral ou galeria curada), usa a configuração declarativa.
- * - Caso contrário, gera automaticamente a Câmara Panorâmica 3D com fotos reais da cidade/eixo (R$ 0, nunca vazio!).
+ * Monta o índice estadual completo dentro do visualizador XR (sem valores duplicados):
+ * - Esferas 360° Reais
+ * - Panoramas Curvos 3D (180°–260°)
+ * - Mirantes 3D das demais cidades visitáveis do Paraná (31 cidades visitáveis; Peabiru permanece em modo leitura ético)
  */
+export function obterMenuEstadualXR(): GruposMenuEstadualXR {
+  if (menuEstadualCache) return menuEstadualCache;
+
+  const esferas360: ItemMenuXR[] = [];
+  const panoramasCurvos: ItemMenuXR[] = [];
+  const idsJaListados = new Set<string>();
+  const cidadesJaListadas = new Set<string>();
+
+  for (const p of CATALOGO.pontos) {
+    const atr = ATRATIVOS_POR_ID.get(p.atrativoId);
+    if (!atr || atr.modoLeitura) continue;
+    const fmt = p.vistas[0]?.formato || 'galeria-3d';
+    const item: ItemMenuXR = {
+      atrativoId: atr.id,
+      rotulo: `${atr.cidade} — ${atr.nomeCurto}`,
+      cidade: atr.cidade,
+      formato: fmt,
+    };
+    if (fmt === 'equirectangular') {
+      esferas360.push(item);
+      idsJaListados.add(atr.id);
+      cidadesJaListadas.add(atr.cidade);
+    } else if (fmt === 'cilindrico') {
+      panoramasCurvos.push(item);
+      idsJaListados.add(atr.id);
+      cidadesJaListadas.add(atr.cidade);
+    }
+  }
+
+  // Inclui âncoras curadas em galeria-3d (ex.: Jardim Botânico, Vila Velha, Museu Londrina, Campo Mourão)
+  // + 1 atrativo-âncora de cada cidade visitável ainda não listada nos grupos 360°/Curvo (0 valores duplicados!)
+  const mirantesPorId = new Map<string, Atrativo>();
+  const cidadesCobertasMirante = new Set<string>();
+
+  for (const p of CATALOGO.pontos) {
+    const atr = ATRATIVOS_POR_ID.get(p.atrativoId);
+    if (!atr || atr.modoLeitura || idsJaListados.has(atr.id)) continue;
+    mirantesPorId.set(atr.id, atr);
+    cidadesCobertasMirante.add(atr.cidade);
+  }
+
+  const porCidadeRestante = new Map<string, Atrativo>();
+  for (const a of ATRATIVOS) {
+    if (a.modoLeitura || idsJaListados.has(a.id)) continue;
+    if (cidadesJaListadas.has(a.cidade) || cidadesCobertasMirante.has(a.cidade)) continue;
+    const atual = porCidadeRestante.get(a.cidade);
+    const score = (x: Atrativo) => (x.destaque ? 20 : 0) + (x.fotoPrincipal ? 10 : 0);
+    if (!atual || score(a) > score(atual)) {
+      porCidadeRestante.set(a.cidade, a);
+    }
+  }
+  for (const a of porCidadeRestante.values()) {
+    mirantesPorId.set(a.id, a);
+  }
+
+  const cidadesMirante3D: ItemMenuXR[] = [...mirantesPorId.values()]
+    .sort((a, b) => a.cidade.localeCompare(b.cidade, 'pt-BR') || a.nomeCurto.localeCompare(b.nomeCurto, 'pt-BR'))
+    .map((a) => ({
+      atrativoId: a.id,
+      rotulo: `${a.cidade} — ${a.nomeCurto}`,
+      cidade: a.cidade,
+      formato: 'galeria-3d',
+    }));
+
+  panoramasCurvos.sort((a, b) => a.cidade.localeCompare(b.cidade, 'pt-BR'));
+
+  menuEstadualCache = { esferas360, panoramasCurvos, cidadesMirante3D };
+  return menuEstadualCache;
+}
+
 export function resolverPontoXR(atrativo: Atrativo): PontoXR {
   const cadastrado = PONTOS_POR_ATRATIVO.get(atrativo.id);
   if (cadastrado) {
@@ -165,7 +242,6 @@ export function resolverPontoXR(atrativo: Atrativo): PontoXR {
     direcaoCardeal: `Painel ${idx + 1} de ${paineis.length}`,
   }));
 
-  // Adiciona salto rápido para um dos pilotos 360° reais do Paraná
   hotspots.push({
     id: `hs-salto-foz-${atrativo.id}`,
     titulo: 'Explorar Cataratas do Iguaçu em 360° real',

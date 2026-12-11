@@ -1796,6 +1796,17 @@ a {
   border-color: #1b4332;
 }
 
+.btn-explorar-xr.is-cilindrico {
+  background: #1d4a3a;
+  border-color: #1d4a3a;
+  color: #fffdf8;
+}
+
+.btn-explorar-xr.is-cilindrico:hover {
+  background: #245c48;
+  border-color: #245c48;
+}
+
 .btn-xr-tag {
   font-style: normal;
   font-size: 0.69rem;
@@ -1811,6 +1822,11 @@ a {
 .btn-explorar-xr.is-360-real .btn-xr-tag {
   background: #e5b95c;
   color: #13251c;
+}
+
+.btn-explorar-xr.is-cilindrico .btn-xr-tag {
+  background: #cfe9db;
+  color: #123626;
 }
 
 .ficha-rotas-externas {

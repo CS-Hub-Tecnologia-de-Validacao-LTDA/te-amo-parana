@@ -1,6 +1,7 @@
 import type maplibregl from 'maplibre-gl';
 import type { Map as MapLibreMap, Marker } from 'maplibre-gl';
 import { ATRATIVOS_POR_ID, CATEGORIAS, CATEGORIAS_POR_ID } from '../data/catalogo';
+import { ehErroDeChunk, tentarRecarregarPorNovaVersao } from '../lib/chunkRecovery';
 import {
   ENQUADRAMENTO_PARANA,
   LIMITES_PAN_PARANA,
@@ -309,25 +310,11 @@ export class MapaInterativo {
   }
 
   private static ehErroDeChunk(erro: unknown): boolean {
-    const msg = String((erro as { message?: string } | null)?.message || erro || '');
-    return /Failed to fetch dynamically imported module|Importing a module script failed|ChunkLoadError|Unable to preload CSS|error loading dynamically imported module/i.test(
-      msg,
-    );
+    return ehErroDeChunk(erro);
   }
 
   private static tentarRecarregarPorNovaVersao(): boolean {
-    try {
-      if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
-      const chave = 'te-amo-parana:chunk-reload-ts';
-      const agora = Date.now();
-      const ultimo = Number(window.sessionStorage.getItem(chave) || '0');
-      if (agora - ultimo < 30_000) return false;
-      window.sessionStorage.setItem(chave, String(agora));
-      window.location.reload();
-      return true;
-    } catch {
-      return false;
-    }
+    return tentarRecarregarPorNovaVersao();
   }
 
   private async carregarEstiloBase(): Promise<maplibregl.StyleSpecification> {
