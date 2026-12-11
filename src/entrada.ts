@@ -3,6 +3,7 @@ import { abreAtlas, lerEndereco } from './lib/destino';
 import '@fontsource/fraunces/latin-700.css';
 import '@fontsource/ibm-plex-mono/latin-500.css';
 import './styles/capa.css';
+import './styles/quarto-ano.css';
 
 // As páginas de compartilhamento já chegam com título, foto e texto no HTML.
 // Só o atlas usa o motor de mapas. As capas e as histórias funcionam sem ele.
@@ -42,6 +43,20 @@ if (document.getElementById('app') && abreAtlas(url.searchParams)) {
   });
 } else {
   document.getElementById('app')?.remove();
+  const imprimir = document.getElementById('imprimir-ano');
+  if (imprimir) {
+    imprimir.hidden = false;
+    imprimir.addEventListener('click', () => window.print());
+    const retorno = document.getElementById('retorno')!;
+    const pistas = document.querySelector<HTMLDetailsElement>('#descoberta')!;
+    const opcoes = document.querySelectorAll<HTMLButtonElement>('[data-escolha]');
+    opcoes.forEach(opcao => opcao.addEventListener('click', () => {
+      opcoes.forEach(item => item.setAttribute('aria-pressed', String(item === opcao)));
+      const certa = opcao.dataset.escolha === 'sim';
+      retorno.textContent = certa ? 'Isso mesmo!' : 'Releia as pistas e tente outra vez.';
+      pistas.open = certa;
+    }));
+  }
   const compartilhar = document.querySelector<HTMLButtonElement>('#enviar');
   const mensagem = document.getElementById('aviso-envio');
   if (compartilhar && mensagem && (navigator.share || navigator.clipboard)) {

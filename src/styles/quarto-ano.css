@@ -1,0 +1,78 @@
+/* O mesmo caderno para a tela e para a copiadora da escola. */
+#edicao.quarto{max-width:1150px;margin:auto;padding:0 clamp(18px,5%,70px) 60px;overflow-wrap:anywhere}
+#edicao.quarto .folio{border-color:currentColor;letter-spacing:0}
+.quarto .abas-ano{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 .85rem;margin:10px 0}
+.quarto .abas-ano a{display:flex;align-items:center;gap:.45rem;min-height:44px;border-bottom:3px solid transparent}
+.quarto .abas-ano small,.quarto .numero{font:500 .85rem/1.5 var(--legenda);color:var(--acento)}
+#edicao.quarto .abas-ano [aria-current]{border-color:var(--acento);color:var(--acento);font-weight:bold}
+.quarto .abertura-ano{display:grid;grid-template-columns:1.95fr 1fr;align-items:center;gap:5%;margin:clamp(2rem,4vw,4rem) 0}
+#edicao.quarto h1{font:700 clamp(2.25rem,5.4vw,4.45rem)/1.02 var(--tipo);letter-spacing:-.045em;margin:.2em 0;text-wrap:balance}
+#edicao.quarto h2{font:700 1.75rem/1.14 var(--tipo);letter-spacing:-.025em;margin-bottom:.55em}
+.quarto .historia{font:400 clamp(1.19rem,2.4vw,1.48rem)/1.37 Georgia,serif;max-width:49ch}
+.quarto aside{padding:1.25rem 1.5rem;background:var(--sol) var(--grana);color:var(--sombra);transform:rotate(2deg);border-inline:2px dotted var(--acento)}
+.quarto aside b{display:block;font:600 1.85rem/1.1 var(--mao);color:var(--acento);margin-bottom:.25em}
+.quarto .dupla-ano,.quarto .oficina{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.quarto .ampliar{display:block;position:relative;background:#fcfaf1;padding:.5rem;box-shadow:0 6px 8px #34210319}
+.quarto .ampliar span{position:absolute;top:1rem;left:1rem;border-radius:50%;width:2.3rem;text-align:center;background:var(--linho);font:700 1.45rem/2.3rem var(--tipo)}
+.quarto figure img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:contain;background:#182923}
+.quarto figcaption{font-size:.95rem;margin:.95rem 0 0}
+#edicao.quarto .credito{margin-top:.4rem}
+.quarto .oficina{grid-template-columns:1.4fr 1fr;border-top:1px solid;margin:2.4rem 0 1.6rem;padding-top:2rem}
+.quarto ol{margin:0;padding-left:1.75rem}
+.quarto li{padding:.1rem 0 .9rem .4rem;font-size:1.08rem}
+.quarto li::marker{font:700 1.25em/1 var(--tipo);color:var(--acento)}
+.quarto .escolhas{background:#fffaf090;padding:1.4rem;align-self:start;border-top:4px solid var(--acento)}
+#edicao.quarto .alternativas button,#edicao.quarto .acoes-ano>*:not(span){min-height:44px;border:1px solid currentColor;padding:.68em .9em}
+#edicao.quarto .alternativas button{width:100%;text-align:left;margin:.25em 0}
+#edicao.quarto .alternativas button[aria-pressed=true],#edicao.quarto .acoes-ano a{background:var(--capa);color:var(--linho)}
+.quarto #retorno:not(:empty){display:block;margin-top:1em;font-weight:bold}
+.quarto summary{cursor:pointer;font-weight:bold;padding:.8rem 0;text-decoration:underline;text-underline-offset:4px}
+#edicao.quarto .seguir-ano{display:inline-block;min-height:44px;font-weight:bold;text-decoration:underline}
+.quarto .para-prof{margin:1rem 0;border-block:1px dashed}
+#edicao.quarto .para-prof p{margin:0 0 1em}
+.quarto .autoria-ano{display:flex;align-items:center;gap:1rem;font-size:.79rem}
+#edicao.quarto .autoria-ano a{text-decoration:underline}
+.quarto .cod-ano svg{display:block;width:88px}
+.quarto .acoes-ano{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1.5rem 0}
+#edicao.quarto .proxima-ano{display:block;padding:1.35rem 0;border-top:2px solid;color:var(--acento);font:700 1.5rem/1.2 var(--tipo)}
+@media screen and (max-width:720px){
+  #edicao.quarto .folio{font-size:.72rem}
+  .quarto .abertura-ano,.quarto .dupla-ano,.quarto .oficina{grid-template-columns:1fr;gap:1.6rem}
+  .quarto .abas-ano{font-size:.92rem;justify-content:flex-start}
+  .quarto aside{transform:rotate(-1deg)}
+  .quarto .cod-ano{display:none}
+}
+.quarto .planta-ano{display:block;max-width:100%;margin:auto;color:var(--capa)}
+.quarto .pauta{display:none}
+@media print{
+  .quarto .planta-ano{width:62mm}
+  .quarto .oficina.com-mapa section:first-child{display:grid;grid-template-columns:1fr 62mm;gap:0 3mm}
+  .quarto .com-mapa h2{grid-column:1/-1}
+  .quarto .pauta{display:block;margin:0 0 4mm;font:bold 11pt Arial,sans-serif}
+  .quarto .pauta:after{content:'';display:block;border-block:1px solid #555;height:9mm;margin-top:8mm}
+  body:has(#edicao.quarto){background:white;color:black}
+  #edicao.quarto{padding:0;max-width:none;font:11.5pt/1.32 Arial,sans-serif;--acento:#222;--capa:#111;--sol:white;--sombra:black}
+  #edicao.quarto :is(.folio,nav,details,#retorno,.acoes-ano,.proxima-ano,.seguir-ano){display:none}
+  .quarto .abertura-ano{display:block;margin:0 0 4mm}
+  #edicao.quarto h1{font-size:24pt}
+  #edicao.quarto h2{font-size:15pt;margin-bottom:2mm}
+  .quarto .numero{font-size:10pt}
+  .quarto .numero:before{content:'Te Amo Paraná  /  '}
+  .quarto .historia{font:inherit;max-width:none}
+  .quarto aside{background:none;transform:none;border:1pt dashed;padding:2mm;margin-top:3mm;font:inherit}
+  .quarto aside b{display:inline;font:bold 11pt Arial,sans-serif;margin-right:3mm}
+  .quarto .dupla-ano{gap:6mm}
+  .quarto .ampliar{background:none;box-shadow:none;padding:0}
+  .quarto figure img{height:48mm;aspect-ratio:auto;background:none}
+  .quarto .ampliar span{display:none}
+  .quarto figcaption{font-size:9.5pt;margin-top:2mm}
+  #edicao.quarto .credito{font:8pt/1.25 Arial,sans-serif;opacity:1}
+  .quarto .oficina{display:block;padding-top:3mm;margin:4mm 0}
+  .quarto li{font:inherit;padding:0 0 2.5mm 1.5mm}
+  .quarto li::marker{font-size:11pt}
+  .quarto .escolhas{background:none;border-top:1pt dashed;padding:3mm 0 0}
+  #edicao.quarto .alternativas button{background:none!important;color:black!important;font:11pt/1.25 Arial,sans-serif;min-height:0;border:none;padding:0;margin:0 6mm 1mm 0;width:auto;display:inline-block}
+  .quarto .alternativas button:before{content:'(   ) ';white-space:pre}
+  .quarto .autoria-ano{font-size:8pt;border-top:1pt solid;gap:5mm;padding:2mm 0}
+  .quarto .cod-ano svg{width:23mm}
+}

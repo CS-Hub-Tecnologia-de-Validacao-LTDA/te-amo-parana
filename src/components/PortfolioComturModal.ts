@@ -565,7 +565,7 @@ export class PortfolioComturModal {
       window.location.hostname === 'localhost' ||
       window.location.hostname.endsWith('.pages.dev')
         ? 'https://teamoparana.com.br/'
-        : `${window.location.origin}${window.location.pathname}`;
+        : `${window.location.origin}/`;
 
     let timer: number | undefined;
     let renderPendente: Promise<void> = Promise.resolve();

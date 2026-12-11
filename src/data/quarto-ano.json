@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "rotulo",
+    "nome": "O pacote",
+    "titulo": "Por onde andou o feijão?",
+    "tema": "História",
+    "objetivo": "EF04HI06",
+    "paginas": "6–11",
+    "fotos": ["clb-colonia-rural", "cwb-mercado-municipal"],
+    "texto": "Um pacote de feijão chegou à mercearia do seu bairro. No verso há duas pistas. Será que alguma delas conta onde o feijão cresceu?",
+    "pista": "Rótulo inventado · Feijão carioca · 1 kg · Embalado em Castro, PR · Distribuidora com sede em Londrina, PR",
+    "passos": [
+      "Procure nas imagens um lugar onde se poderia plantar e outro onde se poderia vender. As fotos são exemplos. O pacote pode ter passado por outros lugares.",
+      "Copie o nome da cidade onde o feijão foi embalado. Sublinhe a palavra que ajudou você a descobrir.",
+      "Desenhe um jeito de levar o pacote até sua cidade hoje. E se a carga viajasse no lombo de uma mula? Mostre onde seria preciso parar e explique por quê."
+    ],
+    "pergunta": "Em que cidade esse feijão foi plantado?",
+    "escolhas": ["Em Castro", "Em Londrina", "Falta uma pista"],
+    "certa": 2,
+    "resposta": "O rótulo indica o lugar de embalagem e a sede da distribuidora. Quem plantou o feijão poderia contar onde fica a lavoura.",
+    "docente": "Leve uma embalagem limpa e compare os dizeres com o rótulo inventado. Peça à turma que separe as pistas do percurso imaginado. Observe se cada dupla explica pelo menos uma diferença entre os meios de transporte.",
+    "explorar": "Procurar meu município",
+    "url": "/?cidade="
+  },
+  {
+    "slug": "pousos",
+    "nome": "O pouso",
+    "titulo": "Onde a tropa descansava?",
+    "tema": "História",
+    "objetivo": "EF04HI06",
+    "paginas": "14–16 e 20",
+    "fotos": ["pg-debret-1827", "lpa-matriz-santo-antonio"],
+    "texto": "Depois de um dia na estrada, pessoas e animais precisavam de água, comida e descanso. O lugar da parada era chamado de pouso.",
+    "pista": "Povos indígenas já percorriam muitos desses caminhos. Com eles, os tropeiros aprenderam a se orientar pelo território.",
+    "passos": [
+      "Olhe a aquarela de Ponta Grossa. Procure um sinal de que havia gente ali. Mostre ao colega o detalhe que você encontrou.",
+      "Na fotografia da Lapa, o que chama a atenção? Confira as legendas. São dois lugares diferentes do Caminho das Tropas.",
+      "Imagine que as tropas voltem todo mês. Desenhe uma pequena venda ao lado do pouso. O que você ofereceria aos viajantes? Por que ali?"
+    ],
+    "pergunta": "As imagens mostram o mesmo lugar antes e depois?",
+    "escolhas": ["Sim, é a mesma cidade", "São duas cidades"],
+    "certa": 1,
+    "resposta": "A aquarela mostra Ponta Grossa e a foto mostra a Lapa. Para investigar mudanças no mesmo lugar, procure outra imagem da mesma cidade e confira a data.",
+    "docente": "Leia os nomes das cidades em voz alta. Converse sobre quem já conhecia esses caminhos. Peça uma explicação que ligue a necessidade de descanso ao trabalho de quem vivia perto de um pouso.",
+    "explorar": "Seguir até Castro",
+    "url": "/aula/castro/"
+  },
+  {
+    "slug": "mudanca",
+    "nome": "A mudança",
+    "titulo": "Como desenhar uma mudança?",
+    "tema": "Geografia",
+    "objetivo": "4GE003 e 4GE0019",
+    "paginas": "15–22",
+    "fotos": ["pgu-centro-historico-foto", "lnd-museu-historico-2026-prado"],
+    "texto": "Na história que vamos inventar, Lia morava em Paranaguá e se mudou para Londrina. Ela quer mandar um mapa para uma amiga.",
+    "pista": "Na foto de Paranaguá há um rio. Em Londrina, a antiga estação virou museu. Lia não contou como viajou.",
+    "passos": [
+      "Localize as duas cidades num mapa do Paraná. Em uma folha, marque um ponto para cada cidade e escreva os nomes ao lado.",
+      "Trace uma seta da cidade de onde Lia saiu até a cidade onde passou a morar. Perto de um dos pontos, desenhe e pinte uma praça imaginária.",
+      "Faça uma legenda. O que significam o ponto, a seta e a área pintada? Troque o desenho com um colega e peça que ele conte a mudança de Lia."
+    ],
+    "pergunta": "A foto da estação prova que Lia viajou de trem?",
+    "escolhas": ["Não dá para saber", "Sim, ela foi de trem"],
+    "certa": 0,
+    "resposta": "A fotografia mostra um edifício. A seta indica o sentido da mudança. Para saber como foi a viagem, precisaríamos de outra pista, como um bilhete.",
+    "docente": "Use um mapa da sala ou abra as duas cidades no atlas. Trabalhe com a personagem, sem pedir documentos, endereço ou história familiar. Verifique se o colega interpreta a direção da seta e distingue ponto, linha e área.",
+    "explorar": "Entrar na antiga estação de Londrina",
+    "url": "https://teamolondrina.com.br/memoria/estacao/"
+  },
+  {
+    "slug": "estacao",
+    "nome": "Dois lados",
+    "titulo": "De que lado ficou a rua?",
+    "tema": "Geografia",
+    "objetivo": "4GE0018",
+    "paginas": "34–36",
+    "fotos": ["cp-estacao-trilhos", "cp-estacao-rua"],
+    "texto": "Em Cornélio Procópio, Pedro Nardi fotografou a estação de dois lados no mesmo dia. Imagine que você está com a câmera nas mãos.",
+    "pista": "Um lugar pode parecer outro quando a gente muda de posição. Repare no primeiro plano, a parte da foto que parece mais perto de você.",
+    "passos": [
+      "Procure nas duas imagens a linha do telhado e as aberturas das paredes. O que ficou à sua frente em cada foto?",
+      "Coloque o estojo na mesa para fazer de conta que é a estação. De um lado ponha um lápis para marcar a rua. Do outro, dois lápis para os trilhos.",
+      "Olhe de frente para o estojo e depois de cima. Desenhe a vista de cima e marque com duas setas de onde você tiraria cada foto."
+    ],
+    "pergunta": "O que mudou entre as duas fotos?",
+    "escolhas": ["O ano do registro", "O lado da câmera"],
+    "certa": 1,
+    "resposta": "As duas fotos são de 30 de dezembro de 2022. A diferença está na posição de quem fotografou. Experimente trocar de lugar com o colega e olhar de novo.",
+    "docente": "Antes de ler as legendas, cubra-as com papel e pergunte onde estaria o fotógrafo. Confira se a criança mantém a rua e os trilhos em lados opostos ao passar do modelo para o desenho.",
+    "explorar": "Visitar a estação de Cornélio Procópio",
+    "url": "/lugar/cp-antiga-estacao/"
+  },
+  {
+    "slug": "memorias",
+    "nome": "As memórias",
+    "titulo": "Quem a cidade lembra?",
+    "tema": "Geografia",
+    "objetivo": "4GE001",
+    "paginas": "23–31 e 36–38",
+    "fotos": ["cwb-cacique-tindiquera", "cwb-igreja-rosario"],
+    "texto": "Em Curitiba, uma estátua lembra o cacique Tindiquera. A Igreja do Rosário guarda parte da história da população negra da cidade.",
+    "pista": "Em Londrina, a comunidade negra conquistou uma sede na Vila Nova, em 1957. Ali, na Associação Recreativa Operária de Londrina, a AROL, também funcionou uma escola.",
+    "passos": [
+      "Observe a estátua e a igreja. Descreva um detalhe que você consegue ver e conte uma coisa que só descobriu lendo a legenda.",
+      "Volte ao texto sobre Londrina. O que as pessoas faziam na sede da AROL? Que pergunta você faria a quem estudou ali?",
+      "Escolha uma praça, escola ou rua do seu município. Escreva uma placa de duas linhas. Conte o que já sabe e anote uma pergunta para pesquisar com a turma."
+    ],
+    "pergunta": "Onde procurar uma imagem da escola da AROL?",
+    "escolhas": ["No álbum do Dr. Oscar, em Londrina", "Na foto da igreja de Curitiba"],
+    "certa": 0,
+    "resposta": "O álbum do Dr. Oscar, publicado pelo LEAFRO da UEL, inclui uma fotografia de dia de prova. A igreja fica em outra cidade e tem sua própria história.",
+    "docente": "Abra a memória da AROL e consulte as páginas 42 e 52 da publicação da UEL. Busque também uma fonte indígena contemporânea da região. Observe se a criança distingue o que viu, o que leu e o que deseja saber. Uma estátua mostra como alguém foi representado.",
+    "explorar": "Conhecer a escola da AROL",
+    "url": "https://teamolondrina.com.br/memoria/arol/"
+  }
+]

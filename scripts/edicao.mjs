@@ -1,6 +1,7 @@
 // Pré-renderização dos links. Executar depois do Vite, sem servidor, API ou fetch externo.
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { quartoAno } from './quarto-ano.mjs';
 import { imprimir } from './gravura.mjs';
 import assert from 'node:assert/strict';
 
@@ -88,7 +89,7 @@ for (const e of ler('olhares')) {
 if (!ld) for (const a of ler('aulas')) {
   await publicar('aula',a.id,'Para a escola',a.titulo,a.contexto,a.tema,fotos.get(a.fotos[0]));
 }
-
+if (!ld) await quartoAno({ler,h,fotos,lugares,publicar});
 
 for (const m of pagina.matchAll(/href="(\/[a-z-]+\/[^"]+)"/g)) {
   const path = m[1].split('?')[0];
