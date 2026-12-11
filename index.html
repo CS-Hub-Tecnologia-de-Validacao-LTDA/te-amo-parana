@@ -4,35 +4,30 @@
     <link rel="preload" href="./fontes/caveat.woff" as="font" type="font/woff" crossorigin />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Te Amo Paraná — Atlas Educativo e Turístico Interativo</title>
-    <meta
-      name="description"
-      content="Atlas educativo, cultural e turístico aberto do Paraná: rede de 79 cidades em 9 eixos e 18 territórios turísticos, com 222 lugares mapeados nas 79 cidades (em implantação por fases), 21 rotas, 160 fotografias de licença livre conferida, sequências didáticas Para a Escola e acervo de 1109 registros catalogados."
-    />
+    <title>Te Amo Paraná — Do cais aos trilhos</title>
+    <meta name="description" content="Do cais de Paranaguá à estação de Londrina. Explore 222 lugares em 79 cidades, 21 rotas e 160 fotos. Para a escola, 9 eixos e 1109 trabalhos e recortes." />
     <meta property="og:site_name" content="Te Amo Paraná" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Te Amo Paraná — Atlas Educativo e Turístico Interativo" />
-    <meta
-      property="og:description"
-      content="222 lugares em 79 cidades e 9 eixos do Paraná, ligados aos 18 territórios turísticos do Estado: 21 rotas estaduais e regionais, sequências didáticas Para a escola (fundamental e médio), 160 fotos de licença livre e 1109 trabalhos e recortes catalogados."
-    />
+    <meta property="og:title" content="Te Amo Paraná — Do cais aos trilhos" />
+    <meta property="og:description" content="Do cais de Paranaguá à estação de Londrina. Explore 222 lugares em 79 cidades, 21 rotas e 160 fotos. Para a escola, 9 eixos e 1109 trabalhos e recortes." />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://teamoparana.com.br/" />
     <meta property="og:url" content="https://teamoparana.com.br/" />
-    <meta property="og:image" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261213" />
-    <meta property="og:image:secure_url" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261213" />
+    <meta property="og:image" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261211" />
+    <meta property="og:image:secure_url" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261211" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Arte do Te Amo Paraná com fotos das Cataratas do Iguaçu, do Jardim Botânico de Curitiba, do Parque Estadual de Vila Velha e da Catedral de Maringá, e os números atuais do atlas: 222 lugares, 79 cidades, 9 eixos, 18 territórios turísticos e 1109 registros catalogados" />
+    <meta property="og:image:alt" content="Capa de Te Amo Paraná com cachoeira de 30 metros no interior da furna do Parque de Natureza Buraco do Padre · Sofia Sacco · CC BY-SA 3.0" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Te Amo Paraná — Atlas Educativo e Turístico Interativo" />
-    <meta name="twitter:description" content="222 lugares em 79 cidades e 9 eixos do Paraná, ligados aos 18 territórios turísticos do Estado: 21 rotas estaduais e regionais, sequências didáticas Para a escola (fundamental e médio), 160 fotos de licença livre e 1109 trabalhos e recortes catalogados." />
-    <meta name="twitter:image" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261213" />
-    <meta name="twitter:image:alt" content="Arte do Te Amo Paraná com fotos das Cataratas do Iguaçu, do Jardim Botânico de Curitiba, do Parque Estadual de Vila Velha e da Catedral de Maringá, e os números atuais do atlas: 222 lugares, 79 cidades, 9 eixos, 18 territórios turísticos e 1109 registros catalogados" />
-    <meta name="theme-color" content="#1B5E42" />
+    <meta name="twitter:title" content="Te Amo Paraná — Do cais aos trilhos" />
+    <meta name="twitter:description" content="Do cais de Paranaguá à estação de Londrina. Explore 222 lugares em 79 cidades, 21 rotas e 160 fotos. Para a escola, 9 eixos e 1109 trabalhos e recortes." />
+    <meta name="twitter:image" content="https://teamoparana.com.br/og-te-amo-parana.png?v=20261211" />
+    <meta name="twitter:image:alt" content="Capa de Te Amo Paraná com cachoeira de 30 metros no interior da furna do Parque de Natureza Buraco do Padre · Sofia Sacco · CC BY-SA 3.0" />
+    <meta name="theme-color" content="#0c3c33" />
+    <link rel="apple-touch-icon" href="/icone-180.png" />
+    <link rel="icon" type="image/png" href="/icone-180.png" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -49,7 +44,7 @@
     </noscript>
   </head>
   <body>
-    <div id="app" class="app-shell">
+    <div id="app" hidden class="app-shell">
       <header class="topbar">
         <div class="topbar-brand">
           <h1 class="brand-heading">
@@ -199,6 +194,60 @@
       <div class="toast" id="toast" popover="manual" role="status" aria-live="polite"></div>
     </div>
 
-    <script type="module" src="/src/main.ts"></script>
+    <main id="edicao">
+      <section class="folha" aria-label="Capa">
+        <div class="folio">
+          <span><svg viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none">
+            <circle cx="16" cy="16" r="12"/><path d="M16 0 19 13 32 16 19 19 16 32 13 19 0 16 13 13Z"/><path d="M16 2V30M2 16H30M7 7l18 18M25 7 7 25"/>
+          </svg>Caderno de viagem · 02</span><a href="https://teamolondrina.com.br/">Te Amo Londrina ↗</a>
+        </div>
+        <svg class="paisagem" viewBox="0 0 1440 250" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".9">
+          <path d="M-5 115 Q178 40 345 122 T685 144 Q915 39 1060 86 T1480 140"/><path d="M-5 120 Q178 46 345 128 T685 149 Q915 45 1060 91 T1480 146"/><path d="M-5 125 Q178 52 345 134 T685 154 Q915 51 1060 96 T1480 152"/><path d="M-5 130 Q178 58 345 140 T685 159 Q915 57 1060 101 T1480 158"/><path d="M-5 135 Q178 64 345 146 T685 164 Q915 63 1060 106 T1480 164"/><path d="M-5 140 Q178 70 345 152 T685 169 Q915 69 1060 111 T1480 170"/><path d="M-5 145 Q178 76 345 158 T685 174 Q915 75 1060 116 T1480 176"/><path d="M-5 150 Q178 82 345 164 T685 179 Q915 81 1060 121 T1480 182"/><path d="M-5 155 Q178 88 345 170 T685 184 Q915 87 1060 126 T1480 188"/><path d="M-5 160 Q178 94 345 176 T685 189 Q915 93 1060 131 T1480 194"/><path d="M-5 165 Q178 100 345 182 T685 194 Q915 99 1060 136 T1480 200"/><path d="M-5 170 Q178 106 345 188 T685 199 Q915 105 1060 141 T1480 206"/><path d="M-5 175 Q178 112 345 194 T685 204 Q915 111 1060 146 T1480 212"/><path d="M-5 180 Q178 118 345 200 T685 209 Q915 117 1060 151 T1480 218"/><path d="M-5 185 Q178 124 345 206 T685 214 Q915 123 1060 156 T1480 224"/><path d="M-5 190 Q178 130 345 212 T685 219 Q915 129 1060 161 T1480 230"/><path d="M-5 195 Q178 136 345 218 T685 224 Q915 135 1060 166 T1480 236"/>
+        </svg>
+        <div class="frontispicio">
+          <div class="apresentacao">
+            <h1 class="titulo"><em>Te Amo</em> Paraná</h1>
+            <p class="convite">Lá embaixo, a água bate na pedra. Antes de ver a cachoeira, você já ouviu o Paraná.</p>
+            <div class="partida">
+              <a href="/viagem/paranagua/">Começar a viagem <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 12H22M15 5 22 12 15 19"/></svg></a>
+              <a href="/?mapa=1">Abrir mapa</a>
+            </div>
+          </div>
+          <figure class="vitrine">
+            <a class="janela" href="/lugar/pg-buraco-do-padre/" aria-label="Conhecer Buraco do Padre, Ponta Grossa">
+              <img width="960" height="638" fetchpriority="high" src="/fotos/pg-buraco-padre-cach-960.webp" alt="Cachoeira de 30 metros no interior da furna do Parque de Natureza Buraco do Padre" />
+            </a>
+            <svg class="voo" viewBox="0 0 150 105" fill="currentColor" aria-hidden="true">
+             <path d="M11 17Q43 12 58 35Q62 11 106 1Q70 15 60 46Q39 23 11 17M92 51Q107 49 118 62Q126 49 148 47Q128 54 117 69Q108 55 92 51M52 75Q71 80 77 92Q82 83 100 85Q84 89 76 97Q71 85 52 75"/>
+            </svg>
+            <figcaption><a href="/lugar/pg-buraco-do-padre/">Buraco do Padre, Ponta Grossa</a></figcaption>
+            <img class="selo" src="/carimbo.svg" width="160" alt="" />
+          </figure>
+        </div>
+        <nav class="trilhos" aria-label="Páginas do caderno">
+          <a href="https://teamolondrina.com.br/memoria/estacao/"><b>01</b>Memórias</a>
+          <a href="/olhares/agua/"><b>02</b>Dois olhares</a>
+          <a href="/?galeria=1"><b>03</b>Galeria</a>
+          <a href="/?cidade="><b>04</b>Minha cidade</a>
+        </nav>
+      </section>
+      <section class="indice">
+        <h2>Que Paraná você quer ver hoje?</h2>
+        <div class="pranchas">
+          <article><a href="/lugar/foz-cataratas-iguacu/"><img src="/fotos/foz-cataratas-garganta-960.webp" alt="Garganta do Diabo nas Cataratas do Iguaçu, Patrimônio Natural Mundial (UNESCO)" loading="lazy" decoding="async" />
+            <strong>Na beira da queda ↗</strong></a><p>Procure o ponto em que o rio deixa de ser água e vira névoa, em Foz do Iguaçu.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File%3ACataratas_do_Igua%C3%A7u_-_Garganta_do_Diabo.jpg" rel="noopener" target="_blank">Felipe Cunha dos Santos</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a></span></article>
+          <article><a href="/viagem/curitiba/verso/"><img src="/fotos/cwb-passeio-1900-960.webp" alt="Ponte e margens do Passeio Público no início do século XX, em Curitiba" loading="lazy" decoding="async" />
+            <strong>Duas pontes, um parque ↗</strong></a><p>Volte a 1900 e compare as travessias sobre a água no Passeio Público de Curitiba.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File:Passeio_P%C3%BAblico_de_Curitiba_-_foto_de_1900.jpg" rel="noopener" target="_blank">Autoria desconhecida</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noopener" target="_blank">Domínio público</a></span></article>
+          <article><a href="https://teamolondrina.com.br/memoria/estacao/"><img src="/fotos/museu-historico-2026-prado-640.webp" alt="Fachada do Museu Histórico, a antiga estação ferroviária — Londrina" loading="lazy" decoding="async" />
+            <strong>A cidade que nos trouxe aqui ↗</strong></a><p>Na estação de Londrina começa um passeio pelas memórias de quem viveu a cidade.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File:Museu_histórico_de_Londrina_-_panoramio.jpg" rel="noopener" target="_blank">Sofia Prado</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></span></article>
+        </div>
+      </section>
+      <footer class="expediente">
+        <div class="credito">Capa · Buraco do Padre, Ponta Grossa<br /><a href="https://commons.wikimedia.org/wiki/File%3ABuraco_do_padre_-_cachoeira.JPG" rel="noopener" target="_blank">Sofia Sacco</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> · enquadramento para a capa</div>
+        <a href="https://teamoparana.com.br/?escola=1">Para a escola ↗</a>
+        <div><button id="enviar" type="button" hidden>Compartilhar o caderno</button> <span id="aviso-envio" role="status"></span></div>
+      </footer>
+    </main>
+    <script type="module" src="/src/entrada.ts"></script>
   </body>
 </html>
