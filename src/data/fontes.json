@@ -1,0 +1,82 @@
+[
+  {
+    "id": "metodologia-candoti",
+    "categoria": "material-parceria",
+    "titulo": "Metodologia de Educação Patrimonial e Roteiros Culturais — Parceria Fundadora",
+    "autoria": "Prof.ª Eliane Aparecida Candoti (pesquisadora fundadora) · NCS · Simprax",
+    "descricao": "Matriz metodológica nascida em Londrina (Conhecer Londrina Digital e Caminhos da Memória) e expandida para o Paraná sob governança aberta: Simprax (tecnologia), NCS — Nossa Comunidade Sustentável (uso gratuito de interesse público) e validação de boas práticas baseada em evidências (fontes primárias datadas, coordenadas OSM, licenças TASL, avisos de obras e LGPD zero-cookie).",
+    "url": "https://www.ncs.org.br"
+  },
+  {
+    "id": "te-amo-londrina",
+    "categoria": "material-parceria",
+    "titulo": "Te Amo Londrina — Guia Turístico & Patrimonial Interativo (projeto irmão autônomo)",
+    "autoria": "Simprax · NCS · Prof.ª Eliane Aparecida Candoti",
+    "descricao": "Atlas municipal autônomo de Londrina com mais de 70 pontos e roteiros urbanos e rurais detalhados; no Te Amo Paraná, Londrina entra com seus 12 marcos-âncora integrados às rotas estaduais e link direto para o guia municipal completo.",
+    "url": "https://teamolondrina.com.br/"
+  },
+  {
+    "id": "ibge-malhas",
+    "categoria": "referencia-cartografica",
+    "titulo": "Malhas Territoriais Oficiais do Paraná (UF 41 e 10 Mesorregiões)",
+    "autoria": "IBGE — Instituto Brasileiro de Geografia e Estatística",
+    "descricao": "Contorno estadual oficial do Paraná usado na máscara de destaque cartográfico e camada opcional das 10 mesorregiões geográficas do IBGE, simplificados em GeoJSON leve para carregamento instantâneo.",
+    "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html"
+  },
+  {
+    "id": "osm-openfreemap",
+    "categoria": "base-aberta",
+    "titulo": "OpenStreetMap (ODbL) & OpenFreeMap Positron Vector Tiles",
+    "autoria": "Contribuidores OpenStreetMap · OpenFreeMap",
+    "descricao": "Mapa vetorial interativo de alta velocidade (60 fps em GPU), coordenadas verificadas via Nominatim e camada 2D pré-renderizada com tiles públicos OpenStreetMap para dispositivos sem WebGL.",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  {
+    "id": "natural-earth-rios",
+    "categoria": "referencia-cartografica",
+    "titulo": "Hidrografia Principal do Paraná (Rios Iguaçu, Tibagi, Piquiri, Paraná, Paranapanema e Ivaí)",
+    "autoria": "OpenStreetMap (ODbL) · Natural Earth 10m Rivers (Domínio Público)",
+    "descricao": "Camada vetorial leve e opcional (~12 KB) destacando os seis grandes rios que estruturam a geografia, a história e o turismo de águas do Paraná — incluindo o curso completo do Rio Iguaçu da RMC até Foz.",
+    "url": "https://www.naturalearthdata.com/"
+  },
+  {
+    "id": "esri-satelite",
+    "categoria": "camada-satelite",
+    "titulo": "Esri World Imagery & Sobreposição Vetorial OpenFreeMap (Visão de Satélite)",
+    "autoria": "Esri, Maxar, Earthstar Geographics · OpenFreeMap",
+    "descricao": "Ortofotos de satélite ativáveis em um clique sobrepostas por rótulos vetoriais de rodovias, rios e cidades do OpenFreeMap — permitindo ver de cima os cânions de Vila Velha, a garganta das Cataratas, o traçado de Maringá e os parques de Curitiba.",
+    "url": "https://www.esri.com/"
+  },
+  {
+    "id": "wikimedia-commons",
+    "categoria": "base-aberta",
+    "titulo": "Acervo Fotográfico de Licença Livre Verificada (104 fotografias WebP)",
+    "autoria": "Autores individuais no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY e CC BY-SA)",
+    "descricao": "Todas as 104 fotografias do guia passaram por conferência direta na API do Wikimedia Commons e inspeção visual de correspondência, preservando autor, licença, data padronizada e link direto à página original (padrão TASL). Nenhuma foto de uso restrito ou não verificado é publicada.",
+    "url": "https://commons.wikimedia.org/"
+  },
+  {
+    "id": "setu-viaje-parana",
+    "categoria": "bibliografia",
+    "titulo": "SETU-PR, Viaje Paraná, CPC-PR, IAT, IGRs e Associações Municipais",
+    "autoria": "SETU-PR, Viaje Paraná (Serviço Social Autônomo — Lei 21.355/2023), IAT, CPC-PR, Sebrae/PR, AMP e Associações Regionais (ASSOMEC, AMEPAR, AMUSEP, AMCG, AMOCENTRO, AMCESPAR, AMOP)",
+    "descricao": "Fontes primárias consultadas para verificação de bens tombados, unidades de conservação, obras em andamento (como a restauração do Solar do Barão 2026–2028 e a acessibilidade da Gruta do Bacaetava), reabertura gradual do Parque do Ingá e cancelamento da 60ª Festa da Uva de Colombo.",
+    "url": "https://www.viajeparana.com/"
+  },
+  {
+    "id": "rede-academica-pr",
+    "categoria": "bibliografia",
+    "titulo": "Acervo de 270 Trabalhos Acadêmicos & Instituições Públicas de Ensino Superior no Paraná",
+    "autoria": "UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA e IFPR",
+    "descricao": "Inventário aberto de 270 dissertações, teses e artigos acadêmicos (com 97 obras de Prioridade A e 28 destaques acessíveis diretamente neste Atlas), consultados como referência bibliográfica com convite aberto à extensão e co-curadoria universitária para rigor histórico e proteção ética a comunidades tradicionais.",
+    "url": "https://www.parana.pr.gov.br/"
+  },
+  {
+    "id": "agenda-2030-onu",
+    "categoria": "bibliografia",
+    "titulo": "Agenda 2030 da ONU — Objetivos de Desenvolvimento Sustentável (ODS 4, 8, 10, 11, 12, 13, 15, 16 e 17)",
+    "autoria": "Organização das Nações Unidas (ONU Brasil)",
+    "descricao": "Enquadramento transversal adotado no mapeamento de turismo sustentável, educação patrimonial, memória negra e indígena, conservação de unidades de conservação e governança territorial participativa no Paraná.",
+    "url": "https://brasil.un.org/pt-br/sdgs"
+  }
+]

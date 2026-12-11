@@ -1,0 +1,74 @@
+[
+  {
+    "id": "curitiba-rmc",
+    "nome": "Curitiba & Região Metropolitana",
+    "nomeCurto": "Curitiba & RMC",
+    "cor": "#1B5E42",
+    "resumo": "Capital paranaense, São José dos Pinhais, Colombo, Fazenda Rio Grande e Lapa — patrimônio histórico, parques de araucária, colônias vênetas e polonesas e cidade nova.",
+    "centro": [
+      -49.26,
+      -25.43
+    ],
+    "zoom": 10.6
+  },
+  {
+    "id": "campos-gerais",
+    "nome": "Campos Gerais",
+    "nomeCurto": "Campos Gerais",
+    "cor": "#9A3F23",
+    "resumo": "Ponta Grossa, Carambeí e Castro — arenitos de Vila Velha, furnas de Itaiacoca, memória tropeira, ferrovia e colônias holandesas.",
+    "centro": [
+      -50.09,
+      -25.05
+    ],
+    "zoom": 9.8
+  },
+  {
+    "id": "norte-cafe",
+    "nome": "Norte do Café (Londrina & Maringá)",
+    "nomeCurto": "Norte do Café",
+    "cor": "#9E590E",
+    "resumo": "Londrina e Maringá — terra roxa, urbanismo moderno de Vilanova Artigas e Jorge de Macedo Vieira, Rota das Catedrais, cultura nikkei e reservas de mata.",
+    "centro": [
+      -51.55,
+      -23.38
+    ],
+    "zoom": 9.5
+  },
+  {
+    "id": "centro-sul",
+    "nome": "Centro-Sul & Pinheirais",
+    "nomeCurto": "Centro-Sul",
+    "cor": "#5E3D7A",
+    "resumo": "Guarapuava, Entre Rios e Prudentópolis — terceiro planalto, Serra da Esperança, Salto São Francisco (196 m), colônias suábias, rito ucraniano e Capital do Malte.",
+    "centro": [
+      -51.35,
+      -25.35
+    ],
+    "zoom": 9.7
+  },
+  {
+    "id": "oeste-aguas",
+    "nome": "Oeste das Águas (Cascavel)",
+    "nomeCurto": "Oeste",
+    "cor": "#2B6A8E",
+    "resumo": "Cascavel — portal do Oeste paranaense na BR-277, Lago Municipal, arquitetura brutalista, memória dos migrantes e parques lineares.",
+    "centro": [
+      -53.455,
+      -24.96
+    ],
+    "zoom": 12.2
+  },
+  {
+    "id": "fronteira-iguacu",
+    "nome": "Fronteira & Iguaçu (Foz do Iguaçu)",
+    "nomeCurto": "Foz & Fronteira",
+    "cor": "#0E6B6B",
+    "resumo": "Foz do Iguaçu — Cataratas do Iguaçu (UNESCO), Itaipu Binacional, Marco das Três Fronteiras e convivência multicultural árabe, budista, latina e paranaense.",
+    "centro": [
+      -54.54,
+      -25.56
+    ],
+    "zoom": 11.2
+  }
+]

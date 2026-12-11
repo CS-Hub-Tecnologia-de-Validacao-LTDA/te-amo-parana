@@ -1,0 +1,128 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+import {
+  centroidesMesorregioes,
+  criarMascaraEstadual,
+  distanciaKm,
+  estaNoParana,
+  formatarCoordsDms,
+  formatarDistancia,
+  suavizarRota,
+} from '../src/lib/geo.ts';
+import { escapeHtml, safeHttpsUrl, safeStorageGet, safeStorageSet } from '../src/lib/html.ts';
+import { alternarCarimbo, carregarPassaporte, nivelViajante } from '../src/lib/passaporte.ts';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, '..');
+
+function criarMockWindow() {
+  const store = new Map();
+  const makeStorage = () => ({
+    getItem: (k) => (store.has(k) ? store.get(k) : null),
+    setItem: (k, v) => {
+      store.set(k, String(v));
+    },
+  });
+  return { localStorage: makeStorage(), sessionStorage: makeStorage() };
+}
+
+test('segurança XSS e URLs: escapeHtml neutraliza tags/aspas e safeHttpsUrl bloqueia esquemas perigosos', () => {
+  assert.equal(
+    escapeHtml(`<img src=x onerror="alert('xss')">&`),
+    '&lt;img src=x onerror=&quot;alert(&#39;xss&#39;)&quot;&gt;&amp;',
+  );
+  assert.equal(safeHttpsUrl('https://teamoparana.com.br/?lugar=cwb-jardim-botanico'), 'https://teamoparana.com.br/?lugar=cwb-jardim-botanico');
+  assert.equal(safeHttpsUrl('javascript:alert(1)'), null);
+  assert.equal(safeHttpsUrl('data:text/html,<script>alert(1)</script>'), null);
+  assert.equal(safeHttpsUrl('http://insecure.example.com/'), null);
+  assert.equal(safeHttpsUrl(''), null);
+  assert.equal(safeHttpsUrl(undefined), null);
+});
+
+test('Web Storage defensivo: safeStorageGet/Set não lançam exceções sem window ou em modo privado', () => {
+  const prev = globalThis.window;
+  try {
+    // @ts-ignore simulando ambiente sem window
+    globalThis.window = undefined;
+    assert.equal(safeStorageGet('local', 'x'), null);
+    assert.doesNotThrow(() => safeStorageSet('local', 'x', '1'));
+  } finally {
+    globalThis.window = prev;
+  }
+});
+
+test('Passaporte Paraná: filtra IDs inválidos, datas malformadas e calcula progressão corretamente', () => {
+  const prev = globalThis.window;
+  try {
+    // @ts-ignore mock mínimo de Web Storage para testes unitários
+    globalThis.window = criarMockWindow();
+
+    // Injeta carga corrompida com ID inexistente e data XSS
+    safeStorageSet(
+      'local',
+      'te-amo-parana-passaporte-v1',
+      JSON.stringify({
+        visitados: {
+          'cwb-jardim-botanico': '2026-12-10',
+          'id-falso-injetado': '2026-12-10',
+          'foz-cataratas-iguacu': '<script>alert(1)</script>',
+        },
+      }),
+    );
+
+    const validos = new Set(['cwb-jardim-botanico', 'foz-cataratas-iguacu', 'lnd-museu-historico']);
+    const carregado = carregarPassaporte(validos);
+    assert.deepEqual(carregado.visitados, { 'cwb-jardim-botanico': '2026-12-10' });
+
+    // Alterna carimbo (adiciona e depois remove)
+    const r1 = alternarCarimbo(carregado, 'foz-cataratas-iguacu', '2026-12-11');
+    assert.equal(r1.carimbado, true);
+    assert.equal(Object.keys(r1.estado.visitados).length, 2);
+
+    const r2 = alternarCarimbo(r1.estado, 'foz-cataratas-iguacu', '2026-12-11');
+    assert.equal(r2.carimbado, false);
+    assert.equal(Object.keys(r2.estado.visitados).length, 1);
+
+    // Níveis do viajante
+    assert.equal(nivelViajante(0, 108).titulo, 'Recém-Chegado ao Planalto');
+    assert.equal(nivelViajante(4, 108).titulo, 'Explorador das Araucárias');
+    assert.equal(nivelViajante(12, 108).titulo, 'Viajante dos Três Planaltos');
+    assert.equal(nivelViajante(24, 108).titulo, 'Embaixador do Paraná');
+  } finally {
+    globalThis.window = prev;
+  }
+});
+
+test('geometria do Paraná: Haversine, limites estaduais, suavização Catmull-Rom, centróides IBGE e spotlight', () => {
+  const curitiba = [-49.2385, -25.4429];
+  const foz = [-54.4791, -25.6138];
+  const dist = distanciaKm(curitiba, foz);
+  assert.ok(dist > 510 && dist < 560, `Distância Curitiba-Foz esperada ~525 km, obtida ${dist.toFixed(1)} km`);
+
+  assert.equal(estaNoParana(curitiba), true);
+  assert.equal(estaNoParana(foz), true);
+  assert.equal(estaNoParana([-43.1729, -22.9068]), false); // Rio de Janeiro
+
+  assert.equal(formatarDistancia(0.42), '400 m');
+  assert.equal(formatarDistancia(5.6), '5,6 km');
+  assert.equal(formatarDistancia(128.4), '128 km');
+  assert.match(formatarCoordsDms(curitiba), /^25°26'.+S · 49°14'.+W$/);
+
+  const curva = suavizarRota([curitiba, [-50.15, -25.09], foz], 10);
+  assert.equal(curva.length, 21);
+  assert.deepEqual(curva[0], curitiba);
+  assert.deepEqual(curva[curva.length - 1], foz);
+
+  const meso = JSON.parse(fs.readFileSync(path.join(root, 'public/geo/mesorregioes-parana.geojson'), 'utf8'));
+  const cent = centroidesMesorregioes(meso);
+  assert.equal(cent.features.length, 10);
+
+  const contorno = JSON.parse(fs.readFileSync(path.join(root, 'public/geo/contorno-parana.geojson'), 'utf8'));
+  const mascara = criarMascaraEstadual(contorno);
+  assert.equal(mascara.features.length, 1);
+  assert.ok(mascara.features[0].geometry.coordinates.length >= 2, 'Máscara estadual deve ter anel externo + furo PR');
+});

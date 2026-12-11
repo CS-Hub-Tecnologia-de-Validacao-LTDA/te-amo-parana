@@ -1,0 +1,58 @@
+[
+  {
+    "id": "patrimonio",
+    "nome": "Patrimônio & História",
+    "nomeCurto": "Patrimônio",
+    "cor": "#9A3F23",
+    "corClara": "#FCEEE8",
+    "descricao": "Catedrais, estações ferroviárias, clubes negros históricos, centros tombados e marcos de fundação."
+  },
+  {
+    "id": "natureza",
+    "nome": "Natureza & Geopatrimônio",
+    "nomeCurto": "Natureza",
+    "cor": "#1E5C45",
+    "corClara": "#E7F4EE",
+    "descricao": "Cataratas, arenitos, furnas, grutas cársticas, saltos de água, jardins botânicos e unidades de conservação."
+  },
+  {
+    "id": "cultura",
+    "nome": "Cultura & Museus",
+    "nomeCurto": "Cultura",
+    "cor": "#5A3E7A",
+    "corClara": "#F2ECF9",
+    "descricao": "Museus públicos e universitários, teatros, centros de documentação, memoriais de imigração e arte pública."
+  },
+  {
+    "id": "sabores",
+    "nome": "Sabores & Mercados",
+    "nomeCurto": "Sabores",
+    "cor": "#B55D1B",
+    "corClara": "#FDF2E6",
+    "descricao": "Mercados municipais, feiras de fronteira, gastronomia de colônia e cultura do café no Paraná."
+  },
+  {
+    "id": "boemia",
+    "nome": "Vinho, Malte & Noite",
+    "nomeCurto": "Vinho & Malte",
+    "cor": "#7A2844",
+    "corClara": "#F9EBF0",
+    "descricao": "Rotas cervejeiras, vinícolas coloniais, bares culturais históricos e vida noturna — com alerta de consumo responsável (+18)."
+  },
+  {
+    "id": "lazer",
+    "nome": "Parques & Lazer",
+    "nomeCurto": "Parques",
+    "cor": "#236480",
+    "corClara": "#E8F4F9",
+    "descricao": "Parques urbanos, lagos municipais, bosques de araucária, praças cívicas e caminhadas livres."
+  },
+  {
+    "id": "rural",
+    "nome": "Colônias & Rural",
+    "nomeCurto": "Colônias",
+    "cor": "#5A6B29",
+    "corClara": "#F1F5E4",
+    "descricao": "Colônias vênetas, polonesas, holandesas, suábias e ucranianas, caminhos rurais e paisagens do interior."
+  }
+]

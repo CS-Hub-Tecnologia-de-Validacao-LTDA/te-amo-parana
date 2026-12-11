@@ -1,0 +1,286 @@
+/* ===== MOTOR CARTOGRÁFICO 2D FALLBACK (CARREGADO SOB DEMANDA) ===== */
+.mapa2d-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #efe8da;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.mapa2d-root.is-dragging {
+  cursor: grabbing;
+}
+
+.mapa2d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mapa2d-markers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.mapa2d-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+}
+
+.mapa2d-user-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 25;
+}
+
+.mapa2d-ctrl-nav {
+  position: absolute;
+  right: 12px;
+  bottom: 44px;
+  z-index: 26;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 253, 248, 0.96);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  box-shadow: var(--sombra-sm);
+  overflow: hidden;
+  transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mapa2d-ctrl-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mapa2d-ctrl-btn + .mapa2d-ctrl-btn {
+  border-top: 1px solid var(--borda);
+}
+
+.mapa2d-ctrl-btn:hover {
+  background: var(--bg-suave);
+  color: var(--araucaria);
+}
+
+.mapa2d-scale {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 26;
+  padding: 1px 7px;
+  min-width: max-content;
+  white-space: nowrap;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--ink-sec);
+  background: rgba(255, 253, 248, 0.88);
+  border: 1.5px solid var(--ink-sec);
+  border-top: none;
+  border-radius: 0 0 3px 3px;
+  pointer-events: none;
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mapa2d-attrib {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  z-index: 26;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.92);
+  border: 1px solid var(--borda);
+  font-size: 0.67rem;
+  color: var(--ink-muted);
+  max-width: calc(100vw - 140px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mapa2d-modo-tag {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(27, 94, 66, 0.12);
+  color: var(--araucaria);
+  font-weight: 700;
+}
+
+.mapa2d-attrib-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.mapa2d-attrib-link:hover {
+  color: var(--araucaria);
+}
+
+
+/* Clusters 2D em Verde Araucária (paridade com sprites WebGL) */
+.mapa-cluster-btn {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 2.2px solid #fffdf8;
+  background: rgba(27, 94, 66, 0.94);
+  color: #fffdf8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(24, 15, 10, 0.34);
+  cursor: pointer;
+  transition: transform 0.16s cubic-bezier(0.2, 0.9, 0.3, 1.25), background-color 0.14s;
+}
+
+.mapa-cluster-btn.is-large {
+  width: 40px;
+  height: 40px;
+  font-size: 0.84rem;
+  background: rgba(19, 66, 46, 0.96);
+}
+
+.mapa-cluster-btn:hover,
+.mapa-cluster-btn:focus-visible {
+  transform: scale(1.12);
+  background: var(--araucaria-dark);
+}
+
+
+/* Pinos DOM 2D */
+.mapa-marker-root {
+  pointer-events: auto;
+}
+
+.mapa-pin-offset {
+  transition: none;
+}
+
+.mapa-pin-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mapa-pin-visual {
+  display: block;
+  transform-origin: bottom center;
+  transition: transform 0.16s cubic-bezier(0.2, 0.9, 0.3, 1.25), opacity 0.16s;
+}
+
+.pin-svg {
+  display: block;
+}
+
+.mapa-pin-btn:hover .mapa-pin-visual,
+.mapa-pin-btn:focus-visible .mapa-pin-visual {
+  transform: scale(1.16) translateY(-2px);
+}
+
+.mapa-pin-btn.is-selected .mapa-pin-visual {
+  transform: scale(1.22) translateY(-3px);
+}
+
+.mapa-pin-btn.is-dimmed .mapa-pin-visual {
+  opacity: 0.36;
+  transform: scale(0.84);
+}
+
+.mapa-pin-label {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(36, 25, 20, 0.92);
+  color: #fffdf8;
+  font-size: 0.73rem;
+  font-weight: 600;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.14s;
+  box-shadow: var(--sombra-sm);
+}
+
+.mapa-pin-btn:hover .mapa-pin-label,
+.mapa-pin-btn:focus-visible .mapa-pin-label,
+.mapa-pin-btn.is-selected .mapa-pin-label {
+  opacity: 1;
+}
+
+
+@media (min-width: 960px) {
+  .workspace.is-sidebar-visivel .mapa2d-scale {
+    transform: translate3d(calc(var(--sidebar-w) + 12px), 0, 0);
+  }
+  .mapa-palco.is-ficha-aberta .mapa2d-ctrl-nav,
+  .mapa-palco.is-ficha-aberta .mapa2d-attrib {
+    transform: translate3d(-440px, 0, 0);
+  }
+}
+
+.mapa-palco.is-satelite .mapa2d-scale {
+  background: rgba(18, 13, 10, 0.82) !important;
+  color: #fffdf8 !important;
+  border-color: rgba(255, 253, 248, 0.8) !important;
+}
+
+.mapa-palco.is-satelite .mapa-pin-label {
+  background: rgba(18, 13, 10, 0.96);
+  border: 1px solid rgba(255, 253, 248, 0.24);
+}
+
+@media (max-width: 959px) {
+  .mapa2d-scale {
+    bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+  }
+  .mapa2d-attrib {
+    bottom: calc(106px + env(safe-area-inset-bottom, 0px));
+    font-size: 0.62rem;
+  }
+  .mapa2d-ctrl-nav {
+    bottom: calc(140px + env(safe-area-inset-bottom, 0px));
+  }
+  .mapa2d-ctrl-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 1.15rem;
+  }
+  .mapa-cluster-btn::after {
+    content: '';
+    position: absolute;
+    inset: -5px;
+    border-radius: 999px;
+  }
+}

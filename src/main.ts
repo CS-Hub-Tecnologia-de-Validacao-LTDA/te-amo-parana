@@ -1,0 +1,1354 @@
+import './maplibre-minimal.css';
+import './style.css';
+import { FichaAtrativo } from './components/FichaAtrativo';
+
+// Ativa a folha de estilos de fontes Google sem bloqueio de renderização e sem inline onload (CSP estrita)
+const fontsLink = document.getElementById('google-fonts-css') as HTMLLinkElement | null;
+if (fontsLink) {
+  const ativarFontes = () => {
+    fontsLink.media = 'all';
+  };
+  if (fontsLink.sheet) ativarFontes();
+  else {
+    fontsLink.addEventListener('load', ativarFontes, { once: true });
+    queueMicrotask(() => {
+      if (fontsLink.sheet) ativarFontes();
+    });
+  }
+}
+import { MapaInterativo } from './components/MapaInterativo';
+import type { AbaComtur } from './components/PortfolioComturModal';
+import {
+  ATRATIVOS,
+  ATRATIVOS_COM_FOTO,
+  ATRATIVOS_IDS,
+  ATRATIVOS_POR_ID,
+  CATEGORIAS,
+  CATEGORIAS_POR_ID,
+  REGIOES,
+  REGIOES_POR_ID,
+  ROTEIROS,
+  fotoDoAtrativo,
+  thumbDaFoto,
+  urlRoteiroGoogleMaps,
+  urlWhatsAppTexto,
+} from './data/catalogo';
+import { distanciaKm, formatarDistancia } from './lib/geo';
+import { escapeHtml, safeStorageGet, safeStorageSet } from './lib/html';
+import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
+import { alternarCarimbo, carregarPassaporte } from './lib/passaporte';
+import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
+
+type AbaPainel = 'explorar' | 'roteiros';
+type EscalaFiltro = 'todos' | 'estadual' | 'regional';
+
+interface EstadoApp {
+  abaPainel: AbaPainel;
+  filtroEscalaRoteiro: EscalaFiltro;
+  busca: string;
+  categoriaAtiva: CategoriaId | 'todas';
+  regiaoAtiva: RegiaoId | 'todas';
+  momentoAtivo: MomentoTag | 'todos';
+  ordenarPorDistancia: boolean;
+  coordsUsuario: [number, number] | null;
+  roteiroAtivoId: string | null;
+  atrativoSelecionadoId: string | null;
+  passaporte: EstadoPassaporte;
+  sheetExpandidoMobile: boolean;
+  painelRecolhidoDesktop: boolean;
+  modoSatelite: boolean;
+}
+
+const MOMENTOS_OPCOES: Array<{ id: MomentoTag; label: string; icone: UiIconNome }> = [
+  { id: 'gratuito', label: 'Gratuito', icone: 'free' },
+  { id: 'domingo', label: 'Domingo', icone: 'sun' },
+  { id: 'noite', label: 'À noite', icone: 'moon' },
+  { id: 'criancas', label: 'Com crianças', icone: 'kids' },
+  { id: 'chuva', label: 'Dia de chuva', icone: 'rain' },
+  { id: 'por-do-sol', label: 'Pôr do sol', icone: 'sunset' },
+  { id: 'acessivel', label: 'Acessível', icone: 'check' },
+];
+
+const LIMITE_AUTO_RECOLHER_SIDEBAR = 1560;
+
+const estado: EstadoApp = {
+  abaPainel: 'explorar',
+  filtroEscalaRoteiro: 'todos',
+  busca: '',
+  categoriaAtiva: 'todas',
+  regiaoAtiva: 'todas',
+  momentoAtivo: 'todos',
+  ordenarPorDistancia: false,
+  coordsUsuario: null,
+  roteiroAtivoId: null,
+  atrativoSelecionadoId: null,
+  passaporte: carregarPassaporte(ATRATIVOS_IDS),
+  sheetExpandidoMobile: false,
+  painelRecolhidoDesktop: false,
+  modoSatelite: false,
+};
+
+// Elementos do DOM
+const elWorkspace = document.getElementById('workspace')!;
+const elBarraRegioes = document.getElementById('barra-regioes')!;
+const elPainelLateral = document.getElementById('painel-lateral')!;
+const elPainelConteudo = document.getElementById('painel-conteudo')!;
+const elBtnReabrirPainel = document.getElementById('btn-reabrir-painel') as HTMLButtonElement;
+const elMapaPalco = document.getElementById('mapa-palco')!;
+const elMapaContainer = document.getElementById('mapa-container')!;
+const elMapaControles = document.getElementById('mapa-controles-stack')!;
+const elRoteiroBanner = document.getElementById('roteiro-banner')!;
+const elFichaDrawer = document.getElementById('ficha-drawer')!;
+const elDialogPassaporte = document.getElementById('dialog-passaporte') as HTMLDialogElement;
+const elDialogComtur = document.getElementById('dialog-comtur') as HTMLDialogElement;
+const elDialogGaleria = document.getElementById('dialog-galeria') as HTMLDialogElement;
+const elContadorPassaporte = document.getElementById('contador-passaporte')!;
+const elMobileSheetLabel = document.getElementById('mobile-sheet-label')!;
+const elBtnToggleSheet = document.getElementById('btn-toggle-sheet') as HTMLButtonElement;
+const elToast = document.getElementById('toast')!;
+const elBoasVindas = document.getElementById('boas-vindas-card')!;
+
+let listaMobileRenderizada = false;
+
+// Injeta ícones SVG autorais no shell estático
+document.getElementById('brand-mark-slot')!.innerHTML = marcaParanaSvg(32);
+document.getElementById('pass-icone-slot')!.innerHTML = uiIconSvg('passport', 16);
+document.getElementById('ico-gps')!.innerHTML = uiIconSvg('gps', 15);
+document.getElementById('ico-compass')!.innerHTML = uiIconSvg('compass', 15);
+document.getElementById('ico-satelite')!.innerHTML = uiIconSvg('satellite', 15);
+document.getElementById('ico-layers')!.innerHTML = uiIconSvg('layers', 15);
+document.getElementById('ico-recolher')!.innerHTML = uiIconSvg('back', 15);
+document.getElementById('ico-reabrir')!.innerHTML = uiIconSvg('list', 15);
+document.getElementById('btn-fechar-boas-vindas')!.innerHTML = uiIconSvg('close', 15);
+document.getElementById('tab-roteiros')!.textContent = `Roteiros (${ROTEIROS.length})`;
+
+// Toast no Top Layer via Popover API
+let toastTimer: number | undefined;
+function mostrarToast(msg: string): void {
+  if (!msg) return;
+  elToast.textContent = msg;
+  const temPopover = typeof elToast.showPopover === 'function';
+  if (temPopover) {
+    try {
+      if (elToast.matches(':popover-open')) elToast.hidePopover();
+      elToast.showPopover();
+    } catch {
+      // fallback de classe
+    }
+  }
+  elToast.classList.add('is-visible');
+  window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => {
+    elToast.classList.remove('is-visible');
+    if (temPopover) {
+      try {
+        if (elToast.matches(':popover-open')) elToast.hidePopover();
+      } catch {
+        // silencioso
+      }
+    }
+  }, 3400);
+}
+
+// Estado unificado da sidebar flutuante no desktop com `inert` e `aria-hidden` reais
+function isSidebarVisivelDesktop(): boolean {
+  if (window.innerWidth < 960) return false;
+  return (
+    !elPainelLateral.classList.contains('is-collapsed-desktop') &&
+    !elPainelLateral.classList.contains('is-auto-hidden')
+  );
+}
+
+function sincronizarEstadoSidebar(): void {
+  const isDesktop = window.innerWidth >= 960;
+  const fichaAberta = ficha.estaAberta();
+
+  if (!isDesktop) {
+    elPainelLateral.classList.remove('is-auto-hidden');
+    elWorkspace.classList.remove('is-sidebar-visivel');
+    elBtnReabrirPainel.hidden = true;
+    // Em mobile, só aplica inert se ficha estiver aberta (FichaAtrativo gerencia mobile trap)
+    if (!fichaAberta) {
+      elPainelLateral.inert = false;
+      elPainelLateral.removeAttribute('aria-hidden');
+    }
+    return;
+  }
+
+  const deveAutoOcultar = fichaAberta && window.innerWidth < LIMITE_AUTO_RECOLHER_SIDEBAR;
+  elPainelLateral.classList.toggle('is-auto-hidden', deveAutoOcultar);
+  elPainelLateral.classList.toggle('is-collapsed-desktop', estado.painelRecolhidoDesktop);
+
+  const visivel = isSidebarVisivelDesktop();
+  elWorkspace.classList.toggle('is-sidebar-visivel', visivel);
+  elBtnReabrirPainel.hidden = visivel;
+  elPainelLateral.inert = !visivel;
+  elPainelLateral.setAttribute('aria-hidden', String(!visivel));
+}
+
+// Lazy loaders com proteção single-flight + try/catch offline
+let passaporteModalPromise: Promise<import('./components/PassaporteModal').PassaporteModal> | null = null;
+let comturModalPromise: Promise<import('./components/PortfolioComturModal').PortfolioComturModal> | null = null;
+let galeriaModalPromise: Promise<import('./components/GaleriaModal').GaleriaModal> | null = null;
+
+async function abrirPassaporte(): Promise<void> {
+  try {
+    if (!passaporteModalPromise) {
+      passaporteModalPromise = import('./components/PassaporteModal').then(
+        ({ PassaporteModal }) =>
+          new PassaporteModal(
+            elDialogPassaporte,
+            (atrativo) => selecionarAtrativo(atrativo, true),
+            () => void abrirSobre('parceiros'),
+            mostrarToast,
+          ),
+      );
+    }
+    const inst = await passaporteModalPromise;
+    inst.abrir(estado.passaporte);
+  } catch {
+    passaporteModalPromise = null;
+    mostrarToast('Não foi possível abrir o Passaporte offline. Verifique sua conexão e tente novamente.');
+  }
+}
+
+async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<void> {
+  try {
+    if (!comturModalPromise) {
+      comturModalPromise = import('./components/PortfolioComturModal').then(
+        ({ PortfolioComturModal }) => new PortfolioComturModal(elDialogComtur, mostrarToast),
+      );
+    }
+    const inst = await comturModalPromise;
+    inst.abrir(aba, assunto);
+  } catch {
+    comturModalPromise = null;
+    mostrarToast('Não foi possível abrir esta janela offline. Verifique sua conexão e tente novamente.');
+  }
+}
+
+async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<void> {
+  try {
+    if (!galeriaModalPromise) {
+      galeriaModalPromise = import('./components/GaleriaModal').then(
+        ({ GaleriaModal }) =>
+          new GaleriaModal(
+            elDialogGaleria,
+            (atrativo) => selecionarAtrativo(atrativo, true),
+            (assunto) => void abrirSobre('colaborar', assunto || ''),
+          ),
+      );
+    }
+    const inst = await galeriaModalPromise;
+    inst.abrir(fotoInicial);
+  } catch {
+    galeriaModalPromise = null;
+    mostrarToast('Não foi possível abrir a Galeria offline. Verifique sua conexão e tente novamente.');
+  }
+}
+
+function sincronizarControlesSatelite(ativo: boolean): void {
+  estado.modoSatelite = ativo;
+  elMapaPalco.classList.toggle('is-satelite', ativo);
+  const btnSat = document.getElementById('btn-satelite') as HTMLButtonElement | null;
+  if (btnSat) {
+    btnSat.classList.toggle('is-active', ativo);
+    btnSat.setAttribute('aria-pressed', String(ativo));
+    btnSat.title = ativo
+      ? 'Voltar ao Mapa Atlas do Paraná'
+      : 'Alternar para Visão de Satélite com rodovias, ruas e nomes';
+  }
+}
+
+const mapa = new MapaInterativo({
+  container: elMapaContainer,
+  onSelecionarAtrativo: (atrativo) => selecionarAtrativo(atrativo, true),
+  isSidebarVisivelDesktop,
+  onAviso: mostrarToast,
+  onSateliteAlterado: (ativo) => {
+    sincronizarControlesSatelite(ativo);
+    atualizarUrl(false);
+  },
+  onErroCamada: (camada) => {
+    const id = camada === 'mesorregioes' ? 'chk-mesorregioes' : 'chk-rios';
+    const chk = document.getElementById(id) as HTMLInputElement | null;
+    if (chk) chk.checked = false;
+  },
+});
+
+function fecharFichaLimpa(atualizarHistorico = true, sincronizar = true): void {
+  estado.atrativoSelecionadoId = null;
+  elMapaControles.classList.remove('is-shifted');
+  elMapaPalco.classList.remove('is-ficha-aberta');
+  elPainelLateral.classList.remove('is-auto-hidden');
+  // Libera `inert` da sidebar ANTES de ficha.fechar() devolver o foco!
+  if (window.innerWidth >= 960 && !estado.painelRecolhidoDesktop) {
+    elPainelLateral.inert = false;
+    elPainelLateral.setAttribute('aria-hidden', 'false');
+  }
+  ficha.fechar();
+  sincronizarEstadoSidebar();
+  atualizarSelecaoCards();
+  if (sincronizar) sincronizarMapa();
+  if (atualizarHistorico) atualizarUrl(false);
+}
+
+const ficha = new FichaAtrativo(elFichaDrawer, {
+  onFechar: () => fecharFichaLimpa(true),
+  onAlternarCarimbo: (atrativoId) => {
+    const res = alternarCarimbo(estado.passaporte, atrativoId);
+    estado.passaporte = res.estado;
+    const atrativo = ATRATIVOS_POR_ID.get(atrativoId);
+    ficha.atualizarEstadoCarimbo(res.carimbado, estado.passaporte.visitados[atrativoId]);
+    atualizarContadorPassaporte();
+    sincronizarMapa();
+    atualizarCarimboCardInPlace(atrativoId, res.carimbado);
+    if (estado.abaPainel === 'roteiros') renderizarAbaRoteiros();
+    mostrarToast(
+      res.carimbado
+        ? `Carimbo adicionado: ${atrativo?.nomeCurto || 'Lugar visitado'}!`
+        : `Carimbo removido de ${atrativo?.nomeCurto || 'atrativo'}.`,
+    );
+  },
+  onAbrirColaboracao: (assunto) => {
+    void abrirSobre('colaborar', assunto || '');
+  },
+  onAbrirAgenda2030: () => {
+    void abrirSobre('agenda2030');
+  },
+  onAbrirLightbox: (foto) => {
+    void abrirGaleria(foto);
+  },
+  onToast: mostrarToast,
+});
+
+function roteiroAtivo(): Roteiro | null {
+  if (!estado.roteiroAtivoId) return null;
+  return ROTEIROS.find((r) => r.id === estado.roteiroAtivoId) || null;
+}
+
+function normalizarTexto(s: string): string {
+  return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+const INDICE_BUSCA = new Map<string, string>(
+  ATRATIVOS.map((a) => [
+    a.id,
+    normalizarTexto(
+      `${a.nome} ${a.nomeCurto} ${a.cidade} ${REGIOES_POR_ID.get(a.regiao)?.nome || ''} ${a.subtipo || ''} ${a.imperdivel || ''} ${a.resumo} ${a.endereco} ${a.seloEspecial || ''} ${a.faixaPreco || ''}`,
+    ),
+  ]),
+);
+
+const ORDEM_REGIOES_VITRINE: RegiaoId[] = [
+  'fronteira-iguacu',
+  'curitiba-rmc',
+  'campos-gerais',
+  'norte-cafe',
+  'centro-sul',
+  'oeste-aguas',
+];
+
+function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
+  const filas = new Map<RegiaoId, Atrativo[]>();
+  for (const r of ORDEM_REGIOES_VITRINE) filas.set(r, []);
+  for (const a of lista) {
+    const f = filas.get(a.regiao);
+    if (f) f.push(a);
+  }
+  const saida: Atrativo[] = [];
+  let adicionou = true;
+  while (adicionou) {
+    adicionou = false;
+    for (const r of ORDEM_REGIOES_VITRINE) {
+      const f = filas.get(r);
+      if (f && f.length > 0) {
+        saida.push(f.shift()!);
+        adicionou = true;
+      }
+    }
+  }
+  return saida;
+}
+
+function filtrarAtrativos(): Atrativo[] {
+  const termo = normalizarTexto(estado.busca.trim());
+  const lista = ATRATIVOS.filter((a) => {
+    if (estado.categoriaAtiva !== 'todas' && a.categoria !== estado.categoriaAtiva) return false;
+    if (estado.regiaoAtiva !== 'todas' && a.regiao !== estado.regiaoAtiva) return false;
+    if (estado.momentoAtivo !== 'todos' && !a.momentos.includes(estado.momentoAtivo)) return false;
+    if (termo) {
+      const alvo = INDICE_BUSCA.get(a.id) || '';
+      if (!alvo.includes(termo)) return false;
+    }
+    return true;
+  });
+
+  if (estado.ordenarPorDistancia && estado.coordsUsuario) {
+    const origem = estado.coordsUsuario;
+    return [...lista].sort((a, b) => distanciaKm(origem, a.coords) - distanciaKm(origem, b.coords));
+  }
+
+  // Usa Set O(1) pré-computado em vez de scan linear de FOTOS dentro do sort
+  if (!termo) {
+    const ordenado = [...lista].sort((a, b) => {
+      const score = (x: Atrativo) => (ATRATIVOS_COM_FOTO.has(x.id) ? 2 : 0) + (x.destaque ? 3 : 0);
+      return score(b) - score(a);
+    });
+    // Quando exibindo o estado inteiro (Todas), intercala destaques entre as 6 regiões na primeira dobra!
+    if (estado.regiaoAtiva === 'todas') {
+      return intercalarPorRegiao(ordenado);
+    }
+    return ordenado;
+  }
+
+  return lista;
+}
+
+function sincronizarMapa(): void {
+  const roteiro = roteiroAtivo();
+  const visiveis = roteiro ? ATRATIVOS : filtrarAtrativos();
+  mapa.atualizarMarcadores(visiveis, estado.passaporte.visitados, roteiro, estado.atrativoSelecionadoId);
+  renderizarBannerRoteiro(roteiro);
+}
+
+function selecionarAtrativo(atrativo: Atrativo, voar = true, empurrarHistorico = true): void {
+  estado.atrativoSelecionadoId = atrativo.id;
+  if (window.innerWidth < 960) {
+    definirSheetMobile(false);
+  }
+  elMapaControles.classList.add('is-shifted');
+  elMapaPalco.classList.add('is-ficha-aberta');
+  const dataCarimbo = estado.passaporte.visitados[atrativo.id];
+  ficha.abrir(atrativo, Boolean(dataCarimbo), dataCarimbo, estado.coordsUsuario);
+  sincronizarEstadoSidebar();
+  atualizarSelecaoCards();
+  sincronizarMapa();
+  if (voar) mapa.voarParaAtrativo(atrativo, true);
+  atualizarUrl(empurrarHistorico);
+}
+
+function ativarRoteiro(roteiroId: string | null, atualizarHist = true): void {
+  estado.roteiroAtivoId = roteiroId;
+  const r = roteiroAtivo();
+  if (r) {
+    estado.categoriaAtiva = 'todas';
+    estado.regiaoAtiva = 'todas';
+    estado.momentoAtivo = 'todos';
+    estado.busca = '';
+    if (window.innerWidth < 960) {
+      definirSheetMobile(false);
+    }
+    sincronizarMapa();
+    mapa.enquadrarRoteiro(r, ficha.estaAberta());
+    mostrarToast(`Roteiro ativo: ${r.nome} (${r.paradas.length} paradas · ${r.distanciaAprox})`);
+  } else {
+    sincronizarMapa();
+  }
+  renderizarBarraRegioes();
+  if (estado.abaPainel === 'roteiros') {
+    renderizarAbaRoteiros();
+    if (r) {
+      window.requestAnimationFrame(() => {
+        const cardAtivo = elPainelConteudo.querySelector<HTMLElement>('.roteiro-card.is-active');
+        if (cardAtivo) {
+          elPainelConteudo.scrollTop = Math.max(0, cardAtivo.offsetTop - 10);
+        }
+      });
+    }
+  } else {
+    montarAbaExplorar();
+  }
+  if (atualizarHist) atualizarUrl(true);
+}
+
+async function solicitarLocalizacaoUsuario(): Promise<void> {
+  mostrarToast('Localizando sua posição...');
+  const res = await mapa.centralizarUsuario();
+  if (res.coords) {
+    estado.coordsUsuario = res.coords;
+    estado.ordenarPorDistancia = true;
+    atualizarChipsExplorar();
+    atualizarListaExplorarSeAtiva();
+  }
+  mostrarToast(res.mensagem);
+}
+
+function atualizarContadorPassaporte(): void {
+  const qtd = Object.keys(estado.passaporte.visitados).filter((id) => ATRATIVOS_POR_ID.has(id)).length;
+  elContadorPassaporte.textContent = String(qtd);
+}
+
+function atualizarSelecaoCards(): void {
+  elPainelConteudo.querySelectorAll<HTMLButtonElement>('[data-card-id]').forEach((btn) => {
+    btn.classList.toggle('is-selected', btn.dataset.cardId === estado.atrativoSelecionadoId);
+  });
+}
+
+function atualizarCarimboCardInPlace(atrativoId: string, carimbado: boolean): void {
+  if (estado.abaPainel !== 'explorar') return;
+  const card = elPainelConteudo.querySelector<HTMLButtonElement>(`[data-card-id="${CSS.escape(atrativoId)}"]`);
+  if (!card) return;
+  const thumb = card.querySelector<HTMLElement>('.atrativo-thumb');
+  if (!thumb) return;
+  const existente = thumb.querySelector('.thumb-carimbo');
+  if (carimbado && !existente) {
+    thumb.insertAdjacentHTML(
+      'beforeend',
+      `<span class="thumb-carimbo" title="Carimbado no Passaporte">${uiIconSvg('check', 12)}</span>`,
+    );
+  } else if (!carimbado && existente) {
+    existente.remove();
+  }
+}
+
+function definirSheetMobile(expandido: boolean): void {
+  estado.sheetExpandidoMobile = expandido;
+  elPainelLateral.classList.toggle('is-expanded', expandido);
+  elBtnToggleSheet.setAttribute('aria-expanded', String(expandido));
+  // Renderiza a lista Explorar no mobile somente quando o usuário abre a gaveta (0 rajada de imagens no boot!)
+  if (expandido && !listaMobileRenderizada && estado.abaPainel === 'explorar') {
+    listaMobileRenderizada = true;
+    atualizarListaExplorarSeAtiva();
+  }
+}
+
+function renderizarBarraRegioes(): void {
+  elBarraRegioes.innerHTML = `
+    <button
+      type="button"
+      class="regiao-pill ${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId ? 'is-active' : ''}"
+      aria-pressed="${estado.regiaoAtiva === 'todas' && !estado.roteiroAtivoId}"
+      data-regiao="todas"
+    >
+      Todas (${ATRATIVOS.length})
+    </button>
+    ${REGIOES.map((r) => {
+      const ativo = estado.regiaoAtiva === r.id;
+      return `
+        <button
+          type="button"
+          class="regiao-pill ${ativo ? 'is-active' : ''}"
+          aria-pressed="${ativo}"
+          data-regiao="${r.id}"
+          style="--reg-cor: ${r.cor}"
+        >
+          <span class="regiao-dot" style="background:${r.cor}" aria-hidden="true"></span>
+          ${escapeHtml(r.nomeCurto)}
+        </button>`;
+    }).join('')}
+  `;
+
+  elBarraRegioes.querySelectorAll<HTMLButtonElement>('[data-regiao]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.regiao as RegiaoId | 'todas';
+      estado.roteiroAtivoId = null;
+      estado.regiaoAtiva = id;
+      estado.abaPainel = 'explorar';
+      atualizarAbasPainelUI();
+      renderizarBarraRegioes();
+      montarAbaExplorar();
+      sincronizarMapa();
+      atualizarUrl(false);
+      if (id === 'todas') {
+        mapa.resetarVisao(ficha.estaAberta());
+      } else {
+        const reg = REGIOES_POR_ID.get(id);
+        if (reg) mapa.voarParaRegiao(reg, ficha.estaAberta());
+      }
+    });
+  });
+}
+
+function renderizarBannerRoteiro(roteiro: Roteiro | null): void {
+  if (!roteiro) {
+    elRoteiroBanner.hidden = true;
+    elRoteiroBanner.innerHTML = '';
+    return;
+  }
+  elRoteiroBanner.hidden = false;
+  elRoteiroBanner.style.setProperty('--rot-cor', roteiro.cor);
+  elRoteiroBanner.innerHTML = `
+    <div class="roteiro-banner-info">
+      <span class="roteiro-banner-kicker">${roteiro.paradas.length} paradas · ${escapeHtml(roteiro.distanciaAprox)} · ${escapeHtml(roteiro.duracao)}</span>
+      <strong>${escapeHtml(roteiro.nome)}</strong>
+    </div>
+    <button type="button" class="roteiro-banner-sair" id="btn-limpar-roteiro" aria-label="Sair do roteiro ativo">
+      ${uiIconSvg('close', 14)} Limpar
+    </button>
+  `;
+  elRoteiroBanner.querySelector('#btn-limpar-roteiro')?.addEventListener('click', () => ativarRoteiro(null));
+}
+
+function atualizarAbasPainelUI(): void {
+  const tabs = document.querySelectorAll<HTMLButtonElement>('[data-painel-tab]');
+  tabs.forEach((btn) => {
+    const ativo = btn.dataset.painelTab === estado.abaPainel;
+    btn.classList.toggle('is-active', ativo);
+    btn.setAttribute('aria-selected', String(ativo));
+    btn.tabIndex = ativo ? 0 : -1;
+  });
+  elPainelConteudo.setAttribute('aria-labelledby', `tab-${estado.abaPainel}`);
+}
+
+function formatarRegiaoCard(cidade: string, regiaoCurta: string): string {
+  if (cidade === 'Curitiba' && regiaoCurta === 'Curitiba & RMC') return 'RMC';
+  if (cidade === 'Foz do Iguaçu' && regiaoCurta === 'Foz & Fronteira') return 'Fronteira';
+  return regiaoCurta;
+}
+
+function montarAbaExplorar(): void {
+  elPainelConteudo.innerHTML = `
+    <div class="explorar-filtros">
+      <label class="busca-wrap">
+        <span class="sr-only">Buscar cidades e lugares no Paraná</span>
+        <span class="busca-icone" aria-hidden="true">${uiIconSvg('search', 15)}</span>
+        <input type="search" id="input-busca" autocomplete="off" placeholder="Buscar cidade, parque, museu, café..." />
+      </label>
+
+      <div class="filtros-cat" id="filtros-cat" role="group" aria-label="Filtrar por categoria"></div>
+      <div class="filtros-momento" id="filtros-momento" role="group" aria-label="Filtrar por momento ou proximidade"></div>
+      <div id="regiao-resumo-slot"></div>
+    </div>
+
+    <div class="lista-meta" id="lista-meta"></div>
+    <div class="atrativos-lista" id="atrativos-lista"></div>
+  `;
+
+  const inputBusca = elPainelConteudo.querySelector<HTMLInputElement>('#input-busca')!;
+  inputBusca.value = estado.busca;
+
+  let debounceLista: number | undefined;
+  let debounceMapa: number | undefined;
+  inputBusca.addEventListener('input', () => {
+    estado.busca = inputBusca.value;
+    if (estado.roteiroAtivoId) {
+      estado.roteiroAtivoId = null;
+      renderizarBarraRegioes();
+      atualizarUrl(false);
+    }
+    window.clearTimeout(debounceLista);
+    debounceLista = window.setTimeout(() => atualizarListaExplorarSeAtiva(), 85);
+    window.clearTimeout(debounceMapa);
+    debounceMapa = window.setTimeout(() => sincronizarMapa(), 150);
+  });
+
+  const elLista = elPainelConteudo.querySelector<HTMLElement>('#atrativos-lista')!;
+  elLista.addEventListener('click', (ev) => {
+    const btnCard = (ev.target as HTMLElement | null)?.closest<HTMLButtonElement>('[data-card-id]');
+    if (!btnCard) return;
+    const a = ATRATIVOS_POR_ID.get(btnCard.dataset.cardId || '');
+    if (a) selecionarAtrativo(a, true);
+  });
+
+  elLista.addEventListener(
+    'error',
+    (ev) => {
+      const alvo = ev.target;
+      if (!(alvo instanceof HTMLImageElement)) return;
+      const box = alvo.closest<HTMLElement>('.atrativo-thumb');
+      if (!box) return;
+      const cat = (box.dataset.thumbCat as CategoriaId) || 'patrimonio';
+      box.classList.add('is-monograma');
+      alvo.remove();
+      box.insertAdjacentHTML('afterbegin', `<span class="atrativo-thumb-icone">${iconeCategoriaSvg(cat, 24)}</span>`);
+    },
+    true,
+  );
+
+  atualizarChipsExplorar();
+  atualizarListaExplorarSeAtiva();
+}
+
+function atualizarChipsExplorar(): void {
+  const elCat = elPainelConteudo.querySelector<HTMLElement>('#filtros-cat');
+  const elMom = elPainelConteudo.querySelector<HTMLElement>('#filtros-momento');
+  const elReg = elPainelConteudo.querySelector<HTMLElement>('#regiao-resumo-slot');
+  if (!elCat || !elMom || !elReg) return;
+
+  elCat.innerHTML = `
+    <button type="button" class="chip-cat ${estado.categoriaAtiva === 'todas' ? 'is-active' : ''}" aria-pressed="${estado.categoriaAtiva === 'todas'}" data-cat="todas">
+      Tudo
+    </button>
+    ${CATEGORIAS.map((c) => {
+      const ativo = estado.categoriaAtiva === c.id;
+      return `
+        <button type="button" class="chip-cat ${ativo ? 'is-active' : ''}" aria-pressed="${ativo}" data-cat="${c.id}" style="--chip-cor: ${c.cor}">
+          ${iconeCategoriaSvg(c.id, 13)} ${escapeHtml(c.nomeCurto)}
+        </button>`;
+    }).join('')}
+  `;
+
+  elMom.innerHTML = `
+    <button type="button" class="chip-momento ${estado.ordenarPorDistancia ? 'is-active' : ''}" aria-pressed="${estado.ordenarPorDistancia}" data-ordenar-dist>
+      ${uiIconSvg('gps', 13)} Perto de mim
+    </button>
+    ${MOMENTOS_OPCOES.map((m) => {
+      const ativo = estado.momentoAtivo === m.id;
+      return `
+        <button type="button" class="chip-momento ${ativo ? 'is-active' : ''}" aria-pressed="${ativo}" data-momento="${m.id}">
+          ${uiIconSvg(m.icone, 13)} ${escapeHtml(m.label)}
+        </button>`;
+    }).join('')}
+  `;
+
+  const regiaoObj = estado.regiaoAtiva !== 'todas' ? REGIOES_POR_ID.get(estado.regiaoAtiva) : null;
+  elReg.innerHTML = regiaoObj
+    ? `
+      <div class="regiao-resumo-box">
+        <div class="regiao-resumo-topo">
+          <strong>${escapeHtml(regiaoObj.nome)}</strong>
+          <button type="button" data-limpar-regiao>Ver todas as regiões</button>
+        </div>
+        <p>${escapeHtml(regiaoObj.resumo)}</p>
+      </div>`
+    : '';
+
+  elCat.querySelectorAll<HTMLButtonElement>('[data-cat]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      estado.categoriaAtiva = btn.dataset.cat as CategoriaId | 'todas';
+      const limpouRota = Boolean(estado.roteiroAtivoId);
+      estado.roteiroAtivoId = null;
+      if (limpouRota) renderizarBarraRegioes();
+      atualizarChipsExplorar();
+      atualizarListaExplorarSeAtiva();
+      sincronizarMapa();
+      atualizarUrl(false);
+    });
+  });
+
+  elMom.querySelectorAll<HTMLButtonElement>('[data-momento]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.momento as MomentoTag;
+      estado.momentoAtivo = estado.momentoAtivo === val ? 'todos' : val;
+      const limpouRota = Boolean(estado.roteiroAtivoId);
+      estado.roteiroAtivoId = null;
+      if (limpouRota) renderizarBarraRegioes();
+      atualizarChipsExplorar();
+      atualizarListaExplorarSeAtiva();
+      sincronizarMapa();
+      atualizarUrl(false);
+    });
+  });
+
+  elMom.querySelector('[data-ordenar-dist]')?.addEventListener('click', () => {
+    if (!estado.coordsUsuario) {
+      void solicitarLocalizacaoUsuario();
+      return;
+    }
+    estado.ordenarPorDistancia = !estado.ordenarPorDistancia;
+    atualizarChipsExplorar();
+    atualizarListaExplorarSeAtiva();
+  });
+
+  elReg.querySelector('[data-limpar-regiao]')?.addEventListener('click', () => {
+    estado.regiaoAtiva = 'todas';
+    renderizarBarraRegioes();
+    atualizarChipsExplorar();
+    atualizarListaExplorarSeAtiva();
+    sincronizarMapa();
+    mapa.resetarVisao(ficha.estaAberta());
+    atualizarUrl(false);
+  });
+}
+
+function atualizarListaExplorarSeAtiva(): void {
+  if (estado.abaPainel !== 'explorar') return;
+  const elMeta = elPainelConteudo.querySelector<HTMLElement>('#lista-meta');
+  const elLista = elPainelConteudo.querySelector<HTMLElement>('#atrativos-lista');
+  if (!elMeta || !elLista) return;
+
+  const filtrados = filtrarAtrativos();
+  elMobileSheetLabel.textContent = `Explorar ${filtrados.length} de ${ATRATIVOS.length} lugares`;
+
+  // No mobile recolhido, evita injetar 108 <img> atrás do mapa (elimina rajada de downloads no boot mobile!)
+  if (window.innerWidth < 960 && !estado.sheetExpandidoMobile && !listaMobileRenderizada) {
+    elLista.innerHTML = '';
+    return;
+  }
+  listaMobileRenderizada = true;
+
+  const temFiltro =
+    Boolean(estado.busca.trim()) ||
+    estado.categoriaAtiva !== 'todas' ||
+    estado.regiaoAtiva !== 'todas' ||
+    estado.momentoAtivo !== 'todos';
+
+  elMeta.innerHTML = `
+    <span><strong>${filtrados.length}</strong> ${filtrados.length === 1 ? 'lugar' : 'lugares'}${estado.ordenarPorDistancia ? ' · por proximidade' : ''}</span>
+    ${
+      temFiltro
+        ? '<button type="button" class="link-limpar" id="btn-limpar-filtros">Limpar filtros</button>'
+        : '<button type="button" class="link-limpar" id="btn-sugerir-lugar">+ Sugerir lugar</button>'
+    }
+  `;
+
+  elLista.innerHTML =
+    filtrados.length > 0
+      ? filtrados
+          .map((a) => {
+            const cat = CATEGORIAS_POR_ID.get(a.categoria);
+            const reg = REGIOES_POR_ID.get(a.regiao);
+            const foto = fotoDoAtrativo(a);
+            const carimbado = Boolean(estado.passaporte.visitados[a.id]);
+            const cor = cat?.cor || '#1B5E42';
+            const corClara = cat?.corClara || '#E9F3EE';
+            const dist = estado.coordsUsuario
+              ? formatarDistancia(distanciaKm(estado.coordsUsuario, a.coords))
+              : null;
+            const regRotulo = formatarRegiaoCard(a.cidade, reg?.nomeCurto || a.regiao);
+
+            return `
+              <button type="button" class="atrativo-card ${estado.atrativoSelecionadoId === a.id ? 'is-selected' : ''}" data-card-id="${escapeHtml(a.id)}">
+                <div class="atrativo-thumb ${foto ? '' : 'is-monograma'}" data-thumb-cat="${a.categoria}" style="--cat-cor: ${cor}; --cat-clara: ${corClara}">
+                  ${
+                    foto
+                      ? `<img src="./${escapeHtml(thumbDaFoto(foto))}" alt="" width="72" height="72" loading="lazy" decoding="async" style="object-position: ${escapeHtml(foto.objectPosition || 'center center')}" />`
+                      : `<span class="atrativo-thumb-icone">${iconeCategoriaSvg(a.categoria, 24)}</span>`
+                  }
+                  ${carimbado ? `<span class="thumb-carimbo" title="Carimbado no Passaporte">${uiIconSvg('check', 12)}</span>` : ''}
+                </div>
+                <div class="atrativo-card-body">
+                  <div class="atrativo-card-top">
+                    <span class="card-cat-dot" style="background: ${cor}" aria-hidden="true"></span>
+                    <span class="card-cidade">${escapeHtml(a.cidade)}</span>
+                    <span class="card-regiao">· ${escapeHtml(regRotulo)}</span>
+                    ${dist ? `<span class="card-dist mono-inline">· ${escapeHtml(dist)}</span>` : ''}
+                  </div>
+                  <h3>${escapeHtml(a.nomeCurto)}</h3>
+                  <p>${escapeHtml(a.resumo)}</p>
+                  <div class="atrativo-card-foot">
+                    <span>${escapeHtml(a.subtipo || a.acesso)}</span>
+                    ${
+                      a.faixaPreco && a.faixaPreco !== (a.subtipo || a.acesso)
+                        ? `<span class="card-preco-badge mono-inline">· ${escapeHtml(a.faixaPreco)}</span>`
+                        : ''
+                    }
+                    <span>· ${escapeHtml(a.tempoVisita)}</span>
+                  </div>
+                </div>
+              </button>
+            `;
+          })
+          .join('')
+      : `<div class="lista-vazia">
+          <p>Nenhum lugar combina com esses filtros agora.</p>
+          <button type="button" class="btn-secundario" id="btn-reset-vazio">Mostrar todos os ${ATRATIVOS.length} lugares</button>
+        </div>`;
+
+  const limparTodosFiltros = () => {
+    estado.busca = '';
+    estado.categoriaAtiva = 'todas';
+    estado.regiaoAtiva = 'todas';
+    estado.momentoAtivo = 'todos';
+    estado.roteiroAtivoId = null;
+    renderizarBarraRegioes();
+    montarAbaExplorar();
+    sincronizarMapa();
+    mapa.resetarVisao(ficha.estaAberta());
+    atualizarUrl(false);
+  };
+
+  elMeta.querySelector('#btn-limpar-filtros')?.addEventListener('click', limparTodosFiltros);
+  elLista.querySelector('#btn-reset-vazio')?.addEventListener('click', limparTodosFiltros);
+  elMeta.querySelector('#btn-sugerir-lugar')?.addEventListener('click', () => {
+    void abrirSobre('colaborar', 'Sugestão de novo lugar ou cidade no Paraná');
+  });
+}
+
+function renderizarAbaRoteiros(): void {
+  const estaduaisQtd = ROTEIROS.filter((r) => r.escala === 'estadual').length;
+  const regionaisQtd = ROTEIROS.filter((r) => r.escala === 'regional').length;
+  const filtrados =
+    estado.filtroEscalaRoteiro === 'todos'
+      ? ROTEIROS
+      : ROTEIROS.filter((r) => r.escala === estado.filtroEscalaRoteiro);
+
+  elMobileSheetLabel.textContent = `${ROTEIROS.length} rotas prontas pelo Paraná`;
+
+  elPainelConteudo.innerHTML = `
+    <div class="roteiros-intro">
+      <p>Rotas integrando o Paraná de leste a oeste e circuitos regionais prontos. Trace no mapa ou abra direto no Google Maps:</p>
+      <div class="roteiros-escala-filtros" role="group" aria-label="Filtrar por escala da rota">
+        <button type="button" class="chip-mini ${estado.filtroEscalaRoteiro === 'todos' ? 'is-active' : ''}" aria-pressed="${estado.filtroEscalaRoteiro === 'todos'}" data-escala="todos">
+          Todas (${ROTEIROS.length})
+        </button>
+        <button type="button" class="chip-mini ${estado.filtroEscalaRoteiro === 'estadual' ? 'is-active' : ''}" aria-pressed="${estado.filtroEscalaRoteiro === 'estadual'}" data-escala="estadual">
+          Estaduais (${estaduaisQtd})
+        </button>
+        <button type="button" class="chip-mini ${estado.filtroEscalaRoteiro === 'regional' ? 'is-active' : ''}" aria-pressed="${estado.filtroEscalaRoteiro === 'regional'}" data-escala="regional">
+          Regionais (${regionaisQtd})
+        </button>
+      </div>
+    </div>
+    <div class="roteiros-lista">
+      ${filtrados.map((r) => {
+        const ativo = estado.roteiroAtivoId === r.id;
+        const concluidas = r.paradas.filter((id) => Boolean(estado.passaporte.visitados[id])).length;
+        const ehEstadual = r.escala === 'estadual';
+        const etiquetaEscala = ehEstadual
+          ? `Rota Estadual · ${r.cidades.length} cidades`
+          : r.cidades.length > 1
+            ? `Circuito Regional · ${r.cidades.length} cidades`
+            : `Circuito · ${r.cidades[0] || 'Regional'}`;
+
+        return `
+          <article class="roteiro-card ${ativo ? 'is-active' : ''}" style="--rot-cor: ${r.cor}">
+            <div class="roteiro-topo-badges">
+              <span class="roteiro-escala-badge ${ehEstadual ? 'is-estadual' : 'is-regional'}">${escapeHtml(etiquetaEscala)}</span>
+            </div>
+            <div class="roteiro-meta-linha mono-inline">
+              <span>${escapeHtml(r.duracao)}</span>
+              <span>· ${escapeHtml(r.distanciaAprox)}</span>
+            </div>
+            <h3>${escapeHtml(r.nome)}</h3>
+            <p class="roteiro-sub">${escapeHtml(r.subtitulo)}</p>
+            <p class="roteiro-desc">${escapeHtml(r.descricao)}</p>
+            ${
+              ativo && r.avisoPratico
+                ? `<p class="roteiro-aviso-box">${escapeHtml(r.avisoPratico)}</p>`
+                : ''
+            }
+            <div class="roteiro-foot">
+              <span class="roteiro-prog mono-inline">${concluidas}/${r.paradas.length} carimbadas</span>
+              <div class="roteiro-btns">
+                <button
+                  type="button"
+                  class="btn-icone-discreto"
+                  data-share-roteiro="${escapeHtml(r.id)}"
+                  title="Compartilhar roteiro (WhatsApp ou menu do dispositivo)"
+                  aria-label="Compartilhar roteiro ${escapeHtml(r.nome)}"
+                >
+                  ${uiIconSvg('share', 15)}
+                </button>
+                <a
+                  class="btn-icone-discreto"
+                  href="${escapeHtml(urlRoteiroGoogleMaps(r))}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Abrir sequência no Google Maps"
+                  aria-label="Abrir rota de ${escapeHtml(r.nome)} no Google Maps"
+                >
+                  ${uiIconSvg('route', 15)}
+                </a>
+                <button type="button" class="${ativo ? 'btn-secundario' : 'btn-primario'} btn-sm" data-roteiro-btn="${escapeHtml(r.id)}">
+                  ${ativo ? 'Ocultar' : 'Traçar no mapa'}
+                </button>
+              </div>
+            </div>
+            ${
+              ativo
+                ? `<ol class="roteiro-paradas">
+                    ${r.paradas
+                      .map((id, idx) => {
+                        const p = ATRATIVOS_POR_ID.get(id);
+                        if (!p) return '';
+                        const ok = Boolean(estado.passaporte.visitados[id]);
+                        return `
+                          <li>
+                            <button type="button" data-ir-parada="${escapeHtml(p.id)}">
+                              <span class="parada-num mono-inline">${idx + 1}</span>
+                              <span class="parada-nome">${escapeHtml(p.nomeCurto)}${r.cidades.length > 1 ? ` <small class="parada-cid">· ${escapeHtml(p.cidade)}</small>` : ''}</span>
+                              ${ok ? `<span class="parada-ok" aria-label="Carimbado">${uiIconSvg('check', 14)}</span>` : ''}
+                            </button>
+                          </li>`;
+                      })
+                      .join('')}
+                  </ol>`
+                : ''
+            }
+          </article>
+        `;
+      }).join('')}
+    </div>
+  `;
+
+  elPainelConteudo.querySelectorAll<HTMLButtonElement>('[data-escala]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      estado.filtroEscalaRoteiro = (btn.dataset.escala as EscalaFiltro) || 'todos';
+      renderizarAbaRoteiros();
+    });
+  });
+
+  elPainelConteudo.querySelectorAll<HTMLButtonElement>('[data-share-roteiro]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const r = ROTEIROS.find((x) => x.id === btn.dataset.shareRoteiro);
+      if (!r) return;
+      const urlRoteiro = `${window.location.origin}${window.location.pathname}?roteiro=${encodeURIComponent(r.id)}`;
+      const textoShare = `Rota no Te Amo Paraná: ${r.nome} (${r.duracao}, ${r.distanciaAprox}) — ${r.subtitulo} ${urlRoteiro}`;
+      if (typeof navigator.share === 'function') {
+        try {
+          await navigator.share({
+            title: `${r.nome} — Te Amo Paraná`,
+            text: `${r.nome} (${r.duracao}, ${r.distanciaAprox}) — ${r.subtitulo}`,
+            url: urlRoteiro,
+          });
+          return;
+        } catch (err) {
+          if (err instanceof DOMException && err.name === 'AbortError') return;
+        }
+      }
+      window.open(urlWhatsAppTexto(textoShare), '_blank', 'noopener,noreferrer');
+    });
+  });
+
+  elPainelConteudo.querySelectorAll<HTMLButtonElement>('[data-roteiro-btn]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.roteiroBtn || '';
+      ativarRoteiro(estado.roteiroAtivoId === id ? null : id);
+    });
+  });
+
+  elPainelConteudo.querySelectorAll<HTMLButtonElement>('[data-ir-parada]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const a = ATRATIVOS_POR_ID.get(btn.dataset.irParada || '');
+      if (a) selecionarAtrativo(a, true);
+    });
+  });
+}
+
+function atualizarUrl(empurrarHistorico: boolean): void {
+  const url = new URL(window.location.href);
+  if (estado.atrativoSelecionadoId) url.searchParams.set('lugar', estado.atrativoSelecionadoId);
+  else url.searchParams.delete('lugar');
+
+  if (estado.roteiroAtivoId) url.searchParams.set('roteiro', estado.roteiroAtivoId);
+  else url.searchParams.delete('roteiro');
+
+  if (estado.regiaoAtiva !== 'todas') url.searchParams.set('regiao', estado.regiaoAtiva);
+  else url.searchParams.delete('regiao');
+
+  if (estado.modoSatelite) url.searchParams.set('satelite', '1');
+  else url.searchParams.delete('satelite');
+
+  const destino = url.toString();
+  if (destino === window.location.href) return;
+  const payload = {
+    lugar: estado.atrativoSelecionadoId,
+    roteiro: estado.roteiroAtivoId,
+    regiao: estado.regiaoAtiva,
+  };
+  if (empurrarHistorico) window.history.pushState(payload, '', destino);
+  else window.history.replaceState(payload, '', destino);
+}
+
+function inicializarEventosGlobais(): void {
+  const tabsPainel = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-painel-tab]'));
+  const ativarAbaPainel = (aba: AbaPainel, focar = false) => {
+    estado.abaPainel = aba;
+    atualizarAbasPainelUI();
+    if (aba === 'explorar') {
+      if (window.innerWidth < 960) listaMobileRenderizada = true;
+      montarAbaExplorar();
+    } else {
+      renderizarAbaRoteiros();
+    }
+    if (focar) {
+      document.getElementById(`tab-${aba}`)?.focus();
+    }
+    if (window.innerWidth < 960 && !estado.sheetExpandidoMobile) {
+      definirSheetMobile(true);
+    }
+  };
+
+  tabsPainel.forEach((btn, idx) => {
+    btn.addEventListener('click', () => ativarAbaPainel(btn.dataset.painelTab as AbaPainel));
+    btn.addEventListener('keydown', (ev) => {
+      if (ev.key === 'ArrowRight') {
+        ev.preventDefault();
+        ativarAbaPainel(tabsPainel[(idx + 1) % tabsPainel.length].dataset.painelTab as AbaPainel, true);
+      } else if (ev.key === 'ArrowLeft') {
+        ev.preventDefault();
+        ativarAbaPainel(
+          tabsPainel[(idx - 1 + tabsPainel.length) % tabsPainel.length].dataset.painelTab as AbaPainel,
+          true,
+        );
+      } else if (ev.key === 'Home') {
+        ev.preventDefault();
+        ativarAbaPainel(tabsPainel[0].dataset.painelTab as AbaPainel, true);
+      } else if (ev.key === 'End') {
+        ev.preventDefault();
+        ativarAbaPainel(tabsPainel[tabsPainel.length - 1].dataset.painelTab as AbaPainel, true);
+      }
+    });
+  });
+
+  // Recolher / reabrir painel flutuante no desktop mantendo `inert` sincronizado
+  document.getElementById('btn-recolher-painel')?.addEventListener('click', () => {
+    estado.painelRecolhidoDesktop = true;
+    sincronizarEstadoSidebar();
+    elBtnReabrirPainel.focus();
+  });
+
+  elBtnReabrirPainel.addEventListener('click', () => {
+    estado.painelRecolhidoDesktop = false;
+    elPainelLateral.classList.remove('is-collapsed-desktop', 'is-auto-hidden');
+    elWorkspace.classList.add('is-sidebar-visivel');
+    elBtnReabrirPainel.hidden = true;
+    elPainelLateral.inert = false;
+    elPainelLateral.setAttribute('aria-hidden', 'false');
+    document.getElementById(`tab-${estado.abaPainel}`)?.focus();
+  });
+
+  let resizeRaf: number | null = null;
+  window.addEventListener('resize', () => {
+    if (resizeRaf !== null) return;
+    resizeRaf = window.requestAnimationFrame(() => {
+      resizeRaf = null;
+      if (window.innerWidth >= 960 && !listaMobileRenderizada && estado.abaPainel === 'explorar') {
+        listaMobileRenderizada = true;
+        atualizarListaExplorarSeAtiva();
+      }
+      sincronizarEstadoSidebar();
+      ficha.sincronizarViewport();
+    });
+  });
+
+  let touchStartY = 0;
+  let ignorarProximoClick = false;
+
+  elBtnToggleSheet.addEventListener('click', () => {
+    if (ignorarProximoClick) {
+      ignorarProximoClick = false;
+      return;
+    }
+    definirSheetMobile(!estado.sheetExpandidoMobile);
+  });
+
+  elBtnToggleSheet.addEventListener(
+    'touchstart',
+    (ev) => {
+      touchStartY = ev.touches[0]?.clientY || 0;
+    },
+    { passive: true },
+  );
+
+  elBtnToggleSheet.addEventListener(
+    'touchend',
+    (ev) => {
+      const dy = (ev.changedTouches[0]?.clientY || 0) - touchStartY;
+      if (Math.abs(dy) > 30) {
+        ignorarProximoClick = true;
+        definirSheetMobile(dy < 0);
+        window.setTimeout(() => {
+          ignorarProximoClick = false;
+        }, 320);
+      }
+    },
+    { passive: true },
+  );
+
+  // Topbar Home: evita dupla chamada síncrona a sincronizarMapa()
+  document.getElementById('btn-reset-home')?.addEventListener('click', () => {
+    estado.regiaoAtiva = 'todas';
+    estado.categoriaAtiva = 'todas';
+    estado.momentoAtivo = 'todos';
+    estado.busca = '';
+    estado.roteiroAtivoId = null;
+    fecharFichaLimpa(false, false);
+    renderizarBarraRegioes();
+    estado.abaPainel = 'explorar';
+    atualizarAbasPainelUI();
+    montarAbaExplorar();
+    sincronizarMapa();
+    mapa.resetarVisao(false);
+    atualizarUrl(false);
+  });
+
+  document.getElementById('btn-abrir-galeria')?.addEventListener('click', () => void abrirGaleria(null));
+  document.getElementById('btn-abrir-passaporte')?.addEventListener('click', () => void abrirPassaporte());
+  document.getElementById('btn-abrir-sobre')?.addEventListener('click', () => void abrirSobre('projeto'));
+
+  document.getElementById('btn-onde-estou')?.addEventListener('click', () => {
+    void solicitarLocalizacaoUsuario();
+  });
+
+  document.getElementById('btn-ver-tudo')?.addEventListener('click', () => {
+    mapa.resetarVisao(ficha.estaAberta());
+  });
+
+  // Alternador Atlas do Paraná <-> Visão de Satélite com ruas e nomes por cima
+  const btnSatelite = document.getElementById('btn-satelite') as HTMLButtonElement | null;
+  const aplicarEstadoSateliteUI = (ativo: boolean, notificar = false) => {
+    const aplicou = mapa.alternarSatelite(ativo);
+    if (!aplicou) return;
+    sincronizarControlesSatelite(ativo);
+    if (notificar) {
+      mostrarToast(
+        ativo
+          ? 'Visão de Satélite ativada — rodovias, ruas e nomes sobre imagens Esri.'
+          : 'Mapa Atlas do Paraná ativado.',
+      );
+    }
+  };
+  btnSatelite?.addEventListener('click', () => {
+    aplicarEstadoSateliteUI(!estado.modoSatelite, true);
+    atualizarUrl(false);
+  });
+
+  if (new URLSearchParams(window.location.search).get('satelite') === '1') {
+    aplicarEstadoSateliteUI(true, false);
+  }
+
+  // Popover de Camadas Cartográficas (Mesorregiões IBGE + Grandes Rios do Paraná)
+  const btnCamadas = document.getElementById('btn-camadas') as HTMLButtonElement;
+  const popoverCamadas = document.getElementById('popover-camadas') as HTMLElement;
+  btnCamadas.addEventListener('click', (ev) => {
+    ev.stopPropagation();
+    const abrir = popoverCamadas.hidden;
+    popoverCamadas.hidden = !abrir;
+    btnCamadas.setAttribute('aria-expanded', String(abrir));
+  });
+  document.addEventListener('click', (ev) => {
+    if (!popoverCamadas.hidden && !popoverCamadas.contains(ev.target as Node) && ev.target !== btnCamadas) {
+      popoverCamadas.hidden = true;
+      btnCamadas.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  const chkMeso = document.getElementById('chk-mesorregioes') as HTMLInputElement;
+  const chkRios = document.getElementById('chk-rios') as HTMLInputElement;
+  chkMeso.addEventListener('change', () => mapa.alternarMesorregioes(chkMeso.checked));
+  chkRios.addEventListener('change', () => mapa.alternarRios(chkRios.checked));
+
+  // Boas-vindas opcionais na 1ª visita
+  const params = new URLSearchParams(window.location.search);
+  const temDeepLink = params.has('lugar') || params.has('roteiro') || params.has('regiao');
+  const jaViu = safeStorageGet('session', 'te-amo-parana-boas-vindas-v1') === '1';
+
+  const fecharBoasVindas = () => {
+    if (elBoasVindas.hidden) return;
+    elBoasVindas.hidden = true;
+    safeStorageSet('session', 'te-amo-parana-boas-vindas-v1', '1');
+  };
+
+  if (!temDeepLink && !jaViu) {
+    elBoasVindas.hidden = false;
+  }
+
+  document.getElementById('btn-fechar-boas-vindas')?.addEventListener('click', fecharBoasVindas);
+  document.getElementById('btn-comecar-explorar')?.addEventListener('click', fecharBoasVindas);
+  document.getElementById('btn-comecar-roteiro')?.addEventListener('click', () => {
+    fecharBoasVindas();
+    estado.abaPainel = 'roteiros';
+    atualizarAbasPainelUI();
+    renderizarAbaRoteiros();
+    if (window.innerWidth < 960) definirSheetMobile(true);
+  });
+
+  // Botão Voltar do navegador sincroniza ?lugar=, ?roteiro=, ?regiao= e ?satelite= (limpando IDs inválidos!)
+  window.addEventListener('popstate', () => {
+    const p = new URLSearchParams(window.location.search);
+    const lugarId = p.get('lugar');
+    const roteiroId = p.get('roteiro');
+    const regiaoId = p.get('regiao') as RegiaoId | null;
+    const sateliteParam = p.get('satelite') === '1';
+
+    if (sateliteParam !== estado.modoSatelite) {
+      aplicarEstadoSateliteUI(sateliteParam, false);
+    }
+
+    const roteiroValido = roteiroId && ROTEIROS.some((r) => r.id === roteiroId) ? roteiroId : null;
+    if (roteiroValido !== estado.roteiroAtivoId) {
+      if (roteiroValido) {
+        estado.abaPainel = 'roteiros';
+        atualizarAbasPainelUI();
+        ativarRoteiro(roteiroValido, false);
+      } else if (estado.roteiroAtivoId) {
+        ativarRoteiro(null, false);
+      }
+    }
+
+    const regiaoValida = regiaoId && REGIOES_POR_ID.has(regiaoId) ? regiaoId : 'todas';
+    if (!roteiroValido && regiaoValida !== estado.regiaoAtiva) {
+      estado.regiaoAtiva = regiaoValida;
+      estado.abaPainel = 'explorar';
+      atualizarAbasPainelUI();
+      renderizarBarraRegioes();
+      montarAbaExplorar();
+      sincronizarMapa();
+      if (regiaoValida === 'todas') mapa.resetarVisao(ficha.estaAberta());
+      else {
+        const reg = REGIOES_POR_ID.get(regiaoValida);
+        if (reg) mapa.voarParaRegiao(reg, ficha.estaAberta());
+      }
+    }
+
+    const lugarValido = lugarId ? ATRATIVOS_POR_ID.get(lugarId) ?? null : null;
+    if (!lugarValido && ficha.estaAberta()) {
+      fecharFichaLimpa(false);
+    } else if (lugarValido && lugarValido.id !== estado.atrativoSelecionadoId) {
+      selecionarAtrativo(lugarValido, true, false);
+    }
+  });
+
+  // Escape em pilha (devolvendo foco ao botão de Camadas quando fechado)
+  window.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Escape') return;
+    if (elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open) return;
+    if (!popoverCamadas.hidden) {
+      const focoNoPopover = popoverCamadas.contains(document.activeElement);
+      popoverCamadas.hidden = true;
+      btnCamadas.setAttribute('aria-expanded', 'false');
+      if (focoNoPopover) btnCamadas.focus();
+      return;
+    }
+    if (ficha.estaAberta()) {
+      fecharFichaLimpa(true);
+      return;
+    }
+    if (!elBoasVindas.hidden) {
+      fecharBoasVindas();
+    }
+  });
+}
+
+function aplicarDeepLinksIniciais(): void {
+  const params = new URLSearchParams(window.location.search);
+  const roteiroParam = params.get('roteiro');
+  const regiaoParam = params.get('regiao') as RegiaoId | null;
+  const lugarParam = params.get('lugar');
+  const origemParam = params.get('origem');
+
+  if (roteiroParam && ROTEIROS.some((r) => r.id === roteiroParam)) {
+    estado.abaPainel = 'roteiros';
+    atualizarAbasPainelUI();
+    ativarRoteiro(roteiroParam, false);
+  } else if (regiaoParam && REGIOES_POR_ID.has(regiaoParam)) {
+    estado.regiaoAtiva = regiaoParam;
+    renderizarBarraRegioes();
+    montarAbaExplorar();
+    sincronizarMapa();
+    const reg = REGIOES_POR_ID.get(regiaoParam);
+    if (reg) mapa.voarParaRegiao(reg, false);
+  }
+
+  if (lugarParam) {
+    const a = ATRATIVOS_POR_ID.get(lugarParam);
+    if (a) selecionarAtrativo(a, true, false);
+  }
+
+  if (origemParam) {
+    const nomeLimpo = origemParam
+      .replace(/[^a-zA-Z0-9-]/g, ' ')
+      .replace(/-/g, ' ')
+      .trim()
+      .slice(0, 42);
+    if (nomeLimpo && !roteiroParam) {
+      const formatado = nomeLimpo.replace(/\b\w/g, (l) => l.toUpperCase());
+      mostrarToast(`Bem-vindo(a) ao Te Amo Paraná · via ${formatado}`);
+    }
+  }
+}
+
+// Boot
+atualizarContadorPassaporte();
+renderizarBarraRegioes();
+montarAbaExplorar();
+sincronizarMapa();
+inicializarEventosGlobais();
+sincronizarEstadoSidebar();
+aplicarDeepLinksIniciais();

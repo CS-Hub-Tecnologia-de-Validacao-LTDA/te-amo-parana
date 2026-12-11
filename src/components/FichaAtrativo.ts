@@ -1,0 +1,541 @@
+import {
+  CATEGORIAS_POR_ID,
+  ODS_POR_CODIGO,
+  REGIOES_POR_ID,
+  todasFotosDoAtrativo,
+  urlComoChegar,
+  urlWhatsAppEquipe,
+  urlWhatsAppTexto,
+} from '../data/catalogo';
+import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
+import { escapeHtml, safeHttpsUrl } from '../lib/html';
+import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
+import type { Atrativo, FotoRegistro } from '../types';
+
+export interface CallbacksFicha {
+  onFechar: () => void;
+  onAlternarCarimbo: (atrativoId: string) => void;
+  onAbrirColaboracao: (assuntoInicial?: string) => void;
+  onAbrirAgenda2030: () => void;
+  onAbrirLightbox: (foto: FotoRegistro) => void;
+  onToast: (msg: string) => void;
+}
+
+function formatarCidadeRegiao(cidade: string, regiaoCurta: string): string {
+  if (cidade === 'Curitiba' && regiaoCurta === 'Curitiba & RMC') return 'Curitiba · RMC';
+  if (cidade === 'Foz do Iguaçu' && regiaoCurta === 'Foz & Fronteira') return 'Foz do Iguaçu · Fronteira';
+  return `${cidade} · ${regiaoCurta}`;
+}
+
+export class FichaAtrativo {
+  private container: HTMLElement;
+  private callbacks: CallbacksFicha;
+  private atrativoAtual: Atrativo | null = null;
+  private fotoIndex = 0;
+  private elementoRetornoFoco: HTMLElement | null = null;
+
+  constructor(container: HTMLElement, callbacks: CallbacksFicha) {
+    this.container = container;
+    this.callbacks = callbacks;
+    this.container.inert = true;
+  }
+
+  private aplicarFocusTrapMobile(ativo: boolean): void {
+    const isMobile = window.innerWidth < 960;
+    const travar = ativo && isMobile;
+    for (const sel of ['.topbar', '#mapa-palco', '#painel-lateral']) {
+      const el = document.querySelector<HTMLElement>(sel);
+      if (el) el.inert = travar;
+    }
+  }
+
+  public abrir(
+    atrativo: Atrativo,
+    carimbado: boolean,
+    dataCarimbo?: string,
+    coordsUsuario?: [number, number] | null,
+  ): void {
+    if (!this.atrativoAtual && document.activeElement instanceof HTMLElement) {
+      this.elementoRetornoFoco = document.activeElement;
+    }
+    this.atrativoAtual = atrativo;
+    this.fotoIndex = 0;
+    this.render(carimbado, dataCarimbo, coordsUsuario || null);
+    this.container.inert = false;
+    this.container.classList.add('is-open');
+    this.container.setAttribute('aria-hidden', 'false');
+    this.aplicarFocusTrapMobile(true);
+    this.container.scrollTop = 0;
+    const seletorFechar = window.innerWidth < 960 ? '.ficha-voltar-mobile' : '.ficha-fechar-desktop';
+    window.requestAnimationFrame(() => {
+      this.container.querySelector<HTMLButtonElement>(seletorFechar)?.focus({ preventScroll: true });
+    });
+  }
+
+  public atualizarEstadoCarimbo(carimbado: boolean, dataCarimbo?: string): void {
+    if (!this.atrativoAtual) return;
+    const btn = this.container.querySelector<HTMLButtonElement>('[data-carimbar]');
+    if (!btn) return;
+    btn.classList.toggle('is-carimbado', carimbado);
+    btn.setAttribute('aria-pressed', String(carimbado));
+    const dataTxt = dataCarimbo ? ` (${escapeHtml(dataCarimbo.split('-').reverse().join('/'))})` : '';
+    btn.innerHTML = `
+      ${uiIconSvg(carimbado ? 'check' : 'passport', 17)}
+      <span>${carimbado ? `Carimbado no Passaporte${dataTxt}` : 'Carimbar visita no Passaporte'}</span>
+    `;
+  }
+
+  public fechar(): void {
+    if (!this.atrativoAtual) return;
+    this.atrativoAtual = null;
+    this.container.classList.remove('is-open');
+    this.container.setAttribute('aria-hidden', 'true');
+    this.container.inert = true;
+    this.aplicarFocusTrapMobile(false);
+
+    const destino = this.elementoRetornoFoco;
+    const destinoFocavel =
+      destino && destino.isConnected && !destino.closest('[inert]') && destino.offsetParent !== null;
+
+    if (destinoFocavel) {
+      destino.focus();
+    } else {
+      const fallback =
+        window.innerWidth < 960
+          ? document.querySelector<HTMLElement>('#btn-toggle-sheet')
+          : document.querySelector<HTMLElement>('#tab-explorar') ||
+            document.querySelector<HTMLElement>('#btn-reabrir-painel');
+      if (fallback && !fallback.closest('[inert]')) {
+        fallback.focus();
+      }
+    }
+    this.elementoRetornoFoco = null;
+  }
+
+  public sincronizarViewport(): void {
+    this.aplicarFocusTrapMobile(this.atrativoAtual !== null);
+  }
+
+  public estaAberta(): boolean {
+    return this.atrativoAtual !== null;
+  }
+
+  private montarCreditoHtml(foto: FotoRegistro): string {
+    const licUrl = safeHttpsUrl(foto.licencaUrl);
+    const origUrl = safeHttpsUrl(foto.origem);
+    const licencaHtml = licUrl
+      ? `<a href="${escapeHtml(licUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(foto.licenca)}</a>`
+      : escapeHtml(foto.licenca);
+    const origemHtml = origUrl
+      ? ` · <a href="${escapeHtml(origUrl)}" target="_blank" rel="noopener noreferrer">Fonte</a>`
+      : '';
+    return `Foto: ${escapeHtml(foto.autor)} · ${licencaHtml}${origemHtml} · <button type="button" class="credito-detalhe-btn" data-zoom-foto title="${escapeHtml(foto.alterada)}">adaptada</button>`;
+  }
+
+  private render(
+    carimbado: boolean,
+    dataCarimbo: string | undefined,
+    coordsUsuario: [number, number] | null,
+  ): void {
+    const a = this.atrativoAtual;
+    if (!a) return;
+
+    const cat = CATEGORIAS_POR_ID.get(a.categoria);
+    const regiao = REGIOES_POR_ID.get(a.regiao);
+    const fotos = todasFotosDoAtrativo(a);
+    const fotoAtiva = fotos[this.fotoIndex];
+    const cor = cat?.cor || '#1B5E42';
+    const dist = coordsUsuario ? formatarDistancia(distanciaKm(coordsUsuario, a.coords)) : null;
+
+    const urlMapsFotos = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.nome}, ${a.cidade} - PR`)}`;
+    const urlEnviarFotoWa = urlWhatsAppEquipe(
+      `Olá! Quero enviar uma foto própria autorizada de "${a.nome} (${a.cidade})" para publicação gratuita com crédito no guia Te Amo Paraná (teamoparana.com.br).`,
+    );
+
+    const montarVinhetaEditorialHtml = () => `
+      <div class="ficha-vinheta-canvas">
+        ${vinhetaCartograficaSvg(a, cor, a.subtipo || cat?.nome || 'Paraná')}
+      </div>
+      <div class="ficha-vinheta-bar">
+        <a href="${escapeHtml(urlMapsFotos)}" target="_blank" rel="noopener noreferrer" class="vinheta-acao-link">
+          ${uiIconSvg('camera', 13)} Ver fotos no Google Maps
+        </a>
+        <a href="${escapeHtml(urlEnviarFotoWa)}" target="_blank" rel="noopener noreferrer" class="vinheta-acao-link">
+          Enviar foto do local
+        </a>
+      </div>
+    `;
+
+    const eGastronomia = a.categoria === 'sabores' || a.categoria === 'boemia';
+    const temMultiplasFotos = fotos.length > 1;
+    const panelRoleAttrs = temMultiplasFotos
+      ? ` role="tabpanel" aria-labelledby="ficha-foto-tab-${this.fotoIndex}"`
+      : '';
+
+    const blocoMidia = fotoAtiva
+      ? `
+        <div class="ficha-hero">
+          <div id="ficha-foto-painel" class="ficha-hero-painel"${panelRoleAttrs}>
+            <button type="button" class="ficha-hero-zoom" data-zoom-foto aria-label="Ampliar fotografia e ver detalhes de autoria">
+              <img
+                id="ficha-img-ativa"
+                src="./${escapeHtml(fotoAtiva.arquivo)}"
+                alt="${escapeHtml(fotoAtiva.legenda)}"
+                width="${fotoAtiva.largura}"
+                height="${fotoAtiva.altura}"
+                decoding="async"
+                fetchpriority="high"
+                style="object-position: ${escapeHtml(fotoAtiva.objectPosition || 'center center')}"
+              />
+            </button>
+          </div>
+          <div class="ficha-hero-grad"></div>
+          ${
+            temMultiplasFotos
+              ? `<div class="ficha-foto-controles" role="group" aria-label="Controles de fotografias do local">
+                  <button type="button" class="ficha-foto-nav" data-foto-dir="-1" aria-label="Foto anterior">${uiIconSvg('back', 14)}</button>
+                  <div class="ficha-foto-dots" role="tablist" aria-label="Selecionar fotografia">
+                    ${fotos
+                      .map(
+                        (f, idx) => `
+                      <button
+                        type="button"
+                        role="tab"
+                        id="ficha-foto-tab-${idx}"
+                        aria-controls="ficha-foto-painel"
+                        aria-selected="${idx === this.fotoIndex}"
+                        tabindex="${idx === this.fotoIndex ? '0' : '-1'}"
+                        class="ficha-foto-tab ${idx === this.fotoIndex ? 'is-active' : ''}"
+                        data-foto-idx="${idx}"
+                        aria-label="Foto ${idx + 1} de ${fotos.length}: ${escapeHtml(f.legenda)}"
+                      >
+                        ${idx + 1}
+                      </button>`,
+                      )
+                      .join('')}
+                  </div>
+                  <button type="button" class="ficha-foto-nav" data-foto-dir="1" aria-label="Próxima foto">${uiIconSvg('forward', 14)}</button>
+                </div>`
+              : ''
+          }
+          <div class="ficha-foto-credito" id="ficha-foto-credito">
+            ${this.montarCreditoHtml(fotoAtiva)}
+          </div>
+        </div>
+      `
+      : `
+        <div class="ficha-hero ficha-hero-vinheta">
+          ${montarVinhetaEditorialHtml()}
+        </div>
+      `;
+
+    const odsResumo = a.ods
+      .map((codigo) => {
+        const ods = ODS_POR_CODIGO.get(codigo);
+        return ods ? `ODS ${ods.numero}` : '';
+      })
+      .filter(Boolean)
+      .join(', ');
+
+    const urlCompartilhar = `${window.location.origin}${window.location.pathname}?lugar=${encodeURIComponent(a.id)}`;
+    const textoShare = `Olha esse lugar em ${a.cidade} (PR): ${a.nome} — ${a.resumo} ${urlCompartilhar}`;
+
+    const linkOficialSeguro = safeHttpsUrl(a.linkOficial);
+    const linkLondrinaSeguro = safeHttpsUrl(a.linkTeAmoLondrina);
+    const dataTxt = dataCarimbo ? ` (${escapeHtml(dataCarimbo.split('-').reverse().join('/'))})` : '';
+
+    this.container.innerHTML = `
+      <div class="ficha-shell">
+        <div class="friso-parana" aria-hidden="true"></div>
+        <div class="ficha-barra-topo">
+          <button type="button" class="ficha-voltar ficha-voltar-mobile" data-fechar aria-label="Voltar ao mapa">
+            ${uiIconSvg('back', 16)}
+            <span>Mapa</span>
+          </button>
+          <span class="ficha-topo-regiao-desktop mono-inline">
+            ${escapeHtml(formatarCoordsDms(a.coords))}
+          </span>
+          <div class="ficha-topo-acoes">
+            <button
+              type="button"
+              class="btn-icone-discreto"
+              data-compartilhar
+              title="Compartilhar lugar (WhatsApp ou menu do dispositivo)"
+              aria-label="Compartilhar este lugar"
+            >
+              ${uiIconSvg('share', 16)}
+            </button>
+            <button
+              type="button"
+              class="btn-icone-discreto"
+              data-copiar-link
+              title="Copiar link direto deste lugar"
+              aria-label="Copiar link deste lugar"
+            >
+              ${uiIconSvg('copy', 16)}
+            </button>
+            <button type="button" class="btn-icone-discreto ficha-fechar-desktop" data-fechar aria-label="Fechar ficha">
+              ${uiIconSvg('close', 16)}
+            </button>
+          </div>
+        </div>
+
+        ${blocoMidia}
+
+        <div class="ficha-body">
+          <div class="ficha-meta-linha">
+            <span class="ficha-meta-item ficha-cat-tag" style="color: ${cor}">
+              ${iconeCategoriaSvg(a.categoria, 14)} ${escapeHtml(a.subtipo || cat?.nome || a.categoria)}
+            </span>
+            <span class="ficha-meta-item ficha-cidade-tag">${escapeHtml(formatarCidadeRegiao(a.cidade, regiao?.nomeCurto || a.regiao))}</span>
+            ${a.faixaPreco ? `<span class="ficha-meta-item ficha-preco-tag mono-inline">${escapeHtml(a.faixaPreco)}</span>` : ''}
+            ${a.seloEspecial ? `<span class="selo-editorial">${escapeHtml(a.seloEspecial)}</span>` : ''}
+            ${dist ? `<span class="ficha-meta-item meta-dist">a ${escapeHtml(dist)}</span>` : ''}
+          </div>
+
+          <h2 class="ficha-titulo">${escapeHtml(a.nome)}</h2>
+          <p class="ficha-sub">
+            <span>${escapeHtml(a.endereco)}</span>
+            <span class="mono-inline ficha-ano-marco"> · ${escapeHtml(a.anoMarco)}</span>
+          </p>
+
+          <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
+
+          <div class="ficha-acoes-primarias">
+            <button
+              type="button"
+              class="btn-carimbar ${carimbado ? 'is-carimbado' : ''}"
+              aria-pressed="${carimbado}"
+              data-carimbar
+            >
+              ${uiIconSvg(carimbado ? 'check' : 'passport', 17)}
+              <span>${carimbado ? `Carimbado no Passaporte${dataTxt}` : 'Carimbar visita no Passaporte'}</span>
+            </button>
+
+            <div class="ficha-rotas-externas" aria-label="Abrir rota no aplicativo de GPS">
+              <a class="btn-chegar" href="${escapeHtml(urlComoChegar(a, 'google'))}" target="_blank" rel="noopener noreferrer">
+                ${uiIconSvg('route', 15)} Como chegar (Maps)
+              </a>
+              <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'waze'))}" target="_blank" rel="noopener noreferrer">
+                Waze
+              </a>
+              <a class="btn-chegar-sec" href="${escapeHtml(urlComoChegar(a, 'osm'))}" target="_blank" rel="noopener noreferrer">
+                OSM
+              </a>
+            </div>
+          </div>
+
+          <div class="ficha-grade-pratica">
+            <div class="info-item">
+              <span class="info-label">${uiIconSvg('clock', 13)} Horários</span>
+              <strong>${escapeHtml(a.horarios)}</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-label">${uiIconSvg('ticket', 13)} Acesso e duração</span>
+              <strong>${escapeHtml(a.acesso)} · ${escapeHtml(a.tempoVisita)}</strong>
+            </div>
+          </div>
+
+          ${
+            a.imperdivel
+              ? `<section class="ficha-imperdivel" style="--imp-cor: ${cor}">
+                  <span class="imperdivel-label">${uiIconSvg(eGastronomia ? 'utensils' : 'pin', 13)} ${eGastronomia ? 'O que provar' : 'Em destaque'}</span>
+                  <p>${escapeHtml(a.imperdivel)}</p>
+                </section>`
+              : ''
+          }
+
+          ${
+            a.porQueVisitar
+              ? `<section class="ficha-secao">
+                  <h3>Por que ir</h3>
+                  <p>${escapeHtml(a.porQueVisitar)}</p>
+                </section>`
+              : ''
+          }
+
+          <section class="ficha-secao ficha-nota-editorial">
+            <h3>História do lugar</h3>
+            <p>${escapeHtml(a.voceSabia || '')}</p>
+            ${
+              a.depoimento
+                ? `<blockquote class="ficha-depoimento">
+                    “${escapeHtml(a.depoimento.texto)}”
+                    <footer>— ${escapeHtml(a.depoimento.autoria)}</footer>
+                  </blockquote>`
+                : ''
+            }
+          </section>
+
+          <section class="ficha-secao">
+            <h3>Dica prática</h3>
+            <p>${escapeHtml(a.dicaPratica || '')}</p>
+            ${
+              a.acessibilidade
+                ? `<p class="ficha-acessibilidade"><strong>Acessibilidade:</strong> ${escapeHtml(a.acessibilidade)}</p>`
+                : ''
+            }
+          </section>
+
+          <section class="ficha-rodape-links">
+            ${
+              linkOficialSeguro
+                ? `<a href="${escapeHtml(linkOficialSeguro)}" target="_blank" rel="noopener noreferrer">Site / agenda oficial ${uiIconSvg('external', 13)}</a>`
+                : ''
+            }
+            ${
+              linkLondrinaSeguro
+                ? `<a href="${escapeHtml(linkLondrinaSeguro)}" target="_blank" rel="noopener noreferrer">Guia municipal completo no Te Amo Londrina (projeto irmão autônomo) ${uiIconSvg('external', 13)}</a>`
+                : ''
+            }
+            ${
+              odsResumo
+                ? `<button type="button" class="link-editorial-sutil" data-ver-ods>
+                    Alinhado à Agenda 2030 (${escapeHtml(odsResumo)}) ${uiIconSvg('arrowRight', 13)}
+                  </button>`
+                : ''
+            }
+            ${
+              a.curadoria === 'curadoria-editorial'
+                ? `<div class="ficha-curadoria-nota">
+                    <p><strong>Curadoria editorial independente</strong> · Sem ranking pago nem taxa de adesão.</p>
+                    <button type="button" class="ficha-curadoria-btn" data-sou-responsavel>
+                      É responsável por este espaço ou comunidade? Envie foto autorizada, atualização ou pedido de ajuste gratuitamente ${uiIconSvg('arrowRight', 12)}
+                    </button>
+                  </div>`
+                : ''
+            }
+            <button type="button" class="link-editorial-sutil" data-sugerir-melhoria>
+              ${fotoAtiva ? 'Notou horário desatualizado? Sugira correção' : 'Tem foto livre ou autorizada deste lugar? Envie com crédito'}
+            </button>
+          </section>
+        </div>
+      </div>
+    `;
+
+    const img = this.container.querySelector<HTMLImageElement>('#ficha-img-ativa');
+    img?.addEventListener('error', () => {
+      const hero = this.container.querySelector('.ficha-hero');
+      if (hero) {
+        hero.className = 'ficha-hero ficha-hero-vinheta';
+        hero.innerHTML = montarVinhetaEditorialHtml();
+      }
+    });
+
+    this.container.querySelector('[data-sou-responsavel]')?.addEventListener('click', () => {
+      this.callbacks.onAbrirColaboracao(`Responsável por: ${a.nome}`);
+    });
+
+    this.container.querySelectorAll<HTMLButtonElement>('[data-fechar]').forEach((btn) => {
+      btn.addEventListener('click', () => this.callbacks.onFechar());
+    });
+
+    this.container.querySelector('[data-carimbar]')?.addEventListener('click', () => {
+      this.callbacks.onAlternarCarimbo(a.id);
+    });
+
+    this.container.querySelector('[data-compartilhar]')?.addEventListener('click', async () => {
+      if (typeof navigator.share === 'function') {
+        try {
+          await navigator.share({
+            title: `${a.nome} (${a.cidade}) — Te Amo Paraná`,
+            text: `${a.nome} — ${a.resumo}`,
+            url: urlCompartilhar,
+          });
+          return;
+        } catch (err) {
+          if (err instanceof DOMException && err.name === 'AbortError') return;
+        }
+      }
+      window.open(urlWhatsAppTexto(textoShare), '_blank', 'noopener,noreferrer');
+    });
+
+    this.container.querySelector('[data-copiar-link]')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(urlCompartilhar);
+        this.callbacks.onToast('Link direto copiado! Pronto para colar no WhatsApp.');
+      } catch {
+        this.callbacks.onToast('Não foi possível copiar automaticamente.');
+      }
+    });
+
+    const ligarZoomButtons = () => {
+      this.container.querySelectorAll('[data-zoom-foto]').forEach((el) => {
+        el.addEventListener('click', () => {
+          const atual = fotos[this.fotoIndex];
+          if (atual) this.callbacks.onAbrirLightbox(atual);
+        });
+      });
+    };
+    ligarZoomButtons();
+
+    this.container.querySelector('[data-ver-ods]')?.addEventListener('click', () => {
+      this.callbacks.onAbrirAgenda2030();
+    });
+
+    this.container.querySelector('[data-sugerir-melhoria]')?.addEventListener('click', () => {
+      this.callbacks.onAbrirColaboracao(
+        fotoAtiva ? `Atualização sobre: ${a.nome}` : `Envio de fotografia livre para: ${a.nome}`,
+      );
+    });
+
+    const tabsFoto = Array.from(this.container.querySelectorAll<HTMLButtonElement>('[data-foto-idx]'));
+    const painelFoto = this.container.querySelector<HTMLElement>('#ficha-foto-painel');
+    const trocarFoto = (novoIdx: number, moverFoco = false) => {
+      const idx = (novoIdx + fotos.length) % fotos.length;
+      const nova = fotos[idx];
+      if (!nova) return;
+      this.fotoIndex = idx;
+      if (painelFoto && temMultiplasFotos) {
+        painelFoto.setAttribute('aria-labelledby', `ficha-foto-tab-${idx}`);
+      }
+      if (img) {
+        img.src = `./${nova.arquivo}`;
+        img.alt = nova.legenda;
+        img.width = nova.largura;
+        img.height = nova.altura;
+        img.style.objectPosition = nova.objectPosition || 'center center';
+      }
+      const credEl = this.container.querySelector('#ficha-foto-credito');
+      if (credEl) {
+        credEl.innerHTML = this.montarCreditoHtml(nova);
+        credEl.querySelector('[data-zoom-foto]')?.addEventListener('click', () => {
+          this.callbacks.onAbrirLightbox(nova);
+        });
+      }
+      tabsFoto.forEach((t, i) => {
+        const ativo = i === idx;
+        t.classList.toggle('is-active', ativo);
+        t.setAttribute('aria-selected', String(ativo));
+        t.tabIndex = ativo ? 0 : -1;
+        if (ativo && moverFoco) t.focus();
+      });
+    };
+
+    tabsFoto.forEach((btn, idx) => {
+      btn.addEventListener('click', () => trocarFoto(idx));
+      btn.addEventListener('keydown', (ev) => {
+        if (ev.key === 'ArrowRight') {
+          ev.preventDefault();
+          trocarFoto(idx + 1, true);
+        } else if (ev.key === 'ArrowLeft') {
+          ev.preventDefault();
+          trocarFoto(idx - 1, true);
+        } else if (ev.key === 'Home') {
+          ev.preventDefault();
+          trocarFoto(0, true);
+        } else if (ev.key === 'End') {
+          ev.preventDefault();
+          trocarFoto(fotos.length - 1, true);
+        }
+      });
+    });
+
+    this.container.querySelectorAll<HTMLButtonElement>('[data-foto-dir]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const dir = Number(btn.dataset.fotoDir || 1);
+        trocarFoto(this.fotoIndex + dir);
+      });
+    });
+  }
+}

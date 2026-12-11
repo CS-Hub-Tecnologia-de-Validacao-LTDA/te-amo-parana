@@ -1,0 +1,57 @@
+[
+  {
+    "codigo": "ODS8",
+    "numero": 8,
+    "titulo": "Trabalho Decente e Crescimento Econômico",
+    "metaTurismo": "Meta 8.9 — Turismo sustentável que gera emprego e valoriza cultura e produtos locais",
+    "cor": "#9A173E",
+    "corTextoClaro": "#821233",
+    "corFundoSuave": "#FCEEF2",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Fortalece circuitos regionais, mercados municipais, agricultura familiar, artesanato e economias criativas nas cidades-polo e entornos."
+  },
+  {
+    "codigo": "ODS10",
+    "numero": 10,
+    "titulo": "Redução das Desigualdades",
+    "metaTurismo": "Meta 10.2 — Inclusão social, econômica e visibilidade de todas as populações",
+    "cor": "#B80F56",
+    "corTextoClaro": "#9A0B47",
+    "corFundoSuave": "#FDECF3",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Dá visibilidade ética e verificada às memórias negra, indígena e de imigrantes e migrantes sem apagar periferias nem cidades novas."
+  },
+  {
+    "codigo": "ODS11",
+    "numero": 11,
+    "titulo": "Cidades e Comunidades Sustentáveis",
+    "metaTurismo": "Meta 11.4 — Proteger e salvaguardar o patrimônio cultural e natural do estado",
+    "cor": "#9A5200",
+    "corTextoClaro": "#824500",
+    "corFundoSuave": "#FDF3E3",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Conecta centros históricos, bens tombados, parques urbanos, fundos de vale e acervos universitários em rotas acessíveis e transparentes."
+  },
+  {
+    "codigo": "ODS12",
+    "numero": 12,
+    "titulo": "Consumo e Produção Responsáveis",
+    "metaTurismo": "Meta 12.b — Ferramentas abertas para acompanhar impactos do turismo sustentável",
+    "cor": "#7A5510",
+    "corTextoClaro": "#69480C",
+    "corFundoSuave": "#FAF4E4",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Incentiva visitação consciente, horários conferidos, transporte coletivo ou compartilhado, consumo responsável (+18) e respeito às comunidades."
+  },
+  {
+    "codigo": "ODS15",
+    "numero": 15,
+    "titulo": "Vida Terrestre",
+    "metaTurismo": "Meta 15.1 — Conservação da Floresta com Araucária, Mata Atlântica e mananciais",
+    "cor": "#256B2A",
+    "corTextoClaro": "#1E5922",
+    "corFundoSuave": "#EAF6EB",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Valoriza unidades de conservação, aquífero cárstico, bacia do Rio Iguaçu, campos nativos e trilhas com gestão ambiental e guia credenciado."
+  }
+]
