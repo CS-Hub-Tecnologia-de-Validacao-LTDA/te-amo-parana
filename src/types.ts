@@ -151,6 +151,7 @@ export interface Atrativo {
 }
 
 export interface Roteiro {
+  somenteLeitura?: boolean;
   id: string;
   nome: string;
   subtitulo: string;

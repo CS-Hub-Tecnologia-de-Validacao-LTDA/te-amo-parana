@@ -1492,3 +1492,11 @@
     grid-column: 1 / -1;
   }
 }
+
+.galeria-busca { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
+.galeria-busca input { flex: 1; min-width: 0; }
+.galeria-busca span { font-size: .8rem; }
+.galeria-busca input {
+  background: var(--bg-card); color: var(--ink); border: 1px solid var(--borda-forte);
+  padding: 10px; font-size: 1rem; border-radius: 8px;
+}

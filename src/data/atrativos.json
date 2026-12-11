@@ -647,7 +647,7 @@
     "destaque": true,
     "fotoPrincipal": "lnd-museu-historico-2026-prado",
     "linkOficial": "https://sites.uel.br/museu/",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=museu-historico",
     "seloEspecial": "Norte do Café",
     "faixaPreco": "Gratuito"
   },
@@ -679,7 +679,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-museu-de-arte-2026-nakai",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=museu-de-arte",
     "seloEspecial": "Vilanova Artigas",
     "faixaPreco": "Gratuito"
   },
@@ -711,7 +711,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-cine-ouro-verde-2026-nakai",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=cine-ouro-verde",
     "seloEspecial": "Vilanova Artigas",
     "faixaPreco": "$"
   },
@@ -742,7 +742,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-catedral-fachada-2026-hansen",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=catedral-metropolitana",
     "seloEspecial": "Arquitetura Moderna · 1972",
     "faixaPreco": "Gratuito"
   },
@@ -776,7 +776,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-lago-igapo-2-2026-prado",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=lago-igapo-2",
     "faixaPreco": "Gratuito"
   },
   {
@@ -807,7 +807,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-praca-tomi-nakagawa-2026-coelho",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=praca-tomi-nakagawa",
     "faixaPreco": "Gratuito"
   },
   {
@@ -837,7 +837,7 @@
       "ODS11"
     ],
     "curadoria": "curadoria-editorial",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=sesc-cadeiao",
     "faixaPreco": "$"
   },
   {
@@ -866,7 +866,7 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=arol-memoria-negra",
     "seloEspecial": "Memória Negra",
     "faixaPreco": "Gratuito"
   },
@@ -899,7 +899,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-jardim-botanico-2026-ricieri",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=jardim-botanico",
     "faixaPreco": "Gratuito"
   },
   {
@@ -929,7 +929,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-mata-dos-godoy-2026-guerra",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=mata-dos-godoy",
     "seloEspecial": "Reserva IAT",
     "faixaPreco": "Gratuito"
   },
@@ -957,7 +957,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-salto-apucaraninha-2026-palabeve",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=salto-apucaraninha",
     "seloEspecial": "Terra Indígena · Regra FUNAI",
     "modoLeitura": true
   },
@@ -987,7 +987,7 @@
     ],
     "curadoria": "curadoria-editorial",
     "fotoPrincipal": "lnd-bar-valentino-2026-truss",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/",
+    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=bar-valentino",
     "faixaPreco": "$$",
     "comercial": true,
     "seloEspecial": "Espaço Cultural · +18"
@@ -3717,7 +3717,8 @@
     ],
     "curadoria": "curadoria-editorial",
     "faixaPreco": "$$",
-    "comercial": true
+    "comercial": true,
+    "fotoPrincipal": "plm-museu-witmarsum"
   },
   {
     "id": "plm-ponte-papagaios",
@@ -3985,7 +3986,8 @@
       "ODS15"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "uva-cristo-uniao"
   },
   {
     "id": "bit-enoturismo",
@@ -4091,7 +4093,7 @@
     "anoMarco": "1937 / 1947 / 1954",
     "destaque": true,
     "seloEspecial": "Fase 1 · Eixo 5",
-    "resumo": "Município histórico entre Londrina e Maringá nascido no fim dos anos 1930 (Vitória / Lovat) e emancipado em 10/10/1947, com forte memória ferroviária e cafeeira.",
+    "resumo": "Município histórico entre Londrina e Maringá nascido no fim dos anos 1930 (Vitória / Lovat) e emancipado em 11/10/1947, com forte memória ferroviária e cafeeira.",
     "horarios": "Praça e centro histórico abertos; propriedades rurais somente sob agendamento com os produtores",
     "tempoVisita": "1h30",
     "acesso": "Gratuito",
@@ -4351,7 +4353,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 5 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "apu-vista-apucarana"
   },
   {
     "id": "cp-catedral-cristo-rei",
@@ -4378,7 +4381,11 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "cp-catedral-cruz",
+    "fotosExtras": [
+      "cp-catedral-interior"
+    ]
   },
   {
     "id": "cp-antiga-estacao",
@@ -4405,7 +4412,11 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "cp-estacao-trilhos",
+    "fotosExtras": [
+      "cp-estacao-rua"
+    ]
   },
   {
     "id": "iba-praca-julio-farah",
@@ -4816,7 +4827,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 3 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "goi-centro-goioere"
   },
   {
     "id": "iri-cine-theatro-leitura",
@@ -5210,7 +5222,7 @@
     "endereco": "Centro urbano de Mandirituba — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1960",
     "resumo": "Mandirituba foi distrito de São José dos Pinhais e virou município pela Lei estadual 4.245, de 25/07/1960, instalado em 15/11/1961, segundo o IBGE. Uma pesquisa publicada pela UFPR em 2002 contou cerca de 40 produtores de camomila no município, em aproximadamente 700 ha.",
-    "horarios": "Espaço público; a fonte não informa horários",
+    "horarios": "Confirme a abertura e o acolhimento de grupos com a paróquia. As celebrações seguem calendário próprio.",
     "tempoVisita": "Leitura / 1h",
     "acesso": "Gratuito",
     "momentos": [
@@ -5224,24 +5236,25 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 7 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "mdt-matriz-bom-jesus"
   },
   {
     "id": "qbr-centro-quatro-barras",
-    "nome": "Centro de Quatro Barras: Borda do Campo, Itupava e Graciosa",
-    "nomeCurto": "Centro de Quatro Barras",
+    "nome": "Casa da Cultura de Quatro Barras e caminhos da serra",
+    "nomeCurto": "Casa da Cultura",
     "cidade": "Quatro Barras",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "patrimonio",
     "coords": [
-      -49.07457,
-      -25.3709
+      -49.06711,
+      -25.37045
     ],
-    "endereco": "Centro urbano de Quatro Barras — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Rua Nilo Fávaro, 853 — Quatro Barras",
     "anoMarco": "1961",
     "resumo": "Quatro Barras virou município pela Lei estadual 4.338, de 25/01/1961, e foi instalado em 09/11/1961, segundo o IBGE. Pelo território passam o Caminho do Itupava e a Estrada da Graciosa, aberta definitivamente em 1873.",
-    "horarios": "Espaço público; a fonte não informa horários",
-    "tempoVisita": "Leitura / 1h",
+    "horarios": "Das 8h às 12h e das 13h30 às 17h30, segundo a prefeitura. Consulte os dias e o agendamento de turmas.",
+    "tempoVisita": "A combinar",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5252,26 +5265,26 @@
       "ODS15"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 7 · Modo Leitura",
+    "seloEspecial": "Eixo 7",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "fotoPrincipal": "qbr-cantaria"
   },
   {
     "id": "pam-centro-porto-amazonas",
-    "nome": "Porto Amazonas: memória da navegação a vapor no rio Iguaçu",
-    "nomeCurto": "Porto Amazonas e o rio Iguaçu",
+    "nome": "Cais de Porto Amazonas e memória da navegação a vapor",
+    "nomeCurto": "Cais de Porto Amazonas",
     "cidade": "Porto Amazonas",
     "regiao": "eixo-4-araucaria-iguacu",
     "categoria": "patrimonio",
     "coords": [
-      -49.89738,
-      -25.54942
+      -49.88955,
+      -25.55032
     ],
-    "endereco": "Centro urbano de Porto Amazonas — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Cais do Porto, margem do rio Iguaçu — Porto Amazonas",
     "anoMarco": "1882-1953",
-    "resumo": "Porto Amazonas foi distrito de Palmeira desde 1915 e virou município pela Lei estadual 2, de 10/10/1947, segundo o IBGE. A cidade fez parte da hidrovia do rio Iguaçu, ativa de 1882 a 1953, segundo Guimarães e Monastirsky (2018).",
-    "horarios": "Espaço público; a fonte não informa horários",
-    "tempoVisita": "Leitura / 1h",
+    "resumo": "O cais reúne vestígios da navegação a vapor no Iguaçu. Porto Amazonas, antes distrito de Palmeira, tornou-se município pela Lei estadual nº 2, de 11 de outubro de 1947.",
+    "horarios": "Confirme com o município as condições de acesso à margem e à exposição.",
+    "tempoVisita": "A combinar",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5281,9 +5294,9 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 4 · Modo Leitura",
+    "seloEspecial": "Eixo 4",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "fotoPrincipal": "pam-vapor-iguassu"
   },
   {
     "id": "jgv-parque-estadual-cerrado",
@@ -5299,7 +5312,7 @@
     "endereco": "Bairro Pesqueiro, Jaguariaíva (localização pelo OpenStreetMap; ponto central da área do parque)",
     "anoMarco": "1992",
     "resumo": "Unidade de conservação estadual criada pelo Decreto 1.232, de 27/03/1992, com 420,40 ha no Bairro Pesqueiro, a cerca de 12 km da sede, segundo o plano de manejo. Protege cerrado, campos e floresta de galeria com araucária, entre o rio Jaguariaíva e o ribeirão Santo Antônio.",
-    "horarios": "O plano de manejo cita visita em fins de semana e feriados e agendamento para escolas; confirmar as regras atuais com o IAT antes de ir.",
+    "horarios": "Quarta a segunda, das 8h30 às 16h.",
     "tempoVisita": "1h",
     "acesso": "Ingressos / agendamento",
     "momentos": [],
@@ -5307,12 +5320,16 @@
       "ODS4",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "jgv-angico",
+    "fotosExtras": [
+      "jgv-cerrado-flora"
+    ]
   },
   {
     "id": "apt-centro-arapoti",
     "nome": "Arapoti: ferrovia, imigração holandesa e o museu da colônia",
-    "nomeCurto": "Museu da Colonização Holandesa",
+    "nomeCurto": "Museu Imigrante Holandês",
     "cidade": "Arapoti",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "cultura",
@@ -5323,7 +5340,7 @@
     "endereco": "Rua Gerrit Leffers, 93 — Vila Evangélica, Arapoti (endereço e coordenada do Cadastro Nacional de Museus, Ibram)",
     "anoMarco": "1955",
     "resumo": "Arapoti se separou de Jaguariaíva pela Lei estadual 253, de 26/11/1954, e foi instalado em 18/12/1955, segundo o IBGE. A partir de 1960 recebeu famílias de imigrantes holandeses, que fundaram a cooperativa CAPAL em setembro de 1960; o museu da colônia, feito pela própria comunidade, foi inaugurado em dezembro de 2007 e reinaugurado em 2010, no jubileu de 50 anos, segundo Camargo e Benatte (2014).",
-    "horarios": "O Cadastro Nacional de Museus (atualizado em 26/03/2024) dá o museu como aberto, sem horário informado. Confirme dia e horário com o museu ou a prefeitura antes de levar a turma.",
+    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 17h. Sábado, das 13h às 17h. Agende grupos com o museu.",
     "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
@@ -5380,7 +5397,7 @@
     "endereco": "Estrada Porto Velho — zona rural, Fênix (sede indicada no plano de manejo do IAT; pino no centro da área do parque pelo OpenStreetMap)",
     "anoMarco": "1955 (criação do parque, Decreto nº 17.790)",
     "resumo": "Unidade de conservação estadual de 353,86 ha em Fênix, na confluência dos rios Ivaí e Corumbataí. Protege Floresta Estacional Semidecidual e a área da antiga cidade espanhola de Villa Rica del Espíritu Santo (1589-1632).",
-    "horarios": "A fonte não informa horários. Confirmar horários, condições de acesso e agendamento de grupos com o IAT antes de ir.",
+    "horarios": "Quarta a segunda, das 8h às 12h e das 13h às 17h. Terça fechada para manutenção.",
     "tempoVisita": "1h de trilha (segundo o Viaje Paraná), mais o tempo do museu",
     "acesso": "Confirmar condições de acesso com o IAT",
     "momentos": [],
@@ -5389,7 +5406,11 @@
       "ODS11",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "fnx-vila-rica-lago",
+    "fotosExtras": [
+      "fnx-vila-rica-1992"
+    ]
   },
   {
     "id": "mam-praca-das-flores",
@@ -5480,7 +5501,7 @@
     "endereco": "Praça da Matriz, 506 — Centro, Nova Londrina (endereço da Diocese de Paranavaí; coordenada do OpenStreetMap)",
     "anoMarco": "",
     "resumo": "Igreja matriz da Paróquia São Pio X e Santa Rita de Cássia, na Praça da Matriz de Nova Londrina, segundo a Diocese de Paranavaí. O Viaje Paraná a lista entre os lugares mais visitados do município.",
-    "horarios": "Visita por fora; a fonte não informa horários. Confirmar horários de missa e de visita com a paróquia.",
+    "horarios": "A agenda de missas indica celebrações aos domingos às 7h30, 9h30 e 19h. Para visitas, consulte a paróquia.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
     "momentos": [
@@ -5532,10 +5553,10 @@
       -51.77322,
       -23.49976
     ],
-    "endereco": "Parque da Uva, Marialva (localização pelo OpenStreetMap)",
+    "endereco": "Avenida Cristóvão Colombo, 87 — Jardim Jaguaruna, Marialva",
     "anoMarco": "2005",
     "resumo": "Parque criado em 2005, com 127.615 m², ligado à cultura da uva fina que marca a economia de Marialva, segundo Almeida e Serra (2012). O mesmo artigo registra a inauguração da Casa da Uva em 7 de agosto de 2008.",
-    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "horarios": "Confirme com o município a abertura do parque e as condições para grupos.",
     "tempoVisita": "1h",
     "acesso": "Confirmar com a prefeitura (a fonte não informa regras de acesso)",
     "momentos": [],
@@ -5560,7 +5581,7 @@
     "endereco": "Parque Estadual Mata São Francisco — área rural de Santa Mariana, na divisa com Cornélio Procópio (localização pelo OpenStreetMap)",
     "anoMarco": "1994",
     "resumo": "Unidade de conservação estadual que protege um trecho de Floresta Estacional Semidecidual nos municípios de Santa Mariana e Cornélio Procópio, criada pelo Decreto Estadual 4.333/1994. O plano de manejo (IAP, 2015) prevê lazer e educação ambiental, com centro de visitantes e trilha.",
-    "horarios": "Confirmar dias, horários e regras de visita com o Instituto Água e Terra (IAT) antes de ir.",
+    "horarios": "Quarta a segunda, das 8h às 17h, segundo o IAT.",
     "tempoVisita": "1h a 2h (confirmar trilha aberta)",
     "acesso": "Confirmar regras de visita com o IAT",
     "momentos": [],
@@ -5572,29 +5593,29 @@
   },
   {
     "id": "tmz-nucleo-rio-das-cinzas-leitura",
-    "nome": "Tomazina — núcleo antigo na curva do Rio das Cinzas (Modo Leitura)",
-    "nomeCurto": "Núcleo antigo de Tomazina",
+    "nome": "Tomazina e o Santuário Nossa Senhora da Conceição Aparecida e Santo Inocêncio",
+    "nomeCurto": "Santuário de Tomazina",
     "cidade": "Tomazina",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "patrimonio",
     "coords": [
-      -49.95465,
-      -23.77779
+      -49.95631,
+      -23.78002
     ],
-    "endereco": "Centro urbano de Tomazina — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Praça Tenente João José Ribeiro, 136 — Centro, Tomazina",
     "anoMarco": "1867",
     "resumo": "O povoado foi fundado em dezembro de 1867 pelo major Tomaz Pereira da Silva, vindo de Itajubá (MG) com parentes, agregados e pessoas escravizadas, segundo o IBGE. O centro fica numa curva do Rio das Cinzas e se organiza pela ponte com a Rua Major Tomás e pela praça da Igreja Matriz, segundo Frank e Berbet (2020).",
-    "horarios": "Leitura em sala; o pino não marca um local de visita.",
-    "tempoVisita": "Leitura / 1h",
-    "acesso": "Leitura",
+    "horarios": "A CNBB registra missas às quartas, às 15h, sextas e sábados, às 19h, e domingos, às 9h e 19h. Confirme as visitas fora das celebrações.",
+    "tempoVisita": "A combinar",
+    "acesso": "Fachada / área externa",
     "momentos": [],
     "ods": [
       "ODS4",
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 5 · Modo Leitura",
-    "modoLeitura": true
+    "seloEspecial": "Eixo 5",
+    "fotoPrincipal": "tmz-matriz-praca"
   },
   {
     "id": "mrb-praca-igreja-santo-antonio",
@@ -5690,7 +5711,7 @@
     "endereco": "Rua Marumbi — Porto de Cima, Morretes (localização pelo OpenStreetMap)",
     "anoMarco": "1779",
     "resumo": "Igreja construída em 1779 na antiga vila de Porto de Cima, a cerca de 6 km do centro de Morretes. A vila nasceu da mineração de ouro de aluvião no início do século XVIII e virou entreposto entre o litoral e o planalto.",
-    "horarios": "A fonte não informa horários. Confirmar com a paróquia ou a prefeitura antes de ir.",
+    "horarios": "Confirme a abertura e o acolhimento de grupos com a paróquia. As celebrações seguem calendário próprio.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
     "momentos": [],
@@ -5698,7 +5719,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "mrt-porto-de-cima"
   },
   {
     "id": "pgu-estacao-ferroviaria",
@@ -5714,7 +5736,7 @@
     "endereco": "Avenida Maximiliano de Fonseca — Centro Histórico, Paranaguá (localização pelo OpenStreetMap)",
     "anoMarco": "None",
     "resumo": "Prédio da estação ferroviária no Centro Histórico de Paranaguá. Uma pesquisa de 2026 mostra como a Serra do Mar e o terreno do litoral pesaram nos debates políticos sobre a construção da Estrada de Ferro Paranaguá-Curitiba (1870-1885).",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 18h. Fins de semana, das 10h às 16h, conforme informação publicada em julho de 2025.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
     "momentos": [],
@@ -5738,15 +5760,18 @@
     "endereco": "Praça Getúlio Vargas, 11 — Centro, Castro (localização pelo OpenStreetMap)",
     "anoMarco": "1977",
     "resumo": "Prédio de meados do século XVIII na Praça Getúlio Vargas, tombado pelo Estado e aberto como museu em 1977. É apresentado como o primeiro museu do Brasil dedicado ao tropeirismo.",
-    "horarios": "Situação a confirmar: a pesquisa de 2015 registrava o museu fechado desde outubro de 2013 por danos. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 17h. Sábados, domingos e feriados, das 9h às 13h.",
     "tempoVisita": "1h",
-    "acesso": "Fachada / área externa",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "cst-casa-de-sinhara",
@@ -5762,32 +5787,8 @@
     "endereco": "Praça Getúlio Vargas, 6 — Centro, Castro (localização pelo OpenStreetMap)",
     "anoMarco": "Primeira metade do século XIX",
     "resumo": "Casa da primeira metade do século XIX na Praça Getúlio Vargas, tombada pelo Estado. Funciona como museu desde 2004, segundo a pesquisa de 2015.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 17h. Sábados, domingos e feriados, das 9h às 13h.",
     "tempoVisita": "45 min",
-    "acesso": "Fachada / área externa",
-    "momentos": [],
-    "ods": [
-      "ODS4",
-      "ODS11"
-    ],
-    "curadoria": "patrimonio-publico"
-  },
-  {
-    "id": "cst-casa-emilia-erichsen-leitura",
-    "nome": "Casa de Cultura Emília Erichsen (Modo Leitura)",
-    "nomeCurto": "Casa Emília Erichsen",
-    "cidade": "Castro",
-    "regiao": "eixo-2-tropas-campos",
-    "categoria": "cultura",
-    "coords": [
-      -49.99729,
-      -24.79407
-    ],
-    "endereco": "Rua Doutor Jorge Xavier da Silva, esquina com a Rua Benjamin Constant — Castro (endereço da ficha de bem tombado da Coordenação do Patrimônio Cultural do Paraná; pino no centro do município)",
-    "anoMarco": "c. 1850",
-    "resumo": "Casa de cerca de 1850, tombada pelo Estado, que funciona como casa de cultura desde 1992, segundo a pesquisa de 2015.",
-    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura.",
-    "tempoVisita": "Leitura / 1h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5797,9 +5798,36 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cst-casa-emilia-erichsen-leitura",
+    "nome": "Casa da Cultura Emília Erichsen",
+    "nomeCurto": "Casa Emília Erichsen",
+    "cidade": "Castro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -50.00838,
+      -24.78951
+    ],
+    "endereco": "Rua Doutor Jorge Xavier da Silva, 454 — Centro, Castro",
+    "anoMarco": "c. 1850",
+    "resumo": "Casa de cerca de 1850, tombada pelo Estado, que funciona como casa de cultura desde 1992, segundo a pesquisa de 2015.",
+    "horarios": "Segunda a sexta, pela manhã e à tarde. Confirme o horário da exposição antes da visita.",
+    "tempoVisita": "A combinar",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "fotoPrincipal": "cst-emilia-erichsen"
   },
   {
     "id": "cst-matriz-santana",
@@ -5812,10 +5840,10 @@
       -50.00586,
       -24.7881
     ],
-    "endereco": "Rua Pandiá Calógeras — Centro, Castro (localização pelo OpenStreetMap)",
+    "endereco": "Rua Padre Nicolau Baltazar, 147 — Centro, Castro",
     "anoMarco": "None",
     "resumo": "Igreja matriz de Castro. Segundo Liccardo e Piekarz, a matriz de Santana do Iapó liga-se à fazenda dos carmelitas, e a Fazenda Capão Alto é o marco da fundação da cidade.",
-    "horarios": "A fonte não informa horários. Confirmar com a paróquia antes de ir.",
+    "horarios": "Missas aos sábados às 18h e aos domingos às 9h e 19h. Combine a visita escolar à parte.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
     "momentos": [],
@@ -5823,7 +5851,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "cst-santana"
   },
   {
     "id": "lpa-casa-lacerda",
@@ -5836,18 +5865,22 @@
       -49.71615,
       -25.76846
     ],
-    "endereco": "Rua XV de Novembro — Centro Histórico, Lapa (localização pelo OpenStreetMap)",
+    "endereco": "Rua XV de Novembro, 67 — Centro Histórico, Lapa",
     "anoMarco": "None",
     "resumo": "Casa do Centro Histórico da Lapa que abriga a Casa do Patrimônio da Lapa. Num estudo de 2013, foi o prédio que melhor explicava a história ao visitante, entre três prédios comparados.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Terça a domingo, das 9h às 12h e das 13h às 17h, exceto no último domingo do mês.",
     "tempoVisita": "1h",
-    "acesso": "Fachada / área externa",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "lpa-casa-lacerda"
   },
   {
     "id": "lpa-gruta-do-monge",
@@ -5863,7 +5896,7 @@
     "endereco": "Parque Estadual do Monge — Lapa (pino na recepção do parque, localização pelo OpenStreetMap)",
     "anoMarco": "1960",
     "resumo": "A Gruta do Monge e uma fonte são as principais atrações do Parque Estadual do Monge, criado pela Lei 4.170, de 22 de fevereiro de 1960. A serra é de Arenito Lapa, segundo Liccardo e Piekarz.",
-    "horarios": "A fonte não informa horários. Confirmar com o Instituto Água e Terra (IAT) se o parque está aberto antes de ir.",
+    "horarios": "Parque de terça a domingo, das 8h às 17h.",
     "tempoVisita": "1h30",
     "acesso": "Confirmar com o IAT",
     "momentos": [],
@@ -5871,7 +5904,11 @@
       "ODS4",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "lpa-gruta",
+    "fotosExtras": [
+      "lpa-paisagem-monge"
+    ]
   },
   {
     "id": "plm-colonia-cecilia-leitura",
@@ -5901,7 +5938,8 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 2 · Modo Leitura",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "modoLeitura": true,
+    "fotoPrincipal": "plm-memorial-cecilia"
   },
   {
     "id": "clg-parque-historico-mate",
@@ -5917,7 +5955,7 @@
     "endereco": "Rondinha, Campo Largo (localização pelo OpenStreetMap)",
     "anoMarco": "c. 1870",
     "resumo": "Parque de 317.000 m² com o Museu do Mate num engenho de erva-mate de cerca de 1870, movido a água desviada do rio Rondinha. O engenho foi tombado pelo Estado em 1968 e pelo IPHAN em 1985.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Consulte a prefeitura antes de sair. A abertura do parque à visitação precisa de confirmação.",
     "tempoVisita": "1h30",
     "acesso": "Confirmar com a prefeitura",
     "momentos": [],
@@ -5931,7 +5969,7 @@
   {
     "id": "clg-parque-cambui",
     "nome": "Parque Cambuí - Newton Puppi",
-    "nomeCurto": "Parque Cambuí",
+    "nomeCurto": "Parque Newton Puppi (Cambuí)",
     "cidade": "Campo Largo",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "natureza",
@@ -5939,10 +5977,10 @@
       -49.52805,
       -25.47546
     ],
-    "endereco": "Nossa Senhora Aparecida, Campo Largo (localização pelo OpenStreetMap, 'Parque Newton Puppi')",
+    "endereco": "Rua Subestação de Enologia — Campo Largo",
     "anoMarco": "None",
     "resumo": "Parque numa área antiga de Campo Largo, onde funcionaram os primeiros engenhos hidráulicos de erva-mate, segundo o texto da prefeitura no portal Viaje Paraná.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "A prefeitura informa abertura diária das 7h às 19h. Confirme em dias de evento.",
     "tempoVisita": "1h",
     "acesso": "Confirmar com a prefeitura",
     "momentos": [],
@@ -5994,19 +6032,22 @@
       -49.29017,
       -25.32411
     ],
-    "endereco": "Varova, Almirante Tamandaré (localização pelo OpenStreetMap)",
+    "endereco": "Rua Domingos Scucato, 1350 — Almirante Tamandaré",
     "anoMarco": "None",
     "resumo": "Parque com 220 ha de floresta nativa, lagos, trilhas e centro de eventos, segundo o livro Curitiba Açu (2024).",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "O guia de Curitiba informa abertura diária das 6h às 19h. Confirme o horário, sobretudo às segundas.",
     "tempoVisita": "1h30",
-    "acesso": "Confirmar com a prefeitura",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS11",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "piq-sao-roque-leitura",
@@ -6045,20 +6086,22 @@
       -50.38382,
       -25.8738
     ],
-    "endereco": "Rua 21 de Setembro, São Mateus do Sul (localização pelo OpenStreetMap; a fonte cita a Praça São José)",
+    "endereco": "Praça da Matriz — São Mateus do Sul",
     "anoMarco": "1995",
     "resumo": "Espaço de memória aberto em 1995 na antiga casa paroquial, na Praça São José. A cidade guarda a memória da navegação a vapor no rio Iguaçu, que funcionou de 1882 a 1953.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Segunda a sexta, das 10h às 15h45. Sábados, das 8h às 12h.",
     "tempoVisita": "45 min",
-    "acesso": "Confirmar com a prefeitura",
+    "acesso": "Gratuito",
     "momentos": [
-      "chuva"
+      "chuva",
+      "gratuito"
     ],
     "ods": [
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "sms-vapor-pery",
@@ -6071,19 +6114,23 @@
       -50.38668,
       -25.87688
     ],
-    "endereco": "Rua João Gabriel Martins, São Mateus do Sul (localização pelo OpenStreetMap)",
+    "endereco": "Praça do Rio Iguaçu — São Mateus do Sul",
     "anoMarco": "1912",
     "resumo": "O vapor Pery foi lançado no rio Iguaçu em 1912 e restaurado em 1996-1997. Ele lembra o porto e os estaleiros do Lloyd Paranaense, que se mudou para São Mateus em 1918 e funcionou até 1953.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "Espaço externo aberto 24 horas, segundo o portal municipal.",
     "tempoVisita": "30 min",
-    "acesso": "Fachada / área externa",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS8",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "sms-pery-historico"
   },
   {
     "id": "uva-ponte-dos-arcos-cheias-leitura",
@@ -6093,13 +6140,13 @@
     "regiao": "eixo-4-araucaria-iguacu",
     "categoria": "natureza",
     "coords": [
-      -51.08698,
-      -26.2286
+      -51.09712,
+      -26.21701
     ],
-    "endereco": "Ponte dos Arcos (Ponte Manoel Ribas), na rodovia PRC-476 sobre o Rio Iguaçu, União da Vitória (segundo o DER/PR; pino no centro do município)",
+    "endereco": "Ponte Manoel Ribas sobre o Iguaçu — União da Vitória",
     "anoMarco": "1944",
     "resumo": "A Ponte dos Arcos foi aberta em 1944, o que levou a cidade para a várzea do Iguaçu. Na cheia de julho de 1983 o rio passou de 10 m (10,42 m) e mais de 80% da cidade ficou submersa.",
-    "horarios": "Ponto de leitura histórica e pesquisa; confirmar informações com a prefeitura.",
+    "horarios": "Leitura sobre as cheias e a construção da ponte.",
     "tempoVisita": "Leitura / 1h",
     "acesso": "Gratuito",
     "momentos": [
@@ -6129,7 +6176,7 @@
     "endereco": "Prudentópolis (localização pelo OpenStreetMap, 'Salto São João')",
     "anoMarco": "None",
     "resumo": "Cachoeira protegida como Monumento Natural, um dos principais pontos de visitação de Prudentópolis. O município tem mais de 100 cachoeiras catalogadas, segundo Rogoski.",
-    "horarios": "A fonte não informa horários. Confirmar com a secretaria municipal de turismo antes de ir.",
+    "horarios": "Quarta a segunda, das 9h às 16h.",
     "tempoVisita": "1h30",
     "acesso": "Confirmar com a prefeitura",
     "momentos": [],
@@ -6137,7 +6184,8 @@
       "ODS4",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "pru-salto-joao"
   },
   {
     "id": "pru-museu-do-milenio",
@@ -6153,9 +6201,9 @@
     "endereco": "Rua Cândido de Abreu, Prudentópolis (localização pelo OpenStreetMap)",
     "anoMarco": "None",
     "resumo": "Museu de Prudentópolis com acervo histórico, cultural e religioso, segundo o Viaje Paraná. A pesquisa de Hauresko, Gomes e Gomes (2016) cita o museu ao tratar da paisagem e do território ucraíno-brasileiro do município.",
-    "horarios": "A fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "horarios": "O cadastro do Ibram informa segunda a sexta, das 8h30 às 11h30 e das 14h30 às 17h. Fins de semana e feriados, das 8h30 às 11h30.",
     "tempoVisita": "1h",
-    "acesso": "Confirmar com a prefeitura",
+    "acesso": "Confirmar abertura e valores",
     "momentos": [
       "chuva"
     ],
@@ -6282,19 +6330,22 @@
       -52.41002,
       -25.40249
     ],
-    "endereco": "Rua Otávio Amaral — Laranjeiras do Sul (localização pelo OpenStreetMap)",
+    "endereco": "Avenida Honório Babinski, esquina com Rua Otavino do Amaral — Laranjeiras do Sul",
     "anoMarco": "",
     "resumo": "Casa da Memória mantida pela Prefeitura de Laranjeiras do Sul. Em 2024 virou parceira de um projeto de extensão da UFFS que prevê visitas guiadas de escolas e do público.",
-    "horarios": "A fonte não informa horários; confirmar visitas com a Prefeitura antes de ir.",
+    "horarios": "Segunda a sexta, das 9h às 11h30 e das 13h às 17h.",
     "tempoVisita": "1h",
-    "acesso": "Confirmar visitas com a Prefeitura",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS10",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "pbr-igreja-matriz",
@@ -6307,10 +6358,10 @@
       -52.34672,
       -23.9139
     ],
-    "endereco": "Avenida Doutor Didio Boscardin Bello — Peabiru (localização pelo OpenStreetMap)",
+    "endereco": "Avenida São João, 136 — Centro, Peabiru",
     "anoMarco": "",
     "resumo": "Igreja Matriz em estilo semigótico, com esculturas e vitrais. O padroeiro de Peabiru é São João.",
-    "horarios": "A fonte não informa horários; confirmar com a paróquia antes de entrar com a turma.",
+    "horarios": "Missas aos sábados às 19h e aos domingos às 8h, 10h e 19h. Consulte a secretaria sobre visitas.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
     "momentos": [],
@@ -6360,7 +6411,7 @@
     "endereco": "Rua Márcia Figueiredo Alves Pereira (Estrada da APAE), s/n, às margens da BR-369 — Ibiporã (pino na portaria, pelo plano de prevenção a incêndios do IAT)",
     "anoMarco": "1980",
     "resumo": "Parque de cerca de 74 ha, remanescente de terras devolutas da antiga Concessão Beltrão. Virou parque estadual em 1980 pela Lei Estadual 2.301, e o Decreto 3.741 (2012) o ajustou ao SNUC.",
-    "horarios": "As fontes oficiais divergem: o IAT informa quarta a segunda, das 8h às 16h30, com portões fechados às 17h e sem atendimento na terça; a prefeitura informa segunda a sexta, das 8h às 12h e das 13h às 17h. Confirme antes de ir.",
+    "horarios": "Quarta a segunda, das 8h às 16h30 para as trilhas. O portão fecha às 17h.",
     "tempoVisita": "1h30",
     "acesso": "Cadastro na chegada",
     "momentos": [],
@@ -6369,7 +6420,11 @@
       "ODS15"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 5"
+    "seloEspecial": "Eixo 5",
+    "fotoPrincipal": "ibp-parque-ibipora",
+    "fotosExtras": [
+      "ibp-mata-ibipora"
+    ]
   },
   {
     "id": "adr-chumbo-vila-mota-leitura",
@@ -6425,6 +6480,174 @@
     ],
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 7",
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "qbr-anhangava"
+  },
+  {
+    "id": "jgv-complexo-matarazzo",
+    "nome": "Complexo Matarazzo e Cine Teatro Municipal Valéria Luercy",
+    "nomeCurto": "Complexo Matarazzo",
+    "cidade": "Jaguariaíva",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.71432,
+      -24.25803
+    ],
+    "endereco": "Rua Salomão Félix da Silva, s/n — Jaguariaíva",
+    "anoMarco": "Antigo frigorífico",
+    "resumo": "A antiga fábrica, conhecida como Geladeira das Indústrias Matarazzo, hoje abriga o Cine Teatro Municipal Valéria Luercy. No mesmo conjunto funcionam serviços públicos e empresas.",
+    "horarios": "Segunda a sexta, das 8h às 17h30. Sábado e domingo, das 13h30 às 22h, conforme o funcionamento do cinema.",
+    "tempoVisita": "A combinar",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2",
     "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "jgv-estacao-cidada",
+    "nome": "Estação Cidadã Agente Durvalino de Azevedo",
+    "nomeCurto": "Estação de Jaguariaíva",
+    "cidade": "Jaguariaíva",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.71317,
+      -24.25611
+    ],
+    "endereco": "Rua Haraldo Carneiro Lobo — Jaguariaíva",
+    "anoMarco": "Patrimônio ferroviário",
+    "resumo": "A antiga estação ferroviária é um dos marcos da história de Jaguariaíva estudados por Cristiane Acosta. Hoje o edifício é conhecido como Estação Cidadã.",
+    "horarios": "Para entrar no edifício com a turma, consulte a prefeitura.",
+    "tempoVisita": "A combinar",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2",
+    "fotoPrincipal": "jgv-estacao-fachada",
+    "fotosExtras": [
+      "jgv-estacao-plataforma"
+    ]
+  },
+  {
+    "id": "jgv-bom-jesus-pedra-fria",
+    "nome": "Santuário Diocesano Senhor Bom Jesus da Pedra Fria",
+    "nomeCurto": "Bom Jesus da Pedra Fria",
+    "cidade": "Jaguariaíva",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.70663,
+      -24.24775
+    ],
+    "endereco": "Rua Major Virgílio, 426 — Jaguariaíva",
+    "anoMarco": "Patrimônio religioso",
+    "resumo": "O santuário integra o conjunto de lugares usado por Cristiane Acosta para trabalhar a história local com crianças, ao lado da praça, da estação e da antiga fábrica.",
+    "horarios": "Confirme a abertura e o acolhimento de grupos com a paróquia. As celebrações seguem calendário próprio.",
+    "tempoVisita": "A combinar",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 2"
+  },
+  {
+    "id": "stm-matriz-medianeira",
+    "nome": "Praça Getúlio Vargas e Matriz Nossa Senhora Medianeira de Todas as Graças",
+    "nomeCurto": "Praça da Matriz",
+    "cidade": "Santa Mariana",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.51918,
+      -23.14692
+    ],
+    "endereco": "Praça Presidente Getúlio Vargas, 200 — Santa Mariana",
+    "anoMarco": "1947 · criação do município",
+    "resumo": "A igreja e a praça aparecem na pesquisa de Rosilene Vitorini sobre a memória de Santa Mariana. A autora pergunta quem ganha reconhecimento na narrativa do pioneirismo.",
+    "horarios": "Confirme a abertura e o acolhimento de grupos com a paróquia. As celebrações seguem calendário próprio.",
+    "tempoVisita": "A combinar",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 5"
+  },
+  {
+    "id": "clv-matriz-luz",
+    "nome": "Igreja Matriz Nossa Senhora da Luz",
+    "nomeCurto": "Matriz Nossa Senhora da Luz",
+    "cidade": "Clevelândia",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.35533,
+      -26.40531
+    ],
+    "endereco": "Avenida Nossa Senhora da Luz, 194 — Clevelândia",
+    "anoMarco": "Patrimônio religioso",
+    "resumo": "A igreja dá à turma um segundo ponto de observação do centro de Clevelândia, ao lado do estudo histórico proposto pelo Museu Grover Cleveland.",
+    "horarios": "Confirme a abertura e o acolhimento de grupos com a paróquia. As celebrações seguem calendário próprio.",
+    "tempoVisita": "A combinar",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 6"
+  },
+  {
+    "id": "cwb-passeio-publico",
+    "nome": "Passeio Público de Curitiba",
+    "nomeCurto": "Passeio Público",
+    "cidade": "Curitiba",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -49.26742,
+      -25.42535
+    ],
+    "endereco": "Rua Presidente Carlos Cavalcanti — Centro, Curitiba",
+    "anoMarco": "1886",
+    "resumo": "O primeiro parque de Curitiba nasceu da drenagem de uma área alagadiça. As imagens do arquivo municipal registram como pontes, caminhos e usos do espaço mudaram desde a inauguração em 1886.",
+    "horarios": "Terça a domingo, das 6h às 20h, segundo a Prefeitura de Curitiba.",
+    "tempoVisita": "A combinar",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7",
+    "faixaPreco": "Gratuito",
+    "destaque": true,
+    "fotoPrincipal": "cwb-passeio-portal",
+    "fotosExtras": [
+      "cwb-passeio-1900",
+      "cwb-passeio-ponte",
+      "cwb-passeio-predios"
+    ]
   }
 ]

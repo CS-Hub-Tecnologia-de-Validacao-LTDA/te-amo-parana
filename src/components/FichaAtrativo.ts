@@ -18,6 +18,7 @@ export interface CallbacksFicha {
   onAbrirXR: (atrativo: Atrativo) => void;
   onAbrirColaboracao: (assuntoInicial?: string) => void;
   onAbrirAgenda2030: () => void;
+  onAulaFoto: (fotoId: string) => void;
   onAbrirEscola: (cidade: string, eixoId: RegiaoId) => void;
   onAbrirLightbox: (foto: FotoRegistro) => void;
   onToast: (msg: string) => void;
@@ -477,6 +478,9 @@ export class FichaAtrativo {
           </p>
 
           <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
+          ${linkLondrinaSeguro ? `<a class="rede-irma" href="${escapeHtml(linkLondrinaSeguro)}">
+            ${uiIconSvg('route', 22)}<span><b>Te Amo Londrina · Atlas municipal</b>Continuar nesta ficha em Londrina</span> ${uiIconSvg('arrowRight', 18)}
+          </a>` : ''}
 
           <div id="ficha-situacao-slot">${situacaoHtml}</div>
 
@@ -548,6 +552,7 @@ export class FichaAtrativo {
                 Abrir Para a escola ${uiIconSvg('arrowRight', 12)}
               </button>
             </div>
+            ${fotoAtiva ? '<button type="button" class="btn-secundario btn-sm aula-ficha-btn" data-aula-foto>Criar aula com esta foto</button>' : ''}
             <div class="ficha-estudar-corpo" id="ficha-estudar-corpo">
               <p class="ficha-estudar-carregando">Carregando leituras de pesquisa para ${escapeHtml(a.cidade)}…</p>
             </div>
@@ -557,11 +562,6 @@ export class FichaAtrativo {
             ${
               linkOficialSeguro
                 ? `<a href="${escapeHtml(linkOficialSeguro)}" target="_blank" rel="noopener noreferrer">Site / agenda oficial ${uiIconSvg('external', 13)}</a>`
-                : ''
-            }
-            ${
-              linkLondrinaSeguro
-                ? `<a href="${escapeHtml(linkLondrinaSeguro)}" target="_blank" rel="noopener noreferrer">Guia municipal completo no Te Amo Londrina (projeto irmão autônomo) ${uiIconSvg('external', 13)}</a>`
                 : ''
             }
             ${
@@ -622,8 +622,8 @@ export class FichaAtrativo {
       if (alvoCidade === 'Londrina') {
         slotCorpo.innerHTML = `
           <p class="ficha-estudar-nota">
-            O material pedagógico de Londrina integra a base autônoma do
-            <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>
+            Conheça a cidade que deu origem ao projeto no
+            <a href="https://teamolondrina.com.br/?viagem=estacao" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>
             e a sequência didática do <strong>Eixo 5 (Norte do Café)</strong> em <em>Para a escola</em>.
           </p>
         `;
@@ -631,7 +631,17 @@ export class FichaAtrativo {
         const preencherEstudos = (dados: Record<string, EstudoFichaItem[]>) => {
           if (this.renderSeq !== seq || !slotCorpo.isConnected) return;
           const brutos = dados[alvoCidade] || [];
-          const lista = brutos.filter((t) => !ehComercial || !t.nc).slice(0, 3);
+          const termos = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/);
+          const cidade = termos(alvoCidade);
+          const chaves = new Set(termos(a.nome).filter((t) => t.length > 3 && !cidade.includes(t)));
+          // O recorte do estudo pesa mais que uma menção solta na bibliografia.
+          const peso = (t: EstudoFichaItem) => {
+            const ponto = termos(t.pt);
+            const credito = termos(t.cr);
+            return [...chaves].reduce((s, k) => s + (ponto.includes(k) ? 3 : credito.includes(k) ? 1 : 0), 0);
+          };
+          const lista = brutos.filter((t) => !ehComercial || !t.nc)
+            .sort((x, y) => peso(y) - peso(x)).slice(0, 3);
           if (lista.length === 0) {
             slotCorpo.innerHTML = `
               <p class="ficha-estudar-nota">
@@ -746,6 +756,9 @@ export class FichaAtrativo {
       this.callbacks.onAbrirAgenda2030();
     });
 
+    if (fotoAtiva) {
+      this.container.querySelector('[data-aula-foto]')?.addEventListener('click', () => this.callbacks.onAulaFoto(fotoAtiva.id));
+    }
     this.container.querySelector('[data-abrir-escola]')?.addEventListener('click', () => {
       this.callbacks.onAbrirEscola(a.cidade, a.regiao);
     });
