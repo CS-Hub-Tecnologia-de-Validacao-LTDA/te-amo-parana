@@ -450,6 +450,16 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     }
   }
 
+  // Critérios do acervo (revisão de 11/12/2026): todo trabalho é público, com crédito e link.
+  // "Pronto, com ressalva" (restricao) só para dados divergentes entre fontes, com o aviso visível.
+  for (const item of todosItens.filter((i) => i.s === 'restricao')) {
+    assert.ok(item.tx && /diverg/i.test(item.cu || ''), `Ressalva sem aviso de divergência: ${item.cr}`);
+  }
+  assert.equal(acervoAcademico.totalProntoTextoBase, eixosEscola.resumoContagens.pronto, 'Totais do acervo: texto-base');
+  assert.equal(acervoAcademico.totalComplementar, eixosEscola.resumoContagens.complementar, 'Totais do acervo: complementar');
+  assert.equal(acervoAcademico.totalProntoComRestricao, eixosEscola.resumoContagens.restricao, 'Totais do acervo: ressalva');
+  assert.equal(acervoAcademico.totalConferirAntes, eixosEscola.resumoContagens.conferir, 'Totais do acervo: em conferência');
+
   // Valida ficha-estudos.json
   assert.ok(Object.keys(fichaEstudos).length >= 30, 'ficha-estudos.json deve cobrir as cidades catalogadas');
 
