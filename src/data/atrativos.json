@@ -3813,22 +3813,22 @@
   },
   {
     "id": "pbr-marco-peabiru",
-    "nome": "Caminhos do Peabiru — Espaço de Leitura e Memória (Peabiru)",
-    "nomeCurto": "Peabiru (Modo Leitura)",
+    "nome": "Caminhos do Peabiru: Museu Municipal Caminhos de Peabiru",
+    "nomeCurto": "Museu Caminhos de Peabiru",
     "cidade": "Peabiru",
     "regiao": "eixo-3-peabiru",
     "categoria": "cultura",
     "coords": [
-      -52.34532,
-      -23.91338
+      -52.34476,
+      -23.91399
     ],
-    "endereco": "Centro urbano de Peabiru — referência documental (sem localização de sítios arqueológicos)",
+    "endereco": "Avenida Doutor Didio Boscardin Bello, 977 — Centro, Peabiru (Museu Municipal Caminhos de Peabiru; endereço e coordenada do Cadastro Nacional de Museus, Ibram). O pino não marca sítio arqueológico.",
     "anoMarco": "Lei 21.046/2022",
     "destaque": true,
-    "seloEspecial": "Eixo 3 · Modo Leitura",
+    "seloEspecial": "Eixo 3",
     "resumo": "Município referência dos Caminhos do Peabiru, reconhecidos como Patrimônio Cultural Imaterial do Paraná (Lei Estadual 21.046/2022) e estruturados em programa de 97 municípios (Decreto 8.025/2024).",
-    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura",
-    "tempoVisita": "Leitura / 1h",
+    "horarios": "Segunda a sexta, das 8h às 17h, segundo o Cadastro Nacional de Museus (atualizado em 26/03/2024). Confirme antes de levar a turma.",
+    "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -3839,8 +3839,7 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "cmr-estacao-cerrado",
@@ -5309,20 +5308,20 @@
   },
   {
     "id": "apt-centro-arapoti",
-    "nome": "Arapoti: ferrovia e imigração holandesa",
-    "nomeCurto": "Centro de Arapoti",
+    "nome": "Arapoti: ferrovia, imigração holandesa e o museu da colônia",
+    "nomeCurto": "Museu da Colonização Holandesa",
     "cidade": "Arapoti",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "cultura",
     "coords": [
-      -49.82246,
-      -24.1458
+      -49.82894,
+      -24.15528
     ],
-    "endereco": "Centro urbano de Arapoti — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Rua Gerrit Leffers, 93 — Vila Evangélica, Arapoti (endereço e coordenada do Cadastro Nacional de Museus, Ibram)",
     "anoMarco": "1955",
-    "resumo": "Arapoti se separou de Jaguariaíva pela Lei estadual 253, de 26/11/1954, e foi instalado em 18/12/1955, segundo o IBGE. A partir de 1960 recebeu famílias de imigrantes holandeses, que fundaram a cooperativa CAPAL em setembro de 1960, segundo Camargo e Benatte (2014).",
-    "horarios": "Espaço público; a fonte não informa horários",
-    "tempoVisita": "Leitura / 1h",
+    "resumo": "Arapoti se separou de Jaguariaíva pela Lei estadual 253, de 26/11/1954, e foi instalado em 18/12/1955, segundo o IBGE. A partir de 1960 recebeu famílias de imigrantes holandeses, que fundaram a cooperativa CAPAL em setembro de 1960; o museu da colônia, feito pela própria comunidade, foi inaugurado em dezembro de 2007 e reinaugurado em 2010, no jubileu de 50 anos, segundo Camargo e Benatte (2014).",
+    "horarios": "O Cadastro Nacional de Museus (atualizado em 26/03/2024) dá o museu como aberto, sem horário informado. Confirme dia e horário com o museu ou a prefeitura antes de levar a turma.",
+    "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5333,26 +5332,25 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 2 · Modo Leitura",
-    "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "seloEspecial": "Eixo 2",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "clv-centro-clevelandia",
-    "nome": "Clevelândia: Campos de Palmas, fronteira e primeiras escolas",
-    "nomeCurto": "Centro de Clevelândia",
+    "nome": "Clevelândia: Campos de Palmas, fronteira e o Museu Grover Cleveland",
+    "nomeCurto": "Museu Grover Cleveland",
     "cidade": "Clevelândia",
     "regiao": "eixo-6-oeste-fronteira",
     "categoria": "patrimonio",
     "coords": [
-      -52.3514,
-      -26.40406
+      -52.3673,
+      -26.41353
     ],
-    "endereco": "Centro urbano de Clevelândia — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Rua Major Diogo, s/n — Centro, Clevelândia (endereço e coordenada do Cadastro Nacional de Museus, Ibram)",
     "anoMarco": "1892",
-    "resumo": "A antiga Boa Vista de Palmas virou vila em 1892, separada de Palmas, e recebeu o nome Clevelândia em homenagem a Grover Cleveland, presidente dos Estados Unidos que arbitrou a Questão das Missões em 1895, segundo o IBGE. Entre 1943 e 1946 o município fez parte do Território Federal do Iguaçu.",
-    "horarios": "Espaço público; a fonte não informa horários",
-    "tempoVisita": "Leitura / 1h",
+    "resumo": "A antiga Boa Vista de Palmas virou vila em 1892 e trocou de nome por lei municipal de 1908, confirmada por lei estadual de 1909, em homenagem a Grover Cleveland, presidente dos Estados Unidos que arbitrou a Questão das Missões em 1895, segundo o IBGE. Entre 1943 e 1946 o município fez parte do Território Federal do Iguaçu.",
+    "horarios": "O Cadastro Nacional de Museus (atualizado em 26/03/2024) dá o museu como aberto, sem horário informado. Confirme dia e horário com a prefeitura antes de levar a turma.",
+    "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5362,9 +5360,8 @@
       "ODS10"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 6 · Modo Leitura",
-    "faixaPreco": "Gratuito",
-    "modoLeitura": true
+    "seloEspecial": "Eixo 6",
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "fnx-parque-vila-rica",
@@ -5468,8 +5465,8 @@
   },
   {
     "id": "nlo-igreja-matriz",
-    "nome": "Igreja Matriz de Nova Londrina (Praça Matriz)",
-    "nomeCurto": "Igreja Matriz",
+    "nome": "Igreja Matriz São Pio X e Santa Rita de Cássia (Nova Londrina)",
+    "nomeCurto": "Matriz São Pio X",
     "cidade": "Nova Londrina",
     "regiao": "eixo-8-noroeste",
     "categoria": "patrimonio",
@@ -5477,9 +5474,9 @@
       -52.9892,
       -22.76239
     ],
-    "endereco": "Praça Matriz — Nova Londrina (localização pelo OpenStreetMap)",
+    "endereco": "Praça da Matriz, 506 — Centro, Nova Londrina (endereço da Diocese de Paranavaí; coordenada do OpenStreetMap)",
     "anoMarco": "",
-    "resumo": "Igreja matriz católica na Praça Matriz de Nova Londrina. O Viaje Paraná a lista entre os lugares mais visitados do município.",
+    "resumo": "Igreja matriz da Paróquia São Pio X e Santa Rita de Cássia, na Praça da Matriz de Nova Londrina, segundo a Diocese de Paranavaí. O Viaje Paraná a lista entre os lugares mais visitados do município.",
     "horarios": "Visita por fora; a fonte não informa horários. Confirmar horários de missa e de visita com a paróquia.",
     "tempoVisita": "30 min",
     "acesso": "Fachada / área externa",
@@ -5782,7 +5779,7 @@
       -49.99729,
       -24.79407
     ],
-    "endereco": "Centro urbano de Castro — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Rua Doutor Jorge Xavier da Silva, esquina com a Rua Benjamin Constant — Castro (endereço da ficha de bem tombado da Coordenação do Patrimônio Cultural do Paraná; pino no centro do município)",
     "anoMarco": "c. 1850",
     "resumo": "Casa de cerca de 1850, tombada pelo Estado, que funciona como casa de cultura desde 1992, segundo a pesquisa de 2015.",
     "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários de equipamentos públicos na prefeitura.",
@@ -6095,7 +6092,7 @@
       -51.08698,
       -26.2286
     ],
-    "endereco": "Centro urbano de União da Vitória — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Ponte dos Arcos (Ponte Manoel Ribas), na rodovia PRC-476 sobre o Rio Iguaçu, União da Vitória (segundo o DER/PR; pino no centro do município)",
     "anoMarco": "1944",
     "resumo": "A Ponte dos Arcos foi aberta em 1944, o que levou a cidade para a várzea do Iguaçu. Na cheia de julho de 1983 o rio passou de 10 m (10,42 m) e mais de 80% da cidade ficou submersa.",
     "horarios": "Ponto de leitura histórica e pesquisa; confirmar informações com a prefeitura.",
@@ -6347,29 +6344,28 @@
   },
   {
     "id": "ibp-parque-estadual-leitura",
-    "nome": "Parque Estadual de Ibiporã (Modo Leitura)",
-    "nomeCurto": "Parque Estadual (Leitura)",
+    "nome": "Parque Estadual de Ibiporã (Horto Florestal)",
+    "nomeCurto": "Parque Estadual de Ibiporã",
     "cidade": "Ibiporã",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "natureza",
     "coords": [
-      -51.04759,
-      -23.26841
+      -51.03143,
+      -23.26215
     ],
-    "endereco": "Centro urbano de Ibiporã — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Rua Márcia Figueiredo Alves Pereira (Estrada da APAE), s/n, às margens da BR-369 — Ibiporã (pino na portaria, pelo plano de prevenção a incêndios do IAT)",
     "anoMarco": "1980",
     "resumo": "Parque de cerca de 74 ha, remanescente de terras devolutas da antiga Concessão Beltrão. Virou parque estadual em 1980 pela Lei Estadual 2.301, e o Decreto 3.741 (2012) o ajustou ao SNUC.",
-    "horarios": "Segundo o trabalho de 2024, o parque abre nos dias úteis em horário comercial e fecha nos fins de semana; confirme antes de ir.",
-    "tempoVisita": "Leitura / 1h",
-    "acesso": "Confirmar com o órgão gestor",
+    "horarios": "As fontes oficiais divergem: o IAT informa quarta a segunda, das 8h às 16h30, com portões fechados às 17h e sem atendimento na terça; a prefeitura informa segunda a sexta, das 8h às 12h e das 13h às 17h. Confirme antes de ir.",
+    "tempoVisita": "1h30",
+    "acesso": "Cadastro na chegada",
     "momentos": [],
     "ods": [
       "ODS4",
       "ODS15"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 5 · Modo Leitura",
-    "modoLeitura": true
+    "seloEspecial": "Eixo 5"
   },
   {
     "id": "adr-chumbo-vila-mota-leitura",
@@ -6397,5 +6393,34 @@
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Eixo 7 · Modo Leitura",
     "modoLeitura": true
+  },
+  {
+    "id": "qbr-base-anhangava-pesb",
+    "nome": "Parque Estadual da Serra da Baitaca: base do Morro do Anhangava",
+    "nomeCurto": "Morro do Anhangava (base)",
+    "cidade": "Quatro Barras",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -49.02211,
+      -25.39375
+    ],
+    "endereco": "Estrada da Pedreira, s/n — Borda do Campo, Quatro Barras (base do IAT; coordenada do mapa na página do parque no IAT)",
+    "anoMarco": "2002",
+    "resumo": "Base do Instituto Água e Terra no Morro do Anhangava, dentro do Parque Estadual da Serra da Baitaca, criado pelo Decreto 5.765/2002 em Piraquara e Quatro Barras. O parque guarda nascentes que abastecem represas da Região Metropolitana e um trecho do Caminho do Itupava, segundo o plano de manejo.",
+    "horarios": "Segundo o IAT, o acesso é todos os dias, 24 horas, com cadastro obrigatório na base. Crianças e adolescentes só com responsável e termo de risco.",
+    "tempoVisita": "2h a 3h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "seloEspecial": "Eixo 7",
+    "faixaPreco": "Gratuito"
   }
 ]

@@ -281,7 +281,7 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, em implantação por fases. O mapa tem lugares nas <strong>${REDE.resumo.cidadesNoMapa} cidades e nos ${REDE.resumo.eixos} eixos</strong> (<strong>Fase 1:</strong> Eixos 5 e 2 com sequências completas prontas; <strong>Fases 2 a 4:</strong> Eixos 1, 7, 3 em modo leitura, 6 e 4). As 30 cidades que entraram por último, incluindo as dos Eixos 8 e 9, começam com um lugar de leitura por cidade, com fonte e crédito à pesquisa; as sequências didáticas dos Eixos 8 e 9 estão em preparação.
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, em implantação por fases. O mapa tem lugares nas <strong>${REDE.resumo.cidadesNoMapa} cidades e nos ${REDE.resumo.eixos} eixos</strong> (<strong>Fase 1:</strong> Eixos 5 e 2; <strong>Fases 2 a 4:</strong> Eixos 1, 7, 3 em modo leitura, 6 e 4). Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou visita virtual. As cidades que entraram por último começam com um lugar por cidade, com fonte e crédito à pesquisa.
           </p>
 
           <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">

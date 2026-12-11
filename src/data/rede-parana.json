@@ -425,7 +425,7 @@
       "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 14
     },
     {
       "nome": "Mamborê",
@@ -461,7 +461,7 @@
       "fase": "Fase 4",
       "territorio": "Terra dos Pinheirais",
       "noMapa": true,
-      "trabalhos": 17
+      "trabalhos": 20
     },
     {
       "nome": "Prudentópolis",
@@ -560,7 +560,7 @@
       "fase": "Fase 1",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
-      "trabalhos": 12
+      "trabalhos": 13
     },
     {
       "nome": "Ibiporã",
@@ -632,7 +632,7 @@
       "fase": "Fase 1",
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
-      "trabalhos": 12
+      "trabalhos": 13
     },
     {
       "nome": "Tomazina",
@@ -938,7 +938,7 @@
       "fase": "Fase 4",
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 14
     },
     {
       "nome": "Manoel Ribas",
@@ -956,7 +956,7 @@
       "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": true,
-      "trabalhos": 4
+      "trabalhos": 5
     }
   ]
 }
