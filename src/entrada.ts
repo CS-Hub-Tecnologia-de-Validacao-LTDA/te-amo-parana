@@ -1,3 +1,4 @@
+import { abreAtlas } from './lib/destino';
 import '@fontsource/fraunces/latin-700.css';
 import '@fontsource/ibm-plex-mono/latin-500.css';
 import './styles/capa.css';
@@ -13,8 +14,7 @@ if (rota) {
   for (const [k,v] of new URLSearchParams(rota)) url.searchParams.set(k,v);
   history.replaceState(history.state,'',url);
 }
-const paginas = ['mapa','viagem','lugar','regiao','roteiro','satelite','origem','cidade','olhares','foto','galeria','aula','escola','xr'];
-if (rota || paginas.some(chave=>url.searchParams.has(chave))) {
+if (rota || abreAtlas(url.searchParams)) {
   document.getElementById('edicao')?.remove();
   const app = document.getElementById('app')!;
   const carregando = document.createElement('div');
