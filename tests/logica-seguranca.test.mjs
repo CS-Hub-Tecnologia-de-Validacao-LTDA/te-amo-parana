@@ -15,6 +15,16 @@ import {
 } from '../src/lib/geo.ts';
 import { escapeHtml, safeHttpsUrl, safeStorageGet, safeStorageSet } from '../src/lib/html.ts';
 import { alternarCarimbo, carregarPassaporte, nivelViajante } from '../src/lib/passaporte.ts';
+import {
+  angularDistanceDeg,
+  deviceOrientationToYawPitch,
+  mat4Multiply,
+  mat4Perspective,
+  mat4ViewFromYawPitch,
+  projectToViewport,
+  rotuloCardeal,
+  sphericalToCartesian,
+} from '../src/xr/math3d.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -125,4 +135,46 @@ test('geometria do Paraná: Haversine, limites estaduais, suavização Catmull-R
   const mascara = criarMascaraEstadual(contorno);
   assert.equal(mascara.features.length, 1);
   assert.ok(mascara.features[0].geometry.coordinates.length >= 2, 'Máscara estadual deve ter anel externo + furo PR');
+});
+
+test('matemática 3D do motor XR: projeção esférica centrada, paralaxe estéreo Cardboard, gaze angular e giroscópio', () => {
+  const proj = mat4Perspective(74, 16 / 9, 0.1, 60);
+
+  // Qualquer direção (yaw, pitch) olhada pela câmera deve projetar o ponto correspondente exatamente no centro da viewport
+  for (const [yaw, pitch] of [
+    [0, 0],
+    [90, 0],
+    [-132, 4],
+    [45, 22],
+    [-60, -18],
+  ]) {
+    const view = mat4ViewFromYawPitch(yaw, pitch, 0);
+    const vp = mat4Multiply(proj, view);
+    const p3d = sphericalToCartesian(yaw, pitch, 3.0);
+    const tela = projectToViewport(p3d, vp, 0, 0, 1280, 720);
+    assert.equal(tela.visivel, true, `Ponto (${yaw}, ${pitch}) deve estar visível`);
+    assert.ok(Math.abs(tela.x - 640) < 0.5, `X esperado 640 em (${yaw},${pitch}), obtido ${tela.x}`);
+    assert.ok(Math.abs(tela.y - 360) < 0.5, `Y esperado 360 em (${yaw},${pitch}), obtido ${tela.y}`);
+  }
+
+  // Paralaxe estéreo IPD no Modo Cardboard desloca olho esquerdo e olho direito em sentidos opostos
+  const pFrente = sphericalToCartesian(0, 0, 3.0);
+  const vpEsq = mat4Multiply(proj, mat4ViewFromYawPitch(0, 0, -0.032));
+  const vpDir = mat4Multiply(proj, mat4ViewFromYawPitch(0, 0, 0.032));
+  const tEsq = projectToViewport(pFrente, vpEsq, 0, 0, 640, 720);
+  const tDir = projectToViewport(pFrente, vpDir, 0, 0, 640, 720);
+  assert.ok(tEsq.x > 320 && tDir.x < 320, 'Paralaxe estéreo IPD deve convergir corretamente entre os olhos');
+
+  // Distância angular (gaze dwell) e bússola cardeal
+  assert.ok(angularDistanceDeg(0, 0, 0, 0) < 0.001);
+  assert.ok(Math.abs(angularDistanceDeg(0, 0, 90, 0) - 90) < 0.01);
+  assert.equal(rotuloCardeal(0), 'N');
+  assert.equal(rotuloCardeal(90), 'L');
+  assert.equal(rotuloCardeal(180), 'S');
+  assert.equal(rotuloCardeal(270), 'O');
+
+  // Conversão de orientação do giroscópio retorna ângulos finitos nos limites válidos
+  const g = deviceOrientationToYawPitch(45, 90, 0, 0);
+  assert.ok(Number.isFinite(g.yaw) && Number.isFinite(g.pitch));
+  assert.ok(g.yaw >= -180 && g.yaw <= 180 && g.pitch >= -82 && g.pitch <= 82);
 });

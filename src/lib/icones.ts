@@ -59,7 +59,9 @@ export type UiIconNome =
   | 'pin'
   | 'camera'
   | 'utensils'
-  | 'satellite';
+  | 'satellite'
+  | 'vr360'
+  | 'audio';
 
 const UI_PATHS: Record<UiIconNome, string> = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
@@ -90,6 +92,8 @@ const UI_PATHS: Record<UiIconNome, string> = {
   camera: '<path d="M4 8.5A2 2 0 0 1 6 6.5h2.2l1.3-2h5l1.3 2H18a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8.5z"/><circle cx="12" cy="12.8" r="3.2"/>',
   utensils: '<path d="M6.5 4v6.5a2.5 2.5 0 0 0 5 0V4M9 4v16M16 4v7.5a2 2 0 0 0 2 2h.5V20M18.5 4v9.5"/>',
   satellite: '<path d="M9.5 11.5L12.5 8.5L15.5 11.5L12.5 14.5Z"/><path d="M4.5 6.5L7.5 3.5L10.5 6.5L7.5 9.5Z"/><path d="M14.5 16.5L17.5 13.5L20.5 16.5L17.5 19.5Z"/><path d="M9 8L11 10M14 13L16 15"/><path d="M4.5 15.5a4 4 0 0 1 4 4M4.5 18.5a1 1 0 0 1 1 1"/>',
+  vr360: '<rect x="2.5" y="7.5" width="19" height="9" rx="3"/><path d="M9.5 16.5l1.3-2.2a1.4 1.4 0 0 1 2.4 0l1.3 2.2"/><circle cx="7.8" cy="12" r="1.7"/><circle cx="16.2" cy="12" r="1.7"/>',
+  audio: '<path d="M4.5 9.5h3.5l4.5-3.8v12.6L8 14.5H4.5z"/><path d="M16 9a4.2 4.2 0 0 1 0 6M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/>',
 };
 
 export function uiIconSvg(nome: UiIconNome, size = 16): string {

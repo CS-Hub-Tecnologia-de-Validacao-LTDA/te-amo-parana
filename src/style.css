@@ -1763,6 +1763,56 @@ a {
   color: #6b4406;
 }
 
+.btn-explorar-xr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #1b5e42;
+  background: #f2f7f4;
+  color: #12402d;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.btn-explorar-xr:hover {
+  background: #e4f0e9;
+  border-color: #12402d;
+}
+
+.btn-explorar-xr.is-360-real {
+  background: #132d22;
+  border-color: #132d22;
+  color: #fffdf8;
+}
+
+.btn-explorar-xr.is-360-real:hover {
+  background: #1b4332;
+  border-color: #1b4332;
+}
+
+.btn-xr-tag {
+  font-style: normal;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #dcebe2;
+  color: #12402d;
+}
+
+.btn-explorar-xr.is-360-real .btn-xr-tag {
+  background: #e5b95c;
+  color: #13251c;
+}
+
 .ficha-rotas-externas {
   display: grid;
   grid-template-columns: 1fr auto auto;

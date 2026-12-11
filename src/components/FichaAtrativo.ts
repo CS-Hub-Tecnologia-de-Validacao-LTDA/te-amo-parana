@@ -15,12 +15,16 @@ import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types
 export interface CallbacksFicha {
   onFechar: () => void;
   onAlternarCarimbo: (atrativoId: string) => void;
+  onAbrirXR: (atrativo: Atrativo) => void;
   onAbrirColaboracao: (assuntoInicial?: string) => void;
   onAbrirAgenda2030: () => void;
   onAbrirEscola: (cidade: string, eixoId: RegiaoId) => void;
   onAbrirLightbox: (foto: FotoRegistro) => void;
   onToast: (msg: string) => void;
 }
+
+// Lookup mínimo (0 B do motor XR no boot) apenas para distinguir visualmente o selo "360° real" de "Mirante 3D"
+const IDS_PILOTO_360_REAL = new Set(['foz-cataratas-iguacu', 'pgu-centro-historico']);
 
 interface EstudoFichaItem {
   pt: string;
@@ -480,6 +484,21 @@ export class FichaAtrativo {
               }</span>
             </button>
 
+            ${
+              a.modoLeitura
+                ? ''
+                : `<button
+                    type="button"
+                    class="btn-explorar-xr ${IDS_PILOTO_360_REAL.has(a.id) ? 'is-360-real' : ''}"
+                    data-abrir-xr
+                    aria-label="Explorar ${escapeHtml(a.nome)} em 360 graus, Modo Óculos ou Realidade Virtual"
+                  >
+                    ${uiIconSvg('vr360', 17)}
+                    <span>Explorar em 360° / VR</span>
+                    <em class="btn-xr-tag">${IDS_PILOTO_360_REAL.has(a.id) ? '360° real' : 'Mirante 3D'}</em>
+                  </button>`
+            }
+
             ${blocoNavegacao}
           </div>
 
@@ -667,6 +686,10 @@ export class FichaAtrativo {
 
     this.container.querySelector('[data-carimbar]')?.addEventListener('click', () => {
       this.callbacks.onAlternarCarimbo(a.id);
+    });
+
+    this.container.querySelector('[data-abrir-xr]')?.addEventListener('click', () => {
+      this.callbacks.onAbrirXR(a);
     });
 
     this.container.querySelector('[data-compartilhar]')?.addEventListener('click', async () => {

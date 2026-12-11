@@ -1,0 +1,384 @@
+{
+  "versao": "1.0",
+  "atualizadoEm": "2026-12-11",
+  "pontos": [
+    {
+      "atrativoId": "foz-cataratas-iguacu",
+      "destaquePiloto": true,
+      "tituloCurto": "Cataratas do Iguaçu (360°)",
+      "vistas": [
+        {
+          "id": "cataratas-passarela-360",
+          "titulo": "Passarela & Mirante do Elevador Panorâmico",
+          "subtitulo": "Parque Nacional do Iguaçu · Lado Brasileiro · 360° equiretangular real",
+          "provedor": "wikimedia",
+          "formato": "equirectangular",
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/3840px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg/960px-Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
+          "fotosGaleriaIds": [
+            "foz-cataratas-garganta",
+            "foz-parque-aves",
+            "foz-itaipu-dia",
+            "foz-marco-tres-fronteiras",
+            "foz-encontro-rios"
+          ],
+          "yawInicial": 0,
+          "pitchInicial": 2,
+          "fovInicial": 74,
+          "paisagemSonora": "cachoeira",
+          "paletaCeu": ["#1E4E68", "#7BA8BE", "#2E3F34"],
+          "credito": {
+            "autor": "Ricardo de Sampaio Dagnino",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (7168×3584)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Cataratas_do_Igua%C3%A7u_-_Panorama_360.jpg",
+            "dataCaptura": "19/10/2016"
+          },
+          "hotspots": [
+            {
+              "id": "foz-quedas-principais",
+              "titulo": "Cortina das Quedas & Névoa do Iguaçu",
+              "texto": "O conjunto de quedas do Rio Iguaçu despenca sobre degraus de basalto da Bacia do Paraná, formando névoa permanente que alimenta a flora epífita da Mata Atlântica ao redor.",
+              "yaw": -4,
+              "pitch": -2,
+              "direcaoCardeal": "Norte / Oeste",
+              "distanciaTexto": "~180 m da passarela"
+            },
+            {
+              "id": "foz-elevador",
+              "titulo": "Torre do Elevador Panorâmico",
+              "texto": "Liga a passarela inferior (junto ao Salto Floriano) ao mirante superior do Espaço Naipi, garantindo acesso amplo sobre o cânion do Rio Iguaçu.",
+              "yaw": -54,
+              "pitch": 16,
+              "direcaoCardeal": "Oeste",
+              "distanciaTexto": "~25 m"
+            },
+            {
+              "id": "foz-canion-montante",
+              "titulo": "Cânion rumo à Garganta do Diabo",
+              "texto": "À montante, o rio se estreita em um desfiladeiro de basalto na fronteira entre o Paraná (Brasil) e Misiones (Argentina). Parque reconhecido pela UNESCO desde 1986.",
+              "yaw": 48,
+              "pitch": 0,
+              "direcaoCardeal": "Nordeste",
+              "distanciaTexto": "~650 m até a Garganta"
+            },
+            {
+              "id": "foz-salto-paranagua",
+              "titulo": "Saltar para Paranaguá 360° (Litoral)",
+              "texto": "Atravesse o Paraná inteiro de oeste a leste: saia das Cataratas e desembarque no cais colonial do Rio Itiberê em Paranaguá.",
+              "yaw": 152,
+              "pitch": 4,
+              "direcaoCardeal": "Leste · 690 km",
+              "destinoAtrativoId": "pgu-centro-historico"
+            }
+          ]
+        },
+        {
+          "id": "cataratas-mirante-galeria",
+          "titulo": "Câmara Panorâmica 3D · Foz & Fronteira",
+          "subtitulo": "Galeria 3D com acervo livre local do portal (Cataratas, Parque das Aves, Itaipu e Marco)",
+          "provedor": "galeria-3d",
+          "formato": "galeria-3d",
+          "fotosGaleriaIds": [
+            "foz-cataratas-garganta",
+            "foz-parque-aves",
+            "foz-itaipu-dia",
+            "foz-itaipu-noite",
+            "foz-marco-tres-fronteiras",
+            "foz-encontro-rios"
+          ],
+          "yawInicial": 0,
+          "pitchInicial": 0,
+          "fovInicial": 72,
+          "paisagemSonora": "cachoeira",
+          "paletaCeu": ["#1A4458", "#74A1B5", "#24362C"],
+          "hotspots": [
+            {
+              "id": "foz-voltar-360",
+              "titulo": "Voltar à Esfera 360° das Cataratas",
+              "texto": "Retorne à fotografia esférica equiretangular real da passarela do Parque Nacional do Iguaçu.",
+              "yaw": 0,
+              "pitch": -20,
+              "destinoVistaId": "cataratas-passarela-360"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "pgu-centro-historico",
+      "destaquePiloto": true,
+      "tituloCurto": "Paranaguá · Rio Itiberê (360°)",
+      "vistas": [
+        {
+          "id": "paranagua-itibere-360",
+          "titulo": "Cais do Rio Itiberê & Rua da Praia",
+          "subtitulo": "Centro Histórico de Paranaguá · Eixo 1 (Porto & Serra) · 360° equiretangular real",
+          "provedor": "wikimedia",
+          "formato": "equirectangular",
+          "panoramaUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/3840px-Uma_vis%C3%A3o_360_aberta.jpg",
+          "panoramaUrlFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uma_vis%C3%A3o_360_aberta.jpg/960px-Uma_vis%C3%A3o_360_aberta.jpg",
+          "fotosGaleriaIds": [
+            "pgu-centro-historico-foto",
+            "pgu-ilha-do-mel-foto",
+            "ant-centro-pilar-foto",
+            "mrt-nhundiaquara-foto",
+            "grq-superagui-foto"
+          ],
+          "yawInicial": -132,
+          "pitchInicial": 2,
+          "fovInicial": 74,
+          "paisagemSonora": "litoral",
+          "paletaCeu": ["#164770", "#7BB0D4", "#1F3744"],
+          "credito": {
+            "autor": "Tonatrilhatonomundo",
+            "licenca": "CC BY-SA 4.0",
+            "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "origemLabel": "Wikimedia Commons (6080×3040)",
+            "origemUrl": "https://commons.wikimedia.org/wiki/File:Uma_vis%C3%A3o_360_aberta.jpg",
+            "dataCaptura": "19/07/2024"
+          },
+          "hotspots": [
+            {
+              "id": "pgu-sobrados-praia",
+              "titulo": "Sobrados Coloniais da Rua da Praia",
+              "texto": "Conjunto arquitetônico tombado pelo IPHAN (2009): casario luso-brasileiro voltado para o antigo ancoradouro que originou a cidade mais antiga do Paraná (vila elevada em 1648).",
+              "yaw": -146,
+              "pitch": 4,
+              "direcaoCardeal": "Sul / Oeste",
+              "distanciaTexto": "~65 m"
+            },
+            {
+              "id": "pgu-rio-itibere",
+              "titulo": "Canal do Rio Itiberê & Ilha dos Valadares",
+              "texto": "Braço de maré que separa o núcleo histórico da Ilha dos Valadares, berço tradicional do fandango caiçara — Patrimônio Cultural do Brasil pelo IPHAN.",
+              "yaw": 0,
+              "pitch": -2,
+              "direcaoCardeal": "Norte / Leste",
+              "distanciaTexto": "~280 m até a margem oposta"
+            },
+            {
+              "id": "pgu-barcos-cais",
+              "titulo": "Embarcações & Cais da Baía de Paranaguá",
+              "texto": "Ponto de encontro entre embarcações pesqueiras artesanais e a rota marítima histórica que liga o porto às ilhas da baía (como a Ilha do Mel e Superagui).",
+              "yaw": -118,
+              "pitch": -5,
+              "direcaoCardeal": "Leste",
+              "distanciaTexto": "~45 m"
+            },
+            {
+              "id": "pgu-salto-foz",
+              "titulo": "Saltar para Cataratas do Iguaçu 360°",
+              "texto": "Voe do Litoral histórico ao extremo oeste do estado e explore a esfera 360° das Cataratas do Iguaçu.",
+              "yaw": 138,
+              "pitch": 4,
+              "direcaoCardeal": "Oeste · 690 km",
+              "destinoAtrativoId": "foz-cataratas-iguacu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "cwb-jardim-botanico",
+      "destaquePiloto": true,
+      "tituloCurto": "Curitiba · Mirante 3D",
+      "vistas": [
+        {
+          "id": "curitiba-mirante-3d",
+          "titulo": "Câmara Panorâmica 3D · Curitiba",
+          "subtitulo": "Experiência imersiva própria (R$ 0) com 6 marcos fotografados do Eixo 7",
+          "provedor": "galeria-3d",
+          "formato": "galeria-3d",
+          "fotosGaleriaIds": [
+            "cwb-jardim-botanico-estufa",
+            "cwb-mon-olho",
+            "cwb-opera-arame",
+            "cwb-parque-tangua",
+            "cwb-largo-ordem",
+            "cwb-igreja-ordem"
+          ],
+          "yawInicial": 0,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "mata",
+          "paletaCeu": ["#173B2E", "#5A8B73", "#232B24"],
+          "hotspots": [
+            {
+              "id": "cwb-hs-estufa",
+              "titulo": "Estufa do Jardim Botânico (1991)",
+              "texto": "Estrutura metálica e vidro de três abóbadas inspirada no Palácio de Cristal de Londres, cercada por jardins geométricos e bosque preservado de araucárias.",
+              "yaw": 0,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 1 · Norte"
+            },
+            {
+              "id": "cwb-hs-mon",
+              "titulo": "Museu Oscar Niemeyer (O Olho)",
+              "texto": "Anexo escultural assinado por Oscar Niemeyer e inaugurado em 2002 no Centro Cívico, consolidado como principal polo de artes visuais e arquitetura do Paraná.",
+              "yaw": 60,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 2 · Nordeste"
+            },
+            {
+              "id": "cwb-hs-opera",
+              "titulo": "Ópera de Arame (1992)",
+              "texto": "Teatro tubular transparente erguido em antiga pedreira desativada no Parque das Pedreiras, cercado por espelho d'água e vegetação de mata nativa.",
+              "yaw": 120,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 3 · Sudeste"
+            },
+            {
+              "id": "cwb-hs-tangua",
+              "titulo": "Parque Tanguá & Mirante das Pedreiras",
+              "texto": "Duas antigas pedreiras conectadas por túnel escavado na rocha, cascata artificial e jardim superior voltado ao pôr do sol do Primeiro Planalto.",
+              "yaw": 180,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 4 · Sul"
+            },
+            {
+              "id": "cwb-hs-largo",
+              "titulo": "Largo da Ordem & Setor Histórico",
+              "texto": "Núcleo colonial de Curitiba preservado em calçadão de pedestres, reunindo a Igreja da Ordem (1737), a Casa Romário Martins e a tradicional feira de domingo.",
+              "yaw": -120,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 5 · Sudoeste"
+            },
+            {
+              "id": "cwb-hs-salto-pgu",
+              "titulo": "Descer a Serra para Paranaguá 360°",
+              "texto": "Experimente uma esfera fotográfica 360° real no cais do Rio Itiberê, em Paranaguá.",
+              "yaw": -60,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 6 · Rumo ao Litoral",
+              "destinoAtrativoId": "pgu-centro-historico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "pg-vila-velha",
+      "destaquePiloto": true,
+      "tituloCurto": "Campos Gerais · Mirante 3D",
+      "vistas": [
+        {
+          "id": "campos-gerais-mirante-3d",
+          "titulo": "Câmara Panorâmica 3D · Vila Velha & Campos Gerais",
+          "subtitulo": "Eixo 2 (Tropas & Campos Gerais) · Arenitos, furnas e patrimônio de Ponta Grossa",
+          "provedor": "galeria-3d",
+          "formato": "galeria-3d",
+          "fotosGaleriaIds": [
+            "pg-vila-velha-arenitos",
+            "pg-vila-velha-taca",
+            "pg-lagoa-dourada",
+            "pg-buraco-padre-cach",
+            "pg-buraco-padre-ponte",
+            "pg-museu-campos-gerais"
+          ],
+          "yawInicial": 0,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "campos",
+          "paletaCeu": ["#344B5E", "#C4956A", "#382C22"],
+          "hotspots": [
+            {
+              "id": "pg-hs-arenitos",
+              "titulo": "Arenitos do Parque Estadual de Vila Velha",
+              "texto": "Formações de arenito esculpidas ao longo de centenas de milhões de anos pela ação do vento e das chuvas sobre o Segundo Planalto Paranaense.",
+              "yaw": 0,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 1 · Arenitos"
+            },
+            {
+              "id": "pg-hs-taca",
+              "titulo": "A Taça · Símbolo Geológico dos Campos Gerais",
+              "texto": "Escultura natural em arenito de 23 metros de altura; ícone da Escarpa Devoniana e referência nos estudos de geodiversidade do Paraná.",
+              "yaw": 60,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 2 · A Taça"
+            },
+            {
+              "id": "pg-hs-lagoa",
+              "titulo": "Lagoa Dourada",
+              "texto": "Furna assoreada ligada ao lençol freático da região, cujo espelho d'água reflete tons dourados ao entardecer.",
+              "yaw": 120,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 3 · Lagoa Dourada"
+            },
+            {
+              "id": "pg-hs-buraco",
+              "titulo": "Buraco do Padre · Furna com Cachoeira",
+              "texto": "Anfiteatro subterrâneo natural no Parque Nacional dos Campos Gerais, onde o Rio Quebra-Pedra despenca em queda d'água de cerca de 30 metros.",
+              "yaw": 180,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 4 · Buraco do Padre"
+            },
+            {
+              "id": "pg-hs-museu",
+              "titulo": "Museu Campos Gerais (UEPG)",
+              "texto": "Instalado no antigo Fórum de Ponta Grossa, salvaguarda acervos arqueológicos, paleontológicos e da história tropeira da região.",
+              "yaw": -60,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 6 · Memória"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "atrativoId": "lnd-museu-historico",
+      "destaquePiloto": true,
+      "tituloCurto": "Londrina · Mirante 3D",
+      "vistas": [
+        {
+          "id": "londrina-mirante-3d",
+          "titulo": "Câmara Panorâmica 3D · Londrina & Norte do Café",
+          "subtitulo": "Eixo 5 (Norte do Café) · Estação Ferroviária, arquitetura moderna e Mata Atlântica",
+          "provedor": "galeria-3d",
+          "formato": "galeria-3d",
+          "fotosGaleriaIds": [
+            "lnd-museu-historico-2026-prado",
+            "lnd-museu-de-arte-2026-nakai",
+            "lnd-cine-ouro-verde-2026-nakai",
+            "lnd-catedral-fachada-2026-hansen",
+            "lnd-jardim-botanico-2026-ricieri",
+            "lnd-mata-dos-godoy-2026-guerra"
+          ],
+          "yawInicial": 0,
+          "pitchInicial": 2,
+          "fovInicial": 72,
+          "paisagemSonora": "patrimonio",
+          "paletaCeu": ["#263B33", "#B5875E", "#33231D"],
+          "hotspots": [
+            {
+              "id": "lnd-hs-museu",
+              "titulo": "Museu Histórico de Londrina (UEL)",
+              "texto": "Instalado na antiga estação da RVPSC inaugurada em julho de 1950 (projeto de Euro Brandão), guardião de acervos da colonização e dos povos originários do Norte do Paraná.",
+              "yaw": 0,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 1 · Antiga Estação"
+            },
+            {
+              "id": "lnd-hs-artigas",
+              "titulo": "Museu de Arte & Cine Teatro Ouro Verde",
+              "texto": "Marcos do modernismo paulista no Paraná projetados por João Batista Vilanova Artigas e Carlos Cascaldi no início da década de 1950.",
+              "yaw": 90,
+              "pitch": -16,
+              "direcaoCardeal": "Painéis 2 e 3 · Modernismo"
+            },
+            {
+              "id": "lnd-hs-godoy",
+              "titulo": "Parque Estadual Mata dos Godoy",
+              "texto": "Um dos mais importantes remanescentes preservados de Floresta Estacional Semidecidual (Mata Atlântica de interior) no Norte do Paraná.",
+              "yaw": -60,
+              "pitch": -16,
+              "direcaoCardeal": "Painel 6 · Mata Nativa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

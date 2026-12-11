@@ -119,6 +119,7 @@ const elDialogEscola = document.getElementById('dialog-escola') as HTMLDialogEle
 const elDialogPassaporte = document.getElementById('dialog-passaporte') as HTMLDialogElement;
 const elDialogComtur = document.getElementById('dialog-comtur') as HTMLDialogElement;
 const elDialogGaleria = document.getElementById('dialog-galeria') as HTMLDialogElement;
+const elDialogXr = document.getElementById('dialog-xr') as HTMLDialogElement;
 const elContadorPassaporte = document.getElementById('contador-passaporte')!;
 const elMobileSheetLabel = document.getElementById('mobile-sheet-label')!;
 const elBtnToggleSheet = document.getElementById('btn-toggle-sheet') as HTMLButtonElement;
@@ -208,6 +209,7 @@ let escolaModalPromise: Promise<import('./components/EscolaEixosModal').EscolaEi
 let passaporteModalPromise: Promise<import('./components/PassaporteModal').PassaporteModal> | null = null;
 let comturModalPromise: Promise<import('./components/PortfolioComturModal').PortfolioComturModal> | null = null;
 let galeriaModalPromise: Promise<import('./components/GaleriaModal').GaleriaModal> | null = null;
+let xrModalPromise: Promise<import('./xr/xrModal').XrModal> | null = null;
 
 async function abrirEscola(opts?: {
   aba?: import('./components/EscolaEixosModal').AbaEscola;
@@ -308,6 +310,31 @@ async function abrirGaleria(fotoInicial: FotoRegistro | null = null): Promise<vo
   }
 }
 
+async function abrirXR(atrativo: Atrativo): Promise<void> {
+  if (atrativo.modoLeitura) {
+    mostrarToast('Este ponto opera em modo leitura e pesquisa, sem tour 360° aberto.');
+    return;
+  }
+  try {
+    if (!xrModalPromise) {
+      xrModalPromise = import('./xr/xrModal').then(
+        ({ XrModal }) =>
+          new XrModal(elDialogXr, mostrarToast, (novoId) => {
+            const dest = ATRATIVOS_POR_ID.get(novoId);
+            if (dest && dest.id !== estado.atrativoSelecionadoId) {
+              selecionarAtrativo(dest, false, false);
+            }
+          }),
+      );
+    }
+    const inst = await xrModalPromise;
+    await inst.abrir(atrativo);
+  } catch {
+    xrModalPromise = null;
+    mostrarToast('Não foi possível carregar o motor 360° / VR. Verifique sua conexão e tente novamente.');
+  }
+}
+
 function sincronizarControlesSatelite(ativo: boolean): void {
   estado.modoSatelite = ativo;
   elMapaPalco.classList.toggle('is-satelite', ativo);
@@ -370,6 +397,9 @@ const ficha = new FichaAtrativo(elFichaDrawer, {
         ? `Carimbo adicionado: ${atrativo?.nomeCurto || 'Lugar visitado'}!`
         : `Carimbo removido de ${atrativo?.nomeCurto || 'atrativo'}.`,
     );
+  },
+  onAbrirXR: (atrativo) => {
+    void abrirXR(atrativo);
   },
   onAbrirColaboracao: (assunto) => {
     void abrirSobre('colaborar', assunto || '');
@@ -1362,7 +1392,7 @@ function inicializarEventosGlobais(): void {
   // Escape em pilha (devolvendo foco ao botão de Camadas quando fechado)
   window.addEventListener('keydown', (ev) => {
     if (ev.key !== 'Escape') return;
-    if (elDialogEscola.open || elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open) return;
+    if (elDialogEscola.open || elDialogPassaporte.open || elDialogComtur.open || elDialogGaleria.open || elDialogXr.open) return;
     if (!popoverCamadas.hidden) {
       const focoNoPopover = popoverCamadas.contains(document.activeElement);
       popoverCamadas.hidden = true;
@@ -1402,7 +1432,12 @@ function aplicarDeepLinksIniciais(): void {
 
   if (lugarParam) {
     const a = ATRATIVOS_POR_ID.get(lugarParam);
-    if (a) selecionarAtrativo(a, true, false);
+    if (a) {
+      selecionarAtrativo(a, true, false);
+      if (params.get('xr') === '1' && !a.modoLeitura) {
+        void abrirXR(a);
+      }
+    }
   }
 
   if (params.get('escola') === '1') {

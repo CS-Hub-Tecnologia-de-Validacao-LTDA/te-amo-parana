@@ -352,6 +352,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
       'fotos.json',
       'acervo-academico.json',
       'eixos-escola.json',
+      'pontos-xr.json',
     ].map((f) => path.join(root, 'src', 'data', f)),
   ];
   for (const arq of alvos) {
@@ -481,7 +482,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
 });
 
 test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performance 60fps', () => {
-  for (const cssRel of ['src/style.css', 'src/styles/modais.css', 'src/styles/mapa2d.css']) {
+  for (const cssRel of ['src/style.css', 'src/styles/modais.css', 'src/styles/mapa2d.css', 'src/styles/xr.css']) {
     const css = lerTexto(cssRel);
     assert.ok(!/backdrop-filter\s*:/i.test(css), `${cssRel} não deve usar backdrop-filter`);
   }
@@ -510,4 +511,69 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(headers.includes('Content-Security-Policy:'), 'CSP ausente em public/_headers');
   assert.ok(headers.includes('no-cache, no-store, must-revalidate'), 'HTML raiz não deve ser cacheado entre deploys');
   assert.ok(headers.includes("form-action 'self'"), 'CSP deve conter form-action self');
+  assert.ok(headers.includes('https://thumb.wikimedia.org') && headers.includes('https://upload.wikimedia.org'), 'CSP deve autorizar apenas domínios abertos validados de mídia 360°');
+  assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
+});
+
+test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
+  const pontosXr = lerJson('src/data/pontos-xr.json');
+  const porId = new Map(atrativos.map((a) => [a.id, a]));
+  const fotosIds = new Set(fotosPayload.fotos.map((f) => f.id));
+  const provedoresValidos = new Set(['panoramax', 'wikimedia', 'mapillary', 'galeria-3d', 'autoral-r2']);
+  const formatosValidos = new Set(['equirectangular', 'galeria-3d', 'splat-spz']);
+
+  assert.ok(Array.isArray(pontosXr.pontos) && pontosXr.pontos.length >= 5, 'Catálogo XR deve conter pilotos 360° e Mirantes 3D');
+
+  let total360Real = 0;
+  let totalGaleria3d = 0;
+
+  for (const p of pontosXr.pontos) {
+    const atr = porId.get(p.atrativoId);
+    assert.ok(atr, `Ponto XR aponta para atrativo inexistente: ${p.atrativoId}`);
+    assert.ok(!atr.modoLeitura, `Ponto em modoLeitura não pode ter tour XR aberto: ${p.atrativoId}`);
+    assert.ok(Array.isArray(p.vistas) && p.vistas.length >= 1, `Ponto XR sem vistas: ${p.atrativoId}`);
+
+    for (const v of p.vistas) {
+      assert.ok(provedoresValidos.has(v.provedor), `Provedor XR inválido em ${v.id}: ${v.provedor}`);
+      assert.ok(formatosValidos.has(v.formato), `Formato XR inválido em ${v.id}: ${v.formato}`);
+
+      if (v.formato === 'equirectangular') {
+        total360Real++;
+        assert.ok(/^https:\/\//.test(v.panoramaUrl || ''), `panoramaUrl HTTPS obrigatória em ${v.id}`);
+        assert.ok(!/googleapis\.com|streetview|maps\.google/i.test(v.panoramaUrl || ''), `Proibido usar API paga do Google em ${v.id}`);
+        assert.ok(v.credito && v.credito.autor && v.credito.autor.length >= 2, `Crédito de autor ausente em ${v.id}`);
+        assert.ok(LICENCAS_PERMITIDAS.has(v.credito.licenca), `Licença não aberta em ${v.id}: ${v.credito.licenca}`);
+        assert.ok(/^https:\/\//.test(v.credito.licencaUrl), `licencaUrl inválida em ${v.id}`);
+        assert.ok(/^https:\/\//.test(v.credito.origemUrl), `origemUrl inválida em ${v.id}`);
+      } else if (v.formato === 'galeria-3d') {
+        totalGaleria3d++;
+      }
+
+      for (const fid of v.fotosGaleriaIds || []) {
+        assert.ok(fotosIds.has(fid), `Foto inexistente em fotosGaleriaIds de ${v.id}: ${fid}`);
+      }
+      for (const hs of v.hotspots || []) {
+        assert.ok(hs.titulo && hs.texto, `Hotspot incompleto em ${v.id}`);
+        assert.ok(hs.yaw >= -180 && hs.yaw <= 180 && hs.pitch >= -80 && hs.pitch <= 80, `Coordenadas esféricas inválidas no hotspot ${hs.id}`);
+        if (hs.destinoAtrativoId) {
+          const dest = porId.get(hs.destinoAtrativoId);
+          assert.ok(dest && !dest.modoLeitura, `Destino XR inválido/restrito no hotspot ${hs.id}: ${hs.destinoAtrativoId}`);
+        }
+      }
+    }
+  }
+
+  assert.ok(total360Real >= 2, `Esperados >= 2 panoramas 360° reais no piloto, encontrados ${total360Real}`);
+  assert.ok(totalGaleria3d >= 3, `Esperados >= 3 câmaras panorâmicas 3D piloto, encontrados ${totalGaleria3d}`);
+
+  // Confirma isolamento 100% lazy (0 B de motor XR ou pontos-xr.json no bundle inicial)
+  const mainTs = lerTexto('src/main.ts');
+  assert.ok(mainTs.includes("import('./xr/xrModal')"), 'main.ts deve carregar src/xr/xrModal exclusivamente via import() dinâmico');
+  assert.ok(!/from\s+['"]\.\/xr/.test(mainTs), 'main.ts não pode importar src/xr estaticamente');
+
+  const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
+  assert.ok(!/pontos-xr|src\/xr|\.\.\/xr/.test(fichaTs), 'FichaAtrativo não deve importar motor XR nem pontos-xr.json estaticamente');
+
+  const viteCfg = lerTexto('vite.config.ts');
+  assert.ok(viteCfg.includes('xrModal'), 'vite.config.ts deve excluir xrModal do modulePreload inicial');
 });
