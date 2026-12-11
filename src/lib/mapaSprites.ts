@@ -204,7 +204,7 @@ export function criarSpritePontoCompacto(cor: string, visitado: boolean): Sprite
 export function criarSpriteCluster(count: number): SpriteBitmap {
   const pr = 2;
   const grande = count >= 10;
-  const diam = grande ? 34 : 29;
+  const diam = grande ? 38 : 33;
   const pad = 6;
   const cssSize = diam + pad * 2;
 
@@ -231,6 +231,15 @@ export function criarSpriteCluster(count: number): SpriteBitmap {
   ctx.lineWidth = 2.1;
   ctx.stroke();
 
+  // Segundo filete pontilhado, como os carimbos das duas capas.
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, r - 3, 0, Math.PI * 2);
+  ctx.lineWidth = 0.85;
+  ctx.strokeStyle = '#fcd391';
+  ctx.setLineDash([1.4, 2.6]);
+  ctx.stroke();
+  ctx.restore();
   ctx.fillStyle = '#FFFDF8';
   ctx.font = `700 ${grande ? 12.5 : 11.5}px "IBM Plex Mono", ui-monospace, monospace`;
   ctx.textAlign = 'center';

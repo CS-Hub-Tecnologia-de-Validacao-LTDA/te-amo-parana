@@ -74,7 +74,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
         </div>
         <div class="via-noticia" role="status"></div>
       </div>
-      <div class="via-mini">
+      <div class="via-mini"><a class="via-atlas" href="/atlas/" aria-label="Abrir esta fotografia no atlas">Atlas</a>
         <svg role="img" aria-label="Sequência de leitura de Paranaguá a Londrina no contorno do Paraná, IBGE" viewBox="0 0 291 216">
           <polygon fill="#0d2728" fill-opacity=".58" stroke="#fff7df" stroke-width="1.25"/>
           <polyline points="${pontos.join(' ')}" fill="none" stroke="#fff7df" stroke-dasharray="3.5 4" stroke-width="1.5"/>
@@ -136,6 +136,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
       </div>
       <p>${h(outra ? e.reverso! : e.texto)}</p>
     </div>`;
+    el<HTMLAnchorElement>('.via-atlas').href='/atlas/#'+f.id;
     el('.via-fundo').setAttribute('aria-label','Ampliar foto. ' + f.legenda);
     el('.via-legenda').innerHTML = `<button data-inteira>${icon('camera',15)} ${h(f.autor)} · ${h(f.id === 'sms-pery-historico' ? 'década de 1920' : f.dataTexto)}</button>
         <button data-enviar aria-label="Compartilhar esta parada" title="Compartilhar esta parada">${icon('share',17)}</button>
