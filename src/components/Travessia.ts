@@ -1,3 +1,4 @@
+import { lerEndereco, linkDoGuia } from '../lib/destino';
 import { memoriaDaFicha } from '../lib/memoria';
 import etapas from '../data/travessia.json';
 import { ATRATIVOS_POR_ID, FOTOS_POR_ID, thumbDaFoto } from '../data/catalogo';
@@ -148,12 +149,12 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
     });
     safeStorageSet('session',chave,e.slug);
     // Um link da viagem acompanha a cena e sua segunda fotografia.
-    const url = new URL(location.href);
-    if (url.searchParams.has('viagem') || !url.search) {
+    const url = lerEndereco();
+    if (url.searchParams.has('viagem') || url.searchParams.has('mapa') || !url.search) {
       url.searchParams.set('viagem',e.slug);
       if (outra) url.searchParams.set('verso','1');
       else url.searchParams.delete('verso');
-      history.replaceState(history.state,'',url);
+      history.replaceState(history.state,'',linkDoGuia(url));
     }
   }
 
@@ -250,11 +251,11 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
   document.addEventListener('visibilitychange', () => { if (document.hidden) pararSom(); });
   dialog.addEventListener('close', () => {
     pararSom();
-    const url = new URL(location.href);
+    const url = lerEndereco();
     if (url.searchParams.has('viagem')) {
       url.searchParams.delete('viagem');
       url.searchParams.delete('verso');
-      history.replaceState(history.state,'',url);
+      history.replaceState(history.state,'',linkDoGuia(url));
     }
   });
   return (slug?: string, verso = false) => {
