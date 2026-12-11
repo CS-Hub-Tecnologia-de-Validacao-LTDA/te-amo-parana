@@ -1,11 +1,12 @@
 import '../styles/modais.css';
 import eixosEscolaRaw from '../data/eixos-escola.json';
+import redeParanaRaw from '../data/rede-parana.json';
 import { ROTEIROS_POR_ID } from '../data/catalogo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { uiIconSvg } from '../lib/icones';
 import type { RegiaoId } from '../types';
 
-export type AbaEscola = 'sequencias' | 'acervo' | 'linhas' | 'calendario';
+export type AbaEscola = 'sequencias' | 'rede' | 'acervo' | 'linhas' | 'calendario';
 
 interface PassoDidatico {
   etapa: string;
@@ -19,8 +20,9 @@ interface VersaoDidatica {
 
 interface EixoPedagogico {
   numero: number;
-  id: RegiaoId;
-  regiaoId: RegiaoId;
+  id: string;
+  regiaoId: RegiaoId | null; // null: eixo da rede ainda sem lugares no mapa
+  cidadesRede?: string[]; // cidades novas da rede de 62 (acervo; ainda sem lugares no mapa)
   fase: string;
   statusSequencia: string;
   nome: string;
@@ -82,6 +84,29 @@ export interface DadosEixosEscola {
 
 const DADOS = eixosEscolaRaw as unknown as DadosEixosEscola;
 
+interface CidadeRede {
+  nome: string;
+  eixo: number;
+  papel: 'porta' | 'trecho' | 'parada';
+  fase: string;
+  territorio: string;
+  noMapa: boolean;
+  trabalhos: number;
+}
+
+interface DadosRedeParana {
+  versao: string;
+  resumo: { cidades: number; eixos: number; territorios: number; cidadesNoMapa: number };
+  papeis: Record<'porta' | 'trecho' | 'parada', string>;
+  eixos: Array<{ numero: number; nome: string }>;
+  fonteTerritorios: { titulo: string; url: string; norma: string; consultadoEm: string; nota: string };
+  territorios: Array<{ nome: string; municipiosNaPagina: number; cidadesDaRede: string[]; situacao?: string }>;
+  cidades: CidadeRede[];
+}
+
+const REDE = redeParanaRaw as unknown as DadosRedeParana;
+const ROTULO_PAPEL: Record<CidadeRede['papel'], string> = { porta: 'Porta de entrada', trecho: 'Trecho', parada: 'Parada' };
+
 function normalizarBusca(s: string): string {
   return s
     .normalize('NFD')
@@ -108,7 +133,7 @@ export class EscolaEixosModal {
   private shellMontado = false;
 
   private abaAtiva: AbaEscola = 'sequencias';
-  private eixoAtivoId: RegiaoId = 'eixo-5-norte-cafe';
+  private eixoAtivoId: string = 'eixo-5-norte-cafe';
   private nivelAtivo: 'fundamental' | 'medio' = 'fundamental';
   private cidadeFiltro = 'todas';
   private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'prontos';
@@ -130,7 +155,7 @@ export class EscolaEixosModal {
     });
   }
 
-  public abrir(opts?: { aba?: AbaEscola; cidade?: string; eixoId?: RegiaoId }): void {
+  public abrir(opts?: { aba?: AbaEscola; cidade?: string; eixoId?: string }): void {
     if (opts?.aba) this.abaAtiva = opts.aba;
     if (opts?.cidade) {
       this.cidadeFiltro = DADOS.porCidade[opts.cidade] ? opts.cidade : 'todas';
@@ -168,7 +193,8 @@ export class EscolaEixosModal {
   private renderShell(): void {
     this.shellMontado = true;
     const abas: Array<{ id: AbaEscola; label: string }> = [
-      { id: 'sequencias', label: '7 Eixos & Sequências' },
+      { id: 'sequencias', label: `${DADOS.eixos.length} Eixos & Sequências` },
+      { id: 'rede', label: `${REDE.resumo.cidades} Cidades & ${REDE.resumo.territorios} Territórios` },
       { id: 'acervo', label: `Acervo (${DADOS.resumoContagens.total})` },
       { id: 'linhas', label: '6 Linhas & Regras' },
       { id: 'calendario', label: 'Calendário & Ética' },
@@ -179,7 +205,7 @@ export class EscolaEixosModal {
         <div class="modal-header">
           <div>
             <span class="modal-kicker">Para a Escola · ODS 4 · Leis 10.639/2003 &amp; 11.645/2008 · Sem fins comerciais</span>
-            <h2>Aprender o Paraná — 7 Eixos &amp; 32 Cidades</h2>
+            <h2>Aprender o Paraná — ${DADOS.eixos.length} Eixos &amp; ${REDE.resumo.cidades} Cidades</h2>
           </div>
           <button type="button" class="modal-fechar" aria-label="Fechar janela Para a Escola" data-fechar>
             ${uiIconSvg('close', 18)}
@@ -241,7 +267,9 @@ export class EscolaEixosModal {
     if (this.abaAtiva === 'sequencias') {
       const eixo = DADOS.eixos.find((e) => e.id === this.eixoAtivoId) || DADOS.eixos[0];
       const versao = this.nivelAtivo === 'fundamental' ? eixo.fundamental : eixo.medio;
-      const cidadeAcervoPadrao = eixo.cidades.find((cid) => Boolean(DADOS.porCidade[cid])) || 'todas';
+      const cidadesNovas = eixo.cidadesRede || [];
+      const cidadeAcervoPadrao = [...eixo.cidades, ...cidadesNovas].find((cid) => Boolean(DADOS.porCidade[cid])) || 'todas';
+      const sequenciaPronta = versao.passos.length > 0;
       const rotasButtons = eixo.rotasIds
         .map((rid) => {
           const rot = ROTEIROS_POR_ID.get(rid);
@@ -253,10 +281,10 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — com <strong>32 cidades em 7 eixos territoriais</strong> em implantação por fases (<strong>Fase 1:</strong> Eixos 5 e 2 com sequências completas prontas; <strong>Fases 2 a 4:</strong> Eixos 1, 7, 3 em modo leitura, 6 e 4).
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, em implantação por fases. O mapa já tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades e 7 eixos</strong> (<strong>Fase 1:</strong> Eixos 5 e 2 com sequências completas prontas; <strong>Fases 2 a 4:</strong> Eixos 1, 7, 3 em modo leitura, 6 e 4). As cidades novas e os Eixos 8 e 9 entram primeiro com o acervo de pesquisas, com crédito.
           </p>
 
-          <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos 7 eixos territoriais">
+          <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">
             ${DADOS.eixos
               .map(
                 (e) => `
@@ -278,7 +306,8 @@ export class EscolaEixosModal {
               <div>
                 <span class="slot-etiqueta">${escapeHtml(eixo.fase)} · ${escapeHtml(eixo.statusSequencia)}</span>
                 <h3>${escapeHtml(eixo.nome)}</h3>
-                <p class="escola-cidades-linha"><strong>Cidades do eixo:</strong> ${escapeHtml(eixo.cidades.join(' · '))}</p>
+                ${eixo.cidades.length ? `<p class="escola-cidades-linha"><strong>Cidades do eixo no mapa:</strong> ${escapeHtml(eixo.cidades.join(' · '))}</p>` : ''}
+                ${cidadesNovas.length ? `<p class="escola-cidades-linha"><strong>Cidades novas da rede (acervo; ainda sem lugares no mapa):</strong> ${escapeHtml(cidadesNovas.join(' · '))}</p>` : ''}
               </div>
               <div class="escola-nivel-toggle" role="group" aria-label="Alternar etapa escolar">
                 <button
@@ -302,7 +331,12 @@ export class EscolaEixosModal {
             </blockquote>
 
             <h4 class="escola-etapa-subtitulo">${escapeHtml(versao.publico)}</h4>
-            <ol class="escola-passos-lista">
+            ${
+              sequenciaPronta
+                ? ''
+                : `<p class="escola-vazio">A sequência didática deste eixo está em preparação. Enquanto isso, a turma pode usar o acervo de pesquisas das cidades do eixo, sempre com crédito à autoria.</p>`
+            }
+            <ol class="escola-passos-lista" ${sequenciaPronta ? '' : 'hidden'}>
               ${versao.passos
                 .map(
                   (p) => `
@@ -320,9 +354,13 @@ export class EscolaEixosModal {
             </div>
 
             <div class="escola-seq-acoes">
-              <button type="button" class="btn-primario" data-ver-eixo-mapa="${escapeHtml(eixo.regiaoId)}">
+              ${
+                eixo.regiaoId
+                  ? `<button type="button" class="btn-primario" data-ver-eixo-mapa="${escapeHtml(eixo.regiaoId)}">
                 ${uiIconSvg('compass', 14)} Ver eixo no mapa
-              </button>
+              </button>`
+                  : ''
+              }
               ${rotasButtons}
               <button type="button" class="btn-secundario" data-ir-acervo-eixo="${escapeHtml(cidadeAcervoPadrao)}">
                 Ver textos e pesquisas das cidades
@@ -334,7 +372,7 @@ export class EscolaEixosModal {
 
       body.querySelectorAll<HTMLButtonElement>('[data-eixo-id]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          const eid = btn.dataset.eixoId as RegiaoId;
+          const eid = btn.dataset.eixoId || '';
           this.eixoAtivoId = eid;
           this.renderConteudo(`[data-eixo-id="${CSS.escape(eid)}"]`);
         });
@@ -367,6 +405,8 @@ export class EscolaEixosModal {
       if (seletorFoco) {
         body.querySelector<HTMLElement>(seletorFoco)?.focus({ preventScroll: true });
       }
+    } else if (this.abaAtiva === 'rede') {
+      this.renderRede(body);
     } else if (this.abaAtiva === 'acervo') {
       const todasChaves = Object.keys(DADOS.porCidade).sort((a, b) => a.localeCompare(b, 'pt-BR'));
       const municipios = todasChaves.filter((k) => k !== 'Oeste do Paraná');
@@ -585,5 +625,82 @@ export class EscolaEixosModal {
         this.onAbrirColaboracao('Contribuição pedagógica / Para a Escola (Te Amo Paraná)');
       });
     }
+  }
+
+  private renderRede(body: HTMLElement): void {
+    const ft = REDE.fonteTerritorios;
+    const linkFonte = safeHttpsUrl(ft.url);
+    const porEixo = REDE.eixos.map((e) => ({ ...e, cidades: REDE.cidades.filter((c) => c.eixo === e.numero) }));
+    const cartaoCidade = (c: CidadeRede) => `
+      <li>
+        <strong>${escapeHtml(c.nome)}</strong>
+        <span class="mono-inline">${escapeHtml(ROTULO_PAPEL[c.papel])} · ${escapeHtml(c.fase)}</span>
+        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'com lugares no mapa' : 'acervo; ainda sem lugares no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
+        ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver pesquisas</button>` : ''}
+      </li>`;
+
+    body.innerHTML = `
+      <section class="comtur-secao">
+        <p class="comtur-lead">
+          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases. Londrina tem base própria no <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+        </p>
+        <ul class="ativos-lista">
+          <li>${escapeHtml(REDE.papeis.porta)}</li>
+          <li>${escapeHtml(REDE.papeis.trecho)}</li>
+          <li>${escapeHtml(REDE.papeis.parada)}</li>
+        </ul>
+      </section>
+
+      ${porEixo
+        .map(
+          (e) => `
+        <section class="comtur-secao">
+          <h3>Eixo ${e.numero} · ${escapeHtml(e.nome)} <small>(${e.cidades.length} cidades)</small></h3>
+          <ul class="escola-rede-lista">${e.cidades.map(cartaoCidade).join('')}</ul>
+        </section>`,
+        )
+        .join('')}
+
+      <section class="comtur-secao neutralidade-box">
+        <h3>Os ${REDE.resumo.territorios} territórios turísticos e as cidades da rede</h3>
+        <p>${escapeHtml(ft.nota)}</p>
+        <div class="creditos-tabela-wrap">
+          <table class="creditos-tabela">
+            <thead>
+              <tr>
+                <th>Território</th>
+                <th>Municípios na página oficial</th>
+                <th>Cidades da rede</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${REDE.territorios
+                .map(
+                  (t) => `
+                <tr>
+                  <td><strong>${escapeHtml(t.nome)}</strong>${t.situacao ? ` <small>(${escapeHtml(t.situacao)})</small>` : ''}</td>
+                  <td class="mono-inline">${t.municipiosNaPagina}</td>
+                  <td>${escapeHtml(t.cidadesDaRede.join(' · '))}</td>
+                </tr>`,
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+        <p class="escola-credito-pe">
+          <span><strong>Fonte:</strong> ${escapeHtml(ft.titulo)} · ${escapeHtml(ft.norma)} · consultada em ${escapeHtml(ft.consultadoEm)}</span>
+          ${linkFonte ? `<span class="escola-uso-pe"><a href="${escapeHtml(linkFonte)}" target="_blank" rel="noopener noreferrer">Abrir página oficial ${uiIconSvg('external', 12)}</a></span>` : ''}
+        </p>
+      </section>
+    `;
+
+    body.querySelectorAll<HTMLButtonElement>('[data-rede-acervo]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const c = btn.dataset.redeAcervo || 'todas';
+        this.cidadeFiltro = DADOS.porCidade[c] ? c : 'todas';
+        this.situacaoFiltro = 'todos';
+        this.selecionarAba('acervo', false);
+      });
+    });
   }
 }

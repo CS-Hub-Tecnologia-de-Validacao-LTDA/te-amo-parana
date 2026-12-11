@@ -1423,7 +1423,55 @@
   margin: 0 0 6px;
 }
 
+/* Rede de 62 cidades & 18 territórios (aba Rede) */
+.escola-vazio {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px dashed var(--borda-forte);
+  border-radius: 10px;
+  font-size: 0.86rem;
+  color: var(--ink-sec);
+}
+
+.escola-rede-lista {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.escola-rede-lista li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--borda-forte);
+  border-radius: 10px;
+  font-size: 0.82rem;
+}
+
+.escola-rede-lista small {
+  color: var(--ink-sec);
+}
+
+.btn-link-acervo {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 @media (max-width: 959px) {
+  .escola-rede-lista,
   .escola-passos-lista,
   .escola-filtros-bar,
   .escola-linhas-grid {
