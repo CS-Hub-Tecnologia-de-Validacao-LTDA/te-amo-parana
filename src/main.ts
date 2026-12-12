@@ -1547,6 +1547,7 @@ function inicializarEventosGlobais(): void {
     if (!lugarValido && ficha.estaAberta()) {
       fecharFichaLimpa(false);
     } else if (lugarValido && lugarValido.id !== estado.atrativoSelecionadoId) {
+      painelAnterior = evento.state?.painel;
       selecionarAtrativo(lugarValido, true, false);
     }
     if (evento.state?.painel) {
