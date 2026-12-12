@@ -464,7 +464,7 @@ export class EscolaEixosModal {
             <label>
               <span>Situação</span>
               <select id="escola-sit-select">
-                <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Prontos (${c.pronto + c.restricao})</option>
+                <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Texto-base, com ou sem ressalva (${c.pronto + c.restricao})</option>
                 <option value="complementar" ${this.situacaoFiltro === 'complementar' ? 'selected' : ''}>Leitura complementar (${c.complementar})</option>
                 <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência (${c.conferir})</option>
                 <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.total})</option>

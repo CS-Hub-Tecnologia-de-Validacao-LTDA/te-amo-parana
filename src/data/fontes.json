@@ -50,9 +50,9 @@
   {
     "id": "wikimedia-commons",
     "categoria": "base-aberta",
-    "titulo": "Acervo Fotográfico de Licença Livre Conferida (160 fotografias WebP)",
+    "titulo": "Acervo Fotográfico de Licença Livre (159 fotografias WebP)",
     "autoria": "Autores individuais no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY e CC BY-SA)",
-    "descricao": "Todas as 160 fotografias do guia passaram por conferência direta no Wikimedia Commons e inspeção visual, preservando autor, licença, data padronizada e link direto à página original (padrão TASL).",
+    "descricao": "As 159 fotografias do guia vêm do Wikimedia Commons, com autor, licença, data padronizada e link direto à página original (padrão TASL). A conferência das legendas e das licenças é contínua: em 12/12/2026 uma foto saiu do acervo por trazer aviso de direitos reservados na imagem e uma legenda foi corrigida. Viu algo errado? Use o formulário de correção.",
     "url": "https://commons.wikimedia.org/"
   },
   {
@@ -60,7 +60,7 @@
     "categoria": "bibliografia",
     "titulo": "Páginas Públicas Consultadas (Estado do Paraná, Municípios, INPI, ICMBio e Imprensa Local)",
     "autoria": "Agência Estadual de Notícias (AEN), Prefeituras municipais, IAT, ICMBio, IPHAN, INPI, Sebrae/PR, Viaje Paraná (Lei Estadual 21.355/2023) e Caminhos do Peabiru (Lei Estadual 21.046/2022 e Decreto 8.025/2024)",
-    "descricao": "Páginas públicas consultadas para conferência de marcos legais e notícias recentes (19 IGRs de turismo — AEN 2023; 27 Indicações Geográficas em junho de 2026 — AEN; 97 municípios nos Caminhos do Peabiru; restauro do Solar do Barão autorizado em R$ 19 milhões pela Prefeitura de Curitiba; situação do Parque do Ingá). Nenhuma instituição pública validou ou apoia formalmente o projeto até o momento.",
+    "descricao": "Páginas públicas consultadas para conferência de marcos legais e notícias recentes (19 IGRs de turismo — AEN 2023; 27 Indicações Geográficas em junho de 2026 — AEN; 84 municípios no Decreto 8.025/2024 e adesão de 92 informada pela AEN em abril de 2025 nos Caminhos do Peabiru; restauro do Solar do Barão autorizado em R$ 19 milhões pela Prefeitura de Curitiba; situação do Parque do Ingá). Nenhuma instituição pública validou ou apoia formalmente o projeto até o momento.",
     "url": "https://www.viajeparana.com/"
   },
   {
@@ -68,7 +68,7 @@
     "categoria": "bibliografia",
     "titulo": "Levantamento de 1109 Trabalhos Catalogados (Universidades, INPI e arquivos públicos)",
     "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), além de registros do INPI",
-    "descricao": "Levantamento de 1109 registros de pesquisa e recortes catalogados nas cidades da rede de 79 cidades (Londrina tem base própria no Te Amo Londrina): 919 prontos (333 texto-base + 586 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 177 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
+    "descricao": "Levantamento de 1109 registros de pesquisa e recortes catalogados nos 78 municípios da rede e no recorte regional Oeste do Paraná (Londrina tem base própria no Te Amo Londrina): 914 prontos para uso (332 texto-base + 582 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 182 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
   },
   {
     "id": "territorios-turismo-pr",

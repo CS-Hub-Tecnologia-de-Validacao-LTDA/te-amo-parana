@@ -12,6 +12,7 @@
 .mun-par button { border:0; background:none; font:inherit; font-size:.92rem; padding:0; color:inherit; text-align:left; display:flex; flex-direction:column; justify-content:flex-start; gap:2px; }
 .mun-par img { width:100%; border-radius:9px; aspect-ratio:16/9; object-fit:cover; margin-bottom:5px; }
 .mun-par b { font-size:1.1rem; }
+.mun-par .mun-credito { font-size:.72rem; color:var(--ink); opacity:.72; }
 .mun-botoes { display:flex; gap:12px; flex-wrap:wrap; margin:17px 0; align-items:center; }
 .mun-corpo footer { font-size:.82rem; color:var(--ink-sec); }
 .mun-corpo a { color:var(--araucaria-dark); }

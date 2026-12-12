@@ -282,7 +282,7 @@
     ],
     "endereco": "Rua Dr. Claudino dos Santos — Largo da Ordem, São Francisco, Curitiba",
     "anoMarco": "1737",
-    "resumo": "Marco central da memória negra em Curitiba, ligada historicamente à irmandade de pessoas negras escravizadas e libertas no período colonial.",
+    "resumo": "Marco central da memória negra em Curitiba, ligada historicamente à irmandade de pessoas negras escravizadas e libertas no período colonial. O prédio atual foi reconstruído em 1946, no mesmo terreno da igreja de 1737.",
     "horarios": "Área externa aberta diariamente; interior conforme celebrações (confirmar na paróquia)",
     "tempoVisita": "30 a 45 min",
     "acesso": "Gratuito",
@@ -630,7 +630,7 @@
     "endereco": "Rua Benjamin Constant, 900 — Centro, Londrina",
     "anoMarco": "1950 / 1986",
     "resumo": "Instalado na antiga estação ferroviária inaugurada em julho de 1950 (projeto de Euro Brandão, da Rede de Viação Paraná-Santa Catarina), abriga o Museu Histórico da UEL desde dezembro de 1986.",
-    "horarios": "Terça a sexta, das 9h às 11h30 e das 13h30 às 17h; sábado, das 9h às 11h30 e das 13h30 às 16h30",
+    "horarios": "Terça a sexta, das 9h às 12h e das 13h às 17h30; sábado, das 9h às 12h e das 13h às 17h; domingo, das 13h às 17h; segunda fechado (site do Museu)",
     "tempoVisita": "1h a 1h30",
     "acesso": "Gratuito",
     "momentos": [
@@ -664,7 +664,7 @@
     ],
     "endereco": "Rua Sergipe, 640 — Centro, Londrina",
     "anoMarco": "1952",
-    "resumo": "Ícone do modernismo brasileiro projetado por João Batista Vilanova Artigas e Carlos Cascaldi como estação rodoviária e transformado em museu público em 1993.",
+    "resumo": "Ícone do modernismo brasileiro projetado por João Batista Vilanova Artigas e Carlos Cascaldi como estação rodoviária e transformado em museu público a partir de 1989, segundo o inventário municipal de patrimônio.",
     "horarios": "Segunda a sexta, das 13h às 18h (sujeito a trocas de exposição — confirmar na Secretaria de Cultura)",
     "tempoVisita": "45 min a 1h",
     "acesso": "Gratuito",
@@ -728,7 +728,7 @@
     ],
     "endereco": "Travessa Pe. Eugênio Herter, 33 — Centro, Londrina",
     "anoMarco": "1972",
-    "resumo": "Catedral em estilo moderno inaugurada em 1972 no ponto alto do espigão central de Londrina, projetada por Edoardo Rosso e Yoshimasa Kimachi.",
+    "resumo": "Catedral em estilo moderno inaugurada em 1972 no ponto alto do espigão central de Londrina, projetada por Eduardo Rosso e Yoshimasa Kimati, segundo o inventário municipal de patrimônio.",
     "horarios": "Todos os dias, das 7h às 19h (confirmar horários de missas)",
     "tempoVisita": "30 a 45 min",
     "acesso": "Gratuito",
@@ -790,7 +790,7 @@
       -51.157083,
       -23.308304
     ],
-    "endereco": "Av. Rio de Janeiro com Rua Benjamin Constant — Centro, Londrina",
+    "endereco": "Av. Leste-Oeste, junto à Rua Benjamin Constant — Centro, Londrina",
     "anoMarco": "2008",
     "resumo": "Praça-memorial dedicada à imigração japonesa no Norte do Paraná, inaugurada no centenário da chegada do navio Kasato Maru ao Brasil.",
     "horarios": "Espaço público aberto 24h",
@@ -916,7 +916,7 @@
     "endereco": "Rodovia PR-538, km 15 — Distrito de Espírito Santo, Londrina",
     "anoMarco": "1989",
     "resumo": "Remanescente de Floresta Estacional Semidecidual (Mata Atlântica de interior) protegido pelo Parque Estadual Mata dos Godoy, no sul de Londrina.",
-    "horarios": "Quarta a domingo, das 8h30 às 16h30 (confirmar horários e agendamento de grupos no IAT)",
+    "horarios": "Quarta a segunda, das 8h às 17h (IAT; confirmar agendamento de grupos)",
     "tempoVisita": "2h",
     "acesso": "Gratuito",
     "momentos": [
@@ -941,15 +941,15 @@
     "regiao": "eixo-5-norte-cafe",
     "categoria": "natureza",
     "coords": [
-      -50.90625,
-      -23.75015
+      -51.1696,
+      -23.3045
     ],
-    "endereco": "Divisa Londrina (Lerroville) / Tamarana · Terra Indígena Kaingang Apucaraninha (~80 km do Centro)",
+    "endereco": "Centro urbano de Londrina — referência documental (pino no centro do município; a localização da Terra Indígena não é publicada)",
     "anoMarco": "1949",
-    "resumo": "Queda d'água de 116 metros no Rio Apucaraninha em meio a paredões de basalto, localizada dentro da Terra Indígena Kaingang Apucaraninha.",
-    "horarios": "Acesso sujeito às regras da Terra Indígena Kaingang Apucaraninha e autorização da FUNAI",
-    "tempoVisita": "2h a 3h (com deslocamento)",
-    "acesso": "Ingressos / agendamento",
+    "resumo": "Queda d'água de 116 metros no Rio Apucaraninha em meio a paredões de basalto, dentro da Terra Indígena Kaingang Apucaraninha. Entra no atlas como leitura, sem convite à visita.",
+    "horarios": "Sem visitação livre: o salto fica dentro da Terra Indígena Kaingang Apucaraninha, com regras da comunidade e autorização da FUNAI",
+    "tempoVisita": "Leitura / 1h",
+    "acesso": "Somente leitura",
     "momentos": [],
     "ods": [
       "ODS10",
@@ -1483,18 +1483,15 @@
     "anoMarco": "1729",
     "resumo": "Uma das construções religiosas mais antigas dos Campos Gerais, erguida pelos padres jesuítas na antiga Sesmaria do Pitangui no século XVIII.",
     "horarios": "Propriedade rural privada — referência em modo leitura patrimonial (sem visitação pública livre)",
-    "tempoVisita": "45 min",
-    "acesso": "Fachada / área externa",
-    "momentos": [
-      "gratuito"
-    ],
+    "tempoVisita": "Leitura / 45 min",
+    "acesso": "Somente leitura",
+    "momentos": [],
     "ods": [
       "ODS4",
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Século XVIII · CPC-PR",
-    "faixaPreco": "Gratuito",
     "modoLeitura": true
   },
   {
@@ -2857,7 +2854,7 @@
   },
   {
     "id": "gpv-salto-sao-francisco",
-    "nome": "Salto São Francisco (Parque Municipal São Francisco da Esperança)",
+    "nome": "Salto São Francisco (Parque Estadual Salto São Francisco da Esperança)",
     "nomeCurto": "Salto São Francisco",
     "cidade": "Guarapuava",
     "regiao": "eixo-4-araucaria-iguacu",
@@ -2867,7 +2864,7 @@
       -25.06357
     ],
     "endereco": "Serra da Esperança — tríplice divisa entre Guarapuava, Prudentópolis e Turvo (acesso pelo Caminho de São Francisco / Guairacá)",
-    "anoMarco": "1993",
+    "anoMarco": "2010 (parque estadual)",
     "resumo": "Queda d'água de cerca de 196 metros na Serra da Esperança (divisa entre Guarapuava, Prudentópolis e Turvo), citada pelo turismo municipal como uma das maiores quedas livres do Sul do Brasil.",
     "horarios": "Parque diurno com entrada gratuita na trilha do mirante superior (confirmar condições climáticas e da estrada)",
     "tempoVisita": "2h30 a 4h",
@@ -3827,7 +3824,7 @@
     "anoMarco": "Lei 21.046/2022",
     "destaque": true,
     "seloEspecial": "Eixo 3",
-    "resumo": "Município referência dos Caminhos do Peabiru, reconhecidos como Patrimônio Cultural Imaterial do Paraná (Lei Estadual 21.046/2022) e estruturados em programa de 97 municípios (Decreto 8.025/2024).",
+    "resumo": "Município referência dos Caminhos do Peabiru, reconhecidos como Patrimônio Cultural Imaterial do Paraná (Lei Estadual 21.046/2022) e estruturados em programa estadual pelo Decreto 8.025/2024, que lista 84 municípios no art. 3º; em abril de 2025 o Estado informou a adesão de 92.",
     "horarios": "Segunda a sexta, das 8h às 17h, segundo o Cadastro Nacional de Museus (atualizado em 26/03/2024). Confirme antes de levar a turma.",
     "tempoVisita": "1h",
     "acesso": "Gratuito",
@@ -4382,9 +4379,9 @@
     ],
     "curadoria": "patrimonio-publico",
     "faixaPreco": "Gratuito",
-    "fotoPrincipal": "cp-catedral-cruz",
+    "fotoPrincipal": "cp-catedral-interior",
     "fotosExtras": [
-      "cp-catedral-interior"
+      "cp-catedral-cruz"
     ]
   },
   {
@@ -5399,7 +5396,7 @@
     "resumo": "Unidade de conservação estadual de 353,86 ha em Fênix, na confluência dos rios Ivaí e Corumbataí. Protege Floresta Estacional Semidecidual e a área da antiga cidade espanhola de Villa Rica del Espíritu Santo (1589-1632).",
     "horarios": "Quarta a segunda, das 8h às 12h e das 13h às 17h. Terça fechada para manutenção.",
     "tempoVisita": "1h de trilha (segundo o Viaje Paraná), mais o tempo do museu",
-    "acesso": "Confirmar condições de acesso com o IAT",
+    "acesso": "Trilha e museu com o IAT; visitação às ruínas não permitida",
     "momentos": [],
     "ods": [
       "ODS4",
@@ -6646,7 +6643,6 @@
     "fotoPrincipal": "cwb-passeio-portal",
     "fotosExtras": [
       "cwb-passeio-1900",
-      "cwb-passeio-ponte",
       "cwb-passeio-predios"
     ]
   }

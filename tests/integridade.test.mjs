@@ -196,9 +196,9 @@ test('21 roteiros (14 estaduais + 7 regionais) cobrem os Eixos 1 a 9, têm cidad
   assert.ok(norte && !/dois planos urban[ií]sticos/i.test(JSON.stringify(norte)) && norte.paradas.includes('rld-estacao-museu'), 'Norte Verde coerente com Rolândia');
 });
 
-test('100% das 160 fotos e 160 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
+test('100% das 159 fotos e 159 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
   const fotos = fotosPayload.fotos;
-  assert.equal(fotos.length, 160, `Esperadas 160 fotos conferidas, encontradas ${fotos.length}`);
+  assert.equal(fotos.length, 159, `Esperadas 159 fotos conferidas, encontradas ${fotos.length}`);
 
   const idsAtr = new Set(atrativos.map((a) => a.id));
   const idsFoto = new Set();
@@ -480,7 +480,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(!/melhor p[ôo]r do sol/i.test(editorialR5) && !/Burle Marx/i.test(JSON.stringify(atrativosDetalhes['lnd-lago-igapo'])), 'Igapó sem superlativo e sem atribuição a Burle Marx sem fonte');
 
   const licMd = lerTexto('LICENSE.md');
-  assert.ok(licMd.includes('160 fotografias'), 'LICENSE.md deve refletir 160 fotografias');
+  assert.ok(licMd.includes('159 fotografias'), 'LICENSE.md deve refletir 159 fotografias');
 });
 
 test('Open Graph e Twitter refletem os números atuais do atlas', () => {

@@ -6,7 +6,7 @@ import { agrupar, posicao, prancha } from './cartografia.mjs';
 // Alterna distâncias, luzes e épocas antes de percorrer o restante do acervo.
 const aberturaPR = ['foz-cataratas-garganta','cac-lago-capivaras','mga-catedral-noite',
   'lnd-museu-historico-2026-prado','tbg-canion-guartela-foto','cst-moinho-castrolanda',
-  'pg-buraco-padre-cach','gpv-parque-lago','cwb-passeio-1900','cwb-passeio-ponte',
+  'pg-buraco-padre-cach','gpv-parque-lago','cwb-passeio-1900','cwb-passeio-predios',
   'pgu-centro-historico-foto','pgu-ilha-do-mel-foto'];
 const aberturaLD = ['lago-igapo-reflexos-2026-prado','museu-historico-2026-prado','museu-de-arte-2026-nakai',
   'cine-ouro-verde-palco-2026-nakai','calcadao-noturno-2026-minowa','jardim-botanico-trilha-2026-coelho',
