@@ -67,6 +67,11 @@ export async function quartoAno({ler,h,fotos,lugares,publicar}) {
         </div>
         ${a.slug==='mudanca'?'':'<div class="pauta">Uma pergunta que quero investigar</div>'}
         <a class="seguir-ano" href="${h(a.url)}">${h(a.explorar)} ↗</a>
+        ${a.slug==='memorias'?`<section class="placa-londrina">
+          <h2>Uma placa sem nome</h2>
+          <p>Em Londrina, o Memorial do Pioneiro reúne uma lista de nomes. Também há uma homenagem aos povos indígenas e outra ao Pioneiro Desconhecido. O que muda quando a gente lê as três juntas?</p>
+          <a href="https://teamolondrina.com.br/memoria/memorial/">Ler as três histórias do Memorial →</a>
+        </section>`:''}
         <details class="para-prof"><summary>Para quem ensina · 45 min</summary>
           <p>${a.tema==='História'?'BNCC':'Objetivo da sequência municipal'} · ${h(a.objetivo)}</p><p>${h(a.docente)}</p>
         </details>
