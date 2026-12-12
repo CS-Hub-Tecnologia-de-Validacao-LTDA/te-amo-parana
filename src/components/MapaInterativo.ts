@@ -368,6 +368,12 @@ export class MapaInterativo {
     }
     if (this.destruido) return;
 
+    // Se o evento vite:preloadError foi tratado, o import pode terminar sem
+    // módulo mesmo sem rejeitar a Promise. O mapa 2D continua disponível.
+    if (!mlModule) {
+      this.ativarFallback2D();
+      return;
+    }
     const ml = ('default' in mlModule
       ? (mlModule as unknown as { default: typeof maplibregl }).default
       : mlModule) as typeof maplibregl;
