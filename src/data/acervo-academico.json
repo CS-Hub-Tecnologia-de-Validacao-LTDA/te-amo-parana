@@ -1,10 +1,10 @@
 {
   "totalCatalogado": 1109,
-  "totalPronto": 919,
-  "totalProntoTextoBase": 333,
-  "totalComplementar": 586,
+  "totalPronto": 914,
+  "totalProntoTextoBase": 332,
+  "totalComplementar": 582,
   "totalProntoComRestricao": 13,
-  "totalConferirAntes": 177,
+  "totalConferirAntes": 182,
   "totalPrioridadeA": 413,
   "totalUsoNaoComercial": 161,
   "cidadesCatalogadas": 79,
@@ -334,7 +334,7 @@
       "titulo": "Memória oficial em sala de aula: percepções de alunos do ensino médio e fundamental de Marechal Cândido Rondon-PR sobre patrimônio e bens culturais locais",
       "ano": "2006",
       "instituicao": "História & Ensino (UEL), v. 12, p. 169-185",
-      "url": "https://www.ojs.uel.br/revistas/uel/index.php/histensino/article/view/11736",
+      "url": "https://ojs.uel.br/revistas/uel/index.php/histensino/article/view/11736",
       "licenca": "Permite resumo e trecho curto com crédito",
       "usoNaoComercial": false,
       "cuidado": ""

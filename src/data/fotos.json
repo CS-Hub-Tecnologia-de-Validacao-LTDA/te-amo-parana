@@ -2278,24 +2278,6 @@
       "objectPosition": "center center"
     },
     {
-      "id": "cwb-passeio-ponte",
-      "espaco": "cwb-passeio-publico",
-      "epoca": "atual",
-      "arquivo": "fotos/cwb-passeio-ponte-960.webp",
-      "legenda": "Ponte de pedestres refletida na água do Passeio Público, em Curitiba",
-      "dataTexto": "08/01/2010",
-      "autor": "Paulo Antonio Santos",
-      "acervo": "Wikimedia Commons",
-      "licenca": "CC BY 3.0",
-      "licencaUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "origem": "https://commons.wikimedia.org/wiki/File:Bridge_in_Passeio_P%C3%BAblico_2010_(sourced_500px).jpg",
-      "alterada": "Redimensionamento e conversão para WebP, sem recorte editorial",
-      "largura": 960,
-      "altura": 640,
-      "arquivoThumb": "fotos/thumbs/cwb-passeio-ponte-960-thumb.webp",
-      "objectPosition": "center center"
-    },
-    {
       "id": "cwb-passeio-predios",
       "espaco": "cwb-passeio-publico",
       "epoca": "atual",
@@ -2750,7 +2732,7 @@
       "espaco": "cp-catedral-cristo-rei",
       "epoca": "atual",
       "arquivo": "fotos/cp-catedral-cruz-960.webp",
-      "legenda": "Crucifixo no exterior da Catedral Cristo Rei de Cornélio Procópio",
+      "legenda": "Poste de iluminação junto à parede lateral da Catedral Cristo Rei de Cornélio Procópio",
       "dataTexto": "07/03/2026",
       "autor": "Eugenio Hansen, OFS",
       "acervo": "Wikimedia Commons",

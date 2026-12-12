@@ -52,7 +52,7 @@ export function mostrarCidades(
       ${m.id === 4113700 ? '<p>Foi em Londrina que nasceu a proposta de ler a cidade com a professora Eliane Candoti. <a href="https://teamolondrina.com.br/?viagem=estacao">Conheça o Te Amo Londrina</a>.</p>' : ''}
       <div class="mun-par">${dupla.map((a,i) => `<button type="button" data-local="${i}">
         <img src="./${h(thumbDaFoto(fotoDoAtrativo(a)!))}" alt="${h(fotoDoAtrativo(a)!.legenda)}" />
-        <small>${legenda(a)}</small><b>${h(a.cidade)}</b>${h(a.nomeCurto)}</button>`).join('')}</div>
+        <small>${legenda(a)}</small><b>${h(a.cidade)}</b>${h(a.nomeCurto)}<span class="mun-credito">${h(fotoDoAtrativo(a)!.autor)} · ${h(fotoDoAtrativo(a)!.licenca)}</span></button>`).join('')}</div>
       <div class="mun-botoes"><button type="button" class="btn-primario" data-estudar>Investigar ${h(m.nome)} em aula</button>
       ${ficha ? '<button type="button" data-mapa-local class="btn-secundario">Abrir ficha local</button>' : ''}
       <a href="/bussola/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">Passeios a partir de ${h(m.nome)} →</a>

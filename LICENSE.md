@@ -16,4 +16,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 - **Hidrografia Principal (`public/geo/rios-parana.geojson`):** OpenStreetMap Contributors (ODbL) & Natural Earth 10m Rivers (Domínio Público).
 - **Mapa Base e Coordenadas:** OpenStreetMap Contributors (ODbL) & OpenFreeMap.
 - **Mapa e Visão de Satélite:** Tiles © Esri, Maxar, Earthstar Geographics e GIS User Community.
-- **Acervo Fotográfico (`public/fotos/` e `src/data/fotos.json`):** 160 fotografias sob licenças abertas conferidas no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA), com crédito completo TASL preservado por registro e 160 miniaturas WebP (280 px).
+- **Acervo Fotográfico (`public/fotos/` e `src/data/fotos.json`):** 159 fotografias sob licenças abertas conferidas no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA), com crédito completo TASL preservado por registro e 160 miniaturas WebP (280 px).

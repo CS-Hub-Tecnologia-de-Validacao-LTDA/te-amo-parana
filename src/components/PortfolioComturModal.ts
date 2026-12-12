@@ -180,7 +180,7 @@ export class PortfolioComturModal {
       body.innerHTML = `
         <section class="comtur-hero">
           <p class="comtur-lead">
-            <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 97 municípios), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
+            <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
             <strong>Implantação por fases (mapa com a rede inteira de 79 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
@@ -216,7 +216,7 @@ export class PortfolioComturModal {
             <article class="parceiro-card">
               <span class="parceiro-tag">Parceria Metodológica</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
-              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de 570 registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos.</p>
+              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de ${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos.</p>
             </article>
           </div>
         </section>
@@ -419,7 +419,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} registros catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos para uso — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas - 1} municípios e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>
