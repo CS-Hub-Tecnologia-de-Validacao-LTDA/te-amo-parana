@@ -17,7 +17,7 @@ const dominio = ld ? 'https://teamolondrina.com.br' : 'https://teamoparana.com.b
 const fotos = new Map(ler('fotos').fotos.map(f=>[f.id,f]));
 const lugares = new Map(ler('atrativos').map(a=>[a.id,a]));
 const primeiro = id => fotos.get(lugares.get(id)?.fotoPrincipal);
-const links = new Set(['/']);
+const links = new Set(['/','/aplicativo/','/aplicativo/privacidade/']);
 const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/,'')
   .replace('<head>', '<head>\n    <base href="/" />');
 const raiz = 'dist/previas';

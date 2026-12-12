@@ -87,6 +87,21 @@
 
           <!-- Barra compacta de controles do mapa -->
           <div class="mapa-controles-stack" id="mapa-controles-stack">
+            <button type="button" id="btn-buscar" class="mapa-ctrl-btn" aria-controls="painel-lateral">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+              Buscar
+            </button>
+            <button type="button" class="mapa-ctrl-btn" id="btn-onde-estou" title="Ver minha localização e lugares mais próximos" aria-label="Perto de mim — localizar minha posição">
+              <span id="ico-gps" aria-hidden="true"></span>
+              <span class="ctrl-label">Perto de mim</span>
+            </button>
+            <div class="camadas-wrap">
+              <button type="button" class="mapa-ctrl-btn" id="btn-camadas" aria-label="Mais opções do mapa" aria-expanded="false" aria-controls="popover-camadas" title="Alternar camadas territoriais e hidrográficas">
+                <span id="ico-layers" aria-hidden="true"></span>
+                <span class="ctrl-label">Mais opções</span>
+              </button>
+              <div class="camadas-popover" id="popover-camadas" hidden>
+                <div class="outras-acoes">
             <button type="button" class="mapa-ctrl-btn" id="btn-viagem" title="Viagem fotográfica" aria-label="Retomar a viagem fotográfica">
               <span id="ico-viagem" aria-hidden="true"></span><span class="ctrl-label">Viagem</span>
             </button>
@@ -94,10 +109,6 @@
               <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 6 10 3 16 6 22 3V18L16 21 10 18 3 21ZM10 3V10M16 6V12M4 17 9 12 13 16 16 13 21 17"/><circle cx="6.5" cy="9" r="1"/></svg>
               <span class="ctrl-label">Atlas</span>
             </a>
-            <button type="button" class="mapa-ctrl-btn" id="btn-onde-estou" title="Ver minha localização e lugares mais próximos" aria-label="Perto de mim — localizar minha posição">
-              <span id="ico-gps" aria-hidden="true"></span>
-              <span class="ctrl-label">Perto de mim</span>
-            </button>
             <button type="button" class="mapa-ctrl-btn" id="btn-ver-tudo" title="Centralizar no Estado do Paraná" aria-label="Centralizar no Paraná">
               <span id="ico-compass" aria-hidden="true"></span>
               <span class="ctrl-label">Paraná</span>
@@ -106,12 +117,7 @@
               <span id="ico-satelite" aria-hidden="true"></span>
               <span class="ctrl-label">Satélite</span>
             </button>
-            <div class="camadas-wrap">
-              <button type="button" class="mapa-ctrl-btn" id="btn-camadas" aria-expanded="false" aria-controls="popover-camadas" title="Alternar camadas territoriais e hidrográficas">
-                <span id="ico-layers" aria-hidden="true"></span>
-                <span class="ctrl-label">Camadas</span>
-              </button>
-              <div class="camadas-popover" id="popover-camadas" hidden>
+                </div>
                 <p class="camadas-titulo">Camadas do Atlas</p>
                 <label class="camada-toggle">
                   <input type="checkbox" id="chk-mesorregioes" />
@@ -228,11 +234,17 @@
             <img class="selo" src="/carimbo.svg" width="160" alt="" />
           </figure>
         </div>
+        <aside class="retomada" hidden>
+          <a><span>Continuar minha viagem →</span><small></small></a>
+          <button type="button" aria-label="Esquecer histórico da viagem neste navegador" title="Esquecer histórico, mantendo carimbos e guardados">Esquecer</button>
+        </aside>
         <nav class="trilhos" aria-label="Páginas do caderno">
           <a href="/passeios/"><b>01</b>Passeios</a>
           <a href="/olhares/agua/"><b>02</b>Dois olhares</a>
           <a href="/atlas/"><b>03</b>Atlas de fotos</a>
           <a href="/?cidade="><b>04</b>Minha cidade</a>
+          <a href="/bussola/"><b>05</b>Bússola</a>
+          <a href="https://teamoparana.com.br/?escola=1"><b>06</b>Para a escola</a>
         </nav>
       </section>
       <section class="indice">
@@ -249,7 +261,7 @@
           <article><a href="/lugar/foz-cataratas-iguacu/"><img src="/fotos/foz-cataratas-garganta-960.webp" alt="Garganta do Diabo nas Cataratas do Iguaçu, Patrimônio Natural Mundial (UNESCO)" loading="lazy" decoding="async" />
             <strong>Na beira da queda ↗</strong></a><p>Procure o ponto em que o rio deixa de ser água e vira névoa, em Foz do Iguaçu.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File%3ACataratas_do_Igua%C3%A7u_-_Garganta_do_Diabo.jpg" rel="noopener" target="_blank">Felipe Cunha dos Santos</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a></span></article>
           <article><a href="/viagem/curitiba/verso/"><img src="/fotos/cwb-passeio-1900-960.webp" alt="Ponte e margens do Passeio Público no início do século XX, em Curitiba" loading="lazy" decoding="async" />
-            <strong>Duas pontes, um parque ↗</strong></a><p>Volte a 1900 e compare as travessias sobre a água no Passeio Público de Curitiba.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File:Passeio_P%C3%BAblico_de_Curitiba_-_foto_de_1900.jpg" rel="noopener" target="_blank">Autoria desconhecida</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noopener" target="_blank">Domínio público</a></span></article>
+            <strong>O lago de ontem e de hoje ↗</strong></a><p>Compare as margens do lago do Passeio Público de Curitiba em 1900 e em 2010.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File:Passeio_P%C3%BAblico_de_Curitiba_-_foto_de_1900.jpg" rel="noopener" target="_blank">Autoria desconhecida</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noopener" target="_blank">Domínio público</a></span></article>
           <article><a href="https://teamolondrina.com.br/memoria/estacao/"><img src="/fotos/museu-historico-2026-prado-640.webp" alt="Fachada do Museu Histórico, a antiga estação ferroviária — Londrina" loading="lazy" decoding="async" />
             <strong>A cidade que nos trouxe aqui ↗</strong></a><p>Na estação de Londrina começa um passeio pelas memórias de quem viveu a cidade.</p><span class="credito"><a href="https://commons.wikimedia.org/wiki/File:Museu_histórico_de_Londrina_-_panoramio.jpg" rel="noopener" target="_blank">Sofia Prado</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></span></article>
         </div>

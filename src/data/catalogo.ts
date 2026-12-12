@@ -95,6 +95,7 @@ export function todasFotosDoAtrativo(atrativo: Atrativo): FotoRegistro[] {
 }
 
 export function urlComoChegar(atrativo: Atrativo, app: 'google' | 'waze' | 'osm'): string {
+  if (atrativo.modoLeitura) return '';
   const [lng, lat] = atrativo.coords;
   if (app === 'waze') {
     return `https://waze.com/ul?ll=${lat},${lng}&navigate=yes`;
@@ -106,6 +107,7 @@ export function urlComoChegar(atrativo: Atrativo, app: 'google' | 'waze' | 'osm'
 }
 
 export function urlRoteiroGoogleMaps(roteiro: Roteiro): string {
+  if (roteiro.somenteLeitura || roteiro.paradas.some(id => ATRATIVOS_POR_ID.get(id)?.modoLeitura)) return '';
   const paradas = roteiro.paradas
     .map((id) => ATRATIVOS_POR_ID.get(id))
     .filter((a): a is Atrativo => Boolean(a));

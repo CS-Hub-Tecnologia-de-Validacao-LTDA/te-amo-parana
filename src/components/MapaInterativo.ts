@@ -391,6 +391,13 @@ export class MapaInterativo {
         pixelRatio,
         maxBounds: LIMITES_PAN_PARANA,
         attributionControl: false,
+        locale: {
+          'Map.Title': 'Mapa interativo',
+          'NavigationControl.ZoomIn': 'Aproximar',
+          'NavigationControl.ZoomOut': 'Afastar',
+          'NavigationControl.ResetBearing': 'Orientar para o norte',
+          'AttributionControl.ToggleAttribution': 'Mostrar créditos do mapa',
+        },
       });
       this.enquadrarParanaSeguro(this.map, false, 0);
     } catch (erro) {
@@ -1787,7 +1794,7 @@ export class MapaInterativo {
     const src = map.getSource('roteiro-ativo') as maplibregl.GeoJSONSource | undefined;
     if (!src) return;
 
-    if (!roteiro) {
+    if (!roteiro || roteiro.somenteLeitura) {
       src.setData({ type: 'FeatureCollection', features: [] });
       return;
     }
@@ -1886,7 +1893,7 @@ export class MapaInterativo {
     let count = 0;
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a) {
+      if (a && !a.modoLeitura) {
         bounds.extend(this.coordsAjustadas.get(a.id) || a.coords);
         count++;
       }

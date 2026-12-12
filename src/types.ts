@@ -183,5 +183,6 @@ export interface FonteReferencia {
 }
 
 export interface EstadoPassaporte {
+  leituras?: Record<string, string>;
   visitados: Record<string, string>; // atrativoId -> YYYY-MM-DD
 }
