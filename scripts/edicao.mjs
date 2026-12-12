@@ -74,7 +74,7 @@ async function publicar(tipo, slug, serie, titulo, descricao, etiqueta, foto, {v
   writeFileSync('dist'+path+'index.html',doc);
 }
 
-await lugaresDaEdicao({ler,h,fotos,lugares,publicar,ld,dominio,local});
+const fichas = await lugaresDaEdicao({ler,h,fotos,lugares,publicar,ld,dominio,local});
 for (const r of ler('roteiros')) {
   await publicar('roteiro',r.id,'Roteiros  /  '+local,r.nome,r.subtitulo,r.paradas.length+' paradas',r.paradas.map(primeiro).find(Boolean));
 }
@@ -101,7 +101,7 @@ if (!ld) for (const a of ler('aulas')) {
 if (!ld) await quartoAno({ler,h,fotos,lugares,publicar});
 
 await atlas({ler,h,fotos,lugares,publicar,ld,dominio,local});
-await passeios({ler,h,fotos,lugares,publicar,ld,dominio,local});
+await passeios({fichas,ler,h,fotos,lugares,publicar,ld,dominio,local});
 
 for (const m of pagina.matchAll(/href="(\/[a-z-]+\/[^"]+)"/g)) {
   const path = m[1].split('?')[0];
