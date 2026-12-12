@@ -55,6 +55,7 @@ export function mostrarCidades(
         <small>${legenda(a)}</small><b>${h(a.cidade)}</b>${h(a.nomeCurto)}</button>`).join('')}</div>
       <div class="mun-botoes"><button type="button" class="btn-primario" data-estudar>Investigar ${h(m.nome)} em aula</button>
       ${ficha ? '<button type="button" data-mapa-local class="btn-secundario">Abrir ficha local</button>' : ''}
+      <a href="/bussola/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">Passeios a partir de ${h(m.nome)} →</a>
       <a href="?cidade=${m.id}" target="_blank" rel="noopener">Link desta seleção</a></div>`;
     painel.querySelectorAll<HTMLButtonElement>('[data-local]').forEach((btn,i) => {
       btn.onclick = () => { d.close(); abrir(dupla[i]); };
