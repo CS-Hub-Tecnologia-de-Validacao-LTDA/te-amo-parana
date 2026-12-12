@@ -630,13 +630,14 @@
     "endereco": "Rua Benjamin Constant, 900 — Centro, Londrina",
     "anoMarco": "1950 / 1986",
     "resumo": "Instalado na antiga estação ferroviária inaugurada em julho de 1950 (projeto de Euro Brandão, da Rede de Viação Paraná-Santa Catarina), abriga o Museu Histórico da UEL desde dezembro de 1986.",
-    "horarios": "Terça a sexta, das 9h às 12h e das 13h às 17h30; sábado, das 9h às 12h e das 13h às 17h; domingo, das 13h às 17h; segunda fechado (site do Museu)",
-    "tempoVisita": "1h a 1h30",
+    "horarios": "Ter a sex, 9h–12h e 13h–17h30; sáb, 9h–12h e 13h–17h; dom, 13h–17h (fecha seg)",
+    "tempoVisita": "45–60 min",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
-      "chuva",
-      "criancas"
+      "domingo",
+      "criancas",
+      "chuva"
     ],
     "ods": [
       "ODS4",
@@ -665,8 +666,8 @@
     "endereco": "Rua Sergipe, 640 — Centro, Londrina",
     "anoMarco": "1952",
     "resumo": "Ícone do modernismo brasileiro projetado por João Batista Vilanova Artigas e Carlos Cascaldi como estação rodoviária e transformado em museu público a partir de 1989, segundo o inventário municipal de patrimônio.",
-    "horarios": "Segunda a sexta, das 13h às 18h (sujeito a trocas de exposição — confirmar na Secretaria de Cultura)",
-    "tempoVisita": "45 min a 1h",
+    "horarios": "Ter a sex, 11h–17h. Primeiro e segundo sábados do mês após o 5º dia útil, 9h–13h.",
+    "tempoVisita": "30–45 min",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
@@ -681,7 +682,8 @@
     "fotoPrincipal": "lnd-museu-de-arte-2026-nakai",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=museu-de-arte",
     "seloEspecial": "Vilanova Artigas",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "linkOficial": "https://portal.londrina.pr.gov.br/espacos-culturais/museu-arte-sec-cultura"
   },
   {
     "id": "lnd-cine-ouro-verde",
@@ -697,8 +699,8 @@
     "endereco": "Rua Maranhão, 85 — Calçadão, Centro, Londrina",
     "anoMarco": "1952",
     "resumo": "Principal palco cultural de Londrina, obra modernista de Vilanova Artigas e Carlos Cascaldi reconstruída fielmente após o incêndio de 2012.",
-    "horarios": "Conforme programação de espetáculos e cinema (bilheteria abre antes das sessões)",
-    "tempoVisita": "1h30 a 2h",
+    "horarios": "Conforme programação de sessões, concertos e espetáculos",
+    "tempoVisita": "15 min (fachada) ou 2h (sessão)",
     "acesso": "Ingressos / agendamento",
     "momentos": [
       "noite",
@@ -713,7 +715,8 @@
     "fotoPrincipal": "lnd-cine-ouro-verde-2026-nakai",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=cine-ouro-verde",
     "seloEspecial": "Vilanova Artigas",
-    "faixaPreco": "$"
+    "faixaPreco": "$",
+    "linkOficial": "https://sites.uel.br/casadecultura/"
   },
   {
     "id": "lnd-catedral-londrina",
@@ -729,12 +732,13 @@
     "endereco": "Travessa Pe. Eugênio Herter, 33 — Centro, Londrina",
     "anoMarco": "1972",
     "resumo": "Catedral em estilo moderno inaugurada em 1972 no ponto alto do espigão central de Londrina, projetada por Eduardo Rosso e Yoshimasa Kimati, segundo o inventário municipal de patrimônio.",
-    "horarios": "Todos os dias, das 7h às 19h (confirmar horários de missas)",
-    "tempoVisita": "30 a 45 min",
+    "horarios": "Diariamente, 7h–19h (visitação silenciosa fora das missas)",
+    "tempoVisita": "20–30 min",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
-      "domingo"
+      "domingo",
+      "chuva"
     ],
     "ods": [
       "ODS4",
@@ -744,7 +748,8 @@
     "fotoPrincipal": "lnd-catedral-fachada-2026-hansen",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=catedral-metropolitana",
     "seloEspecial": "Arquitetura Moderna · 1972",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "linkOficial": "https://catedraldelondrina.com.br/"
   },
   {
     "id": "lnd-lago-igapo",
@@ -757,15 +762,16 @@
       -51.17235,
       -23.327881
     ],
-    "endereco": "Av. Higienópolis com Rua Bento Munhoz da Rocha Neto — Londrina",
+    "endereco": "Lago Igapó II · acesso pela Av. Higienópolis, Londrina",
     "anoMarco": "1959",
     "resumo": "Cartão-postal e principal corredor verde de Londrina, formado pelo represamento do Ribeirão Cambé e cercado por pistas de caminhada e áreas de convivência.",
-    "horarios": "Espaço público aberto 24h",
-    "tempoVisita": "1h a 1h30",
+    "horarios": "Acesso livre 24h (melhor movimento das 6h às 9h e das 16h30 às 20h)",
+    "tempoVisita": "1h a 2h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
       "domingo",
+      "noite",
       "criancas",
       "por-do-sol"
     ],
@@ -793,8 +799,8 @@
     "endereco": "Av. Leste-Oeste, junto à Rua Benjamin Constant — Centro, Londrina",
     "anoMarco": "2008",
     "resumo": "Praça-memorial dedicada à imigração japonesa no Norte do Paraná, inaugurada no centenário da chegada do navio Kasato Maru ao Brasil.",
-    "horarios": "Espaço público aberto 24h",
-    "tempoVisita": "30 min",
+    "horarios": "Acesso livre 24h (melhor durante o dia)",
+    "tempoVisita": "15–20 min",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
@@ -824,13 +830,15 @@
     "endereco": "Rua Sergipe, 52 — Centro, Londrina",
     "anoMarco": "1939–1953 / 2014 / 2023",
     "resumo": "Antiga cadeia pública de Londrina transformada em centro cultural pelo Sesc Paraná em 2014, que passou a abrigar o Museu do Café do Sesc PR em 2023.",
-    "horarios": "Confirmar horários atualizados no portal do Sesc PR",
-    "tempoVisita": "1h",
+    "horarios": "Ter a sex, 9h–21h. Sáb e dom, 9h–18h. Confira a programação nos feriados.",
+    "tempoVisita": "45–75 min",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
-      "chuva",
-      "domingo"
+      "domingo",
+      "noite",
+      "criancas",
+      "chuva"
     ],
     "ods": [
       "ODS8",
@@ -838,7 +846,8 @@
     ],
     "curadoria": "curadoria-editorial",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=sesc-cadeiao",
-    "faixaPreco": "$"
+    "faixaPreco": "$",
+    "linkOficial": "https://www.sescpr.com.br/unidade/sesc-londrina-cadeiao/"
   },
   {
     "id": "lnd-arol-memoria-negra",
@@ -851,11 +860,11 @@
       -51.168076,
       -23.299055
     ],
-    "endereco": "Bairro Vila Nova — Londrina (referência histórica territorial)",
+    "endereco": "Vila Nova · Londrina (referência histórica do bairro)",
     "anoMarco": "1957 / 2021",
     "resumo": "Referência histórica à Associação Recreativa Operária de Londrina (AROL), ligada à memória negra e trabalhadora na Vila Nova.",
-    "horarios": "Leitura histórica em via pública; acervo documental no Museu Histórico de Londrina (UEL)",
-    "tempoVisita": "30 min",
+    "horarios": "Percurso em vias públicas. Para consultar o acervo, veja os horários do Museu Histórico de Londrina.",
+    "tempoVisita": "20 min",
     "acesso": "Fachada / área externa",
     "momentos": [
       "gratuito"
@@ -881,11 +890,11 @@
       -51.175632,
       -23.364976
     ],
-    "endereco": "Av. dos Expedicionários, 200 — Zona Sul, Londrina",
+    "endereco": "Av. dos Expedicionários, 1999 · Londrina",
     "anoMarco": "2006",
     "resumo": "Unidade de conservação e pesquisa botânica estadual gerida pelo IAT, com mais de 100 hectares de mata nativa, lagos, trilhas e coleção de espécies regionais.",
-    "horarios": "Terça a domingo, das 8h às 18h (fechado às segundas-feiras)",
-    "tempoVisita": "1h30 a 2h",
+    "horarios": "Ter a dom e feriados, 8h–18h. Durante as obras, confirme o acesso com o Jardim Botânico.",
+    "tempoVisita": "1h a 1h30",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
@@ -900,7 +909,8 @@
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-jardim-botanico-2026-ricieri",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=jardim-botanico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "linkOficial": "https://www.sedest.pr.gov.br/Pagina/Jardim-Botanico-de-Londrina-JBL"
   },
   {
     "id": "lnd-mata-dos-godoy",
@@ -913,15 +923,16 @@
       -51.242807,
       -23.442578
     ],
-    "endereco": "Rodovia PR-538, km 15 — Distrito de Espírito Santo, Londrina",
+    "endereco": "Acesso pela PR-538, a cerca de 18 km de Londrina",
     "anoMarco": "1989",
     "resumo": "Remanescente de Floresta Estacional Semidecidual (Mata Atlântica de interior) protegido pelo Parque Estadual Mata dos Godoy, no sul de Londrina.",
-    "horarios": "Quarta a segunda, das 8h às 17h (IAT; confirmar agendamento de grupos)",
+    "horarios": "Qua a seg, 8h–17h. Agende com antecedência as atividades educativas.",
     "tempoVisita": "2h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito",
-      "domingo"
+      "domingo",
+      "criancas"
     ],
     "ods": [
       "ODS15"
@@ -931,7 +942,8 @@
     "fotoPrincipal": "lnd-mata-dos-godoy-2026-guerra",
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=mata-dos-godoy",
     "seloEspecial": "Reserva IAT",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "linkOficial": "https://www.iat.pr.gov.br/Pagina/Parque-Estadual-Mata-dos-Godoy-PEMG"
   },
   {
     "id": "lnd-salto-apucaraninha",
@@ -944,11 +956,11 @@
       -51.1696,
       -23.3045
     ],
-    "endereco": "Centro urbano de Londrina — referência documental (pino no centro do município; a localização da Terra Indígena não é publicada)",
+    "endereco": "Londrina · referência documental, sem indicação de acesso",
     "anoMarco": "1949",
     "resumo": "Queda d'água de 116 metros no Rio Apucaraninha em meio a paredões de basalto, dentro da Terra Indígena Kaingang Apucaraninha. Entra no atlas como leitura, sem convite à visita.",
-    "horarios": "Sem visitação livre: o salto fica dentro da Terra Indígena Kaingang Apucaraninha, com regras da comunidade e autorização da FUNAI",
-    "tempoVisita": "Leitura / 1h",
+    "horarios": "Somente leitura. A Terra Indígena Kaingang Apucaraninha tem regras da comunidade e exige autorização da FUNAI.",
+    "tempoVisita": "Sem roteiro de visita",
     "acesso": "Somente leitura",
     "momentos": [],
     "ods": [
@@ -972,11 +984,11 @@
       -51.18058,
       -23.32119
     ],
-    "endereco": "Rua Prefeito Faria Lima, 486 — Jardim Maringá, Londrina",
+    "endereco": "Rua Prefeito Faria Lima, 486 · Londrina",
     "anoMarco": "1979",
     "resumo": "Espaço boêmio e cultural de Londrina com música ao vivo, literatura e encontros independentes. Segundo o próprio bar, funciona desde 1979.",
-    "horarios": "Quarta a domingo, período noturno conforme programação musical (confirmar agenda nas redes oficiais)",
-    "tempoVisita": "2h a 3h",
+    "horarios": "Atendimento à noite, conforme a programação. Confirme a agenda antes de sair.",
+    "tempoVisita": "2h–3h",
     "acesso": "Consumo local",
     "momentos": [
       "noite"
@@ -990,7 +1002,8 @@
     "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=bar-valentino",
     "faixaPreco": "$$",
     "comercial": true,
-    "seloEspecial": "Espaço Cultural · +18"
+    "seloEspecial": "Espaço Cultural · +18",
+    "linkOficial": "https://www.barvalentino.com.br/"
   },
   {
     "id": "mga-catedral-maringa",

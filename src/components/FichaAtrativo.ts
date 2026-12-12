@@ -198,9 +198,11 @@ export class FichaAtrativo {
     this.aplicarFocusTrapMobile(true);
     this.container.scrollTop = 0;
     const seletorFechar = window.innerWidth < 960 ? '.ficha-voltar-mobile' : '.ficha-fechar-desktop';
-    window.requestAnimationFrame(() => {
+    // O botão precisa estar visível e fora do estado inert antes de receber o foco.
+    window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
+      if (this.atrativoAtual !== atrativo || this.container.contains(document.activeElement)) return;
       this.container.querySelector<HTMLButtonElement>(seletorFechar)?.focus({ preventScroll: true });
-    });
+    }));
   }
 
   public atualizarEstadoCarimbo(carimbado: boolean, dataCarimbo?: string): void {
@@ -216,10 +218,10 @@ export class FichaAtrativo {
       <span>${
         carimbado
           ? ehLeitura
-            ? `Leitura registrada no Passaporte${dataTxt}`
+            ? `Lido${dataTxt} · Desmarcar`
             : `Carimbado no Passaporte${dataTxt}`
           : ehLeitura
-            ? 'Marcar leitura estudada no Passaporte'
+            ? 'Marcar como lido'
             : 'Carimbar visita no Passaporte'
       }</span>
     `;
@@ -479,8 +481,18 @@ export class FichaAtrativo {
             <span class="mono-inline ficha-ano-marco"> · ${escapeHtml(a.anoMarco)}</span>
           </p>
 
+          <div class="ficha-grade-pratica">
+            <div class="info-item">
+              <span class="info-label">${uiIconSvg('clock', 13)} Horários</span>
+              <strong>${escapeHtml(a.horarios)}</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-label">${uiIconSvg('ticket', 13)} Acesso e duração</span>
+              <strong>${a.modoLeitura ? 'Modo leitura · sem visitação livre' : `${escapeHtml(a.acesso)} · ${escapeHtml(a.tempoVisita)}`}</strong>
+            </div>
+          </div>
           <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
-          <a class="ler-memoria" href="/lugar/${escapeHtml(a.id)}/">Abrir a história deste lugar →</a>
+          <a class="ler-memoria ler-historia" href="/lugar/${escapeHtml(a.id)}/">Abrir a história deste lugar →</a>
           ${linkLondrinaSeguro ? `<a class="rede-irma" href="${escapeHtml(linkLondrinaSeguro)}">
             ${uiIconSvg('route', 22)}<span><b>Te Amo Londrina · Atlas municipal</b>Continuar nesta ficha em Londrina</span> ${uiIconSvg('arrowRight', 18)}
           </a>` : ''}
@@ -498,10 +510,10 @@ export class FichaAtrativo {
               <span>${
                 carimbado
                   ? a.modoLeitura
-                    ? `Leitura registrada no Passaporte${dataTxt}`
+                    ? `Lido${dataTxt} · Desmarcar`
                     : `Carimbado no Passaporte${dataTxt}`
                   : a.modoLeitura
-                    ? 'Marcar leitura estudada no Passaporte'
+                    ? 'Marcar como lido'
                     : 'Carimbar visita no Passaporte'
               }</span>
             </button>
@@ -524,16 +536,7 @@ export class FichaAtrativo {
             ${blocoNavegacao}
           </div>
 
-          <div class="ficha-grade-pratica">
-            <div class="info-item">
-              <span class="info-label">${uiIconSvg('clock', 13)} Horários</span>
-              <strong>${escapeHtml(a.horarios)}</strong>
-            </div>
-            <div class="info-item">
-              <span class="info-label">${uiIconSvg('ticket', 13)} Acesso e duração</span>
-              <strong>${a.modoLeitura ? 'Modo leitura · sem visitação livre' : `${escapeHtml(a.acesso)} · ${escapeHtml(a.tempoVisita)}`}</strong>
-            </div>
-          </div>
+
 
           ${
             a.imperdivel

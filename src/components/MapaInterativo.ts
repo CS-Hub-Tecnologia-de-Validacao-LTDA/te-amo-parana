@@ -368,6 +368,12 @@ export class MapaInterativo {
     }
     if (this.destruido) return;
 
+    // Se o evento vite:preloadError foi tratado, o import pode terminar sem
+    // módulo mesmo sem rejeitar a Promise. O mapa 2D continua disponível.
+    if (!mlModule) {
+      this.ativarFallback2D();
+      return;
+    }
     const ml = ('default' in mlModule
       ? (mlModule as unknown as { default: typeof maplibregl }).default
       : mlModule) as typeof maplibregl;
@@ -391,6 +397,13 @@ export class MapaInterativo {
         pixelRatio,
         maxBounds: LIMITES_PAN_PARANA,
         attributionControl: false,
+        locale: {
+          'Map.Title': 'Mapa interativo',
+          'NavigationControl.ZoomIn': 'Aproximar',
+          'NavigationControl.ZoomOut': 'Afastar',
+          'NavigationControl.ResetBearing': 'Orientar para o norte',
+          'AttributionControl.ToggleAttribution': 'Mostrar créditos do mapa',
+        },
       });
       this.enquadrarParanaSeguro(this.map, false, 0);
     } catch (erro) {
@@ -1787,7 +1800,7 @@ export class MapaInterativo {
     const src = map.getSource('roteiro-ativo') as maplibregl.GeoJSONSource | undefined;
     if (!src) return;
 
-    if (!roteiro) {
+    if (!roteiro || roteiro.somenteLeitura) {
       src.setData({ type: 'FeatureCollection', features: [] });
       return;
     }
@@ -1886,7 +1899,7 @@ export class MapaInterativo {
     let count = 0;
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a) {
+      if (a && !a.modoLeitura) {
         bounds.extend(this.coordsAjustadas.get(a.id) || a.coords);
         count++;
       }

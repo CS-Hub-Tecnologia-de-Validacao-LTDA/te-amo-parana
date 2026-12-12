@@ -1194,13 +1194,13 @@ export class Mapa2DFallback {
       return a.atrativo.id.localeCompare(b.atrativo.id);
     });
 
-    const raioMin = this.zoom >= 14.4 ? 26 : 18;
+    const raioMin = this.zoom >= 14.4 ? 38 : 32;
     const colocados: Array<{ x: number; y: number; r: number }> = [];
 
     for (const cl of this.clusters) {
       const cwx = cl.mx0 * scaleZoom;
       const cwy = cl.my0 * scaleZoom;
-      colocados.push({ x: cwx, y: cwy, r: 24 });
+      colocados.push({ x: cwx, y: cwy, r: 48 });
     }
 
     for (const reg of lista) {
@@ -1271,7 +1271,7 @@ export class Mapa2DFallback {
     for (const cl of this.clusters) {
       const sx = cl.mx0 * scaleZoom + offX;
       const sy = cl.my0 * scaleZoom + offY;
-      const visivel = sx >= -48 && sx <= this.width + 48 && sy >= -48 && sy <= this.height + 48;
+      const visivel = sx >= 0 && sx <= this.width && sy >= 0 && sy <= this.height;
       if (!visivel) {
         if (cl.root.style.display !== 'none') cl.root.style.display = 'none';
       } else {
@@ -1321,7 +1321,7 @@ export class Mapa2DFallback {
     this.selecionadoId = selecionadoId;
 
     // Pré-projeta curva suavizada do roteiro em Mercator z=0 (zero trig por frame!)
-    if (roteiroAtivo) {
+    if (roteiroAtivo && !roteiroAtivo.somenteLeitura) {
       const pontos: [number, number][] = [];
       for (const id of roteiroAtivo.paradas) {
         const a = ATRATIVOS_POR_ID.get(id);
@@ -1367,18 +1367,14 @@ export class Mapa2DFallback {
       }
       const gruposBrutos: GrupoCluster[] = [];
       for (const grupo of buckets.values()) {
-        if (grupo.length === 1) {
-          avulsos.push(grupo[0]);
-        } else {
-          let sx = 0;
-          let sy = 0;
-          for (const g of grupo) {
-            const [gx, gy] = lngLatToWorld(g.coords[0], g.coords[1], zoomGrade);
-            sx += gx;
-            sy += gy;
-          }
-          gruposBrutos.push({ itens: [...grupo], wx: sx / grupo.length, wy: sy / grupo.length });
+        let sx = 0;
+        let sy = 0;
+        for (const g of grupo) {
+          const [gx, gy] = lngLatToWorld(g.coords[0], g.coords[1], zoomGrade);
+          sx += gx;
+          sy += gy;
         }
+        gruposBrutos.push({ itens: [...grupo], wx: sx / grupo.length, wy: sy / grupo.length });
       }
 
       const DIST_MERGE_SQ = 44 * 44;
@@ -1407,6 +1403,10 @@ export class Mapa2DFallback {
 
       for (const grp of gruposBrutos) {
         const grupo = grp.itens;
+        if (grupo.length === 1) {
+          avulsos.push(grupo[0]);
+          continue;
+        }
         let sumLng = 0;
         let sumLat = 0;
         for (const g of grupo) {
@@ -1591,7 +1591,7 @@ export class Mapa2DFallback {
     const coords: [number, number][] = [];
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a) coords.push(a.coords);
+      if (a && !a.modoLeitura) coords.push(a.coords);
     }
     if (coords.length === 0) return;
 

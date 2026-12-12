@@ -1,3 +1,4 @@
+import { ligarFicha, lembrar, normalizar, relevancia } from './lib/viagem';
 import { lerEndereco, linkDoGuia } from './lib/destino';
 import './maplibre-minimal.css';
 import './style.css';
@@ -48,7 +49,7 @@ import {
 import { distanciaKm, formatarDistancia } from './lib/geo';
 import { escapeHtml } from './lib/html';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
-import { alternarCarimbo, carregarPassaporte } from './lib/passaporte';
+import { alternarCarimbo, carregarPassaporte, dataRegistro, IDS_LEITURA } from './lib/passaporte';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
 
 type AbaPainel = 'explorar' | 'roteiros';
@@ -396,20 +397,34 @@ function fecharFichaLimpa(atualizarHistorico = true, sincronizar = true): void {
   sincronizarEstadoSidebar();
   atualizarSelecaoCards();
   if (sincronizar) sincronizarMapa();
+  if (painelAnterior) {
+    const anterior = painelAnterior;
+    painelAnterior = undefined;
+    if (atualizarHistorico && anterior.aba === estado.abaPainel && anterior.regiao === estado.regiaoAtiva)
+      restaurarPainel(anterior);
+  }
   if (atualizarHistorico) atualizarUrl(false);
 }
 
 const ficha = new FichaAtrativo(elFichaDrawer, {
   onFechar: () => fecharFichaLimpa(true),
   onAlternarCarimbo: (atrativoId) => {
-    const res = alternarCarimbo(estado.passaporte, atrativoId);
+    const res = alternarCarimbo(carregarPassaporte(ATRATIVOS_IDS), atrativoId);
+    if (!res.salvo) {
+      mostrarToast('O navegador não permitiu salvar a alteração.');
+      return;
+    }
     estado.passaporte = res.estado;
     const atrativo = ATRATIVOS_POR_ID.get(atrativoId);
-    ficha.atualizarEstadoCarimbo(res.carimbado, estado.passaporte.visitados[atrativoId]);
+    ficha.atualizarEstadoCarimbo(res.carimbado, dataRegistro(res.estado, atrativoId));
     atualizarContadorPassaporte();
     sincronizarMapa();
-    atualizarCarimboCardInPlace(atrativoId, res.carimbado);
+    if (!IDS_LEITURA.has(atrativoId)) atualizarCarimboCardInPlace(atrativoId, res.carimbado);
     if (estado.abaPainel === 'roteiros') renderizarAbaRoteiros();
+    if (IDS_LEITURA.has(atrativoId)) {
+      mostrarToast(res.carimbado ? 'Leitura registrada.' : 'Marcação de leitura retirada.');
+      return;
+    }
     mostrarToast(
       res.carimbado
         ? `Carimbo adicionado: ${atrativo?.nomeCurto || 'Lugar visitado'}!`
@@ -440,12 +455,7 @@ function roteiroAtivo(): Roteiro | null {
   return ROTEIROS.find((r) => r.id === estado.roteiroAtivoId) || null;
 }
 
-function normalizarTexto(s: string): string {
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
+const normalizarTexto = normalizar;
 
 const INDICE_BUSCA = new Map<string, string>(
   ATRATIVOS.map((a) => [
@@ -492,13 +502,17 @@ function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
 
 function filtrarAtrativos(): Atrativo[] {
   const termo = normalizarTexto(estado.busca.trim());
+  const notas = new Map<string, number>();
   const lista = ATRATIVOS.filter((a) => {
+    if (a.modoLeitura && (estado.ordenarPorDistancia || estado.momentoAtivo !== 'todos')) return false;
     if (estado.categoriaAtiva !== 'todas' && a.categoria !== estado.categoriaAtiva) return false;
     if (estado.regiaoAtiva !== 'todas' && a.regiao !== estado.regiaoAtiva) return false;
     if (estado.momentoAtivo !== 'todos' && !a.momentos.includes(estado.momentoAtivo)) return false;
     if (termo) {
       const alvo = INDICE_BUSCA.get(a.id) || '';
-      if (!alvo.includes(termo)) return false;
+      const nota = relevancia([normalizar(a.nome), normalizar(a.nomeCurto)], alvo, termo);
+      if (nota < 0) return false;
+      notas.set(a.id, nota);
     }
     return true;
   });
@@ -521,30 +535,83 @@ function filtrarAtrativos(): Atrativo[] {
     return ordenado;
   }
 
-  return lista;
+  return lista.sort((a,b) => notas.get(a.id)! - notas.get(b.id)!);
 }
 
 function sincronizarMapa(): void {
   const roteiro = roteiroAtivo();
   const visiveis = roteiro ? ATRATIVOS : filtrarAtrativos();
-  mapa.atualizarMarcadores(visiveis, estado.passaporte.visitados, roteiro, estado.atrativoSelecionadoId);
+  mapa.atualizarMarcadores(visiveis.filter(a => !a.modoLeitura), estado.passaporte.visitados, roteiro,
+    IDS_LEITURA.has(estado.atrativoSelecionadoId || '') ? null : estado.atrativoSelecionadoId);
   renderizarBannerRoteiro(roteiro);
 }
 
+// A busca e a posição da lista permanecem no histórico desta aba, fora dos links.
+function painelAtual() {
+  return {
+    busca: estado.busca, categoria: estado.categoriaAtiva, momento: estado.momentoAtivo,
+    foco: document.activeElement?.closest<HTMLElement>('[data-card-id]')?.dataset.cardId,
+    regiao: estado.regiaoAtiva, aba: estado.abaPainel, expandido: estado.sheetExpandidoMobile,
+    meio: elPainelLateral.classList.contains('is-meio'), topo: elPainelConteudo.scrollTop,
+  };
+}
+let painelAnterior: ReturnType<typeof painelAtual> | undefined;
+
+function restaurarPainel(painel: ReturnType<typeof painelAtual>) {
+  estado.busca = painel.busca;
+  estado.categoriaAtiva = painel.categoria;
+  estado.momentoAtivo = painel.momento;
+  estado.regiaoAtiva = painel.regiao;
+  estado.abaPainel = painel.aba;
+  definirSheetMobile(painel.expandido, painel.meio);
+  atualizarAbasPainelUI();
+  renderizarBarraRegioes();
+  if (painel.aba === 'explorar') montarAbaExplorar();
+  else renderizarAbaRoteiros();
+  elPainelConteudo.scrollTop = painel.topo;
+  if (painel.foco && ATRATIVOS_POR_ID.has(painel.foco)) {
+    elPainelConteudo.querySelector<HTMLElement>(`[data-card-id="${CSS.escape(painel.foco)}"]`)?.focus({preventScroll:true});
+  }
+  sincronizarMapa();
+}
+
 function selecionarAtrativo(atrativo: Atrativo, voar = true, empurrarHistorico = true): void {
+  if (empurrarHistorico && !estado.atrativoSelecionadoId) {
+    painelAnterior = painelAtual();
+    history.replaceState({ ...history.state, painel: painelAnterior }, '');
+  }
   estado.atrativoSelecionadoId = atrativo.id;
   if (window.innerWidth < 960) {
     definirSheetMobile(false);
   }
   elMapaControles.classList.add('is-shifted');
   elMapaPalco.classList.add('is-ficha-aberta');
-  const dataCarimbo = estado.passaporte.visitados[atrativo.id];
+  const dataCarimbo = dataRegistro(estado.passaporte, atrativo.id);
   ficha.abrir(atrativo, Boolean(dataCarimbo), dataCarimbo, estado.coordsUsuario);
   sincronizarEstadoSidebar();
   atualizarSelecaoCards();
   sincronizarMapa();
-  if (voar) mapa.voarParaAtrativo(atrativo, true);
+  if (voar && !atrativo.modoLeitura) mapa.voarParaAtrativo(atrativo, true);
   atualizarUrl(empurrarHistorico);
+  // Persista antes de um eventual reload. O Firefox pode perder history.state
+  // durante a troca do HTML da história pelo mapa.
+  if (painelAnterior) {
+    try {
+      sessionStorage.setItem('te-amo:reabrir', JSON.stringify({
+        destino: lerEndereco().href, painel: painelAnterior,
+      }));
+    } catch { /* a ficha continua disponível */ }
+  }
+  const passeio = roteiroAtivo()?.paradas.includes(atrativo.id) ? estado.roteiroAtivoId : null;
+  ligarFicha(elFichaDrawer, atrativo.id, passeio, true);
+  lembrar({tipo:'lugar', id:atrativo.id, passeio:passeio || undefined, nome:atrativo.nomeCurto});
+  if (painelAnterior) {
+    for (const link of elFichaDrawer.querySelectorAll<HTMLAnchorElement>('.rede-irma, .ler-historia')) {
+      link.addEventListener('click', () => {
+        try { sessionStorage.setItem('te-amo:painel:' + atrativo.id, JSON.stringify(painelAnterior)); } catch { /* opcional */ }
+      });
+    }
+  }
 }
 
 function ativarRoteiro(roteiroId: string | null, atualizarHist = true): void {
@@ -587,8 +654,16 @@ async function solicitarLocalizacaoUsuario(): Promise<void> {
   if (res.coords) {
     estado.coordsUsuario = res.coords;
     estado.ordenarPorDistancia = true;
+    if (estado.abaPainel !== 'explorar' || estado.roteiroAtivoId) {
+      estado.abaPainel = 'explorar';
+      atualizarAbasPainelUI();
+      ativarRoteiro(null, false);
+      atualizarUrl(false);
+    }
+    if (window.innerWidth < 960) definirSheetMobile(true, true);
     atualizarChipsExplorar();
     atualizarListaExplorarSeAtiva();
+    sincronizarMapa();
   }
   mostrarToast(res.mensagem);
 }
@@ -621,7 +696,9 @@ function atualizarCarimboCardInPlace(atrativoId: string, carimbado: boolean): vo
   }
 }
 
-function definirSheetMobile(expandido: boolean): void {
+function definirSheetMobile(expandido: boolean, meio = false): void {
+  if (!expandido || meio) elPainelLateral.classList.remove('is-buscando');
+  elPainelLateral.classList.toggle('is-meio', expandido && meio);
   estado.sheetExpandidoMobile = expandido;
   elPainelLateral.classList.toggle('is-expanded', expandido);
   elBtnToggleSheet.setAttribute('aria-expanded', String(expandido));
@@ -734,12 +811,16 @@ function montarAbaExplorar(): void {
       <div id="regiao-resumo-slot"></div>
     </div>
 
-    <div class="lista-meta" id="lista-meta"></div>
+    <div class="lista-meta" id="lista-meta" aria-live="polite"></div>
     <div class="atrativos-lista" id="atrativos-lista"></div>
   `;
 
   const inputBusca = elPainelConteudo.querySelector<HTMLInputElement>('#input-busca')!;
   inputBusca.value = estado.busca;
+  inputBusca.addEventListener('focus', () => {
+    elPainelLateral.classList.add('is-buscando');
+    if (window.innerWidth < 960) definirSheetMobile(true);
+  });
 
   let debounceLista: number | undefined;
   let debounceMapa: number | undefined;
@@ -892,7 +973,7 @@ function atualizarListaExplorarSeAtiva(): void {
   listaMobileRenderizada = true;
 
   const temFiltro =
-    Boolean(estado.busca.trim()) ||
+    estado.ordenarPorDistancia || Boolean(estado.busca.trim()) ||
     estado.categoriaAtiva !== 'todas' ||
     estado.regiaoAtiva !== 'todas' ||
     estado.momentoAtivo !== 'todos';
@@ -916,7 +997,7 @@ function atualizarListaExplorarSeAtiva(): void {
             const carimbado = Boolean(estado.passaporte.visitados[a.id]);
             const cor = cat?.cor || '#1B5E42';
             const corClara = cat?.corClara || '#E9F3EE';
-            const dist = estado.coordsUsuario
+            const dist = estado.coordsUsuario && !a.modoLeitura
               ? formatarDistancia(distanciaKm(estado.coordsUsuario, a.coords))
               : null;
             const regRotulo = formatarRegiaoCard(a.cidade, reg?.nomeCurto || a.regiao);
@@ -941,13 +1022,13 @@ function atualizarListaExplorarSeAtiva(): void {
                   <h3>${escapeHtml(a.nomeCurto)}</h3>
                   <p>${escapeHtml(a.resumo)}</p>
                   <div class="atrativo-card-foot">
-                    <span>${escapeHtml(a.subtipo || a.acesso)}</span>
+                    <span>${a.modoLeitura ? 'Somente leitura' : escapeHtml(a.subtipo || a.acesso)}</span>
                     ${
                       a.faixaPreco && a.faixaPreco !== (a.subtipo || a.acesso)
                         ? `<span class="card-preco-badge mono-inline">· ${escapeHtml(a.faixaPreco)}</span>`
                         : ''
                     }
-                    <span>· ${escapeHtml(a.tempoVisita)}</span>
+                    <span>· ${a.modoLeitura ? 'Acervo' : escapeHtml(a.tempoVisita)}</span>
                   </div>
                 </div>
               </button>
@@ -955,11 +1036,12 @@ function atualizarListaExplorarSeAtiva(): void {
           })
           .join('')
       : `<div class="lista-vazia">
-          <p>Nenhum lugar combina com esses filtros agora.</p>
+          <p>Tente um nome mais curto ou retire um dos filtros.</p>
           <button type="button" class="btn-secundario" id="btn-reset-vazio">Mostrar todos os ${ATRATIVOS.length} lugares</button>
         </div>`;
 
   const limparTodosFiltros = () => {
+    estado.ordenarPorDistancia = false;
     estado.busca = '';
     estado.categoriaAtiva = 'todas';
     estado.regiaoAtiva = 'todas';
@@ -1011,7 +1093,7 @@ function renderizarAbaRoteiros(): void {
         const capa = r.paradas.map(id => ATRATIVOS_POR_ID.get(id)).map(a => a && fotoDoAtrativo(a)).find(Boolean);
         const estudo = r.somenteLeitura || r.paradas.some((id) => ATRATIVOS_POR_ID.get(id)?.modoLeitura);
         const urlMaps = estudo ? null : urlRoteiroGoogleMaps(r);
-        const concluidas = r.paradas.filter((id) => Boolean(estado.passaporte.visitados[id])).length;
+        const concluidas = r.paradas.filter((id) => Boolean(dataRegistro(estado.passaporte, id))).length;
         const ehEstadual = r.escala === 'estadual';
         const etiquetaEscala = ehEstadual
           ? `Rota Estadual · ${r.cidades.length} cidades`
@@ -1064,7 +1146,7 @@ function renderizarAbaRoteiros(): void {
                   ${uiIconSvg('route', 15)}
                 </a>` : ''}
                 <button type="button" class="${ativo ? 'btn-secundario' : 'btn-primario'} btn-sm" data-roteiro-btn="${escapeHtml(r.id)}">
-                  ${ativo ? 'Ocultar' : 'Traçar no mapa'}
+                  ${ativo ? 'Ocultar' : estudo ? 'Abrir leituras' : 'Traçar no mapa'}
                 </button>
               </div>
             </div>
@@ -1075,13 +1157,13 @@ function renderizarAbaRoteiros(): void {
                       .map((id, idx) => {
                         const p = ATRATIVOS_POR_ID.get(id);
                         if (!p) return '';
-                        const ok = Boolean(estado.passaporte.visitados[id]);
+                        const ok = Boolean(dataRegistro(estado.passaporte, id));
                         return `
                           <li>
                             <button type="button" data-ir-parada="${escapeHtml(p.id)}">
                               <span class="parada-num mono-inline">${idx + 1}</span>
                               <span class="parada-nome">${escapeHtml(p.nomeCurto)}${r.cidades.length > 1 ? ` <small class="parada-cid">· ${escapeHtml(p.cidade)}</small>` : ''}</span>
-                              ${ok ? `<span class="parada-ok" aria-label="Carimbado">${uiIconSvg('check', 14)}</span>` : ''}
+                              ${ok ? `<span class="parada-ok" aria-label="${p.modoLeitura ? 'Lido' : 'Carimbado'}">${uiIconSvg('check', 14)}</span>` : ''}
                             </button>
                           </li>`;
                       })
@@ -1141,6 +1223,13 @@ function renderizarAbaRoteiros(): void {
 
 function atualizarUrl(empurrarHistorico: boolean): void {
   const url = lerEndereco();
+  if (url.searchParams.get('lugar') !== estado.atrativoSelecionadoId) {
+    url.searchParams.delete('dePasseio');
+    url.searchParams.delete('deMapa');
+    url.searchParams.delete('retomarMapa');
+    url.searchParams.delete('daHistoria');
+  }
+  if (estado.atrativoSelecionadoId) url.searchParams.set('mapa','1');
   for (const chave of ['aula','a','b','nivel','escola','cidade','municipio']) url.searchParams.delete(chave);
   if (estado.atrativoSelecionadoId) url.searchParams.set('lugar', estado.atrativoSelecionadoId);
   else url.searchParams.delete('lugar');
@@ -1163,8 +1252,9 @@ function atualizarUrl(empurrarHistorico: boolean): void {
     roteiro: estado.roteiroAtivoId,
     regiao: estado.regiaoAtiva,
   };
-  if (empurrarHistorico) window.history.pushState(payload, '', destino);
-  else window.history.replaceState(payload, '', destino);
+  const dados = { ...payload, painel: painelAnterior || painelAtual() };
+  if (empurrarHistorico) window.history.pushState(dados, '', destino);
+  else window.history.replaceState(dados, '', destino);
 }
 
 function inicializarEventosGlobais(): void {
@@ -1239,6 +1329,16 @@ function inicializarEventosGlobais(): void {
     });
   });
 
+  const procurar = document.getElementById('btn-buscar')!;
+  procurar.addEventListener('click', () => {
+    if (ficha.estaAberta()) fecharFichaLimpa(false);
+    estado.painelRecolhidoDesktop = false;
+    sincronizarEstadoSidebar();
+    ativarAbaPainel('explorar');
+    definirSheetMobile(true);
+    elPainelConteudo.scrollTop = 0;
+    document.getElementById('input-busca')?.focus({preventScroll:true});
+  });
   let touchStartY = 0;
   let ignorarProximoClick = false;
 
@@ -1247,7 +1347,8 @@ function inicializarEventosGlobais(): void {
       ignorarProximoClick = false;
       return;
     }
-    definirSheetMobile(!estado.sheetExpandidoMobile);
+    const meio = elPainelLateral.classList.contains('is-meio');
+    definirSheetMobile(!estado.sheetExpandidoMobile || meio, !estado.sheetExpandidoMobile);
   });
 
   elBtnToggleSheet.addEventListener(
@@ -1264,7 +1365,9 @@ function inicializarEventosGlobais(): void {
       const dy = (ev.changedTouches[0]?.clientY || 0) - touchStartY;
       if (Math.abs(dy) > 30) {
         ignorarProximoClick = true;
-        definirSheetMobile(dy < 0);
+        const meio = elPainelLateral.classList.contains('is-meio');
+        if (dy < 0) definirSheetMobile(true, !estado.sheetExpandidoMobile);
+        else definirSheetMobile(estado.sheetExpandidoMobile && !meio, true);
         window.setTimeout(() => {
           ignorarProximoClick = false;
         }, 320);
@@ -1337,6 +1440,12 @@ function inicializarEventosGlobais(): void {
     popoverCamadas.hidden = !abrir;
     btnCamadas.setAttribute('aria-expanded', String(abrir));
   });
+  popoverCamadas.addEventListener('click', e => {
+    if ((e.target as Element).closest('a,button')) {
+      popoverCamadas.hidden = true;
+      btnCamadas.setAttribute('aria-expanded', 'false');
+    }
+  });
   document.addEventListener('click', (ev) => {
     if (!popoverCamadas.hidden && !popoverCamadas.contains(ev.target as Node) && ev.target !== btnCamadas) {
       popoverCamadas.hidden = true;
@@ -1397,7 +1506,7 @@ function inicializarEventosGlobais(): void {
   }
 
   // Botão Voltar do navegador sincroniza ?lugar=, ?roteiro=, ?regiao= e ?satelite= (limpando IDs inválidos!)
-  window.addEventListener('popstate', () => {
+  window.addEventListener('popstate', evento => {
     const p = lerEndereco().searchParams;
     const lugarId = p.get('lugar');
     const roteiroId = p.get('roteiro');
@@ -1438,7 +1547,12 @@ function inicializarEventosGlobais(): void {
     if (!lugarValido && ficha.estaAberta()) {
       fecharFichaLimpa(false);
     } else if (lugarValido && lugarValido.id !== estado.atrativoSelecionadoId) {
+      painelAnterior = evento.state?.painel;
       selecionarAtrativo(lugarValido, true, false);
+    }
+    if (evento.state?.painel) {
+      if (!ficha.estaAberta()) restaurarPainel(evento.state.painel);
+      else painelAnterior = evento.state.painel;
     }
   });
 
@@ -1482,6 +1596,19 @@ function aplicarDeepLinksIniciais(): void {
   }
 
   if (lugarParam) {
+    painelAnterior = history.state?.painel;
+    if (params.get('retomarMapa') === '1' || params.get('daHistoria') === '1') {
+      try {
+        const k = 'te-amo:painel:' + lugarParam;
+        const painel = JSON.parse(sessionStorage.getItem(k) || 'null');
+        if (painel && typeof painel.busca === 'string' && ['explorar', 'roteiros'].includes(painel.aba)) {
+          painelAnterior = painel;
+          estado.abaPainel = painel.aba;
+          estado.regiaoAtiva = painel.regiao;
+        }
+        sessionStorage.removeItem(k);
+      } catch { /* o passeio continua na URL */ }
+    }
     const a = ATRATIVOS_POR_ID.get(lugarParam);
     if (a) {
       selecionarAtrativo(a, true, false);
@@ -1524,3 +1651,18 @@ sincronizarMapa();
 inicializarEventosGlobais();
 sincronizarEstadoSidebar();
 aplicarDeepLinksIniciais();
+
+function atualizarRegistros() {
+  estado.passaporte = carregarPassaporte(ATRATIVOS_IDS);
+  atualizarContadorPassaporte();
+  const id = estado.atrativoSelecionadoId;
+  if (id) {
+    const data = dataRegistro(estado.passaporte, id);
+    ficha.atualizarEstadoCarimbo(!!data, data);
+  }
+  if (estado.abaPainel === 'explorar') atualizarListaExplorarSeAtiva();
+  else renderizarAbaRoteiros();
+  sincronizarMapa();
+}
+window.addEventListener('pageshow', e => { if (e.persisted) atualizarRegistros(); });
+window.addEventListener('storage', atualizarRegistros);
