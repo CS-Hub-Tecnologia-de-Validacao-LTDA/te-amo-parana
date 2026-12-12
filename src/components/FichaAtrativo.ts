@@ -480,6 +480,7 @@ export class FichaAtrativo {
           </p>
 
           <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
+          <a class="ler-memoria" href="/lugar/${escapeHtml(a.id)}/">Abrir a história deste lugar →</a>
           ${linkLondrinaSeguro ? `<a class="rede-irma" href="${escapeHtml(linkLondrinaSeguro)}">
             ${uiIconSvg('route', 22)}<span><b>Te Amo Londrina · Atlas municipal</b>Continuar nesta ficha em Londrina</span> ${uiIconSvg('arrowRight', 18)}
           </a>` : ''}
