@@ -125,6 +125,7 @@ export async function passeios({ler,h,fotos,lugares,publicar,ld,dominio,local}) 
       </article>
       <nav class="bil-outros" aria-label="Mais caminhos">
         <a href="${ponte}${endereco(x.irma)}"><span>Te Amo ${cidade}</span>${h(x.outra)} ${seta}</a>
+        ${['povos-indigenas-acervos','memoria-negra-parana'].includes(r.id)?`<a href="https://teamolondrina.com.br/memoria/memorial/"><span>Memorial do Pioneiro · Londrina</span>Quem ficou fora da lista? ${seta}</a>`:''}
         <a href="${endereco(outro.id)}"><span>Te Amo ${local}</span>${h(outro.titulo)} →</a>
       </nav>
     </main>`;

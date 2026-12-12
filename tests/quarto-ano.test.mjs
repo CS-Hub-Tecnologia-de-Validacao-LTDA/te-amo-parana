@@ -16,7 +16,7 @@ test('as cinco folhas conectam duas fontes visuais, a leitura e a edição impre
     assert(html.includes('Secretaria Municipal de Educação de Londrina'));
     assert(!html.includes('@edu.londrina') && !html.includes('<input'));
     if (slug==='mudanca') assert(html.includes('class="planta-ano"') && html.includes('/memoria/estacao/'));
-    if (slug==='memorias') assert(html.includes('/memoria/arol/'));
+    if (slug==='memorias') assert(html.includes('/memoria/arol/') && html.includes('/memoria/memorial/'));
     paginas.add(slug);
   };
   await quartoAno({ler,h:String,fotos,lugares,publicar});

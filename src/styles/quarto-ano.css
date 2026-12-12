@@ -76,3 +76,9 @@
   .quarto .autoria-ano{font-size:8pt;border-top:1pt solid;gap:5mm;padding:2mm 0}
   .quarto .cod-ano svg{width:23mm}
 }
+
+#edicao.quarto .placa-londrina{margin:1.5rem 0;padding:clamp(1.4rem,4vw,3rem);background:var(--grana),#7a2b1b;color:var(--linho)}
+#edicao.quarto .placa-londrina h2{color:var(--sol);font:600 2.15rem/1 var(--mao)}
+.placa-londrina p{font:400 1.23rem/1.42 Georgia,serif;max-width:66ch}
+#edicao .placa-londrina a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;margin-top:.7rem}
+@media print{.quarto .placa-londrina{display:none}}
