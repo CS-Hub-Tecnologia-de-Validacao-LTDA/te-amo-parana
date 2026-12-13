@@ -1,4 +1,6 @@
 import { memoriaDaFicha } from '../lib/memoria';
+import { BASE, IRMA_URL, SITE_URL } from '../lib/rotas';
+import { registrarUsoNcs } from '../lib/usoNcs';
 import {
   CATEGORIAS_POR_ID,
   ODS_POR_CODIGO,
@@ -303,7 +305,7 @@ export class FichaAtrativo {
 
     const urlMapsFotos = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.nome}, ${a.cidade} - PR`)}`;
     const urlEnviarFotoWa = urlWhatsAppEquipe(
-      `Olá! Quero enviar uma foto própria autorizada de "${a.nome} (${a.cidade})" para publicação gratuita com crédito no guia Te Amo Paraná (teamoparana.com.br).`,
+      `Olá! Quero enviar uma foto própria autorizada de "${a.nome} (${a.cidade})" para publicação gratuita com crédito no guia Te Amo Paraná (ncs.org.br/te-amo-parana).`,
     );
 
     const montarVinhetaEditorialHtml = () => `
@@ -337,7 +339,7 @@ export class FichaAtrativo {
             <button type="button" class="ficha-hero-zoom" data-zoom-foto aria-label="Ampliar fotografia e ver detalhes de autoria">
               <img
                 id="ficha-img-ativa"
-                src="./${escapeHtml(fotoAtiva.arquivo)}"
+                src="${BASE}/${escapeHtml(fotoAtiva.arquivo)}"
                 alt="${escapeHtml(fotoAtiva.legenda)}"
                 width="${fotoAtiva.largura}"
                 height="${fotoAtiva.altura}"
@@ -395,7 +397,7 @@ export class FichaAtrativo {
       .filter(Boolean)
       .join(', ');
 
-    const urlCompartilhar = `${window.location.origin}/lugar/${encodeURIComponent(a.id)}/`;
+    const urlCompartilhar = `${SITE_URL}/lugar/${encodeURIComponent(a.id)}/`;
     const textoShare = `Olha esse lugar em ${a.cidade} (PR): ${a.nome} — ${a.resumo} ${urlCompartilhar}`;
 
     const linkOficialSeguro = safeHttpsUrl(a.linkOficial);
@@ -492,7 +494,7 @@ export class FichaAtrativo {
             </div>
           </div>
           <p class="ficha-resumo">${escapeHtml(a.resumo)}</p>
-          <a class="ler-memoria ler-historia" href="/lugar/${escapeHtml(a.id)}/">Abrir a história deste lugar →</a>
+          <a class="ler-memoria ler-historia" href="${BASE}/lugar/${escapeHtml(a.id)}/">Abrir a história deste lugar →</a>
           ${linkLondrinaSeguro ? `<a class="rede-irma" href="${escapeHtml(linkLondrinaSeguro)}">
             ${uiIconSvg('route', 22)}<span><b>Te Amo Londrina · Atlas municipal</b>Continuar nesta ficha em Londrina</span> ${uiIconSvg('arrowRight', 18)}
           </a>` : ''}
@@ -629,7 +631,7 @@ export class FichaAtrativo {
         slotCorpo.innerHTML = `
           <p class="ficha-estudar-nota">
             Conheça a cidade que deu origem ao projeto no
-            <a href="https://teamolondrina.com.br/?viagem=estacao" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>
+            <a href="${IRMA_URL}/?viagem=estacao" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>
             e a sequência didática do <strong>Eixo 5 (Norte do Café)</strong> em <em>Para a escola</em>.
           </p>
         `;
@@ -739,6 +741,10 @@ export class FichaAtrativo {
       window.open(urlWhatsAppTexto(textoShare), '_blank', 'noopener,noreferrer');
     });
 
+    this.container.querySelectorAll('.btn-chegar').forEach((el) => {
+      el.addEventListener('click', () => registrarUsoNcs('rota_gps'));
+    });
+
     this.container.querySelector('[data-copiar-link]')?.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(urlCompartilhar);
@@ -786,7 +792,7 @@ export class FichaAtrativo {
         painelFoto.setAttribute('aria-labelledby', `ficha-foto-tab-${idx}`);
       }
       if (img) {
-        img.src = `./${nova.arquivo}`;
+        img.src = `${BASE}/${nova.arquivo}`;
         img.alt = nova.legenda;
         img.width = nova.largura;
         img.height = nova.altura;

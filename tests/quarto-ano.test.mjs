@@ -12,7 +12,7 @@ test('as cinco folhas conectam duas fontes visuais, a leitura e a edição impre
     assert.equal(tipo,'quarto-ano');
     assert.equal((html.match(/<figure>/g)||[]).length,2);
     assert.equal((html.match(/data-escolha="sim"/g)||[]).length,1);
-    assert(html.includes('href="/quarto-ano.pdf"') && html.includes('role="status"'));
+    assert(html.includes('href="/te-amo-parana/quarto-ano.pdf"') && html.includes('role="status"'));
     assert(html.includes('Secretaria Municipal de Educação de Londrina'));
     assert(!html.includes('@edu.londrina') && !html.includes('<input'));
     if (slug==='mudanca') assert(html.includes('class="planta-ano"') && html.includes('/memoria/estacao/'));

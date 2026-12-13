@@ -22,7 +22,7 @@ export type RegiaoId =
   | 'eixo-8-noroeste'
   | 'eixo-9-vale-ivai';
 
-export type OdsCodigo = 'ODS4' | 'ODS8' | 'ODS10' | 'ODS11' | 'ODS12' | 'ODS15';
+export type OdsCodigo = 'ODS4' | 'ODS8' | 'ODS10' | 'ODS11' | 'ODS12' | 'ODS15' | 'ODS17';
 
 export type MomentoTag =
   | 'gratuito'

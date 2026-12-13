@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: './',
+  base: '/te-amo-parana/',
   build: {
     outDir: 'dist',
     sourcemap: false,

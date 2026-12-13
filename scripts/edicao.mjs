@@ -5,109 +5,235 @@ import { quartoAno } from './quarto-ano.mjs';
 import { lugaresDaEdicao } from './lugares.mjs';
 import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
+import { gerarHubs } from './hubs.mjs';
 import { imprimir } from './gravura.mjs';
+import {
+  BASE,
+  IRMA_URL,
+  L2D_URL,
+  NCS_URL,
+  SITE_URL,
+  altFoto,
+  jsonLdHome,
+  normalizarDescricao,
+  normalizarTitulo,
+  scriptJsonLd,
+} from './seo-jsonld.mjs';
+import { cidadeSlug } from './bussola.mjs';
 import assert from 'node:assert/strict';
 
-const ler = n => JSON.parse(readFileSync('src/data/'+n+'.json','utf8'));
-const h = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const pagina = readFileSync('dist/index.html','utf8');
+const ler = n => JSON.parse(readFileSync('src/data/' + n + '.json', 'utf8'));
+const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const xmlEsc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
+const pagina = readFileSync('dist/index.html', 'utf8');
 const ld = pagina.includes('data-atlas="londrina"');
 const local = ld ? 'Londrina' : 'Paraná';
-const dominio = ld ? 'https://teamolondrina.com.br' : 'https://teamoparana.com.br';
-const fotos = new Map(ler('fotos').fotos.map(f=>[f.id,f]));
-const lugares = new Map(ler('atrativos').map(a=>[a.id,a]));
-const primeiro = id => fotos.get(lugares.get(id)?.fotoPrincipal);
-const links = new Set(['/','/aplicativo/','/aplicativo/privacidade/']);
-const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/,'')
-  .replace('<head>', '<head>\n    <base href="/" />');
+const dominio = SITE_URL;
+const fotos = new Map(ler('fotos').fotos.map(f => [f.id, f]));
+const lugares = new Map(ler('atrativos').map(a => [a.id, a]));
+const links = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
+const indexaveis = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
+const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/, '')
+  .replace('<head>', `<head>\n    <base href="${BASE}/" />`);
 const raiz = 'dist/previas';
-mkdirSync(raiz,{recursive:true});
+mkdirSync(raiz, { recursive: true });
 
-async function publicar(tipo, slug, serie, titulo, descricao, etiqueta, foto, {verso=false,html='',estilo='',chamada=titulo}={}) {
-  const indice = ['passeios','atlas','lugares','bussola'].includes(tipo) && slug === '';
-  if (!indice) assert.match(slug,/^[a-z0-9_-]+$/);
-  assert(titulo && descricao && etiqueta, [tipo,slug,titulo,descricao,etiqueta].join(' '));
-  const path = indice ? '/'+tipo+'/' : '/'+tipo+'/'+slug+(verso?'/verso/':'/');
-  assert(!links.has(path),path);
+// Injeta JSON-LD estruturado na capa (dist/index.html)
+const capaComJsonLd = pagina.replace('</head>', () => `    ${scriptJsonLd(jsonLdHome())}\n  </head>`);
+writeFileSync('dist/index.html', capaComJsonLd);
+
+async function publicar(
+  tipo,
+  slug,
+  serie,
+  titulo,
+  descricao,
+  etiqueta,
+  foto,
+  { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null } = {},
+) {
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'agenda-2030', 'sobre'].includes(tipo) && slug === '';
+  if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
+  assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
+  const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');
+  assert(!links.has(path), path);
   links.add(path);
-  const destino = tipo+'='+slug+(verso?'&verso=1':'');
-  const imagem = await imprimir({local, foto, serie, etiqueta, titulo:chamada});
-  assert(imagem[0]===255 && imagem[1]===216 && imagem.length < 1024*1024,path);
-  const hash = createHash('sha256').update(imagem).digest('hex').slice(0,14);
-  writeFileSync(raiz+'/'+hash+'.jpg',imagem);
-  const url = dominio+path;
-  const arte = dominio+'/previas/'+hash+'.jpg';
-  const alt = foto ? foto.legenda+' · '+foto.autor+' · '+foto.licenca+' · recorte' : 'Carimbo ilustrado do Te Amo '+local+' · '+titulo;
-  const nome = titulo+' — Te Amo '+local;
-  const resumo = descricao.length>220 ? descricao.slice(0,216).replace(/\s+\S*$/,'')+'…' : descricao;
+  if (!noindex) indexaveis.add(path);
+  const destino = tipo + '=' + slug + (verso ? '&verso=1' : '');
+  const imagem = await imprimir({ local, foto, serie, etiqueta, titulo: chamada });
+  assert(imagem[0] === 255 && imagem[1] === 216 && imagem.length < 1024 * 1024, path);
+  const hash = createHash('sha256').update(imagem).digest('hex').slice(0, 14);
+  writeFileSync(raiz + '/' + hash + '.jpg', imagem);
+  const url = dominio + path;
+  const canon = canonicalUrl || url;
+  const arte = dominio + '/previas/' + hash + '.jpg';
+  const alt = foto ? foto.legenda + ' · ' + foto.autor + ' · ' + foto.licenca + ' · recorte' : 'Carimbo ilustrado do Te Amo ' + local + ' · ' + titulo;
+  const nome = normalizarTitulo(titulo, 'Te Amo ' + local);
+  const resumo = normalizarDescricao(descricao);
   const campos = {
-    description:resumo, 'og:description':resumo,'twitter:description':resumo,
-    'og:title':nome,'twitter:title':nome,'og:type':'article','og:url':url,
-    'og:image':arte,'og:image:secure_url':arte,'twitter:image':arte,'og:image:type':'image/jpeg',
-    'og:image:alt':alt,'twitter:image:alt':alt,
+    description: resumo, 'og:description': resumo, 'twitter:description': resumo,
+    'og:title': nome, 'twitter:title': nome, 'og:type': 'article', 'og:url': canon,
+    'og:image': arte, 'og:image:secure_url': arte, 'twitter:image': arte, 'og:image:type': 'image/jpeg',
+    'og:image:alt': alt, 'twitter:image:alt': alt,
   };
-  let doc = modelo.replace(/<title>.*?<\/title>/,()=>'<title>'+h(nome)+'</title>')
-    .replace(/<link rel="canonical" href="[^"]*"/,'<link rel="canonical" href="'+url+'"')
+  let doc = modelo.replace(/<title>.*?<\/title>/, () => '<title>' + h(nome) + '</title>')
+    .replace(/<link rel="canonical" href="[^"]*"/, '<link rel="canonical" href="' + canon + '"')
+    .replace(/<link rel="alternate" hreflang="pt-BR" href="[^"]*"/, '<link rel="alternate" hreflang="pt-BR" href="' + canon + '"')
+    .replace(/<link rel="alternate" hreflang="x-default" href="[^"]*"/, '<link rel="alternate" hreflang="x-default" href="' + canon + '"')
     .replace(/(<meta (?:property|name)="([^"]+)" content=")[^"]*"/g,
-      (tag,antes,k)=>Object.hasOwn(campos,k) ? antes+h(campos[k])+'"' : tag);
-  if (foto) doc = doc.replace('</head>',()=>`<link rel="license" href="${h(foto.licencaUrl)}" />
-    <meta name="credit" content="${h(foto.autor+' · '+foto.origem)}" />
-  </head>`);
-  // Os fragmentos do SVG (contorno, lente e hachura) pertencem ao próprio atlas.
-  // Só os arquivos do Vite, ícones e fontes precisam partir da raiz.
-  if (['atlas','lugar','lugares','bussola'].includes(tipo)) {
-    doc=doc.replace('<base href="/" />','').replaceAll('href="./','href="/').replaceAll('src="./','src="/');
-    assert(!doc.includes('<base '), 'O desenho deve referenciar a própria página');
+      (tag, antes, k) => Object.hasOwn(campos, k) ? antes + h(campos[k]) + '"' : tag);
+  if (noindex) {
+    doc = doc.replace('</head>', () => `    <meta name="robots" content="noindex, follow" />\n  </head>`);
   }
-  if (estilo) doc=doc.replace('</head>',()=>`<link rel="stylesheet" href="${h(estilo)}" /></head>`);
+  if (foto) doc = doc.replace('</head>', () => `    <link rel="license" href="${h(foto.licencaUrl)}" />
+    <meta name="credit" content="${h(foto.autor + ' · ' + foto.origem)}" />
+  </head>`);
+  // Em todas as páginas SSG completas, removemos <base> para preservar fragmentos SVG locais (#id).
   if (html) {
-    doc = doc.replace(/<body>[\s\S]*?<\/body>/,()=>'<body>'+html+'</body>');
+    doc = doc.replace(`<base href="${BASE}/" />`, '').replaceAll('href="./', `href="${BASE}/`).replaceAll('src="./', `src="${BASE}/`);
+    assert(!doc.includes('<base '), 'A página SSG não deve usar <base> para preservar fragmentos SVG');
+  }
+  if (estilo) doc = doc.replace('</head>', () => `    <link rel="stylesheet" href="${h(estilo)}" />\n  </head>`);
+  if (jsonLd) doc = doc.replace('</head>', () => `    ${scriptJsonLd(jsonLd)}\n  </head>`);
+  if (html) {
+    doc = doc.replace(/<body>[\s\S]*?<\/body>/, () => '<body>' + html + '</body>');
     assert(!doc.includes('id="app"'));
   } else {
-    doc = doc.replace('</head>',`<meta name="destino" content="${h(destino)}" />\n  </head>`)
-      .replace('<body>',()=>`<body><noscript><h1>${h(titulo)}</h1><p>${h(descricao)}</p>
-        ${foto?`<p><img src="/${h(foto.arquivo)}" width="310" alt="${h(foto.legenda)}"><br><a href="${h(foto.origem)}">${h(foto.autor)}</a> · <a href="${h(foto.licencaUrl)}">${h(foto.licenca)}</a></p>`:''}
-        <p>Ative o JavaScript para abrir o mapa. <a href="/">Voltar à capa</a></p></noscript>`);
+    doc = doc.replace('</head>', `    <meta name="destino" content="${h(destino)}" />\n  </head>`)
+      .replace('<body>', () => `<body><noscript><h1>${h(titulo)}</h1><p>${h(descricao)}</p>
+        ${foto ? `<p><img src="${BASE}/${h(foto.arquivo)}" width="310" alt="${h(foto.legenda)}"><br><a href="${h(foto.origem)}">${h(foto.autor)}</a> · <a href="${h(foto.licencaUrl)}">${h(foto.licenca)}</a></p>` : ''}
+        <p>Ative o JavaScript para abrir o mapa. <a href="${BASE}/">Voltar à capa</a></p></noscript>`);
   }
-  assert(doc.includes('property="og:image" content="'+arte+'"') && doc.includes('href="'+url+'"') && !doc.includes('class="frontispicio"'),path);
-  mkdirSync('dist'+path,{recursive:true});
-  writeFileSync('dist'+path+'index.html',doc);
+  assert(doc.includes('property="og:image" content="' + arte + '"') && doc.includes('href="' + canon + '"') && !doc.includes('class="frontispicio"'), path);
+  mkdirSync('dist' + path, { recursive: true });
+  writeFileSync('dist' + path + 'index.html', doc);
 }
 
-await lugaresDaEdicao({ler,h,fotos,lugares,publicar,ld,dominio,local});
-for (const r of ler('roteiros')) {
-  await publicar('roteiro',r.id,'Roteiros  /  '+local,r.nome,r.subtitulo,r.paradas.length+' paradas',r.paradas.map(primeiro).find(Boolean));
-}
+await lugaresDaEdicao({ ler, h, fotos, lugares, publicar, ld, dominio, local });
+
+// /foto/<id>/ preservado para compartilhamento social/QR, com noindex + canonical para /lugar/<espaco>/ (fora do sitemap.xml)
 for (const f of fotos.values()) {
   const a = lugares.get(f.espaco);
-  await publicar('foto',f.id,'Fotografias  /  '+(a.cidade || local),f.legenda,f.legenda+' · '+f.autor+' · '+f.dataTexto,f.dataTexto,f,{chamada:a.nomeCurto || a.nome});
+  await publicar(
+    'foto',
+    f.id,
+    'Fotografias  /  ' + (a.cidade || local),
+    f.legenda,
+    f.legenda + ' · ' + f.autor + ' · ' + f.dataTexto,
+    f.dataTexto,
+    f,
+    { chamada: a.nomeCurto || a.nome, noindex: true, canonicalUrl: `${dominio}/lugar/${a.id}/` },
+  );
 }
-for (const e of ler('travessia')) {
-  for (const id of [e.foto,e.outra].filter(Boolean)) {
-    const verso = id !== e.foto;
-    const f = fotos.get(id);
-    const a = lugares.get(f.espaco);
-    const assunto = verso ? a.nomeCurto : e.assunto;
-    await publicar('viagem',e.slug,ld?'Da estação à terra roxa':'Do cais aos trilhos',
-      (e.titulo || a.cidade)+' · '+assunto,verso ? e.reverso : e.texto,assunto,f,{verso,chamada:e.titulo || a.cidade});
-  }
-}
-for (const e of ler('olhares')) {
-  await publicar('olhares',e.slug,'Dois olhares',e.titulo,e.pergunta,e.imagens.map(i=>i.cidade).join(' e '),fotos.get(e.imagens[ld?1:0].id));
-}
-if (!ld) for (const a of ler('aulas')) {
-  await publicar('aula',a.id,'Para a escola',a.titulo,a.contexto,a.tema,fotos.get(a.fotos[0]));
-}
-if (!ld) await quartoAno({ler,h,fotos,lugares,publicar});
 
-await atlas({ler,h,fotos,lugares,publicar,ld,dominio,local});
-await passeios({ler,h,fotos,lugares,publicar,ld,dominio,local});
+if (!ld) await quartoAno({ ler, h, fotos, lugares, publicar });
+await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
+await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local });
+await gerarHubs({ ler, h, fotos, lugares, publicar });
 
-for (const m of pagina.matchAll(/href="(\/[a-z-]+\/[^"]+)"/g)) {
-  const path = m[1].split('?')[0];
-  assert(links.has(path) || existsSync('dist'+path), 'Link ausente na capa '+path);
+// Verifica links internos da capa
+const regexCapa = new RegExp(`href="${BASE}(\\/[a-z0-9-]+\\/[^"]*)"`, 'g');
+for (const m of pagina.matchAll(regexCapa)) {
+  const path = m[1].split('?')[0].split('#')[0];
+  assert(links.has(path) || existsSync('dist' + path), 'Link ausente na capa ' + path);
 }
-writeFileSync('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
-  [...links].map(k=>'<url><loc>'+dominio+k+'</loc></url>').join('\n')+'\n</urlset>\n');
-writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\nSitemap: '+dominio+'/sitemap.xml\n');
-console.log(links.size+' páginas publicáveis em '+local);
+
+const lastmod = new Date().toISOString().slice(0, 10);
+
+// 1. sitemap.xml — somente páginas ricas e indexáveis (zero stubs SPA e zero cidades vazias na bússola)
+writeFileSync(
+  'dist/sitemap.xml',
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    [...indexaveis].map(k => `  <url><loc>${dominio}${k}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n') +
+    '\n</urlset>\n',
+);
+
+// 2. sitemap-imagens.xml — todas as 159 fotografias sob licença aberta ligadas às fichas canônicas /lugar/<id>/
+const fotosPorLugar = new Map();
+for (const f of fotos.values()) {
+  if (!fotosPorLugar.has(f.espaco)) fotosPorLugar.set(f.espaco, []);
+  fotosPorLugar.get(f.espaco).push(f);
+}
+const blocosImagem = [...fotosPorLugar.entries()].map(([espaco, listaFotos]) => {
+  const a = lugares.get(espaco);
+  const imgs = listaFotos.map(f => `    <image:image>
+      <image:loc>${xmlEsc(dominio + '/' + f.arquivo)}</image:loc>
+      <image:title>${xmlEsc(a.nome)} (${xmlEsc(a.cidade)})</image:title>
+      <image:caption>${xmlEsc(altFoto(f, a))} (${xmlEsc(f.autor)} · ${xmlEsc(f.licenca)})</image:caption>
+      <image:license>${xmlEsc(f.licencaUrl)}</image:license>
+    </image:image>`).join('\n');
+  return `  <url>\n    <loc>${dominio}/lugar/${espaco}/</loc>\n${imgs}\n  </url>`;
+});
+writeFileSync(
+  'dist/sitemap-imagens.xml',
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
+    blocosImagem.join('\n') +
+    '\n</urlset>\n',
+);
+
+// 3. robots.txt
+writeFileSync(
+  'dist/robots.txt',
+  `User-agent: *\nAllow: /\nSitemap: ${dominio}/sitemap.xml\nSitemap: ${dominio}/sitemap-imagens.xml\n`,
+);
+
+// 4. llms.txt e llms-full.txt (descoberta semântica para motores de IA)
+const atrativos = ler('atrativos');
+const roteiros = ler('roteiros');
+const regioes = ler('regioes');
+const ods = ler('ods');
+const redeParana = ler('rede-parana');
+
+writeFileSync(
+  'dist/llms.txt',
+  `# Te Amo Paraná
+
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidades} cidades, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e 1.109 referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+
+## Endereços principais
+- Capa e mapa interativo: ${dominio}/
+- Todos os ${atrativos.length} lugares: ${dominio}/lugares/
+- ${roteiros.length} passeios e roteiros imprimíveis: ${dominio}/passeios/
+- Bússola de viagem (399 municípios do Paraná): ${dominio}/bussola/
+- Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
+- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, 1.109 estudos): ${dominio}/escola/
+- Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
+- Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
+
+## Os 9 Eixos Territoriais
+${regioes.map(r => `- [${r.nome}](${dominio}/eixo/${r.id}/): ${r.resumo}`).join('\n')}
+
+## Os 18 Territórios Turísticos Oficiais (SETU)
+${redeParana.territorios.map(t => `- [${t.nome}](${dominio}/territorio/${cidadeSlug(t.nome)}/): ${t.municipiosNaPagina} municípios na fonte estadual`).join('\n')}
+
+## Ecossistema Nossa Comunidade Sustentável (NCS)
+- Portal institucional NCS: ${NCS_URL}
+- Relato público de impacto: ${NCS_URL}relato-de-impacto
+- Te Amo Londrina (guia municipal com 121 lugares): ${IRMA_URL}/
+- Londrina 2D (passeio histórico em 3 épocas): ${L2D_URL}
+`,
+);
+
+writeFileSync(
+  'dist/llms-full.txt',
+  `# Te Amo Paraná — Catálogo Completo
+
+Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS — CNPJ 57.498.583/0001-40).
+URL canônica: ${dominio}/
+Contato institucional: contato@ncs.org.br
+
+## Agenda 2030 (ODS)
+${ods.map(o => `- ODS ${o.numero} — ${o.titulo}: ${o.descricaoCurta}`).join('\n')}
+
+## 79 Cidades da Rede
+${redeParana.cidades.map(c => `- ${c.nome} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
+
+## 21 Roteiros
+${roteiros.map(r => `- ${r.nome} (${r.duracao}, ${r.paradas.length} paradas): ${r.subtitulo} — ${dominio}/passeios/${r.id}/`).join('\n')}
+
+## 222 Lugares Mapeados
+${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeitura ? 'Somente leitura' : a.acesso}): ${a.resumo} — ${dominio}/lugar/${a.id}/`).join('\n')}
+`,
+);
+
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais) e ${fotos.size} fotos em sitemap-imagens.xml em ${local}`);

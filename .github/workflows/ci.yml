@@ -34,3 +34,6 @@ jobs:
 
       - name: Build de produção
         run: pnpm build
+
+      - name: Conferência SEO pós-build
+        run: pnpm test:seo

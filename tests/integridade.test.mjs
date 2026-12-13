@@ -76,8 +76,9 @@ test('catálogo do Paraná v2.2 possui 222 atrativos nos 9 eixos territoriais (c
   assert.equal(Object.keys(atrativosDetalhes).length, 222, 'atrativos-detalhes.json deve ter entrada 1:1 para os 222 lugares');
   assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
-  assert.equal(ods.length, 6, 'Devem existir 6 ODS unificados (incluindo ODS 4)');
+  assert.equal(ods.length, 7, 'Devem existir 7 ODS unificados (incluindo ODS 4 e ODS 17)');
   assert.ok(ods.some((o) => o.codigo === 'ODS4'), 'ODS 4 (Educação) é obrigatório');
+  assert.ok(ods.some((o) => o.codigo === 'ODS17'), 'ODS 17 (Parcerias) é obrigatório');
 
   const coresRegioes = new Set(regioes.map((r) => r.cor.toUpperCase()));
   assert.equal(coresRegioes.size, 9, 'Os 9 eixos devem possuir cores próprias distintas');
@@ -277,7 +278,7 @@ test('3 camadas GeoJSON oficiais do Paraná existem (< 30 KB cada) e Rio Iguaçu
   assert.ok(minLon < -54.2 && maxLon > -49.5, `Rio Iguaçu truncado: [${minLon}, ${maxLon}]`);
 });
 
-test('acessibilidade WCAG AA (>= 4.5:1) em todos os 6 selos ODS, 9 eixos e ausência de vazamento de Londrina', () => {
+test('acessibilidade WCAG AA (>= 4.5:1) em todos os 7 selos ODS, 9 eixos e ausência de vazamento de Londrina', () => {
   for (const item of ods) {
     const cBadge = contrasteWcag(item.cor, '#FFFFFF');
     assert.ok(cBadge >= 4.5, `ODS ${item.codigo} (${item.cor}) com contraste insuficiente no badge: ${cBadge.toFixed(2)}:1`);
@@ -500,7 +501,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
   assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
   assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
   const ogImg = meta('property', 'og:image');
-  assert.ok(/^https:\/\/teamoparana\.com\.br\/og-te-amo-parana\.png(\?v=\d{8})?$/.test(ogImg), 'og:image absoluto no domínio do atlas');
+  assert.ok(/^https:\/\/ncs\.org\.br\/te-amo-parana\/og-te-amo-parana\.png(\?v=\d{8})?$/.test(ogImg), 'og:image absoluto no domínio canônico da NCS');
   assert.ok(fs.existsSync(path.join(root, 'public', 'og-te-amo-parana.png')), 'imagem OG existe em public/');
   assert.equal(meta('name', 'twitter:image'), ogImg);
   assert.equal(meta('property', 'og:locale'), 'pt_BR');
@@ -528,7 +529,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(mapaTs.includes('webglcontextlost'), 'MapaInterativo deve recuperar webglcontextlost');
 
   const html = lerTexto('index.html');
-  assert.ok(html.includes('https://teamoparana.com.br/'), 'Canonical teamoparana.com.br presente');
+  assert.ok(html.includes('https://ncs.org.br/te-amo-parana/'), 'Canonical ncs.org.br/te-amo-parana/ presente');
   assert.ok(html.includes('btn-abrir-escola'), 'Entrada Para a escola presente na topbar');
   assert.ok(!/onload\s*=/i.test(html), 'index.html não deve ter inline onload (CSP estrita)');
 
@@ -762,7 +763,7 @@ test('As correspondências Paraná e Londrina têm destinos únicos', () => {
   for (const [estado,cidade] of pares) {
     assert.match(estado, /^lnd-[a-z0-9-]+$/);
     assert.match(cidade, /^[a-z0-9-]+$/);
-    assert.equal(lugares.find(a => a.id === estado)?.linkTeAmoLondrina, 'https://teamolondrina.com.br/?lugar=' + cidade);
+    assert.equal(lugares.find(a => a.id === estado)?.linkTeAmoLondrina, 'https://ncs.org.br/te-amo-londrina/?lugar=' + cidade);
   }
 });
 

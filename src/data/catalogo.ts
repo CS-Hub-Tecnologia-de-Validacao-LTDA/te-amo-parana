@@ -16,7 +16,7 @@ import type {
   Roteiro,
 } from '../types';
 
-export const DOMINIO_OFICIAL = 'https://teamoparana.com.br';
+export const DOMINIO_OFICIAL = 'https://ncs.org.br/te-amo-parana';
 export const WHATSAPP_EQUIPE = '5543996719999';
 
 export const ATRATIVOS = atrativosRaw as unknown as Atrativo[];

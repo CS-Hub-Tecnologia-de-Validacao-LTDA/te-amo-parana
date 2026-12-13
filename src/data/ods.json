@@ -64,5 +64,16 @@
     "corFundoSuave": "#EAF6EB",
     "corTextoNoFundo": "#FFFFFF",
     "descricaoCurta": "Valoriza parques nacionais e estaduais, o Aquífero Carste, a bacia do Rio Iguaçu, o litoral atlântico e a proteção de áreas sensíveis."
+  },
+  {
+    "codigo": "ODS17",
+    "numero": 17,
+    "titulo": "Parcerias e Meios de Implementação",
+    "metaTurismo": "Meta 17.17 — Parcerias entre sociedade civil, tecnologia aberta, escolas públicas e municípios",
+    "cor": "#19486A",
+    "corTextoClaro": "#153D5A",
+    "corFundoSuave": "#EAF2F8",
+    "corTextoNoFundo": "#FFFFFF",
+    "descricaoCurta": "Articula a cessão gratuita do atlas pela Simprax à Nossa Comunidade Sustentável (NCS) com 79 municípios, universidades e escolas sem cobrança de acesso."
   }
 ]

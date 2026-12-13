@@ -648,7 +648,7 @@
     "destaque": true,
     "fotoPrincipal": "lnd-museu-historico-2026-prado",
     "linkOficial": "https://sites.uel.br/museu/",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=museu-historico",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=museu-historico",
     "seloEspecial": "Norte do Café",
     "faixaPreco": "Gratuito"
   },
@@ -680,7 +680,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-museu-de-arte-2026-nakai",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=museu-de-arte",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=museu-de-arte",
     "seloEspecial": "Vilanova Artigas",
     "faixaPreco": "Gratuito",
     "linkOficial": "https://portal.londrina.pr.gov.br/espacos-culturais/museu-arte-sec-cultura"
@@ -713,7 +713,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-cine-ouro-verde-2026-nakai",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=cine-ouro-verde",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=cine-ouro-verde",
     "seloEspecial": "Vilanova Artigas",
     "faixaPreco": "$",
     "linkOficial": "https://sites.uel.br/casadecultura/"
@@ -746,7 +746,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-catedral-fachada-2026-hansen",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=catedral-metropolitana",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=catedral-metropolitana",
     "seloEspecial": "Arquitetura Moderna · 1972",
     "faixaPreco": "Gratuito",
     "linkOficial": "https://catedraldelondrina.com.br/"
@@ -782,7 +782,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-lago-igapo-2-2026-prado",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=lago-igapo-2",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=lago-igapo-2",
     "faixaPreco": "Gratuito"
   },
   {
@@ -813,7 +813,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-praca-tomi-nakagawa-2026-coelho",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=praca-tomi-nakagawa",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=praca-tomi-nakagawa",
     "faixaPreco": "Gratuito"
   },
   {
@@ -845,7 +845,7 @@
       "ODS11"
     ],
     "curadoria": "curadoria-editorial",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=sesc-cadeiao",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=sesc-cadeiao",
     "faixaPreco": "$",
     "linkOficial": "https://www.sescpr.com.br/unidade/sesc-londrina-cadeiao/"
   },
@@ -875,7 +875,7 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=arol-memoria-negra",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=arol-memoria-negra",
     "seloEspecial": "Memória Negra",
     "faixaPreco": "Gratuito"
   },
@@ -908,7 +908,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-jardim-botanico-2026-ricieri",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=jardim-botanico",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=jardim-botanico",
     "faixaPreco": "Gratuito",
     "linkOficial": "https://www.sedest.pr.gov.br/Pagina/Jardim-Botanico-de-Londrina-JBL"
   },
@@ -940,7 +940,7 @@
     "curadoria": "patrimonio-publico",
     "destaque": true,
     "fotoPrincipal": "lnd-mata-dos-godoy-2026-guerra",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=mata-dos-godoy",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=mata-dos-godoy",
     "seloEspecial": "Reserva IAT",
     "faixaPreco": "Gratuito",
     "linkOficial": "https://www.iat.pr.gov.br/Pagina/Parque-Estadual-Mata-dos-Godoy-PEMG"
@@ -969,7 +969,7 @@
     ],
     "curadoria": "patrimonio-publico",
     "fotoPrincipal": "lnd-salto-apucaraninha-2026-palabeve",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=salto-apucaraninha",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=salto-apucaraninha",
     "seloEspecial": "Terra Indígena · Regra FUNAI",
     "modoLeitura": true
   },
@@ -999,7 +999,7 @@
     ],
     "curadoria": "curadoria-editorial",
     "fotoPrincipal": "lnd-bar-valentino-2026-truss",
-    "linkTeAmoLondrina": "https://teamolondrina.com.br/?lugar=bar-valentino",
+    "linkTeAmoLondrina": "https://ncs.org.br/te-amo-londrina/?lugar=bar-valentino",
     "faixaPreco": "$$",
     "comercial": true,
     "seloEspecial": "Espaço Cultural · +18",
