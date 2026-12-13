@@ -122,7 +122,7 @@ export async function lugaresDaEdicao(ctx) {
       </nav>
       <article id="historia" class="rt-pagina">
         <div class="rt-texto">
-          <div class="rt-rubrica">${h(categoria)} · ${h(a.anoMarco.startsWith('Fase ')?regiao:a.anoMarco)}</div>
+          <div class="rt-rubrica">${h(categoria)}${(()=>{const m=a.anoMarco.startsWith('Fase ')?regiao:a.anoMarco;return m?` · ${h(m)}`:''})()}</div>
           ${a.nome!==titulo?`<h2>${h(a.nome)}</h2>`:''}
           <p class="rt-abertura">${h(a.resumo)}</p>
           ${estudo?'<strong class="rt-aviso">Para leitura e pesquisa. Este registro não indica acesso livre.</strong>':''}

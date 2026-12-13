@@ -478,7 +478,7 @@ export class FichaAtrativo {
           ${memoriaDaFicha(a.id) ? `<a class="ler-memoria" href="${memoriaDaFicha(a.id)}">Ler a memória deste lugar</a>` : ''}
           <p class="ficha-sub">
             <span>${escapeHtml(a.endereco)}</span>
-            <span class="mono-inline ficha-ano-marco"> · ${escapeHtml(a.anoMarco)}</span>
+            ${a.anoMarco ? `<span class="mono-inline ficha-ano-marco"> · ${escapeHtml(a.anoMarco)}</span>` : ''}
           </p>
 
           <div class="ficha-grade-pratica">
