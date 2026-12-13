@@ -643,7 +643,7 @@ export async function renderizarCartaoPostal(
 
   ctx.fillStyle = '#6B594C';
   ctx.font = '500 10.5px "IBM Plex Mono", monospace';
-  ctx.fillText('teamoparana.com.br · atlas turístico aberto do Paraná', rx, 702, rw);
+  ctx.fillText('ncs.org.br/te-amo-parana · Simprax cedido gratuitamente à NCS', rx, 702, rw);
 
   ctx.fillStyle = '#5D4C40';
   ctx.font = '500 9.5px "IBM Plex Mono", monospace';
@@ -794,7 +794,7 @@ function desenharVersaoStories(
   ctx.fillStyle = '#6B594C';
   ctx.font = '500 16px "IBM Plex Mono", monospace';
   ctx.fillText(
-    `teamoparana.com.br · ${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades · ${ROTEIROS.length} rotas`,
+    `ncs.org.br/te-amo-parana · Simprax & NCS · ${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades`,
     mx + 8,
     1790,
     mw,
@@ -828,7 +828,7 @@ export function compartilharOuBaixarPostal(
           if (!navigator.canShare || navigator.canShare({ files: [arquivo] })) {
             await navigator.share({
               title: 'Cartão-Postal do Paraná — Te Amo Paraná',
-              text: 'Meu cartão-postal do guia interativo Te Amo Paraná (teamoparana.com.br)!',
+              text: 'Meu cartão-postal do guia interativo Te Amo Paraná (ncs.org.br/te-amo-parana)!',
               files: [arquivo],
             });
             resolve('Cartão-postal compartilhado!');

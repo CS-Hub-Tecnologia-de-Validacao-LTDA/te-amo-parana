@@ -1,4 +1,5 @@
 import { lerEndereco, linkDoGuia } from '../lib/destino';
+import { BASE, IRMA_URL, SITE_URL } from '../lib/rotas';
 import '../styles/modais.css';
 import '../styles/album.css';
 import { ATRATIVOS_POR_ID, FOTOS, FOTOS_POR_ID, REGIOES } from '../data/catalogo';
@@ -7,7 +8,7 @@ import { uiIconSvg as icon } from '../lib/icones';
 import type { Atrativo, FotoRegistro } from '../types';
 import ensaios from '../data/olhares.json';
 
-const origem = ['https://teamoparana.com.br/', 'https://teamolondrina.com.br/'];
+const origem = [SITE_URL + '/', IRMA_URL + '/'];
 const local = document.querySelector('#travessia')?.getAttribute('data-rede') === 'londrina' ? 1 : 0;
 const nome = local ? 'Londrina' : 'Paraná';
 const numero = (n: number) => String(n).padStart(2,'0');
@@ -201,8 +202,9 @@ export class GaleriaModal {
   }
   private async compartilhar() {
     const link=new URL(origem[local]);
-    if (this.par>=0) link.pathname = '/olhares/' + ensaios[this.par].slug + '/';
-    else if (this.foto) link.pathname = '/foto/' + this.foto.id + '/';
+    const prefixo = local ? '/te-amo-londrina' : '/te-amo-parana';
+    if (this.par>=0) link.pathname = prefixo + '/olhares/' + ensaios[this.par].slug + '/';
+    else if (this.foto) link.pathname = prefixo + '/foto/' + this.foto.id + '/';
     const resultado=this.palco.querySelector<HTMLElement>('[data-resultado]')!;
     try {
       if(navigator.share) await navigator.share({title:'Te Amo '+nome,url:link.href});
@@ -255,7 +257,7 @@ export class GaleriaModal {
         <small>${h(cidade(a))} · ${h(f.dataTexto)}</small>
         <h2>${h(f.legenda)}</h2>
         <p>${credito(f)} · ${h(f.acervo)}<br/>${h(f.alterada)}</p>
-        <a class="alb-atlas" href="/atlas/#${h(f.id)}">Abrir no atlas</a>
+        <a class="alb-atlas" href="${BASE}/atlas/#${h(f.id)}">Abrir no atlas</a>
         <button data-ir-atrativo="${h(a.id)}">Ver no mapa ${icon('arrowRight',16)}</button>
         ${this.onAulaFoto?'<button data-galeria-aula>Criar aula</button>':''}
       </div></section>`,this.lista.indexOf(f),this.lista.length);

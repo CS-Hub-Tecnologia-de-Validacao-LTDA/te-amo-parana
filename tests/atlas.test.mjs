@@ -13,13 +13,13 @@ const fotos=new Map(ler('fotos').fotos.map(f=>[f.id,f]));
 const {imagens,locais,circulos}=colecao({ler,lugares,fotos,ld});
 
 test('todas as fotos abrem pelo atlas leve, com créditos e sem o mapa WebGL',()=>{
-  assert.match(capa,/href="\/atlas\/"/);
+  assert.match(capa,/href="\/te-amo-parana\/atlas\/"/);
   assert.equal(imagens.length,fotos.size);
   assert.deepEqual(new Set(imagens.map(f=>f.id)),new Set(fotos.keys()));
   for(const f of imagens) {
     assert.ok(existsSync('public/'+f.arquivo));
     assert.ok(f.legenda && f.licenca && f.autor && f.origem && f.licencaUrl);
-    const url=lerEndereco('https://guia.example/atlas/#'+f.id);
+    const url=lerEndereco('https://ncs.org.br/te-amo-parana/atlas/#'+f.id);
     assert.equal(abreAtlas(url.searchParams),false);
     assert.equal(lugares.get(f.espaco).id,f.espaco);
   }

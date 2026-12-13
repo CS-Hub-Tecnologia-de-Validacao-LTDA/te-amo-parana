@@ -1,7 +1,7 @@
 {
   "name": "te-amo-parana",
-  "version": "1.0.0",
-  "description": "Te Amo Paraná — Atlas e Guia Turístico Interativo do Estado do Paraná (Simprax · NCS · Prof.ª Eliane Aparecida Candoti).",
+  "version": "2.0.0",
+  "description": "Te Amo Paraná — Atlas Cultural e Turístico do Estado do Paraná. Produto Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS).",
   "private": true,
   "type": "module",
   "engines": {
@@ -12,7 +12,9 @@
     "build": "vite build && node scripts/edicao.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/atlas.test.mjs tests/bussola.test.mjs tests/capa.test.mjs tests/integracao.test.mjs tests/integridade.test.mjs tests/logica-seguranca.test.mjs tests/lugares.test.mjs tests/passeios.test.mjs tests/quarto-ano.test.mjs",
+    "test:seo": "node --test tests/seo.test.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^5.4.0",

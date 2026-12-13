@@ -1,6 +1,7 @@
 import municipios from '../data/municipios.json';
 import { ATRATIVOS, fotoDoAtrativo, thumbDaFoto } from '../data/catalogo';
 import { escapeHtml as h } from '../lib/html';
+import { BASE, IRMA_URL } from '../lib/rotas';
 import type { Atrativo } from '../types';
 import type { EscolhaAula } from './Aulas';
 import '../styles/municipios.css';
@@ -49,13 +50,13 @@ export function mostrarCidades(
       <h3>${h(m.nome)}</h3>
       <p>${ficha?.modoLeitura ? 'Acervo local para leitura e pesquisa, sem indicação de visita.' : locais.length ? `${locais.length} ${locais.length === 1 ? 'lugar no atlas' : 'lugares no atlas'}.` : 'Ainda sem ficha local. Compare sua cidade com as imagens da rede.'}
       Região imediata de ${h(m.imediata)}.</p>
-      ${m.id === 4113700 ? '<p>Foi em Londrina que nasceu a proposta de ler a cidade com a professora Eliane Candoti. <a href="https://teamolondrina.com.br/?viagem=estacao">Conheça o Te Amo Londrina</a>.</p>' : ''}
+      ${m.id === 4113700 ? `<p>Foi em Londrina que nasceu a proposta de ler a cidade com a professora Eliane Candoti. <a href="${IRMA_URL}/?viagem=estacao">Conheça o Te Amo Londrina</a>.</p>` : ''}
       <div class="mun-par">${dupla.map((a,i) => `<button type="button" data-local="${i}">
         <img src="./${h(thumbDaFoto(fotoDoAtrativo(a)!))}" alt="${h(fotoDoAtrativo(a)!.legenda)}" />
         <small>${legenda(a)}</small><b>${h(a.cidade)}</b>${h(a.nomeCurto)}<span class="mun-credito">${h(fotoDoAtrativo(a)!.autor)} · ${h(fotoDoAtrativo(a)!.licenca)}</span></button>`).join('')}</div>
       <div class="mun-botoes"><button type="button" class="btn-primario" data-estudar>Investigar ${h(m.nome)} em aula</button>
       ${ficha ? '<button type="button" data-mapa-local class="btn-secundario">' + (ficha.modoLeitura ? 'Ler sobre o município' : 'Abrir ficha local') + '</button>' : ''}
-      <a href="/bussola/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">Passeios a partir de ${h(m.nome)} →</a>
+      <a href="${BASE}/bussola/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">Passeios a partir de ${h(m.nome)} →</a>
       <a href="?cidade=${m.id}" target="_blank" rel="noopener">Link desta seleção</a></div>`;
     painel.querySelectorAll<HTMLButtonElement>('[data-local]').forEach((btn,i) => {
       btn.onclick = () => { d.close(); abrir(dupla[i]); };

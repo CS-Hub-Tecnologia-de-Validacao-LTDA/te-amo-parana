@@ -47,7 +47,7 @@ test('segurança XSS e URLs: escapeHtml neutraliza tags/aspas e safeHttpsUrl blo
     escapeHtml(`<img src=x onerror="alert('xss')">&`),
     '&lt;img src=x onerror=&quot;alert(&#39;xss&#39;)&quot;&gt;&amp;',
   );
-  assert.equal(safeHttpsUrl('https://teamoparana.com.br/?lugar=cwb-jardim-botanico'), 'https://teamoparana.com.br/?lugar=cwb-jardim-botanico');
+  assert.equal(safeHttpsUrl('https://ncs.org.br/te-amo-parana/?lugar=cwb-jardim-botanico'), 'https://ncs.org.br/te-amo-parana/?lugar=cwb-jardim-botanico');
   assert.equal(safeHttpsUrl('javascript:alert(1)'), null);
   assert.equal(safeHttpsUrl('data:text/html,<script>alert(1)</script>'), null);
   assert.equal(safeHttpsUrl('http://insecure.example.com/'), null);

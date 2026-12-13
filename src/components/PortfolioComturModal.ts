@@ -13,6 +13,8 @@ import {
 } from '../data/catalogo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { uiIconSvg } from '../lib/icones';
+import { IRMA_URL, SITE_URL } from '../lib/rotas';
+import { registrarUsoNcs } from '../lib/usoNcs';
 import type { FonteReferencia } from '../types';
 
 const FONTES = fontesRaw as unknown as FonteReferencia[];
@@ -113,7 +115,7 @@ export class PortfolioComturModal {
       <div class="dialog-card modal-comtur">
         <div class="modal-header">
           <div>
-            <span class="modal-kicker">Bem Público Digital Aberto · 32 Cidades em 7 Eixos · Em implantação por fases</span>
+            <span class="modal-kicker">Bem Público Digital Aberto · ${CIDADES_ORDENADAS.length} Cidades em ${REGIOES.length} Eixos · Produto Simprax cedido à NCS</span>
             <h2>Te Amo Paraná — Atlas &amp; Rede Estadual</h2>
           </div>
           <button type="button" class="modal-fechar" aria-label="Fechar janela institucional" data-fechar>
@@ -180,7 +182,7 @@ export class PortfolioComturModal {
       body.innerHTML = `
         <section class="comtur-hero">
           <p class="comtur-lead">
-            <strong>Te Amo Paraná</strong> (<strong>teamoparana.com.br</strong>) é um atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
+            <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
             <strong>Implantação por fases (mapa com a rede inteira de 79 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
@@ -224,7 +226,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao neutralidade-box">
           <h3>Rigor Documental, Ética Comunitária &amp; Independência Editorial</h3>
           <p>
-            O <strong>Te Amo Paraná</strong> forma uma rede de atlas integrados com o <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (teamolondrina.com.br) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão, cita fontes nomeadas nas fichas, publica fotografias apenas com licença livre conferida (padrão TASL) e opera sem cookies de rastreamento (LGPD).
+            O <strong>Te Amo Paraná</strong> forma uma rede de atlas integrados com o <a href="${IRMA_URL}/" target="_blank" rel="noopener noreferrer">Te Amo Londrina (ncs.org.br/te-amo-londrina) ${uiIconSvg('external', 12)}</a>. Não pratica ranking pago, não cobra taxa de adesão, cita fontes nomeadas nas fichas, publica fotografias apenas com licença livre conferida (padrão TASL) e opera sem cookies de rastreamento (LGPD).
           </p>
           <p>
             <strong>Proteção ética &amp; devolução comunitária:</strong> nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, abrigo de migrantes, pintura rupestre, garimpo ou sítio arqueológico vulnerável é publicado. Qualquer comunidade tradicional ou associação cultural pode revisar, corrigir ou solicitar retirada imediata de sua menção.
@@ -240,7 +242,7 @@ export class PortfolioComturModal {
             <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>
           <div class="comtur-cta-linha">
-            <button type="button" class="btn-primario" data-abrir-escola-modal>Abrir Para a Escola &amp; 7 Eixos ${uiIconSvg('arrowRight', 14)}</button>
+            <button type="button" class="btn-primario" data-abrir-escola-modal>Abrir Para a Escola &amp; 9 Eixos ${uiIconSvg('arrowRight', 14)}</button>
             <button type="button" class="btn-secundario" data-ir-aba="parceiros">Gerar Display QR e ver parcerias</button>
             <button type="button" class="btn-secundario" data-ir-aba="colaborar">Sugerir atualização ou foto</button>
           </div>
@@ -248,7 +250,7 @@ export class PortfolioComturModal {
       `;
     } else if (this.abaAtiva === 'parceiros') {
       const msgMidiaKit =
-        'Olá! Conheci o atlas Te Amo Paraná (teamoparana.com.br) e gostaria de conversar sobre parceria institucional, IGR/COMTUR, Ponto Anfitrião ou apoio ESG.';
+        'Olá! Conheci o atlas Te Amo Paraná (ncs.org.br/te-amo-parana) e gostaria de conversar sobre parceria institucional, IGR/COMTUR, Ponto Anfitrião ou apoio ESG.';
       body.innerHTML = `
         <section class="comtur-secao">
           <h3>Três trilhas transparentes para Setor Público, Editais (MROSC) e Iniciativa Privada</h3>
@@ -274,7 +276,7 @@ export class PortfolioComturModal {
               <ul class="slot-entregas">
                 <li>Assinatura institucional transparente na rota apoiada e displays</li>
                 <li>Métricas agregadas privacy-first (Cloudflare Web Analytics, zero cookies)</li>
-                <li>Enquadramento unificado aos ODS 4, 8, 10, 11, 12 e 15 da Agenda 2030</li>
+                <li>Enquadramento unificado aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030</li>
               </ul>
             </article>
             <article class="slot-card">
@@ -309,7 +311,7 @@ export class PortfolioComturModal {
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
                   <option value="">Atlas do Paraná — 79 cidades no mapa e 9 eixos (${ATRATIVOS.length} lugares)</option>
-                  <optgroup label="Abrir direto em um dos 7 Eixos do Paraná">
+                  <optgroup label="Abrir direto em um dos 9 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>
                         `<option value="regiao:${escapeHtml(reg.id)}" ${this.destinoQr === `regiao:${reg.id}` ? 'selected' : ''}>${escapeHtml(reg.nome)}</option>`,
@@ -343,8 +345,8 @@ export class PortfolioComturModal {
             <a class="btn-primario" href="${escapeHtml(urlWhatsAppEquipe(msgMidiaKit))}" target="_blank" rel="noopener noreferrer">
               ${uiIconSvg('share', 15)} WhatsApp (43) 99671-9999
             </a>
-            <a class="btn-secundario" href="mailto:contato@simprax.ai?subject=${encodeURIComponent('Parceria Te Amo Paraná — Institucional / Ponto Anfitrião')}">
-              E-mail técnico (Simprax)
+            <a class="btn-secundario" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Parceria Te Amo Paraná — Institucional / Ponto Anfitrião')}">
+              E-mail institucional (NCS)
             </a>
             <a class="btn-secundario" href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">
               Portal institucional NCS ${uiIconSvg('external', 13)}
@@ -560,12 +562,7 @@ export class PortfolioComturModal {
     const btnBaixar = body.querySelector<HTMLButtonElement>('#btn-baixar-display-qr');
     if (!canvas) return;
 
-    const urlBase =
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === 'localhost' ||
-      window.location.hostname.endsWith('.pages.dev')
-        ? 'https://teamoparana.com.br/'
-        : `${window.location.origin}/`;
+    const urlBase = `${SITE_URL}/`;
 
     let timer: number | undefined;
     let renderPendente: Promise<void> = Promise.resolve();
@@ -620,6 +617,7 @@ export class PortfolioComturModal {
       try {
         const { baixarDisplayQrPng } = await import('../lib/displayQr');
         const ok = await baixarDisplayQrPng(canvas, this.nomeHostQr);
+        if (ok) registrarUsoNcs('display_qr');
         this.onToast(ok ? 'Display QR imprimível (alta resolução) salvo em PNG!' : 'Não foi possível gerar o PNG do Display QR.');
       } catch {
         this.onToast('Não foi possível exportar o PNG agora. Verifique sua conexão.');
@@ -640,7 +638,7 @@ export class PortfolioComturModal {
       const autor = body.querySelector<HTMLInputElement>('#colab-autor')?.value.trim() || 'Não informado';
       return {
         assunto: `[Te Amo Paraná] ${assunto || tipo}`,
-        texto: `Contribuição para o Guia Te Amo Paraná (teamoparana.com.br)\n\nTipo: ${tipo}\nCidade/Assunto: ${assunto}\nEnviado por: ${autor}\n\nDetalhes e fontes:\n${detalhes}`,
+        texto: `Contribuição para o Guia Te Amo Paraná (ncs.org.br/te-amo-parana)\n\nTipo: ${tipo}\nCidade/Assunto: ${assunto}\nEnviado por: ${autor}\n\nDetalhes e fontes:\n${detalhes}`,
       };
     };
 
@@ -655,7 +653,7 @@ export class PortfolioComturModal {
     btnEmail?.addEventListener('click', () => {
       if (form && !form.reportValidity()) return;
       const { assunto, texto } = montarTexto();
-      window.location.href = `mailto:contato@simprax.ai?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(texto)}`;
+      window.location.href = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(texto)}`;
       if (statusEl) statusEl.textContent = 'Abrimos seu aplicativo de e-mail com a contribuição preenchida.';
     });
 

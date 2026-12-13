@@ -1,4 +1,5 @@
 import { IDS_LEITURA } from '../lib/passaporte';
+import { BASE } from '../lib/rotas';
 import '../styles/modais.css';
 import { ATRATIVOS, ATRATIVOS_POR_ID, CATEGORIAS_POR_ID, REGIOES, ROTEIROS } from '../data/catalogo';
 import {
@@ -69,7 +70,7 @@ export class PassaporteModal {
     const lidos = Object.entries(estado.leituras || {}).filter(([id]) => IDS_LEITURA.has(id));
     const leiturasHtml = `<section class="pass-leituras">
       <h4>Leituras · ${lidos.length} de ${IDS_LEITURA.size}</h4>
-      ${lidos.length ? lidos.map(([id, data]) => `<a href="/lugar/${escapeHtml(id)}/">
+      ${lidos.length ? lidos.map(([id, data]) => `<a href="${BASE}/lugar/${escapeHtml(id)}/">
         ${escapeHtml(ATRATIVOS_POR_ID.get(id)!.nomeCurto)} · ${escapeHtml(data.split('-').reverse().join('/'))}</a>`).join('')
         : '<p>Nas fichas de leitura, escolha “Marcar como lido”.</p>'}
     </section>`;

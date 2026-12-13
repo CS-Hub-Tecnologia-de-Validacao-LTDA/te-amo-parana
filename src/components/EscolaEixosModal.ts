@@ -432,7 +432,7 @@ export class EscolaEixosModal {
               ${c.pronto} prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
               Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
-              <strong>Londrina</strong> integra a base própria do <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
+              <strong>Londrina</strong> integra a base própria do <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
             </p>
           </div>
 
@@ -674,7 +674,7 @@ export class EscolaEixosModal {
     body.innerHTML = `
       <section class="comtur-secao">
         <p class="comtur-lead">
-          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases. Londrina tem base própria no <a href="https://teamolondrina.com.br/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
           <li>${escapeHtml(REDE.papeis.porta)}</li>

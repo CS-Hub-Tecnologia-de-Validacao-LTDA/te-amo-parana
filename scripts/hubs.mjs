@@ -1,0 +1,649 @@
+import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { cidadeSlug } from './bussola.mjs';
+import {
+  BASE,
+  IRMA_URL,
+  L2D_URL,
+  NCS_URL,
+  SITE_URL,
+  altFoto,
+  jsonLdArtigo,
+  jsonLdColecao,
+  jsonLdPaginaSimples,
+  rodapeInstitucionalHtml,
+} from './seo-jsonld.mjs';
+
+function cssHub() {
+  const conteudo = readFileSync('src/styles/hub.css', 'utf8');
+  const caminho = '/assets/hub-' + createHash('sha256').update(conteudo).digest('hex').slice(0, 12) + '.css';
+  writeFileSync('dist' + caminho, conteudo);
+  return BASE + caminho;
+}
+
+function topoHub() {
+  return `<nav class="hub-topo" aria-label="Navegação do Te Amo Paraná">
+    <a href="${BASE}/">← Te Amo Paraná</a>
+    <div class="hub-topo-links">
+      <a href="${BASE}/lugares/">Lugares</a>
+      <a href="${BASE}/passeios/">Passeios</a>
+      <a href="${BASE}/bussola/">Bússola</a>
+      <a href="${BASE}/escola/">Escola</a>
+      <a href="${BASE}/agenda-2030/">Agenda 2030</a>
+      <a href="${BASE}/sobre/">Sobre</a>
+    </div>
+  </nav>`;
+}
+
+function cardLugar(a, foto, h) {
+  const leitura = !!a.modoLeitura || /restrito/i.test(a.acesso);
+  return `<article class="hub-card">
+    ${foto ? `<img loading="lazy" decoding="async" src="${BASE}/${h(foto.arquivo)}" alt="${h(altFoto(foto, a))}" width="${foto.largura}" height="${foto.altura}" />` : ''}
+    <small>${h(a.cidade)} · ${h(leitura ? 'Somente leitura' : (a.subtipo || a.acesso))}</small>
+    <h3>${h(a.nome)}</h3>
+    <p>${h(a.resumo)}</p>
+    <a class="hub-card-link" href="${BASE}/lugar/${h(a.id)}/">Conhecer ${h(a.nomeCurto)} →</a>
+  </article>`;
+}
+
+export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
+  const estilo = cssHub();
+  const atrativos = ler('atrativos');
+  const regioes = ler('regioes');
+  const roteiros = ler('roteiros');
+  const ods = ler('ods');
+  const fontes = ler('fontes');
+  const travessia = ler('travessia');
+  const olhares = ler('olhares');
+  const aulas = ler('aulas');
+  const quartoAnoDados = ler('quarto-ano');
+  const redeParana = ler('rede-parana');
+  const eixosEscola = ler('eixos-escola');
+  const municipios = ler('municipios');
+
+  const fotoPrincipal = a => (a.fotoPrincipal ? fotos.get(a.fotoPrincipal) : undefined);
+  const regiaoPorNumero = new Map(regioes.map(r => [r.eixoNumero, r]));
+  const eixoEscolaPorNumero = new Map(eixosEscola.eixos.map(e => [e.numero, e]));
+  const ibgePorNome = new Map(municipios.map(m => [m.nome, m.id]));
+
+  // 1. 79 Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
+  for (const cid of redeParana.cidades) {
+    const slug = cidadeSlug(cid.nome);
+    const reg = regiaoPorNumero.get(cid.eixo);
+    const terrSlug = cidadeSlug(cid.territorio);
+    const locaisCidade = atrativos.filter(a => a.cidade === cid.nome);
+    const temVisita = locaisCidade.some(a => !a.modoLeitura && !/restrito/i.test(a.acesso));
+    const rotasCidade = roteiros.filter(r => r.cidades.includes(cid.nome));
+    const estudos = eixosEscola.porCidade[cid.nome] || [];
+    const estudosPublicaveis = estudos.filter(i => i.s === 'pronto' || i.s === 'restricao');
+    const ibge = ibgePorNome.get(cid.nome);
+    const capa = locaisCidade.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
+    const url = `${SITE_URL}/cidade/${slug}/`;
+    const desc = `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
+
+    const papelLabel = cid.papel === 'porta' ? 'Porta de entrada' : cid.papel === 'trecho' ? 'Trecho conferido' : 'Parada da rede';
+
+    const blocoLondrina = cid.nome === 'Londrina'
+      ? `<section aria-label="Guias dedicados a Londrina">
+          <h2>Explore Londrina em profundidade</h2>
+          <p>Além das fichas estaduais abaixo, Londrina conta com dois projetos dedicados no ecossistema da NCS: o guia municipal completo e o passeio histórico ilustrado em três épocas.</p>
+          <div class="hub-acoes">
+            <a class="hub-btn" href="${IRMA_URL}/">Abrir Te Amo Londrina (121 lugares) ↗</a>
+            <a class="hub-btn-sec" href="${L2D_URL}">Passear no Londrina 2D ↗</a>
+          </div>
+        </section>`
+      : '';
+
+    const blocoEstudos = estudos.length
+      ? `<section aria-label="Acervo acadêmico educativo de ${h(cid.nome)}">
+          <h2>Acervo acadêmico e leitura escolar (${estudos.length} referências)</h2>
+          <p>Seleção catalogada para uso exclusivamente educativo e não comercial, sem venda, anúncio ou patrocinador. Itens em conferência exibem apenas a referência bibliográfica até a conclusão da leitura.</p>
+          <ul class="hub-lista">
+            ${estudosPublicaveis.slice(0, 12).map(it => `<li>
+              <strong>${h(it.pt || it.l)}</strong>
+              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener">Consultar fonte ↗</a>` : ''}</span>
+            </li>`).join('')}
+            ${estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao').slice(0, 8).map(it => `<li>
+              <strong>${h(it.pt || it.l)} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})</strong>
+              <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener">Referência ↗</a>` : ''}</span>
+            </li>`).join('')}
+          </ul>
+          ${ibge ? `<p><a class="hub-btn-sec" href="${BASE}/?cidade=${ibge}">Ver todas as ${estudos.length} referências no módulo escolar →</a></p>` : ''}
+        </section>`
+      : '';
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
+        <h1>${h(cid.nome)}, Paraná</h1>
+        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a> e o território turístico <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Decreto Estadual nº 10.256/2025). São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.</p>
+        <div class="hub-acoes">
+          ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} no mapa</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
+          ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
+          <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
+        </div>
+      </header>
+      ${blocoLondrina}
+      <section aria-label="Lugares em ${h(cid.nome)}">
+        <h2>Lugares em ${h(cid.nome)} (${locaisCidade.length})</h2>
+        <div class="hub-grid">${locaisCidade.map(a => cardLugar(a, fotoPrincipal(a), h)).join('')}</div>
+      </section>
+      ${rotasCidade.length ? `<section aria-label="Roteiros que passam por ${h(cid.nome)}">
+        <h2>Passeios e roteiros com ${h(cid.nome)}</h2>
+        <ul class="hub-lista">
+          ${rotasCidade.map(r => `<li><a href="${BASE}/passeios/${h(r.id)}/">${h(r.nome)}</a><span>${h(r.subtitulo)} · ${r.paradas.length} ${r.somenteLeitura ? 'leituras' : 'paradas'} · ${h(r.duracao)}</span></li>`).join('')}
+        </ul>
+      </section>` : ''}
+      ${blocoEstudos}
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdColecao({
+      titulo: `${cid.nome}, Paraná`,
+      descricao: desc,
+      url,
+      secaoPai: [reg.nomeCurto, `${SITE_URL}/eixo/${reg.id}/`],
+      itens: locaisCidade.map(a => ({ nome: a.nome, url: `${SITE_URL}/lugar/${a.id}/` })),
+    });
+    await publicar('cidade', slug, 'Cidades  /  Paraná', `${cid.nome}: lugares e roteiros no PR`, desc, `${cid.territorio}`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: cid.nome,
+    });
+  }
+
+  // 2. 9 Hubs de Eixo Territorial (/eixo/<regiaoId>/)
+  for (const r of regioes) {
+    const locaisEixo = atrativos.filter(a => a.regiao === r.id);
+    const cidadesEixo = redeParana.cidades.filter(c => c.eixo === r.eixoNumero);
+    const seq = eixoEscolaPorNumero.get(r.eixoNumero);
+    const rotasEixo = (seq?.rotasIds || []).map(id => roteiros.find(x => x.id === id)).filter(Boolean);
+    const capa = locaisEixo.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
+    const url = `${SITE_URL}/eixo/${r.id}/`;
+    const desc = `${r.resumo} Reúne ${locaisEixo.length} lugares em ${cidadesEixo.length} cidades do Paraná com sequência didática gratuita da NCS.`;
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Eixo ${r.eixoNumero} · ${h(r.faseLabel)} · ${cidadesEixo.length} cidades · ${locaisEixo.length} lugares</span>
+        <h1>${h(r.nome)}</h1>
+        <p class="hub-lead">${h(r.resumo)}</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/?regiao=${h(r.id)}">Ver eixo no mapa</a>
+          <a class="hub-btn-sec" href="${BASE}/escola/">Sequências didáticas dos 9 eixos</a>
+        </div>
+      </header>
+      ${seq ? `<section aria-label="Pergunta norteadora e abordagem escolar">
+        <h2>Em aula: pergunta norteadora</h2>
+        <p><strong>${h(seq.perguntaNorteadora)}</strong></p>
+        <p>${h(seq.leisTransversais)}</p>
+      </section>` : ''}
+      <section aria-label="Cidades do eixo">
+        <h2>Cidades deste eixo (${cidadesEixo.length})</h2>
+        <div class="hub-rodape-links">
+          ${cidadesEixo.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}</a>`).join('')}
+        </div>
+      </section>
+      ${rotasEixo.length ? `<section aria-label="Roteiros do eixo">
+        <h2>Roteiros do eixo</h2>
+        <ul class="hub-lista">
+          ${rotasEixo.map(rt => `<li><a href="${BASE}/passeios/${h(rt.id)}/">${h(rt.nome)}</a><span>${h(rt.subtitulo)} · ${rt.paradas.length} ${rt.somenteLeitura ? 'leituras' : 'paradas'}</span></li>`).join('')}
+        </ul>
+      </section>` : ''}
+      <section aria-label="Lugares do eixo">
+        <h2>Lugares mapeados (${locaisEixo.length})</h2>
+        <div class="hub-grid">${locaisEixo.map(a => cardLugar(a, fotoPrincipal(a), h)).join('')}</div>
+      </section>
+      <section aria-label="Outros eixos do Paraná">
+        <h2>Os 9 eixos do Paraná</h2>
+        <div class="hub-rodape-links">${regioes.filter(x => x.id !== r.id).map(x => `<a href="${BASE}/eixo/${h(x.id)}/">${h(x.nomeCurto)}</a>`).join('')}</div>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdColecao({
+      titulo: r.nomeCurto,
+      descricao: desc,
+      url,
+      secaoPai: ['Lugares', `${SITE_URL}/lugares/`],
+      itens: locaisEixo.map(a => ({ nome: a.nome, url: `${SITE_URL}/lugar/${a.id}/` })),
+    });
+    await publicar('eixo', r.id, 'Eixos  /  Paraná', `${r.nomeCurto} no Paraná`, desc, `${cidadesEixo.length} cidades · ${locaisEixo.length} lugares`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: r.nomeCurto,
+    });
+  }
+
+  // 3. 18 Hubs de Território Turístico Oficial SETU (/territorio/<slug>/)
+  for (const t of redeParana.territorios) {
+    const slug = cidadeSlug(t.nome);
+    const cidadesSet = new Set(t.cidadesDaRede);
+    const locaisTerr = atrativos.filter(a => cidadesSet.has(a.cidade));
+    const capa = locaisTerr.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
+    const url = `${SITE_URL}/territorio/${slug}/`;
+    const desc = `Território turístico ${t.nome} (${redeParana.fonteTerritorios.norma}): ${t.municipiosNaPagina} municípios na página oficial da SETU, com ${t.cidadesDaRede.length} cidades e ${locaisTerr.length} lugares no atlas.`;
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Território Turístico do Paraná · ${h(redeParana.fonteTerritorios.norma)}</span>
+        <h1>${h(t.nome)}</h1>
+        <p class="hub-lead">Um dos 18 territórios listados na página oficial <a href="${h(redeParana.fonteTerritorios.url)}" target="_blank" rel="noopener">${h(redeParana.fonteTerritorios.titulo)} ↗</a>, reunindo ${t.municipiosNaPagina} municípios na fonte estadual e ${t.cidadesDaRede.length} ${t.cidadesDaRede.length === 1 ? 'cidade mapeada' : 'cidades mapeadas'} nesta rede.${t.situacao ? ` Nota da fonte: ${h(t.situacao)}.` : ''}</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 222 lugares</a>
+          <a class="hub-btn-sec" href="${BASE}/sobre/">Fontes e recorte territorial</a>
+        </div>
+      </header>
+      <section aria-label="Cidades da rede neste território">
+        <h2>Cidades da rede em ${h(t.nome)} (${t.cidadesDaRede.length})</h2>
+        <div class="hub-rodape-links">
+          ${t.cidadesDaRede.map(nome => `<a href="${BASE}/cidade/${h(cidadeSlug(nome))}/">${h(nome)}</a>`).join('')}
+        </div>
+      </section>
+      <section aria-label="Lugares mapeados no território">
+        <h2>Lugares mapeados (${locaisTerr.length})</h2>
+        <div class="hub-grid">${locaisTerr.map(a => cardLugar(a, fotoPrincipal(a), h)).join('')}</div>
+      </section>
+      <section aria-label="Os 18 territórios turísticos do Paraná">
+        <h2>Outros territórios turísticos do Paraná</h2>
+        <div class="hub-rodape-links">${redeParana.territorios.filter(x => x.nome !== t.nome).map(x => `<a href="${BASE}/territorio/${h(cidadeSlug(x.nome))}/">${h(x.nome)}</a>`).join('')}</div>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdColecao({
+      titulo: `Território ${t.nome}`,
+      descricao: desc,
+      url,
+      secaoPai: ['Lugares', `${SITE_URL}/lugares/`],
+      itens: locaisTerr.map(a => ({ nome: a.nome, url: `${SITE_URL}/lugar/${a.id}/` })),
+    });
+    await publicar('territorio', slug, 'Territórios  /  Paraná', `${t.nome}: turismo no Paraná`, desc, `${t.municipiosNaPagina} municípios (SETU)`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: t.nome,
+    });
+  }
+
+  // 4. Hub /escola/ (9 sequências BNCC, 10 aulas com fotos, 5 cadernos 4º ano, 1109 estudos, PDFs)
+  {
+    const url = `${SITE_URL}/escola/`;
+    const capa = fotos.get('cwb-passeio-1900') || fotos.get('pg-buraco-padre-cach');
+    const desc = 'Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e 1109 trabalhos acadêmicos.';
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Educação Pública · ODS 4 · Uso Não Comercial</span>
+        <h1>Para a escola: o Paraná em aula</h1>
+        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e 1.109 referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
+          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
+          <a class="hub-btn-sec" href="${BASE}/quarto-ano.pdf" download>Baixar 4º ano (PDF)</a>
+        </div>
+      </header>
+      <section aria-label="Dez aulas com fotografias">
+        <h2>10 aulas com fotografias (Fundamental e Médio)</h2>
+        <div class="hub-grid">
+          ${aulas.map(a => {
+            const f = fotos.get(a.fotos[0]);
+            return `<article class="hub-card">
+              ${f ? `<img loading="lazy" decoding="async" src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, lugares.get(f.espaco)))}" width="${f.largura}" height="${f.altura}" />` : ''}
+              <small>${h(a.tema)}</small>
+              <h3>${h(a.titulo)}</h3>
+              <p>${h(a.contexto)}</p>
+              <a class="hub-card-link" href="${BASE}/aula/${h(a.id)}/">Abrir aula completa →</a>
+            </article>`;
+          }).join('')}
+        </div>
+      </section>
+      <section aria-label="Caderno do 4º ano">
+        <h2>Caderno do 4º ano — 5 atividades imprimíveis</h2>
+        <ul class="hub-lista">
+          ${quartoAnoDados.map(q => `<li><a href="${BASE}/quarto-ano/${h(q.slug)}/">${h(q.titulo)}</a><span>${h(q.tema)} · ${h(q.texto)}</span></li>`).join('')}
+        </ul>
+      </section>
+      <section aria-label="Sequências didáticas dos 9 eixos">
+        <h2>Sequências didáticas nos 9 eixos territoriais</h2>
+        <ul class="hub-lista">
+          ${eixosEscola.eixos.map(e => `<li><a href="${BASE}/eixo/${h(e.regiaoId)}/">${h(e.nome)}</a><span><strong>Pergunta norteadora:</strong> ${h(e.perguntaNorteadora)} · ${h(e.leisTransversais)}</span></li>`).join('')}
+        </ul>
+      </section>
+      <section aria-label="6 linhas temáticas transversais">
+        <h2>Linhas temáticas transversais (Leis 10.639/2003 e 11.645/2008)</h2>
+        <ul class="hub-lista">
+          ${eixosEscola.linhasTematicas.map(l => `<li><strong>${h(l.nome)}</strong><span>${h(l.pergunta)} ${h(l.nota)}</span></li>`).join('')}
+        </ul>
+      </section>
+      <section aria-label="Regras éticas de publicação">
+        <h2>Regras de publicação, LGPD e proteção de comunidades</h2>
+        <ul class="hub-lista">
+          ${eixosEscola.regrasPublicacao.map(regra => `<li><span>${h(regra)}</span></li>`).join('')}
+        </ul>
+      </section>
+      <section aria-label="1109 trabalhos acadêmicos por cidade">
+        <h2>Explorar o acervo por cidade (79 cidades da rede)</h2>
+        <div class="hub-rodape-links">
+          ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
+        </div>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Para a Escola — O Paraná em Aula',
+      descricao: desc,
+      url,
+      tipo: 'LearningResource',
+    });
+    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, 'ODS 4 · 9 eixos · 1109 estudos', capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'O Paraná em aula',
+    });
+  }
+
+  // 5. Hub /agenda-2030/ (7 ODS: 4, 8, 10, 11, 12, 15 e 17)
+  {
+    const url = `${SITE_URL}/agenda-2030/`;
+    const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
+    const desc = 'Como o atlas Te Amo Paraná conecta 222 lugares, 79 cidades e 1109 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Agenda 2030 da ONU · Impacto Estadual NCS</span>
+        <h1>Agenda 2030 no Paraná</h1>
+        <p class="hub-lead">Cada eixo territorial, ficha histórica e atividade escolar do Te Amo Paraná articula educação pública de qualidade, patrimônio, economia criativa, biodiversidade e parcerias institucionais sem fins lucrativos.</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${NCS_URL}agenda-2030">Agenda 2030 no portal da NCS ↗</a>
+          <a class="hub-btn-sec" href="${NCS_URL}relato-de-impacto">Relato público de impacto ↗</a>
+        </div>
+      </header>
+      <section aria-label="Objetivos de Desenvolvimento Sustentável">
+        <h2>7 ODS estruturantes do atlas</h2>
+        <div class="hub-grid">
+          ${ods.map(o => {
+            const relacionados = atrativos.filter(a => a.ods.includes(o.codigo));
+            const notaQtd = o.codigo === 'ODS17'
+              ? 'Base da cessão gratuita Simprax → NCS e da rede aberta em 79 municípios'
+              : `${relacionados.length} lugares mapeados no Paraná`;
+            return `<article class="hub-card" id="ods-${o.numero}" style="--card-cor:${h(o.cor)}">
+              <span class="hub-ods-badge" style="background:${h(o.cor)}">ODS ${o.numero}</span>
+              <h3>${h(o.titulo)}</h3>
+              <small>${h(o.metaTurismo)}</small>
+              <p>${h(o.descricaoCurta)}</p>
+              <p><strong>${h(notaQtd)}</strong></p>
+              ${relacionados.length ? `<a class="hub-card-link" href="${BASE}/lugar/${h(relacionados[0].id)}/">Exemplo: ${h(relacionados[0].nomeCurto)} (${h(relacionados[0].cidade)}) →</a>` : `<a class="hub-card-link" href="${BASE}/sobre/">Ver governança aberta →</a>`}
+            </article>`;
+          }).join('')}
+        </div>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Agenda 2030 no Paraná — ODS e Impacto NCS',
+      descricao: desc,
+      url,
+    });
+    await publicar('agenda-2030', '', 'Agenda 2030  /  NCS', 'Agenda 2030 no Paraná', desc, 'ODS 4, 8, 10, 11, 12, 15 e 17', capa, {
+      html,
+      estilo,
+      jsonLd,
+    });
+  }
+
+  // 6. Hub /sobre/
+  {
+    const url = `${SITE_URL}/sobre/`;
+    const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
+    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 222 lugares, 79 cidades e metodologia de Eliane Candoti.';
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
+        <h1>Sobre o Te Amo Paraná</h1>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 79 cidades mapeadas, 222 lugares, 159 fotografias sob licença aberta e 1.109 trabalhos acadêmicos para a escola.</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
+          <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>
+          <a class="hub-btn-sec" href="mailto:contato@ncs.org.br">contato@ncs.org.br</a>
+        </div>
+      </header>
+      <section aria-label="Realização e curadoria">
+        <h2>Realização e metodologia</h2>
+        <div class="hub-grid">
+          <article class="hub-card" style="--card-cor:#244acb">
+            <small>OSC · Interesse Público &amp; Agenda 2030</small>
+            <h3>Nossa Comunidade Sustentável (NCS)</h3>
+            <p>Organização da Sociedade Civil sediada em Londrina (CNPJ 57.498.583/0001-40) que recebe o atlas gratuitamente, hospeda a edição em <code>ncs.org.br/te-amo-parana/</code> e publica contagens agregadas no relato de impacto.</p>
+            <a class="hub-card-link" href="${NCS_URL}sobre">Conheça a NCS →</a>
+          </article>
+          <article class="hub-card" style="--card-cor:#0c3c33">
+            <small>Tecnologia &amp; Cartografia Aberta</small>
+            <h3>Simprax</h3>
+            <p>Engenharia de software, cartografia sobre dados abertos (IBGE e OpenStreetMap), visores imersivos 360° com mídias de licença aberta e cessão gratuita contínua sob licença MIT.</p>
+            <a class="hub-card-link" href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana" target="_blank" rel="noopener">Código aberto no GitHub ↗</a>
+          </article>
+          <article class="hub-card" style="--card-cor:#7C4716">
+            <small>Metodologia Territorial &amp; Educação</small>
+            <h3>Prof.ª Eliane Aparecida Candoti</h3>
+            <p>A arquitetura editorial e educacional parte da metodologia do Estudo da Cidade e do guia irmão <a href="${IRMA_URL}/">Te Amo Londrina</a>, unindo fontes públicas, patrimônio e sala de aula.</p>
+            <a class="hub-card-link" href="${BASE}/escola/">Ver área escolar →</a>
+          </article>
+        </div>
+      </section>
+      <section aria-label="Ética territorial, neutralidade e LGPD">
+        <h2>Ética territorial, neutralidade e LGPD</h2>
+        <p>O Te Amo Paraná é gratuito, sem anúncios, sem ranking pago e sem coleta de dados pessoais. Terras indígenas, comunidades quilombolas, comunidades faxinalenses, sítios arqueológicos vulneráveis e áreas particulares operam em <strong>modo leitura</strong>, sem publicação de coordenadas de acesso.</p>
+        <p>Para prestação de contas no <a href="${NCS_URL}relato-de-impacto">Relato de Impacto da NCS</a>, o atlas registra apenas contagens agregadas de eventos de uso no próprio domínio <code>ncs.org.br</code>, sem cookies, sem contas e sem armazenamento de endereço IP.</p>
+      </section>
+      <section aria-label="Fontes e referências">
+        <h2>Fontes e referências institucionais (${fontes.length})</h2>
+        <ul class="hub-lista">
+          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${f.url ? ` <a href="${h(f.url)}" target="_blank" rel="noopener">Fonte ↗</a>` : ''}</span></li>`).join('')}
+        </ul>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Sobre o Te Amo Paraná — Produto Simprax cedido à NCS',
+      descricao: desc,
+      url,
+      tipo: 'AboutPage',
+    });
+    await publicar('sobre', '', 'Institucional  /  NCS', 'Sobre o Te Amo Paraná', desc, 'Simprax cedido à NCS', capa, {
+      html,
+      estilo,
+      jsonLd,
+    });
+  }
+
+  // 7. Promover 10 /aula/<id>/ de stubs SPA para páginas SSG ricas (LearningResource)
+  for (const [idx, a] of aulas.entries()) {
+    const prox = aulas[(idx + 1) % aulas.length];
+    const ant = aulas[(idx - 1 + aulas.length) % aulas.length];
+    const imgs = a.fotos.map(id => fotos.get(id));
+    const url = `${SITE_URL}/aula/${a.id}/`;
+    const desc = `${a.tema}: ${a.contexto}`;
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Aula com fotos · ${String(idx + 1).padStart(2, '0')} / ${String(aulas.length).padStart(2, '0')} · ${h(a.tema)}</span>
+        <h1>${h(a.titulo)}</h1>
+        <p class="hub-lead">${h(a.contexto)}</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/?aula=${h(a.id)}">Abrir em modo apresentação</a>
+          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar caderno (PDF)</a>
+          <a class="hub-btn-sec" href="${BASE}/escola/">Todas as 10 aulas</a>
+        </div>
+      </header>
+      <div class="hub-diptico">
+        ${imgs.map((f, j) => {
+          const lug = lugares.get(f.espaco);
+          return `<figure>
+            <a href="${BASE}/lugar/${h(f.espaco)}/"><img ${j === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, lug))}" width="${f.largura}" height="${f.altura}" /></a>
+            <figcaption><strong>Imagem ${j === 0 ? 'A' : 'B'} · <a href="${BASE}/lugar/${h(f.espaco)}/">${h(lug.nome)} (${h(lug.cidade)})</a></strong><br />${h(f.dataTexto)} · ${h(f.legenda)}<br /><a href="${h(f.origem)}" target="_blank" rel="noopener">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener">${h(f.licenca)}</a></figcaption>
+          </figure>`;
+        }).join('')}
+      </div>
+      <section aria-label="Etapas da aula">
+        <h2>Roteiro didático</h2>
+        <ul class="hub-lista">
+          <li><strong>1. Observar as fotografias</strong><span>${h(a.ver)}</span></li>
+          <li><strong>2. Ensino Fundamental</strong><span>${h(a.fundamental)}</span></li>
+          <li><strong>3. Ensino Médio</strong><span>${h(a.medio)}</span></li>
+          <li><strong>4. Produção da turma</strong><span>${h(a.produto)}</span></li>
+        </ul>
+      </section>
+      <section aria-label="Fontes da aula">
+        <h2>Fontes públicas para consulta</h2>
+        <ul class="hub-lista">
+          ${a.fontes.map(f => `<li><a href="${h(f.url)}" target="_blank" rel="noopener">${h(f.nome)} ↗</a></li>`).join('')}
+        </ul>
+      </section>
+      <nav class="hub-nav-seq" aria-label="Outras aulas com fotos">
+        <a href="${BASE}/aula/${h(ant.id)}/">← ${h(ant.titulo)}</a>
+        <a href="${BASE}/aula/${h(prox.id)}/">${h(prox.titulo)} →</a>
+      </nav>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdArtigo({
+      titulo: a.titulo,
+      descricao: desc,
+      url,
+      secaoNome: 'Para a escola',
+      secaoUrl: `${SITE_URL}/escola/`,
+      foto: imgs[0],
+      lugar: lugares.get(imgs[0].espaco),
+      tipo: 'LearningResource',
+    });
+    await publicar('aula', a.id, 'Para a escola', a.titulo, desc, a.tema, imgs[0], { html, estilo, jsonLd });
+  }
+
+  // 8. Promover 14 /viagem/<slug>/ (+ /verso/) de stubs para SSG completos
+  for (const [idx, e] of travessia.entries()) {
+    const prox = travessia[(idx + 1) % travessia.length];
+    const ant = travessia[(idx - 1 + travessia.length) % travessia.length];
+    for (const id of [e.foto, e.outra].filter(Boolean)) {
+      const verso = id !== e.foto;
+      const f = fotos.get(id);
+      const a = lugares.get(f.espaco);
+      const assunto = verso ? a.nomeCurto : e.assunto;
+      const titulo = `${e.titulo || a.cidade} · ${assunto}`;
+      const texto = verso ? e.reverso : e.texto;
+      const url = `${SITE_URL}/viagem/${e.slug}/${verso ? 'verso/' : ''}`;
+      const outroLado = e.outra
+        ? (verso
+            ? `<a class="hub-btn-sec" href="${BASE}/viagem/${h(e.slug)}/">${h(e.depois || 'Ver primeira foto')}</a>`
+            : `<a class="hub-btn-sec" href="${BASE}/viagem/${h(e.slug)}/verso/">${h(e.antes || 'Virar fotografia')}</a>`)
+        : '';
+
+      const html = `<main id="edicao" class="hub-ncs">
+        ${topoHub()}
+        <header class="hub-cabeca">
+          <span class="hub-selo">Viagem fotográfica · ${String(idx + 1).padStart(2, '0')} / ${String(travessia.length).padStart(2, '0')} · Do cais aos trilhos</span>
+          <h1>${h(titulo)}</h1>
+          <p class="hub-lead">${h(texto)}</p>
+          <div class="hub-acoes">
+            <a class="hub-btn" href="${BASE}/?viagem=${h(e.slug)}${verso ? '&verso=1' : ''}">Abrir em tela cheia com trilha sonora</a>
+            <a class="hub-btn-sec" href="${BASE}/lugar/${h(a.id)}/">Ver ficha de ${h(a.nomeCurto)}</a>
+            ${outroLado}
+          </div>
+        </header>
+        <figure class="hub-foto-grande">
+          <img fetchpriority="high" src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, a))}" width="${f.largura}" height="${f.altura}" />
+          <figcaption><strong>${h(f.dataTexto)}</strong> · ${h(f.legenda)} · <a href="${h(f.origem)}" target="_blank" rel="noopener">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener">${h(f.licenca)}</a> · ${h(f.alterada)}</figcaption>
+        </figure>
+        <nav class="hub-nav-seq" aria-label="Sequência da viagem fotográfica">
+          <a href="${BASE}/viagem/${h(ant.slug)}/">← ${h(ant.titulo || lugares.get(fotos.get(ant.foto).espaco).cidade)}</a>
+          <a href="${BASE}/viagem/${h(prox.slug)}/">${h(prox.titulo || lugares.get(fotos.get(prox.foto).espaco).cidade)} →</a>
+        </nav>
+        ${rodapeInstitucionalHtml()}
+      </main>`;
+
+      const jsonLd = jsonLdArtigo({
+        titulo,
+        descricao: texto,
+        url,
+        secaoNome: 'Viagem fotográfica',
+        secaoUrl: `${SITE_URL}/viagem/${travessia[0].slug}/`,
+        foto: f,
+        lugar: a,
+      });
+      await publicar('viagem', e.slug, 'Do cais aos trilhos', titulo, texto, assunto, f, {
+        verso,
+        html,
+        estilo,
+        jsonLd,
+        chamada: e.titulo || a.cidade,
+      });
+    }
+  }
+
+  // 9. Promover 8 /olhares/<slug>/ de stubs para dípticos SSG completos
+  for (const [idx, par] of olhares.entries()) {
+    const prox = olhares[(idx + 1) % olhares.length];
+    const ant = olhares[(idx - 1 + olhares.length) % olhares.length];
+    const [imgPr, imgLd] = par.imagens;
+    const fPr = fotos.get(imgPr.id);
+    const aPr = lugares.get(fPr.espaco);
+    const url = `${SITE_URL}/olhares/${par.slug}/`;
+    const desc = `${par.pergunta} Compare fotografias abertas de ${imgPr.cidade} e ${imgLd.cidade} no ensaio Dois Olhares (Te Amo Paraná e Te Amo Londrina).`;
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Dois olhares · ${String(idx + 1).padStart(2, '0')} / ${String(olhares.length).padStart(2, '0')} · ${h(imgPr.cidade)} e ${h(imgLd.cidade)}</span>
+        <h1>${h(par.titulo)}</h1>
+        <p class="hub-lead">${h(par.pergunta)}</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/?olhares=${h(par.slug)}">Abrir díptico na galeria</a>
+          <a class="hub-btn-sec" href="${IRMA_URL}/olhares/${h(par.slug)}/">Ver no Te Amo Londrina ↗</a>
+        </div>
+      </header>
+      <div class="hub-diptico">
+        <figure>
+          <a href="${BASE}/lugar/${h(imgPr.espaco)}/"><img fetchpriority="high" src="${BASE}/${h(imgPr.arquivo)}" alt="${h(altFoto(fPr, aPr))}" /></a>
+          <figcaption><strong>${h(imgPr.cidade)} · <a href="${BASE}/lugar/${h(imgPr.espaco)}/">${h(imgPr.nome)}</a></strong><br />${h(imgPr.legenda)}<br /><a href="${h(imgPr.origem)}" target="_blank" rel="noopener">${h(imgPr.autor)}</a> · <a href="${h(imgPr.licencaUrl)}" target="_blank" rel="noopener">${h(imgPr.licenca)}</a></figcaption>
+        </figure>
+        <figure>
+          <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/"><img loading="lazy" src="${IRMA_URL}/${h(imgLd.arquivo)}" alt="${h(imgLd.legenda)}" /></a>
+          <figcaption><strong>${h(imgLd.cidade)} · <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/">${h(imgLd.nome)} ↗</a></strong><br />${h(imgLd.legenda)}<br /><a href="${h(imgLd.origem)}" target="_blank" rel="noopener">${h(imgLd.autor)}</a> · <a href="${h(imgLd.licencaUrl)}" target="_blank" rel="noopener">${h(imgLd.licenca)}</a></figcaption>
+        </figure>
+      </div>
+      <nav class="hub-nav-seq" aria-label="Mais dípticos Dois Olhares">
+        <a href="${BASE}/olhares/${h(ant.slug)}/">← ${h(ant.titulo)}</a>
+        <a href="${BASE}/olhares/${h(prox.slug)}/">${h(prox.titulo)} →</a>
+      </nav>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdArtigo({
+      titulo: par.titulo,
+      descricao: desc,
+      url,
+      secaoNome: 'Dois olhares',
+      secaoUrl: `${SITE_URL}/olhares/${olhares[0].slug}/`,
+      foto: fPr,
+      lugar: aPr,
+    });
+    await publicar('olhares', par.slug, 'Dois olhares', par.titulo, desc, `${imgPr.cidade} e ${imgLd.cidade}`, fPr, {
+      html,
+      estilo,
+      jsonLd,
+    });
+  }
+}

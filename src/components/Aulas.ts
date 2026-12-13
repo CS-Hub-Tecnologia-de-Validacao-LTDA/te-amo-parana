@@ -1,6 +1,7 @@
 import municipios from '../data/municipios.json';
 import aulas from '../data/aulas.json';
 import { ATRATIVOS_POR_ID, DOMINIO_OFICIAL, FOTOS, FOTOS_POR_ID } from '../data/catalogo';
+import { BASE } from '../lib/rotas';
 import { escapeHtml as h, safeHttpsUrl } from '../lib/html';
 import { renderSVG } from 'uqr';
 import type { FotoRegistro } from '../types';
@@ -14,7 +15,7 @@ const porCidade = [...FOTOS].sort((a, b) => cidade(a).localeCompare(cidade(b), '
 const externa = (nome: string, url: string) =>
   `<a href="${h(safeHttpsUrl(url) || '#')}" target="_blank" rel="noopener noreferrer">${h(nome)}</a>`;
 const especial = 'livre';
-const baseAtlas = location.protocol === 'https:' ? location.origin : DOMINIO_OFICIAL;
+const baseAtlas = DOMINIO_OFICIAL;
 
 function foto(f: FotoRegistro, indice: number) {
   const a = ATRATIVOS_POR_ID.get(f.espaco)!;
@@ -75,9 +76,9 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
   const fotos = aula.fotos.map((id) => FOTOS_POR_ID.get(id)!);
   const op = { id: aula.id, municipio: cidadeLocal ? String(cidadeLocal.id) : undefined, primeira: fotos[0].id, segunda: fotos[1].id, medio: !!escolha.medio };
   guardar(op);
-  const url = new URL(baseAtlas);
+  const url = new URL(baseAtlas + '/');
   if (livre) url.searchParams.set('aula', aula.id);
-  else url.pathname = '/aula/' + aula.id + '/';
+  else url.pathname = BASE + '/aula/' + aula.id + '/';
   if (livre) {
     url.searchParams.set('a', op.primeira);
     url.searchParams.set('b', op.segunda);
@@ -99,7 +100,7 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
       <button type="button" class="btn-primario" data-imprimir>Imprimir ou salvar PDF</button>
       <button type="button" class="btn-secundario" data-copiar>Copiar link</button>
       ${livre ? '' : '<button type="button" class="link-editorial-sutil" data-personalizar>Trocar as fotos</button>'}
-      <a class="aula-caderno" href="/quarto-ano/rotulo/">4º ano · História e Geografia →</a>
+      <a class="aula-caderno" href="${BASE}/quarto-ano/rotulo/">4º ano · História e Geografia →</a>
       <a class="aula-caderno" href="./aulas-com-fotos.pdf" download="Te-Amo-Parana-Aulas.pdf">Baixar o caderno (PDF, sem a aula do Passeio Público)</a>
       <span role="status" class="aula-status"></span>
     </div>

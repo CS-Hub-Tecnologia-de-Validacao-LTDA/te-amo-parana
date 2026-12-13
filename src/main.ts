@@ -1,5 +1,7 @@
 import { ligarFicha, lembrar, normalizar, relevancia } from './lib/viagem';
 import { lerEndereco, linkDoGuia } from './lib/destino';
+import { BASE, SITE_URL } from './lib/rotas';
+import { registrarUsoNcs } from './lib/usoNcs';
 import './maplibre-minimal.css';
 import './style.css';
 import './styles/caderno.css';
@@ -14,20 +16,14 @@ window.addEventListener('vite:preloadError', (ev) => {
   }
 });
 
-// Ativa a folha de estilos de fontes Google sem bloqueio de renderização e sem inline onload (CSP estrita)
-const fontsLink = document.getElementById('google-fonts-css') as HTMLLinkElement | null;
-if (fontsLink) {
-  const ativarFontes = () => {
-    fontsLink.media = 'all';
-  };
-  if (fontsLink.sheet) ativarFontes();
-  else {
-    fontsLink.addEventListener('load', ativarFontes, { once: true });
-    queueMicrotask(() => {
-      if (fontsLink.sheet) ativarFontes();
-    });
-  }
-}
+// Carrega fontes editoriais sob demanda no modo mapa (sem travar FCP nem onerar páginas SSG)
+(function carregarFontesNaoBloqueantes() {
+  const link = document.createElement('link');
+  link.rel = 'stylesheet';
+  link.href =
+    'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap';
+  document.head.appendChild(link);
+})();
 import { MapaInterativo } from './components/MapaInterativo';
 import type { AbaComtur } from './components/PortfolioComturModal';
 import {
@@ -105,6 +101,7 @@ const estado: EstadoApp = {
 document.querySelector('.preparar-guia')?.remove();
 document.getElementById('app')!.hidden = false;
 const elWorkspace = document.getElementById('workspace')!;
+elWorkspace.setAttribute('role', 'main');
 const elBarraRegioes = document.getElementById('barra-regioes')!;
 const elPainelLateral = document.getElementById('painel-lateral')!;
 const elPainelConteudo = document.getElementById('painel-conteudo')!;
@@ -248,6 +245,7 @@ async function abrirEscola(opts?: {
       );
     }
     const inst = await escolaModalPromise;
+    registrarUsoNcs(opts?.aula ? 'aula' : 'escola');
     inst.abrir(opts);
   } catch (err) {
     escolaModalPromise = null;
@@ -770,7 +768,7 @@ function renderizarBannerRoteiro(roteiro: Roteiro | null): void {
   elRoteiroBanner.innerHTML = `
     <div class="roteiro-banner-info">
       <span class="roteiro-banner-kicker">${roteiro.paradas.length} paradas · ${escapeHtml(roteiro.distanciaAprox)} · ${escapeHtml(roteiro.duracao)}</span>
-      <a class="roteiro-bilhete" href="/passeios/${escapeHtml(roteiro.id)}/"><strong>${escapeHtml(roteiro.nome)}</strong><span>Ver paradas e imprimir</span></a>
+      <a class="roteiro-bilhete" href="${BASE}/passeios/${escapeHtml(roteiro.id)}/"><strong>${escapeHtml(roteiro.nome)}</strong><span>Ver paradas e imprimir</span></a>
     </div>
     <button type="button" class="roteiro-banner-sair" id="btn-limpar-roteiro" aria-label="Sair do roteiro ativo">
       ${uiIconSvg('close', 14)} Limpar
@@ -1073,7 +1071,7 @@ function renderizarAbaRoteiros(): void {
 
   elPainelConteudo.innerHTML = `
     <div class="roteiros-intro">
-      <a href="/passeios/" class="roteiro-bilhetes">Escolher pelo tempo disponível</a>
+      <a href="${BASE}/passeios/" class="roteiro-bilhetes">Escolher pelo tempo disponível</a>
       <p>Uma tarde por perto ou uma viagem pelo estado? Escolha um percurso para ver suas paradas.</p>
       <div class="roteiros-escala-filtros" role="group" aria-label="Filtrar por escala da rota">
         <button type="button" class="chip-mini ${estado.filtroEscalaRoteiro === 'todos' ? 'is-active' : ''}" aria-pressed="${estado.filtroEscalaRoteiro === 'todos'}" data-escala="todos">
@@ -1115,7 +1113,7 @@ function renderizarAbaRoteiros(): void {
               <span>· ${escapeHtml(r.distanciaAprox)}</span>
             </div>
             <h3>${escapeHtml(r.nome)}</h3>
-            <a class="roteiro-folha" href="/passeios/${escapeHtml(r.id)}/">Ver paradas e imprimir</a>
+            <a class="roteiro-folha" href="${BASE}/passeios/${escapeHtml(r.id)}/">Ver paradas e imprimir</a>
             <p class="roteiro-sub">${escapeHtml(r.subtitulo)}</p>
             <p class="roteiro-desc">${escapeHtml(r.descricao)}</p>
             ${
@@ -1188,7 +1186,7 @@ function renderizarAbaRoteiros(): void {
     btn.addEventListener('click', async () => {
       const r = ROTEIROS.find((x) => x.id === btn.dataset.shareRoteiro);
       if (!r) return;
-      const urlRoteiro = `${window.location.origin}/roteiro/${encodeURIComponent(r.id)}/`;
+      const urlRoteiro = `${SITE_URL}/passeios/${encodeURIComponent(r.id)}/`;
       const textoShare = `Rota no Te Amo Paraná: ${r.nome} (${r.duracao}, ${r.distanciaAprox}) — ${r.subtitulo} ${urlRoteiro}`;
       if (typeof navigator.share === 'function') {
         try {
@@ -1644,6 +1642,7 @@ function aplicarDeepLinksIniciais(): void {
 }
 
 // Boot
+registrarUsoNcs('explorou_mapa');
 atualizarContadorPassaporte();
 renderizarBarraRegioes();
 montarAbaExplorar();

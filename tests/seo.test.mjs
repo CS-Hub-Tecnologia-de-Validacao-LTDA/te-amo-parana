@@ -1,0 +1,116 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import test from 'node:test';
+
+const SITE = 'https://ncs.org.br/te-amo-parana';
+const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
+const atrativos = JSON.parse(readFileSync('src/data/atrativos.json', 'utf8'));
+const redeParana = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
+
+test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/te-amo-parana/', () => {
+  assert.ok(existsSync('dist/sitemap.xml'), 'dist/sitemap.xml ausente (execute pnpm build antes)');
+  const xml = readFileSync('dist/sitemap.xml', 'utf8');
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  // 222 lugares + 79 cidades + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
+  assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
+  assert.ok(locs.length <= 650, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
+
+  const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+
+  for (const loc of locs) {
+    assert.ok(loc.startsWith(SITE + '/'), `URL fora do domínio canônico: ${loc}`);
+    assert.ok(!loc.includes('/foto/'), `Stub /foto/ não deve estar no sitemap.xml: ${loc}`);
+    assert.ok(!loc.includes('/roteiro/'), `Rota 301 /roteiro/ não deve estar no sitemap.xml: ${loc}`);
+    const rel = loc.slice(SITE.length);
+    const arquivo = rel === '/' ? 'dist/index.html' : `dist${rel}index.html`;
+    assert.ok(existsSync(arquivo), `Arquivo HTML ausente para ${loc}: ${arquivo}`);
+    const html = readFileSync(arquivo, 'utf8');
+
+    assert.ok(html.includes(`<link rel="canonical" href="${loc}"`), `Canonical ausente ou divergente em ${loc}`);
+    assert.ok(html.includes(`<link rel="alternate" hreflang="pt-BR" href="${loc}"`), `hreflang ausente em ${loc}`);
+    assert.ok(!html.includes('name="robots" content="noindex'), `Página indexável com noindex: ${loc}`);
+    assert.ok(!html.includes('teamoparana.com.br'), `Domínio antigo vazando em ${loc}`);
+    assert.ok(!html.includes('teamolondrina.com.br'), `Domínio antigo de Londrina vazando em ${loc}`);
+
+    // /aplicativo/ e /aplicativo/privacidade/ são páginas institucionais estáticas já validadas
+    if (rel.startsWith('/aplicativo/')) continue;
+
+    const title = unesc(html.match(/<title>([^<]+)<\/title>/)?.[1] || '');
+    assert.ok(title.length >= 10 && title.length <= 60, `Title fora de 10..60 chars (${title.length}) em ${loc}: "${title}"`);
+
+    const desc = unesc(html.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
+    assert.ok(desc.length >= 80 && desc.length <= 165, `Description fora de 80..165 chars (${desc.length}) em ${loc}: "${desc}"`);
+
+    const h1s = html.match(/<h1\b/g) || [];
+    assert.equal(h1s.length, 1, `Esperado exatamente 1 <h1> em ${loc}, encontrado ${h1s.length}`);
+
+    const mains = html.match(/<main\b/g) || [];
+    assert.equal(mains.length, 1, `Esperado exatamente 1 <main> em ${loc}, encontrado ${mains.length}`);
+
+    const jsonLdMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    assert.ok(jsonLdMatch, `JSON-LD ausente em ${loc}`);
+    const parsed = JSON.parse(jsonLdMatch[1]);
+    assert.equal(parsed['@context'], 'https://schema.org');
+    assert.ok(Array.isArray(parsed['@graph']) && parsed['@graph'].length >= 3, `JSON-LD @graph incompleto em ${loc}`);
+
+    assert.ok(
+      html.includes('Nossa Comunidade Sustentável') && html.includes('https://ncs.org.br/'),
+      `Atribuição institucional à NCS ausente em ${loc}`,
+    );
+  }
+});
+
+test('sitemap-imagens.xml cobre 100% das 159 fotos abertas com licença e URL canônica', () => {
+  const xml = readFileSync('dist/sitemap-imagens.xml', 'utf8');
+  const locs = [...xml.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(m => m[1]);
+  assert.equal(locs.length, fotos.length, `Esperado ${fotos.length} fotos no sitemap-imagens.xml, encontrado ${locs.length}`);
+  for (const f of fotos) {
+    assert.ok(xml.includes(`<image:loc>${SITE}/${f.arquivo}</image:loc>`), `Foto ausente no sitemap-imagens.xml: ${f.id}`);
+  }
+});
+
+test('ética modoLeitura: ZERO GeoCoordinates e ZERO CTA de GPS em todos os lugares de leitura', () => {
+  const reservados = atrativos.filter(a => a.modoLeitura || /restrito/i.test(a.acesso));
+  assert.ok(reservados.length >= 20, `Esperados >= 20 registros modoLeitura, encontrados ${reservados.length}`);
+  for (const a of reservados) {
+    const html = readFileSync(`dist/lugar/${a.id}/index.html`, 'utf8');
+    assert.ok(!html.includes('"GeoCoordinates"'), `GeoCoordinates vazou em registro modoLeitura: ${a.id}`);
+    assert.ok(!html.includes('data-gps-cta'), `CTA de GPS vazou em registro modoLeitura: ${a.id}`);
+  }
+});
+
+test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /roteiro/ via 301', () => {
+  // Município sem lugar visitável na rede (Abatiá) existe na UI mas recebe noindex
+  const abatia = readFileSync('dist/bussola/abatia/index.html', 'utf8');
+  assert.ok(abatia.includes('name="robots" content="noindex, follow"'), 'Município sem visitas deve ter noindex');
+
+  const amostraFoto = fotos[0];
+  const htmlFoto = readFileSync(`dist/foto/${amostraFoto.id}/index.html`, 'utf8');
+  assert.ok(htmlFoto.includes('name="robots" content="noindex, follow"'));
+  assert.ok(htmlFoto.includes(`rel="canonical" href="${SITE}/lugar/${amostraFoto.espaco}/"`));
+
+  assert.ok(!existsSync('dist/roteiro'), 'dist/roteiro não deve existir para permitir 301 em _redirects');
+  const redirects = readFileSync('dist/_redirects', 'utf8');
+  assert.ok(redirects.includes('/roteiro/:id /te-amo-parana/passeios/:id/ 301'));
+});
+
+test('hubs estaduais (79 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
+  assert.equal(redeParana.cidades.length, 79);
+  assert.equal(redeParana.territorios.length, 18);
+  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/agenda-2030/', '/sobre/', '/aula/passeio/']) {
+    assert.ok(existsSync(`dist${p}index.html`), `Hub ausente: ${p}`);
+  }
+
+  const robots = readFileSync('dist/robots.txt', 'utf8');
+  assert.ok(robots.includes(`Sitemap: ${SITE}/sitemap.xml`));
+  assert.ok(robots.includes(`Sitemap: ${SITE}/sitemap-imagens.xml`));
+
+  const llms = readFileSync('dist/llms.txt', 'utf8');
+  assert.ok(llms.includes('Nossa Comunidade Sustentável (NCS)') && llms.includes(`${SITE}/escola/`));
+  const llmsFull = readFileSync('dist/llms-full.txt', 'utf8');
+  assert.ok(llmsFull.includes('57.498.583/0001-40') && llmsFull.includes(`${SITE}/cidade/curitiba/`));
+
+  const headers = readFileSync('dist/_headers', 'utf8');
+  assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));
+});
