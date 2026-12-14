@@ -231,7 +231,7 @@ ${redeParana.cidades.map(c => `- ${c.nome} (Eixo ${c.eixo} · ${c.territorio}): 
 ## 21 Roteiros
 ${roteiros.map(r => `- ${r.nome} (${r.duracao}, ${r.paradas.length} paradas): ${r.subtitulo} — ${dominio}/passeios/${r.id}/`).join('\n')}
 
-## 297 Lugares Mapeados
+## 312 Lugares Mapeados
 ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeitura ? 'Somente leitura' : a.acesso}): ${a.resumo} — ${dominio}/lugar/${a.id}/`).join('\n')}
 `,
 );
