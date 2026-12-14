@@ -6654,5 +6654,522 @@
       "cwb-passeio-1900",
       "cwb-passeio-predios"
     ]
+  },
+  {
+    "id": "iri-estacao-ferroviaria",
+    "nome": "Estação Ferroviária de Irati",
+    "nomeCurto": "Estação de Irati",
+    "cidade": "Irati",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.6415,
+      -25.46459
+    ],
+    "endereco": "Rua Conselheiro Zacarias — Centro, Irati (localização pelo OpenStreetMap)",
+    "anoMarco": "1899",
+    "resumo": "Segundo a pesquisa de Paula Grechinski Demczuk (UEPG, 2011), a estação Iraty abriu em dezembro de 1899, e um novo prédio foi feito em 1935. O portal Viaje Paraná conta que a vila de Covalzinho passou a ser conhecida pelo nome da estação.",
+    "horarios": "Observe só a área externa; a fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "apu-cine-teatro-fenix",
+    "nome": "Cine Teatro Fênix",
+    "nomeCurto": "Cine Teatro Fênix",
+    "cidade": "Apucarana",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.4588,
+      -23.55118
+    ],
+    "endereco": "Avenida Curitiba — Centro, Apucarana (localização pelo OpenStreetMap)",
+    "anoMarco": "1952",
+    "resumo": "Cinema construído em 1952 na Avenida Curitiba pela Empresa Cinematográfica Apucarana, segundo a pesquisa de Barbara Bruna Coitinho Fernandes (UEL, 2014). Hoje é um centro cultural que recebe teatro, balé, música e formaturas, segundo o portal Viaje Paraná.",
+    "horarios": "A fonte não informa horários. Confirmar a programação com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "apu-catedral-lourdes",
+    "nome": "Catedral Nossa Senhora de Lourdes (Apucarana)",
+    "nomeCurto": "Catedral de Lourdes",
+    "cidade": "Apucarana",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.46055,
+      -23.55174
+    ],
+    "endereco": "Praça Rui Barbosa — Centro, Apucarana (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Catedral de arquitetura barroca, com esculturas de São Pedro e São Paulo na fachada frontal e com pinturas e vitrais, segundo o portal Viaje Paraná.",
+    "horarios": "Confirmar horários de visita e de missa com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "arc-parque-cachoeira",
+    "nome": "Parque Cachoeira e Casa do Artesanato",
+    "nomeCurto": "Parque Cachoeira",
+    "cidade": "Araucária",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.38657,
+      -25.59242
+    ],
+    "endereco": "Rua Ceará, 65 — Jardim Iguaçu, Araucária (localização pelo OpenStreetMap)",
+    "anoMarco": "1887",
+    "resumo": "Parque municipal de 28,17 hectares, segundo a Prefeitura de Araucária. Dentro dele ficam a Casa do Artesanato e o Museu Tingüi-Cuera. A Casa do Artesanato é uma casa de 1887 em estilo polonês, trazida da localidade de Roça Nova e inaugurada no parque em 11/02/2003, segundo a pesquisa de Sueli de Fátima Ferreira de Andrade. O portal Viaje Paraná cita trilhas à beira do lago, pista de caminhada e oficinas de artesanato.",
+    "horarios": "Segundo a Prefeitura de Araucária, a Casa do Artesanato abre de segunda a sexta, das 8h às 12h e das 13h às 17h, e aos sábados e domingos, das 13h às 17h. O Museu Tingüi-Cuera abre de segunda a sexta, das 8h às 12h e das 13h às 17h, e aos sábados e domingos, das 10h às 17h. A fonte não informa o horário do parque. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "1h a 2h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "arc-parque-das-pontes",
+    "nome": "Parque das Pontes Celso Trauczynski (pontes metálicas)",
+    "nomeCurto": "Parque das Pontes",
+    "cidade": "Araucária",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.41632,
+      -25.60012
+    ],
+    "endereco": "Rua Benjamin Constant, s/n — Centro, Araucária (localização pelo OpenStreetMap)",
+    "anoMarco": "1912",
+    "resumo": "Parque à beira do rio Iguaçu, no prolongamento da Rua Benjamin Constant. Segundo a pesquisa de Sueli de Fátima Ferreira de Andrade, as pontes metálicas foram construídas entre 1912 e 1915, com peças vindas da Bélgica. O trecho ficou conhecido como 'Estrada do Imperador', pela passagem de D. Pedro II em 1880. A Prefeitura de Araucária informa que o parque tem 2,7 alqueires.",
+    "horarios": "Espaço público; a fonte não informa horários. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "30 min a 1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "arc-memorial-polones",
+    "nome": "Parque Romão Wachowicz e Memorial da Imigração Polonesa",
+    "nomeCurto": "Memorial Polonês",
+    "cidade": "Araucária",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.34986,
+      -25.52208
+    ],
+    "endereco": "Avenida das Araucárias — Parque dos Pinheiros, Araucária (localização pelo OpenStreetMap)",
+    "anoMarco": "1995",
+    "resumo": "Parque com o Memorial da Imigração Polonesa, inaugurado em 17/09/1995, segundo a pesquisa de Sueli de Fátima Ferreira de Andrade. No mesmo parque ficam a Capelinha de São Miguel, construída em 1894 pelo imigrante polonês Miguel Gurski, e o Centro Cultural Moisés Jakobson. O portal Viaje Paraná cita, na região de São Miguel, o Portal Polonês, o Memorial e um mirante com vista da Represa do Passaúna.",
+    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "piq-casa-da-memoria-centro",
+    "nome": "Casa da Memória de Piraquara (Centro Histórico)",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "Piraquara",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.05938,
+      -25.44142
+    ],
+    "endereco": "Avenida Getúlio Vargas, 67 — Centro, Piraquara (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Prédio histórico no Centro Histórico de Piraquara, perto da linha férrea, segundo a Prefeitura de Piraquara. Segundo o portal Viaje Paraná, a Casa da Memória abriga o Centro de Memória Ferroviária e acervos sobre a formação da região.",
+    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min a 1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pvi-museu-historico",
+    "nome": "Museu Histórico, Antropológico e Etnográfico de Paranavaí",
+    "nomeCurto": "Museu Histórico",
+    "cidade": "Paranavaí",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "cultura",
+    "coords": [
+      -52.46296,
+      -23.08598
+    ],
+    "endereco": "Rua Prof. Emílio Miljutin Cogej, s/n — Centro, Paranavaí (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Museu municipal ao lado da Casa da Cultura, segundo divulgação da Prefeitura publicada pelo Diário do Noroeste em 2024. Segundo o portal Viaje Paraná, guarda fotos, objetos e peças ligadas aos primeiros moradores e exploradores da região.",
+    "horarios": "Segundo o Diário do Noroeste (2024), de segunda a sexta, das 8h às 11h30 e das 13h30 às 17h. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pvi-praca-dos-pioneiros",
+    "nome": "Praça dos Pioneiros",
+    "nomeCurto": "Praça dos Pioneiros",
+    "cidade": "Paranavaí",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "lazer",
+    "coords": [
+      -52.45662,
+      -23.0777
+    ],
+    "endereco": "Praça dos Pioneiros — Jardim Ouro Branco, Paranavaí (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça com monumento aos desbravadores, áreas de esporte e parque infantil. O portal Viaje Paraná a descreve como a maior praça da cidade e cita a Feira da Lua às sextas. Em 2024, segundo o Diário do Noroeste, o Ponto da Cultura da praça recebeu a exposição 'FEMUP – Nosso Patrimônio'.",
+    "horarios": "Espaço público; a fonte não informa horários.",
+    "tempoVisita": "30 min a 1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pr-praia-santa-rosa",
+    "nome": "Praia da Ilha Santa Rosa (Prainha)",
+    "nomeCurto": "Prainha de Santa Rosa",
+    "cidade": "Porto Rico",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "natureza",
+    "coords": [
+      -53.30944,
+      -22.77464
+    ],
+    "endereco": "Ilha Santa Rosa, no Rio Paraná — Porto Rico (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praia de água doce na Ilha Santa Rosa, conhecida como Prainha, segundo o portal Viaje Paraná. O portal cita lanchonetes, banheiros públicos e aluguel de barracas e cadeiras. Segundo o mesmo portal, o município tem cerca de 28 km de margem do Rio Paraná, com 8 praias e 9 ilhas.",
+    "horarios": "A fonte não informa horários nem a forma de travessia até a ilha. Confirmar com a prefeitura antes de ir.",
+    "tempoVisita": "meio período",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cza-praca-monsenhor-celso",
+    "nome": "Praça Monsenhor Celso e sobrado da Câmara Municipal",
+    "nomeCurto": "Praça Monsenhor Celso",
+    "cidade": "Cerro Azul",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.26246,
+      -24.82626
+    ],
+    "endereco": "Praça Monsenhor Celso — Centro, Cerro Azul (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça de Cerro Azul, com coreto e monumentos. Segundo o Plano Municipal de Cultura 2026–2036, o sobrado de alvenaria de dois andares da Câmara Municipal, na praça, foi o primeiro prédio público da cidade e já abrigou Prefeitura, Fórum, biblioteca e museu. O plano cita também os monumentos da Bíblia (1992), dos Pracinhas (1994) e o Cruzeiro (placa de 1942).",
+    "horarios": "Espaço público; a fonte não informa horários. O sobrado da Câmara pode ser visto por fora.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cmr-parque-exposicoes-getulio-ferrari",
+    "nome": "Parque de Exposições Getúlio Ferrari (Festa Nacional do Carneiro no Buraco)",
+    "nomeCurto": "Parque de Exposições",
+    "cidade": "Campo Mourão",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "sabores",
+    "coords": [
+      -52.35842,
+      -24.0031
+    ],
+    "endereco": "Parque de Exposições Getúlio Ferrari, Campo Mourão (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "É o local da Festa Nacional do Carneiro no Buraco, que acontece todo ano em julho, segundo o portal Viaje Paraná. A festa e o prato são estudados por Bruna Morante Lacerda Martins (UEM, 2016).",
+    "horarios": "Espaço de eventos; a fonte não informa horários. Confirmar acesso e horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "bit-garrafao",
+    "nome": "Garrafão de Bituruna (Trevo do Garrafão)",
+    "nomeCurto": "Garrafão",
+    "cidade": "Bituruna",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "sabores",
+    "coords": [
+      -51.54304,
+      -26.15319
+    ],
+    "endereco": "Trevo do Garrafão, cruzamento da PR-170, Bituruna (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Monumento em forma de garrafão, no cruzamento da PR-170, símbolo da cultura local ligada ao vinho, segundo o portal Viaje Paraná. O portal cita o Garrafão no city tour de enoturismo da cidade (2025).",
+    "horarios": "Monumento em área aberta; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "ara-parque-dos-passaros",
+    "nome": "Parque dos Pássaros",
+    "nomeCurto": "Parque dos Pássaros",
+    "cidade": "Arapongas",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -51.43571,
+      -23.41822
+    ],
+    "endereco": "Parque Municipal Parque dos Pássaros, Arapongas (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Complexo ambiental com três lagos, trilhas para caminhada e equipamentos de lazer, segundo o portal Viaje Paraná.",
+    "horarios": "Espaço público; a fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "iba-pista-da-saude",
+    "nome": "Pista da Saúde",
+    "nomeCurto": "Pista da Saúde",
+    "cidade": "Ibaiti",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "lazer",
+    "coords": [
+      -50.19301,
+      -23.84446
+    ],
+    "endereco": "Pista da Saúde, Ibaiti (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Área verde urbana inventariada no Plano Municipal de Arborização Urbana de Ibaiti (2016), com 169 árvores. Ipês e cerejeiras-do-japão são as espécies mais numerosas, segundo o plano.",
+    "horarios": "Espaço público; a fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "jcz-santuario-mae-rainha",
+    "nome": "Santuário da Mãe Rainha e Vencedora de Schoenstatt",
+    "nomeCurto": "Santuário Mãe Rainha",
+    "cidade": "Jacarezinho",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.96072,
+      -23.13393
+    ],
+    "endereco": "Rua Angelo Faga — Jardim Aeroporto, Jacarezinho (localização pelo OpenStreetMap)",
+    "anoMarco": "2008",
+    "resumo": "Santuário católico de Jacarezinho, cidade-sede da diocese que criou a Rota do Rosário, segundo a pesquisa de Helison Lázaro de Souza (LERR/UEL, 2025). O portal Viaje Paraná diz que foi inaugurado em 2008, ao lado dos monumentos Cruz e Tijolo, e o cita entre os santuários do estado.",
+    "horarios": "Templo religioso; a fonte não informa horários. Confirmar horários com o santuário ou a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mrv-monumento-cacho-de-uva",
+    "nome": "Monumento do Cacho de Uva (entrada de Marialva)",
+    "nomeCurto": "Cacho de Uva",
+    "cidade": "Marialva",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "sabores",
+    "coords": [
+      -51.82075,
+      -23.47124
+    ],
+    "endereco": "Rodovia do Café Governador Ney Braga (BR-376), Marialva (localização pelo OpenStreetMap)",
+    "anoMarco": "2004",
+    "resumo": "Monumento a um cacho de uva na entrada da cidade, símbolo do título de Capital da Uva Fina. O artigo de Almeida e Serra (2012) registra o monumento como de 2004.",
+    "horarios": "Monumento à beira da rodovia; a fonte não informa horários.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lds-lago-alcindo-natel",
+    "nome": "Lago Alcindo Natel de Camargo",
+    "nomeCurto": "Lago Alcindo Natel",
+    "cidade": "Laranjeiras do Sul",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "lazer",
+    "coords": [
+      -52.40995,
+      -25.39541
+    ],
+    "endereco": "Bairro São Francisco, Laranjeiras do Sul (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Parque aquático no bairro São Francisco, descrito pelo portal Viaje Paraná como um atrativo natural planejado. Segundo o portal, tem quadras de areia, de basquete e de futsal, mirante, pista de caminhada e parque infantil.",
+    "horarios": "Espaço público; a fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lds-paroquia-santana",
+    "nome": "Paróquia Santana, Igreja Matriz de Laranjeiras do Sul",
+    "nomeCurto": "Matriz Santana",
+    "cidade": "Laranjeiras do Sul",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.416,
+      -25.40822
+    ],
+    "endereco": "Centro, Laranjeiras do Sul (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Igreja matriz da cidade, que o portal Viaje Paraná lista entre os lugares mais visitados de Laranjeiras do Sul. Segundo a pesquisa de Lucimara Lemiechek, a Escola de Aplicação funcionou ao lado da Igreja Matriz Santana de 1968 a 1972.",
+    "horarios": "Confirmar horários de visita e de missa com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pnh-parque-das-aguas",
+    "nome": "Parque das Águas de Pinhais",
+    "nomeCurto": "Parque das Águas",
+    "cidade": "Pinhais",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "natureza",
+    "coords": [
+      -49.13889,
+      -25.44069
+    ],
+    "endereco": "Pinhais (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Parque de Pinhais com pistas de caminhada, ciclovias, mirante, praças temáticas, academia ao ar livre e parquinho, segundo notícia da Prefeitura de Curitiba (11/01/2026). O portal Viaje Paraná também o apresenta, com trilhas, ciclovias e mirante.",
+    "horarios": "Espaço público; a fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "fbl-museu-da-colonizacao",
+    "nome": "Museu da Colonização (Parque de Exposições Jayme Canet Jr.)",
+    "nomeCurto": "Museu da Colonização",
+    "cidade": "Francisco Beltrão",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -53.03951,
+      -26.06685
+    ],
+    "endereco": "Parque de Exposições Jayme Canet Jr., Francisco Beltrão (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Museu que fica dentro do Parque de Exposições Jayme Canet Jr. e que o portal Viaje Paraná descreve como guardião da memória da cidade. Segundo o portal, o Rio Urugato corta o parque.",
+    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
