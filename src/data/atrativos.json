@@ -8952,5 +8952,100 @@
       "ODS15"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "plt-matriz-sao-vicente-pallotti",
+    "nome": "Igreja Matriz da Paróquia São Vicente Pallotti",
+    "nomeCurto": "Matriz São Vicente Pallotti",
+    "cidade": "Palotina",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.84164,
+      -24.28426
+    ],
+    "endereco": "Rua 15 de Novembro — Centro, Palotina (localização pelo OpenStreetMap)",
+    "anoMarco": "1954",
+    "resumo": "Igreja da paróquia dedicada a São Vicente Pallotti, ligada à chegada dos padres palotinos. Segundo a pesquisa de Gabriela Thaís Mattia da Silva (2018), os primeiros padres da Sociedade Vicente Pallotti chegaram a Palotina em 1954.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "loa-paroquia-guadalupe",
+    "nome": "Paróquia Nossa Senhora de Guadalupe (Loanda)",
+    "nomeCurto": "Paróquia de Guadalupe",
+    "cidade": "Loanda",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.14077,
+      -22.92661
+    ],
+    "endereco": "Rua XV de Novembro, s/n — Vila Nova, Loanda (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Paróquia Nossa Senhora de Guadalupe é uma das duas paróquias de Loanda listadas pela Diocese de Paranavaí, no Decanato de Loanda. A igreja fica na Rua XV de Novembro, no bairro Vila Nova.",
+    "horarios": "Confirmar horários de abertura e de missas com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mrl-praca-henrique-palma",
+    "nome": "Praça Henrique Palma (Marilena)",
+    "nomeCurto": "Praça Henrique Palma",
+    "cidade": "Marilena",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "lazer",
+    "coords": [
+      -53.03701,
+      -22.73687
+    ],
+    "endereco": "Praça Henrique Palma — Marilena (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Praça Henrique Palma é um espaço público de Marilena. Em novembro de 2026, a prefeitura anunciou a revitalização da praça, com melhorias de acessibilidade, iluminação em LED, parquinho e espaços para basquete e beach tennis.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "trc-matriz-santo-antonio",
+    "nome": "Igreja Matriz Santo Antônio de Pádua (Terra Rica)",
+    "nomeCurto": "Matriz Santo Antônio",
+    "cidade": "Terra Rica",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.61816,
+      -22.72751
+    ],
+    "endereco": "Praça Padre Nestor Welter, 26 — Centro, Terra Rica (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Paróquia Santo Antônio de Pádua, do Decanato de Terra Rica da Diocese de Paranavaí, fica na Praça Padre Nestor Welter, 26, no centro da cidade.",
+    "horarios": "Confirmar horários de abertura e de missas com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
