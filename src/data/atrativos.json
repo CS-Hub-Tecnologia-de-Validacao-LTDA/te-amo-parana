@@ -3186,11 +3186,10 @@
     "endereco": "Rua Marechal Floriano — Centro, Prudentópolis (ponte da Serra da Esperança)",
     "anoMarco": "1928",
     "resumo": "Igreja matriz de rito católico bizantino-ucraniano tombada pelo Estado em 1979 (Hauresko et al., 2016), marco de uma das maiores comunidades de descendência ucraniana do Brasil.",
-    "horarios": "Área externa 24h; interior conforme horários de celebrações e visitação (confirmar na paróquia)",
+    "horarios": "Área externa 24h. A visitação ao interior é agendada pelo Museu do Milênio, que atende de segunda a sexta, das 8h às 12h e das 13h às 17h, e aos sábados, das 8h às 12h; em feriados, consulte antes.",
     "tempoVisita": "45 min",
-    "acesso": "Gratuito",
+    "acesso": "Visitação agendada pelo Museu do Milênio: R$ 20 por pessoa",
     "momentos": [
-      "gratuito",
       "domingo"
     ],
     "ods": [
@@ -3202,7 +3201,7 @@
     "destaque": true,
     "fotoPrincipal": "pru-sao-josafat",
     "seloEspecial": "Rito Bizantino-Ucraniano",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "$"
   },
   {
     "id": "frg-parque-verde",
@@ -5692,7 +5691,7 @@
       -25.44715
     ],
     "endereco": "Terminal Barão de Tefé — Penha, Antonina (localização pelo OpenStreetMap; área portuária, não é ponto de visita)",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "O Porto Barão de Teffé faz parte da paisagem cultural de Antonina estudada por Beatriz Furlanetto. Segundo o artigo, foi o quarto porto do Brasil no início do século XX.",
     "horarios": "Ponto de leitura histórica e pesquisa. Área portuária: não é ponto de visita.",
     "tempoVisita": "Leitura / 30 min",
@@ -5744,7 +5743,7 @@
       -25.51674
     ],
     "endereco": "Avenida Maximiliano de Fonseca — Centro Histórico, Paranaguá (localização pelo OpenStreetMap)",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Prédio da estação ferroviária no Centro Histórico de Paranaguá. Uma pesquisa de 2026 mostra como a Serra do Mar e o terreno do litoral pesaram nos debates políticos sobre a construção da Estrada de Ferro Paranaguá-Curitiba (1870-1885).",
     "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 18h. Fins de semana, das 10h às 16h, conforme informação publicada em julho de 2025.",
     "tempoVisita": "30 min",
@@ -5851,7 +5850,7 @@
       -24.7881
     ],
     "endereco": "Rua Padre Nicolau Baltazar, 147 — Centro, Castro",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Igreja matriz de Castro. Segundo Liccardo e Piekarz, a matriz de Santana do Iapó liga-se à fazenda dos carmelitas, e a Fazenda Capão Alto é o marco da fundação da cidade.",
     "horarios": "Missas aos sábados às 18h e aos domingos às 9h e 19h. Combine a visita escolar à parte.",
     "tempoVisita": "30 min",
@@ -5876,7 +5875,7 @@
       -25.76846
     ],
     "endereco": "Rua XV de Novembro, 67 — Centro Histórico, Lapa",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Casa do Centro Histórico da Lapa que abriga a Casa do Patrimônio da Lapa. Num estudo de 2013, foi o prédio que melhor explicava a história ao visitante, entre três prédios comparados.",
     "horarios": "Terça a domingo, das 9h às 12h e das 13h às 17h, exceto no último domingo do mês.",
     "tempoVisita": "1h",
@@ -5932,7 +5931,7 @@
       -25.42697
     ],
     "endereco": "Centro urbano de Palmeira — referência documental (pino no centro do município, não marca um imóvel)",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Palmeira passou a lembrar a Colônia Cecília em três momentos: o centenário (1990-1991), a criação da rota rural 'Caminhos da Cecília' (2003) e a inauguração do Memorial com a retomada da rota (2015-2016).",
     "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários do Memorial e da rota com a prefeitura.",
     "tempoVisita": "Leitura / 1h",
@@ -5988,7 +5987,7 @@
       -25.47546
     ],
     "endereco": "Rua Subestação de Enologia — Campo Largo",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Parque numa área antiga de Campo Largo, onde funcionaram os primeiros engenhos hidráulicos de erva-mate, segundo o texto da prefeitura no portal Viaje Paraná.",
     "horarios": "A prefeitura informa abertura diária das 7h às 19h. Confirme em dias de evento.",
     "tempoVisita": "1h",
@@ -6043,7 +6042,7 @@
       -25.32411
     ],
     "endereco": "Rua Domingos Scucato, 1350 — Almirante Tamandaré",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Parque com 220 ha de floresta nativa, lagos, trilhas e centro de eventos, segundo o livro Curitiba Açu (2024).",
     "horarios": "O guia de Curitiba informa abertura diária das 6h às 19h. Confirme o horário, sobretudo às segundas.",
     "tempoVisita": "1h30",
@@ -6184,7 +6183,7 @@
       -25.07484
     ],
     "endereco": "Prudentópolis (localização pelo OpenStreetMap, 'Salto São João')",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Cachoeira protegida como Monumento Natural, um dos principais pontos de visitação de Prudentópolis. O município tem mais de 100 cachoeiras catalogadas, segundo Rogoski.",
     "horarios": "Quarta a segunda, das 9h às 16h.",
     "tempoVisita": "1h30",
@@ -6209,14 +6208,12 @@
       -25.21425
     ],
     "endereco": "Rua Cândido de Abreu, Prudentópolis (localização pelo OpenStreetMap)",
-    "anoMarco": "None",
+    "anoMarco": "",
     "resumo": "Museu de Prudentópolis com acervo histórico, cultural e religioso, segundo o Viaje Paraná. A pesquisa de Hauresko, Gomes e Gomes (2016) cita o museu ao tratar da paisagem e do território ucraíno-brasileiro do município.",
-    "horarios": "O cadastro do Ibram informa segunda a sexta, das 8h30 às 11h30 e das 14h30 às 17h. Fins de semana e feriados, das 8h30 às 11h30.",
+    "horarios": "O acervo está fechado para visitação por obras de ampliação e reforma (Museu do Milênio, e-mail de 14/12/2026). A loja de souvenirs e artesanato, a orientação aos peregrinos do Caminho de São Miguel Arcanjo e o agendamento de visitas à Igreja São Josafat funcionam de segunda a sexta, das 8h às 12h e das 13h às 17h, e aos sábados, das 8h às 12h; em feriados, consulte antes.",
     "tempoVisita": "1h",
-    "acesso": "Confirmar abertura e valores",
-    "momentos": [
-      "chuva"
-    ],
+    "acesso": "Acervo fechado para reforma; loja e atendimento abertos",
+    "momentos": [],
     "ods": [
       "ODS4",
       "ODS10",
