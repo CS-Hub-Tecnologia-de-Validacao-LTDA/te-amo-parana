@@ -8292,5 +8292,277 @@
     ],
     "curadoria": "patrimonio-publico",
     "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "fnx-casa-da-cultura",
+    "nome": "Centro Cultural Acyr José Correia (Casa da Cultura)",
+    "nomeCurto": "Casa da Cultura",
+    "cidade": "Fênix",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "cultura",
+    "coords": [
+      -51.97849,
+      -23.91354
+    ],
+    "endereco": "Rua Pedro Livon — Fênix (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Centro cultural conhecido como Casa da Cultura. Segundo o portal Viaje Paraná, em frente há uma fonte de luz com o símbolo da cidade, a ave fênix.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "noite"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "fnx-paroquia-divino-espirito-santo",
+    "nome": "Igreja Matriz — Paróquia Divino Espírito Santo",
+    "nomeCurto": "Matriz Divino Espírito Santo",
+    "cidade": "Fênix",
+    "regiao": "eixo-3-peabiru",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.97804,
+      -23.91316
+    ],
+    "endereco": "Alameda Pau d'Alho, na parte alta de Fênix (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Principal igreja católica da cidade, chamada Paróquia Divino Espírito Santo. Segundo a pesquisa de Polon (2013), foi construída numa das partes mais altas de Fênix.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mlt-matriz-sagrado-coracao",
+    "nome": "Igreja Matriz Sagrado Coração de Jesus (rito ucraniano)",
+    "nomeCurto": "Matriz Sagrado Coração",
+    "cidade": "Mallet",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.82276,
+      -25.88723
+    ],
+    "endereco": "Rua Tiradentes — Centro, Mallet (localização pelo OpenStreetMap)",
+    "anoMarco": "1941",
+    "resumo": "Matriz da paróquia ucraniano-católica de Mallet, no Centro. Segundo a Metropolia ucraniana, a paróquia foi criada em 27/12/1941.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "domingo"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mlt-santuario-rosario-rio-claro",
+    "nome": "Santuário Nossa Senhora do Rosário (Rio Claro do Sul)",
+    "nomeCurto": "Santuário do Rosário",
+    "cidade": "Mallet",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.68075,
+      -25.95162
+    ],
+    "endereco": "Rio Claro do Sul, Mallet, a cerca de 9 km de estrada de chão a partir da BR-476 (localização pelo OpenStreetMap)",
+    "anoMarco": "1997",
+    "resumo": "Igreja centenária que se tornou santuário em 1997, segundo o portal Viaje Paraná. A Diocese de União da Vitória faz ali uma romaria anual em outubro.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cbe-igreja-matriz-santo-antonio",
+    "nome": "Igreja Matriz Santo Antônio (Cambé)",
+    "nomeCurto": "Matriz Santo Antônio",
+    "cidade": "Cambé",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.28016,
+      -23.27935
+    ],
+    "endereco": "Rua Espanha, 289 — Centro, Cambé (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Igreja Matriz Santo Antônio é a igreja do padroeiro de Cambé, festejado em 13 de junho. Segundo a prefeitura, a Festa de Santo Antônio chegou à 92ª edição em 2026 e é mais antiga que a própria emancipação do município.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "ivp-jardim-botanico",
+    "nome": "Parque Ambiental Jardim Botânico",
+    "nomeCurto": "Jardim Botânico",
+    "cidade": "Ivaiporã",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "natureza",
+    "coords": [
+      -51.68014,
+      -24.24386
+    ],
+    "endereco": "Área que liga os bairros ao Centro de Ivaiporã (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Parque de lazer e esporte que, segundo o portal Viaje Paraná, integra os bairros e o Centro de Ivaiporã.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "ivp-lago-das-flores",
+    "nome": "Lago das Flores",
+    "nomeCurto": "Lago das Flores",
+    "cidade": "Ivaiporã",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "lazer",
+    "coords": [
+      -51.67688,
+      -24.24013
+    ],
+    "endereco": "Lago das Flores — Ivaiporã (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Lago urbano com iluminação, calçamento e pista de caminhada de cerca de 1,2 mil metros, segundo o portal Viaje Paraná (2019).",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo",
+      "criancas",
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "ivp-praca-manoel-teodoro",
+    "nome": "Praça Manoel Teodoro da Rocha",
+    "nomeCurto": "Praça M. Teodoro da Rocha",
+    "cidade": "Ivaiporã",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "lazer",
+    "coords": [
+      -51.6716,
+      -24.24291
+    ],
+    "endereco": "Praça Manoel Teodoro da Rocha — Ivaiporã (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça listada entre os lugares mais visitados de Ivaiporã, segundo o portal Viaje Paraná. O nome homenageia o primeiro prefeito da cidade.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pit-museu-francisco-bobato",
+    "nome": "Museu Municipal Francisco Bobato e Marco Geodésico",
+    "nomeCurto": "Museu Francisco Bobato",
+    "cidade": "Pitanga",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "cultura",
+    "coords": [
+      -51.7596,
+      -24.75746
+    ],
+    "endereco": "Praça Vinte e Oito de Janeiro, ao lado do Marco Geodésico — Pitanga (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Museu com peças sobre a origem e a evolução de Pitanga, ao lado do Marco Geodésico, segundo o portal Viaje Paraná. O marco é reconhecido por lei como Marco Geodésico Histórico do Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pit-parque-do-lago",
+    "nome": "Parque do Lago",
+    "nomeCurto": "Parque do Lago",
+    "cidade": "Pitanga",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "lazer",
+    "coords": [
+      -51.76777,
+      -24.76811
+    ],
+    "endereco": "Parque do Lago — Pitanga (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Parque com pista de caminhada, parquinho e centro de convenções, segundo o portal Viaje Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   }
 ]
