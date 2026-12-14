@@ -1,10 +1,10 @@
 {
-  "versao": "Rede de 79 cidades · atualização de 11/12/2026",
+  "versao": "Rede de 87 cidades · atualização de 14/12/2026",
   "resumo": {
-    "cidades": 79,
+    "cidades": 87,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 79
+    "cidadesNoMapa": 87
   },
   "papeis": {
     "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
@@ -83,7 +83,8 @@
         "Telêmaco Borba",
         "Porto Amazonas",
         "Jaguariaíva",
-        "Arapoti"
+        "Arapoti",
+        "Piraí do Sul"
       ]
     },
     {
@@ -92,7 +93,8 @@
       "cidadesDaRede": [
         "Foz do Iguaçu",
         "Guaíra",
-        "Marechal Cândido Rondon"
+        "Marechal Cândido Rondon",
+        "Santa Helena"
       ]
     },
     {
@@ -151,7 +153,9 @@
         "Paranaguá",
         "Antonina",
         "Morretes",
-        "Guaraqueçaba"
+        "Guaraqueçaba",
+        "Pontal do Paraná",
+        "Matinhos"
       ]
     },
     {
@@ -162,7 +166,8 @@
         "Rolândia",
         "Arapongas",
         "Cambé",
-        "Ibiporã"
+        "Ibiporã",
+        "Porecatu"
       ]
     },
     {
@@ -174,7 +179,8 @@
         "Ibaiti",
         "Wenceslau Braz",
         "Santa Mariana",
-        "Tomazina"
+        "Tomazina",
+        "Cambará"
       ]
     },
     {
@@ -203,7 +209,8 @@
         "Almirante Tamandaré",
         "Cerro Azul",
         "Mandirituba",
-        "Quatro Barras"
+        "Quatro Barras",
+        "Rio Negro"
       ]
     },
     {
@@ -242,7 +249,8 @@
         "Pato Branco",
         "Dois Vizinhos",
         "Palmas",
-        "Clevelândia"
+        "Clevelândia",
+        "Capanema"
       ]
     }
   ],
@@ -282,6 +290,24 @@
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 25
+    },
+    {
+      "nome": "Matinhos",
+      "eixo": 1,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Pontal do Paraná",
+      "eixo": 1,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Ponta Grossa",
@@ -381,6 +407,24 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 16
+    },
+    {
+      "nome": "Piraí do Sul",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Rio Negro",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Wenceslau Braz",
@@ -599,6 +643,15 @@
       "trabalhos": 16
     },
     {
+      "nome": "Cambará",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Marialva",
       "eixo": 5,
       "papel": "parada",
@@ -615,6 +668,15 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 9
+    },
+    {
+      "nome": "Porecatu",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 3
     },
     {
       "nome": "Santa Mariana",
@@ -725,6 +787,15 @@
       "trabalhos": 19
     },
     {
+      "nome": "Capanema",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Clevelândia",
       "eixo": 6,
       "papel": "parada",
@@ -741,6 +812,15 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 11
+    },
+    {
+      "nome": "Santa Helena",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Colombo",
