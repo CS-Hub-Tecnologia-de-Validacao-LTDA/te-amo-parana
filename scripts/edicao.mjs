@@ -22,6 +22,9 @@ import {
 import { cidadeSlug } from './bussola.mjs';
 import assert from 'node:assert/strict';
 
+// Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo.
+const PULAR = '<a class="pular-conteudo" href="#edicao">Pular para o conteúdo</a>';
+
 const ler = n => JSON.parse(readFileSync('src/data/' + n + '.json', 'utf8'));
 const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const xmlEsc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
@@ -96,7 +99,7 @@ async function publicar(
   if (estilo) doc = doc.replace('</head>', () => `    <link rel="stylesheet" href="${h(estilo)}" />\n  </head>`);
   if (jsonLd) doc = doc.replace('</head>', () => `    ${scriptJsonLd(jsonLd)}\n  </head>`);
   if (html) {
-    doc = doc.replace(/<body>[\s\S]*?<\/body>/, () => '<body>' + html + '</body>');
+    doc = doc.replace(/<body>[\s\S]*?<\/body>/, () => '<body>' + (html.includes('id="edicao"') ? PULAR : '') + html + '</body>');
     assert(!doc.includes('id="app"'));
   } else {
     doc = doc.replace('</head>', `    <meta name="destino" content="${h(destino)}" />\n  </head>`)
