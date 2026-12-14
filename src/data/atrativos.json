@@ -6417,10 +6417,12 @@
     "endereco": "Rua Márcia Figueiredo Alves Pereira (Estrada da APAE), s/n, às margens da BR-369 — Ibiporã (pino na portaria, pelo plano de prevenção a incêndios do IAT)",
     "anoMarco": "1980",
     "resumo": "Parque de cerca de 74 ha, remanescente de terras devolutas da antiga Concessão Beltrão. Virou parque estadual em 1980 pela Lei Estadual 2.301, e o Decreto 3.741 (2012) o ajustou ao SNUC.",
-    "horarios": "Quarta a segunda, das 8h às 16h30 para as trilhas. O portão fecha às 17h.",
+    "horarios": "Quarta a segunda, das 8h às 16h30 para as trilhas. O portão fecha às 17h. Horário confirmado pela gestão do parque (IAT) por e-mail em 14/12/2026.",
     "tempoVisita": "1h30",
-    "acesso": "Cadastro na chegada",
-    "momentos": [],
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
     "ods": [
       "ODS4",
       "ODS15"
@@ -6430,7 +6432,8 @@
     "fotoPrincipal": "ibp-parque-ibipora",
     "fotosExtras": [
       "ibp-mata-ibipora"
-    ]
+    ],
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "adr-chumbo-vila-mota-leitura",
