@@ -8011,5 +8011,283 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "grq-igreja-bom-jesus-perdoes",
+    "nome": "Igreja do Senhor Bom Jesus dos Perdões",
+    "nomeCurto": "Igreja Bom Jesus dos Perdões",
+    "cidade": "Guaraqueçaba",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.32941,
+      -25.29836
+    ],
+    "endereco": "Rua Major Domingos Nascimento — Rocio, Guaraqueçaba, ao pé do Morro do Quitumbê (localização pelo OpenStreetMap)",
+    "anoMarco": "1838",
+    "resumo": "Igreja de pedra no centro de Guaraqueçaba. Segundo o portal Viaje Paraná, é a primeira construção da cidade, de 1838, e tem o altar em forma de barco sobre uma base em forma de peixe.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "grq-morro-quitumbe",
+    "nome": "Morro do Quitumbê (trilha e mirante)",
+    "nomeCurto": "Morro do Quitumbê",
+    "cidade": "Guaraqueçaba",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "natureza",
+    "coords": [
+      -48.32683,
+      -25.2933
+    ],
+    "endereco": "Centro de Guaraqueçaba; a trilha começa ao lado da Igreja do Senhor Bom Jesus dos Perdões (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Pequeno morro no centro da cidade, com vista para a baía e para Guaraqueçaba, segundo o portal Viaje Paraná. A trilha passa por vegetação nativa e começa ao lado da igreja.",
+    "horarios": "Confirmar condições da trilha com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "grq-ponta-do-morretes",
+    "nome": "Ponta do Morretes (orla histórica)",
+    "nomeCurto": "Ponta do Morretes",
+    "cidade": "Guaraqueçaba",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.33134,
+      -25.2994
+    ],
+    "endereco": "Ponta do Morretes, na orla da baía, junto ao antigo mercado municipal — Guaraqueçaba (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Conjunto de construções históricas em meia-lua, de frente para a baía, segundo o portal Viaje Paraná. Muitas viraram restaurantes e lanchonetes, e há um deck ao lado do antigo mercado municipal.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "gtb-morro-do-cristo",
+    "nome": "Morro do Cristo",
+    "nomeCurto": "Morro do Cristo",
+    "cidade": "Guaratuba",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "natureza",
+    "coords": [
+      -48.56157,
+      -25.88944
+    ],
+    "endereco": "Praia do Brejatuba, Guaratuba (localização pelo OpenStreetMap)",
+    "anoMarco": "1953",
+    "resumo": "Mirante natural de 38 metros de altura na Praia do Brejatuba, com vista para o oceano Atlântico. No alto fica uma estátua do Cristo de 8,30 metros, inaugurada em 1953, segundo reportagem do Bem Paraná.",
+    "horarios": "Confirmar horários e se a obra já terminou com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "crb-matriz-imaculada-conceicao",
+    "nome": "Igreja Matriz Imaculada Conceição",
+    "nomeCurto": "Matriz Imaculada Conceição",
+    "cidade": "Carambeí",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.11045,
+      -24.95039
+    ],
+    "endereco": "Rua Águas Marinhas, 68 — Vila Nova Holanda, Carambeí (localização pelo OpenStreetMap)",
+    "anoMarco": "1976",
+    "resumo": "Matriz católica de Carambeí. Segundo a Diocese de Ponta Grossa, a capela começou em 1966 e a igreja definitiva, erguida pelos moradores com apoio da Cooperativa Batavo, virou matriz e paróquia em 2 de maio de 1976.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "crb-moinho-do-artesao",
+    "nome": "Moinho do Artesão",
+    "nomeCurto": "Moinho do Artesão",
+    "cidade": "Carambeí",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "cultura",
+    "coords": [
+      -50.13281,
+      -24.93927
+    ],
+    "endereco": "Avenida dos Pioneiros, Carambeí (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Réplica de moinho holandês na Avenida dos Pioneiros que abriga a Associação dos Artesãos, com venda de artesanato, doces e bolachas holandesas, segundo o portal Viaje Paraná e o Bem Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "pal-praca-bom-jesus",
+    "nome": "Praça Bom Jesus",
+    "nomeCurto": "Praça Bom Jesus",
+    "cidade": "Palmas",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "lazer",
+    "coords": [
+      -51.99208,
+      -26.48373
+    ],
+    "endereco": "Centro de Palmas (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça do centro de Palmas onde, segundo o portal Viaje Paraná, acontece a Feira do Artesanato aos sábados e domingos.",
+    "horarios": "Espaço público. Confirmar dias da feira com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "domingo"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pis-flona-pirai-do-sul",
+    "nome": "Floresta Nacional de Piraí do Sul",
+    "nomeCurto": "Flona de Piraí do Sul",
+    "cidade": "Piraí do Sul",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -49.91946,
+      -24.58045
+    ],
+    "endereco": "Bairro Machadinho, Piraí do Sul (unidade federal que se estende também por Castro) (localização pelo OpenStreetMap)",
+    "anoMarco": "2004",
+    "resumo": "Unidade de conservação federal criada por decreto de 2 de junho de 2004 e administrada pelo ICMBio, segundo o Cadastro Nacional de Unidades de Conservação. O portal Viaje Paraná cita araucárias, aves, mamíferos ameaçados e trilhas guiadas.",
+    "horarios": "Visitação a confirmar com o ICMBio antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "rng-paroquia-bom-jesus-da-coluna",
+    "nome": "Igreja da Paróquia Senhor Bom Jesus da Coluna",
+    "nomeCurto": "Igreja Bom Jesus da Coluna",
+    "cidade": "Rio Negro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.79998,
+      -26.10702
+    ],
+    "endereco": "Rua Comendador Franco — Centro, Rio Negro (localização pelo OpenStreetMap)",
+    "anoMarco": "1859",
+    "resumo": "Igreja de estilo românico, segundo o portal Viaje Paraná. A versão em inglês do portal conta que, em 1859, a construção original foi transferida da margem esquerda do rio Negro para o local atual.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "tb-matriz-nossa-senhora-de-fatima",
+    "nome": "Igreja Matriz Nossa Senhora de Fátima",
+    "nomeCurto": "Matriz N. Sra. de Fátima",
+    "cidade": "Telêmaco Borba",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.6205,
+      -24.32989
+    ],
+    "endereco": "Av. Presidente Kennedy, 1 — Centro, Telêmaco Borba (localização pelo OpenStreetMap)",
+    "anoMarco": "1960",
+    "resumo": "Matriz do centro de Telêmaco Borba, ao lado de um bosque, com arquitetura moderna e vidros azulados, segundo o portal Viaje Paraná. Segundo a Diocese de Ponta Grossa, um decreto de 30 de janeiro de 1960 separou a paróquia da de Harmonia e elevou a igreja a matriz.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "tb-praca-horacio-klabin",
+    "nome": "Praça Dr. Horácio Klabin",
+    "nomeCurto": "Praça Horácio Klabin",
+    "cidade": "Telêmaco Borba",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "lazer",
+    "coords": [
+      -50.62247,
+      -24.33028
+    ],
+    "endereco": "Praça Dr. Horácio Klabin — Centro, Telêmaco Borba (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça do centro de Telêmaco Borba onde, segundo a Secretaria de Estado do Turismo, funciona o Departamento de Turismo da Secretaria municipal de Cultura e Turismo.",
+    "horarios": "Espaço público; o atendimento de turismo tem horário próprio, a confirmar com a prefeitura.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
   }
 ]
