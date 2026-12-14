@@ -234,7 +234,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         <h1>${h(t.nome)}</h1>
         <p class="hub-lead">Um dos 18 territórios listados na página oficial <a href="${h(redeParana.fonteTerritorios.url)}" target="_blank" rel="noopener">${h(redeParana.fonteTerritorios.titulo)} ↗</a>, reunindo ${t.municipiosNaPagina} municípios na fonte estadual e ${t.cidadesDaRede.length} ${t.cidadesDaRede.length === 1 ? 'cidade mapeada' : 'cidades mapeadas'} nesta rede.${t.situacao ? ` Nota da fonte: ${h(t.situacao)}.` : ''}</p>
         <div class="hub-acoes">
-          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 243 lugares</a>
+          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 244 lugares</a>
           <a class="hub-btn-sec" href="${BASE}/sobre/">Fontes e recorte territorial</a>
         </div>
       </header>
@@ -354,7 +354,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/agenda-2030/`;
     const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Como o atlas Te Amo Paraná conecta 243 lugares, 79 cidades e 1109 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
+    const desc = 'Como o atlas Te Amo Paraná conecta 244 lugares, 79 cidades e 1109 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
@@ -405,14 +405,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 243 lugares, 79 cidades e metodologia de Eliane Candoti.';
+    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 244 lugares, 79 cidades e metodologia de Eliane Candoti.';
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 79 cidades mapeadas, 243 lugares, 159 fotografias sob licença aberta e 1.109 trabalhos acadêmicos para a escola.</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 79 cidades mapeadas, 244 lugares, 159 fotografias sob licença aberta e 1.109 trabalhos acadêmicos para a escola.</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>

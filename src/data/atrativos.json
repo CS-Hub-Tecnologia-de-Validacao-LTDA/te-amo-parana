@@ -7171,5 +7171,29 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "atm-antiga-prefeitura",
+    "nome": "Antiga Prefeitura de Almirante Tamandaré (Biblioteca Municipal Dr. Harley Clóvis Stocchero)",
+    "nomeCurto": "Antiga Prefeitura",
+    "cidade": "Almirante Tamandaré",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.29408,
+      -25.30709
+    ],
+    "endereco": "Rua Cel. João Cândido de Oliveira, 268 — Centro, Almirante Tamandaré (endereço segundo a Coordenação do Patrimônio Cultural do Paraná; localização pelo OpenStreetMap)",
+    "anoMarco": "1916",
+    "resumo": "Chalé cuja obra começou em 1912 e que foi inaugurado em 26 de março de 1916, segundo a Coordenação do Patrimônio Cultural do Paraná. É tombado pelo Estado desde 25/03/1994 e, depois da construção da nova prefeitura, passou a abrigar a Casa de Cultura Municipal.",
+    "horarios": "A fonte não informa horários. Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
