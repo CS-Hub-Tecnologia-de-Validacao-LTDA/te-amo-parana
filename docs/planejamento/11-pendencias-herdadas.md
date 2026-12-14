@@ -55,6 +55,14 @@ Pesquisados, com fonte, mas sem ponto cujo nome bata com a fonte (regra 6). Tent
 
 17. Na pasta "Team Olondrina — Expansão Paraná" estão os documentos de pendências das rodadas de 11/12/2026 ("Pendências da rede de 79 cidades", "Pendências v2", "Roteiro de conferência"). Reler e trazer para esta lista o que ainda não foi feito. Não mexer nos documentos antigos (regra 19).
 
+### Textos do site com a narrativa antiga
+
+18. Textos do site que ainda falam em implantação "por fases" de eixos ou nas "10 maiores cidades" como portas de entrada, o que contradiz o [Norte](../NORTE.md). Alinhar num PR de site, com o texto novo dizendo que a rede cresce por ondas de pesquisa e que cada município entra pelas próprias pesquisas ou pelas da região:
+    - `src/components/EscolaEixosModal.ts`, perto da linha 293 ("em implantação por fases", "Fase 1: Eixos 5 e 2; Fases 2 a 4") e da linha 677 ("As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases");
+    - `src/components/PortfolioComturModal.ts`, perto das linhas 188 e 189 ("Implantação por fases", "Fase 1 …");
+    - selo das páginas de eixo em `scripts/hubs.mjs` (linha 179, `faseLabel`), que vem de `src/data/regioes.json`; as cidades em `src/data/rede-parana.json` também têm o campo `fase` (e `papel`, como "trecho"), herdado da mesma narrativa. Decidir no PR se o campo sai dos dados ou só deixa de aparecer.
+    Critério: nenhuma página gerada e nenhum painel mostra "Fase 1" a "Fase 4" nem "10 maiores cidades"; os testes passam.
+
 ## Riscos
 
 - Pendência repetida em duas frentes. Mitigação: cada item aponta para uma frente só.

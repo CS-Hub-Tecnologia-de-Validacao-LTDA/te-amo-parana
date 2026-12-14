@@ -1,5 +1,7 @@
 # Relatório de Sondagem XR Aberta — Te Amo Paraná (Expansão Estadual v2.0)
 
+> **Registro histórico de 11/12/2026.** Este relatório descreve a rede daquele dia (32 cidades, 7 eixos) e usa a numeração antiga dos eixos, como "4 · Norte Verde", "5 · Oeste" e "6 · Sudoeste". Hoje a rede usa 9 eixos e cresce por ondas de pesquisa. Para o rumo atual, leia [NORTE.md](NORTE.md); para os números de hoje, [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md). Os achados técnicos sobre fotos 360° abertas continuam úteis, mas as contagens de cidades, lugares e eixos abaixo estão superadas.
+
 Gerado em: `2026-12-11` via [`scripts/sondar-xr-aberto.mjs`](../scripts/sondar-xr-aberto.mjs) + sondagem estadual das 32 cidades em repositórios abertos + inspeção visual individual de todas as prévias.
 
 ## Resumo Executivo (Custo Recorrente R$ 0 · 0 B no Boot)
