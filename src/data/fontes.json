@@ -68,7 +68,7 @@
     "categoria": "bibliografia",
     "titulo": "Levantamento de 1109 Trabalhos Catalogados (Universidades, INPI e arquivos públicos)",
     "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), além de registros do INPI",
-    "descricao": "Levantamento de 1109 registros de pesquisa e recortes catalogados nos 78 municípios da rede e no recorte regional Oeste do Paraná (Londrina tem base própria no Te Amo Londrina): 914 prontos para uso (332 texto-base + 582 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 182 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
+    "descricao": "Levantamento de 1109 registros de pesquisa e recortes catalogados em 78 das 79 cidades da rede e no recorte regional Oeste do Paraná (Londrina, a 79ª cidade, tem base própria no Te Amo Londrina): 914 prontos para uso (332 texto-base + 582 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 182 marcados em conferência (cujos dados não são publicados como fato). Acessíveis diretamente na aba \"Para a escola\"."
   },
   {
     "id": "territorios-turismo-pr",
@@ -81,9 +81,9 @@
   {
     "id": "agenda-2030-onu",
     "categoria": "bibliografia",
-    "titulo": "Agenda 2030 da ONU — Objetivos de Desenvolvimento Sustentável (ODS 4, 8, 10, 11, 12 e 15)",
+    "titulo": "Agenda 2030 da ONU — Objetivos de Desenvolvimento Sustentável (ODS 4, 8, 10, 11, 12, 15 e 17)",
     "autoria": "Organização das Nações Unidas (ONU Brasil)",
-    "descricao": "Enquadramento unificado adotado em todo o guia — com destaque para o ODS 4 (Educação de Qualidade) junto aos ODS 8, 10, 11, 12 e 15 — para educação patrimonial, memória negra e indígena, conservação ambiental e turismo responsável.",
+    "descricao": "Enquadramento unificado adotado em todo o guia — com destaque para o ODS 4 (Educação de Qualidade) junto aos ODS 8, 10, 11, 12, 15 e 17 — para educação patrimonial, memória negra e indígena, conservação ambiental e turismo responsável.",
     "url": "https://brasil.un.org/pt-br/sdgs"
   }
 ]
