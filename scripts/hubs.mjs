@@ -66,7 +66,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   const eixoEscolaPorNumero = new Map(eixosEscola.eixos.map(e => [e.numero, e]));
   const ibgePorNome = new Map(municipios.map(m => [m.nome, m.id]));
 
-  // 1. 87 Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
+  // 1. 102 Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
   for (const cid of redeParana.cidades) {
     const slug = cidadeSlug(cid.nome);
     const reg = regiaoPorNumero.get(cid.eixo);
@@ -234,7 +234,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         <h1>${h(t.nome)}</h1>
         <p class="hub-lead">Um dos 18 territórios listados na página oficial <a href="${h(redeParana.fonteTerritorios.url)}" target="_blank" rel="noopener">${h(redeParana.fonteTerritorios.titulo)} ↗</a>, reunindo ${t.municipiosNaPagina} municípios na fonte estadual e ${t.cidadesDaRede.length} ${t.cidadesDaRede.length === 1 ? 'cidade mapeada' : 'cidades mapeadas'} nesta rede.${t.situacao ? ` Nota da fonte: ${h(t.situacao)}.` : ''}</p>
         <div class="hub-acoes">
-          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 256 lugares</a>
+          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 276 lugares</a>
           <a class="hub-btn-sec" href="${BASE}/sobre/">Fontes e recorte territorial</a>
         </div>
       </header>
@@ -270,18 +270,18 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     });
   }
 
-  // 4. Hub /escola/ (9 sequências BNCC, 10 aulas com fotos, 5 cadernos 4º ano, 1137 estudos, PDFs)
+  // 4. Hub /escola/ (9 sequências BNCC, 10 aulas com fotos, 5 cadernos 4º ano, 1181 estudos, PDFs)
   {
     const url = `${SITE_URL}/escola/`;
     const capa = fotos.get('cwb-passeio-1900') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e 1137 trabalhos acadêmicos.';
+    const desc = 'Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e 1181 trabalhos acadêmicos.';
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Educação Pública · ODS 4 · Uso Não Comercial</span>
         <h1>Para a escola: o Paraná em aula</h1>
-        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e 1.137 referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
+        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e 1.181 referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
           <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
@@ -327,8 +327,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${eixosEscola.regrasPublicacao.map(regra => `<li><span>${h(regra)}</span></li>`).join('')}
         </ul>
       </section>
-      <section aria-label="1137 trabalhos acadêmicos por cidade">
-        <h2>Explorar o acervo por cidade (87 cidades da rede)</h2>
+      <section aria-label="1181 trabalhos acadêmicos por cidade">
+        <h2>Explorar o acervo por cidade (102 cidades da rede)</h2>
         <div class="hub-rodape-links">
           ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
         </div>
@@ -342,7 +342,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       url,
       tipo: 'LearningResource',
     });
-    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, 'ODS 4 · 9 eixos · 1137 estudos', capa, {
+    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, 'ODS 4 · 9 eixos · 1181 estudos', capa, {
       html,
       estilo,
       jsonLd,
@@ -354,7 +354,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/agenda-2030/`;
     const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Como o atlas Te Amo Paraná conecta 256 lugares, 87 cidades e 1137 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
+    const desc = 'Como o atlas Te Amo Paraná conecta 276 lugares, 102 cidades e 1181 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
@@ -373,7 +373,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${ods.map(o => {
             const relacionados = atrativos.filter(a => a.ods.includes(o.codigo));
             const notaQtd = o.codigo === 'ODS17'
-              ? 'Cessão gratuita Simprax → NCS; 87 cidades mapeadas, sem parceria formal'
+              ? 'Cessão gratuita Simprax → NCS; 102 cidades mapeadas, sem parceria formal'
               : `${relacionados.length} lugares mapeados no Paraná`;
             return `<article class="hub-card" id="ods-${o.numero}" style="--card-cor:${h(o.cor)}">
               <span class="hub-ods-badge" style="background:${h(o.cor)}">ODS ${o.numero}</span>
@@ -405,14 +405,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 256 lugares, 87 cidades e metodologia de Eliane Candoti.';
+    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 276 lugares, 102 cidades e metodologia de Eliane Candoti.';
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 87 cidades mapeadas, 256 lugares, 159 fotografias sob licença aberta e 1.137 trabalhos acadêmicos para a escola.</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 102 cidades mapeadas, 276 lugares, 159 fotografias sob licença aberta e 1.181 trabalhos acadêmicos para a escola.</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>
