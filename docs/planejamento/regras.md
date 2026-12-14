@@ -35,3 +35,10 @@ Valem para pessoas e agentes, em todas as frentes. Um agente deve receber este a
 17. Não entre em contato com ninguém, não preencha formulário, não faça login, não se inscreva em nada. Envio de e-mail só com o sim do Guilherme a cada mensagem.
 18. Se um site recusar acesso ou pedir prova de que você é humano, conte como tentado e siga. Não use cópias, caches, arquivos ou espelhos para contornar.
 19. No Drive, crie arquivos novos. Não mova, renomeie, apague nem compartilhe arquivos que já existem.
+
+## Escala e privacidade
+
+20. Um PR que mexe em `src/data/` por vez por arquivo. Quem chega depois atualiza a branch e roda o integrador de novo; nunca resolve conflito à mão dentro do JSON (frente 12).
+21. Todo trabalho de agente que vai virar dado do site fica no repositório, em `trabalho/`, no mesmo PR. Nada que o site use pode existir só na máquina de quem executou.
+22. Dados de pessoas: de pesquisadores, só o que é profissional e público. Nenhum dado de pessoa comum (telefone, e-mail pessoal, endereço de casa). Foto em que alguém aparece de forma reconhecível só entra com autorização escrita de quem cedeu a foto; na dúvida, fica de fora.
+23. Quando uma frente esbarrar numa decisão listada em [decisoes.md](decisoes.md) que ainda está aberta, faça o resto e pare ali. Não escolha no lugar do Guilherme.

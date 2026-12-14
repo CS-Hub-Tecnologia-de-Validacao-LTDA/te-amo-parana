@@ -10,6 +10,9 @@ Cole no corpo do PR e marque cada item.
 - [ ] Nenhuma palavra proibida (regra 8) e nenhuma URL com `parana.pr.gov.br` (regra 13).
 - [ ] Nenhuma dependência nova e nenhum teste afrouxado; só constantes de contagem mudaram (regra 14).
 - [ ] `node --test tests/*.test.mjs` passou local (os 7 que pedem build passam no CI).
+- [ ] Nenhum outro PR aberto mexe nos mesmos arquivos de `src/data/` (frente 12, passo 5). Se houver, esperar e atualizar a branch a partir da `main`.
+- [ ] Todos os lugares que mostram contagem (página inicial, `/escola/`, imagem de compartilhamento, textos fixos) batem com os números novos.
+- [ ] A saída dos agentes e o relatório estão em `trabalho/ondas/onda-N/` no mesmo PR.
 
 ## Corpo do PR
 
@@ -23,4 +26,5 @@ Cole no corpo do PR e marque cada item.
 - [ ] CI `verificar` verde e publicação da Cloudflare Pages concluída.
 - [ ] 3 páginas conferidas no ar com `?v=<data>`.
 - [ ] Linha de estado atualizada no arquivo da frente (`Estado: … (PR #N)`).
-- [ ] Números atualizados em `00-estado-atual.md`, se mudaram.
+- [ ] Números atualizados em `00-estado-atual.md` e em [placar.md](../placar.md), se mudaram.
+- [ ] Se algo errado aparecer no ar: reverter o PR inteiro (frente 12, passo 9) e reabrir a onda, em vez de consertar no ar item por item.

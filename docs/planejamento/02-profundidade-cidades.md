@@ -18,7 +18,10 @@ Fazer cada página de cidade falar melhor do lugar do que qualquer outro site do
 | Fichas sem acessibilidade descrita | 305 de 322 |
 | Fichas sem foto principal | 200 de 322 |
 
-Londrina com 0 `pronto` precisa ser olhada primeiro: o acervo dela pode estar no Team Olondrina e não ter sido ligado a `porCidade`.
+Os dois casos de zero têm causas diferentes, conferidas em 14/12/2026:
+
+- **Londrina não tem nenhuma entrada** em `porCidade` de `eixos-escola.json`. Não é falta de pesquisa: a cidade com mais pesquisa do Norte ficou sem ligação ao acervo. O conteúdo do Team Olondrina pode ser a fonte, mas cada trabalho tem de ser reaberto e lido antes de virar `pronto`.
+- **Fazenda Rio Grande tem 18 trabalhos** em `porCidade`, 14 `complementar` e 4 `conferir`, nenhum `pronto`. Basta reabrir os 4 `conferir` e os complementares mais promissores.
 
 ## Critério de pronto da frente
 
@@ -32,7 +35,7 @@ Londrina com 0 `pronto` precisa ser olhada primeiro: o acervo dela pode estar no
 
 ### A. Texto de cada cidade
 
-1. **Texto para as 108 cidades do mapa.** Para cada cidade, um agente lê os trabalhos `pronto` dela em `eixos-escola.json` (abrindo os links, não só o campo `tx`) e escreve 3 a 5 frases de guia escolar, citando a autoria. Saída em `ondas/profundidade/textos_<grupo>.json`, 12 cidades por grupo. Critério: cada frase aponta para um trabalho lido; nada de horário, preço ou superlativo sem fonte.
+1. **Texto para as 108 cidades do mapa.** Para cada cidade, um agente lê os trabalhos `pronto` dela em `eixos-escola.json` (abrindo os links, não só o campo `tx`) e escreve 3 a 5 frases de guia escolar, citando a autoria. Saída em `trabalho/ondas/profundidade/textos_<grupo>.json`, 12 cidades por grupo. Critério: cada frase aponta para um trabalho lido; nada de horário, preço ou superlativo sem fonte.
 2. **Conferência cruzada.** Um segundo agente compara cada texto com os trabalhos citados e marca qualquer frase sem apoio. Frase sem apoio sai.
 3. **Integrar.** Acrescentar os textos em `leituras-cidades.json`. A página `/cidade/<slug>/` já mostra a seção quando o texto existe (`scripts/hubs.mjs`, linha 133), então não há código novo.
 4. **Fechar as 9 cidades curtas.** Mesmo processo da frente 01, passo 9, para chegar a 2 `pronto`. Londrina primeiro.
@@ -40,7 +43,7 @@ Londrina com 0 `pronto` precisa ser olhada primeiro: o acervo dela pode estar no
 ### B. Ligação aos eixos e às linhas temáticas
 
 5. **Linha temática por cidade.** Cada trabalho já tem o campo `l` (linha). Gerar para cada cidade as 1 a 3 linhas mais presentes e mostrar na página da cidade, com link para a página do eixo. Mudança pequena em `scripts/hubs.mjs`, sem dado novo.
-6. **Pergunta de estudo por cidade.** Para cada cidade, uma pergunta curta que a turma pode investigar, tirada das linhas temáticas de `eixos-escola.json` (`linhasTematicas[].pergunta`) e adaptada ao que as pesquisas da cidade contam. Campo novo `pergunta` em `leituras-cidades.json` (passa de texto para objeto `{texto, pergunta}`; ajustar `hubs.mjs` e o teste de integridade).
+6. **Pergunta de estudo por cidade.** Para cada cidade, uma pergunta curta que a turma pode investigar, tirada das linhas temáticas de `eixos-escola.json` (`linhasTematicas[].pergunta`) e adaptada ao que as pesquisas da cidade contam. Campo novo `pergunta` em `leituras-cidades.json` (passa de texto para objeto `{texto, pergunta}`; ajustar `hubs.mjs` e o teste de integridade). **Atenção à ordem:** essa mudança de formato quebra o integrador da frente 01. Fazer num PR só, que muda o formato, o `hubs.mjs`, o teste e o integrador juntos, e nunca com uma onda aberta.
 
 ### C. Roteiros
 

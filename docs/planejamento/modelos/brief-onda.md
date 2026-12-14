@@ -16,13 +16,13 @@ Você trabalha para Guilherme, que mantém um site público e educativo sobre o 
 5. Palavras proibidas em qualquer texto: "auditoria", "certificação de conformidade", "asseguração independente", "cidade-dormitório" e qualquer forma de "verificad..." (use "conferido").
 6. Nenhum link pode conter "parana.pr.gov.br" (o teste do site barra). Outros domínios .pr.gov.br (www.cultura.pr.gov.br, www.aen.pr.gov.br, www.iat.pr.gov.br, www.turismo.pr.gov.br) podem. www.viajeparana.com pode.
 7. Não entre em contato com ninguém, não preencha formulário, não faça login, não se inscreva em nada, não baixe e execute programas. Só leitura. Se um site recusar o acesso ou pedir verificação de "não sou um robô", conte como tentado e siga; não mexa na verificação e não use cópias, caches, arquivos ou espelhos para contornar.
-8. Não mexa em nenhum arquivo fora de ondas/onda-N/agents/. Não mexa nos arquivos de dados do site; a integração é outra etapa.
+8. Não mexa em nenhum arquivo fora de trabalho/ondas/onda-N/agents/. Não mexa nos arquivos de dados do site; a integração é outra etapa.
 9. Português do Brasil, frases curtas e completas, tom de guia escolar. Sem superlativos sem fonte; se a fonte disser, atribua ("segundo a pesquisa de X").
 10. Não adivinhe o gênero de ninguém; use o nome.
 11. Não afirme parceria, apoio ou aval de prefeitura, universidade ou órgão: o site não tem parceria formal com ninguém.
 
 ## A tarefa
-Você recebe ondas/onda-N/entrada_<GRUPO>.json com uma lista de municípios ainda fora da rede. Para cada um há o eixo, o prefixo de id, a região imediata do IBGE, um território turístico provável e, às vezes, títulos que já apareceram no acervo ("acervo_titulos_ja_vistos"). Esses títulos são só pista: podem ser de outra cidade com nome parecido (ex.: "Rondon" x "Marechal Cândido Rondon"). Confira tudo.
+Você recebe trabalho/ondas/onda-N/entrada_<GRUPO>.json com uma lista de municípios ainda fora da rede. Para cada um há o eixo, o prefixo de id, a região imediata do IBGE, um território turístico provável e, às vezes, títulos que já apareceram no acervo ("acervo_titulos_ja_vistos"). Esses títulos são só pista: podem ser de outra cidade com nome parecido (ex.: "Rondon" x "Marechal Cândido Rondon"). Confira tudo.
 
 ### A) Trabalhos (2 a 5 por cidade) — o principal
 Abra a página de cada trabalho (repositório, BDTD, SciELO, revista, editora). Confirme autoria, título, ano, instituição/veículo e que o OBJETO é o município ou um lugar dele (não basta citar de passagem; cuidado com homônimos). Pode trocar ou somar trabalhos melhores que achar (dissertação, tese, artigo em revista, livro de editora universitária, documento oficial de patrimônio). Grave cada um no formato do site:
@@ -58,7 +58,7 @@ Confira na página da região turística no Viaje Paraná (www.viajeparana.com) 
 Mais vale uma cidade com 2 ou 3 trabalhos "pronto" bem lidos do que muitos itens fracos. Lugar só se for bem documentado. Se a cidade não fechar 2 "pronto", diga claramente nas pendências.
 
 ## Saída
-Grave ondas/onda-N/agents/<GRUPO>.json (GRUPO = o nome do seu arquivo de entrada):
+Grave trabalho/ondas/onda-N/agents/<GRUPO>.json (GRUPO = o nome do seu arquivo de entrada):
 [{"cidade": "...", "leitura_cidade": "...", "territorio_conferido": "...", "territorio_fonte": "https://...", "trabalhos": [...formato A...], "lugares": [...], "pendencias": ["..."]}]
 Cada lugar:
 {
@@ -85,3 +85,5 @@ Não use o navegador remoto (outra etapa usa). Use WebSearch e WebFetch.
 Na resposta final, diga em poucas linhas, por cidade: quantos trabalhos (quantos "pronto") e quantos lugares, e qualquer dúvida séria.
 
 Grave o arquivo de saída aos poucos (depois de cada cidade), para não perder trabalho se a sessão cair.
+
+Limite de buscas: no máximo <LIMITE> buscas na web por município (sugestão: 6). Comece pelas fontes da lista acima, nessa ordem. Se a cota de busca acabar ou o limite for atingido, pare, grave o que já tem e escreva em "pendencias" o município e o ponto onde parou. Não chute para fechar a cidade.
