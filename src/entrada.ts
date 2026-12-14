@@ -48,6 +48,7 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
     document.head.prepend(base);
   }
   document.getElementById('edicao')?.remove();
+  document.querySelector<HTMLAnchorElement>('.pular-conteudo')?.setAttribute('href', '#painel-lateral');
   const app = document.getElementById('app')!;
   const carregando = document.createElement('div');
   carregando.className = 'preparar-guia';

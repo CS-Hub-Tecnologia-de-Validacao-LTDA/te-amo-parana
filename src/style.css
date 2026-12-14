@@ -2553,3 +2553,7 @@ a {
 
 .rede-municipio { display:flex; align-items:center; gap:6px; color:#174637; background:transparent; min-height:36px; padding:2px 5px; font-weight:700; font-size:.89rem; border:0; }
 .rede-municipio:hover { text-decoration:underline; }
+
+/* Link "Pular para o conteúdo": invisível até receber foco pelo teclado */
+.pular-conteudo{position:absolute;left:8px;top:-60px;z-index:10000;padding:10px 16px;background:#0f3d33;color:#fff;font-weight:600;border-radius:6px;text-decoration:none}
+.pular-conteudo:focus{top:8px;outline:3px solid #f2c14e;outline-offset:2px}
