@@ -361,7 +361,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       <header class="hub-cabeca">
         <span class="hub-selo">Agenda 2030 da ONU · Impacto Estadual NCS</span>
         <h1>Agenda 2030 no Paraná</h1>
-        <p class="hub-lead">Cada eixo territorial, ficha histórica e atividade escolar do Te Amo Paraná articula educação pública de qualidade, patrimônio, economia criativa, biodiversidade e parcerias institucionais sem fins lucrativos.</p>
+        <p class="hub-lead">Cada eixo territorial, ficha histórica e atividade escolar do Te Amo Paraná liga educação pública de qualidade, patrimônio, economia criativa e biodiversidade, em um projeto gratuito e sem fins lucrativos.</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}agenda-2030">Agenda 2030 no portal da NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}relato-de-impacto">Relato público de impacto ↗</a>
@@ -373,12 +373,12 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${ods.map(o => {
             const relacionados = atrativos.filter(a => a.ods.includes(o.codigo));
             const notaQtd = o.codigo === 'ODS17'
-              ? 'Base da cessão gratuita Simprax → NCS e da rede aberta em 79 municípios'
+              ? 'Cessão gratuita Simprax → NCS; 79 cidades mapeadas, sem parceria formal'
               : `${relacionados.length} lugares mapeados no Paraná`;
             return `<article class="hub-card" id="ods-${o.numero}" style="--card-cor:${h(o.cor)}">
               <span class="hub-ods-badge" style="background:${h(o.cor)}">ODS ${o.numero}</span>
               <h3>${h(o.titulo)}</h3>
-              <small>${h(o.metaTurismo)}</small>
+              <small>${h(o.metaTurismo)} <a href="https://brasil.un.org/pt-br/sdgs/${o.numero}" rel="noopener">Ver na ONU Brasil ↗</a></small>
               <p>${h(o.descricaoCurta)}</p>
               <p><strong>${h(notaQtd)}</strong></p>
               ${relacionados.length ? `<a class="hub-card-link" href="${BASE}/lugar/${h(relacionados[0].id)}/">Exemplo: ${h(relacionados[0].nomeCurto)} (${h(relacionados[0].cidade)}) →</a>` : `<a class="hub-card-link" href="${BASE}/sobre/">Ver governança aberta →</a>`}
