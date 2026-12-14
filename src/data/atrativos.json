@@ -8564,5 +8564,393 @@
     ],
     "curadoria": "patrimonio-publico",
     "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cbr-parques-alambari",
+    "nome": "Parques Ecológicos Alambari I e II",
+    "nomeCurto": "Parques Alambari",
+    "cidade": "Cambará",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -50.06826,
+      -23.04353
+    ],
+    "endereco": "Às margens de um pequeno córrego — Ignêz Panichi, Cambará (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, os Parques Ecológicos Alambari I e II são áreas verdes às margens de um pequeno córrego que ainda abastece o município, com visitação, esportes e eventos culturais.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS15",
+      "ODS11",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cbr-praca-miguel-dinizo",
+    "nome": "Praça Miguel Dinizo",
+    "nomeCurto": "Praça Miguel Dinizo",
+    "cidade": "Cambará",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.07463,
+      -23.04067
+    ],
+    "endereco": "Praça Doutor Miguel Dinizo — Ignêz Panichi, Cambará (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, a Praça Miguel Dinizo é um local histórico de Cambará, restaurado recentemente, com fonte luminosa e árvores centenárias.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS11",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cbe-parque-zezao",
+    "nome": "Parque Verdade (Parque Zezão)",
+    "nomeCurto": "Parque Zezão",
+    "cidade": "Cambé",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -51.27347,
+      -23.28307
+    ],
+    "endereco": "Região central de Cambé, em fundo de vale (localização pelo OpenStreetMap)",
+    "anoMarco": "2000",
+    "resumo": "O Parque Verdade, conhecido como Parque Zezão, foi inaugurado em 2000 e protege a nascente do Córrego Verdade, com cerca de 50 mil m² de mata nativa. Segundo a prefeitura, tem anfiteatro, pistas de caminhada, praças e brinquedos infantis.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "crl-ilha-do-ponciano",
+    "nome": "Ilha do Ponciano (Centro de Eventos e área de lazer)",
+    "nomeCurto": "Ilha do Ponciano",
+    "cidade": "Carlópolis",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "lazer",
+    "coords": [
+      -49.71305,
+      -23.41564
+    ],
+    "endereco": "PR-218, km 6, em direção à saída para Fartura (SP), a cerca de 300 m da área urbana de Carlópolis (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Ilha do Ponciano é o centro de eventos e lazer da cidade, às margens da represa de Chavantes, com pesca amadora, área de banho, pista de caminhada e ciclismo e áreas de piquenique. Segundo o Viaje Paraná, ali acontece a Frutfest, em setembro.",
+    "horarios": "Segundo o site de turismo da prefeitura, das 6h às 21h, todos os dias. Confirmar antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "domingo"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15",
+      "ODS8"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sar-igreja-matriz-gracas",
+    "nome": "Igreja Matriz Nossa Senhora das Graças (Sarandi)",
+    "nomeCurto": "Matriz N. Sra. das Graças",
+    "cidade": "Sarandi",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.87486,
+      -23.44364
+    ],
+    "endereco": "Rua Taí, junto à Praça Ipiranga — Centro, Sarandi (localização pelo OpenStreetMap)",
+    "anoMarco": "1978",
+    "resumo": "A Igreja Matriz Nossa Senhora das Graças fica no centro de Sarandi; segundo a prefeitura, o pátio do salão da matriz, na Praça Ipiranga, recebe a Feira do Produtor às quintas-feiras. Segundo o catálogo GCatholic, a paróquia foi criada em 30 de dezembro de 1978.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "sar-parque-ecologico-joao-paulo-ii",
+    "nome": "Parque Ecológico João Paulo II",
+    "nomeCurto": "Parque Ecológico",
+    "cidade": "Sarandi",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -51.8646,
+      -23.41841
+    ],
+    "endereco": "Final da Avenida Brasil, no fundo de vale do Jardim São José III — Sarandi (localização pelo OpenStreetMap)",
+    "anoMarco": "2014",
+    "resumo": "O Parque Ecológico fica no fundo de vale do Jardim São José III, no fim da Avenida Brasil. Em setembro de 2014 a prefeitura anunciou ali a instalação de uma estátua do Papa João Paulo II, e o parque passou a ser chamado Parque Ecológico João Paulo II.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS15",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "ach-parque-sao-francisco",
+    "nome": "Parque Municipal São Francisco de Assis (Horto Municipal)",
+    "nomeCurto": "Parque São Francisco",
+    "cidade": "Assis Chateaubriand",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -53.52611,
+      -24.40157
+    ],
+    "endereco": "Acesso pela Rua do Bosque, no vale do Córrego Baiano — Assis Chateaubriand (localização pelo OpenStreetMap)",
+    "anoMarco": "2001",
+    "resumo": "Parque municipal de preservação na área urbana, instituído pela Lei Municipal nº 1.658/2001, segundo o Plano de Arborização Urbana do município. O portal Viaje Paraná o chama de Horto Municipal ou Parque São Francisco e cita lagos, nascentes, pista de caminhada e parquinho.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cpn-ponte-rio-santo-antonio",
+    "nome": "Ponte internacional sobre o Rio Santo Antônio (Capanema–Comandante Andresito)",
+    "nomeCurto": "Ponte do Rio Santo Antônio",
+    "cidade": "Capanema",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.96976,
+      -25.60221
+    ],
+    "endereco": "Rio Santo Antônio, na divisa entre Capanema e Comandante Andresito (Argentina) (localização pelo OpenStreetMap)",
+    "anoMarco": "1994",
+    "resumo": "Ponte que liga Capanema a Comandante Andresito, na Argentina, sobre o Rio Santo Antônio. Segundo a pesquisa de Daniela Silvestrin (2019), a obra começou em 13 de março de 1993 e foi concluída em 25 de fevereiro de 1994.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS10",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "dv-lago-dourado",
+    "nome": "Parque Lago Dourado",
+    "nomeCurto": "Lago Dourado",
+    "cidade": "Dois Vizinhos",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "lazer",
+    "coords": [
+      -53.06991,
+      -25.75916
+    ],
+    "endereco": "Área urbana de Dois Vizinhos (localização pelo OpenStreetMap)",
+    "anoMarco": "2020",
+    "resumo": "Lago urbano criado como bacia de contenção contra alagamentos, segundo a dissertação de Graziela Bristot Nesello (UTFPR, 2021). A Lei nº 2.441/2020 incluiu o lago no Parque Natural Municipal de Dois Vizinhos; o portal Viaje Paraná cita pista de caminhada, parquinho e área de piquenique.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "dv-parque-jirau-alto",
+    "nome": "Parque Ecológico Jirau Alto",
+    "nomeCurto": "Parque Jirau Alto",
+    "cidade": "Dois Vizinhos",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -53.04895,
+      -25.75145
+    ],
+    "endereco": "Região central de Dois Vizinhos, entre a Rua Salgado Filho e o rio Dois Vizinhos (localização pelo OpenStreetMap)",
+    "anoMarco": "1997",
+    "resumo": "Parque municipal na área urbana de Dois Vizinhos, criado pelo Decreto Municipal nº 3400/97, segundo a pesquisa de Gioceani Bettiato (2019). A pesquisa registra área total de 415.840,15 m², dividida em Jirau Alto I e Jirau Alto II.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mcr-lago-rodolfo-rieger",
+    "nome": "Lago Municipal / Parque Ecológico Rodolfo Rieger",
+    "nomeCurto": "Lago Rodolfo Rieger",
+    "cidade": "Marechal Cândido Rondon",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -54.04515,
+      -24.56617
+    ],
+    "endereco": "Área urbana de Marechal Cândido Rondon, vizinha aos loteamentos Avenidas e Residencial Parque Ecológico (localização pelo OpenStreetMap)",
+    "anoMarco": "2007",
+    "resumo": "Parque com lago artificial na cidade. Segundo a pesquisa de Cristiane Bade (2011), a área foi comprada em 1998 e o parque foi inaugurado em 2007; o portal Viaje Paraná o indica para passeios em família, trilhas e caminhadas.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mcr-museu-padre-gaertner",
+    "nome": "Museu Histórico Padre José Gaertner (Porto Mendes)",
+    "nomeCurto": "Museu Padre Gaertner",
+    "cidade": "Marechal Cândido Rondon",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -54.30724,
+      -24.48884
+    ],
+    "endereco": "Avenida Capitão Heitor Mendes — distrito de Porto Mendes, Marechal Cândido Rondon (localização pelo OpenStreetMap)",
+    "anoMarco": "1984",
+    "resumo": "Museu municipal no distrito de Porto Mendes. Segundo a pesquisa de Ariane Costa Hollmann (2026), a inauguração oficial foi em 10 de junho de 1984, e a Lei Municipal nº 1.439, de 1983, deu ao museu o nome de Padre José Gaertner.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mcr-parque-annita-wanderer",
+    "nome": "Parque de Lazer Annita Wanderer (Porto Mendes)",
+    "nomeCurto": "Parque Annita Wanderer",
+    "cidade": "Marechal Cândido Rondon",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "lazer",
+    "coords": [
+      -54.31429,
+      -24.49275
+    ],
+    "endereco": "Distrito de Porto Mendes, às margens do Lago de Itaipu, acesso pela BR-467 — Marechal Cândido Rondon (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Parque de lazer às margens do Lago de Itaipu, no distrito de Porto Mendes. Segundo o portal Viaje Paraná, surgiu depois da formação do lago e é o palco oficial dos eventos de pesca do município.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas",
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mcr-praca-willy-barth",
+    "nome": "Praça Willy Barth e Casa do Artesão",
+    "nomeCurto": "Praça Willy Barth",
+    "cidade": "Marechal Cândido Rondon",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -54.05821,
+      -24.55735
+    ],
+    "endereco": "Praça Willy Barth — Marechal Cândido Rondon (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça da cidade onde fica a Casa do Artesão. Segundo o portal Viaje Paraná, a Casa do Artesão vende o trabalho de 40 artesãos associados.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pb-parque-vitorio-piassa",
+    "nome": "Parque Estadual Vitório Piassa (Parque do Alvorecer)",
+    "nomeCurto": "Parque do Alvorecer",
+    "cidade": "Pato Branco",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -52.6807,
+      -26.19583
+    ],
+    "endereco": "Bairro São Francisco, próximo à área urbana de Pato Branco (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Unidade de conservação estadual em Pato Branco, conhecida como Parque do Alvorecer. O plano do IAT cita quatro trilhas de visitação: do Pensamento, dos Lagos, dos Sabiás e dos Pioneiros.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
