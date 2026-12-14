@@ -742,7 +742,7 @@ export class FichaAtrativo {
     });
 
     this.container.querySelectorAll('.btn-chegar').forEach((el) => {
-      el.addEventListener('click', () => registrarUsoNcs('rota_gps'));
+      el.addEventListener('click', () => registrarUsoNcs('rota_gps', a.id));
     });
 
     this.container.querySelector('[data-copiar-link]')?.addEventListener('click', async () => {

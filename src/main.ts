@@ -245,7 +245,7 @@ async function abrirEscola(opts?: {
       );
     }
     const inst = await escolaModalPromise;
-    registrarUsoNcs(opts?.aula ? 'aula' : 'escola');
+    registrarUsoNcs(opts?.aula ? 'aula' : 'escola', opts?.aula ? (opts.aula.id || 'modal-aula') : 'modal-escola');
     inst.abrir(opts);
   } catch (err) {
     escolaModalPromise = null;
@@ -1642,7 +1642,7 @@ function aplicarDeepLinksIniciais(): void {
 }
 
 // Boot
-registrarUsoNcs('explorou_mapa');
+registrarUsoNcs('explorou_mapa', 'sessao');
 atualizarContadorPassaporte();
 renderizarBarraRegioes();
 montarAbaExplorar();

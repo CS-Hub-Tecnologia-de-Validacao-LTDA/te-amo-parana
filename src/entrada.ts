@@ -78,7 +78,10 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
   const imprimir = document.getElementById('imprimir-ano');
   if (imprimir) {
     imprimir.hidden = false;
-    imprimir.addEventListener('click', () => window.print());
+    imprimir.addEventListener('click', () => {
+      registrarUsoNcs('plano_aula_impresso', caminhoAtual);
+      window.print();
+    });
     const retorno = document.getElementById('retorno')!;
     const pistas = document.querySelector<HTMLDetailsElement>('#descoberta')!;
     const opcoes = document.querySelectorAll<HTMLButtonElement>('[data-escolha]');
@@ -87,6 +90,7 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
       const certa = opcao.dataset.escolha === 'sim';
       retorno.textContent = certa ? 'Isso mesmo!' : 'Releia as pistas e tente outra vez.';
       pistas.open = certa;
+      if (certa) registrarUsoNcs('quarto_ano_quiz_concluido', caminhoAtual);
     }));
   }
   if (retrato) {
@@ -135,9 +139,19 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
           await navigator.clipboard.writeText(link);
           mensagem.textContent = 'Link copiado!';
         }
+        registrarUsoNcs('compartilhou', caminhoAtual);
       } catch (e) {
         if (!(e instanceof Error && e.name === 'AbortError')) mensagem.textContent = link;
       }
     });
   }
 }
+
+document.addEventListener('click', (ev) => {
+  const link = (ev.target as HTMLElement | null)?.closest<HTMLAnchorElement>('a[href^="https://ncs.org.br/"], a[href^="https://www.ncs.org.br/"]');
+  if (!link) return;
+  const path = new URL(link.href).pathname;
+  if (!path.startsWith('/te-amo-parana')) {
+    registrarUsoNcs('visitou_ncs', path);
+  }
+});
