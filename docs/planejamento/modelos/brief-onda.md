@@ -86,4 +86,6 @@ Na resposta final, diga em poucas linhas, por cidade: quantos trabalhos (quantos
 
 Grave o arquivo de saída aos poucos (depois de cada cidade), para não perder trabalho se a sessão cair.
 
+Segundo nível: se um município não chegar a 2 trabalhos "pronto" sobre ele mesmo, procure pesquisas sobre a região dele (região imediata do IBGE, bacia, território turístico, área do NRE ou o recorte que o trabalho define) que citem o município pelo nome no texto. Grave cada uma com "escopo": "regiao" e "recorte": "<nome da região como o trabalho a define>", e em "pendencias" o trecho de até 2 frases onde o município aparece. Os trabalhos sobre o próprio município levam "escopo": "municipio". No texto da cidade, nunca atribua ao município o que a pesquisa diz da região: escreva "segundo X, a região de que <Cidade> faz parte...". Regras completas em docs/planejamento/01b-segundo-nivel.md.
+
 Limite de buscas: no máximo <LIMITE> buscas na web por município (sugestão: 6). Comece pelas fontes da lista acima, nessa ordem. Se a cota de busca acabar ou o limite for atingido, pare, grave o que já tem e escreva em "pendencias" o município e o ponto onde parou. Não chute para fechar a cidade.

@@ -10,7 +10,7 @@ Nas palavras do Guilherme (14/12/2026): "Decida pelo que nos faz ser diferentes.
 
 ## Critério de pronto da frente
 
-- Pelo menos 380 dos 399 municípios na rede (`rede-parana.json`, `resumo.cidades`).
+- Pelo menos 380 dos 399 municípios na rede, somando os dois níveis (`resumo.cidades` + `resumo.cidadesRegionais`), e a contagem de cada nível mostrada à parte no site.
 - Cada cidade nova tem 2 ou mais trabalhos com `s: "pronto"`, e pelo menos um deles não é o histórico do IBGE.
 - Cada cidade nova tem texto em `leituras-cidades.json`, citando a autoria das pesquisas.
 - Os municípios que não fecharem estão listados num arquivo `dados/sem-pesquisa-suficiente.csv`, com o que foi tentado. Esses ficam para a frente 03 (rede de gente).
@@ -25,7 +25,7 @@ Uma cidade entra quando, ao mesmo tempo:
 4. o território turístico foi conferido na lista oficial (ver `dados/municipios-fora-da-rede.csv`, coluna `territorio_turistico_setu`);
 5. nenhum item cai nos temas sensíveis da regra 7 como ponto no mapa.
 
-Se faltar qualquer um, a cidade fica de fora da onda e vai para a lista de "sem pesquisa suficiente", com o motivo.
+Se faltar qualquer um, o mesmo agente tenta o [segundo nível](01b-segundo-nivel.md) na mesma tarefa. Se não fechar nenhum dos dois, a cidade vai para a lista de "sem pesquisa suficiente", com o motivo.
 
 ## As ondas
 
@@ -44,7 +44,7 @@ O rendimento esperado vem da onda 1: de cerca de 50 municípios pesquisados, 37 
 
 Ao fim das 7 ondas, a projeção é de 145 + cerca de 155 = 300 cidades. As 80 a 100 restantes pedem a frente 03 (pedir trabalhos a pesquisadores, NREs e prefeituras) e uma segunda passada com fontes mais lentas (ver passo 9).
 
-**Isso fica abaixo de "praticamente todo o estado".** O critério de pronto acima (380) só é alcançável se o Guilherme escolher um segundo nível de entrada ou fontes não acadêmicas oficiais. As opções estão em [decisoes.md](decisoes.md), D1 e D2. Até ele decidir, as ondas seguem o critério atual, e cada município que não fechar fica registrado com o motivo, pronto para o nível que ele escolher.
+**Isso fica abaixo de "praticamente todo o estado".** Por isso, em 14/12/2026, o Guilherme escolheu um **segundo nível**: o município que não fechar pelas pesquisas sobre ele mesmo entra pelas pesquisas da sua região, com aviso claro na página. As regras estão em [01b-segundo-nivel.md](01b-segundo-nivel.md). Com os dois níveis, a meta passa a ser página para os 399 municípios, cerca de 300 no nível principal (meta e datas em [decisoes.md](decisoes.md), D2).
 
 ### Ordem dentro de cada onda
 
@@ -129,7 +129,7 @@ Cada passo cabe numa tarefa de agente ou num PR.
 ## Dependências
 
 - Frente 12 e passos 1 a 3 antes da onda 3. A onda 2 pode rodar com o processo atual.
-- Decisões D1 e D2 antes da onda 5 (ver [decisoes.md](decisoes.md)).
+- O PR de código do segundo nível ([01b](01b-segundo-nivel.md), passo 1) antes da primeira cidade regional; a decisão D2 (meta e datas) antes da onda 5.
 - Frente 02 roda em paralelo nas cidades que já entraram.
 - Frente 03 recebe a lista final de "sem pesquisa suficiente".
 
