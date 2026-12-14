@@ -188,7 +188,7 @@ writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidades} cidades, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e 1.199 referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidades} cidades, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e 1.328 referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/
@@ -196,7 +196,7 @@ writeFileSync(
 - ${roteiros.length} passeios e roteiros imprimíveis: ${dominio}/passeios/
 - Bússola de viagem (399 municípios do Paraná): ${dominio}/bussola/
 - Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
-- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, 1.199 estudos): ${dominio}/escola/
+- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, 1.328 estudos): ${dominio}/escola/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
 
@@ -225,7 +225,7 @@ Contato institucional: contato@ncs.org.br
 ## Agenda 2030 (ODS)
 ${ods.map(o => `- ODS ${o.numero} — ${o.titulo}: ${o.descricaoCurta}`).join('\n')}
 
-## 108 Cidades da Rede
+## ${redeParana.resumo.cidades} Cidades da Rede
 ${redeParana.cidades.map(c => `- ${c.nome} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
 
 ## 21 Roteiros
