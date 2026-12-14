@@ -15,6 +15,7 @@ Só português. O Viaje Paraná usa tradução automática (GTranslate) e tem re
 - `/en/` e `/es/` com a página inicial, as 40 fichas mais visitadas, as rotas estaduais e a página "Sobre".
 - Cada página traduzida tem `hreflang` para as outras versões e para o português.
 - Nenhum texto traduzido inventa informação: a tradução é do texto em português, não da fonte original.
+- Títulos de pesquisas, nomes de autores, nomes de lugares e citações ficam como estão na fonte. Ao lado do título, uma explicação curta no idioma, marcada como tradução livre.
 - O seletor de idioma só aparece nas páginas que têm tradução.
 
 ## Passos executáveis

@@ -9,7 +9,7 @@ Ser encontrado antes dos portais oficiais quando alguém procura uma cidade ou u
 ## Ponto de partida
 
 - Velocidade nunca medida: a cota pública do PageSpeed estava esgotada em 14/12/2026.
-- `src/data/eixos-escola.json` tem cerca de 1 MB e cresce a cada onda da frente 01; `atrativos.json` e `atrativos-detalhes.json` têm cerca de 320 KB e 380 KB.
+- `src/data/eixos-escola.json` tem cerca de 1 MB e cresce a cada onda da frente 01; `atrativos.json` e `atrativos-detalhes.json` têm cerca de 320 KB e 370 KB. Só `atrativos.json` vai na página inicial; os outros dois já carregam sob demanda.
 - As fichas não dizem quando foram conferidas pela última vez.
 - Cada cidade da rede já tem o campo `territorio` (território turístico oficial), mas ele não aparece com destaque na página da cidade.
 - O comparativo de 14/12/2026 não conseguiu abrir o portal de turismo de Curitiba nem o portal do Patrimônio Cultural do Paraná.
@@ -27,7 +27,7 @@ Ser encontrado antes dos portais oficiais quando alguém procura uma cidade ou u
 ### Velocidade
 
 1. **Medir.** Rodar o PageSpeed Insights (pelo site, à mão ou por agente com navegador) em: início, mapa, `/lugares/`, uma cidade com mapa, uma cidade só com pesquisas, um lugar, uma rota, `/escola/`. Gravar em `docs/planejamento/medicoes/velocidade-AAAA-MM-DD.md`.
-2. **Dividir os dados grandes.** Carregar `eixos-escola.json` só quando o painel da escola ou uma página de eixo pedir, e dividir por eixo (`eixos-escola/eixo-N.json`). Fazer antes da onda 5 da frente 01.
+2. **Dividir os dados grandes.** Conferido em 14/12/2026: o painel da escola, com `eixos-escola.json`, já carrega só quando é aberto (`import()` em `src/main.ts`), e o mesmo vale para `atrativos-detalhes.json` e `ficha-estudos.json` na ficha. O que vai para a página inicial é `atrativos.json` (cerca de 320 KB, importado direto em `src/data/catalogo.ts`). Passos: (a) medir o pedaço da página inicial no `dist/`; (b) tirar de `atrativos.json` o que só a ficha usa (`resumo` longo, `horarios`, `acesso`) e mandar para o arquivo carregado sob demanda; (c) dividir `eixos-escola.json` por eixo quando passar de 2 MB, para o painel abrir mais rápido. Junto com a frente 12, que já reformata esses arquivos.
 3. **Imagens.** Conferir que as fotos têm largura e altura declaradas, formato moderno e carregamento tardio abaixo da dobra.
 4. **Mapa sob demanda.** O MapLibre só carrega quando a pessoa abre o mapa; nas páginas geradas, nunca.
 5. **Teste de peso.** Teste novo que falha se algum JSON em `dist/` carregado na página inicial passar do limite combinado.

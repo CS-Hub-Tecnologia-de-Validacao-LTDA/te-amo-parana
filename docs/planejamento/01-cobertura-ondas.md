@@ -44,6 +44,12 @@ O rendimento esperado vem da onda 1: de cerca de 50 municípios pesquisados, 37 
 
 Ao fim das 7 ondas, a projeção é de 145 + cerca de 155 = 300 cidades. As 80 a 100 restantes pedem a frente 03 (pedir trabalhos a pesquisadores, NREs e prefeituras) e uma segunda passada com fontes mais lentas (ver passo 9).
 
+**Isso fica abaixo de "praticamente todo o estado".** O critério de pronto acima (380) só é alcançável se o Guilherme escolher um segundo nível de entrada ou fontes não acadêmicas oficiais. As opções estão em [decisoes.md](decisoes.md), D1 e D2. Até ele decidir, as ondas seguem o critério atual, e cada município que não fechar fica registrado com o motivo, pronto para o nível que ele escolher.
+
+### Ordem dentro de cada onda
+
+Dentro de uma onda, pesquisar primeiro os municípios que estão no Mapa do Turismo Brasileiro (lista oficial, conferida na fonte com a data) e os que são sede de NRE. São os que professores e visitantes mais procuram.
+
 ### Onda 2 · 15 municípios
 
 Ariranha do Ivaí, Atalaia, Barracão, Boa Esperança do Iguaçu, Céu Azul, Coronel Domingos Soares, Jussara, Nossa Senhora das Graças, Rancho Alegre, Rebouças, Rio Branco do Ivaí, Santo Inácio, Sengés, Teixeira Soares, Tupãssi.
@@ -89,12 +95,13 @@ Fontes fortes: Unicentro, UEPG, UFPR, IFPR. Cuidados: a região tem faxinais, co
 
 Cada passo cabe numa tarefa de agente ou num PR.
 
-1. **Versionar o integrador de ondas.** Hoje o script que junta a saída dos agentes aos dados do site vive fora do repositório (`gerar27.py`). Criar `scripts/onda/integrar.mjs` (Node, sem dependências novas) que faça o mesmo, com as checagens do [modelo de integração](modelos/integrar-onda.md). Critério: rodar o integrador sobre a saída da onda 1 reproduz exatamente os arquivos de dados que estão na `main`.
+0. **Base para escala.** A [frente 12](12-base-para-escala.md) vem antes da onda 3: dados com uma entrada por linha, pasta de trabalho versionada, testes-guarda e orçamento de busca. Sem ela, ondas em paralelo dão conflito e o trabalho dos agentes se perde quando o contêiner é reciclado.
+1. **Versionar o integrador de ondas.** Hoje o script que junta a saída dos agentes aos dados do site vive fora do repositório (`gerar27.py`). Criar `scripts/onda/integrar.mjs` (Node, sem dependências novas) que faça o mesmo, com as checagens do [modelo de integração](modelos/integrar-onda.md). Critério: rodar o integrador sobre um caso de teste montado com 3 cidades da onda 1 gera os mesmos registros que estão na `main` (a saída original dos agentes da onda 1 ficou fora do repositório).
 2. **Fechar os nomes e os territórios.** Corrigir a grafia dos 5 municípios que não casaram, resolver Nova Londrina (aparece em dois territórios) e gravar `dados/territorios-oficiais.json` com fonte e data de leitura. Critério: os 399 municípios têm exatamente um território.
 3. **Definir o eixo de cada município fora da rede.** Regra: o eixo da maioria das cidades da rede no mesmo território turístico; em empate, o eixo da cidade da rede mais próxima. Gravar na coluna `eixo_proposto` do CSV e revisar à mão os casos de fronteira (Sudoeste entre os eixos 4 e 6, Noroeste entre 5 e 8). Critério: nenhum município sem eixo.
-4. **Montar a entrada da onda.** Para a onda N, gerar `ondas/onda-N/entrada_<grupo>.json` com 8 a 12 municípios por grupo, agrupados por região imediata do IBGE. Cada município leva: nome, eixo, prefixo de id, região imediata, território, títulos já vistos no acervo (como pista, não como fato).
-5. **Rodar os agentes de pesquisa.** Um agente por grupo, com o [brief da onda](modelos/brief-onda.md) e o arquivo [regras.md](regras.md) inteiro. Os agentes só leem: WebSearch e WebFetch, nada de navegador. Saída em `ondas/onda-N/agents/<grupo>.json`, gravada cidade a cidade.
-6. **Revisar a saída.** Um segundo agente, sem ver o raciocínio do primeiro, abre de novo 1 em cada 3 links `pronto` e confere autoria, ano, título e se o objeto é mesmo o município. Qualquer divergência rebaixa o item para `conferir`. Critério: a amostra tem zero divergências de autoria ou de município, ou a onda inteira é revisada.
+4. **Montar a entrada da onda.** Para a onda N, gerar `trabalho/ondas/onda-N/entrada_<grupo>.json` com 8 a 12 municípios por grupo, agrupados por região imediata do IBGE. Cada município leva: nome, eixo, prefixo de id, região imediata, território, títulos já vistos no acervo (como pista, não como fato).
+5. **Rodar os agentes de pesquisa.** Um agente por grupo, com o [brief da onda](modelos/brief-onda.md) e o arquivo [regras.md](regras.md) inteiro. Os agentes só leem: WebSearch e WebFetch, nada de navegador. Saída em `trabalho/ondas/onda-N/agents/<grupo>.json`, gravada cidade a cidade.
+6. **Revisar a saída.** Um segundo agente, sem ver o raciocínio do primeiro, abre de novo 1 em cada 3 links `pronto` e confere autoria, ano, título e se o objeto é mesmo o município. Qualquer divergência rebaixa o item para `conferir`. Critério: a amostra tem zero divergências de autoria ou de município, ou a onda inteira é revisada. Limite de erro: se mais de 1 item em 20 da amostra tiver erro de ano ou título, revisar o grupo inteiro daquele agente; erro de autoria ou de município em qualquer item da amostra revisa a onda toda.
 7. **Integrar e testar.** Rodar `scripts/onda/integrar.mjs`, ajustar só as constantes de contagem nos testes, rodar `node --test tests/*.test.mjs`. Critério: os testes locais passam (os 7 que pedem build passam no CI).
 8. **PR, mesclar e conferir no ar.** PR com o [checklist](modelos/checklist-pr.md). Depois de mesclar: abrir 3 páginas `/cidade/<slug>/` novas com `?v=`, conferir "O que as pesquisas contam", os trabalhos com link, e o número de cidades em `/escola/`. Escrever o [relatório da onda](modelos/relatorio-onda.md).
 9. **Segunda passada nos que não fecharam.** Para cada município da lista "sem pesquisa suficiente", tentar fontes mais lentas: anais de eventos regionais (ANPUH-PR, Encontro de Geografia), TCCs de especialização com PDF aberto, livros municipais de história com ISBN, planos diretores e inventários do patrimônio da Secretaria da Cultura. Sobe para `pronto` só o que for lido inteiro e tratar do município.
@@ -113,11 +120,16 @@ Cada passo cabe numa tarefa de agente ou num PR.
 - **Texto que repete o IBGE.** Mitigação: o integrador recusa cidade cujos `pronto` sejam só do IBGE.
 - **Temas sensíveis** (terras indígenas, quilombos, conflitos agrários). Mitigação: regra 7 e campo `cu` com o cuidado para o professor.
 - **Tamanho dos arquivos de dados.** `eixos-escola.json` cresce a cada onda. Se passar de 2 MB, dividir por eixo antes da onda 5 (ver frente 10).
+- **Conflito entre ondas.** Os maiores arquivos de dados são uma linha só. Mitigação: frente 12, passos 1, 2 e 5.
+- **Cota de busca acaba no meio da onda.** Aconteceu em 14/12/2026. Mitigação: frente 12, passo 8; grupos menores (8 municípios) a partir da onda 4.
+- **Erro descoberto depois de mesclar.** Mitigação: reverter o PR inteiro da onda (frente 12, passo 9) e refazer.
+- **Número de cidades desatualizado** na página inicial, na imagem de compartilhamento e nos textos fixos. Mitigação: o checklist do PR confere todos os lugares que mostram contagem.
 - **Rendimento baixo a partir da onda 4.** Aceitar e registrar; a frente 03 cobre o resto.
 
 ## Dependências
 
-- Passos 1 a 3 antes da onda 3. A onda 2 pode rodar com o processo atual.
+- Frente 12 e passos 1 a 3 antes da onda 3. A onda 2 pode rodar com o processo atual.
+- Decisões D1 e D2 antes da onda 5 (ver [decisoes.md](decisoes.md)).
 - Frente 02 roda em paralelo nas cidades que já entraram.
 - Frente 03 recebe a lista final de "sem pesquisa suficiente".
 

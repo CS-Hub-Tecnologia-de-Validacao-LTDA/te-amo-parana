@@ -1,6 +1,6 @@
 # 03 · Rede de gente: pesquisadores, NREs e prefeituras
 
-Estado: planejada para janeiro de 2027, quando as escolas voltam. **Todo contato é decisão do Guilherme**: nenhum agente envia mensagem, preenche formulário ou se inscreve em nada sem o sim dele a cada envio (regra 17).
+Estado: planejada. Momento sugerido: antes da volta às aulas de 2027, para que professores e NREs encontrem o canal de correção pronto (a data da volta às aulas não foi conferida; confirmar no calendário escolar da SEED antes de marcar). **Todo contato é decisão do Guilherme**: nenhum agente envia mensagem, preenche formulário ou se inscreve em nada sem o sim dele a cada envio (regra 17).
 
 ## Objetivo
 

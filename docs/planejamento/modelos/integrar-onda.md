@@ -4,8 +4,8 @@ Regras que o integrador (`scripts/onda/integrar.mjs`, a criar) deve cumprir ao j
 
 ## Entradas
 
-- `ondas/onda-N/agents/<grupo>.json`: saída dos agentes, no formato do [brief](brief-onda.md).
-- `ondas/onda-N/entrada_<grupo>.json`: eixo e prefixo de cada município.
+- `trabalho/ondas/onda-N/agents/<grupo>.json`: saída dos agentes, no formato do [brief](brief-onda.md).
+- `trabalho/ondas/onda-N/entrada_<grupo>.json`: eixo e prefixo de cada município.
 - `docs/planejamento/dados/territorios-oficiais.json`: território de cada município.
 
 ## Arquivos de dados que mudam
@@ -42,4 +42,4 @@ Regras que o integrador (`scripts/onda/integrar.mjs`, a criar) deve cumprir ao j
 - Reordenar `rede.cidades` por eixo, papel (`porta`, `trecho`, `parada`) e nome.
 - Atualizar `resumo.cidades` e `resumo.cidadesNoMapa`.
 - Ajustar nos testes só as constantes que contam cidades e trabalhos.
-- Gravar `ondas/onda-N/gerados.json` com as cidades que entraram, as que ficaram de fora e o motivo de cada uma.
+- Gravar `trabalho/ondas/onda-N/gerados.json` com as cidades que entraram, as que ficaram de fora e o motivo de cada uma.
