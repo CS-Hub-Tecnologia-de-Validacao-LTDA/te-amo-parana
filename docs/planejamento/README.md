@@ -14,6 +14,7 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 |---|---|---|---|---|
 | 00 | Estado atual e números de partida | [00-estado-atual.md](00-estado-atual.md) | referência | — |
 | 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | alta | 00 |
+| 01b | Segundo nível: a cidade pelas pesquisas da região (decidido em 14/12/2026) | [01b-segundo-nivel.md](01b-segundo-nivel.md) | alta | 12 |
 | 02 | Profundidade por cidade: texto, eixos e roteiros | [02-profundidade-cidades.md](02-profundidade-cidades.md) | alta | 01 em andamento |
 | 03 | Rede de gente: pesquisadores, NREs e prefeituras | [03-rede-de-gente.md](03-rede-de-gente.md) | média (antes da volta às aulas) | 02, decisões D6 e D7 |
 | 04 | Acessibilidade do site e VLibras | [04-acessibilidade.md](04-acessibilidade.md) | alta | — |
@@ -37,14 +38,14 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 2. Primeiro: frente 12 (base para escala). Sem ela, frentes em paralelo dão conflito nos dados e o trabalho dos agentes se perde.
 3. Ao mesmo tempo que a 12, porque não tocam os mesmos arquivos: frente 11 (pendências), frente 01 onda 2, frente 04 (parte técnica), frente 10 passo 1 (medir).
 4. Com a 12 pronta: ondas 3 e 4 da frente 01, frente 02 nas 145 cidades já no ar, frentes 08 e 09.
-5. Antes da onda 5: o Guilherme decide D1 e D2 (como chegar a quase todo o estado).
+5. Com a 12 pronta: o PR de código do segundo nível (frente 01b), e daí em diante cada onda roda nos dois níveis. Antes da onda 5, o Guilherme fecha a meta e as datas (D2).
 6. Depois das decisões: frentes 05, 06, 07 e 03.
 
 Para saber o que pode rodar junto, veja a tabela "Quem mexe em quê" na frente 12.
 
 ## Decisões que são do Guilherme
 
-Todas estão em [decisoes.md](decisoes.md), com opções, sugestão e o que cada uma trava. A mais importante é a D1: com o critério atual, as ondas chegam a cerca de 300 cidades, não a quase todo o estado.
+Todas estão em [decisoes.md](decisoes.md), com opções, sugestão e o que cada uma trava. A D1 (como chegar a quase todo o estado) já foi decidida: segundo nível.
 
 ## Modelos
 
@@ -73,3 +74,7 @@ Revisão do plano a pedido do Guilherme ("Lapide esse planejamento"). Principais
 - **Fatos corrigidos**: Londrina não tem nenhuma entrada no acervo por cidade (não é falta de pesquisa); Fazenda Rio Grande tem 18 trabalhos, nenhum `pronto`; o painel da escola já carrega sob demanda, e o peso da página inicial está em `atrativos.json`.
 - **Ordem explícita** entre a mudança de formato de `leituras-cidades.json` (frente 02) e o integrador (frente 01).
 - Limite de erro na revisão das ondas, plano de volta atrás, prioridade aos municípios do Mapa do Turismo e às sedes de NRE, títulos de pesquisa sem tradução, regras 20 a 23.
+
+### Atualização de 14/12/2026, 19h
+
+O Guilherme escolheu o **segundo nível** para chegar a quase todo o estado. Frente nova [01b-segundo-nivel.md](01b-segundo-nivel.md); frente 01, decisões, placar e modelos ajustados.

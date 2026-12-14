@@ -8,7 +8,9 @@ As referências são as do comparativo de 14/12/2026: Viaje Paraná e Secretaria
 
 | Aspecto | Hoje (14/12/2026) | Meta | Referência | Como medir | Frente |
 |---|---|---|---|---|---|
-| Municípios com página própria | 145 | ver [decisoes.md](decisoes.md) D2 | a medir | `rede-parana.json`, `resumo.cidades` | 01 |
+| Municípios com página, nível principal | 145 | cerca de 300 | a medir | `resumo.cidades` | 01 |
+| Municípios com página, segundo nível (regional) | 0 | os restantes, até somar 380 a 399 | a medir | `resumo.cidadesRegionais` | 01b |
+| Cidades que subiram do segundo nível ao principal | 0 | crescer | não se aplica | relatório de cada onda | 01b, 03 |
 | Municípios com texto de guia escolar | 37 | todos os da rede | não têm | `leituras-cidades.json` | 02 |
 | Municípios com menos de 2 pesquisas lidas | 9 | 0 | não se aplica | `eixos-escola.json`, `porCidade` | 02 |
 | Pesquisas creditadas | 1328 | crescer a cada onda | não têm | `acervo-academico.json` | 01, 02 |

@@ -26,6 +26,13 @@ Regras que o integrador (`scripts/onda/integrar.mjs`, a criar) deve cumprir ao j
 4. existe em `src/data/municipios.json` e tem território oficial;
 5. tem `leitura_cidade` não vazia, sem palavra proibida (regra 8) e sem marcas de rascunho (como "NÃO").
 
+## Nível da cidade
+
+- Se a cidade fecha o critério acima só com trabalhos `escopo: "municipio"`, entra com `nivel: "principal"`.
+- Se não fecha, mas tem 2 ou mais `pronto` com `escopo: "regiao"`, cada um com o trecho de prova gravado, entra com `nivel: "regional"` ([01b](../01b-segundo-nivel.md)).
+- Um trabalho regional já lido pode servir a outra cidade que ele cite no texto, desde que o trecho daquela cidade também esteja gravado.
+- Cidade já `regional` que agora fecha o principal sobe de nível; registrar no relatório.
+
 ## Cada trabalho é recusado ou ajustado assim
 
 - `s` precisa ser `pronto`, `complementar`, `restricao` ou `conferir`; `p` precisa ser `A`, `B` ou `C`.
@@ -40,6 +47,6 @@ Regras que o integrador (`scripts/onda/integrar.mjs`, a criar) deve cumprir ao j
 
 - Recontar `resumoContagens` (total, por estado, `priA`, `nc`) sobre todo `porCidade`.
 - Reordenar `rede.cidades` por eixo, papel (`porta`, `trecho`, `parada`) e nome.
-- Atualizar `resumo.cidades` e `resumo.cidadesNoMapa`.
+- Atualizar `resumo.cidades`, `resumo.cidadesRegionais` e `resumo.cidadesNoMapa`.
 - Ajustar nos testes só as constantes que contam cidades e trabalhos.
 - Gravar `trabalho/ondas/onda-N/gerados.json` com as cidades que entraram, as que ficaram de fora e o motivo de cada uma.
