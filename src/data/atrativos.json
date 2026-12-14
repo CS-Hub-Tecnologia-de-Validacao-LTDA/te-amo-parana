@@ -9170,5 +9170,28 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "dmn-matriz-sao-jose",
+    "nome": "Igreja Matriz São José (Diamante do Norte)",
+    "nomeCurto": "Matriz São José",
+    "cidade": "Diamante do Norte",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -52.86073,
+      -22.65858
+    ],
+    "endereco": "Avenida Goiás, 426 — Centro, Diamante do Norte",
+    "anoMarco": "",
+    "resumo": "A Paróquia São José, do Decanato de Terra Rica da Diocese de Paranavaí, fica na Avenida Goiás, 426, no centro de Diamante do Norte.",
+    "horarios": "Confirmar horários de abertura e de missas com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]

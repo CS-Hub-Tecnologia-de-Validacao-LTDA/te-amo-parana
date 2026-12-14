@@ -1,10 +1,10 @@
 {
-  "versao": "Rede de 107 cidades · atualização de 14/12/2026",
+  "versao": "Rede de 108 cidades · atualização de 14/12/2026",
   "resumo": {
-    "cidades": 107,
+    "cidades": 108,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 107
+    "cidadesNoMapa": 108
   },
   "papeis": {
     "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
@@ -142,7 +142,8 @@
         "Loanda",
         "São Pedro do Paraná",
         "Marilena",
-        "Nova Londrina"
+        "Nova Londrina",
+        "Diamante do Norte"
       ]
     },
     {
@@ -1147,6 +1148,15 @@
       "territorio": "Caminho das Águas",
       "noMapa": true,
       "trabalhos": 5
+    },
+    {
+      "nome": "Diamante do Norte",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 2
     },
     {
       "nome": "Icaraíma",
