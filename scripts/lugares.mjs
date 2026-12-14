@@ -207,7 +207,7 @@ async function indice({ lista, local, outra, h, estilo, publicar }) {
   const grupos = [...new Set(lista.map(t => t.regiao))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
   const tema = local === 'Londrina' ? 'aterro-igapo' : 'pg-buraco-do-padre';
   const titulo = 'Lugares de ' + (local === 'Londrina' ? local : 'todo o Paraná');
-  const descricao = `${lista.length} lugares em 79 cidades e 9 eixos do Paraná para ler e visitar. Atlas gratuito da Simprax cedido à NCS.`;
+  const descricao = `${lista.length} lugares em 87 cidades e 9 eixos do Paraná para ler e visitar. Atlas gratuito da Simprax cedido à NCS.`;
   const html = `<main id="edicao" class="retrato rt-indice" data-lugares>
     <nav class="rt-topo"><a href="${BASE}/">← Te Amo ${local}</a>${outra}</nav>
     <header><span class="rt-num">${lista.length} histórias <i></i> Índice</span>

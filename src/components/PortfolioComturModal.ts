@@ -185,7 +185,7 @@ export class PortfolioComturModal {
             <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto abrangendo <strong>${CIDADES_ORDENADAS.length} cidades em ${REGIOES.length} eixos territoriais</strong>, em implantação por fases (com a escola como público principal) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
-            <strong>Implantação por fases (mapa com a rede inteira de 79 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            <strong>Implantação por fases (mapa com a rede inteira de 87 cidades em 9 eixos, que passa pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
             <strong>Fase 1</strong> (Eixo 5 — Norte do Café e Eixo 2 — Caminho das Tropas e Campos Gerais);
             <strong>Fase 2</strong> (Eixo 1 — Porto e Serra do Mar, Eixo 7 — Grande Curitiba e Eixo 3 — Caminhos do Peabiru em modo leitura);
             <strong>Fase 3</strong> (Eixo 6 — Oeste, Lago e Fronteira com o Sudoeste);
@@ -310,7 +310,7 @@ export class PortfolioComturModal {
               <label>
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
-                  <option value="">Atlas do Paraná — 79 cidades no mapa e 9 eixos (${ATRATIVOS.length} lugares)</option>
+                  <option value="">Atlas do Paraná — 87 cidades no mapa e 9 eixos (${ATRATIVOS.length} lugares)</option>
                   <optgroup label="Abrir direto em um dos 9 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>

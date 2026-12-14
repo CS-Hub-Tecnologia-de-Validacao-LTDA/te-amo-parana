@@ -7195,5 +7195,312 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "prc-museu-jose-jabur",
+    "nome": "Museu Municipal José Jabur",
+    "nomeCurto": "Museu José Jabur",
+    "cidade": "Porecatu",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.37996,
+      -22.75633
+    ],
+    "endereco": "Praça Padre Calógero Gaziano, em frente à Igreja Nossa Senhora Aparecida — Porecatu (localização pelo OpenStreetMap)",
+    "anoMarco": "1987",
+    "resumo": "Museu municipal fundado em 1987, em frente à Igreja Nossa Senhora Aparecida, na Praça Padre Calógero Gaziano, segundo o portal Viaje Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "prc-igreja-aparecida",
+    "nome": "Igreja Matriz Nossa Senhora Aparecida (Porecatu)",
+    "nomeCurto": "Matriz N. Sra. Aparecida",
+    "cidade": "Porecatu",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.37952,
+      -22.75716
+    ],
+    "endereco": "Praça Padre Calógero Gaziano — Porecatu (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Igreja matriz na Praça Padre Calógero Gaziano. Segundo o portal Viaje Paraná, o padre italiano Calógero Gaziano chegou a Porecatu em 1948 e teve como missão principal construir a igreja.",
+    "horarios": "Confirmar horários com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "cbr-igreja-matriz-gracas",
+    "nome": "Igreja Matriz Nossa Senhora das Graças (Cambará)",
+    "nomeCurto": "Matriz N. Sra. das Graças",
+    "cidade": "Cambará",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.07752,
+      -23.04248
+    ],
+    "endereco": "Praça Padre Estanislau — Centro, Cambará (localização pelo OpenStreetMap)",
+    "anoMarco": "1928",
+    "resumo": "Igreja matriz construída em 1928 no centro de Cambará, segundo o portal Viaje Paraná.",
+    "horarios": "Confirmar horários com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "sth-memorial-coluna-prestes",
+    "nome": "Memorial Coluna Prestes",
+    "nomeCurto": "Memorial Coluna Prestes",
+    "cidade": "Santa Helena",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -54.21171,
+      -24.90348
+    ],
+    "endereco": "PR-488 — São Jorge, Santa Helena (localização pelo OpenStreetMap)",
+    "anoMarco": "1925",
+    "resumo": "Memorial com um obelisco projetado por Oscar Niemeyer em homenagem a Luiz Carlos Prestes, que marca a passagem da Coluna Prestes por Santa Helena em abril de 1925. O local abriga parte das ruínas da Ponte Queimada, segundo página da UTFPR.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sth-balneario-terra-das-aguas",
+    "nome": "Balneário Terra das Águas (Praia Artificial de Santa Helena)",
+    "nomeCurto": "Balneário Terra das Águas",
+    "cidade": "Santa Helena",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "lazer",
+    "coords": [
+      -54.33466,
+      -24.84181
+    ],
+    "endereco": "Avenida Brasil, Santa Helena (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Área de lazer à beira do Lago de Itaipu, no prolongamento da Avenida Brasil, a 1,5 km do centro, segundo o portal Viaje Paraná. Tem calçadão à beira da praia fluvial, quadras poliesportivas, área de camping e acesso ao lago.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sth-cristo-esplendor",
+    "nome": "Monumento Cristo Esplendor",
+    "nomeCurto": "Cristo Esplendor",
+    "cidade": "Santa Helena",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -54.34214,
+      -24.87757
+    ],
+    "endereco": "Acesso ao Cristo Explendor, Santa Helena (localização pelo OpenStreetMap)",
+    "anoMarco": "2004",
+    "resumo": "Estátua de 12 metros num mirante, em um dos pontos mais altos da área urbana, com vista para a cidade e o Lago de Itaipu, segundo o portal Viaje Paraná. Foi inaugurada em 31/12/2004 e tem uma capela para orações.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cpn-porto-moises-lupion",
+    "nome": "Porto Moisés Lupion (passeios no Parque Nacional do Iguaçu)",
+    "nomeCurto": "Porto Moisés Lupion",
+    "cidade": "Capanema",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -53.97853,
+      -25.58963
+    ],
+    "endereco": "PR-495 — Porto Lupion, Capanema (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Ponto de saída de barcos pelo Rio Iguaçu até a Ilha do Sol, segundo o portal Viaje Paraná. A viagem leva cerca de 20 minutos, e no trajeto se vê o Marco das Fronteiras entre Brasil e Argentina.",
+    "horarios": "Confirmar horários e condições do passeio antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Ingressos / agendamento",
+    "momentos": [],
+    "ods": [
+      "ODS8",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "rng-parque-sao-luis-de-tolosa",
+    "nome": "Parque Ecoturístico Municipal São Luis de Tolosa",
+    "nomeCurto": "Parque São Luis de Tolosa",
+    "cidade": "Rio Negro",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "natureza",
+    "coords": [
+      -49.80096,
+      -26.08363
+    ],
+    "endereco": "Bairro Seminário, Rio Negro (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, o parque fica numa reserva chamada Mata das Araucárias. Reúne capela, museu histórico, centro ambiental, cineteatro, loja de artesanato e cerca de 4.000 m de trilhas.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "pis-santuario-brotas",
+    "nome": "Santuário Nossa Senhora das Brotas",
+    "nomeCurto": "Santuário das Brotas",
+    "cidade": "Piraí do Sul",
+    "regiao": "eixo-2-tropas-campos",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.91168,
+      -24.543
+    ],
+    "endereco": "Rodovia Senador Flávio Carvalho Guimarães, Piraí do Sul (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, a igreja fica num bosque de araucárias, córregos e riachos, numa área de 28 hectares. É o ponto de chegada da cavalgada da Festa do Tropeiro.",
+    "horarios": "Confirmar horários com a prefeitura ou com a paróquia antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a paróquia",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "ptl-pontal-do-sul-embarque",
+    "nome": "Pontal do Sul e terminal de embarque para a Ilha do Mel",
+    "nomeCurto": "Pontal do Sul",
+    "cidade": "Pontal do Paraná",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "lazer",
+    "coords": [
+      -48.35788,
+      -25.56674
+    ],
+    "endereco": "Alameda Palmital, Pontal do Sul — Pontal do Paraná (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, Pontal do Sul é um balneário com travessia para a Ilha do Mel, a partir do terminal de embarque local.",
+    "horarios": "Confirmar horários das travessias com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mtn-parque-rio-da-onca",
+    "nome": "Parque Estadual do Rio da Onça",
+    "nomeCurto": "Parque Rio da Onça",
+    "cidade": "Matinhos",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "natureza",
+    "coords": [
+      -48.53316,
+      -25.7893
+    ],
+    "endereco": "Matinhos (localização pelo OpenStreetMap, na área do parque)",
+    "anoMarco": "1981",
+    "resumo": "Segundo estudo técnico do IAT (2022), o parque tem 118,50 hectares, centro de visitantes, trilhas com passarelas e pontes de madeira e o Mirante das Bromélias. As cinco trilhas formam um circuito de cerca de 1.500 metros.",
+    "horarios": "Confirmar horários com o IAT ou com a prefeitura antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Confirmar com o IAT",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mtn-mercado-peixes",
+    "nome": "Mercado Municipal do Peixe de Matinhos",
+    "nomeCurto": "Mercado do Peixe",
+    "cidade": "Matinhos",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "sabores",
+    "coords": [
+      -48.53289,
+      -25.8152
+    ],
+    "endereco": "Rua Martinho Correia, Bom Retiro — Matinhos (endereço e localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "O portal Viaje Paraná cita o Mercado dos Pescadores entre os lugares mais visitados de Matinhos. Segundo Antonio Carlos Diegues (2015), o mercado vende peixe dos pescadores locais.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS12"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
