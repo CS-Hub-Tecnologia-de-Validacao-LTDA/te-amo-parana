@@ -1,10 +1,10 @@
 {
-  "versao": "Rede de 102 cidades · atualização de 14/12/2026",
+  "versao": "Rede de 107 cidades · atualização de 14/12/2026",
   "resumo": {
-    "cidades": 102,
+    "cidades": 107,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 102
+    "cidadesNoMapa": 107
   },
   "papeis": {
     "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
@@ -70,7 +70,8 @@
       "municipiosNaPagina": 21,
       "cidadesDaRede": [
         "Umuarama",
-        "Icaraíma"
+        "Icaraíma",
+        "Cruzeiro do Oeste"
       ]
     },
     {
@@ -100,7 +101,8 @@
         "Itaipulândia",
         "Medianeira",
         "Missal",
-        "Pato Bragado"
+        "Pato Bragado",
+        "São Miguel do Iguaçu"
       ]
     },
     {
@@ -174,7 +176,9 @@
         "Arapongas",
         "Cambé",
         "Ibiporã",
-        "Porecatu"
+        "Porecatu",
+        "Assaí",
+        "Sapopema"
       ]
     },
     {
@@ -191,7 +195,8 @@
         "Bandeirantes",
         "Carlópolis",
         "Ribeirão Claro",
-        "Santo Antônio da Platina"
+        "Santo Antônio da Platina",
+        "Siqueira Campos"
       ]
     },
     {
@@ -676,6 +681,15 @@
       "trabalhos": 16
     },
     {
+      "nome": "Assaí",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Bandeirantes",
       "eixo": 5,
       "papel": "parada",
@@ -757,6 +771,15 @@
       "trabalhos": 2
     },
     {
+      "nome": "Sapopema",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
       "nome": "Sarandi",
       "eixo": 5,
       "papel": "parada",
@@ -764,6 +787,15 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 13
+    },
+    {
+      "nome": "Siqueira Campos",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Tomazina",
@@ -946,6 +978,15 @@
       "trabalhos": 4
     },
     {
+      "nome": "São Miguel do Iguaçu",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
       "nome": "Colombo",
       "eixo": 7,
       "papel": "porta",
@@ -1097,6 +1138,15 @@
       "territorio": "Caminho das Águas",
       "noMapa": true,
       "trabalhos": 12
+    },
+    {
+      "nome": "Cruzeiro do Oeste",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": true,
+      "trabalhos": 5
     },
     {
       "nome": "Icaraíma",
