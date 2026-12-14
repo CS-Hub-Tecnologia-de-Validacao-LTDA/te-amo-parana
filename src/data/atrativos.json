@@ -9047,5 +9047,128 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "asa-parque-ikeda",
+    "nome": "Parque Ikeda",
+    "nomeCurto": "Parque Ikeda",
+    "cidade": "Assaí",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "lazer",
+    "coords": [
+      -50.84849,
+      -23.37553
+    ],
+    "endereco": "Parque Ikeda — Assaí (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A dissertação de Cibelle Tagawa Ávila (UEL, 2012) mostra o Parque Ikeda como espaço público de lazer em Assaí.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "spm-matriz-praca-central",
+    "nome": "Igreja Matriz e praça central de Sapopema",
+    "nomeCurto": "Matriz e praça central",
+    "cidade": "Sapopema",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.57834,
+      -23.91081
+    ],
+    "endereco": "Praça Matriz — Sapopema (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "A Igreja Matriz e a praça central ficam na área urbana de Sapopema. A pesquisa de Dorigo e Fonseca as cita entre os pontos da cidade que deveriam ter sinalização turística.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS4"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "sqc-praca-gruta-lourdes",
+    "nome": "Gruta Nossa Senhora de Lourdes e Praça Joaquim Vicente de Souza",
+    "nomeCurto": "Praça da Gruta",
+    "cidade": "Siqueira Campos",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.83432,
+      -23.68525
+    ],
+    "endereco": "Vila Kalup, região mais antiga da cidade — Siqueira Campos (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o trabalho de Fernanda Gabrielli Rodrigues (UEPG, 2018), a Gruta Nossa Senhora de Lourdes fica na Vila Kalup, região mais antiga da cidade, e ao redor dela foi feita uma praça pública chamada Praça Joaquim Vicente de Souza.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "smi-igreja-matriz-sao-miguel",
+    "nome": "Igreja Matriz da Paróquia São Miguel",
+    "nomeCurto": "Matriz São Miguel",
+    "cidade": "São Miguel do Iguaçu",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -54.23874,
+      -25.34844
+    ],
+    "endereco": "Rua Floresta, Centro — São Miguel do Iguaçu (rua e localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Igreja matriz da Paróquia São Miguel. Segundo o Livro Tombo da paróquia, citado na pesquisa de Flaviane Mônica Christ (2010), em 10 de junho de 1969 a Colonizadora Gaúcha Ltda. doou lotes da quadra 27 para a construção da Matriz.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cro-matriz-fatima",
+    "nome": "Igreja Matriz Nossa Senhora de Fátima (Cruzeiro do Oeste)",
+    "nomeCurto": "Matriz Nossa Senhora de Fátima",
+    "cidade": "Cruzeiro do Oeste",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "patrimonio",
+    "coords": [
+      -53.07474,
+      -23.78274
+    ],
+    "endereco": "Avenida Garibaldi Pinheiro, s/n — Centro, Cruzeiro do Oeste",
+    "anoMarco": "1954",
+    "resumo": "A Paróquia Nossa Senhora de Fátima, da Diocese de Umuarama, fica na Avenida Garibaldi Pinheiro, no centro de Cruzeiro do Oeste. Segundo a diocese, foi fundada em 8 de abril de 1954.",
+    "horarios": "Confirmar horários de abertura e de missas com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
