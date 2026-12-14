@@ -2,6 +2,7 @@ import municipios from '../data/municipios.json';
 import aulas from '../data/aulas.json';
 import { ATRATIVOS_POR_ID, DOMINIO_OFICIAL, FOTOS, FOTOS_POR_ID } from '../data/catalogo';
 import { BASE } from '../lib/rotas';
+import { registrarUsoNcs } from '../lib/usoNcs';
 import { escapeHtml as h, safeHttpsUrl } from '../lib/html';
 import { renderSVG } from 'uqr';
 import type { FotoRegistro } from '../types';
@@ -151,6 +152,9 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
       status.textContent = 'Confira sua conexão. Falta carregar uma das fotos.';
       return;
     }
-    if (folha.isConnected && folha.closest('dialog[open]')) window.print();
+    if (folha.isConnected && folha.closest('dialog[open]')) {
+      registrarUsoNcs('plano_aula_impresso', op.id || 'aula');
+      window.print();
+    }
   });
 }

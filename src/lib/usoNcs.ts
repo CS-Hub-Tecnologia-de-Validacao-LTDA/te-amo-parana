@@ -12,7 +12,11 @@ export type EventoUsoNcs =
   | 'display_qr'
   | 'postal'
   | 'escola'
-  | 'aula';
+  | 'aula'
+  | 'quarto_ano_quiz_concluido'
+  | 'plano_aula_impresso'
+  | 'compartilhou'
+  | 'visitou_ncs';
 
 const ENDPOINT = '/uso-externo/te-amo-parana';
 const CHAVE_PREFIXO = 'ncs:uso:te-amo-parana:';

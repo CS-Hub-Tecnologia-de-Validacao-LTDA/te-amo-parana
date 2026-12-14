@@ -275,7 +275,7 @@ export class PortfolioComturModal {
               <p>Projetos de expansão territorial ou pesquisa podem ser fomentados via editais públicos / MROSC (Lei 13.019/2014) pela <strong>OSC NCS</strong> ou apoio ESG privado, sem interferência editorial (páginas com obras de uso não comercial permanecem sempre livres de patrocinadores).</p>
               <ul class="slot-entregas">
                 <li>Assinatura institucional transparente na rota apoiada e displays</li>
-                <li>Métricas agregadas privacy-first (Cloudflare Web Analytics, zero cookies)</li>
+                <li>Métricas agregadas anônimas first-party no relato público da NCS (zero cookies, zero IP)</li>
                 <li>Enquadramento unificado aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030</li>
               </ul>
             </article>
@@ -617,7 +617,7 @@ export class PortfolioComturModal {
       try {
         const { baixarDisplayQrPng } = await import('../lib/displayQr');
         const ok = await baixarDisplayQrPng(canvas, this.nomeHostQr);
-        if (ok) registrarUsoNcs('display_qr');
+        if (ok) registrarUsoNcs('display_qr', this.nomeHostQr || 'geral');
         this.onToast(ok ? 'Display QR imprimível (alta resolução) salvo em PNG!' : 'Não foi possível gerar o PNG do Display QR.');
       } catch {
         this.onToast('Não foi possível exportar o PNG agora. Verifique sua conexão.');
