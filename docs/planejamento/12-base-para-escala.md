@@ -35,7 +35,7 @@ Deixar o repositório pronto para receber trabalho de muitos agentes sem conflit
    - lugar cujo nome, resumo ou cuidado fale em quilombo, terra indígena, aldeia, tekoha, terreiro, sambaqui, sítio arqueológico, arte rupestre, faxinal ou assentamento precisa estar em `modoLeitura`, ou constar numa lista de exceções com o motivo escrito;
    - todo `u`, `url` e `linkOficial` em `src/data/` começa com `https://` e não tem `parana.pr.gov.br`;
    - as palavras proibidas da regra 8 não aparecem em nenhum arquivo de `src/data/` (hoje o teste olha só `src/**/*.ts` e `.css`);
-   - toda cidade com `noMapa: false` tem 2 ou mais `pronto` e texto em `leituras-cidades.json`.
+   - toda cidade com `noMapa: false` tem 2 ou mais `pronto` do seu nível (sobre ela, no principal; sobre a região, no segundo nível, ver [01b](01b-segundo-nivel.md)) e texto em `leituras-cidades.json`.
 7. **Checagem de links.** Script `scripts/conferir-links.mjs` que faz um pedido leve a cada link de fonte (com pausa entre pedidos e identificação genérica), e grava `trabalho/links/AAAA-MM-DD.csv` com os que falharam. Roda à mão ou numa rotina mensal, nunca no CI (o CI não deve depender de sites de terceiros). Link que falhar duas vezes seguidas vira item de correção.
 8. **Orçamento de busca por agente.** No brief de cada onda, um limite de buscas por município (por exemplo, 6) e a ordem das fontes. O agente grava a saída cidade a cidade e, quando a cota acabar, para e escreve em `pendencias` onde parou. A onda seguinte começa por essas.
 9. **Plano de volta atrás.** Cada PR de onda é um commit só (mesclagem com squash). Se a revisão do passo 6 da frente 01 achar erro depois de mesclado, reverte-se o PR inteiro e a onda volta para a fila, em vez de consertar item por item no ar.

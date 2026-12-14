@@ -7,6 +7,7 @@
 | Cidades na rede | 145 de 399 | `src/data/rede-parana.json` (`resumo.cidades`) |
 | Cidades com lugar no mapa | 108 | `noMapa: true` em `rede-parana.json` |
 | Cidades que entraram só pelas pesquisas | 37 | `noMapa: false`; texto em `src/data/leituras-cidades.json` |
+| Cidades no segundo nível (pesquisas da região) | 0 | decidido em 14/12/2026, ainda não implementado ([01b](01b-segundo-nivel.md)) |
 | Lugares no mapa | 322 | `src/data/atrativos.json` + `atrativos-detalhes.json` |
 | Cidades com 1 lugar / 2 lugares / 3 ou mais | 24 / 41 / 43 | contagem de `atrativos.json` |
 | Fichas com acessibilidade descrita | 17 de 322 | `acessibilidade` em `atrativos-detalhes.json` |

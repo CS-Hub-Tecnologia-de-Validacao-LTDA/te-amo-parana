@@ -11,7 +11,7 @@ Nas palavras do Guilherme (14/12/2026): "Decida pelo que nos faz ser diferentes.
 ## Critério de pronto da frente
 
 - Pelo menos 380 dos 399 municípios na rede, somando os dois níveis (`resumo.cidades` + `resumo.cidadesRegionais`), e a contagem de cada nível mostrada à parte no site.
-- Cada cidade nova tem 2 ou mais trabalhos com `s: "pronto"`, e pelo menos um deles não é o histórico do IBGE.
+- Cada cidade nova do nível principal tem 2 ou mais trabalhos com `s: "pronto"` sobre ela, e pelo menos um deles não é o histórico do IBGE. Cada cidade do segundo nível segue os critérios de [01b](01b-segundo-nivel.md).
 - Cada cidade nova tem texto em `leituras-cidades.json`, citando a autoria das pesquisas.
 - Os municípios que não fecharem estão listados num arquivo `dados/sem-pesquisa-suficiente.csv`, com o que foi tentado. Esses ficam para a frente 03 (rede de gente).
 
@@ -111,7 +111,7 @@ Cada passo cabe numa tarefa de agente ou num PR.
 
 - Uma onda por semana, de terça a sexta: entrada na terça, agentes na quarta, revisão na quinta, PR na sexta.
 - A revisão diária do site (rotina já existente) cuida dos erros que aparecerem depois.
-- Ondas 2 e 3 podem rodar juntas se houver agentes suficientes; a partir da 4, uma de cada vez, porque o rendimento cai e a revisão pesa mais.
+- A pesquisa das ondas 2 e 3 pode correr ao mesmo tempo, se houver agentes suficientes e a frente 12 estiver pronta; a integração entra sempre em fila, um PR por arquivo de dados (regra 20). A partir da onda 4, uma onda de cada vez, porque o rendimento cai e a revisão pesa mais.
 
 ## Riscos
 
@@ -128,7 +128,7 @@ Cada passo cabe numa tarefa de agente ou num PR.
 
 ## Dependências
 
-- Frente 12 e passos 1 a 3 antes da onda 3. A onda 2 pode rodar com o processo atual.
+- Frente 12 e passos 1 a 3 antes da onda 3. A pesquisa da onda 2 pode rodar com o processo atual; o PR de integração da onda 2 e o PR de formatação de dados da frente 12 (passo 1) não ficam abertos ao mesmo tempo, porque mexem nos mesmos arquivos (regra 20).
 - O PR de código do segundo nível ([01b](01b-segundo-nivel.md), passo 1) antes da primeira cidade regional; a decisão D2 (meta e datas) antes da onda 5.
 - Frente 02 roda em paralelo nas cidades que já entraram.
 - Frente 03 recebe a lista final de "sem pesquisa suficiente".

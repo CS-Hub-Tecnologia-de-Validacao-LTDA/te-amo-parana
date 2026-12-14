@@ -1,0 +1,77 @@
+# Norte do Te Amo Paraná
+
+Versão de 14/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
+
+## Em uma frase
+
+O Te Amo Paraná conta cada município do Paraná pelo que se pesquisou sobre ele, para a escola, com crédito a cada pesquisa e sem nada inventado.
+
+## O que já está decidido
+
+Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em [planejamento/decisoes.md](planejamento/decisoes.md).
+
+1. **Para quem.** A escola é o público principal: professores e estudantes do fundamental e do médio. Turismo, cultura e o público em geral vêm junto, sem mudar esse centro.
+2. **O que nos faz diferentes.** As pesquisas, lidas e creditadas. "Decida pelo que nos faz ser diferentes. Pesquisas? Então segue nessa."
+3. **Até onde.** Quase todo o estado: "eu quero cobrir praticamente todo o estado." A meta é uma página para cada um dos 399 municípios, em dois níveis:
+   - **nível principal**: a cidade entra pelas pesquisas feitas sobre ela (2 ou mais trabalhos `pronto`, pelo menos um que não seja o IBGE);
+   - **segundo nível**: a cidade que ainda não tem isso entra pelas pesquisas da sua região, com aviso claro na página. "Segundo nível". Regras em [planejamento/01b-segundo-nivel.md](planejamento/01b-segundo-nivel.md).
+4. **Como uma cidade entra.** Pela pesquisa, nunca pelo mapa. "Entrar pelas pesquisas". Lugar no mapa é um extra que vem depois, em PR separado, só com fonte e ponto confiável.
+5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 23 regras estão em [planejamento/regras.md](planejamento/regras.md).
+6. **Ambição.** "Vamos superar o que tem de melhor no estado hoje. Em todos os aspectos." Cada aspecto tem número de hoje, meta e forma de medir no [placar](planejamento/placar.md), incluindo onde ainda estamos atrás.
+7. **Como o trabalho anda.** O plano fica versionado neste repositório, e a execução em escala fica com o Guilherme: "em vez de você implementar, faz os planejamentos e deixa isso versionado no repositório". A ordem das frentes está em [planejamento/README.md](planejamento/README.md).
+8. **Quem é quem.** "Simprax dona da tecnologia. NCS recebe a tecnologia para uso gratuito. Prof. Eliane parceira fundamental." O termo escrito entre Simprax e NCS ainda está em formalização (decisão D11). Nenhuma prefeitura, universidade ou órgão público apoiou ou validou o projeto; o site não afirma parceria com ninguém.
+9. **Onde está no ar.** `https://ncs.org.br/te-amo-parana/` é o endereço canônico (os testes barram o domínio antigo nas páginas geradas). O projeto irmão de Londrina está em `https://ncs.org.br/te-amo-londrina/`.
+
+## O que ainda é do Guilherme
+
+Meta e datas (D2), VLibras (D3), idiomas (D4), dados abertos (D5), contatos (D6), Turismo na Escola (D7), medir uso (D8), onde guardar o trabalho das ondas (D9), custo de agentes (D10) e o termo Simprax–NCS (D11). Quem executa faz o resto e para nessas linhas ([decisoes.md](planejamento/decisoes.md), regra 23).
+
+## Palavras com um sentido só
+
+| Palavra | Sentido |
+|---|---|
+| `pronto` | Trabalho com `s: "pronto"` em `eixos-escola.json`: lido, e o objeto é o município (ou a região, no segundo nível). É o que conta para uma cidade entrar e o que sustenta o texto. Hoje são 511. |
+| `complementar` | Leitura a mais, com crédito. Não conta para a entrada. Hoje são 619. |
+| `conferir` | Ainda não lido o bastante. Não aparece como base de texto. Hoje são 185. |
+| `restricao` | Dados divergentes entre fontes; aparece com ressalva. Hoje são 13. |
+| Cidade da rede | Município com página própria (`rede-parana.json`). Hoje são 145. |
+| Cidade no mapa | Cidade da rede com pelo menos um lugar com ponto (`noMapa: true`). Hoje são 108. |
+| Nível principal / segundo nível | Ver item 3 acima. |
+| Onda | Um lote de municípios pesquisados, revisados e integrados num PR (frente 01). Substitui a antiga ideia de "fases" por eixo. |
+| Conferido | Palavra a usar no site para o que foi checado na fonte. As palavras proibidas estão na regra 8. |
+
+Os números de partida ficam só em [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md).
+
+## Narrativas superadas
+
+Estas ideias aparecem em textos antigos. Não valem mais.
+
+| Dizia | Onde aparecia | Vale agora |
+|---|---|---|
+| "Implantação por fases": Fase 1 nos Eixos 5 e 2, Fases 2 a 4 nos outros | README antigo; no site, painel "Para a escola", portfólio para COMTURs, selo das páginas de eixo e campo `fase` nos dados | A rede cresce por ondas de pesquisa em todos os eixos (frente 01). Os textos do site estão na [frente 11](planejamento/11-pendencias-herdadas.md), item 18, para um PR de site |
+| "As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas" | No site, painel "Para a escola" | Cada município entra pelas próprias pesquisas ou pelas da região |
+| Cidade nova entra "com um lugar de leitura por cidade" | README antigo ("Rede ampliada") | Lugar no mapa é extra; a cidade entra pela pesquisa |
+| "Domínio oficial: teamoparana.com.br" | README antigo | `https://ncs.org.br/te-amo-parana/` |
+| 32 cidades em 7 eixos, com "Norte Verde", "Oeste" e "Sudoeste" como eixos separados | [relatorio-sondagem-xr.md](relatorio-sondagem-xr.md) (11/12/2026) | 9 eixos (lista abaixo); o relatório fica como registro daquele dia |
+| "1130 prontos" | README antigo | 511 `pronto` e 619 `complementar`; juntos, 1130 utilizáveis com crédito |
+| "Ondas 2 e 3 podem rodar juntas" | Frente 01, versão 2 | A pesquisa de ondas diferentes pode correr junto; a integração entra em fila, um PR por arquivo de dados (regra 20) |
+| Chegar a quase todo o estado "depende da decisão D1" | Plano, versão 2 | D1 decidida em 14/12/2026: segundo nível |
+| Listas de pendências "das 79 cidades" | Drive, rodadas de 11/12/2026 | Registro histórico; o que ainda vale está na frente 11 |
+
+## Os 9 eixos atuais
+
+1. Porto e Serra do Mar
+2. Caminho das Tropas e Campos Gerais
+3. Caminhos do Peabiru
+4. Araucária, Erva-Mate e Vale do Iguaçu
+5. Norte do Café e da Ferrovia
+6. Oeste, Lago e Fronteira (com o Sudoeste)
+7. Grande Curitiba, a Encruzilhada
+8. Noroeste: Arenito, Colonização e Rio Paraná
+9. Centro: Vale do Ivaí
+
+## Como manter este Norte
+
+- Decisão nova do Guilherme entra em [decisoes.md](planejamento/decisoes.md), com data e palavras dele. Se ela muda o rumo, muda também este documento, no mesmo PR.
+- Quem achar um texto que contradiz o Norte corrige no mesmo PR ou acrescenta uma linha em "Narrativas superadas".
+- Este documento não traz contagens além das do glossário; números mudam em `00-estado-atual.md`.

@@ -26,7 +26,7 @@ Os dois casos de zero têm causas diferentes, conferidas em 14/12/2026:
 ## Critério de pronto da frente
 
 - As 145 cidades da rede (e todas as que entrarem pela frente 01) têm texto em `leituras-cidades.json`.
-- Nenhuma cidade da rede com menos de 2 trabalhos `pronto`.
+- Nenhuma cidade do nível principal com menos de 2 trabalhos `pronto` sobre ela. As cidades do segundo nível seguem os critérios de [01b](01b-segundo-nivel.md).
 - Cada cidade aparece em pelo menos uma sequência de estudo (rota de leitura ou de visita).
 - Cada cidade com lugar no mapa tem pelo menos 2 lugares, ou um registro dizendo por que não.
 - Pelo menos 150 fichas com acessibilidade descrita a partir de fonte oficial ou resposta do próprio lugar.

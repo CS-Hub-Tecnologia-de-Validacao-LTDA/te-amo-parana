@@ -2,7 +2,7 @@
 
 Versão 2 · 14/12/2026 · rede no ar com 145 cidades, 322 lugares em 108 cidades, 1328 referências acadêmicas, 21 rotas e 9 eixos.
 
-Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. Ela foi escrita para ser executada em escala, por pessoas ou por agentes de IA, frente por frente. Nada aqui foi implementado ainda, salvo onde o texto diz "já no ar".
+Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. Ela foi escrita para ser executada em escala, por pessoas ou por agentes de IA, frente por frente. Nada aqui foi implementado ainda, salvo onde o texto diz "já no ar".
 
 ## A aposta
 
@@ -12,6 +12,7 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 
 | Nº | Frente | Arquivo | Prioridade | Depende de |
 |---|---|---|---|---|
+| — | Norte: o rumo, as palavras com sentido fixo e o que foi superado | [../NORTE.md](../NORTE.md) | **ler antes de tudo** | — |
 | 00 | Estado atual e números de partida | [00-estado-atual.md](00-estado-atual.md) | referência | — |
 | 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | alta | 00 |
 | 01b | Segundo nível: a cidade pelas pesquisas da região (decidido em 14/12/2026) | [01b-segundo-nivel.md](01b-segundo-nivel.md) | alta | 12 |
@@ -34,9 +35,9 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 
 ## Ordem sugerida
 
-1. Antes de tudo: ler [regras.md](regras.md) e [decisoes.md](decisoes.md). Valem para todas as frentes.
+1. Antes de tudo: ler o [Norte](../NORTE.md), [regras.md](regras.md) e [decisoes.md](decisoes.md). Valem para todas as frentes.
 2. Primeiro: frente 12 (base para escala). Sem ela, frentes em paralelo dão conflito nos dados e o trabalho dos agentes se perde.
-3. Ao mesmo tempo que a 12, porque não tocam os mesmos arquivos: frente 11 (pendências), frente 01 onda 2, frente 04 (parte técnica), frente 10 passo 1 (medir).
+3. Ao mesmo tempo que a 12: frente 11 (pendências), a pesquisa da onda 2 da frente 01, frente 04 (parte técnica) e frente 10 passo 1 (medir). O PR de integração da onda 2 entra em fila com o PR de formatação de dados da frente 12, nunca os dois abertos juntos (regra 20).
 4. Com a 12 pronta: ondas 3 e 4 da frente 01, frente 02 nas 145 cidades já no ar, frentes 08 e 09.
 5. Com a 12 pronta: o PR de código do segundo nível (frente 01b), e daí em diante cada onda roda nos dois níveis. Antes da onda 5, o Guilherme fecha a meta e as datas (D2).
 6. Depois das decisões: frentes 05, 06, 07 e 03.
@@ -69,7 +70,7 @@ Todas seguem o mesmo molde: **objetivo**, **critério de pronto**, **passos exec
 Revisão do plano a pedido do Guilherme ("Lapide esse planejamento"). Principais mudanças:
 
 - **Frente 12 nova**, antes das ondas: os maiores arquivos de dados são uma linha só e dariam conflito em PRs paralelos; o trabalho dos agentes ficava fora do repositório e se perdia; faltavam testes gerais para lugares sensíveis, links e palavras proibidas; a cota de busca acabava no meio das ondas.
-- **Meta de cobertura honesta**: o critério atual leva a cerca de 300 cidades; chegar a quase todo o estado depende da decisão D1.
+- **Meta de cobertura honesta**: o critério atual leva a cerca de 300 cidades; chegar a quase todo o estado dependia da decisão D1, tomada às 19h do mesmo dia (segundo nível).
 - **[decisoes.md](decisoes.md)** e **[placar.md](placar.md)** novos.
 - **Fatos corrigidos**: Londrina não tem nenhuma entrada no acervo por cidade (não é falta de pesquisa); Fazenda Rio Grande tem 18 trabalhos, nenhum `pronto`; o painel da escola já carrega sob demanda, e o peso da página inicial está em `atrativos.json`.
 - **Ordem explícita** entre a mudança de formato de `leituras-cidades.json` (frente 02) e o integrador (frente 01).
@@ -78,3 +79,13 @@ Revisão do plano a pedido do Guilherme ("Lapide esse planejamento"). Principais
 ### Atualização de 14/12/2026, 19h
 
 O Guilherme escolheu o **segundo nível** para chegar a quase todo o estado. Frente nova [01b-segundo-nivel.md](01b-segundo-nivel.md); frente 01, decisões, placar e modelos ajustados.
+
+### Atualização de 14/12/2026, noite: pente fino
+
+A pedido do Guilherme ("faça agora um pente fino no planejamento e na documentação como um todo para que não se mantenham narrativas conflitantes"), toda a documentação foi relida:
+
+- **[../NORTE.md](../NORTE.md) novo**: o rumo em nove pontos, com as palavras dele, o sentido fixo de `pronto` e das outras marcas, e a tabela de narrativas superadas.
+- **README da raiz**: endereço canônico `ncs.org.br/te-amo-parana` no lugar do domínio antigo; "fases" por eixo trocadas pelas ondas de pesquisa em dois níveis; contagem das pesquisas com o vocabulário do acervo.
+- **Relatório de sondagem de 11/12/2026** marcado como registro histórico (7 eixos, numeração antiga).
+- **Frentes 01, 02 e 12** ajustadas ao segundo nível; ordem entre a onda 2 e a frente 12 explicitada; regra 21 alinhada à decisão D9, que segue aberta.
+- **Frente 11, item 18**: textos do site que ainda falam em "fases" e em "10 maiores cidades", para um PR de site.

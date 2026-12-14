@@ -39,6 +39,6 @@ Valem para pessoas e agentes, em todas as frentes. Um agente deve receber este a
 ## Escala e privacidade
 
 20. Um PR que mexe em `src/data/` por vez por arquivo. Quem chega depois atualiza a branch e roda o integrador de novo; nunca resolve conflito à mão dentro do JSON (frente 12).
-21. Todo trabalho de agente que vai virar dado do site fica no repositório, em `trabalho/`, no mesmo PR. Nada que o site use pode existir só na máquina de quem executou.
+21. Todo trabalho de agente que vai virar dado do site fica guardado junto com o PR que o usa. Nada que o site use pode existir só na máquina de quem executou. O lugar é a decisão D9: o plano escreve `trabalho/` no repositório, que é a sugestão; se o Guilherme escolher o Drive, troque os caminhos.
 22. Dados de pessoas: de pesquisadores, só o que é profissional e público. Nenhum dado de pessoa comum (telefone, e-mail pessoal, endereço de casa). Foto em que alguém aparece de forma reconhecível só entra com autorização escrita de quem cedeu a foto; na dúvida, fica de fora.
 23. Quando uma frente esbarrar numa decisão listada em [decisoes.md](decisoes.md) que ainda está aberta, faça o resto e pare ali. Não escolha no lugar do Guilherme.
