@@ -1,10 +1,10 @@
 {
-  "versao": "Rede de 87 cidades · atualização de 14/12/2026",
+  "versao": "Rede de 102 cidades · atualização de 14/12/2026",
   "resumo": {
-    "cidades": 87,
+    "cidades": 102,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 87
+    "cidadesNoMapa": 102
   },
   "papeis": {
     "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
@@ -61,14 +61,16 @@
       "nome": "Águas do Arenito Caiuá",
       "municipiosNaPagina": 15,
       "cidadesDaRede": [
-        "Paranavaí"
+        "Paranavaí",
+        "Terra Rica"
       ]
     },
     {
       "nome": "Caminho das Águas",
       "municipiosNaPagina": 21,
       "cidadesDaRede": [
-        "Umuarama"
+        "Umuarama",
+        "Icaraíma"
       ]
     },
     {
@@ -94,7 +96,11 @@
         "Foz do Iguaçu",
         "Guaíra",
         "Marechal Cândido Rondon",
-        "Santa Helena"
+        "Santa Helena",
+        "Itaipulândia",
+        "Medianeira",
+        "Missal",
+        "Pato Bragado"
       ]
     },
     {
@@ -155,7 +161,8 @@
         "Morretes",
         "Guaraqueçaba",
         "Pontal do Paraná",
-        "Matinhos"
+        "Matinhos",
+        "Guaratuba"
       ]
     },
     {
@@ -180,7 +187,11 @@
         "Wenceslau Braz",
         "Santa Mariana",
         "Tomazina",
-        "Cambará"
+        "Cambará",
+        "Bandeirantes",
+        "Carlópolis",
+        "Ribeirão Claro",
+        "Santo Antônio da Platina"
       ]
     },
     {
@@ -189,7 +200,8 @@
       "cidadesDaRede": [
         "Cascavel",
         "Toledo",
-        "Assis Chateaubriand"
+        "Assis Chateaubriand",
+        "Palotina"
       ]
     },
     {
@@ -229,7 +241,8 @@
       "cidadesDaRede": [
         "Guarapuava",
         "Prudentópolis",
-        "Irati"
+        "Irati",
+        "Mallet"
       ]
     },
     {
@@ -238,7 +251,8 @@
       "cidadesDaRede": [
         "Apucarana",
         "Ivaiporã",
-        "São João do Ivaí"
+        "São João do Ivaí",
+        "Lunardelli"
       ]
     },
     {
@@ -250,7 +264,8 @@
         "Dois Vizinhos",
         "Palmas",
         "Clevelândia",
-        "Capanema"
+        "Capanema",
+        "Coronel Vivida"
       ]
     }
   ],
@@ -290,6 +305,15 @@
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 25
+    },
+    {
+      "nome": "Guaratuba",
+      "eixo": 1,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 3
     },
     {
       "nome": "Matinhos",
@@ -535,6 +559,15 @@
       "trabalhos": 9
     },
     {
+      "nome": "Mallet",
+      "eixo": 4,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Porto Amazonas",
       "eixo": 4,
       "papel": "parada",
@@ -643,6 +676,15 @@
       "trabalhos": 16
     },
     {
+      "nome": "Bandeirantes",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Cambará",
       "eixo": 5,
       "papel": "parada",
@@ -650,6 +692,15 @@
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 3
+    },
+    {
+      "nome": "Carlópolis",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Marialva",
@@ -679,6 +730,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Ribeirão Claro",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
       "nome": "Santa Mariana",
       "eixo": 5,
       "papel": "parada",
@@ -686,6 +746,15 @@
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 8
+    },
+    {
+      "nome": "Santo Antônio da Platina",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 2
     },
     {
       "nome": "Sarandi",
@@ -805,6 +874,15 @@
       "trabalhos": 10
     },
     {
+      "nome": "Coronel Vivida",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Dois Vizinhos",
       "eixo": 6,
       "papel": "parada",
@@ -812,6 +890,51 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 11
+    },
+    {
+      "nome": "Itaipulândia",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Medianeira",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Missal",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Palotina",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Pato Bragado",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
     },
     {
       "nome": "Santa Helena",
@@ -976,6 +1099,15 @@
       "trabalhos": 12
     },
     {
+      "nome": "Icaraíma",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
       "nome": "Marilena",
       "eixo": 8,
       "papel": "parada",
@@ -1003,6 +1135,15 @@
       "trabalhos": 8
     },
     {
+      "nome": "Terra Rica",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
       "nome": "Ivaiporã",
       "eixo": 9,
       "papel": "trecho",
@@ -1019,6 +1160,15 @@
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
       "trabalhos": 14
+    },
+    {
+      "nome": "Lunardelli",
+      "eixo": 9,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vale do Ivaí",
+      "noMapa": true,
+      "trabalhos": 4
     },
     {
       "nome": "Manoel Ribas",

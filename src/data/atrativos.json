@@ -7502,5 +7502,514 @@
       "ODS12"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "gtb-igreja-matriz-bom-sucesso",
+    "nome": "Igreja Matriz Nossa Senhora do Bom Sucesso",
+    "nomeCurto": "Igreja Matriz",
+    "cidade": "Guaratuba",
+    "regiao": "eixo-1-porto-serra",
+    "categoria": "patrimonio",
+    "coords": [
+      -48.57532,
+      -25.87379
+    ],
+    "endereco": "Praça da Matriz, Rua Monsenhor Lamartine — Centro, Guaratuba (localização pelo OpenStreetMap)",
+    "anoMarco": "1771",
+    "resumo": "Igreja matriz em alvenaria de pedra argamassada, benta em 1771, um dia depois da criação da vila de São Luiz de Guaratuba. É tombada pelo Estado do Paraná desde 1972 (Livro Tombo II, inscrição 34-II), segundo a Coordenação do Patrimônio Cultural do Paraná.",
+    "horarios": "Confirmar horários de visita com a paróquia ou a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "mlt-parque-dos-imigrantes",
+    "nome": "Parque dos Imigrantes",
+    "nomeCurto": "Parque dos Imigrantes",
+    "cidade": "Mallet",
+    "regiao": "eixo-4-araucaria-iguacu",
+    "categoria": "lazer",
+    "coords": [
+      -50.83092,
+      -25.88447
+    ],
+    "endereco": "Em frente ao terminal rodoviário, Centro, Mallet (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, é uma área verde em frente ao terminal rodoviário, no centro da cidade, com quadras esportivas, parque infantil, árvores e lagos. O parque recebe festas do aniversário da cidade, festival gastronômico e atividades de Natal.",
+    "horarios": "Área pública. Confirmar condições de uso com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "bdt-santuario-sao-miguel",
+    "nome": "Santuário de São Miguel Arcanjo",
+    "nomeCurto": "Santuário São Miguel",
+    "cidade": "Bandeirantes",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.39794,
+      -23.13693
+    ],
+    "endereco": "Rodovia BR-369, km 58, a cerca de 5 km do centro de Bandeirantes (localização pelo OpenStreetMap)",
+    "anoMarco": "2012",
+    "resumo": "Santuário católico concluído em 29 de setembro de 2012, com estátua de São Miguel Arcanjo em aço inox de 19,20 m e uma cruz de 81 m, segundo o artigo de Silva e Ludka. No complexo fica também a Gruta de Nossa Senhora de Lourdes.",
+    "horarios": "Confirmar horários de visita com o santuário antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "crl-ponte-interestadual",
+    "nome": "Ponte Interestadual Paraná–São Paulo (Ponte Prefeito Benedito Garcia Ribeiro)",
+    "nomeCurto": "Ponte Interestadual",
+    "cidade": "Carlópolis",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "lazer",
+    "coords": [
+      -49.60307,
+      -23.4003
+    ],
+    "endereco": "PR-218, a 11 km do centro de Carlópolis, sobre a represa de Chavantes (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Ponte de 1,5 km de extensão na PR-218, a 11 km do centro, que liga o Paraná a São Paulo, segundo o portal Viaje Paraná.",
+    "horarios": "Via pública; ver a ponte de um ponto seguro, fora da pista.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "rcl-ponte-alves-lima",
+    "nome": "Ponte Pênsil Alves Lima",
+    "nomeCurto": "Ponte Alves Lima",
+    "cidade": "Ribeirão Claro",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.74294,
+      -23.09878
+    ],
+    "endereco": "Sobre o Rio Paranapanema, na divisa entre Ribeirão Claro (PR) e Chavantes (SP) (localização pelo OpenStreetMap)",
+    "anoMarco": "década de 1920",
+    "resumo": "Ponte pênsil que liga Ribeirão Claro (PR) a Chavantes (SP), construída no início da década de 1920, segundo a prefeitura. Foi destruída e reconstruída várias vezes e reinaugurada em outubro de 2023, depois de um incêndio criminoso em 2020.",
+    "horarios": "Confirmar horários e condições de visita com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "rcl-praca-rui-barbosa",
+    "nome": "Praça Rui Barbosa",
+    "nomeCurto": "Praça Rui Barbosa",
+    "cidade": "Ribeirão Claro",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -49.75694,
+      -23.19785
+    ],
+    "endereco": "Praça Rui Barbosa, Ribeirão Claro (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça que o site de turismo da prefeitura descreve como o coração histórico da cidade.",
+    "horarios": "Área pública aberta.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "sat-igreja-matriz-santo-antonio",
+    "nome": "Igreja Matriz Santo Antônio de Pádua",
+    "nomeCurto": "Matriz Santo Antônio",
+    "cidade": "Santo Antônio da Platina",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "patrimonio",
+    "coords": [
+      -50.07808,
+      -23.29527
+    ],
+    "endereco": "Marco Zero, Centro, Santo Antônio da Platina (localização pelo OpenStreetMap)",
+    "anoMarco": "1929",
+    "resumo": "Igreja matriz no Marco Zero da cidade, no Centro, em estilo românico, segundo o portal Viaje Paraná. A pedra fundamental foi lançada em 13 de junho de 1929.",
+    "horarios": "Confirmar horários de visita com a paróquia antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sat-morro-do-bim",
+    "nome": "Morro do Bim",
+    "nomeCurto": "Morro do Bim",
+    "cidade": "Santo Antônio da Platina",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "natureza",
+    "coords": [
+      -50.071,
+      -23.28707
+    ],
+    "endereco": "Área urbana de Santo Antônio da Platina (também chamado Morro das Antenas) (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Morro com cruzeiro e imagem de Cristo no alto, com vista ampla do município, segundo o portal Viaje Paraná. A pesquisa de Euzemar Florentino Junior o identifica como um morro testemunho na área urbana.",
+    "horarios": "Confirmar condições de acesso com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cvv-cratera-vista-alegre-mirante",
+    "nome": "Cratera de Impacto de Vista Alegre – mirante",
+    "nomeCurto": "Cratera de Vista Alegre",
+    "cidade": "Coronel Vivida",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -52.67507,
+      -25.91175
+    ],
+    "endereco": "Distrito rural de Vista Alegre, oeste de Coronel Vivida, a cerca de 10 km do centro (segundo o portal Viaje Paraná) (localização pelo OpenStreetMap)",
+    "anoMarco": "2016",
+    "resumo": "Cratera de impacto com cerca de 9,5 km de diâmetro, formada em rocha basáltica, no distrito de Vista Alegre. Segundo o portal Viaje Paraná, tem mirante e bosque para visitação e estudos; segundo a dissertação de Marco Aurélio Riesemberg Hundsdorfer, o mirante foi construído em 2016.",
+    "horarios": "Confirmar horários e condições de acesso com a prefeitura antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "itp-balneario-jacutinga",
+    "nome": "Balneário Turístico de Linha Jacutinga",
+    "nomeCurto": "Balneário Jacutinga",
+    "cidade": "Itaipulândia",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -54.29292,
+      -25.18293
+    ],
+    "endereco": "Linha Jacutinga, a menos de 5 km da sede do município, às margens do Lago de Itaipu — Itaipulândia (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, o balneário tem uma praia artificial de 700 metros no Lago de Itaipu, com área de camping, quiosques, churrasqueiras, banheiros, píer e atracadouro. No local há um pavilhão que recebe as festas da cidade.",
+    "horarios": "Confirmar horários e condições de banho com a prefeitura antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "itp-monumento-aparecida",
+    "nome": "Monumento a Nossa Senhora Aparecida",
+    "nomeCurto": "Monumento a N. Sra. Aparecida",
+    "cidade": "Itaipulândia",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "patrimonio",
+    "coords": [
+      -54.26495,
+      -25.16663
+    ],
+    "endereco": "Ponto mais alto da cidade, na comunidade de Caramuru — Itaipulândia (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, é um monumento de concreto com 26 metros de altura, no ponto mais alto da cidade, na comunidade de Caramuru. A porta tem o formato do mapa do Brasil.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mdn-morro-da-salete",
+    "nome": "Morro da Salete",
+    "nomeCurto": "Morro da Salete",
+    "cidade": "Medianeira",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -54.03424,
+      -25.29603
+    ],
+    "endereco": "Morro da Salete, núcleo urbano de mesmo nome (a lei municipal de perímetro urbano usa a Rua Guaíra como referência) — Medianeira (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, uma escadaria leva a 548 metros de altitude, onde fica uma imagem de Nossa Senhora da Salete. O lugar é procurado para ver o pôr do sol.",
+    "horarios": "Confirmar horários e condições de acesso com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "mdn-praca-angelo-darolt",
+    "nome": "Praça Ângelo Darolt",
+    "nomeCurto": "Praça Ângelo Darolt",
+    "cidade": "Medianeira",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "lazer",
+    "coords": [
+      -54.09377,
+      -25.29563
+    ],
+    "endereco": "Entre as ruas Paraguai e Argentina — Centro, Medianeira (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, a Praça Ângelo Darolt é uma área urbana com espaços verdes e de recreação. Um relatório do plano de arborização da prefeitura cita o comércio e os serviços nas ruas do entorno da praça, as ruas Paraguai e Argentina.",
+    "horarios": "Espaço público aberto; confirmar eventos e condições com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Gratuito",
+    "momentos": [
+      "gratuito",
+      "criancas"
+    ],
+    "ods": [
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "faixaPreco": "Gratuito"
+  },
+  {
+    "id": "mss-museu-municipal",
+    "nome": "Museu Municipal de Missal",
+    "nomeCurto": "Museu Municipal",
+    "cidade": "Missal",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -54.24753,
+      -25.09105
+    ],
+    "endereco": "Rua Dom Pedro I, perto da Igreja Matriz e da Praça Central — Missal (rua e localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, o Museu Municipal guarda a história do município, com acervo sobre a colonização e os pioneiros. Fica perto da Igreja Matriz e da Praça Central.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "plt-parque-estadual-sao-camilo",
+    "nome": "Parque Estadual de São Camilo",
+    "nomeCurto": "Parque São Camilo",
+    "cidade": "Palotina",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -53.90592,
+      -24.30795
+    ],
+    "endereco": "Área rural de Palotina, junto ao rio São Camilo (limite oeste), com estradas municipais nos limites sul e leste (localização pelo OpenStreetMap)",
+    "anoMarco": "1990",
+    "resumo": "Unidade de conservação estadual em Palotina, criada como Reserva Biológica de São Camilo pelo Decreto nº 6.595, de 1990, com cerca de 385 hectares, segundo o plano de manejo do IAT. O plano registra que a área é aberta à visitação, com estacionamento, centro de visitantes, quiosques e ponte sobre o lago.",
+    "horarios": "Confirmar horários e regras de visita com o Instituto Água e Terra (IAT) antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Confirmar com o IAT (cadastro na portaria)",
+    "momentos": [
+      "criancas"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "ptb-porto-britania",
+    "nome": "Porto Britânia",
+    "nomeCurto": "Porto Britânia",
+    "cidade": "Pato Bragado",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "natureza",
+    "coords": [
+      -54.30628,
+      -24.65115
+    ],
+    "endereco": "Porto Britânia, às margens do Rio Paraná — Pato Bragado (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, o Porto Britânia é um mirante às margens do Rio Paraná, com vista para o território paraguaio, e tem passeios de barco.",
+    "horarios": "Confirmar horários e condições com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "por-do-sol"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "icr-porto-camargo-orla",
+    "nome": "Orla de Porto Camargo",
+    "nomeCurto": "Porto Camargo",
+    "cidade": "Icaraíma",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "lazer",
+    "coords": [
+      -53.75539,
+      -23.36696
+    ],
+    "endereco": "Cais de Porto Camargo, distrito de Porto Camargo — Icaraíma (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Segundo o portal Viaje Paraná, Porto Camargo é o balneário de Icaraíma, e a Praia do Sol se forma a poucos metros da margem quando o nível do rio Paraná baixa. A prefeitura descreve o distrito como polo turístico com prainhas e como porta de entrada do Parque Nacional de Ilha Grande.",
+    "horarios": "Área pública ao ar livre. A praia depende do nível do rio; confirmar condições com a prefeitura antes de ir.",
+    "tempoVisita": "meio dia",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "trc-morro-tres-irmaos",
+    "nome": "Morro dos Três Irmãos (Parque Municipal Três Irmãos)",
+    "nomeCurto": "Morro dos Três Irmãos",
+    "cidade": "Terra Rica",
+    "regiao": "eixo-8-noroeste",
+    "categoria": "natureza",
+    "coords": [
+      -52.65071,
+      -22.78245
+    ],
+    "endereco": "Zona rural próxima ao perímetro urbano de Terra Rica (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Morro de arenito com mata nativa, usado para voo livre e para a Caminhada de Fé até a capela do topo. Segundo o Instituto Água e Terra, o acesso ao topo é por trilha e o morro tem cerca de 180 metros da base ao cume.",
+    "horarios": "Área ao ar livre. Confirmar horários e condições da trilha com a prefeitura antes de ir.",
+    "tempoVisita": "2h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS15"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lun-praca-santa-rita",
+    "nome": "Praça Santa Rita de Cássia",
+    "nomeCurto": "Praça Santa Rita",
+    "cidade": "Lunardelli",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "cultura",
+    "coords": [
+      -51.7389,
+      -24.0776
+    ],
+    "endereco": "Rua Rio Grande do Sul, s/n — Lunardelli (cerca de 600 m do Santuário) (localização pelo OpenStreetMap)",
+    "anoMarco": "",
+    "resumo": "Praça pública em homenagem a Santa Rita, a cerca de 600 metros do santuário. Segundo o portal Viaje Paraná, tem uma grande imagem da santa e um desenho de rosa, e recebe procissões no dia 22 de cada mês.",
+    "horarios": "Área pública ao ar livre. Confirmar condições com a prefeitura antes de ir.",
+    "tempoVisita": "30 min",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "lun-santuario-santa-rita",
+    "nome": "Santuário Santa Rita de Cássia",
+    "nomeCurto": "Santuário Santa Rita",
+    "cidade": "Lunardelli",
+    "regiao": "eixo-9-vale-ivai",
+    "categoria": "patrimonio",
+    "coords": [
+      -51.74245,
+      -24.07932
+    ],
+    "endereco": "Praça Comendador Geremias Lunardeli — Centro, Lunardelli (o mesmo inventário também cita Rua São Paulo, 222) (localização pelo OpenStreetMap)",
+    "anoMarco": "1995",
+    "resumo": "Santuário católico dedicado a Santa Rita de Cássia, na praça central de Lunardelli. No pátio fica a Gruta de Santa Rita, inaugurada em 1995, e no santuário há a Sala dos Milagres, com fotos e objetos deixados pelos fiéis.",
+    "horarios": "Confirmar horários com o santuário ou a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Fachada / área externa",
+    "momentos": [],
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
   }
 ]
