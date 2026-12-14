@@ -377,7 +377,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
   }
 });
 
-test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1199 trabalhos e 9 eixos)', () => {
+test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1328 trabalhos e 9 eixos)', () => {
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão em restauro não consta como ponto aberto');
   assert.ok(!porId.has('clb-igreja-caravaggio'), 'Igreja Caravaggio sem fonte/templo definido removida (Rodada 4)');
@@ -422,9 +422,9 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalCatalogado, 1199);
-  assert.equal(acervoAcademico.totalPrioridadeA, 483);
-  assert.equal(acervoAcademico.cidadesCatalogadas, 108);
+  assert.equal(acervoAcademico.totalCatalogado, 1328);
+  assert.equal(acervoAcademico.totalPrioridadeA, 545);
+  assert.equal(acervoAcademico.cidadesCatalogadas, 145);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
     assert.equal(t.prioridade, 'A', `Destaque deve ser Prioridade A: ${t.titulo}`);
@@ -434,10 +434,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (1199 URLs válidas ou vazias, zero tx em conferir!)
+  // Valida eixos-escola.json (1328 URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 1199, 'eixos-escola.json deve indexar todos os 1199 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.total, 1328, 'eixos-escola.json deve indexar todos os 1328 trabalhos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
@@ -497,7 +497,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
   assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
   assert.ok(ogDesc.includes(`${acervoAcademico.totalCatalogado} trabalhos`), 'og:description deve citar o total do acervo');
   assert.ok(ogDesc.includes(`${new Set(atrativos.map((a) => a.cidade)).size} cidades`) && ogDesc.includes(`${regioes.length} eixos`), 'og:description deve citar as cidades e os eixos do mapa');
-  assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de 108 cidades em 9 eixos');
+  assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de 145 cidades em 9 eixos');
   assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
   assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
   const ogImg = meta('property', 'og:image');
@@ -651,18 +651,18 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1
   assert.ok(viteCfg.includes('xrModal'), 'vite.config.ts deve excluir xrModal do modulePreload inicial');
 });
 
-test('rede de 108 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
+test('rede de 145 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
   const { cidades, territorios, resumo, fonteTerritorios } = redeParana;
-  assert.equal(cidades.length, 108);
-  assert.equal(resumo.cidades, 108);
+  assert.equal(cidades.length, 145);
+  assert.equal(resumo.cidades, 145);
   assert.equal(resumo.eixos, 9);
   assert.equal(territorios.length, 18);
-  assert.equal(new Set(cidades.map((c) => c.nome)).size, 108, 'cidades sem repetição');
+  assert.equal(new Set(cidades.map((c) => c.nome)).size, 145, 'cidades sem repetição');
   assert.equal(cidades.filter((c) => c.papel === 'porta').length, 10, '10 portas de entrada');
   assert.equal(cidades.filter((c) => c.noMapa).length, resumo.cidadesNoMapa);
   assert.ok(/^https:\/\/www\.turismo\.pr\.gov\.br\//.test(fonteTerritorios.url) && /10\.256\/2025/.test(fonteTerritorios.norma));
   const noTerritorio = territorios.flatMap((t) => t.cidadesDaRede);
-  assert.equal(noTerritorio.length, 108, 'cada cidade aparece em um território só');
+  assert.equal(noTerritorio.length, 145, 'cada cidade aparece em um território só');
   for (const c of cidades) {
     assert.ok(c.eixo >= 1 && c.eixo <= 9, `eixo válido: ${c.nome}`);
     assert.ok(noTerritorio.includes(c.nome) && territorios.find((t) => t.nome === c.territorio)?.cidadesDaRede.includes(c.nome), `território coerente: ${c.nome}`);
