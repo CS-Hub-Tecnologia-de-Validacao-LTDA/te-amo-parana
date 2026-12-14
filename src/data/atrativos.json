@@ -5921,20 +5921,20 @@
   },
   {
     "id": "plm-colonia-cecilia-leitura",
-    "nome": "Colônia Cecília e Memorial (Modo Leitura)",
-    "nomeCurto": "Colônia Cecília (Leitura)",
+    "nome": "Memorial da Colônia Cecília",
+    "nomeCurto": "Memorial da Colônia Cecília",
     "cidade": "Palmeira",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "cultura",
     "coords": [
-      -49.99878,
-      -25.42697
+      -50.03188,
+      -25.56759
     ],
-    "endereco": "Centro urbano de Palmeira — referência documental (pino no centro do município, não marca um imóvel)",
+    "endereco": "Colônia Santa Bárbara, zona rural de Palmeira (coordenada informada pela prefeitura)",
     "anoMarco": "",
     "resumo": "Palmeira passou a lembrar a Colônia Cecília em três momentos: o centenário (1990-1991), a criação da rota rural 'Caminhos da Cecília' (2003) e a inauguração do Memorial com a retomada da rota (2015-2016).",
-    "horarios": "Ponto de leitura histórica e pesquisa; confirmar horários do Memorial e da rota com a prefeitura.",
-    "tempoVisita": "Leitura / 1h",
+    "horarios": "Segundo a prefeitura, a visitação é livre, sem restrição de dias ou horários, gratuita e sem agendamento.",
+    "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
       "gratuito"
@@ -5945,9 +5945,8 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "seloEspecial": "Eixo 2 · Modo Leitura",
+    "seloEspecial": "Eixo 2",
     "faixaPreco": "Gratuito",
-    "modoLeitura": true,
     "fotoPrincipal": "plm-memorial-cecilia"
   },
   {
