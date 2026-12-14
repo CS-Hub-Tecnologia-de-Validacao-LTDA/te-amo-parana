@@ -1,0 +1,65 @@
+# 10 · Velocidade, SEO e comparativo contínuo
+
+Estado: planejada. Já no ar: dados estruturados (JSON-LD) em todas as páginas geradas (`scripts/seo-jsonld.mjs`), `sitemap.xml` gerado no build, `canonical`, Open Graph e aviso ao IndexNow (`scripts/indexnow.mjs`).
+
+## Objetivo
+
+Ser encontrado antes dos portais oficiais quando alguém procura uma cidade ou um lugar do Paraná para estudar, e abrir rápido no celular de uma escola com internet fraca. E medir, de tempos em tempos, se continuamos à frente das melhores referências do estado.
+
+## Ponto de partida
+
+- Velocidade nunca medida: a cota pública do PageSpeed estava esgotada em 14/12/2026.
+- `src/data/eixos-escola.json` tem cerca de 1 MB e cresce a cada onda da frente 01; `atrativos.json` e `atrativos-detalhes.json` têm cerca de 320 KB e 380 KB.
+- As fichas não dizem quando foram conferidas pela última vez.
+- Cada cidade da rede já tem o campo `territorio` (território turístico oficial), mas ele não aparece com destaque na página da cidade.
+- O comparativo de 14/12/2026 não conseguiu abrir o portal de turismo de Curitiba nem o portal do Patrimônio Cultural do Paraná.
+
+## Critério de pronto da frente
+
+- Medição de velocidade registrada para 8 páginas, em celular, com LCP abaixo de 2,5 s e CLS abaixo de 0,1 em todas.
+- Nenhum arquivo de dados carregado na página inicial acima de 300 KB comprimido.
+- Cada ficha mostra "Conferido em DD/MM/AAAA" com a data real da última leitura da fonte.
+- A página da cidade mostra o território turístico oficial e se a cidade está no Mapa do Turismo Brasileiro, com fonte.
+- Comparativo refeito a cada trimestre, com as referências que faltaram.
+
+## Passos executáveis
+
+### Velocidade
+
+1. **Medir.** Rodar o PageSpeed Insights (pelo site, à mão ou por agente com navegador) em: início, mapa, `/lugares/`, uma cidade com mapa, uma cidade só com pesquisas, um lugar, uma rota, `/escola/`. Gravar em `docs/planejamento/medicoes/velocidade-AAAA-MM-DD.md`.
+2. **Dividir os dados grandes.** Carregar `eixos-escola.json` só quando o painel da escola ou uma página de eixo pedir, e dividir por eixo (`eixos-escola/eixo-N.json`). Fazer antes da onda 5 da frente 01.
+3. **Imagens.** Conferir que as fotos têm largura e altura declaradas, formato moderno e carregamento tardio abaixo da dobra.
+4. **Mapa sob demanda.** O MapLibre só carrega quando a pessoa abre o mapa; nas páginas geradas, nunca.
+5. **Teste de peso.** Teste novo que falha se algum JSON em `dist/` carregado na página inicial passar do limite combinado.
+
+### SEO
+
+6. **Conferir o que já existe.** Com o build, validar o JSON-LD de 10 páginas no validador de dados estruturados e anotar avisos.
+7. **Página de cidade como resposta.** Título "<Cidade> (PR): o que as pesquisas contam, lugares e rotas"; descrição a partir do texto da cidade (frente 02); JSON-LD `Place` com `containedInPlace` do Paraná.
+8. **Ligações internas.** Cada cidade liga às vizinhas do mesmo território; cada lugar liga à cidade, ao eixo e às rotas onde aparece.
+9. **Sitemap por tipo.** Dividir o `sitemap.xml` em índice + cidades, lugares, rotas e eixos quando a rede passar de 300 cidades.
+
+### Confiabilidade visível
+
+10. **"Conferido em".** Campo `conferidoEm` em `atrativos-detalhes.json`, preenchido só com a data real em que a fonte foi lida numa tarefa registrada (PR ou relatório de onda). Fichas sem data registrada mostram "Data de conferência não registrada", nunca uma data inventada. Primeira carga: as fichas mexidas em PRs com data conhecida.
+11. **Território e Mapa do Turismo.** Na página da cidade, "Território turístico: … (Secretaria de Turismo do Paraná)" e, se confirmado na fonte oficial, "Integra o Mapa do Turismo Brasileiro". A lista oficial de municípios do Mapa do Turismo precisa ser lida na fonte do Ministério do Turismo; o comparativo de 14/12/2026 não conseguiu (página em JavaScript). Prioridade das ondas da frente 01 pode subir para esses municípios.
+
+### Comparativo contínuo
+
+12. **Refazer a cada trimestre** com o mesmo roteiro do comparativo de 14/12/2026 (Viaje Paraná, Secretaria de Turismo), mais o portal de turismo de Curitiba, o Patrimônio Cultural do Paraná, os portais municipais de Foz do Iguaçu e Londrina e o Museu Paranaense. Salvar no Drive como documento novo, com a data no nome, e resumir aqui a tabela "quem está melhor".
+
+## Riscos
+
+- **Medição varia de um dia para outro.** Mitigação: três medições por página, registrar a mediana.
+- **Data de conferência falsa.** Mitigação: só data registrada; regra 1.
+- **Dividir os JSON quebra o painel da escola.** Mitigação: teste de integração antes e depois.
+
+## Dependências
+
+- Frente 02 dá o texto para a descrição da página da cidade.
+- Frente 01 aumenta o peso dos dados; o passo 2 deve vir antes da onda 5.
+
+## Como conferir no ar
+
+- Nova medição com os limites atingidos.
+- Uma ficha mostra "Conferido em" e uma cidade mostra o território.
