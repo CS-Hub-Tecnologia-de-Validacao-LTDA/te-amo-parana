@@ -71,9 +71,9 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná v2.2 possui 243 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
-  assert.equal(atrativos.length, 243);
-  assert.equal(Object.keys(atrativosDetalhes).length, 243, 'atrativos-detalhes.json deve ter entrada 1:1 para os 243 lugares');
+test('catálogo do Paraná v2.2 possui 244 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 79 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 244);
+  assert.equal(Object.keys(atrativosDetalhes).length, 244, 'atrativos-detalhes.json deve ter entrada 1:1 para os 244 lugares');
   assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
   assert.equal(ods.length, 7, 'Devem existir 7 ODS unificados (incluindo ODS 4 e ODS 17)');
