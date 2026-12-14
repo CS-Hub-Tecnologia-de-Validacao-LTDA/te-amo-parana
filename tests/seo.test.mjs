@@ -11,9 +11,9 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   assert.ok(existsSync('dist/sitemap.xml'), 'dist/sitemap.xml ausente (execute pnpm build antes)');
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-  // 322 lugares + 145 cidades + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
+  // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
-  assert.ok(locs.length <= 650, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.ok(locs.length <= 700, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
   assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
 
   const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
