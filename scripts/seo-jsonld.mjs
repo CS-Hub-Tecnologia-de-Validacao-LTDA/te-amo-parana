@@ -13,12 +13,14 @@ function descricaoSiteDinamica(lang = 'pt-BR') {
     const rede = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
     const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
     const cidadesMapa = new Set(atr.map((a) => a.cidade)).size;
+    const principais = rede.resumo.cidades;
+    const regionais = rede.resumo.cidadesRegionais || 0;
     if (lang === 'en') {
-      txt = `Free cultural and nature atlas of Paraná (Brazil): ${rede.cidades.length} cities, ${atr.length} places in ${cidadesMapa} cities, ${rede.resumo.eixos} axes, ${rot.length} routes, ${fot.length} open-license photos, and ${eixos.resumoContagens.total} academic references. Built by Simprax, donated to NCS.`;
+      txt = `Free cultural and nature atlas of Paraná (Brazil): ${rede.cidades.length} cities (${principais} with dedicated research and ${regionais} via regional research), ${atr.length} places in ${cidadesMapa} mapped cities, ${rede.resumo.eixos} axes, ${rot.length} routes, ${fot.length} open-license photos, and ${eixos.resumoContagens.total} academic references. Built by Simprax, donated to NCS.`;
     } else if (lang === 'es') {
-      txt = `Atlas cultural y natural gratuito de Paraná (Brasil): ${rede.cidades.length} ciudades, ${atr.length} lugares en ${cidadesMapa} ciudades, ${rede.resumo.eixos} ejes, ${rot.length} rutas, ${fot.length} fotos con licencia abierta y ${eixos.resumoContagens.total} referencias académicas. Producto Simprax cedido a NCS.`;
+      txt = `Atlas cultural y natural gratuito de Paraná (Brasil): ${rede.cidades.length} ciudades (${principais} con investigación propia y ${regionais} mediante investigación regional), ${atr.length} lugares en ${cidadesMapa} ciudades en el mapa, ${rede.resumo.eixos} ejes, ${rot.length} rutas, ${fot.length} fotos con licencia abierta y ${eixos.resumoContagens.total} referencias académicas. Producto Simprax cedido a NCS.`;
     } else {
-      txt = `Guia gratuito do Paraná: ${rede.cidades.length} cidades, ${atr.length} lugares em ${cidadesMapa} cidades, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
+      txt = `Guia gratuito do Paraná: ${rede.cidades.length} cidades (${principais} com pesquisa própria e ${regionais} pela pesquisa regional), ${atr.length} lugares em ${cidadesMapa} cidades no mapa, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
     }
   } catch {
     if (lang === 'en') {

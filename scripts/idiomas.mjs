@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { DEFINICAO_PESQUISA_REGIONAL_EN, DEFINICAO_PESQUISA_REGIONAL_ES } from '../src/lib/segundoNivel.ts';
 import {
   BASE,
   NCS_ID,
@@ -462,10 +463,13 @@ export async function gerarPaginasIdiomas({
     {
       const ptPath = '/sobre/';
       const url = `${dominio}/${lang}/sobre/`;
+      const cidadesPrincipais = redeParana.resumo.cidades;
+      const cidadesRegionais = redeParana.resumo.cidadesRegionais || 0;
+      const cidadesMapa = redeParana.resumo.cidadesNoMapa;
       const textoSobre1Dinamico =
         lang === 'en'
-          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities, ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalEstudos.toLocaleString('en-US')} academic references for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD).`
-          : `La edición completa en portugués reúne ${totalCidadesRede} municipios, ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalEstudos.toLocaleString('es-ES')} referencias académicas para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD).`;
+          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities (${cidadesPrincipais} with dedicated research and ${cidadesRegionais} through regional research; ${cidadesMapa} with mapped places), ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalEstudos.toLocaleString('en-US')} academic references for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_EN}`
+          : `La edición completa en portugués reúne ${totalCidadesRede} municipios (${cidadesPrincipais} con investigación propia y ${cidadesRegionais} mediante investigación regional; ${cidadesMapa} con lugares en el mapa), ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalEstudos.toLocaleString('es-ES')} referencias académicas para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_ES}`;
       const textoSobre3Dinamico =
         lang === 'en'
           ? `This English edition presents ${idsFichas.length} priority places (including Foz do Iguaçu, Curitiba, Coast, and Campos Gerais) and ${idsRotas.length} statewide routes. Original Portuguese titles, author names, and official citations are preserved as in the source.`

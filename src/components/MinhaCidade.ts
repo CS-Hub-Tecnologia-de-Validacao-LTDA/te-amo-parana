@@ -3,7 +3,7 @@ import redeParana from '../data/rede-parana.json';
 import { ATRATIVOS, fotoDoAtrativo, thumbDaFoto } from '../data/catalogo';
 import { escapeHtml as h } from '../lib/html';
 import { BASE, IRMA_URL } from '../lib/rotas';
-import { ehCidadeRegional } from '../lib/segundoNivel';
+import { DEFINICAO_PESQUISA_REGIONAL, ehCidadeRegional } from '../lib/segundoNivel';
 import type { Atrativo } from '../types';
 import type { EscolhaAula } from './Aulas';
 import '../styles/municipios.css';
@@ -55,7 +55,7 @@ export function mostrarCidades(
     const ehRegional = ehCidadeRegional(cidRede);
     painel.innerHTML = `
       <h3>${h(m.nome)}${ehRegional ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</h3>
-      <p>${ficha?.modoLeitura ? 'Acervo local para leitura e pesquisa, sem indicação de visita.' : locais.length ? `${locais.length} ${locais.length === 1 ? 'lugar no atlas' : 'lugares no atlas'}.` : (cidRede ? (ehRegional ? 'Ainda sem lugar no mapa; o município entra pelas pesquisas sobre a sua região.' : 'Ainda sem lugar no mapa, mas a cidade já tem pesquisas catalogadas no atlas.') : 'Ainda sem ficha local. Compare sua cidade com as imagens da rede.')}
+      <p>${ficha?.modoLeitura ? 'Acervo local para leitura e pesquisa, sem indicação de visita.' : locais.length ? `${locais.length} ${locais.length === 1 ? 'lugar no atlas' : 'lugares no atlas'}.` : (cidRede ? (ehRegional ? h(DEFINICAO_PESQUISA_REGIONAL) : 'Ainda sem lugar no mapa, mas a cidade já tem pesquisas catalogadas no atlas.') : 'Ainda sem ficha local. Compare sua cidade com as imagens da rede.')}
       Região imediata de ${h(m.imediata)}.</p>
       ${m.id === 4113700 ? `<p>Foi em Londrina que nasceu a proposta de ler a cidade com a professora Eliane Candoti. <a href="${IRMA_URL}/?viagem=estacao">Conheça o Te Amo Londrina</a>.</p>` : ''}
       <div class="mun-par">${dupla.map((a,i) => `<button type="button" data-local="${i}">

@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
+import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  DEFINICAO_PESQUISA_REGIONAL_EN,
+  DEFINICAO_PESQUISA_REGIONAL_ES,
+} from '../src/lib/segundoNivel.ts';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
 const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
@@ -154,8 +159,19 @@ test('hubs estaduais (381 cidades, 9 eixos, 18 territórios, escola, agenda-2030
 
   const llms = readFileSync('dist/llms.txt', 'utf8');
   assert.ok(llms.includes('Nossa Comunidade Sustentável (NCS)') && llms.includes(`${SITE}/escola/`));
+  assert.ok(llms.includes(`${redeParana.resumo.cidadesNoMapa} cidades no mapa`), 'llms.txt deve qualificar cidades no mapa');
+  assert.ok(llms.includes(DEFINICAO_PESQUISA_REGIONAL), 'llms.txt deve incluir DEFINICAO_PESQUISA_REGIONAL');
   const llmsFull = readFileSync('dist/llms-full.txt', 'utf8');
   assert.ok(llmsFull.includes('57.498.583/0001-40') && llmsFull.includes(`${SITE}/cidade/curitiba/`));
+  assert.ok(llmsFull.includes(DEFINICAO_PESQUISA_REGIONAL), 'llms-full.txt deve incluir DEFINICAO_PESQUISA_REGIONAL');
+
+  // Frase única de pesquisa regional em /sobre/, /escola/, /dados/, /en/sobre/ e /es/sobre/
+  for (const pag of ['dist/sobre/index.html', 'dist/escola/index.html', 'dist/dados/index.html']) {
+    const html = readFileSync(pag, 'utf8');
+    assert.ok(html.includes(DEFINICAO_PESQUISA_REGIONAL), `DEFINICAO_PESQUISA_REGIONAL ausente em ${pag}`);
+  }
+  assert.ok(readFileSync('dist/en/sobre/index.html', 'utf8').includes(DEFINICAO_PESQUISA_REGIONAL_EN), 'DEFINICAO_PESQUISA_REGIONAL_EN ausente em /en/sobre/');
+  assert.ok(readFileSync('dist/es/sobre/index.html', 'utf8').includes(DEFINICAO_PESQUISA_REGIONAL_ES), 'DEFINICAO_PESQUISA_REGIONAL_ES ausente em /es/sobre/');
 
   const headers = readFileSync('dist/_headers', 'utf8');
   assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));

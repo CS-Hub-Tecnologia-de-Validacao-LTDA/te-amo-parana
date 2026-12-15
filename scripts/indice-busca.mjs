@@ -35,13 +35,15 @@ export function montarIndiceBusca({ ler }) {
   for (const c of rede.cidades) {
     const slug = cidadeSlug(c.nome);
     const reg = regiaoPorNum.get(c.eixo);
-    core.push({
+    const itemCidade = {
       tipo: 'cidade',
       titulo: c.nivel === 'regional' ? `${c.nome} (pesquisa regional)` : c.nome,
       cidade: c.nome,
       url: `${BASE}/cidade/${slug}/`,
       termos: normalizarTermo(`${c.nome} ${c.territorio} ${reg?.nome || ''} eixo ${c.eixo}`),
-    });
+    };
+    if (c.nivel === 'regional') itemCidade.regional = true;
+    core.push(itemCidade);
   }
 
   // 2. Lugares (Regra 7: registros modoLeitura nunca recebem mapaUrl)

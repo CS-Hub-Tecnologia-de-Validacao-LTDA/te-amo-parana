@@ -4,6 +4,7 @@ import { renderSVG } from 'uqr';
 import { cidadeSlug } from './bussola.mjs';
 import { mapaRotaSvg } from './mapa-svg.mjs';
 import {
+  DEFINICAO_PESQUISA_REGIONAL,
   avisoSegundoNivelTexto,
   ehCidadeRegional,
   resumoCidadesRedeTexto,
@@ -220,7 +221,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       ${blocoLondrina}
       ${leituraCidade || regional ? `<section aria-label="${h(tituloSecaoPesquisas(cid.nome, regional))}">
         <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
-        ${regional ? `<p class="hub-aviso" role="note">${h(avisoSegundoNivelTexto(cid.nome))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
+        ${regional ? `<p class="hub-aviso" role="note">${h(avisoSegundoNivelTexto(cid.nome))} ${h(DEFINICAO_PESQUISA_REGIONAL)} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
         ${textoLeitura ? `<p>${h(textoLeitura)}</p>` : ''}
       </section>` : ''}
       ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
@@ -339,7 +340,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section data-sequencia-leitura aria-label="Sequência geográfica de leitura do eixo">
         <h2>Sequência de leitura do eixo (leste → oeste${semMapaEixo.length ? `, incluindo ${semMapaEixo.length} cidades de entrada pelas pesquisas` : ''})</h2>
-        <p>Percurso de leitura escolar ordenado geograficamente por todas as cidades deste eixo — sem exigir visita presencial nem criar pontos no mapa para temas sensíveis.</p>
+        <p>Percurso de leitura escolar ordenado geograficamente por todas as cidades deste eixo — sem exigir visita presencial nem criar pontos no mapa para temas sensíveis.${cidadesSequenciaLeitura.some(ehCidadeRegional) ? ` ${h(DEFINICAO_PESQUISA_REGIONAL)}` : ''}</p>
         <ol class="hub-lista">
           ${cidadesSequenciaLeitura.map((c, idx) => `<li><a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${String(idx + 1).padStart(2, '0')} · ${h(c.nome)}</a><span>${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Mapa e pesquisas' : 'Somente leitura (entrada pelas pesquisas)'} · ${h(c.territorio)}</span></li>`).join('')}
         </ol>
@@ -493,6 +494,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section aria-label="${totalEstudos} trabalhos acadêmicos por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
+        <p>${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-rodape-links">
           ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${ehCidadeRegional(c) ? ' (pesquisa regional)' : ''}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
         </div>
@@ -602,7 +604,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   {
     const url = `${SITE_URL}/agenda-2030/`;
     const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
-    const desc = `Como o atlas Te Amo Paraná conecta ${atrativos.length} lugares, ${redeParana.cidades.length} cidades e ${eixosEscola.resumoContagens.total} estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.`;
+    const desc = `Atlas Te Amo Paraná e Agenda 2030 (ODS 4, 8, 10, 11, 12, 15, 17): ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa e rede de ${redeParana.resumo.cidades} + ${redeParana.resumo.cidadesRegionais || 0} municípios com a NCS.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
@@ -621,7 +623,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           ${ods.map(o => {
             const relacionados = atrativos.filter(a => a.ods.includes(o.codigo));
             const notaQtd = o.codigo === 'ODS17'
-              ? `Cessão gratuita Simprax → NCS; ${redeParana.cidades.length} cidades na rede, sem vínculo formal com órgãos públicos`
+              ? `Cessão gratuita Simprax → NCS; rede de ${resumoCidadesRedeTexto(redeParana.resumo)}, sem vínculo formal com órgãos públicos`
               : `${relacionados.length} lugares mapeados no Paraná`;
             return `<article class="hub-card" id="ods-${o.numero}" style="--card-cor:${h(o.cor)}">
               <span class="hub-ods-badge" style="background:${h(o.cor)}">ODS ${o.numero}</span>
@@ -653,14 +655,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   {
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
-    const desc = `Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com ${atrativos.length} lugares, ${redeParana.cidades.length} cidades e metodologia de Eliane Candoti.`;
+    const desc = `Te Amo Paraná (Simprax → NCS): ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, rede de ${resumoCidadesRedeTexto(redeParana.resumo)}.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.total.toLocaleString('pt-BR')} trabalhos acadêmicos para a escola.</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.total.toLocaleString('pt-BR')} trabalhos acadêmicos para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>

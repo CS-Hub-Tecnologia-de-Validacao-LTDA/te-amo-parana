@@ -1,6 +1,12 @@
 import '../styles/modais.css';
 import acervoAcademicoRaw from '../data/acervo-academico.json';
 import fontesRaw from '../data/fontes.json';
+import redeParanaRaw from '../data/rede-parana.json';
+import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  resumoCidadesRedeTexto,
+  totalCidadesRede,
+} from '../lib/segundoNivel';
 import {
   ATRATIVOS,
   CIDADES_ORDENADAS,
@@ -105,7 +111,7 @@ export class PortfolioComturModal {
     this.shellMontado = true;
     const abas: { id: AbaComtur; label: string }[] = [
       { id: 'projeto', label: 'Sobre & Governança' },
-      { id: 'parceiros', label: 'Parcerias & QR Code' },
+      { id: 'parceiros', label: 'Apoio Institucional & Display QR' },
       { id: 'agenda2030', label: 'Agenda 2030 (ODS)' },
       { id: 'creditos', label: 'Fontes & Licenças' },
       { id: 'colaborar', label: 'Sugerir Lugar / Foto' },
@@ -115,7 +121,7 @@ export class PortfolioComturModal {
       <div class="dialog-card modal-comtur">
         <div class="modal-header">
           <div>
-            <span class="modal-kicker">Bem Público Digital Aberto · ${CIDADES_ORDENADAS.length} Cidades em ${REGIOES.length} Eixos · Produto Simprax cedido à NCS</span>
+            <span class="modal-kicker">Bem Público Digital Aberto · ${totalCidadesRede(redeParanaRaw.resumo)} Cidades na Rede (${CIDADES_ORDENADAS.length} no Mapa) em ${REGIOES.length} Eixos · Produto Simprax cedido à NCS</span>
             <h2>Te Amo Paraná — Atlas &amp; Rede Estadual</h2>
           </div>
           <button type="button" class="modal-fechar" aria-label="Fechar janela institucional" data-fechar>
@@ -182,15 +188,15 @@ export class PortfolioComturModal {
       body.innerHTML = `
         <section class="comtur-hero">
           <p class="comtur-lead">
-            <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto com a escola como público principal, reunindo <strong>${ACERVO_ACADEMICO.cidadesCatalogadas} cidades na rede em ${REGIOES.length} eixos territoriais</strong> (${CIDADES_ORDENADAS.length} com lugares no mapa) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
+            <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto com a escola como público principal, reunindo <strong>${totalCidadesRede(redeParanaRaw.resumo)} cidades na rede (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) em ${REGIOES.length} eixos territoriais</strong> (${CIDADES_ORDENADAS.length} com lugares no mapa) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-fase">
-            <strong>Crescimento por ondas de pesquisa em todos os ${REGIOES.length} eixos (rede de ${ACERVO_ACADEMICO.cidadesCatalogadas} cidades, ${CIDADES_ORDENADAS.length} delas com lugares no mapa, passando pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
-            cada município entra pelas pesquisas acadêmicas lidas e creditadas sobre a própria cidade (nível principal) ou sobre a sua região (segundo nível, com aviso claro na página). Lugares no mapa entram como camada complementar, sempre com fonte pública e coordenada conferida no OpenStreetMap.
+            <strong>Crescimento por ondas de pesquisa em todos os ${REGIOES.length} eixos (rede de ${totalCidadesRede(redeParanaRaw.resumo)} cidades — ${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))} —, ${CIDADES_ORDENADAS.length} delas com lugares no mapa, passando pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)} Lugares no mapa entram como camada complementar, sempre com fonte pública e coordenada conferida no OpenStreetMap.
           </p>
           <div class="comtur-strip-editorial" aria-label="Indicadores do guia">
             <div class="strip-metric"><strong>${ATRATIVOS.length}</strong><span>Lugares mapeados</span></div>
-            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades · 9 eixos</span></div>
+            <div class="strip-metric"><strong>${CIDADES_ORDENADAS.length}</strong><span>Cidades no mapa (de ${totalCidadesRede(redeParanaRaw.resumo)} na rede)</span></div>
             <div class="strip-metric"><strong>${ROTEIROS.length}</strong><span>Rotas (${rotasEstaduais} estaduais)</span></div>
             <div class="strip-metric"><strong>${FOTOS.length}</strong><span>Fotos livres</span></div>
           </div>
@@ -246,43 +252,43 @@ export class PortfolioComturModal {
       `;
     } else if (this.abaAtiva === 'parceiros') {
       const msgMidiaKit =
-        'Olá! Conheci o atlas Te Amo Paraná (ncs.org.br/te-amo-parana) e gostaria de conversar sobre parceria institucional, IGR/COMTUR, Ponto Anfitrião ou apoio ESG.';
+        'Olá! Conheci o atlas Te Amo Paraná (ncs.org.br/te-amo-parana) e gostaria de conversar sobre uso escolar, confirmação de dados municipais, Display QR ou editais via NCS.';
       body.innerHTML = `
         <section class="comtur-secao">
-          <h3>Três trilhas transparentes para Setor Público, Editais (MROSC) e Iniciativa Privada</h3>
+          <h3>Uso Público Gratuito, Editais (MROSC) e Display QR Code</h3>
           <p>
-            O <strong>Te Amo Paraná</strong> funciona no navegador sem baixar aplicativo e separa com clareza jurídica o uso público gratuito, o fomento via editais e o patrocínio privado ESG:
+            O <strong>Te Amo Paraná</strong> funciona no navegador sem cadastro nem anúncios, cedido gratuitamente pela Simprax à OSC <strong>Nossa Comunidade Sustentável (NCS)</strong>, com separação clara entre uso público gratuito e fomento institucional sem interferência editorial:
           </p>
 
           <div class="apoiadores-slots">
             <article class="slot-card">
               <span class="slot-etiqueta">100% Gratuito · Sem custo para o município</span>
-              <h4>Adesão de Municípios, IGRs &amp; COMTURs</h4>
-              <p>Inclusão de novos municípios, atualização de fichas e uso de Displays QR nos CATs são <strong>gratuitos, sem custo para o município</strong>, para prefeituras, escolas e conselhos.</p>
+              <h4>Uso Gratuito por Escolas, Municípios &amp; Conselhos</h4>
+              <p>Inclusão de referências municipais, atualização de fichas e uso de Displays QR em escolas, bibliotecas e Centros de Atendimento ao Turista são <strong>100% gratuitos</strong>, sem vínculo formal exigido.</p>
               <ul class="slot-entregas">
-                <li>Co-curadoria aberta de novos pontos e rotas intermunicipais</li>
-                <li>Kit QR Code do projeto para Centros de Atendimento ao Turista e escolas</li>
-                <li>Código aberto (MIT) replicável como guia municipal autônomo</li>
+                <li>Envio de correções e fontes por e-mail (<a href="mailto:contato@ncs.org.br">contato@ncs.org.br</a>)</li>
+                <li>Kit Display QR Code imprimível (A5 a 300 DPI) para escolas, museus e CATs</li>
+                <li>Código aberto (MIT) e dados abertos (CC BY 4.0) em <code>/dados/</code></li>
               </ul>
             </article>
             <article class="slot-card">
-              <span class="slot-etiqueta">Editais, MROSC &amp; Apoio ESG</span>
-              <h4>Fomento Cultural &amp; Patrocínio de Rota</h4>
-              <p>Projetos de expansão territorial ou pesquisa podem ser fomentados via editais públicos / MROSC (Lei 13.019/2014) pela <strong>OSC NCS</strong> ou apoio ESG privado, sem interferência editorial (páginas com obras de uso não comercial permanecem sempre livres de patrocinadores).</p>
+              <span class="slot-etiqueta">Editais Públicos &amp; MROSC</span>
+              <h4>Fomento Cultural &amp; Apoio Institucional via NCS</h4>
+              <p>Novas etapas de pesquisa, tradução ou acessibilidade podem ser submetidas pela <strong>OSC NCS</strong> a editais públicos / MROSC (Lei 13.019/2014) ou apoio institucional sem interferência editorial nem espaço comercial (o acervo escolar e obras não comerciais permanecem livres de anúncios ou patrocinadores).</p>
               <ul class="slot-entregas">
-                <li>Assinatura institucional transparente na rota apoiada e displays</li>
-                <li>Métricas agregadas anônimas first-party no relato público da NCS (zero cookies, zero IP)</li>
+                <li>Transparência pública de receitas e entregas no portal da NCS</li>
+                <li>Métricas agregadas anônimas first-party (zero cookies, zero IP)</li>
                 <li>Enquadramento unificado aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030</li>
               </ul>
             </article>
             <article class="slot-card">
               <span class="slot-etiqueta">Gratuito · Distribuição Local</span>
-              <h4>Ponto Anfitrião (Hotéis, Museus &amp; Cafés)</h4>
-              <p>Aberto gratuitamente a meios de hospedagem, cafés, restaurantes, parques, museus e organizadores de congressos em qualquer cidade paranaense.</p>
+              <h4>Ponto Anfitrião (Escolas, Museus, CATs &amp; Espaços)</h4>
+              <p>Qualquer escola, biblioteca, museu, parque, café ou evento no Paraná pode imprimir gratuitamente o Display QR Code apontando para o mapa estadual, um eixo ou uma rota.</p>
               <ul class="slot-entregas">
-                <li>Display QR Code imprimível (300 DPI em A5 — gere logo abaixo)</li>
-                <li>Link direto já abrindo na região ou rota da sua cidade</li>
-                <li>Envio gratuito de correções de horários e foto autoral</li>
+                <li>Display QR Code em alta resolução (1748×2480 px — A5 a 300 DPI, pronto para A5 ou A4)</li>
+                <li>Link direto abrindo no eixo ou na rota da sua cidade</li>
+                <li>Canal direto de correção por e-mail em <a href="mailto:contato@ncs.org.br">contato@ncs.org.br</a></li>
               </ul>
             </article>
           </div>
@@ -334,15 +340,15 @@ export class PortfolioComturModal {
 
         <div class="apoiadores-contato">
           <div>
-            <h4>Alinhe parcerias institucionais, pesquisa universitária ou patrocínio</h4>
-            <p>Articulação aberta com a <strong>NCS</strong> (<a href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">ncs.org.br</a> — editais e uso público) e a <strong>Simprax</strong> (<a href="https://www.simprax.ai" target="_blank" rel="noopener noreferrer">simprax.ai</a> — plataforma).</p>
+            <h4>Contato institucional, correções e fomento via NCS</h4>
+            <p>Sugestões de correção, envio de pesquisas e contato institucional podem ser enviados diretamente para <a href="mailto:contato@ncs.org.br">contato@ncs.org.br</a> (<strong>NCS</strong> — <a href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">ncs.org.br</a>) ou para a equipe técnica da <strong>Simprax</strong> (<a href="https://www.simprax.ai" target="_blank" rel="noopener noreferrer">simprax.ai</a>).</p>
           </div>
           <div class="apoiadores-links">
-            <a class="btn-primario" href="${escapeHtml(urlWhatsAppEquipe(msgMidiaKit))}" target="_blank" rel="noopener noreferrer">
-              ${uiIconSvg('share', 15)} WhatsApp (43) 99671-9999
+            <a class="btn-primario" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Te Amo Paraná — Contato Institucional / Correção')}">
+              E-mail institucional (contato@ncs.org.br)
             </a>
-            <a class="btn-secundario" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Parceria Te Amo Paraná — Institucional / Ponto Anfitrião')}">
-              E-mail institucional (NCS)
+            <a class="btn-secundario" href="${escapeHtml(urlWhatsAppEquipe(msgMidiaKit))}" target="_blank" rel="noopener noreferrer">
+              ${uiIconSvg('share', 15)} WhatsApp (43) 99671-9999
             </a>
             <a class="btn-secundario" href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">
               Portal institucional NCS ${uiIconSvg('external', 13)}
@@ -417,7 +423,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} registros catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos para uso — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas - 1} municípios e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos para uso — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} municípios (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>

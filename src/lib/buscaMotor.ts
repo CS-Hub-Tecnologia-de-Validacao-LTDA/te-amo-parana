@@ -8,6 +8,7 @@ export interface ItemBusca {
   cidade: string;
   url: string;
   mapaUrl?: string;
+  regional?: boolean;
   termos: string;
 }
 

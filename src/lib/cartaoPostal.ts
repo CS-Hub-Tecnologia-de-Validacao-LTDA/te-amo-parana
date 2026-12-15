@@ -580,7 +580,7 @@ export async function renderizarCartaoPostal(
     ctx.fillStyle = '#1B5E42';
     ctx.font = '600 11px "IBM Plex Mono", monospace';
     ctx.fillText(
-      `TE AMO PARANÁ · ${ATRATIVOS.length} LUGARES · ${CIDADES_ORDENADAS.length} CIDADES · ${ROTEIROS.length} ROTAS`,
+      `TE AMO PARANÁ · ${ATRATIVOS.length} LUGARES · ${CIDADES_ORDENADAS.length} CIDADES NO MAPA · ${ROTEIROS.length} ROTAS`,
       lx,
       694,
       lw,
@@ -795,7 +795,7 @@ function desenharVersaoStories(
   ctx.fillStyle = '#6B594C';
   ctx.font = '500 16px "IBM Plex Mono", monospace';
   ctx.fillText(
-    `ncs.org.br/te-amo-parana · Simprax & NCS · ${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades`,
+    `ncs.org.br/te-amo-parana · Simprax & NCS · ${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades no mapa`,
     mx + 8,
     1790,
     mw,
