@@ -251,4 +251,14 @@ test('13c P1: números do placar.md batem exatamente com analisarQualidade() sob
     linhaTabela('Vínculos obra×cidade')[3].includes(`**${fmt(resumo.vinculos)} vínculos**`),
     'Vínculos divergentes no placar.md',
   );
+  assert.ok(!placar.includes('undefined') && !placar.includes('NaN'), 'placar.md não pode conter undefined ou NaN');
+  assert.ok(
+    linhaTabela('Trabalhos `pronto` sem `escopo`')[3].includes(`**${resumo.prontosSemEscopoNaoIbge}** / ${resumo.prontosSemEscopoIbge}`),
+    'Trabalhos sem escopo divergentes no placar.md',
+  );
+  assert.ok(
+    linhaTabela('Leituras que abrem com o IBGE')[3].includes(`**${resumo.aberturasIbge} de ${resumo.cidadesRede}`),
+    'Aberturas IBGE divergentes no placar.md',
+  );
+  assert.equal(resumo.aberturasIbge, 0, 'Nenhuma leitura de cidade deve abrir pelo IBGE (13c P9)');
 });
