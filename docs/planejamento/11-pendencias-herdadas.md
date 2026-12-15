@@ -1,6 +1,6 @@
 # 11 · Pendências herdadas das rodadas anteriores
 
-Estado: concluída em 14/12/2026 (PR #55 — todos os itens classificados com desfecho explícito e narrativa antiga removida do site).
+Estado: concluída em 14/12/2026 (PR #55 — todos os itens classificados com desfecho explícito e narrativa antiga removida da UI; complementada em 15/12/2026 pelos PRs #85 e #96, que removeram também os campos legados `fase`, `papel`, `papeis`, `f`, `faseLabel` e os 6 selos `"Fase 1"` em `src/data/`).
 
 ## Objetivo
 
@@ -66,7 +66,7 @@ Pesquisados, com fonte, mas sem ponto cujo nome bata com a fonte (regra 6). Reav
 
 ### Textos do site com a narrativa antiga
 
-18. Textos do site que falavam em implantação "por fases" (`Fase 1` a `Fase 4`) ou nas "10 maiores cidades" como portas de entrada (`EscolaEixosModal.ts`, `PortfolioComturModal.ts`, `scripts/hubs.mjs` e `papeis` de `rede-parana.json`). — **no ar (PR #55, com teste-guarda permanente em `tests/regras.test.mjs`)**.
+18. Textos do site e campos legados que falavam em implantação "por fases" (`Fase 1` a `Fase 4`) ou nas "10 maiores cidades" como portas de entrada (`EscolaEixosModal.ts`, `PortfolioComturModal.ts`, `scripts/hubs.mjs`, `atrativos.json`, `acervo-academico.json`, `eixos-escola.json`, `rede-parana.json` e `regioes.json`). — **no ar (PR #55, PR #85 e PR #96, com guardas permanentes em `tests/regras.test.mjs` e `tests/integridade.test.mjs`)**.
 
 ## Riscos
 

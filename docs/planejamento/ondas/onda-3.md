@@ -1,4 +1,4 @@
-# Onda 3 · 15/12/2026 · PR #onda-3
+# Onda 3 · 15/12/2026 · PR #68
 
 | | Planejado | Entrou (principal) | Entrou (2º nível regional) | Ficou de fora |
 |---|---:|---:|---:|---:|

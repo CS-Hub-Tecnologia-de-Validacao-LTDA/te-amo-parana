@@ -1,8 +1,8 @@
 # 03 · Rede de gente: pesquisadores, NREs e prefeituras
 
 Estado: preparação e canais públicos no site concluídos em 15/12/2026 (PR #73 — passos 1, 2, 3, 4, 5, 6, 7 e 11 entregues; passos 8–10 e 12 aguardam aprovação expressa de envio do Guilherme pela Regra 17).
-- **Planilha interna no Drive (passo 1, fora do repositório — Regra 4):** `contatos-institucionais-2026-12-15.csv` (pasta interna do projeto no Google Drive, fora do repositório público) — 399 municípios conferidos nos portais oficiais `.pr.gov.br` (313 portais lidos, 182 municípios com e-mail institucional direto, zero e-mails pessoais).
-- **Autores por cidade no Drive (passo 3, fora do repositório — Regra 4):** `autores-por-cidade-2026-12-15.csv` (pasta interna do projeto no Google Drive, fora do repositório público) — 1.029 trabalhos acadêmicos não-IBGE em 381 cidades.
+- **Planilha interna no Drive (passo 1, fora do repositório — Regra 22):** `contatos-institucionais-2026-12-15.csv` (pasta interna do projeto no Google Drive, fora do repositório público) — 399 municípios conferidos nos portais oficiais `.pr.gov.br` (313 portais lidos, 182 municípios com e-mail institucional direto, zero e-mails pessoais).
+- **Autores por cidade no Drive (passo 3, fora do repositório — Regra 22):** `autores-por-cidade-2026-12-15.csv` (pasta interna do projeto no Google Drive, fora do repositório público) — recorte filtrado de 1.029 trabalhos `pronto`/`restricao` não-IBGE em 381 cidades.
 - **Mapa dos 32 NREs (passo 2):** `src/data/nre-municipios.json` (399/399 municípios, promovido de `docs/planejamento/dados/`) exibido em toda página `/cidade/<slug>/`.
 - **Modelos de mensagem (passo 4):** `docs/planejamento/modelos/mensagens-rede.md` (rascunhos para aprovação antes de qualquer envio — Regra 17).
 - **Canais no site (passos 5, 6 e 7):** link público `mailto:contato@ncs.org.br` (*Sugerir correção*) em toda ficha e cidade (D6), linha `"Informação confirmada por <quem>, em DD/MM/AAAA"` nas 6 fichas confirmadas e página `/quem-ajuda/` (sem logotipos e sem a palavra parceria — Regra 12).
@@ -31,9 +31,9 @@ Trazer para dentro do Te Amo Paraná as pessoas que sabem mais de cada cidade: o
 ### A. Preparar (agentes podem fazer já, sem contatar ninguém)
 
 1. **Lista de contatos institucionais.** Para cada cidade da rede, um agente lê o site oficial da prefeitura e anota o e-mail público da secretaria de cultura, turismo ou educação, com o link da página onde leu. Nada de e-mail pessoal, telefone pessoal ou perfil em rede social. Saída: uma planilha nova no Drive do Guilherme, na pasta do projeto, e não no repositório (uso interno; **não publicar**). Critério: cada linha tem a URL da fonte e a data de leitura.
-2. **Mapa dos NREs.** Ler na página oficial da Secretaria da Educação a lista de Núcleos Regionais de Educação e os municípios de cada um. Gravar `dados/nre-municipios.json` com fonte e data. Serve também para mostrar, na página da cidade, a qual NRE ela pertence.
+2. **Mapa dos NREs.** Ler na página oficial da Secretaria da Educação a lista de Núcleos Regionais de Educação e os municípios de cada um. Gravar `src/data/nre-municipios.json` (32 núcleos limpos sem prefixo `"NRE "`, promovido na Higiene H8 e saneado em M2) com fonte e data. Serve também para mostrar, na página da cidade, a qual NRE ela pertence.
 3. **Autores por cidade.** Do acervo (`eixos-escola.json`), listar por cidade os trabalhos `pronto` com autoria e instituição. Só informação profissional pública. Isso vira a base do convite aos pesquisadores; nunca uma lista pública de nomes (regra 4).
-4. **Modelos de mensagem.** Escrever três rascunhos curtos em `modelos/mensagens-rede.md` (a criar): para prefeituras (confirmar dados de um lugar), para NREs (apresentar o material para escolas) e para pesquisadores (avisar que o trabalho foi creditado e convidar a corrigir o texto da cidade). **Decisão do Guilherme**: aprovar o texto e o remetente.
+4. **Modelos de mensagem.** Escrever três rascunhos curtos em `modelos/mensagens-rede.md` (criado no PR #73): para prefeituras (confirmar dados de um lugar), para NREs (apresentar o material para escolas) e para pesquisadores (avisar que o trabalho foi creditado e convidar a corrigir o texto da cidade). **Decisão do Guilherme**: aprovar o texto e o remetente.
 
 ### B. Abrir o canal de sugestão (código no site)
 

@@ -217,9 +217,24 @@ html.a11y-contraste #edicao.quarto .acoes-ano a {
 }
 
 html.a11y-contraste button[aria-pressed='true'],
+html.a11y-contraste .barra-a11y a[aria-current='page'],
+html.a11y-contraste .pass-badge,
 html.a11y-contraste .is-active {
   background: #ffff00 !important;
   color: #000000 !important;
+  border-color: #ffff00 !important;
+}
+
+html.a11y-contraste .brand-title,
+html.a11y-contraste .brand-sub {
+  color: #ffffff !important;
+}
+
+html.a11y-contraste .maplibregl-ctrl-scale,
+html.a11y-contraste .maplibregl-ctrl-attrib {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
 }
 
 html.a11y-contraste :focus-visible {

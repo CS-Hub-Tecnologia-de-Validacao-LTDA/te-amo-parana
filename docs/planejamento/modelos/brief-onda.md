@@ -27,12 +27,13 @@ Você recebe trabalho/ondas/onda-N/entrada_<GRUPO>.json com uma lista de municí
 ### A) Trabalhos (2 a 5 por cidade) — o principal
 Abra a página de cada trabalho (repositório, BDTD, SciELO, revista, editora). Confirme autoria, título, ano, instituição/veículo e que o OBJETO é o município ou um lugar dele (não basta citar de passagem; cuidado com homônimos). Pode trocar ou somar trabalhos melhores que achar (dissertação, tese, artigo em revista, livro de editora universitária, documento oficial de patrimônio). Grave cada um no formato do site:
 {
- "f": "Depois",
  "e": "Eixo N" (o eixo da cidade),
  "p": "A" (objeto central, pesquisa de pós-graduação ou artigo em revista) | "B" (útil, mais estreito ou de graduação) | "C" (contexto regional),
  "l": linha temática curta, uma de: "Patrimônio e cidade", "Natureza e águas", "Imigrações", "Fé e patrimônio", "Povos indígenas", "Sabores e saberes", "Educação e escola", "Memória negra", "Memória e conflitos", "Trabalho e ferrovia", "Caminho das Tropas",
  "pt": lugar ou tema que o trabalho mostra ("leitura de contexto (sem ponto no mapa)" se não houver lugar),
  "s": "pronto" (você leu o resumo ou o texto e ele trata do município) | "complementar" (útil mas mais fraco: graduação, regional, só metadados lidos) | "conferir" (não conseguiu abrir o texto, só a página de registro),
+ "escopo": "municipio" | "regiao",
+ "tipo": "pesquisa" | "dado_oficial" | "poder_publico" | "registro_inpi" | "noticia" | "editorial_institucional" | "norma",
  "cr": "Autoria. Título (ano). Instituição ou revista, programa/curso ou volume.",
  "u": "url da página que você abriu",
  "nc": true se a página mostra licença não comercial (CC BY-NC etc.), senão false,

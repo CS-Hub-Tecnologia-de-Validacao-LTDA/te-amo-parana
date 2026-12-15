@@ -1,4 +1,4 @@
-# Onda 8 · 15/12/2026 · PR #onda-8
+# Onda 8 · 15/12/2026 · PR #74
 
 | | Planejado | Entrou (principal) | Entrou (2º nível regional) | Ficou de fora |
 |---|---:|---:|---:|---:|
@@ -6,7 +6,7 @@
 | Trabalhos adicionados | — | +220 | +27 | — |
 | Lugares no mapa | 0 (etapa Mapa depois) | 0 | 0 | — |
 
-**Totais da rede após a Onda 8:** 381 municípios (**357** nível principal + **24** segundo nível regional), 2.117 referências catalogadas (1276 `pronto`).
+**Totais da rede após a Onda 8:** 381 municípios (**357** nível principal + **24** segundo nível regional), 2.117 vínculos catalogados na data da onda (ajustado para **2.116 vínculos** na Higiene H6 / PR #85 e consolidado em **1.882 obras distintas** — **1.490 pesquisas** — na Unificação M4/M6b / PRs #95 e #98).
 
 ## Entraram no nível principal (70)
 

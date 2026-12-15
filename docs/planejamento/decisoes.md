@@ -1,6 +1,6 @@
 # Decisões do Guilherme
 
-Estado: D2 a D10 fechadas por delegação em 14/12/2026; D11 segue em formalização jurídica. Última revisão: 14/12/2026.
+Estado: D1 a D10 fechadas em 14/12/2026 e D12 fechada em 15/12/2026; D11 segue em formalização jurídica. Última revisão: 15/12/2026.
 
 Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em 14/12/2026, o Guilherme delegou o fechamento técnico das decisões operacionais abertas com a regra: *"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*. Apenas a formalização jurídica do termo Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17) permanecem dependentes de ação direta dele.
 

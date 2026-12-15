@@ -1,7 +1,7 @@
 # 01 · Cobertura pelas pesquisas até as 399 cidades
 
 Estado: **concluída em 15/12/2026** — Ondas 1 a 8 (2ª passada + 2º nível regional) integradas e mescladas via PRs #46, #67, #68, #69, #70, #71, #72 e #74.
-- **Cobertura alcançada:** **381 de 399 municípios do Paraná (95,5%)**, superando a meta de 380: **357 cidades no nível principal** (`resumo.cidades`) e **24 cidades no segundo nível regional** (`resumo.cidadesRegionais`), totalizando **2.117 referências (2.116 depois da Higiene H6) acadêmicas** (`1.276 pronto`).
+- **Cobertura alcançada:** **381 de 399 municípios do Paraná (95,5%)**, superando a meta de 380: **357 cidades no nível principal** (`resumo.cidades`) e **24 cidades no segundo nível regional** (`resumo.cidadesRegionais`), totalizando após Higiene H6 e Unificação M4/M6b **1.882 referências distintas** (**1.490 pesquisas** e 392 outras fontes públicas) distribuídas em **2.116 vínculos obra×cidade** (`1.276` vínculos / `1.189` obras `pronto`).
 - **Transparência dos 18 restantes:** os 18 municípios que não fecharam 2 trabalhos `pronto` com ao menos 1 não-IBGE após revisão independente 100% estão registrados em [dados/sem-pesquisa-suficiente.csv](dados/sem-pesquisa-suficiente.csv) para priorização na Frente 03 (rede de gente).
 - **Relatórios das ondas:** gravados em `docs/planejamento/ondas/onda-2.md` a `onda-8.md`.
 
@@ -100,7 +100,7 @@ Cada passo cabe numa tarefa de agente ou num PR.
 
 0. **Base para escala.** A [frente 12](12-base-para-escala.md) vem antes da onda 3: dados com uma entrada por linha, pasta de trabalho versionada, testes-guarda e orçamento de busca. Sem ela, ondas em paralelo dão conflito e o trabalho dos agentes se perde quando o contêiner é reciclado.
 1. **Versionar o integrador de ondas.** Hoje o script que junta a saída dos agentes aos dados do site vive fora do repositório (`gerar27.py`). Criar `scripts/onda/integrar.mjs` (Node, sem dependências novas) que faça o mesmo, com as checagens do [modelo de integração](modelos/integrar-onda.md). Critério: rodar o integrador sobre um caso de teste montado com 3 cidades da onda 1 gera os mesmos registros que estão na `main` (a saída original dos agentes da onda 1 ficou fora do repositório).
-2. **Fechar os nomes e os territórios.** Corrigir a grafia dos 5 municípios que não casaram, resolver Nova Londrina (aparece em dois territórios) e gravar `dados/territorios-oficiais.json` com fonte e data de leitura. Critério: os 399 municípios têm exatamente um território.
+2. **Fechar os nomes e os territórios.** Corrigir a grafia dos 5 municípios que não casaram, resolver Nova Londrina (aparece em dois territórios) e gravar `src/data/territorios-oficiais.json` (originalmente em `dados/`, promovido na Higiene H8) com fonte e data de leitura. Critério: os 399 municípios têm exatamente um território.
 3. **Definir o eixo de cada município fora da rede.** Regra: o eixo da maioria das cidades da rede no mesmo território turístico; em empate, o eixo da cidade da rede mais próxima. Gravar na coluna `eixo_proposto` do CSV e revisar à mão os casos de fronteira (Sudoeste entre os eixos 4 e 6, Noroeste entre 5 e 8). Critério: nenhum município sem eixo.
 4. **Montar a entrada da onda.** Para a onda N, gerar `trabalho/ondas/onda-N/entrada_<grupo>.json` com 8 a 12 municípios por grupo, agrupados por região imediata do IBGE. Cada município leva: nome, eixo, prefixo de id, região imediata, território, títulos já vistos no acervo (como pista, não como fato).
 5. **Rodar os agentes de pesquisa.** Um agente por grupo, com o [brief da onda](modelos/brief-onda.md) e o arquivo [regras.md](regras.md) inteiro. Os agentes só leem: WebSearch e WebFetch, nada de navegador. Saída em `trabalho/ondas/onda-N/agents/<grupo>.json`, gravada cidade a cidade.
@@ -140,4 +140,4 @@ Cada passo cabe numa tarefa de agente ou num PR.
 
 - `https://ncs.org.br/te-amo-parana/escola/?v=<data>`: o número de cidades bate com `resumo.cidades`.
 - `https://ncs.org.br/te-amo-parana/cidade/<slug>/?v=<data>` de 3 cidades novas por onda.
-- "Minha cidade" com o código IBGE de uma cidade nova mostra o link "Pesquisas sobre …".
+- "Minha cidade" com o código IBGE de uma cidade nova mostra o link "Referências sobre …".

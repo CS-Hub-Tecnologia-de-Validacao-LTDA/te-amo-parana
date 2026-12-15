@@ -36,7 +36,7 @@ Olá, equipe pedagógica do **NRE `<Nome do NRE>`**,
 Escrevemos para apresentar o **Te Amo Paraná** (`https://ncs.org.br/te-amo-parana/escola/`), um atlas gratuito e sem cadastro mantido pela Nossa Comunidade Sustentável (NCS), pensado como material complementar de leitura e pesquisa para professoras e professores do Paraná.
 
 A página escolar reúne:
-- Páginas municipais dos municípios do NRE `<Nome do NRE>` com síntese escolar e referências acadêmicas abertas (BDTD, OASISBR, universidades paranaenses e IBGE);
+- Páginas municipais dos municípios do NRE `<Nome do NRE>` com síntese escolar e referências abertas (pesquisas universitárias na BDTD e OASISBR, dados do IBGE e outras fontes públicas);
 - **10 aulas prontas com fotografias sob licença aberta** e **5 atividades imprimíveis para o 4º ano** (em página web e PDF);
 - **Calendário anual de festas fixas** e roteiros imprimíveis em folha A4 com código QR.
 
@@ -59,7 +59,7 @@ Seu trabalho **`<Título do Trabalho>` (`<Ano>`)** foi lido e creditado com link
 
 O Te Amo Paraná é um atlas público, gratuito e sem fins lucrativos (sem anúncios nem uso comercial), mantido pela Nossa Comunidade Sustentável (NCS) para aproximar a produção universitária das escolas básicas do Paraná.
 
-Caso encontre algum imprecisão no resumo do seu trabalho, prefira ajustar a forma de citação ou queira indicar outras pesquisas abertas sobre `<Cidade>` e região, basta responder a este e-mail. Toda correção é registrada rapidamente com crédito.
+Caso encontre alguma imprecisão no resumo do seu trabalho, prefira ajustar a forma de citação ou queira indicar outras pesquisas abertas sobre `<Cidade>` e região, basta responder a este e-mail. Toda correção é registrada rapidamente com crédito.
 
 Obrigado pela contribuição à memória e à pesquisa sobre o Paraná,  
 `<Nome / Assinatura definida pelo Guilherme>`  

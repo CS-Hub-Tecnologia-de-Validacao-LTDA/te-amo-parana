@@ -21,7 +21,7 @@ O projeto é **pensado para dialogar com** escolas, universidades, a **SETU-PR**
 - **Camada "Para a escola" (ODS 4 · Leis 10.639/2003 & 11.645/2008):** janela educativa sem fins comerciais nem patrocinadores reunindo as sequências didáticas completas (anos finais do fundamental e ensino médio) dos 9 eixos, a rede de 381 cidades com os 18 territórios turísticos, as 6 linhas temáticas e o explorador interativo das referências catalogadas (obras distintas e vínculos por cidade de universidades públicas e privadas, institutos científicos, IBGE, INPI, órgãos públicos, normas legais e imprensa local — totais consolidados em `/escola/`, `/dados/` e [00-estado-atual.md](docs/planejamento/00-estado-atual.md)), carregadas por eixo sob demanda, mais o bloco *"O que estudar aqui"* nas fichas.
 - **26 rotas imprimíveis (14 Estaduais + 12 Regionais):** cobrindo os Eixos 1 a 9, com folhas A4 imprimíveis, mapa SVG estático, QR Code e separação estrita das travessias em modo leitura (*Caminhos do Peabiru*, *Povos Indígenas* e demais roteiros educativos sem navegação).
 - **Calendário de festas (`/festas/`), 3 idiomas (`/en/`, `/es/`) e dados abertos (`/dados/`):** 318 festas fixas anuais em 165 cidades com fonte oficial, 112 páginas traduzidas em inglês e espanhol com `hreflang` recíproco, e 4 conjuntos abertos em CSV/GeoJSON sob CC BY 4.0.
-- **Acessibilidade WCAG 2.1 AA e busca global:** barra persistente com `A / A+ / A++`, alto contraste, tradutor VLibras sob demanda, busca global tolerante a acentos (`busca.json`) e CSP estrita sem scripts inline.
+- **Acessibilidade (critérios WCAG 2.1 AA) e busca global:** barra persistente com `A / A+ / A++`, alto contraste, tradutor VLibras sob demanda, busca global tolerante a acentos (`busca.json`), CSP estrita sem scripts inline e medição automatizada de contraste computado e ARIA em [docs/planejamento/medicoes/a11y-2026-12-15.md](docs/planejamento/medicoes/a11y-2026-12-15.md).
 - **Motor Cartográfico Vetorial (MapLibre GL dinâmico + Sprites HiDPI):** zero DOM markers para os 322 pinos, carregamento sob demanda do chunk `maplibre` e folhas de estilo/dados de modais e 2D, contorno oficial do Paraná (IBGE), camadas opcionais das **10 Mesorregiões (divisão histórica do IBGE anterior a 2017)** e **6 Grandes Rios do Paraná**, **Visão de Satélite (Esri + malha viária vetorial)**, recuperação automática de `webglcontextlost` / atualização de chunks e **Modo 2D automático** sem WebGL.
 - **159 fotografias com licença aberta ou em domínio público** via páginas e API do Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA) em WebP + 159 miniaturas de 280 px (`public/fotos/thumbs/`) com atribuição TASL completa. Hoje, 122 das 322 fichas de lugar têm foto principal.
 - **Passaporte Paraná, Cartão-Postal PNG (3:2 e 9:16) e Display QR Code em alta resolução (A5 a 300 DPI, pronto para impressão em A5 ou A4):** sem login nem cookies (LGPD), gerados localmente no navegador para escolas, CATs, museus, hotéis e eventos.
@@ -29,7 +29,7 @@ O projeto é **pensado para dialogar com** escolas, universidades, a **SETU-PR**
 ## Governança, Ética e Proteção de Comunidades
 
 - **Tecnologia:** [Simprax](https://www.simprax.ai) (CS Hub Tecnologia de Validação Ltda. — forma jurídica em atualização).
-- **Uso Público Gratuito & Editais:** [Nossa Comunidade Sustentável (NCS)](https://www.ncs.org.br) (termo escrito entre parceiros em formalização).
+- **Uso Público Gratuito & Editais:** [Nossa Comunidade Sustentável (NCS)](https://www.ncs.org.br) (termo escrito entre Simprax e NCS em formalização).
 - **Parceria Metodológica:** Prof.ª Eliane Aparecida Candoti (parceira fundamental da metodologia nascida em Londrina).
 - **Proteção Ética e LGPD/ECA:** nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, pintura rupestre, garimpo em atividade ou sítio arqueológico vulnerável é publicado. Produções estudantis são anônimas (sem PII nem fotos de menores). Trabalhos com licença não comercial permanecem fora de fichas/páginas comerciais ou patrocinadas.
 
@@ -37,7 +37,8 @@ O projeto é **pensado para dialogar com** escolas, universidades, a **SETU-PR**
 
 ```bash
 pnpm install
-pnpm check       # typecheck + test (86) + build + test:seo (10)
+pnpm check            # typecheck + test (95) + build + test:seo (10)
+pnpm qualidade:check  # checagem estrutural offline de src/data/ (Frente 13)
 pnpm dev
 ```
 
