@@ -1,0 +1,71 @@
+name: Descrição de PR de dados (Regra 24)
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+    paths:
+      - 'src/data/**'
+
+permissions: {}
+
+concurrency:
+  group: descricao-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  descricao-pr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Conferir descrição pela Regra 24
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          node - <<'EOF'
+          const body = String(process.env.PR_BODY || '').replace(/\r\n/g, '\n');
+          const trimmed = body.trim();
+          const erros = [];
+
+          if (trimmed.length < 400) {
+            erros.push(`Corpo do PR tem ${trimmed.length} caracteres; o mínimo exigido pela regra 24 é 400.`);
+          }
+
+          if (/(?:^|[\s(`"'])(?:[A-Za-z]:\\|\/home\/|\/Users\/|file:\/\/\/)/m.test(trimmed)) {
+            erros.push('Corpo do PR contém caminho de arquivo local (C:\\, /home/, /Users/ ou file:///). Escreva a descrição completa no próprio PR.');
+          }
+
+          const secoes = [
+            '## O que mudou',
+            '## Números',
+            '## Como foi conferido',
+            '## O que ficou de fora',
+          ];
+
+          const linhas = trimmed.split('\n');
+          for (const titulo of secoes) {
+            const idx = linhas.findIndex((l) => l.trim() === titulo);
+            if (idx === -1) {
+              erros.push(`Falta o título obrigatório: "${titulo}".`);
+              continue;
+            }
+            const corpoSecao = [];
+            for (let i = idx + 1; i < linhas.length; i++) {
+              if (/^##\s+/.test(linhas[i].trim())) break;
+              corpoSecao.push(linhas[i]);
+            }
+            const conteudoLimpo = corpoSecao.join('\n').replace(/<!--[\s\S]*?-->/g, '').trim();
+            if (conteudoLimpo.length < 20) {
+              erros.push(`A seção "${titulo}" está vazia ou curta demais (${conteudoLimpo.length} caracteres; mínimo 20).`);
+            }
+          }
+
+          if (erros.length > 0) {
+            for (const e of erros) {
+              console.error(`::error::${e}`);
+            }
+            console.error('Consulte o modelo em docs/planejamento/modelos/pr-dados.md (regra 24).');
+            process.exit(1);
+          }
+
+          console.log(`Descrição conferida pela regra 24: ${trimmed.length} caracteres, 4 seções preenchidas e nenhum caminho local.`);
+          EOF
