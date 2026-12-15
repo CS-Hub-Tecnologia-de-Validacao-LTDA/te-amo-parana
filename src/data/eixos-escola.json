@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1960 obras (2191 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1969 obras (2200 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2191,
+    "vinculos": 2200,
     "vinculosRecorte": 4,
-    "obras": 1960,
-    "pronto": 1359,
+    "obras": 1969,
+    "pronto": 1368,
     "restricao": 10,
     "complementar": 613,
     "conferir": 209,
     "priA": 999,
-    "nc": 224,
+    "nc": 226,
     "obrasPorSituacao": {
-      "pronto": 1285,
+      "pronto": 1294,
       "restricao": 10,
       "complementar": 483,
       "conferir": 182
     },
     "obrasPriA": 937,
-    "obrasNc": 201,
+    "obrasNc": 203,
     "porTipo": {
-      "pesquisa": 1567,
+      "pesquisa": 1576,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -19624,6 +19624,21 @@
         "recorte": "Bacia hidrográfica do ribeirão Santo Inácio (extremo norte central paranaense)",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "cr": "Bianca Rosa Bernardo Pellin. \"Estratégias para implantação de protocolo de assistência pré-natal em uma unidade de Estratégia de Saúde da Família de Santo Inácio-PR\". Trabalho de Conclusão de Curso (Especialização em Atenção Básica), Setor de Ciências da Saúde, Universidade Federal do Paraná (UFPR), 2020.",
+        "u": "https://acervodigital.ufpr.br/handle/1884/72892",
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "tx": "Trabalho de pesquisa-ação de Pellin (2020) na UFPR descreve a caracterização socioeconômica e sanitária de Santo Inácio — integrada à 15ª Regional de Saúde de Maringá, com economia vinculada ao abatedouro de aves e à usina sucroalcooleira — e relata a implantação de fluxograma e protocolo de assistência pré-natal e puerperal alinhados à Rede Mãe Paranaense na Estratégia Saúde da Família do município.",
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false
       }
     ],
     "Atalaia": [
@@ -19663,11 +19678,26 @@
         "cr": "Silva, Nadyeska Bruna Copat da; Brandelli, Tais Marini. Análise comparativa dos Planos Diretores da cidade de Atalaia/PR de 2008 e 2023. Anais do SIMPURB, 2024.",
         "u": "https://www.sisgeenco.com.br/anais/simpurb/2024/arquivos/GT12_COM_432_653_20240804191044.pdf",
         "nc": false,
-        "sublinha": "História urbana, planejamento e gestão municipal",
+        "sublinha": "História urbana e planejamento",
         "tx": "O artigo compara os Planos Diretores de Atalaia de 2008 e 2023, identificando mudanças no macrozoneamento, como Corredor Regional e Corredor Ecológico, além da incorporação de ZEIS, PEUC, EIV e EVU no planejamento urbano municipal.",
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "cr": "Samuel Massaroto Mariano. \"As ações educativas do Programa Viver Saúde em Atalaia-Paraná com os pacientes portadores de diabetes mellitus e hipertensão arterial sistêmica\". Trabalho de Conclusão de Curso (Especialização em Atenção Básica), Setor de Ciências da Saúde, Universidade Federal do Paraná (UFPR), 2019.",
+        "u": "https://acervodigital.ufpr.br/handle/1884/70973",
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "tx": "Estudo de intervenção de Mariano (2019) na UFPR analisa o Programa Viver Saúde desenvolvido na Unidade Básica de Saúde e na academia da saúde municipal de Atalaia com 22 participantes hipertensos e/ou diabéticos com obesidade, trazendo perfil demográfico e de morbimortalidade local (UAPSF Atalaia, 2017) e registrando melhora nas comorbidades em mais de 70% dos acompanhados após três meses de exercícios físicos e reeducação alimentar.",
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false
       }
     ],
     "Boa Esperança do Iguaçu": [
@@ -19878,6 +19908,21 @@
         "recorte": "Noroeste do Paraná (municípios de Colorado, Itaguagé, Nossa Senhora das Graças e Santo Inácio)",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "cr": "Ajax Cunha Naumann. \"Preservação dos remanescentes florestais e os benefícios ao município de Nossa Senhora das Graças - PR\". Monografia (Especialização em Direito Ambiental), Setor de Ciências Agrárias, Universidade Federal do Paraná (UFPR), 2016.",
+        "u": "https://acervodigital.ufpr.br/handle/1884/52226",
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "sublinha": "Conservação florestal e ICMS-Ecológico",
+        "tx": "Monografia de especialização de Naumann (2016) na UFPR examina a conservação dos remanescentes de Floresta Estacional Semidecidual Submontana em Nossa Senhora das Graças e a viabilidade de instituir Reserva Particular do Patrimônio Natural (RPPN) articulada ao ICMS-Ecológico. Com base em questionários aplicados à comunidade local, aponta desafios no descarte rural de resíduos e defende programas municipais de planejamento e educação ambiental.",
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false
       }
     ],
     "Rancho Alegre": [
@@ -20401,7 +20446,8 @@
         "tx": "O artigo analisa a morfologia urbana e as condições sociais das pequenas cidades planejadas de Astorga e Alto Paraná, no Norte do Paraná. Segundo Contardi e Endlich, Astorga foi fundada na década de 1950 pela Companhia Melhoramentos Norte do Paraná e apresenta disparidades urbanas e sociais associadas ao ritmo desigual de seu desenvolvimento.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -20447,6 +20493,21 @@
         "recorte": "Microrregiões do Paraná (incluindo a microrregião de Astorga)",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "cr": "Maria Miduri Nodak Wanishi e Elaine Rodrigues (UEM). \"História da implantação da educação infantil no Município de Astorga/PR: em destaque a turma do pré-escolar da Escola de Aplicação Monsenhor Celso\". Quaestio - Revista de Estudos em Educação, v. 20, n. 1, p. 49-71, 2018.",
+        "u": "https://periodicos.uniso.br/quaestio/article/view/3034",
+        "s": "pronto",
+        "tx": "Estudo histórico de Wanishi e Rodrigues (2018) reconstitui a memória da Escola de Aplicação Monsenhor Celso, primeira instituição oficial de educação infantil de Astorga, com destaque para a implantação da turma de pré-escolar em 1972. A pesquisa combina análise documental e entrevistas semiestruturadas com participantes que vivenciaram a abertura desse nível de ensino no município.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "educacao-escola",
+        "sublinha": "História da educação local",
+        "nc": false,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Campina da Lagoa": [
@@ -23699,6 +23760,21 @@
         "recorte": "Região Noroeste do Paraná (Santa Fé, Ângulo, Iguaraçu, Nova Esperança e Altônia)",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
+      },
+      {
+        "cr": "Hedilaine Paula Xavier dos Santos Carvalho. \"Cuidado farmacêutico no atendimento às usuárias de estatina na UBS de Iguaraçu-PR: adesão e polifarmácia\". Dissertação (Mestrado em Assistência Farmacêutica), Universidade Estadual de Maringá (UEM), 2023.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/8341",
+        "s": "pronto",
+        "tx": "Dissertação de Carvalho (2023) na UEM avalia o cuidado farmacêutico na Unidade Básica de Saúde de Iguaraçu entre agosto e outubro de 2022, acompanhando usuárias acima de 60 anos atendidas pelo componente especializado da assistência farmacêutica (CEAF) em uso de atorvastatina. O estudo analisa adesão terapêutica, polifarmácia e o papel da rede municipal de saúde e das famílias no autocuidado apoiado.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "nc": false,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Iporã": [
@@ -23934,7 +24010,8 @@
         "tx": "A pesquisa de Teixeira (2008) estuda a materialização das memórias dos atores sociais santafeenses entre 1948 e 1961 por meio da análise histórico-semiótica de fotografias e outros documentos. Partindo do princípio de que memórias e identidades constituem a cultura urbana, o trabalho examina as escolhas e representações de agentes históricos que construíram um espaço de sociabilidades em Santa Fé.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23948,6 +24025,21 @@
         "tx": "O histórico do IBGE registra que o povoamento do Patrimônio de Santa Fé começou em 1949, com loteamento iniciado por Luiz Zaporoli e continuado pela Imobiliária Coressato & França, recebendo famílias vindas de São Paulo e Minas Gerais. A fertilidade da terra roxa favoreceu o rápido crescimento da localidade, baseada no cultivo de café e cereais, sendo seu nome ligado à inspiração católica dos fundadores. Elevado a distrito de Astorga em 1954, o núcleo tornou-se município em 1955 e foi instalado em 1956.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "cr": "Tânia Maria Fresca (UEL) e Léia Aparecida Veiga (UEM). \"Pequenas cidades e especializações funcionais: o caso de Santa Fé - PR\". Sociedade & Natureza, v. 23, n. 3, p. 387-395, 2011.",
+        "u": "https://doi.org/10.1590/s1982-45132011000300002",
+        "s": "pronto",
+        "tx": "Artigo de Fresca e Veiga (2011) analisa o papel das pequenas cidades na rede urbana norte-paranaense desde a década de 1970 a partir do caso de Santa Fé. A pesquisa documenta como agentes locais, diante das transformações na agropecuária regional, construíram uma especialização singular em serviços de fotografia e filmagem de formaturas com atuação em escala estadual e nacional.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "sabores-saberes",
+        "sublinha": "Trabalho, economia local e especialização",
+        "nc": true,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Tapejara": [
@@ -24089,11 +24181,26 @@
         "cr": "Deividi Lira Martins. \"Visibilidade do Rodeio: A repercussão da Festa do Peão de Colorado por meio da imagem\". Dissertação de mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
         "u": "https://repositorio.unespar.edu.br/handle/123456789/281",
         "nc": false,
-        "sublinha": "Cultura popular e Festa do Peão",
+        "sublinha": "Memória coletiva e cultura popular",
         "tx": "A dissertação analisa a repercussão visual e cultural da Festa do Peão de Rodeio de Colorado, realizada desde 1974, investigando imagens em revistas, cartazes e redes sociais e o significado do evento para a cidade.",
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "cr": "Franciele Zanardo Bohm e Yasmin de Oliveira (Unespar). \"Levantamento etnobotânico do consumo de plantas medicinais utilizadas na cidade de Colorado, Paraná\". Luminária, v. 24, n. 1, 2022.",
+        "u": "https://periodicos.unespar.edu.br/luminaria/article/view/4329",
+        "s": "pronto",
+        "tx": "Levantamento etnobotânico de Bohm e Oliveira (2022) realizado em campo entre outubro e dezembro de 2020 com 80 moradores adultos de Colorado. O estudo identificou 54 espécies de plantas medicinais utilizadas pela população local contra dores, resfriados e cólicas, analisando formas de obtenção, transmissão geracional de saberes e cuidados de uso.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "sabores-saberes",
+        "sublinha": "Etnobotânica e saberes tradicionais",
+        "nc": false,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Cruzeiro do Sul": [
@@ -24267,6 +24374,21 @@
         "tx": "O histórico administrativo do IBGE registra que Flórida foi criada como distrito pela lei municipal nº 35, de 9 de novembro de 1955, subordinado ao município de Iguaraçu. Em 25 de julho de 1960, a lei estadual nº 4245 elevou o distrito à categoria de município, desmembrando-o de Iguaraçu. A instalação municipal ocorreu em 15 de dezembro de 1961, mantendo-se constituído apenas pelo distrito sede até a divisão territorial de 2007.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "cr": "Ricardo Massulo Albertin, Eliene Moraes, Generoso De Angelis Neto, Bruno Luiz Domingos De Angelis, Elida Corveloni e Frederico Fonseca da Silva. \"Diagnóstico da gestão dos resíduos sólidos urbanos do município de Flórida, Paraná\". Revista Agro@mbiente On-line, v. 4, n. 2, p. 118-125, 2010.",
+        "u": "https://revista.ufrr.br/agroambiente/article/view/378",
+        "s": "pronto",
+        "tx": "Diagnóstico de Albertin et al. (2010) analisa os serviços de gestão de resíduos sólidos urbanos em Flórida, da coleta à destinação final. O estudo registra que, apesar de ser município de pequeno porte com iniciativas da administração local e apoio da FUNASA para implantação de aterro sanitário, a disposição final de resíduos domiciliares e comerciais ainda ocorria de maneira irregular.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "sublinha": "Resíduos sólidos e gestão ambiental",
+        "nc": true,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Guaporema": [
@@ -28853,7 +28975,7 @@
         "cr": "Masut, José Fernando; Silva, Beatriz Fleury e. Repercussões da expansão urbana em municípios de pequeno porte: um estudo sobre Floresta-PR (2006-2023). Anais do 19º Seminário de História da Cidade e do Urbanismo, UEL, 2026.",
         "u": "https://anais.uel.br/portal/index.php/shcu/article/download/6682/5457",
         "nc": false,
-        "sublinha": "História urbana, planejamento e gestão municipal",
+        "sublinha": "História urbana e planejamento",
         "tx": "O trabalho investiga a expansão urbana de Floresta entre 2006 e 2023, examinando impactos da produção habitacional do PMCMV, a flexibilização dos Planos Diretores e o crescimento fragmentado associado a segregação socioespacial e problemas ambientais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
@@ -28944,6 +29066,21 @@
         "tx": "O histórico do IBGE aponta que Munhoz de Melo integrou originalmente o município de Astorga, desenvolvendo-se a partir do cultivo de café e cereais e do comércio de terras. Denominada inicialmente Interventor Manoel Ribas, a localidade foi emancipada diretamente como município em 1955 sob o nome de Interventor.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "cr": "Laiza Geovana Andreotti, Thalia Alves Ferreira, Gustavo Henrique Andrade da Cruz e Hélio Silveira (UEM). \"Análise da cobertura pedológica da cabeceira de drenagem do Córrego Água Suíça, município de Munhoz de Melo, Paraná, Brasil\". Geoingá: Revista do Programa de Pós-Graduação em Geografia (PGE/UEM), v. 15, n. 2, 2023.",
+        "u": "https://doi.org/10.4025/geoinga.v15i2.68929",
+        "s": "pronto",
+        "tx": "Estudo pedológico e geomorfológico de Andreotti et al. (2023) na cabeceira de drenagem do Córrego Água Suíça, em Munhoz de Melo, analisa a sequência Latossolo–Argissolo–Planossolo e sua relação com o relevo e processos erosivos. Os resultados indicam concentração de erosão sobre Argissolo e Planossolo e recomendam ampliar a Área de Preservação Permanente além do raio mínimo de 50 metros da nascente para proteger solo e água.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "sublinha": "Solos, bacias e conservação",
+        "nc": false,
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)"
       }
     ],
     "Uniflor": [
