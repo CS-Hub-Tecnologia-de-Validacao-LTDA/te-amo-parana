@@ -3017,7 +3017,30 @@
       "u": "https://bdtd.ibict.br/vufind/Record/UFPR_c07095d1f3f699a21ec451d241ffb382",
       "nc": false,
       "tx": "A tese mediu a biomassa das árvores, das raízes e da serapilheira de uma floresta com araucária em General Carneiro, em 20 parcelas de amostra. Também estimou os nutrientes guardados em cada…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "A área estudada fica em terras de uma empresa privada; use só como tema de leitura, sem ponto no mapa."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Armando Carlos Cervi; Cleusa Bona; Maria Cecília de Chiara Moço; Leonardo von Linsingen. Macrófitas aquáticas do Município de General Carneiro, Paraná, Brasil. Biota Neotropica, v. 9, n. 3, 2009.",
+      "u": "https://doi.org/10.1590/s1676-06032009000300022",
+      "nc": false,
+      "tx": "O levantamento florístico inventariou macrófitas aquáticas nos rios e lagoas de General Carneiro entre 2004 e 2006, registrando 117 espécies em 45 famílias, com predomínio de Cyperaceae e o…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Melo, Claudete de Oliveira. Práticas inclusivas e desafios na educação de alunos com TEA: um estudo de caso em escola regular do município de General Carneiro-PR. Dissertação (Mestrado Profissional em Educação Inclusiva) – Universidade Estadual de Ponta Grossa, 2025.",
+      "u": "https://ri.uepg.br/handle/123456789/3600",
+      "nc": false,
+      "tx": "O estudo analisa práticas pedagógicas inclusivas, formação docente e adaptações curriculares para estudantes com TEA na Escola Municipal Professora Therezinha Kruskievicz da Rocha, em General…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Araucária e erva-mate na mata nativa (leitura de contexto)",
@@ -3025,6 +3048,9 @@
       "u": "https://revistas.unicentro.br/index.php/ambiencia/article/download/357/pdf",
       "nc": false,
       "tx": "O artigo acompanhou por sete anos, em parcelas permanentes, o crescimento, a morte e o surgimento de araucárias e de erva-mate. Uma das áreas fica entre General Carneiro e Coronel Domingos…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "A área de estudo é dividida entre dois municípios e inclui propriedade industrial privada; o trabalho compara com outra floresta em São João do Triunfo."
     },
     {
@@ -3032,7 +3058,9 @@
       "cr": "IBGE. General Carneiro: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/generalcarneiro.pdf",
       "nc": false,
-      "tx": "O documento conta que o município surgiu com as expedições de tropeiros entre os Campos Gerais e os Campos de Palmas. A ocupação começou na vila de Passo da Galinha, antigo pouso de tropeiros…"
+      "tx": "O documento conta que o município surgiu com as expedições de tropeiros entre os Campos Gerais e os Campos de Palmas. A ocupação começou na vila de Passo da Galinha, antigo pouso de tropeiros,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Porto Vitória": [
@@ -7853,14 +7881,29 @@
       "cr": "IBGE. Histórico e formação administrativa de Guairaçá (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guairaca.pdf",
       "nc": false,
-      "tx": "Guairaçá recebeu esse nome em homenagem ao Rio Guaíra e à figura lendária do índio Guairaçá, situando-se na região noroeste do Paraná. Sua colonização começou em 1946 com agricultores que…"
+      "tx": "Guairaçá recebeu esse nome em homenagem ao Rio Guaíra e à figura lendária do índio Guairaçá, situando-se na região noroeste do Paraná. Sua colonização começou em 1946 com agricultores que…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Araújo Junior, José Costa. Automedicação em Adultos na cidade de Guairaçá - PR (2008). UNIPAR.",
+      "cr": "Souza, Thainara Nunes de. A formação continuada de professores que ensinam geografia nos anos iniciais do ensino fundamental: o caso do município de Guairaçá - PR. Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá (UEM), 2025.",
+      "u": "https://repositorio.uem.br/jspui/handle/1/8975",
+      "nc": false,
+      "tx": "Dissertação em Geografia que toma Guairaçá como estudo de caso para analisar a importância e os desafios da formação continuada de docentes que ensinam Geografia nos anos iniciais do ensino…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "José Costa Araújo Junior; Geraldo Emílio Vicentini. Automedicação em Adultos na cidade de Guairaçá - PR (2008). UNIPAR.",
       "u": "https://revistas.unipar.br/index.php/saude/article/view/1518",
       "nc": false,
-      "tx": "O artigo realizou um estudo transversal de base populacional com 360 moradores de Guairaçá-PR, entre 20 e 80 anos, de ambos os sexos e diferentes níveis sociais, para levantar a prevalência da…"
+      "tx": "O artigo realizou um estudo transversal de base populacional com 360 moradores de Guairaçá-PR, entre 20 e 80 anos, de ambos os sexos e diferentes níveis sociais, para levantar a prevalência da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Mirador": [
@@ -8091,28 +8134,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Ivaté (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivate.pdf",
       "nc": false,
-      "tx": "Atraída pelas terras roxas e pela expansão cafeeira das décadas de 1940 e 1950, a frente migratória atingiu a região de Umuarama e o atual território de Ivaté por volta de 1955. A ocupação foi…"
+      "tx": "Atraída pelas terras roxas e pela expansão cafeeira das décadas de 1940 e 1950, a frente migratória atingiu a região de Umuarama e o atual território de Ivaté por volta de 1955. A ocupação foi…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Área central de Ivaté-PR",
       "cr": "Santiago, André Felipe. Levantamento da arborização da área central do município de Ivaté - PR (2018). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b164c46440bddda7eeaf8ca8e5431e51",
+      "u": "https://repositorio.utfpr.edu.br/items/07662c8d-ab73-4fcc-bd99-c92649f3a48a",
       "nc": false,
-      "tx": "O trabalho inventariou o patrimônio arbóreo da área central de Ivaté-PR, somando 3.068 registros, dos quais 2.936 eram árvores distribuídas em 100 espécies, além de 109 tocos e 23 áreas livres.…"
+      "tx": "O trabalho inventariou o patrimônio arbóreo da área central de Ivaté-PR, somando 3.068 registros, dos quais 2.936 eram árvores distribuídas em 100 espécies, além de 109 tocos e 23 áreas livres.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Vieira de Souza, Juliana. What woman is this? The representation of women in science and biology teaching books (2022). IFSUL.",
+      "cr": "Juliana Vieira de Souza; Marcelo Alberto Elias. What woman is this? The representation of women in science and biology teaching books (2022). IFSUL.",
       "u": "https://periodicos.ifsul.edu.br/index.php/educarmais/article/view/2733",
       "nc": false,
-      "tx": "A pesquisa investigou de que maneira as mulheres são representadas em livros didáticos de ciências do ensino fundamental e de biologia do ensino médio escolhidos no PNLD por professores do…"
+      "tx": "A pesquisa investigou de que maneira as mulheres são representadas em livros didáticos de ciências do ensino fundamental e de biologia do ensino médio escolhidos no PNLD por professores do…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Planície aluvial do rio Ivaí (noroeste do Paraná)",
       "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb",
       "nc": false,
-      "tx": "A dissertação analisou o potencial turístico de oito municípios paranaenses lindeiros à planície aluvial do rio Ivaí, entre eles Ivaté, combinando entrevistas, levantamento da oferta turística…"
+      "tx": "A dissertação analisou o potencial turístico de oito municípios paranaenses lindeiros à planície aluvial do rio Ivaí, entre eles Ivaté, combinando entrevistas, levantamento da oferta turística…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Mariluz": [
@@ -8230,31 +8284,42 @@
   "Japurá": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Cella, Wilsandrei. Dezessete anos de leishmaniose tegumentar americana em um município do Sul do Brasil (2012). IMT.",
+      "cr": "Wilsandrei Cella; Simone Cristina Castanho Sabaini de Melo; Cátia Millene Dell Agnolo; Sandra Marisa Pelloso; Thaís Gomes Verzignassi Silveira; Maria Dalva de Barros Carvalho. Dezessete anos de leishmaniose tegumentar americana em um município do Sul do Brasil (2012). IMT.",
       "u": "https://revistas.usp.br/rimtsp/article/view/48392",
       "nc": false,
-      "tx": "O artigo revisou 151 registros de pacientes diagnosticados com leishmaniose tegumentar americana entre 1993 e 2009 no município de Japurá, no Paraná. Os dados revelam predominância de casos em…"
+      "tx": "O artigo revisou 151 registros de pacientes diagnosticados com leishmaniose tegumentar americana entre 1993 e 2009 no município de Japurá, no Paraná. Os dados revelam predominância de casos em…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Localidades rurais de Japurá",
-      "cr": "Cella, Wilsandrei. Flebotomíneos de localidades rurais no noroeste do Estado do Paraná, Brasil (2011). FIOCRUZ.",
+      "cr": "Wilsandrei Cella; Simone Cristina Castanho Sabaini de Melo; Cristiane Machado de Oliveira Legriffon; Janaina Sales de Freitas; João Balduino Kuhl; Ueslei Teodoro; Robson Marcelo Rossi. Flebotomíneos de localidades rurais no noroeste do Estado do Paraná, Brasil (2011). FIOCRUZ.",
       "u": "https://cadernos.ensp.fiocruz.br/ojs/index.php/csp/article/view/4613",
       "nc": false,
-      "tx": "O estudo apresenta resultados de capturas de flebotomíneos em seis sítios da área rural de Japurá, no noroeste do Paraná, em ambientes internos, externos e de mata residual. Foram coletados…"
+      "tx": "O estudo apresenta resultados de capturas de flebotomíneos em seis sítios da área rural de Japurá, no noroeste do Paraná, em ambientes internos, externos e de mata residual. Foram coletados…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Lima,Airton Pereira. Distribuição da leishmaniose tegumentar por imagens de sensoreamento remoto orbital, no Estado do Paraná, Brasil (2002). SBD.",
       "u": "https://doi.org/10.1590/s0365-05962002000600005",
       "nc": true,
-      "tx": "A pesquisa utilizou imagens de sensoreamento remoto orbital para analisar 231 casos de leishmaniose tegumentar ocorridos entre 1993 e 1998 em Cianorte, Japurá, Jussara e São Tomé, no Paraná. Os…"
+      "tx": "A pesquisa utilizou imagens de sensoreamento remoto orbital para analisar 231 casos de leishmaniose tegumentar ocorridos entre 1993 e 1998 em Cianorte, Japurá, Jussara e São Tomé, no Paraná. Os…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Japurá (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japura.pdf",
       "nc": false,
-      "tx": "Em fins de 1953, a Companhia Melhoramentos Norte do Paraná demarcou a área onde surgiu o patrimônio de Japurá, então pertencente ao distrito de Cianorte, município de Araruna. Os primeiros…"
+      "tx": "Em fins de 1953, a Companhia Melhoramentos Norte do Paraná demarcou a área onde surgiu o patrimônio de Japurá, então pertencente ao distrito de Cianorte, município de Araruna. Os primeiros…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Altamira do Paraná": [
@@ -8360,21 +8425,28 @@
       "u": "https://repositorio.uem.br/jspui/handle/1/3549",
       "nc": false,
       "tx": "O trabalho consiste em um estudo de caso sobre as condições de gerenciamento dos resíduos sólidos urbanos no município de Floresta/PR, com visitas técnicas e questionários aplicados aos…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
       "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "NEUMAIER, N. Quebra das hastes em soja, nos municípios de Floresta-PR e Cambé-PR. (2025). EMBRAPA.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_550aec61f18c2ef139aae1cc2eda7843",
+      "cr": "Masut, José Fernando; Silva, Beatriz Fleury e. Repercussões da expansão urbana em municípios de pequeno porte: um estudo sobre Floresta-PR (2006-2023). Anais do 19º Seminário de História da Cidade e do Urbanismo, UEL, 2026.",
+      "u": "https://anais.uel.br/portal/index.php/shcu/article/download/6682/5457",
       "nc": false,
-      "s": "conferir"
+      "tx": "O trabalho investiga a expansão urbana de Floresta entre 2006 e 2023, examinando impactos da produção habitacional do PMCMV, a flexibilização dos Planos Diretores e o crescimento fragmentado…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Floresta (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/floresta.pdf",
       "nc": false,
-      "tx": "O registro do IBGE informa que a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná junto ao vale do rio Ivaí, quando pioneiros fundaram o patrimônio denominado Km…"
+      "tx": "O registro do IBGE informa que a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná junto ao vale do rio Ivaí, quando pioneiros fundaram o patrimônio denominado Km…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Itambé": [
@@ -8390,8 +8462,8 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Meirelles, Eliza Maria Teixeira Monteiro. Comparative analysis of the riparian reforestation program in two municipalities the northwest of state of Parana - DOI: 10.4025/actasciagron.v26i2.1886 (2008). UEM.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UEM-5_b3199659650f14c16ab24e57064d700f",
+      "cr": "Eliza Maria Teixeira Monteiro Meirelles; Osvaldo Hidalgo da Silva; Sueli Sato Martins. Comparative analysis of the riparian reforestation program in two municipalities the northwest of state of Parana - DOI: 10.4025/actasciagron.v26i2.1886 (2008). UEM.",
+      "u": "https://www.periodicos.uem.br/ojs/index.php/ActaSciAgron/article/view/1886",
       "nc": false,
       "tx": "O estudo analisa a execução do Programa Florestas Municipais por meio de entrevistas com proprietários rurais participantes em Astorga e Itambé, no noroeste do Paraná. Os resultados destacam…",
       "tipo": "pesquisa",
@@ -8400,7 +8472,7 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "ROMEIRO, MAIARA ROMAGNOLI. PREVALÊNCIA DE MALOCLUSÃO E AUTOPERCEPÇÃO EM ESCOLARES DE 10 A 16 ANOS DE IDADE EM ITAMBÉ, PARANÁ, BRASIL (2017). UNINGA.",
+      "cr": "Maiara Romagnoli Romeiro; Ricardo Cesar Gobbi de Oliveira; Clodoaldo Penha Antoniassi; Julyano Viera da Costa; Renata Cristina Gobbi de Oliveira. PREVALÊNCIA DE MALOCLUSÃO E AUTOPERCEPÇÃO EM ESCOLARES DE 10 A 16 ANOS DE IDADE EM ITAMBÉ, PARANÁ, BRASIL (2017). UNINGA.",
       "u": "https://revista.uninga.br/uningareviews/article/view/1932",
       "nc": false,
       "tx": "A pesquisa teve como objetivo avaliar a prevalência de maloclusões e a autopercepção de alunos entre 10 e 16 anos de idade no município de Itambé, no Paraná. O mapeamento oclusal busca orientar…",
@@ -8540,31 +8612,42 @@
   "Goioxim": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Zorzanello, Liamar Bonatti. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
+      "cr": "Liamar Bonatti Zorzanello; Márcia da Silva. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
       "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181",
       "nc": false,
-      "tx": "O artigo investiga como a emancipação de Goioxim e Marquinho, entre os 81 municípios criados no Paraná após a Constituição de 1988, impulsionou transformações socioeconômicas. Por meio de…"
+      "tx": "O artigo investiga como a emancipação de Goioxim e Marquinho, entre os 81 municípios criados no Paraná após a Constituição de 1988, impulsionou transformações socioeconômicas. Por meio de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Lima, Douglas Knopf de. Frutas nativas como alternativa de renda: guabiroba (Campomanesia xanthocarpa) na unidade de produção Nossa Senhora da Conquista, Goioxim-PR (2018). UFFS.",
       "u": "https://rd.uffs.edu.br/handle/prefix/2276",
       "nc": false,
-      "tx": "O trabalho investiga a produção e a utilização da fruta nativa guabiroba (Campomanesia xanthocarpa) na unidade de produção Nossa Senhora da Conquista, em Goioxim-PR. Em contraponto ao modelo de…"
+      "tx": "O trabalho investiga a produção e a utilização da fruta nativa guabiroba (Campomanesia xanthocarpa) na unidade de produção Nossa Senhora da Conquista, em Goioxim-PR. Em contraponto ao modelo de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Ferreira de Morais, Daniele Aparecida. Planejamento estratégico: um estudo de caso da prefeitura municipal de Goioxim (2019). UTFPR.",
+      "cr": "Daniele Aparecida Ferreira de Morais; Marcia Aparecida Zampier; Silvio Roberto Stefano. Planejamento estratégico: um estudo de caso da prefeitura municipal de Goioxim (2019). UTFPR.",
       "u": "https://periodicos.utfpr.edu.br/rbpd/article/view/8650",
       "nc": false,
-      "tx": "O estudo analisa como a equipe gestora da prefeitura municipal de Goioxim organiza suas ações de Planejamento Estratégico e articula leis municipais ao desenvolvimento sustentável. A partir de…"
+      "tx": "O estudo analisa como a equipe gestora da prefeitura municipal de Goioxim organiza suas ações de Planejamento Estratégico e articula leis municipais ao desenvolvimento sustentável. A partir de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Goioxim (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/goioxim.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, Goioxim figurava na década de 1930 como distrito de Juquiá, pertencente a Guarapuava, passando a denominar-se Goioxim pelo decreto-lei estadual n.º 199, de 30 de dezembro de…"
+      "tx": "Segundo o IBGE, Goioxim figurava na década de 1930 como distrito de Juquiá, pertencente a Guarapuava, passando a denominar-se Goioxim pelo decreto-lei estadual n.º 199, de 30 de dezembro de…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Marquinho": [
@@ -8580,7 +8663,7 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Zorzanello, Liamar Bonatti; Silva, Márcia da. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná. Geosul, v. 31, n. 61, p. 181-202, 2016.",
+      "cr": "Liamar Bonatti Zorzanello; Márcia da Silva. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
       "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181",
       "nc": false,
       "tx": "Estudo regional sobre dois municípios emancipados após 1988 no Centro-Sul do Paraná — Goioxim e Marquinho — analisa, com entrevistas e questionários, as transformações socioeconômicas e o…",
@@ -8914,29 +8997,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Japira (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japira.pdf",
       "nc": false,
-      "tx": "O documento do IBGE registra que Japira foi criada como distrito subordinado a Tomazina em 19 de setembro de 1948 e elevada a município pela Lei Estadual nº 790, de 14 de novembro de 1951, com…"
+      "tx": "O documento do IBGE registra que Japira foi criada como distrito subordinado a Tomazina em 19 de setembro de 1948 e elevada a município pela Lei Estadual nº 790, de 14 de novembro de 1951, com…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Mota, Suzany Mendes. Análise do potencial eólico da região do norte pioneiro do Paraná (2019). UTFPR.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d",
       "nc": false,
-      "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná, considerando a geração de energia a partir dos ventos. Por meio de ferramenta computacional numérica, foram calculados…"
+      "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná, considerando a geração de energia a partir dos ventos. Por meio de ferramenta computacional numérica, foram calculados…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Neitzke-Abreu, Herintha Coeto. Sandfly fauna and behavior (Diptera: Psychodidae) in municipalities of the Mesoregion North Pioneer of Paraná, Brazil (2020). SBE.",
+      "cr": "Flávio Haragushiku Otomura; Jessé Henrique Truppel; Jonas Moraes Filho; Marcelo Bahia Labruna; Diogo Francisco Rossoni; Rubens Massafera; Vanete Thomaz Soccol; Ueslei Teodoro. Probability of occurrence of the Brazilian spotted fever in northeast of Paraná state, Brazil (2016). CBPV.",
+      "u": "https://www.scielo.br/j/rbpv/a/JqyqTyY9GXkhTTxWc5K43Sv/?lang=en",
+      "nc": false,
+      "tx": "O trabalho investigou áreas de risco de febre maculosa brasileira nos municípios de Japira, Jaboti, Pinhalão e Tomazina, no nordeste do Paraná. Foram analisadas amostras de soro de 592 cães e…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Herintha Coeto Neitzke-Abreu; Kárin Rosi Reinhold-Castro; Vanderson Carvalho Fenelon; Rubens Massafera; Jessé Truppel; Flávio Haragushiku Otomura; Ueslei Teodoro. Sandfly fauna and behavior (Diptera: Psychodidae) in municipalities of the Mesoregion North Pioneer of Paraná, Brazil (2020). SBE.",
       "u": "https://doi.org/10.1590/1806-9665-rbent-2020-0074",
       "nc": false,
       "tx": "A pesquisa investigou a fauna de flebotomíneos, suas variações sazonais e seu comportamento no entorno de moradias nos municípios de Jaboti, Japira, Pinhalão e Tomazina, no Norte Pioneiro do…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
       "pertinencia": "coleta"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Otomura, Flávio Haragushiku. Probability of occurrence of the Brazilian spotted fever in northeast of Paraná state, Brazil (2016). CBPV.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/CBPV-1_46a5a2681bf6baf07ff1479ab7e0c75b",
-      "nc": false,
-      "tx": "O trabalho investigou áreas de risco de febre maculosa brasileira nos municípios de Japira, Jaboti, Pinhalão e Tomazina, no nordeste do Paraná. Foram analisadas amostras de soro de 592 cães e…"
     }
   ],
   "Joaquim Távora": [
@@ -9109,64 +9202,95 @@
   ],
   "Formosa do Oeste": [
     {
-      "pt": "Escola pública e área de deposição de resíduos de Formosa do Oeste",
-      "cr": "Senkowski, Sabrina Thais Vieira Santos. Um estudo sobre a deposição dos resíduos sólidos no município de Formosa do Oeste e a educação ambiental (2014). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e6ee0224b346d72adf43c5d576d8a855",
-      "nc": false,
-      "s": "conferir"
-    },
-    {
       "pt": "Traçado urbano inicial e sede de Formosa do Oeste",
       "cr": "IBGE. Histórico e formação administrativa de Formosa do Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/formosadooeste.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, Formosa do Oeste foi fundada em 26 de março de 1960 pela colonizadora SINOP (Sociedade Imobiliária Noroeste do Paraná Ltda.), que planejou e loteou a área abrindo avenidas e…"
+      "tx": "Segundo o IBGE, Formosa do Oeste foi fundada em 26 de março de 1960 pela colonizadora SINOP (Sociedade Imobiliária Noroeste do Paraná Ltda.), que planejou e loteou a área abrindo avenidas e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Escola de ensino fundamental de Formosa do Oeste",
-      "cr": "Gimenes, Pollyanna Santos. DESCARTE DE ÓLEO DE COZINHA NO MUNICIPIO DE FORMOSA DO OESTE: DIAGNÓSTICO E EDUCAÇÃO AMBIENTAL EM ENSINO FUNDAMENTAL (2018). FASF.",
+      "cr": "Pollyanna Santos Gimenes; Eliane Sebeika Rapchan. DESCARTE DE ÓLEO DE COZINHA NO MUNICIPIO DE FORMOSA DO OESTE: DIAGNÓSTICO E EDUCAÇÃO AMBIENTAL EM ENSINO FUNDAMENTAL (2018). FASF.",
       "u": "https://revistavalore.emnuvens.com.br/valore/article/view/106",
       "nc": false,
-      "tx": "O artigo diagnosticou como ocorre o descarte do óleo de cozinha em Formosa do Oeste com vistas a subsidiar um programa municipal de reciclagem. Um questionário foi aplicado às famílias de 62…"
+      "tx": "O artigo diagnosticou como ocorre o descarte do óleo de cozinha em Formosa do Oeste com vistas a subsidiar um programa municipal de reciclagem. Um questionário foi aplicado às famílias de 62…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Rede municipal de ensino de Formosa do Oeste",
       "cr": "Tissiani, Mariana Furlan. Modelagem matemática do ganho de peso de crianças de 0 a 5 anos da rede municipal de ensino de Formosa do Oeste-PR nos anos de 2017-2019 e 2022-2024 (2025). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_482aa34d291173fd9142821f3a2897f3",
+      "u": "https://repositorio.utfpr.edu.br/items/c0b8414b-2b47-479b-a2ba-4bf979a1f99f",
       "nc": false,
-      "tx": "O trabalho utiliza modelagem matemática e equações diferenciais ordinárias para analisar o ganho de peso de crianças de 0 a 5 anos da rede municipal de ensino de Formosa do Oeste entre 2017 e…"
+      "tx": "O trabalho utiliza modelagem matemática e equações diferenciais ordinárias para analisar o ganho de peso de crianças de 0 a 5 anos da rede municipal de ensino de Formosa do Oeste entre 2017 e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Iguatu": [
     {
       "pt": "Cemitério municipal de Iguatu (PR)",
-      "cr": "Tavares de Barros, Fernando Hélio. Family names of Portuguese and Spanish origin on tombstones of the Iguatu- PR cemetery (2020). UFU.",
+      "cr": "Fernando Hélio Tavares de Barros; Grasiela Veloso dos Santos Heidmann; Neusa Inês Philippsen. Family names of Portuguese and Spanish origin on tombstones of the Iguatu- PR cemetery (2020). UFU.",
       "u": "https://seer.ufu.br/index.php/dominiosdelinguagem/article/view/51779",
       "nc": false,
-      "tx": "O estudo aborda a história da ocupação humana no Oeste do Paraná por meio da paisagem linguística e da antroponímia ibérica observada no cemitério de Iguatu (PR). A partir de 21 iconografias de…"
+      "tx": "O estudo aborda a história da ocupação humana no Oeste do Paraná por meio da paisagem linguística e da antroponímia ibérica observada no cemitério de Iguatu (PR). A partir de 21 iconografias de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Gleba nº 9 e sede municipal de Iguatu",
       "cr": "IBGE. Histórico e formação administrativa de Iguatu (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iguatu.pdf",
       "nc": false,
-      "tx": "O registro do IBGE aponta que as primeiras referências de Iguatu datam de 1958, quando a empresa Comércio e Indústria Vale do Rio Bom Ltda., formada pelos irmãos Pântano e Artêmio Zancanaro,…"
+      "tx": "O registro do IBGE aponta que as primeiras referências de Iguatu datam de 1958, quando a empresa Comércio e Indústria Vale do Rio Bom Ltda., formada pelos irmãos Pântano e Artêmio Zancanaro,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Jardel Stenio de Araujo Barbosa; Paula Rocha Marino de Araujo; Ânderson Marcelo Schmitt. Aspectos da indústria pré-colonial do Oeste paranaense: uma análise do material do Sítio Sapucaia 4 (Iguatu, PR, Brasil) (2024). Revista Ibero-Americana de Humanidades, Ciências e Educação (REASE), v. 10, n. 10, p. 2577-2595.",
+      "u": "https://periodicorease.pro.br/rease/article/view/16110",
+      "nc": false,
+      "tx": "O artigo analisa 373 peças líticas — de lascas a ferramentas, encontradas em sua maioria em superfície — resgatadas no Sítio Arqueológico Sapucaia 4, localizado em Iguatu na divisa com Braganey…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Jesuítas": [
     {
       "pt": "Cafezais de Jesuítas",
-      "cr": "Molin, Roberto Natal Dal. Caracterização física e sensorial do café produzido nas condições topoclimáticas de jesuitas, paraná (2008). UNESP.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_95bc1ce2e8c6bac48e9e79714c1c26d6",
+      "cr": "Roberto Natal Dal Molin; Marcelo Andreotti; André Rodrigues dos Reis; Enes Furlani Junior; Gilberto Costa Braga; Maria Brígida dos Santos Scholz. Caracterização física e sensorial do café produzido nas condições topoclimáticas de jesuitas, paraná (2008). UNESP.",
+      "u": "https://repositorio.unesp.br/handle/11449/225766",
       "nc": false,
-      "tx": "O estudo investigou o efeito das condições ambientais e das práticas de cultivo sobre a composição química e a qualidade sensorial de cafés produzidos na região de Jesuítas, no Paraná, durante…"
+      "tx": "O estudo investigou o efeito das condições ambientais e das práticas de cultivo sobre a composição química e a qualidade sensorial de cafés produzidos na região de Jesuítas, no Paraná, durante…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Jesuítas (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jesuitas.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE informa que o território de Jesuítas integrava o sertão do oeste paranaense habitado pelos indígenas Kaingang (grafados no documento como caiagangues), catequizados pelos…"
+      "tx": "O histórico do IBGE informa que o território de Jesuítas integrava o sertão do oeste paranaense habitado pelos indígenas Kaingang (grafados no documento como caiagangues), catequizados pelos…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Franciele Siqueira Miotto. \"Os caminhos da fé em Jesuítas: Identidade e memórias de ontem e de hoje\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2018.",
+      "u": "https://repositorio.unespar.edu.br/handle/123456789/532",
+      "nc": false,
+      "tx": "Dissertação que investiga a influência católica na fundação, na toponímia de ruas e bairros e na memória coletiva de Jesuítas, propondo sequência didática escolar sobre patrimônio, espaço…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "São Pedro do Iguaçu": [
@@ -9549,7 +9673,7 @@
   "Grandes Rios": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Trento, Edison José. Avaliação do Grau de Participação e do Nível de Satisfação dos Cafeicultores na Associação de Produtores de Café de Grandes Rios, ParanáEvaluation of the Degree of Participation and of the Level of Satisfaction of the Coffee Producers in the Association of Coffee Producers of Grandes Rios, in Paraná (2009). UNICENTRO.",
+      "cr": "Edison José Trento; Jorge Luís Favaro; Nelson Menoli Sobrinho; Pablo Luís Sanchez Rodrigues; Gecsur Clovis de Bortoli; Luiz Augusto Pfau; Alessandra Zawadzki Pfann; Cacilda Márcia Duarte Rios Faria. Avaliação do Grau de Participação e do Nível de Satisfação dos Cafeicultores na Associação de Produtores de Café de Grandes Rios, ParanáEvaluation of the Degree of Participation and of the Level of Satisfaction of the Coffee Producers in the Association of Coffee Producers of Grandes Rios, in Paraná (2009). UNICENTRO.",
       "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/329",
       "nc": false,
       "tx": "O estudo avaliou o perfil e a percepção de 50 produtores de café de Grandes Rios (PR) sobre a Associação dos Cafeicultores de Grandes Rios (ACAFÉ), em parceria entre a UNICENTRO e a EMATER-PR.…",
@@ -9559,7 +9683,7 @@
     },
     {
       "pt": "Bacia do Ribeirão Água das Antas",
-      "cr": "Vargas, Karine Bueno. ANÁLISE MORFOESTRUTURAL DA BACIA DO RIBEIRÃO ÁGUA DAS ANTAS – PR (2015). UFPR.",
+      "cr": "Karine Bueno Vargas; Edison Fortes; Eduardo Salamuni. ANÁLISE MORFOESTRUTURAL DA BACIA DO RIBEIRÃO ÁGUA DAS ANTAS – PR (2015). UFPR.",
       "u": "https://revistas.ufpr.br/raega/article/view/37358",
       "nc": false,
       "tx": "A pesquisa analisa a bacia hidrográfica do ribeirão Água das Antas, no centro-norte do Paraná, cuja maior área pertence a Grandes Rios, na transição do Segundo para o Terceiro Planalto…",
@@ -9590,10 +9714,13 @@
   "Jardim Alegre": [
     {
       "pt": "Praça central de Jardim Alegre",
-      "cr": "Natali, Paula Marçal. “I PLAY BALL, RIDE MY BIKE AND PLAY WITH MY FRIENDS”: THE RECREATION OF CHILDREN FORM DE JARDIM ALEGRE ’S TOWN SQUARE (2019). UFMG.",
+      "cr": "Rayana Pereira de Camargo; Paula Marçal Natali. “I PLAY BALL, RIDE MY BIKE AND PLAY WITH MY FRIENDS”: THE RECREATION OF CHILDREN FORM DE JARDIM ALEGRE ’S TOWN SQUARE (2019). UFMG.",
       "u": "https://periodicos.ufmg.br/index.php/rbel/article/view/598",
       "nc": false,
-      "tx": "A pesquisa qualitativa entrevistou crianças de Jardim Alegre (PR) para discutir o lazer como direito de crianças e adolescentes por meio de jogos e brincadeiras na praça da cidade. Os…"
+      "tx": "A pesquisa qualitativa entrevistou crianças de Jardim Alegre (PR) para discutir o lazer como direito de crianças e adolescentes por meio de jogos e brincadeiras na praça da cidade. Os…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -9601,6 +9728,9 @@
       "u": "https://seer.ufu.br/index.php/campoterritorio/article/view/14255",
       "nc": false,
       "tx": "O artigo analisa os conceitos de macro e microterritorialidades a partir de observações, diálogos e entrevistas realizadas no Assentamento 8 de Abril, em Jardim Alegre (PR). Segundo o estudo,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e debate em sala de aula, sem indicação de visitação livre ao local."
     },
     {
@@ -9608,7 +9738,9 @@
       "cr": "IBGE. Histórico e formação administrativa de Jardim Alegre (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jardimalegre.pdf",
       "nc": false,
-      "tx": "A colonização começou em 1952 com a família Machado e Acincino Aires Vidal, proprietários da Fazenda Rancho Alegre, cuja placa na estrada entre Ivaiporã e Faxinal originou o nome Placa Rancho…"
+      "tx": "A colonização começou em 1952 com a família Machado e Acincino Aires Vidal, proprietários da Fazenda Rancho Alegre, cuja placa na estrada entre Ivaiporã e Faxinal originou o nome Placa Rancho…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Kaloré": [
@@ -9753,56 +9885,55 @@
   "Foz do Jordão": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Dias, Marcia Denise de L.. CONSTELAÇÕES DE APRENDIZAGENS NO CUIDADO E AUTOCUIDADO DA SAÚDE MATERNO-INFANTIL: SABERES TRADICIONAIS E PRÁTICAS AFRO-INDÍGENAS NA EDUCAÇÃO (2022). APAPIEP.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/APAPIEP_3b71141279eb784f272b64d269f9f01d",
+      "cr": "Marcia Denise de L. Dias; Jefferson Olivatto da Silva; Tauana Apª de Oliveira; Jaqueline G. C. Almeida. CONSTELAÇÕES DE APRENDIZAGENS NO CUIDADO E AUTOCUIDADO DA SAÚDE MATERNO-INFANTIL: SABERES TRADICIONAIS E PRÁTICAS AFRO-INDÍGENAS NA EDUCAÇÃO (2022). APAPIEP.",
+      "u": "https://ojs.novapaideia.org/index.php/RIEP/article/view/206",
       "nc": false,
       "tx": "A pesquisa etnográfica investigou a presença do ofício do benzimento e de práticas afro-indígenas em setores públicos de Foz do Jordão (PR), incluindo a Escola Municipal Padre Emílio Barbieri,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Conteúdo sobre saberes tradicionais e práticas afro-indígenas em serviços públicos locais: utilizar apenas para leitura reflexiva, sem visitação livre."
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Hermann, Nícolas Eduardo Barbieri. Avaliação da influência da adubação foliar à base de água de xisto, através de técnicas de sensoriamento remoto, na cultura do milho (2020). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020",
-      "nc": false,
-      "s": "conferir"
     },
     {
       "pt": "Antigo povoado de Vila Segredo (Foz do Jordão)",
       "cr": "IBGE. Histórico e formação administrativa de Foz do Jordão (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fozdojordao.pdf",
       "nc": false,
-      "tx": "O registro administrativo informa que Foz do Jordão foi elevado à categoria de município pela Lei Estadual nº 11.250, de 15 de dezembro de 1995, desmembrando-se de Candói. A sede municipal…"
+      "tx": "O registro administrativo informa que Foz do Jordão foi elevado à categoria de município pela Lei Estadual nº 11.250, de 15 de dezembro de 1995, desmembrando-se de Candói. A sede municipal…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Honório Serpa": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "CURCIO, G. R.. Pesquisa participativa em áreas dos reassentamentos Segredo I e III - gleba Chapecó (Mangueirinha - Honorio Serpa - PR). (1998). EMBRAPA.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_ff1fdb69981dfb15b46de2c3dad69bbd",
+      "cr": "Gustavo Ribas Curcio; Marcos Fernando Glück Rachwal; Arnaldo José de Conto; Amilton João Cassarino Baggio; Julian Perez. Pesquisa participativa em áreas dos reassentamentos Segredo I e III - gleba Chapecó (Mangueirinha - Honorio Serpa - PR). (1998). EMBRAPA.",
+      "u": "https://www.alice.cnptia.embrapa.br/alice/handle/doc/303480",
       "nc": false,
       "tx": "A pesquisa participativa conduzida pela EMBRAPA-Florestas e pela COPEL buscou alternativas produtivas para produtores rurais dos reassentamentos Segredo I e III, nos municípios de Mangueirinha…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível (reassentamentos rurais): utilizar apenas para leitura e estudo em sala de aula, sem indicação de visitação livre às comunidades."
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Ekert, Jordana Samara. Atributos físicos e químicos do solo submetidos a diferentes sistemas de produção agrícola (2017). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_3366634134354aeb163c388e808cbdf4",
-      "nc": false,
-      "s": "conferir"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Madureira, Amanda. Qualidade do colostro e transferência de imunidade passiva em bezerros leiteiros da raça holandesa: estudo de caso (2025). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e4f956a560e1e6ba3879a6a4610be550",
+      "u": "https://repositorio.utfpr.edu.br/items/20ef23ce-7f9f-490e-a6eb-714c3c06d142",
       "nc": false,
-      "tx": "O estudo de caso acompanhou dez bezerros leiteiros da raça holandesa nascidos no Sítio Madureira, em Honório Serpa (PR), durante os primeiros 60 dias de vida. Ao relacionar a qualidade do…"
+      "tx": "O estudo de caso acompanhou dez bezerros leiteiros da raça holandesa nascidos no Sítio Madureira, em Honório Serpa (PR), durante os primeiros 60 dias de vida. Ao relacionar a qualidade do…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede histórica de Honório Serpa",
       "cr": "IBGE. Histórico e formação administrativa de Honório Serpa (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/honorioserpa.pdf",
       "nc": false,
-      "tx": "O documento relata que o distrito de Honório Serpa foi criado em agosto de 1964, subordinado a Mangueirinha. Em janeiro de 1990 (com alteração em novembro do mesmo ano), foi elevado à categoria…"
+      "tx": "O documento relata que o distrito de Honório Serpa foi criado em agosto de 1964, subordinado a Mangueirinha. Em janeiro de 1990 (com alteração em novembro do mesmo ano), foi elevado à categoria…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Nova Esperança do Sudoeste": [
