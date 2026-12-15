@@ -19,6 +19,101 @@ const ORDEM_ESTADO = { pronto: 0, restricao: 1, complementar: 2, conferir: 3 };
 const ORDEM_PRIO = { A: 0, B: 1, C: 2 };
 const ORDEM_PAPEL = { porta: 0, trecho: 1, parada: 2 };
 
+const PARAMS_RUIDO_URL = new Set([
+  'show', 'inline', 'sequence', 'mode', 'lang', 'version', 'popup',
+  'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid',
+]);
+
+const URLS_COLETANEA_OU_INDICE = [
+  /^www3\.unicentro\.br\/ppgh\/dissertacoes$/i,
+  /^museu\.sjp\.pr\.gov\.br\/publicacoes$/i,
+  /^revistas\.ufpr\.br\/clio\/article\/view\/50126$/i,
+  /\/A-cidade-e-os-problemas-socioambientais_digital\.pdf$/i,
+  /\/04prudentopolis-\(1\)\.pdf$/i,
+  /\/E-book-Conflitos-e-Resistencias-/i,
+];
+
+function normalizarTextoChave(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+export function chaveObraUnica(item) {
+  const uBruta = String(item?.u || '').trim();
+  if (!uBruta) {
+    return `cr:${normalizarTextoChave(item?.cr || '')}`;
+  }
+  let baseUrl = '';
+  let urlNorm = '';
+  try {
+    const parsed = new URL(uBruta);
+    const host = parsed.hostname.toLowerCase();
+    const pathname = parsed.pathname.replace(/\/+$/, '');
+    baseUrl = `${host}${pathname}`;
+    const kept = [];
+    for (const [k, v] of parsed.searchParams.entries()) {
+      if (!PARAMS_RUIDO_URL.has(k.toLowerCase())) {
+        kept.push([k, v]);
+      }
+    }
+    kept.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
+    const qs = kept.map(([k, v]) => `${k}=${v}`).join('&');
+    urlNorm = qs ? `${baseUrl}?${qs}` : baseUrl;
+  } catch {
+    const semHash = uBruta.replace(/^https?:\/\//i, '').split('#')[0].replace(/\/+$/, '');
+    baseUrl = semHash.split('?')[0];
+    urlNorm = semHash;
+  }
+  if (URLS_COLETANEA_OU_INDICE.some((re) => re.test(baseUrl))) {
+    const crBruto = String(item?.cr || '');
+    const ateAno = crBruto.replace(/(\(\d{4}\))[\s\S]*$/, '$1');
+    const crNorm = normalizarTextoChave(ateAno);
+    return `u:${urlNorm}|cr:${crNorm}`;
+  }
+  return `u:${urlNorm}`;
+}
+
+export function contarAcervo(porCidade) {
+  const todos = Object.values(porCidade || {}).flat();
+  const porObra = new Map();
+  for (const it of todos) {
+    const chave = chaveObraUnica(it);
+    if (!porObra.has(chave)) porObra.set(chave, []);
+    porObra.get(chave).push(it);
+  }
+  const obrasPorSituacao = { pronto: 0, restricao: 0, complementar: 0, conferir: 0 };
+  let obrasPriA = 0;
+  let obrasNc = 0;
+  for (const lista of porObra.values()) {
+    let melhor = 'conferir';
+    for (const it of lista) {
+      if ((ORDEM_ESTADO[it.s] ?? 9) < (ORDEM_ESTADO[melhor] ?? 9)) {
+        melhor = it.s;
+      }
+    }
+    if (melhor in obrasPorSituacao) obrasPorSituacao[melhor]++;
+    if (lista.some((it) => it.p === 'A')) obrasPriA++;
+    if (lista.some((it) => Boolean(it.nc))) obrasNc++;
+  }
+  return {
+    vinculos: todos.length,
+    obras: porObra.size,
+    pronto: todos.filter((i) => i.s === 'pronto').length,
+    restricao: todos.filter((i) => i.s === 'restricao').length,
+    complementar: todos.filter((i) => i.s === 'complementar').length,
+    conferir: todos.filter((i) => i.s === 'conferir').length,
+    priA: todos.filter((i) => i.p === 'A').length,
+    nc: todos.filter((i) => Boolean(i.nc)).length,
+    obrasPorSituacao,
+    obrasPriA,
+    obrasNc,
+  };
+}
+
 export function normalizarTextoUrl(url) {
   if (typeof url !== 'string') return '';
   return url.trim().replace(/\s+/g, '%20');
@@ -406,17 +501,8 @@ export function integrarOnda({
       });
   }
 
-  // Recontar resumoContagens sobre todo porCidade
-  const todos = Object.values(eixosEscola.porCidade).flat();
-  const contagens = {
-    total: todos.length,
-    pronto: todos.filter((i) => i.s === 'pronto').length,
-    restricao: todos.filter((i) => i.s === 'restricao').length,
-    complementar: todos.filter((i) => i.s === 'complementar').length,
-    conferir: todos.filter((i) => i.s === 'conferir').length,
-    priA: todos.filter((i) => i.p === 'A').length,
-    nc: todos.filter((i) => Boolean(i.nc)).length,
-  };
+  // Recontar resumoContagens (obras distintas + vínculos obra×cidade) sobre todo porCidade
+  const contagens = contarAcervo(eixosEscola.porCidade);
   eixosEscola.resumoContagens = contagens;
 
   // Reordenar rede.cidades por eixo, papel (porta, trecho, parada) e nome
@@ -440,7 +526,7 @@ export function integrarOnda({
   const dataStr = relatorio.data;
   const totalRede = redeParana.cidades.length;
   redeParana.versao = `Rede de ${totalRede} cidades · atualização de ${dataStr}`;
-  eixosEscola.versao = `Acervo de ${contagens.total} referências em ${totalRede} cidades · atualização de ${dataStr}`;
+  eixosEscola.versao = `Acervo de ${contagens.obras} obras (${contagens.vinculos} vínculos) em ${totalRede} cidades · atualização de ${dataStr}`;
 
   // Ordenar chaves de leiturasCidades alfabeticamente para diffs limpos
   const leiturasOrdenadas = {};
@@ -449,8 +535,13 @@ export function integrarOnda({
   }
 
   // Atualizar acervo-academico.json
-  acervoAcademico.totalCatalogado = contagens.total;
-  acervoAcademico.totalPronto = contagens.pronto + contagens.complementar;
+  acervoAcademico.totalObras = contagens.obras;
+  acervoAcademico.totalVinculos = contagens.vinculos;
+  acervoAcademico.totalCatalogado = contagens.vinculos;
+  delete acervoAcademico.totalPronto;
+  acervoAcademico.obrasPorSituacao = contagens.obrasPorSituacao;
+  acervoAcademico.obrasPrioridadeA = contagens.obrasPriA;
+  acervoAcademico.obrasUsoNaoComercial = contagens.obrasNc;
   acervoAcademico.totalProntoTextoBase = contagens.pronto;
   acervoAcademico.totalComplementar = contagens.complementar;
   acervoAcademico.totalProntoComRestricao = contagens.restricao;
@@ -534,7 +625,7 @@ function cli() {
     `Integração concluída (${dryRun ? 'dry-run' : 'gravado'}): ` +
       `${rel.entradasPrincipais.length} principais, ${rel.entradasRegionais.length} regionais, ` +
       `${rel.promovidas.length} promovidas, ${rel.recusadas.length} recusadas. ` +
-      `Total rede: ${rel.totaisFinais.totalRede} cidades, ${rel.totaisFinais.total} trabalhos.`,
+      `Total rede: ${rel.totaisFinais.totalRede} cidades, ${rel.totaisFinais.obras} obras (${rel.totaisFinais.vinculos} vínculos).`,
   );
 }
 

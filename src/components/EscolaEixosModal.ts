@@ -103,13 +103,20 @@ export interface TrabalhoCidadeEscola {
 export interface DadosEixosEscola {
   versao: string;
   resumoContagens: {
-    total: number;
+    vinculos: number;
+    obras: number;
     pronto: number;
     restricao: number;
     complementar: number;
     conferir: number;
     priA: number;
     nc: number;
+    obrasPorSituacao?: {
+      pronto: number;
+      restricao: number;
+      complementar: number;
+      conferir: number;
+    };
   };
   regrasPublicacao: string[];
   linhasTematicas: LinhaTematica[];
@@ -318,7 +325,7 @@ export class EscolaEixosModal {
       { id: 'aulas', label: 'Aulas com fotos' },
       { id: 'sequencias', label: `${DADOS.eixos.length} eixos` },
       { id: 'rede', label: 'Rede e territórios' },
-      { id: 'acervo', label: `Acervo (${DADOS.resumoContagens.total})` },
+      { id: 'acervo', label: `Acervo (${DADOS.resumoContagens.obras})` },
       { id: 'linhas', label: 'Temas e regras' },
       { id: 'calendario', label: 'Calendário' },
     ];
@@ -552,8 +559,8 @@ export class EscolaEixosModal {
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
             <p>
-              <strong>Acervo educativo sem fins comerciais (${c.total} registros catalogados):</strong>
-              ${c.pronto} prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
+              <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas, ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade):</strong>
+              ${c.pronto} vínculos prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
               Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
               <strong>Londrina</strong> integra a base própria do <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
@@ -591,7 +598,7 @@ export class EscolaEixosModal {
                 <option value="prontos" ${this.situacaoFiltro === 'prontos' ? 'selected' : ''}>Texto-base, com ou sem ressalva (${c.pronto + c.restricao})</option>
                 <option value="complementar" ${this.situacaoFiltro === 'complementar' ? 'selected' : ''}>Leitura complementar (${c.complementar})</option>
                 <option value="conferir" ${this.situacaoFiltro === 'conferir' ? 'selected' : ''}>Em conferência (${c.conferir})</option>
-                <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.total})</option>
+                <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.vinculos} vínculos)</option>
               </select>
             </label>
             <label>

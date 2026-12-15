@@ -1,13 +1,22 @@
 {
-  "versao": "Acervo de 2117 referências em 381 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1882 obras (2116 vínculos) em 381 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "total": 2116,
+    "vinculos": 2116,
+    "obras": 1882,
     "pronto": 1276,
     "restricao": 13,
     "complementar": 629,
     "conferir": 198,
     "priA": 918,
-    "nc": 212
+    "nc": 217,
+    "obrasPorSituacao": {
+      "pronto": 1188,
+      "restricao": 13,
+      "complementar": 508,
+      "conferir": 173
+    },
+    "obrasPriA": 856,
+    "obrasNc": 191
   },
   "regrasPublicacao": [
     "Cada registro indica seu estágio de revisão. Consulte as ressalvas de dados divergentes. Para os itens em conferência, aguarde a verificação antes de usar um resumo.",
@@ -1287,7 +1296,7 @@
         "pt": "Piraí da Serra (parte em Castro)",
         "s": "complementar",
         "cr": "Geovani Henrique Barth Krüger. Potencial geoturístico e geoeducativo do patrimônio geológico da região de Piraí da Serra – Paraná (2023). UEPG, Mestrado em Gestão do Território.",
-        "u": "https://tede2.uepg.br/jspui/bitstream/prefix/3989/1/Geovani%20Henrique%20Barth%20Kruger.pdf",
+        "u": "https://ri.uepg.br/bitstreams/35ae5b2e-9ad9-4888-9d58-7869651b4823/download",
         "nc": false,
         "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas. Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."
       },
@@ -1782,7 +1791,7 @@
         "pt": "Palmeira na Rota dos Tropeiros",
         "s": "conferir",
         "cr": "Dieniffer Taline Schnell. O Projeto Regional Rota dos Tropeiros: uma análise de Palmeira – Paraná (2013). UEPG, Mestrado em Gestão do Território.",
-        "u": "https://ri.uepg.br/items/c029f5ee-d859-4b3a-aa4b-4a311b68663f",
+        "u": "https://ri.uepg.br/handle/123456789/4506",
         "nc": false
       },
       {
@@ -2002,7 +2011,7 @@
         "pt": "Potencial geoturístico e geoeducativo do patrimônio geológico da região de Piraí da Serra…",
         "s": "complementar",
         "cr": "Geovani Henrique Barth Krüger. Potencial geoturístico e geoeducativo do patrimônio geológico da região de Piraí da Serra – Paraná (2023). UEPG, Mestrado em Gestão do Território.",
-        "u": "https://tede2.uepg.br/jspui/bitstream/prefix/3989/1/Geovani%20Henrique%20Barth%20Kruger.pdf",
+        "u": "https://ri.uepg.br/bitstreams/35ae5b2e-9ad9-4888-9d58-7869651b4823/download",
         "nc": false,
         "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas. Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."
       },
@@ -2256,7 +2265,7 @@
         "pt": "RPPN Itáytyba e Cânion Guartelá",
         "s": "pronto",
         "cr": "Geovani Henrique Barth Krüger. Potencial geoturístico e geoeducativo do patrimônio geológico da região de Piraí da Serra – Paraná (2023). UEPG, Mestrado em Gestão do Território.",
-        "u": "https://tede2.uepg.br/jspui/bitstream/prefix/3989/1/Geovani%20Henrique%20Barth%20Kruger.pdf",
+        "u": "https://ri.uepg.br/bitstreams/35ae5b2e-9ad9-4888-9d58-7869651b4823/download",
         "nc": false,
         "tx": "Em Tibagi: Cânion Guartelá visto da RPPN Itáytyba; roteiro com Cachoeira do Arroio da Bomba, Pedra da Proa, mirantes do Itáytyba e Itáytyba-Guartelá e Recanto Paleontológico Prof. Olavo Soares; contato entre as formações Furnas e Ponta Grossa; cachoeiras do Rincão; mapa geoturístico de Tibagi feito pela Mineropar em 2010. Avanço do pinus sobre os campos naturais.",
         "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas. Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."
@@ -2390,7 +2399,7 @@
         "pt": "Tibagi na Rota dos Tropeiros",
         "s": "conferir",
         "cr": "Dieniffer Taline Schnell. O Projeto Regional Rota dos Tropeiros: uma análise de Palmeira – Paraná (2013). UEPG, Mestrado em Gestão do Território.",
-        "u": "https://ri.uepg.br/items/c029f5ee-d859-4b3a-aa4b-4a311b68663f",
+        "u": "https://ri.uepg.br/handle/123456789/4506",
         "nc": false
       }
     ],
@@ -3052,7 +3061,7 @@
         "pt": "Trecho Londrina-Cambé-Rolândia",
         "s": "complementar",
         "cr": "Wilson de Creddo Maestro. Neu-Danzig afundou e foi esquecida: historiografia, memorialismo e o silenciamento de um projeto colonial no Norte do Paraná (1931-1935) (2026). Universidade Estadual de Londrina (UEL), PPG em História Social.",
-        "u": "https://repositorio.uel.br/bitstreams/8651714f-69a1-4047-aa82-df890ed86385/download",
+        "u": "https://repositorio.uel.br/items/356542a6-efa2-46fe-900e-45b22d86b3ce/full",
         "nc": false,
         "tx": "Conta a colônia Neu-Danzig (hoje Cambé), vizinha da Gleba Roland, e a carta de 1933 de Oswald Nixdorf, diretor da Colônia Roland, ao comissário de emigração de Danzig. Mostra que a CTNP planejou núcleos urbanos a cerca de 15 km entre si (Cambé, Rolândia, Arapongas) e que a memória local repete o 'mito do pioneiro'. Levanta que, de 2000 a 2023, havia 4 dissertações ou teses sobre Rolândia, 18 sobre Londrina e nenhuma sobre Cambé."
       },
@@ -6697,8 +6706,8 @@
         "pt": "Lago de Itaipu (contexto)",
         "s": "complementar",
         "cr": "Kleber Dreicy Melchior. A migração dos mortos: remanejamento de cemitérios na região do Lago de Itaipu (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
-        "u": "https://tede.unioeste.br/bitstream/tede/2592/1/Kleber_Melchior_2012.pdf",
-        "nc": false
+        "u": "https://tede.unioeste.br/handle/tede/2592",
+        "nc": true
       },
       {
         "f": "Fase 3",
@@ -7401,7 +7410,7 @@
         "pt": "A geografia histórica dos Kaingang da Terra Indígena Marrecas - Turvo - Paraná",
         "s": "complementar",
         "cr": "Bruna Eduarda Kubliski Folmer. A geografia histórica dos Kaingang da Terra Indígena Marrecas - Turvo - Paraná (2023). Unicentro, PPGG (orientação: Cecília Hauresko).",
-        "u": "https://sucupira-legado.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=14989195",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/163081",
         "nc": false,
         "tx": "Três períodos da formação da aldeia: expedições exploratórias de 1770, incorporação colonial dos Campos de Guarapuava nos anos 1800 e século XX até hoje; organização espacial atual como resultado da resistência Kaingang (defesa em 26/05/2023).",
         "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI."
@@ -7578,10 +7587,9 @@
         "pt": "A escravidão na Província do Paraná: fugas de escravizados publicadas no periódico Dezenove de…",
         "s": "complementar",
         "cr": "Leo Marcos Mehret Filho. A escravidão na Província do Paraná: fugas de escravizados publicadas no periódico Dezenove de Dezembro (1854-1888) (a confirmar (turma 2018 do PPGH)). Unicentro, PPGH.",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1674",
         "nc": false,
-        "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tx": "Fundão era um campo da antiga Fazenda Capão Grande, entre Guarapuava, Reserva do Iguaçu e Pinhão (p. 13, 44); explicação do nome (casas de tábua de famílias que desejavam telhado de telha; invernada de tropeiros, p. 45); testamento de 1860 e partilha aberta em 27/01/1866 (p. 46-47); marcos de 1981, 1986, 1991, 2003 e 2005 (primeiro quilombo reconhecido no Paraná, p. 14 e 47); censo de 1835-1840 com 95 escravizados em Guarapuava (p. 46); Paraná com cerca de 10.500 escravizados em 1872 (p. 32); Mapa 1 das comunidades quilombolas (GTCM, p. 36)."
+        "tx": "Com base nos anúncios de fuga de homens e mulheres escravizados publicados no periódico Dezenove de Dezembro entre 1854 e 1888, no Paraná, a dissertação investiga as motivações das fugas — como deslocamentos por vendas e tráfico interprovincial, vínculos familiares e violência física e simbólica — e analisa os trajetos e táticas de busca por liberdade na província."
       }
     ],
     "Prudentópolis": [
@@ -7619,7 +7627,7 @@
         "pt": "Igreja de São Josafat; Museu do Milênio; linhas coloniais",
         "s": "restricao",
         "cr": "Cecilia Hauresko; Marquiana de Freitas Vilas Boas Gomes; Emerson de Souza Gomes. A relação entre a paisagem e o território ucraíno-brasileiro no município de Prudentópolis, Paraná (2016). Ambiência (Unicentro), Guarapuava, v. 12, n. 4, p. 955-1014.",
-        "u": "https://doi.org/10.5935/ambiencia.2016.04.15",
+        "u": "https://revistas.unicentro.br/index.php/ambiencia/article/download/4321/pdf",
         "nc": false,
         "tx": "Igreja de São Josafat construída de 1925 a 1928, em estilo bizantino, e tombada pela Secretaria de Estado da Cultura em 1979; Museu do Milênio aberto em 1989; Escola Paroquial Nossa Senhora do Patrocínio (1958), que ensina língua, dança e canto a cerca de 80 crianças por ano; cooperativa de bordado com cerca de 160 mulheres; pratos (borscht, holubtsi, varenyky, kutia); pêssankas; bênção dos alimentos no Sábado Santo; cerca de 130 comunidades rurais e nomes de linhas (Esperança, 19 de Dezembro, Guarapuava, Iwahy, Candido de Abreu, Barra Vermelha, Bonita); rios São João e dos Patos; faxinais.",
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar."
@@ -7683,7 +7691,7 @@
         "pt": "Linhas coloniais; mata de araucária",
         "s": "complementar",
         "cr": "Darlan Damasceno. Religiosidade e natureza: imigrantes ucranianos e a transformação do meio ambiente (1890-1915) (2018). UEL, PPGHS (orientação: Gilmar Arruda).",
-        "u": "https://repositorio.uel.br/bitstreams/d6962bea-217c-4417-8759-c1c5364f8901/download",
+        "u": "https://repositorio.uel.br/items/21975c3d-cdbd-4171-a464-257dcb34be73",
         "nc": false,
         "tx": "Estudo de três colônias (Mallet, Prudentópolis e Antônio Olinto); colônia de Prudentópolis datada de 1896 na lista de Wachowicz; planta da Colônia de Prudentópolis (figura 5); fontes publicadas no jornal Prácia nos 40 e 50 anos da imigração; memórias de Felipe Kobren (1935); a Igreja Greco-Católica como apoio dos colonos nos primeiros anos."
       },
@@ -7825,7 +7833,7 @@
         "pt": "Vapor Pery; Casa da Memória Padre Bauer",
         "s": "pronto",
         "cr": "Simone Koniski Guimarães. Estado e patrimônio cultural: a memória da hidrovia do Rio Iguaçu (PR) (2017). Dissertação de mestrado em Gestão do Território, UEPG.",
-        "u": "https://memoria-spu.gestao.gov.br/publicacoes/estado-e-patrimonio-cultural-a-memoria-da-hidrovia-do-rio-iguacu-pr/",
+        "u": "https://ri.uepg.br/handle/123456789/4306",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Navegação a vapor de 1882 a 1953 entre Porto Caiacanga e Porto Salto; com a ferrovia, formou o \"Complexo Exportador do Paraná Tradicional\"; declínio nos anos 1950; análise do que as prefeituras de Porto Amazonas, São Mateus do Sul, União da Vitória e Porto Vitória fazem com esse patrimônio (identificação, estado de conservação e usos), num conceito amplo de patrimônio."
@@ -7986,7 +7994,7 @@
         "pt": "Margens do Iguaçu",
         "s": "complementar",
         "cr": "Simone Koniski Guimarães. Estado e patrimônio cultural: a memória da hidrovia do Rio Iguaçu (PR) (2017). Dissertação de mestrado em Gestão do Território, UEPG.",
-        "u": "https://memoria-spu.gestao.gov.br/publicacoes/estado-e-patrimonio-cultural-a-memoria-da-hidrovia-do-rio-iguacu-pr/",
+        "u": "https://ri.uepg.br/handle/123456789/4306",
         "nc": true,
         "us": "Sem adaptações do original (ND)"
       },
@@ -8672,7 +8680,7 @@
         "pt": "Arapongas",
         "s": "complementar",
         "cr": "Robson Rogério Rego. Estudos toponímicos do norte central paranaense: em busca do café (2013). Universidade Estadual de Londrina (UEL), PPG em Estudos da Linguagem.",
-        "u": "https://repositorio.uel.br/bitstreams/bbbdc950-bcad-469b-8dcf-d5ea34ef395a/download",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e",
         "nc": false
       }
     ],
@@ -9407,7 +9415,7 @@
         "pt": "Sarandi",
         "s": "complementar",
         "cr": "Robson Rogério Rego. Estudos toponímicos do norte central paranaense: em busca do café (2013). Universidade Estadual de Londrina (UEL), PPG em Estudos da Linguagem.",
-        "u": "https://repositorio.uel.br/bitstreams/bbbdc950-bcad-469b-8dcf-d5ea34ef395a/download",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e",
         "nc": false
       },
       {
@@ -9627,7 +9635,7 @@
         "pt": "Porto São José e Marilena (NRE de Loanda)",
         "s": "complementar",
         "cr": "Maurílio Rompatto. História e memória da luta pela terra em Marilena e São Pedro do Paraná, extremo noroeste do Paraná (1949-1966) (2023). Revista Territórios & Fronteiras (UFMT), v. 16, n. 1.",
-        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/1138/352352621/352354424",
+        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/view/1138",
         "nc": false
       },
       {
@@ -9937,7 +9945,7 @@
         "pt": "Área urbana de Porto Rico sobre antigos sítios Guarani (leitura)",
         "s": "pronto",
         "cr": "Francisco Silva Noelli; Marcos Rafael Nanni; Lúcio Tadeu Mota; Margarida Cardozo Lavado; Eurides Roque de Oliveira; Carlos Panek Jr; Ana Paula Simão; Fernando Jerónimo; Washington Castilho; João Batista da Silva. Levantamento arqueológico no noroeste do Paraná, entre a foz dos rios Paranapanema e Ivaí (2003). Revista do Museu de Arqueologia e Etnologia (USP), v. 13, p. 313-317.",
-        "u": "https://periodicos.usp.br/revmae/article/download/109502/107977/196516",
+        "u": "https://revistas.usp.br/revmae/pt_BR/article/download/109502/107977/196516",
         "nc": false,
         "tx": "O Laboratório de Arqueologia, Etnologia e Etno-História da UEM trabalha na região desde 1996 e fez levantamento sistemático a partir de 2000, numa faixa de cerca de 120 km por 3 km ao longo do Paranapanema, do Paraná e do Ivaí, só em superfície, sem escavar nem coletar. Registrou 68 ocorrências, de 29 a 33 sítios, a maioria com cerâmica Guarani. Porto Rico é um dos municípios estudados: um dos sítios no município tem mais de 1,5 km de comprimento e está em parte coberto ou destruído pela cidade. Os autores estimam que a ocupação Guarani começou por volta de 200 a.C.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade. Sítios arqueológicos, pinturas rupestres e áreas de garimpo não têm localização divulgada."
@@ -11106,7 +11114,7 @@
         "pt": "Campus da UFFS",
         "s": "complementar",
         "cr": "Luis Claudio Krajevski. A importância da UFFS/Campus Laranjeiras do Sul (PR) e o desenvolvimento do Território Cantuquiriguaçu (2018). Universidade Regional de Blumenau (FURB), PPG em Desenvolvimento Regional.",
-        "u": "https://rd.uffs.edu.br/bitstream/prefix/3722/1/KRAJEVSK.pdf",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3722",
         "nc": false
       },
       {
@@ -11117,7 +11125,7 @@
         "pt": "Assentamento 8 de Junho e Coperjunho (leitura)",
         "s": "complementar",
         "cr": "Jessica Aparecida de Avila Follmann. As contradições do processo de reprodução socioterritorial da juventude camponesa nos espaços de luta pela reforma agrária nos municípios de Laranjeiras do Sul e Rio Bonito do Iguaçu/PR (2019). Universidade Estadual do Oeste do Paraná (Unioeste), Campus de Marechal Cândido Rondon, PPG em Geografia.",
-        "u": "https://tede.unioeste.br/bitstream/tede/4420/5/Jessica_Follmann_2019.pdf",
+        "u": "https://tede.unioeste.br/handle/tede/4420",
         "nc": false,
         "tx": "Estuda quatro assentamentos conquistados nos anos 1990: 8 de Junho (Laranjeiras do Sul), Ireno Alves dos Santos, Marcos Freire e Dez de Maio (Rio Bonito do Iguaçu). Mostra o portal do Assentamento 8 de Junho e a Cooperativa Agroindustrial Oito de Junho (Coperjunho). Trata da vida dos jovens do campo.",
         "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio."
@@ -11142,7 +11150,7 @@
         "pt": "Artesanato de taquara (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Cheila Aparecida Ramos. 'Entre taquaras, cestos e cultura': um estudo da vida de mulheres Kaingang da Terra Indígena Rio das Cobras sob a perspectiva da agroecologia - Nova Laranjeiras-PR (2022). Universidade Federal da Fronteira Sul (UFFS), Campus Laranjeiras do Sul, PPGADR.",
-        "u": "https://rd.uffs.edu.br/bitstream/prefix/5848/1/RAMOS.pdf",
+        "u": "https://rd.uffs.edu.br/handle/prefix/5848",
         "nc": false,
         "tx": "A TI Rio das Cobras fica em Nova Laranjeiras e Espigão Alto do Iguaçu (municípios do NRE de Laranjeiras do Sul), tem cerca de 19 mil hectares, demarcação homologada em 1986 e cerca de 3.250 pessoas (dado de 2014), kaingang e guarani; sete aldeias kaingang e duas guarani (Lebre e Pinhal). Trata do artesanato de taquara feito pelas mulheres kaingang e da organização em metades Kamé e Kairu.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
@@ -11155,7 +11163,7 @@
         "pt": "TI Rio das Cobras (só leitura)",
         "s": "complementar",
         "cr": "Suzana Kagmu Mineiro. O papel do ambiente escolar na cultura alimentar Kaingang: o caso da Terra Indígena Rio das Cobras - PR (2017). Universidade Federal da Fronteira Sul (UFFS), Campus Laranjeiras do Sul.",
-        "u": "https://rd.uffs.edu.br/bitstream/prefix/1657/1/MINEIRO.pdf",
+        "u": "https://rd.uffs.edu.br/handle/prefix/1657",
         "nc": false,
         "tx": "Pesquisa sobre a alimentação kaingang e a escola. Dados: 18.681 ha com floresta de araucária; 2.704 indígenas no censo IBGE 2010; nove comunidades (sete kaingang e duas guarani); demarcação publicada no Diário Oficial em 18/05/1949 e homologada em 1986. A autora descreve a terra como a maior terra indígena do Paraná.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
@@ -11771,7 +11779,7 @@
         "pt": "De memória: Vila da Pitanga, 1923 (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Grazieli Eurich. A fé que move os indígenas: o monge São João Maria e os 'ecos' do Contestado na luta Kaingang pela terra no interior do Paraná (2019). Universidade Federal Rural do Rio de Janeiro (UFRRJ), Programa de Pós-Graduação em História.",
-        "u": "https://rima.ufrrj.br/jspui/handle/20.500.14407/10067?mode=simple",
+        "u": "https://rima.ufrrj.br/jspui/handle/20.500.14407/10067",
         "nc": false,
         "tx": "Estudo mais completo do conflito de abril de 1923 na Vila da Pitanga. A causa central foi a terra: o Decreto Estadual 294, de 1913, mudou o lugar da Terra Indígena Ivaí, e os limites não foram demarcados até 1924. Liga o levante à devoção ao monge São João Maria e aos 'ecos' do Contestado. O processo criminal de 1923, com Kaingang como réus, está no Centro de Documentação e Memória de Guarapuava. A autora não achou registro do suposto incêndio da igreja.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
@@ -13118,7 +13126,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Simone Koniski Guimarães. Estado e patrimônio cultural: a memória da hidrovia do Rio Iguaçu (PR) (2017). Dissertação de mestrado em Gestão do Território, UEPG.",
-        "u": "https://memoria-spu.gestao.gov.br/publicacoes/estado-e-patrimonio-cultural-a-memoria-da-hidrovia-do-rio-iguacu-pr/",
+        "u": "https://ri.uepg.br/handle/123456789/4306",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Navegação a vapor de 1882 a 1953 entre Porto Caiacanga e Porto Salto; com a ferrovia, formou o \"Complexo Exportador do Paraná Tradicional\"; declínio nos anos 1950; análise do que as prefeituras de Porto Amazonas, São Mateus do Sul, União da Vitória e Porto Vitória fazem com esse patrimônio (identificação, estado de conservação e usos), num conceito amplo de patrimônio."
@@ -13822,7 +13830,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Maurílio Rompatto. História e memória da luta pela terra em Marilena e São Pedro do Paraná, extremo noroeste do Paraná (1949-1966) (2023). Revista Territórios & Fronteiras (UFMT), v. 16, n. 1.",
-        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/1138/352352621/352354424",
+        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/view/1138",
         "nc": false
       },
       {
@@ -14250,7 +14258,7 @@
         "pt": "Agricultura e imigração japonesa",
         "s": "complementar",
         "cr": "Ana Claudia Silva Almeida. O papel dos imigrantes japoneses na agricultura do norte do Paraná: o caso dos municípios de Assaí, Marialva e Uraí (2015). Tese de doutorado em Geografia, UEM.",
-        "u": "https://pge.uem.br/teses/2015",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_40ef096ea77e07758752ad44601e8223",
         "nc": false,
         "tx": "A tese compara três municípios do norte paranaense. Coloque a viticultura de Marialva em perspectiva com as experiências de agricultores de Assaí e Uraí."
       }
@@ -14559,7 +14567,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Grazieli Eurich. A fé que move os indígenas: o monge São João Maria e os “ecos” do Contestado na luta Kaingang pela terra no interior do Paraná (2019). Universidade Federal Rural do Rio de Janeiro (UFRRJ), PPG em História.",
-        "u": "https://tede.ufrrj.br/jspui/handle/jspui/5767",
+        "u": "https://rima.ufrrj.br/jspui/handle/20.500.14407/10067",
         "nc": false,
         "tx": "A tese estuda o conflito entre Kaingang e colonos na Vila da Pitanga em 1923 e sua ligação com a devoção ao monge São João Maria, até a demarcação da Terra Indígena Ivaí. Usa processo criminal, jornais, mapas, relatórios e história oral; as entrevistas com Kaingang foram feitas em Manoel Ribas. Registra que a TI Ivaí fica entre Manoel Ribas e Pitanga.",
         "cu": "Povos indígenas: a localização de aldeias e terras indígenas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade. Sítios arqueológicos não têm localização divulgada."
@@ -14662,7 +14670,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Leandro Cesar Leocádio. Disputas territoriais e divergências conceituais: os conflitos pela terra nos arredores de Porecatu/PR - guerra, guerrilha ou revolta? (1940 – 2014) (2015). Universidade Estadual de Londrina (UEL), Programa de Pós-Graduação em História Social, dissertação de mestrado.",
-        "u": "https://repositorio.uel.br/bitstreams/b479f276-20cd-4326-bfc4-6c8de9464e81/download",
+        "u": "https://repositorio.uel.br/items/65ec7e45-8623-479e-ae4c-9c004821c5ea",
         "nc": false,
         "tx": "A dissertação trata dos conflitos pela terra nos arredores de Porecatu, que terminaram em meados dos anos 1950. O autor mostra que jornalismo, sociologia e história dão nomes diferentes ao fato: guerra, guerrilha ou revolta camponesa. Ele defende que cada área lê o passado a partir do seu próprio ponto de vista.",
         "cu": "Tema sensível, com conflito armado. Os nomes divergem (guerra, guerrilha, revolta). O foco do conflito, a Vila Progresso, era de Porecatu e hoje é distrito de Centenário do Sul."
@@ -15064,8 +15072,8 @@
         "pt": "Igreja Matriz Nossa Senhora do Bom Sucesso",
         "s": "pronto",
         "cr": "Analine Maquea Cardeal. Religião e arte no litoral paranaense: uma releitura das igrejas barrocas do século XVIII (2016). Revista NEP (Núcleo de Estudos Paranaenses), Curitiba, v. 2, n. 3, p. 229-248.",
-        "u": "https://revistas.ufpr.br/nep/article/download/47259/28302",
-        "nc": false,
+        "u": "https://revistas.ufpr.br/nep/article/view/47259",
+        "nc": true,
         "tx": "O artigo estuda quatro igrejas do século XVIII no litoral do Paraná, entre elas a de Nossa Senhora do Bom Sucesso, em Guaratuba. Descreve a igreja em alvenaria de pedra argamassada, com nave, capela-mor, sineira e sacristia. Registra que a torre sineira é do século XIX e fica recuada em relação à fachada.",
         "cu": "Guaratuba é um dos quatro casos do artigo, não o objeto único. O artigo dá datas diferentes para a construção (1766-1771 no resumo; início em 1768 e bênção em 1771 no texto) e cita tombamento federal em 1941, enquanto a página da Coordenação do Patrimônio Cultural do Paraná diz 1938. Use as datas da fonte oficial e mostre a divergência à turma."
       }
@@ -15444,7 +15452,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Gabriela Thaís Mattia da Silva. Colonização, terra, conflitos e religião: a atuação da Congregação dos Palotinos no Oeste do Paraná (2018). Dissertação de mestrado, Universidade Estadual do Oeste do Paraná (UNIOESTE), Programa de Pós-Graduação em História, Marechal Cândido Rondon.",
-        "u": "https://tede.unioeste.br/bitstream/tede/3801/5/Gabriela_Silva_2018",
+        "u": "https://tede.unioeste.br/handle/tede/3801",
         "nc": false,
         "tx": "A dissertação questiona a ideia de que a colonização do Oeste do Paraná foi pacífica. Estuda a atuação da Sociedade Vicente Pallotti (os padres palotinos), sua ligação com a empresa colonizadora Pinho e Terras e um processo judicial de disputa de terras. Segundo o texto, os primeiros padres palotinos chegaram em 1954 e agenciavam colonos, sobretudo do Rio Grande do Sul, combinando venda de terras e formação de comunidade católica. Palotina se emancipou em 1960.",
         "cu": "Tema de conflitos agrários: apresente como versão da pesquisa, ao lado das memórias oficiais. O estudo de caso central (a disputa com Sabino Pergentino Delai) é na Gleba Maracaju, atual Terra Roxa, não em Palotina."
@@ -16885,7 +16893,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Gilmar Aparecido Asalin. Gênese e dinâmica de três cidades na rede urbana de Maringá: Paranavaí, Nova Esperança e Nova Aliança do Ivaí (2015). Tese (Doutorado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
-        "u": "https://sites.uem.br/dge/pge/documentos-para-publicacao/teses/teses-2015-pdfs/GilmarAsalin.pdf",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a",
         "nc": false,
         "tx": "A tese compara três cidades da rede urbana de Maringá, e Nova Aliança do Ivaí é um dos três casos centrais. O texto conta que a cidade surgiu como patrimônio de Paraíso do Norte nos anos 1950 e virou sede municipal em 1961. Em 2010 tinha cerca de mil moradores urbanos. O autor descreve uma cidade no limiar entre o urbano e o rural, que atende parte das necessidades básicas da população, enquanto o resto é buscado sobretudo em Paranavaí."
       },
@@ -17259,7 +17267,7 @@
         "pt": "Portal turístico, Tratoródromo e Praça das Orquídeas",
         "s": "pronto",
         "cr": "Carla Martina Rech. Tratores, orquídeas e tilápias: uma análise sobre turismo e identidade em Maripá/PR (2018). Universidade Estadual do Oeste do Paraná (Unioeste), Programa de Pós-Graduação em História, mestrado.",
-        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d1ff1ab98b6c99009767eaf7bf6835a5",
+        "u": "https://tede.unioeste.br/handle/tede/3811",
         "nc": false,
         "tx": "A dissertação analisa narrativas orais e textos de jornais e revistas que construíram uma imagem de Maripá baseada no trator, na orquídea e na tilápia. Esses três símbolos aparecem no portal de entrada da cidade. A pesquisa acompanha marcos como a primeira corrida de tratores (1990), a primeira Festa das Orquídeas e do Peixe (1998) e o Tratoródromo (2003). Serve para discutir com a turma como uma cidade escolhe e divulga sua identidade.",
         "cu": "A pesquisa trata de discursos de identidade e turismo; vale lembrar à turma que a imagem divulgada é uma escolha e não mostra toda a história do município."
@@ -17336,7 +17344,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Fabiane Morello Stella. Potencial turístico de Matelândia/PR: mapeamento e segmentação como base para políticas públicas (2025). Universidade Estadual do Oeste do Paraná (Unioeste), Programa de Pós-Graduação em Sociedade, Cultura e Fronteiras, mestrado.",
-        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a79845e932773ac0b4846ca70fc9b99a",
+        "u": "https://tede.unioeste.br/handle/tede/7780",
         "nc": true,
         "tx": "A dissertação mapeia e classifica a oferta turística de Matelândia para apoiar políticas públicas. Aponta potencial no turismo rural, no ecoturismo, no turismo de aventura, no gastronômico e no religioso. Usa o cicloturismo regional como exemplo de planejamento e propõe plano municipal de turismo e formação de mão de obra."
       },
@@ -17412,7 +17420,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Gabriela Thaís Mattia da Silva. A atuação da Congregação dos Palotinos no Oeste do Paraná (2018). Universidade Estadual do Oeste do Paraná (Unioeste), Programa de Pós-Graduação em História, mestrado.",
-        "u": "https://tede.unioeste.br/bitstream/tede/3801/5/Gabriela_Silva_2018",
+        "u": "https://tede.unioeste.br/handle/tede/3801",
         "nc": false,
         "cu": "O foco é o oeste do Paraná e Palotina; Terra Roxa aparece porque a área em disputa (Gleba Maracaju) fica hoje no município. Trata de conflito agrário."
       },
@@ -18781,7 +18789,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Cunha, Ana Paula Aparecida. História de Mandaguari : a construção de uma narrativa acerca de seu desenvolvimento (2017). UEM.",
-        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1a7cfda04ba4d5e7924194706af883b1",
+        "u": "https://prh.uem.br/pph/dissertacoes-e-teses/dissertacoes/ana-paula-aparecida-cunha.pdf",
         "nc": false,
         "tx": "A dissertação analisa a história de Mandaguari e sua inserção na colonização do Norte Novo pela Companhia de Terras Norte do Paraná. Ao ser emancipado de Apucarana em 1947, o município abrangia uma circunscrição de cerca de 14.000 km² que incluía o distrito de Guaíra (Mandaguaçu), além de Marialva, Maringá, Capelinha e Paranavaí.",
         "escopo": "regiao",
@@ -20410,7 +20418,7 @@
         "pt": "Sistemas de produção rurais e núcleo de informações ambientais de Pinhalão",
         "s": "pronto",
         "cr": "Matsushita, Milton Satoshi. Proposição de modelo de desenvolvimento municipal sustentável com apoio de sistema de informações geográficas : o caso Pinhalão - PR (2001). UFRGS.",
-        "u": "https://lume.ufrgs.br/error_pages/captcha.html?url=/handle/10183/1987",
+        "u": "https://lume.ufrgs.br/handle/10183/1987",
         "nc": false,
         "tx": "O estudo define um modelo referencial para obtenção e tratamento de informações técnicas, sociais, econômicas e ambientais dos principais sistemas de produção municipais com apoio de Sistema de Informações Geográficas (SIG). Em Pinhalão, o desenvolvimento municipal sustentável foi potencializado pelo uso de SIG e pela instituição de um núcleo de informações voltado a mediar as forças do governo e da comunidade local. Segundo o resumo, essa abordagem busca melhorar as condições de vida das famílias de agricultores e favorecer o aproveitamento e a preservação dos recursos naturais.",
         "escopo": "municipio"
@@ -23524,7 +23532,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Lima, Aline Silva de. Análise das relações contratuais entre sericicultores e indústria de seda no município de Diamante do Sul, Estado do Paraná (2018). UFRGS.",
-        "u": "https://lume.ufrgs.br/error_pages/captcha.html?url=/handle/10183/197790",
+        "u": "https://lume.ufrgs.br/handle/10183/197790",
         "nc": false,
         "tx": "O estudo analisa a cadeia produtiva da seda com foco nas relações contratuais entre sericicultores e a indústria de transformação e comercialização em Diamante do Sul, no Paraná. Destaca que o estado responde por cerca de 84% da produção nacional de fio de seda e que a criação do bicho-da-seda aliada ao cultivo da amoreira gera renda mensal durante grande parte do ano para agricultores familiares em pequenas áreas de terra.",
         "escopo": "municipio"
@@ -24393,7 +24401,7 @@
         "s": "pronto",
         "cr": "Dinca, Tatiane. Desenvolvimento local: estudo dos municípios de Pato Bragado e São José das Palmeiras no Oeste paranaense (1945-2010) (2012). UNIOESTE.",
         "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f1f2b56a31cf2160b96c4014fd600eb9",
-        "nc": false,
+        "nc": true,
         "tx": "A dissertação analisa comparativamente a trajetória histórica de desenvolvimento de Pato Bragado e São José das Palmeiras entre 1945 e 2010, no Oeste paranaense (região administrativa de Toledo). Adotando o método de estudo de caso com caráter descritivo e exploratório, a autora mostra que os dois municípios apresentam níveis desiguais de desenvolvimento apesar da proximidade geográfica. O trabalho relaciona essas diferenças à trajetória histórica, ao modelo de colonização, à etnicidade e à quantidade de organizações associativas.",
         "escopo": "municipio"
       },
@@ -25523,8 +25531,8 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Bechlin, André Ricardo. ALTERAÇÕES NA ESTRUTURA PRODUTIVA E NO MERCADO DE TRABALHO FORMAL DECORRENTES DA FALÊNCIA DE UMA AGROINDÚSTRIA CANAVIEIRA EM ENGENHEIRO BELTRÃO E PEROBAL (PR)/Changes in the productive structure and formal labor market resulting from the bankruptcy of a sugarcane agroindustry in Engenheiro Beltrão and Perobal (PR) (2020). UNIOESTE.",
-        "u": "https://e-revista.unioeste.br/index.php/gepec/article/view/25282",
-        "nc": false,
+        "u": "https://saber.unioeste.br/index.php/gepec/article/view/25282",
+        "nc": true,
         "tx": "O artigo analisa as mudanças na estrutura produtiva e no mercado de trabalho formal de Perobal e Engenheiro Beltrão após a falência de uma agroindústria canavieira, no período de 2007 a 2016. Os indicadores regionais mostram processos de diversificação e reestruturação econômica, com deslocamento de trabalhadores formais em Perobal para outros setores, como a administração pública.",
         "escopo": "municipio"
       },
@@ -25577,7 +25585,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa",
         "nc": false,
         "tx": "A pesquisa analisa a formação socioespacial do Noroeste do Paraná, na microrregião de Umuarama, a partir da atuação da Companhia Colonizadora Byington desde 1950, abrangendo áreas dos municípios de Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê. O estudo destaca a cafeicultura como base econômica que impulsionou a ocupação da região e atraiu migrantes de diversas regiões do país.",
         "escopo": "regiao",
@@ -25725,8 +25733,8 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Lima,Airton Pereira. Distribuição da leishmaniose tegumentar por imagens de sensoreamento remoto orbital, no Estado do Paraná, Brasil (2002). SBD.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/SBD-1_7867bf26477024e2b449031a11218249",
-        "nc": false,
+        "u": "https://doi.org/10.1590/s0365-05962002000600005",
+        "nc": true,
         "tx": "A pesquisa utilizou imagens de sensoreamento remoto orbital para analisar 231 casos de leishmaniose tegumentar ocorridos entre 1993 e 1998 em Cianorte, Japurá, Jussara e São Tomé, no Paraná. Os resultados mostram forte relação entre a distribuição dos casos e a proximidade de áreas de mata nativa modificada e pequenas matas ciliares.",
         "escopo": "municipio"
       },

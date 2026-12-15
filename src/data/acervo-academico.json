@@ -1,12 +1,21 @@
 {
+  "totalObras": 1882,
+  "totalVinculos": 2116,
   "totalCatalogado": 2116,
-  "totalPronto": 1905,
+  "obrasPorSituacao": {
+    "pronto": 1188,
+    "restricao": 13,
+    "complementar": 508,
+    "conferir": 173
+  },
+  "obrasPrioridadeA": 856,
+  "obrasUsoNaoComercial": 191,
   "totalProntoTextoBase": 1276,
   "totalComplementar": 629,
   "totalProntoComRestricao": 13,
   "totalConferirAntes": 198,
   "totalPrioridadeA": 918,
-  "totalUsoNaoComercial": 212,
+  "totalUsoNaoComercial": 217,
   "cidadesCatalogadas": 381,
   "destaques": [
     {
@@ -574,7 +583,7 @@
       "titulo": "Potencial geoturístico e geoeducativo do patrimônio geológico da região de Piraí da Serra – Paraná",
       "ano": "2023",
       "instituicao": "UEPG, Mestrado em Gestão do Território",
-      "url": "https://tede2.uepg.br/jspui/bitstream/prefix/3989/1/Geovani%20Henrique%20Barth%20Kruger.pdf",
+      "url": "https://ri.uepg.br/bitstreams/35ae5b2e-9ad9-4888-9d58-7869651b4823/download",
       "licenca": "Resumo com crédito e link direto à obra original",
       "usoNaoComercial": false,
       "cuidado": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas. Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."

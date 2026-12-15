@@ -422,7 +422,11 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
+  assert.equal(acervoAcademico.totalObras, 1882);
+  assert.equal(acervoAcademico.totalVinculos, 2116);
   assert.equal(acervoAcademico.totalCatalogado, 2116);
+  assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
+  assert.equal(acervoAcademico.obrasPorSituacao.restricao, 13);
   assert.equal(acervoAcademico.totalPrioridadeA, 918);
   assert.equal(acervoAcademico.cidadesCatalogadas, 381);
   assert.equal(acervoAcademico.destaques.length, 40);
@@ -437,9 +441,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   // Valida eixos-escola.json (URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 2116, 'eixos-escola.json deve indexar todos os 2116 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.obras, 1882, 'eixos-escola.json deve contabilizar 1882 obras distintas');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2116, 'eixos-escola.json deve indexar todos os 2116 vínculos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
-  assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
+  assert.equal(todosItens.length, eixosEscola.resumoContagens.vinculos, 'resumoContagens.vinculos = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
     assert.equal(todosItens.filter((i) => i.s === k).length, eixosEscola.resumoContagens[k], `resumoContagens.${k} confere com porCidade`);
   }
@@ -495,7 +500,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
   assert.ok(ogDesc.includes(`${atrativos.length} lugares`), `og:description deve citar ${atrativos.length} lugares`);
   assert.ok(ogDesc.includes(`${roteiros.length} rotas`), `og:description deve citar ${roteiros.length} rotas`);
   assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
-  assert.ok(ogDesc.includes(`${acervoAcademico.totalCatalogado} trabalhos`), 'og:description deve citar o total do acervo');
+  assert.ok(ogDesc.includes(`${acervoAcademico.totalObras} obras`), 'og:description deve citar o total de obras distintas do acervo');
   assert.ok(ogDesc.includes(`${new Set(atrativos.map((a) => a.cidade)).size} cidades`) && ogDesc.includes(`${regioes.length} eixos`), 'og:description deve citar as cidades e os eixos do mapa');
   assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de cidades em 9 eixos');
   assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');

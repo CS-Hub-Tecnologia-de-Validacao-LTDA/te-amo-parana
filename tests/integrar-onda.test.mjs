@@ -113,6 +113,8 @@ test('integrar.mjs reproduz fielmente 3 cidades reais da onda 1 (Arapuã, Balsa 
       assert.equal(fichaPos[c].length, snapshot.ficha[c].length, `ficha-estudos divergente em ${c}`);
     }
     assert.deepEqual(eixosPos.resumoContagens, eixosOrig.resumoContagens);
+    assert.equal(acervoPos.totalObras, acervoOrig.totalObras);
+    assert.equal(acervoPos.totalVinculos, acervoOrig.totalVinculos);
     assert.equal(acervoPos.totalCatalogado, acervoOrig.totalCatalogado);
     assert.equal(acervoPos.totalProntoTextoBase, acervoOrig.totalProntoTextoBase);
     assert.equal(acervoPos.cidadesCatalogadas, acervoOrig.cidadesCatalogadas);

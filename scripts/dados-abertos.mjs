@@ -265,7 +265,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
       formato: 'text/csv',
       bytes: bytesRefsCsv,
       linhas: linhasRefs.length,
-      descricao: `Catálogo completo de ${linhasRefs.length} referências acadêmicas por cidade com autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
+      descricao: `Catálogo completo de ${linhasRefs.length} vínculos (${eixosEscola.resumoContagens.obras} obras distintas) em referências acadêmicas por cidade com autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
       licenca: 'CC BY 4.0 (metadados; obras nc: true preservam restrição não comercial)',
     },
   ];
@@ -274,7 +274,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   const historico = [
     {
       versao,
-      nota: `Pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede (${resumoCidadesRedeTexto(redeParana.resumo)}) e ${linhasRefs.length} referências acadêmicas.`,
+      nota: `Pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede (${resumoCidadesRedeTexto(redeParana.resumo)}) e ${eixosEscola.resumoContagens.obras} obras (${linhasRefs.length} vínculos em referencias.csv) em referências acadêmicas.`,
     },
   ].slice(0, 3);
 
@@ -293,6 +293,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
     totalLugares: linhasLugares.length,
     totalLugaresGeojson: featuresGeo.length,
     totalCidades: linhasCidades.length,
+    totalObras: eixosEscola.resumoContagens.obras,
     totalReferencias: linhasRefs.length,
   };
 }

@@ -433,16 +433,18 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   {
     const url = `${SITE_URL}/escola/`;
     const capa = fotos.get('cwb-passeio-1900') || fotos.get('pg-buraco-padre-cach');
-    const totalEstudos = eixosEscola.resumoContagens.total;
-    const totalEstudosBr = totalEstudos.toLocaleString('pt-BR');
-    const desc = `Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e ${totalEstudos} trabalhos acadêmicos.`;
+    const totalObras = eixosEscola.resumoContagens.obras;
+    const totalVinculos = eixosEscola.resumoContagens.vinculos;
+    const totalObrasBr = totalObras.toLocaleString('pt-BR');
+    const totalVinculosBr = totalVinculos.toLocaleString('pt-BR');
+    const desc = `Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e ${totalObras} trabalhos acadêmicos.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Educação Pública · ODS 4 · Uso Não Comercial</span>
         <h1>Para a escola: o Paraná em aula</h1>
-        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalEstudosBr} referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
+        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalObrasBr} referências universitárias (${totalVinculosBr} vínculos por cidade) organizadas por município — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
           <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
@@ -492,7 +494,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Material complementar: Turismo na Escola (SETU-PR)</h2>
         <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências acadêmicas do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener noreferrer">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
       </section>
-      <section aria-label="${totalEstudos} trabalhos acadêmicos por cidade">
+      <section aria-label="${totalObras} trabalhos acadêmicos por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <p>${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-rodape-links">
@@ -508,7 +510,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       url,
       tipo: 'LearningResource',
     });
-    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, `ODS 4 · 9 eixos · ${totalEstudos} estudos`, capa, {
+    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, `ODS 4 · 9 eixos · ${totalObras} obras`, capa, {
       html,
       estilo,
       jsonLd,
@@ -662,7 +664,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.total.toLocaleString('pt-BR')} trabalhos acadêmicos para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.obras.toLocaleString('pt-BR')} obras (${eixosEscola.resumoContagens.vinculos.toLocaleString('pt-BR')} vínculos por cidade) em trabalhos acadêmicos para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>
@@ -849,7 +851,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const url = `${SITE_URL}/dados/`;
     const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
     const dataBr = formatarDataBr(dadosAbertos.versao) || dadosAbertos.versao;
-    const desc = `Baixe dados abertos do Te Amo Paraná em CSV e GeoJSON (${dadosAbertos.totalLugares} lugares, ${dadosAbertos.totalCidades} cidades e ${dadosAbertos.totalReferencias} referências) sob licença CC BY 4.0.`;
+    const desc = `Dados abertos do Te Amo Paraná em CSV e GeoJSON (${dadosAbertos.totalLugares} lugares, ${dadosAbertos.totalCidades} cidades, ${dadosAbertos.totalObras} obras / ${dadosAbertos.totalReferencias} vínculos), CC BY 4.0.`;
 
     const html = `<main id="edicao" class="hub-ncs" data-dados-abertos>
       ${topoHub()}
