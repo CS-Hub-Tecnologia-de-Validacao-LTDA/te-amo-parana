@@ -13,7 +13,7 @@ import {
 import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
-import { textoConferidoEm } from '../lib/conferidoEm';
+import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../lib/conferidoEm';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
 import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
@@ -161,6 +161,13 @@ function renderBlocoDetalhes(d: AtrativoDetalhe, modoLeitura = false): string {
       <p class="ficha-conferido-em" data-conferido-em>
         <strong>Conferência da ficha:</strong> ${escapeHtml(textoConferidoEm(d))}
       </p>
+      ${
+        textoConfirmadoPor(d)
+          ? `<p class="ficha-confirmado-por" data-confirmado-por>
+              ${escapeHtml(textoConfirmadoPor(d))} <a href="${BASE}/quem-ajuda/">Quem ajuda →</a>
+            </p>`
+          : ''
+      }
     </section>
   `;
 }
@@ -596,6 +603,9 @@ export class FichaAtrativo {
                   </div>`
                 : ''
             }
+            <a class="link-editorial-sutil" data-sugerir-correcao href="${escapeHtml(urlSugerirCorrecaoLugar(a.nome, a.id))}">
+              Sugerir correção por e-mail ${uiIconSvg('arrowRight', 13)}
+            </a>
             <button type="button" class="link-editorial-sutil" data-sugerir-melhoria>
               ${fotoAtiva ? 'Notou horário desatualizado? Sugira correção' : 'Tem foto livre ou autorizada deste lugar? Envie com crédito'}
             </button>

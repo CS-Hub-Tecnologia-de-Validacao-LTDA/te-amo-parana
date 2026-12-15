@@ -71,7 +71,7 @@ async function publicar(
   foto,
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null } = {},
 ) {
-  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade'].includes(tipo) && slug === '';
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
   const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');
@@ -218,6 +218,7 @@ writeFileSync(
 - Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
 - Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} estudos): ${dominio}/escola/
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
+- Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
 

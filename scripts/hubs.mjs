@@ -11,6 +11,7 @@ import {
   tituloSeoCidade,
   urlSugerirPesquisaCidade,
 } from '../src/lib/segundoNivel.ts';
+import { formatarDataBr, urlSugerirCorrecaoCidade } from '../src/lib/conferidoEm.ts';
 import {
   BASE,
   IRMA_URL,
@@ -77,6 +78,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   const mapaTurismoRaw = JSON.parse(readFileSync('docs/planejamento/dados/mapa-turismo-2026.json', 'utf8'));
   const mapaTurismoSet = new Set(mapaTurismoRaw.municipios || []);
   const terrOficiais = JSON.parse(readFileSync('docs/planejamento/dados/territorios-oficiais.json', 'utf8')).municipios;
+  const nreMunicipios = JSON.parse(readFileSync('docs/planejamento/dados/nre-municipios.json', 'utf8')).municipios || {};
   const festasPorCidade = new Map();
   for (const f of festas) {
     if (!festasPorCidade.has(f.cidade)) festasPorCidade.set(f.cidade, []);
@@ -109,6 +111,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     const semLugar = locaisCidade.length === 0;
     const regional = ehCidadeRegional(cid);
     const noMapaTurismo = mapaTurismoSet.has(cid.nome);
+    const nreInfo = nreMunicipios[cid.nome] || null;
+    const nreNomeLimpo = nreInfo?.nre ? String(nreInfo.nre).replace(/^NRE\s+/i, '').trim() : '';
     const contagemLinhas = new Map();
     for (const it of estudos) {
       if (it.l) contagemLinhas.set(it.l, (contagemLinhas.get(it.l) || 0) + 1);
@@ -173,12 +177,13 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
         <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
-        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${semLugar ? 'no atlas' : 'no mapa'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
           <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
           <button type="button" class="hub-btn-sec" data-imprimir-cidade>Imprimir ou salvar PDF</button>
+          <a class="hub-btn-sec" data-sugerir-correcao href="${h(urlSugerirCorrecaoCidade(cid.nome))}">Sugerir correção</a>
         </div>
       </header>
       ${blocoLondrina}
@@ -451,6 +456,10 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${eixosEscola.regrasPublicacao.map(regra => `<li><span>${h(regra)}</span></li>`).join('')}
         </ul>
       </section>
+      <section data-turismo-na-escola aria-label="Material complementar público estadual">
+        <h2>Material complementar: Turismo na Escola (SETU-PR)</h2>
+        <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências acadêmicas do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
+      </section>
       <section aria-label="${totalEstudos} trabalhos acadêmicos por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <div class="hub-rodape-links">
@@ -581,7 +590,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${ods.map(o => {
             const relacionados = atrativos.filter(a => a.ods.includes(o.codigo));
             const notaQtd = o.codigo === 'ODS17'
-              ? 'Cessão gratuita Simprax → NCS; 145 cidades na rede, sem parceria formal'
+              ? `Cessão gratuita Simprax → NCS; ${redeParana.cidades.length} cidades na rede, sem vínculo formal com órgãos públicos`
               : `${relacionados.length} lugares mapeados no Paraná`;
             return `<article class="hub-card" id="ods-${o.numero}" style="--card-cor:${h(o.cor)}">
               <span class="hub-ods-badge" style="background:${h(o.cor)}">ODS ${o.numero}</span>
@@ -613,7 +622,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com 322 lugares, 145 cidades e metodologia de Eliane Candoti.';
+    const desc = `Te Amo Paraná é um produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS), com ${atrativos.length} lugares, ${redeParana.cidades.length} cidades e metodologia de Eliane Candoti.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
@@ -726,6 +735,73 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       html,
       estilo,
       jsonLd,
+    });
+  }
+
+  // 6c. Hub /quem-ajuda/ (Frente 03, passo 7 — confirmações institucionais sem logotipos e sem alegar vínculo formal)
+  {
+    const url = `${SITE_URL}/quem-ajuda/`;
+    const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
+    const det = ler('atrativos-detalhes');
+    const porOrgao = new Map();
+    for (const [id, d] of Object.entries(det)) {
+      if (!d?.confirmadoPor?.quem) continue;
+      const a = lugares.get(id);
+      if (!a) continue;
+      const chave = d.confirmadoPor.quem;
+      if (!porOrgao.has(chave)) {
+        porOrgao.set(chave, { quem: chave, data: d.confirmadoPor.data || '', itens: [] });
+      }
+      const grp = porOrgao.get(chave);
+      if (d.confirmadoPor.data && d.confirmadoPor.data > grp.data) grp.data = d.confirmadoPor.data;
+      grp.itens.push({ id, nome: a.nome, cidade: a.cidade, data: d.confirmadoPor.data || '' });
+    }
+    const listaOrgaos = [...porOrgao.values()].sort((a, b) => (b.data || '').localeCompare(a.data || '') || a.quem.localeCompare(b.quem, 'pt-BR'));
+    const totalFichasConf = listaOrgaos.reduce((s, g) => s + g.itens.length, 0);
+    const desc = `Órgãos públicos, museus, parques e equipes locais que confirmaram informações de ${totalFichasConf} fichas do Te Amo Paraná com crédito e data.`;
+
+    const html = `<main id="edicao" class="hub-ncs" data-quem-ajuda>
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Rede de Gente · ${listaOrgaos.length} instituições · ${totalFichasConf} fichas confirmadas</span>
+        <h1>Quem ajuda a manter o Te Amo Paraná exato</h1>
+        <p class="hub-lead">Museus, parques, secretarias municipais e órgãos públicos que responderam a consultas ou confirmaram informações práticas das fichas abaixo. Cada confirmação entra com crédito nominal da instituição e data — sem logotipos institucionais e sem vínculo formal de gestão com qualquer órgão público.</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Confirmar ou corrigir dados — Te Amo Paraná')}">Confirmar dados ou sugerir correção</a>
+          <a class="hub-btn-sec" href="${BASE}/sobre/">Sobre o atlas e governança</a>
+        </div>
+      </header>
+      <section aria-label="Instituições e espaços que confirmaram informações">
+        <h2>Confirmações registradas (${listaOrgaos.length})</h2>
+        <ul class="hub-lista">
+          ${listaOrgaos.map(g => {
+            const dataBr = formatarDataBr(g.data);
+            const links = g.itens.map(it => `<a href="${BASE}/lugar/${h(it.id)}/">${h(it.nome)} (${h(it.cidade)})</a>`).join(' · ');
+            return `<li>
+              <strong>${h(g.quem)}${dataBr ? ` — ${h(dataBr)}` : ''}</strong>
+              <span>Informação confirmada para: ${links}.</span>
+            </li>`;
+          }).join('')}
+        </ul>
+      </section>
+      <section aria-label="Como colaborar">
+        <h2>Como participar com a sua cidade, escola ou pesquisa</h2>
+        <p>Responsáveis por museus, parques, secretarias municipais, Núcleos Regionais de Educação (NREs) e autoras e autores de pesquisas acadêmicas podem enviar correções, atualizações de acesso ou novas referências abertas para <a href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Colaboração — Te Amo Paraná')}">contato@ncs.org.br</a>. Toda confirmação aceita é publicada com crédito à instituição ou autoria e data.</p>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Quem ajuda — Te Amo Paraná',
+      descricao: desc,
+      url,
+      tipo: 'WebPage',
+    });
+    await publicar('quem-ajuda', '', 'Rede  /  NCS', 'Quem ajuda no Te Amo Paraná', desc, `${listaOrgaos.length} instituições · ${totalFichasConf} fichas`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Quem ajuda',
     });
   }
 
