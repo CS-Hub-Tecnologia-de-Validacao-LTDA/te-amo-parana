@@ -2913,9 +2913,12 @@
   "cst-museu-do-tropeiro": {
     "porQueVisitar": "Três pesquisas tratam do museu: Milena Santos Mayer (Unesp, 2022) conta sua trajetória como lugar de memória; Matheus Prust (Revista Vórtex, Unespar, 2026) usa inventários do seu arquivo; Samara Hevelize de Lima (Ateliê de História, UEPG, 2015) mostra a preservação do prédio. Ao estudar os pousos das tropas, confronte a expressão “cidade-mãe” com as histórias de trabalho escravizado e resistência na Fazenda Capão Alto. Leia também as narrativas da comunidade quilombola da Serra do Apon.",
     "voceSabia": "Nos inventários de 1810 a 1862 guardados no arquivo do museu aparecem 13 objetos musicais, entre eles 9 violas, um realejo e um clarim, segundo Prust.",
-    "dicaPratica": "A Casa de Sinhara e a Igreja Matriz de Santana ficam na mesma área central: dá para fazer um pequeno roteiro a pé.",
-    "situacaoConferencia": "O circuito histórico municipal informa visitação. Confirme o atendimento de grupos com a equipe do museu.",
+    "dicaPratica": "A Casa de Sinhara e a Igreja Matriz de Santana ficam na mesma área central: dá para fazer um pequeno roteiro a pé. Turmas escolares agendam a visita por telefone com a Secretaria Municipal de Cultura, segundo a Prefeitura.",
+    "situacaoConferencia": "Acessibilidade e agendamento de turmas confirmados pela Secretaria Municipal de Cultura de Castro por e-mail em 15/12/2026. O horário segue o portal da Prefeitura.",
     "fontes": [
+      {
+        "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
+      },
       {
         "label": "Matheus Theodorovitz Prust. Cultura material no Caminho das Tropas: artefatos musicais nas fazendas e vila de Castro (2026). Revista Vórtex (Unespar), v. 14.",
         "url": "https://periodicos.unespar.edu.br/vortex/article/download/11365/7997/49903"
@@ -2948,14 +2951,29 @@
         "label": "Arquivo Público do Paraná · memória quilombola da Serra do Apon",
         "url": "https://www.administracao.pr.gov.br/ArquivoPublico/Pagina/Microrregiao-de-Ponta-Grossa-Castro-CRQ-Serra-do-Apon"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "observacao": "Segundo a Prefeitura, o museu não tem infraestrutura de acessibilidade. Consulte a equipe para planejar alternativas.",
+      "fonte": "Prefeitura de Castro (Secretaria de Cultura, e-mail)",
+      "data": "2026-12-15"
+    },
+    "acessibilidadeFonte": "Prefeitura de Castro, Secretaria de Cultura, e-mail de 15/12/2026",
+    "conferidoEm": "2026-12-15",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Castro (Secretaria Municipal de Cultura)",
+      "data": "2026-12-15",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "cst-casa-de-sinhara": {
     "porQueVisitar": "O artigo de Samara Hevelize de Lima (Ateliê de História, UEPG, 2015) traz a ficha da casa entre os quatro prédios tombados pelo Estado em Castro e discute as políticas de preservação.",
     "voceSabia": "Castro nasceu às margens do rio Iapó, em torno de uma capela de Sant'Anna, e virou cidade em 1857, segundo a mesma pesquisa.",
-    "dicaPratica": "Combine com o Museu do Tropeiro, na mesma praça.",
-    "situacaoConferencia": "O circuito histórico municipal informa visitação. Confirme o atendimento de grupos com a equipe do museu.",
+    "dicaPratica": "Combine com o Museu do Tropeiro, na mesma praça. Turmas escolares agendam a visita por telefone com a Secretaria Municipal de Cultura, segundo a Prefeitura.",
+    "situacaoConferencia": "Acessibilidade e agendamento de turmas confirmados pela Secretaria Municipal de Cultura de Castro por e-mail em 15/12/2026. O horário segue o portal da Prefeitura.",
     "fontes": [
+      {
+        "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
+      },
       {
         "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
@@ -2970,17 +2988,27 @@
       }
     ],
     "acessibilidade": {
-      "observacao": "O cadastro do Ibram informa que o espaço não dispõe de infraestrutura para pessoas com dificuldade de locomoção. Consulte a equipe para planejar alternativas.",
-      "fonte": "Ibram · Casa de Sinhara"
+      "observacao": "Segundo a Prefeitura, a casa não tem infraestrutura de acessibilidade. Consulte a equipe para planejar alternativas.",
+      "fonte": "Prefeitura de Castro (Secretaria de Cultura, e-mail)",
+      "data": "2026-12-15"
     },
-    "acessibilidadeFonte": "Ibram · Casa de Sinhara"
+    "acessibilidadeFonte": "Prefeitura de Castro, Secretaria de Cultura, e-mail de 15/12/2026",
+    "conferidoEm": "2026-12-15",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Castro (Secretaria Municipal de Cultura)",
+      "data": "2026-12-15",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "cst-casa-emilia-erichsen-leitura": {
     "porQueVisitar": "O artigo de Samara Hevelize de Lima (Ateliê de História, UEPG, 2015) inclui a casa entre os quatro prédios tombados pelo Estado em Castro.",
     "voceSabia": "Segundo a pesquisa, Castro foi freguesia nos anos 1770, vila em 1789 e cidade em 1857.",
-    "dicaPratica": "Peça à turma para comparar as datas dos quatro prédios tombados de Castro citados na pesquisa.",
-    "situacaoConferencia": "Pino aproximado pela fotografia da fachada de 2019. As fontes municipais diferem quanto ao início e ao fim do turno da manhã.",
+    "dicaPratica": "Turmas escolares precisam de agendamento por telefone com a Secretaria Municipal de Cultura, com limite de 30 pessoas por visita, segundo a Prefeitura. Peça à turma para comparar as datas dos quatro prédios tombados de Castro citados na pesquisa.",
+    "situacaoConferencia": "Horário, entrada gratuita, visita de turmas e acessibilidade confirmados pela Secretaria Municipal de Cultura de Castro por e-mail em 15/12/2026. Pino aproximado pela fotografia da fachada de 2019.",
     "fontes": [
+      {
+        "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
+      },
       {
         "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
@@ -2997,7 +3025,19 @@
         "label": "DAR7 e Eloy Olindo Setti · fotografia georreferenciada da Casa da Cultura",
         "url": "https://pt.wikipedia.org/wiki/Ficheiro:Casa_da_Cultura_Em%C3%ADlia_Erichsen.jpg"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "observacao": "A casa não tem rampa de acessibilidade nem banheiro adaptado, e a circulação interna não é fácil, segundo a Prefeitura. Consulte a equipe para planejar alternativas.",
+      "fonte": "Prefeitura de Castro (Secretaria de Cultura, e-mail)",
+      "data": "2026-12-15"
+    },
+    "acessibilidadeFonte": "Prefeitura de Castro, Secretaria de Cultura, e-mail de 15/12/2026",
+    "conferidoEm": "2026-12-15",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Castro (Secretaria Municipal de Cultura)",
+      "data": "2026-12-15",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "cst-matriz-santana": {
     "porQueVisitar": "O livro 'Tropeirismo e geodiversidade no Paraná', de Antonio Liccardo e Gil Francisco Piekarz (Museu de Ciências Naturais da UEPG), liga a origem de Castro às fazendas do caminho das tropas.",
