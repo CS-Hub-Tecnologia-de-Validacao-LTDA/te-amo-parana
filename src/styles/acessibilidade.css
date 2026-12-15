@@ -165,6 +165,7 @@ html.a11y-contraste :focus-visible {
 }
 
 @media print {
+  .pular-conteudo,
   .barra-a11y,
   .busca-global,
   [vw] {

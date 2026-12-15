@@ -37,4 +37,21 @@
 .hub-ncs .hub-rodape a{text-decoration:underline}
 .hub-ncs .hub-rodape-links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
 .hub-ncs .hub-rodape-links a{min-height:44px;display:inline-flex;align-items:center}
+.hub-ncs .hub-impressao-rodape{display:none}
 @media(max-width:760px){.hub-ncs .hub-diptico{grid-template-columns:1fr}}
+@media print{
+  .hub-ncs{padding:0;color:#000}
+  .hub-ncs .hub-topo,.hub-ncs .hub-acoes,.hub-ncs .hub-nav-seq,.hub-ncs .hub-rodape-links{display:none!important}
+  .hub-ncs .hub-cabeca{padding:0 0 4mm;margin-bottom:4mm}
+  .hub-ncs h1{font-size:20pt;color:#000}
+  .hub-ncs h2{font-size:14pt;color:#000;margin:4mm 0 2mm}
+  .hub-ncs h3{font-size:11pt;color:#000}
+  .hub-ncs p,.hub-ncs li,.hub-ncs .hub-lead,.hub-ncs .hub-aviso,.hub-ncs .hub-rodape{font-size:10pt;line-height:1.35;color:#000}
+  .hub-ncs .hub-card,.hub-ncs .hub-lista li{break-inside:avoid;page-break-inside:avoid}
+  .hub-ncs .hub-card img{max-height:42mm;object-fit:cover}
+  .hub-ncs a[href^="https://"]:after{content:" (" attr(href) ")";font-size:10pt;word-break:break-all}
+  .hub-ncs .hub-impressao-rodape{display:block!important;margin-top:5mm;padding-top:3mm;border-top:1px solid #000;break-inside:avoid}
+  .hub-ncs .hub-mapa-print svg{max-width:95mm;height:auto;border:1px solid #666;margin-bottom:3mm}
+  .hub-ncs .hub-qr-bloco{display:flex;align-items:center;justify-content:space-between;gap:6mm;font-size:10pt}
+  .hub-ncs .hub-qr-svg svg{width:24mm;height:24mm}
+}

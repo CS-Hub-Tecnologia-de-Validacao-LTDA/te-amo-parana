@@ -129,4 +129,18 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
     assert.ok(html.includes('a região nas pesquisas'), `Título regional ausente em ${c.nome}`);
     assert.ok(html.includes(`Ainda não encontramos uma pesquisa feita só sobre ${c.nome}`), `Aviso regional ausente em ${c.nome}`);
   }
+
+  // Frente 09: toda rota tem SVG de mapa estático + QR e toda cidade tem botão de impressão + QR
+  const roteiros = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
+  for (const r of roteiros) {
+    const html = readFileSync(`dist/passeios/${r.id}/index.html`, 'utf8');
+    assert.ok(html.includes('data-mapa-impressao') && html.includes('mapa-estatico-svg'), `Mapa SVG estático ausente na rota ${r.id}`);
+    assert.ok(html.includes('bil-papel') && html.includes('<svg'), `QR SVG ausente na rota ${r.id}`);
+    assert.ok(html.includes('bil-ficha-print'), `Bloco de ficha para impressão ausente na rota ${r.id}`);
+  }
+  for (const slugCidade of ['curitiba', 'foz-do-iguacu', 'londrina']) {
+    const html = readFileSync(`dist/cidade/${slugCidade}/index.html`, 'utf8');
+    assert.ok(html.includes('data-imprimir-cidade'), `Botão de impressão ausente em /cidade/${slugCidade}/`);
+    assert.ok(html.includes('data-qr-cidade') && html.includes('hub-qr-svg'), `QR SVG ausente em /cidade/${slugCidade}/`);
+  }
 });
