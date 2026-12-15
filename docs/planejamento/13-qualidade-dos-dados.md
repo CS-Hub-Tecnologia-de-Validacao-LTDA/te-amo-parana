@@ -2,6 +2,8 @@
 
 Estado: planejada em 15/12/2026, a partir da leitura dos dados na `main` (commit `99622f8`), e alinhada às 9h45 à série Higiene H1 a H8 (PRs #78 a #87, concluída). Nenhum passo desta frente foi executado; o que a higiene já resolveu está em "O que a série Higiene já resolveu", abaixo.
 
+Os números mostrados no site (obras contra vínculos, cidades, "pesquisa regional" e o rótulo "referências universitárias") têm guia próprio em [13b-numeros-do-site.md](13b-numeros-do-site.md), da revisão do site de 15/12/2026.
+
 Pedido do Guilherme, 15/12/2026: *"na perspectiva dos dados, Quais os próximos passos?"* e, em seguida, *"Construa o planejamento detalhado em cima de tudo que você identificou"*.
 
 ## Por que esta frente existe
