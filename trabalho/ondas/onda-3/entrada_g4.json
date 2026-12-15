@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Enéas Marques",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Farol",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Guairaçá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Ipiranga",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Ponta Grossa"
+  },
+  {
+    "cidade": "Itaguajé",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Jataizinho",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Joaquim Távora",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Marumbi",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Moreira Sales",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Goioerê"
+  },
+  {
+    "cidade": "Nova Cantu",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Perobal",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Primeiro de Maio",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  }
+]

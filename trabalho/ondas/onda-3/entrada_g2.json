@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Mariluz",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Goioerê"
+  },
+  {
+    "cidade": "Nova Aurora",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Assis Chateaubriand"
+  },
+  {
+    "cidade": "Nova Tebas",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": true,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Ortigueira",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": true,
+    "nre": "Telêmaco Borba"
+  },
+  {
+    "cidade": "Quedas do Iguaçu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Reserva",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": true,
+    "nre": "Telêmaco Borba"
+  },
+  {
+    "cidade": "Reserva do Iguaçu",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": true,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Rio Branco do Sul",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": true,
+    "nre": "Área Metropolitana Norte"
+  },
+  {
+    "cidade": "Roncador",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Salgado Filho",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Santa Isabel do Ivaí",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Loanda"
+  },
+  {
+    "cidade": "São João",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Pato Branco"
+  }
+]

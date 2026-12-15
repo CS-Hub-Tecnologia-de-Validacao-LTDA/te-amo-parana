@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Altamira do Paraná",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Alto Paraíso",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Araruna",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Astorga",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Campina da Lagoa",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Campo do Tenente",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": true,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Campo Magro",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": true,
+    "nre": "Área Metropolitana Norte"
+  },
+  {
+    "cidade": "Fernandes Pinheiro",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": true,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Guaraniaçu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Jaboti",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Ibaiti"
+  },
+  {
+    "cidade": "Juranda",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Goioerê"
+  },
+  {
+    "cidade": "Mandaguaçu",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  }
+]

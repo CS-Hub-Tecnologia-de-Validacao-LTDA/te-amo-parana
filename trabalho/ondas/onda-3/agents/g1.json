@@ -1,0 +1,604 @@
+[
+  {
+    "cidade": "Altamira do Paraná",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), o território de Altamira do Paraná integrou os Campos de Guarapuava e depois os municípios de Pitanga e Palmital, recebendo colonização da Codal a partir de 1962 até alcançar a emancipação em 1982. Em escala estadual, Douglas Paz, Katy Maia, Carmen Ozana De Melo e Carlos Roberto Ferreira (2014) analisaram o nível de desenvolvimento socioeconômico dos 399 municípios paranaenses por análise fatorial e apontaram Altamira do Paraná entre os pequenos municípios nas últimas posições do ranking estadual. Por contar com apenas um trabalho específico sobre o município e um estudo de abrangência estadual, a pesquisa sobre a cidade permanece aberta para novas fontes locais.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o nível principal (apenas 1 trabalho de escopo municipal e 1 de escopo regional/estadual).",
+      "Trecho do trabalho regional (Paz et al., 2014): \"Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios.\""
+    ],
+    "pergunta_estudo": "Como a formação territorial e a colonização iniciada na década de 1960 ajudam a compreender os desafios atuais de desenvolvimento socioeconômico em Altamira do Paraná?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Altamira do Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O levantamento histórico do IBGE relata que a área onde se situa Altamira do Paraná integrou os Campos de Guarapuava e passou à jurisdição de Pitanga em 1943. A partir de 1962, a companhia colonizadora Codal promoveu a comercialização de lotes e impulsionou o povoado, que se tornou distrito de Palmital em 1963 e município autônomo em 1982.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altamiradoparana.pdf"
+      },
+      {
+        "cr": "Douglas Paz, Katy Maia, Carmen Ozana De Melo, Carlos Roberto Ferreira. Nível de desenvolvimento sócio econômico dos municípios paranaenses (2014). Economia & Região.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (399 municípios)",
+        "s": "pronto",
+        "tx": "O artigo calcula um índice de desenvolvimento para os 399 municípios do Paraná por meio de análise fatorial com 21 variáveis reunidas em quatro fatores. No ranking estadual obtido pelos autores, Altamira do Paraná aparece nas últimas posições junto a outros pequenos municípios paranaenses.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/ecoreg/article/view/17567"
+      }
+    ]
+  },
+  {
+    "cidade": "Alto Paraíso",
+    "leitura_cidade": "De acordo com o histórico do IBGE (s.d.), Alto Paraíso teve origem na Gleba Vila Alta, colonizada por volta de 1960 pela COBRINCO durante a expansão cafeeira, passando depois da extração de madeira e do café para a pecuária bovina e emancipando-se de Umuarama em 1990. No campo da saúde pública, Aristeu Vieira da Silva, Alfredo Wagner Teles da Silva, Duarte Alves do Araújo e Leonardo Garcia Velásquez (2009) investigaram a soroepidemiologia da doença de Chagas no distrito de Porto Figueira, enquanto Rubens Griep e Lucas Zanella Tonin (2015) compararam os gastos em atenção básica e indicadores de hanseníase e tuberculose entre Alto Paraíso e Anahy.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a história de colonização da Gleba Vila Alta e os investimentos em atenção básica de saúde se relacionam com a qualidade de vida em Alto Paraíso?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "Aristeu Vieira da Silva, Alfredo Wagner Teles da Silva, Duarte Alves do Araújo, Leonardo Garcia Velásquez. SOROEPIDEMIOLOGIA DA DOENÇA DE CHAGAS NO PORTO FIGUEIRA DISTRITO DE ALTO PARAÍSO - PARANÁ (2009). Arquivos de Ciências da Saúde da UNIPAR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Distrito de Porto Figueira, Alto Paraíso",
+        "s": "pronto",
+        "tx": "O estudo analisou amostras de sangue e dados socioeconômicos e epidemiológicos de 100 moradores de Porto Figueira, distrito de Alto Paraíso, para identificar anticorpos contra a doença de Chagas pelos métodos IFI e ELISA. Os autores registraram positividade de 2% entre as amostras avaliadas e relacionaram o perfil dos casos à escolaridade incompleta no 1º grau.",
+        "u": "https://biblat.unam.mx/es/revista/arquivos-de-ciencias-da-saude-da-unipar/articulo/soroepidemiologia-da-doenca-de-chagas-no-porto-figueira-distrito-de-alto-paraiso-parana"
+      },
+      {
+        "cr": "Rubens Griep, Lucas Zanella Tonin. GASTOS COM ATENÇÃO BÁSICA EM SAÚDE E SUA RELAÇÃO COM A MELHORIA DE INDICADORES DE SAÚDE EM DOIS MUNICÍPIOS DE PEQUENO PORTE NO PARANÁ (2015). Revista Thêma et Scientia.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa comparou o investimento em atenção básica à saúde e dados epidemiológicos de dois municípios paranaenses de pequeno porte, Anahy e Alto Paraíso, com base em registros do Ministério da Saúde, do IBGE e do SIOPS. Os resultados apontaram que um investimento anual maior em Anahy em comparação a Alto Paraíso esteve associado à redução de casos de hanseníase e tuberculose.",
+        "u": "https://themaetscientia.fag.edu.br/index.php/RTES/article/view/751"
+      },
+      {
+        "cr": "IBGE. Alto Paraíso (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE narra que a ocupação da antiga Vila Alta começou por volta de 1960 com a colonização da Gleba Vila Alta pela COBRINCO, impulsionada pela cultura do café e pelo extrativismo madeireiro antes da expansão da pecuária bovina. Desmembrado de Umuarama em 1990 e instalado em 1993, o município teve sua denominação alterada de Vila Alta para Alto Paraíso em 2004.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altoparaiso.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Araruna",
+    "leitura_cidade": "Em Araruna, a pesquisa de Solange Gulanoski Cardoso Caetano (2025) desenvolveu um estudo de caso sobre educação para os recursos hídricos no Distrito de São Vicente, acompanhado de uma sequência didática voltada ao tema. Já Maxuel Cirilo de Oliveira (2022) analisou o solo e a água superficial na vertente de um afluente do Rio Claro para investigar possíveis riscos de contaminação ligados ao cemitério municipal de Araruna. Em escala regional, Anderson Wesley de Lima Souza (2017) estudou a evolução do uso da terra entre 1985 e 2015 na bacia hidrográfica do Rio Claro, da qual Araruna faz parte junto a outros quatro municípios.",
+    "pendencias": [
+      "Trecho do trabalho regional (Souza, 2017): \"The present paper was developed in hydrographic basin that is located in Mesoregion Occidental Center Paranaense PR, that covers five municipalities, Campo Mourão, Araruna, Peabiru, Terra Boa and EngenheiroBeltrão.\""
+    ],
+    "pergunta_estudo": "Que cuidados ambientais são necessários para proteger os afluentes e os recursos hídricos do município de Araruna e da bacia do Rio Claro?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Caetano, Solange Gulanoski Cardoso. Educação para os recursos hídricos: um estudo de caso no Distrito de São Vicente - Araruna/PR (2025). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Distrito de São Vicente, Araruna",
+        "s": "pronto",
+        "tx": "A dissertação apresenta um estudo de caso sobre educação voltada aos recursos hídricos no Distrito de São Vicente, em Araruna. O trabalho acompanha uma sequência didática dedicada a conhecer e compreender a importância dos recursos hídricos dessa localidade.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/39345"
+      },
+      {
+        "cr": "Oliveira, Maxuel Cirilo de. A Influência de cemitério na vertente de afluente do Rio Claro no município de Araruna-PR. (2022). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investiga se o cemitério municipal de Araruna pode gerar contaminação no solo e na água superficial de uma vertente afluente do Rio Claro, considerando características do terreno e proximidade com pequenas propriedades. Para isso, foram realizadas perfurações em três profundidades junto a sepulturas sem controle construtivo de alvenaria, além de coletas de água superficial.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/30137"
+      },
+      {
+        "cr": "Souza, Anderson Wesley de Lima. Evolução do uso da terra na bacia do Rio Claro, Paraná : 1985-2015 (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "The present paper was developed in hydrographic basin that is located in Mesoregion Occidental Center Paranaense PR, that covers five municipalities, Campo Mourão, Araruna, Peabiru, Terra Boa and EngenheiroBeltrão.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia hidrográfica do Rio Claro (Mesorregião Centro Ocidental Paranaense)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a evolução do uso da terra e os processos da dinâmica superficial na bacia hidrográfica do Rio Claro entre 1985 e 2015, por meio de levantamentos bibliográficos e mapeamentos cartográficos. Essa bacia situa-se na Mesorregião Centro Ocidental Paranaense e abrange os municípios de Campo Mourão, Araruna, Peabiru, Terra Boa e Engenheiro Beltrão.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7"
+      }
+    ]
+  },
+  {
+    "cidade": "Astorga",
+    "leitura_cidade": "Conforme o registro do IBGE (s.d.), Astorga foi projetada em 1945 pela Companhia de Melhoramentos Norte do Paraná com traçado em forma de triângulo alusivo à letra V da vitória dos aliados e emancipada de Arapongas em 1951. Izabela Fontana Contardi e Ângela Maria Endlich (2018) estudaram a morfologia urbana e as desigualdades sociais em Astorga e Alto Paraná, enquanto Lourenço José Neto Moreira (2014) analisou remanescentes de floresta estacional semidecidual na bacia do Ribeirão Dríades, tendo a Reserva Legal da Fazenda Jaboticabal, em Astorga, como referência. Em escala regional, João Paulo Alves Pagotto (2014) investigou peixes em córregos da bacia do rio Pirapó próximos a Maringá e Astorga, e Leonardo Bresolin Galafassi, Romano Augusto Bebber e Pery Francisco Assis Shikida (2021) apontaram a microrregião de Astorga entre as áreas de concentração da cana-de-açúcar no Paraná.",
+    "pendencias": [
+      "Trecho do trabalho regional (Pagotto, 2014): \"The study was conducted in second and third order streams from the Pirapó River Basin, located close to the cities of Maringá and Astorga, Paraná state, Brazil, where it was selected nine samples sites along a rural and urban gradient.\"",
+      "Trecho do trabalho regional (Galafassi et al., 2021): \"Com isso, a produção canavieira passou a se concentrar nas microrregiões de Astorga, Cianorte, Paranavaí e Umuarama, onde as condições ambientais são menos favoráveis ao cultivo de grãos.\""
+    ],
+    "pergunta_estudo": "Como o planejamento urbano inicial de Astorga e a conservação dos fragmentos florestais de sua zona rural influenciam a cidade atual?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Astorga (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Traçado urbano inicial do patrimônio de Astorga",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que o projeto do patrimônio de Astorga foi elaborado em 8 de maio de 1945 pela Companhia de Melhoramentos Norte do Paraná em formato de triângulo, simbolizando a letra V pela vitória dos aliados na Segunda Guerra Mundial. O município foi criado em 1951 por desmembramento de Arapongas, instalado em 1952 e recebeu o nome em homenagem à cidade espanhola de Astorga.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/astorga.pdf"
+      },
+      {
+        "cr": "Izabela Fontana Contardi, Ângela Maria Endlich. DESIGUALDADE SOCIAL E MORFOLOGIA URBANA DAS CIDADES DE ASTORGA (PR) E ALTO PARANÁ (PR), BRASIL (2018). Revista de Geografia - PPGEO - UFJF.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Malha urbana de Astorga",
+        "s": "pronto",
+        "tx": "O artigo analisa a morfologia urbana e as condições sociais das pequenas cidades planejadas de Astorga e Alto Paraná, no Norte do Paraná. Segundo as autoras, Astorga foi fundada na década de 1950 pela Companhia Melhoramentos Norte do Paraná e apresenta disparidades urbanas e sociais associadas ao ritmo desigual de seu desenvolvimento.",
+        "u": "https://periodicos.ufjf.br/index.php/geografia/article/view/18059"
+      },
+      {
+        "cr": "Moreira, Lourenço José Neto. Estudo fitogeográfico dos estádios sucessionais das espécies arbóreas da floresta estacional semidecidual na bacia do Ribeirão Dríades, nos municípios de Astorga e Pitangueiras - Paraná (2014). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação realizou levantamento estrutural de fragmentos florestais e identificação de espécies arbóreas em Áreas de Preservação Permanente e Reserva Legal da bacia do ribeirão Dríades, nos municípios de Astorga e Pitangueiras. O estudo utilizou como referência a Reserva Legal da Fazenda Jaboticabal, localizada em Astorga, por sua maior extensão e melhores condições de conservação.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_3f4a1414caab59f72ed2ed2eb7a91f82"
+      },
+      {
+        "cr": "Pagotto, João Paulo Alves. Padrões ecomorfológicos de assembleias de peixes em córregos da bacia do rio Pirapó, região norte do Paraná, Brasil. (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "The study was conducted in second and third order streams from the Pirapó River Basin, located close to the cities of Maringá and Astorga, Paraná state, Brazil, where it was selected nine samples sites along a rural and urban gradient.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia do rio Pirapó (região norte do Paraná)",
+        "s": "pronto",
+        "tx": "O trabalho investigou como alterações humanas nos ambientes rurais e urbanos afetam a estrutura ecológica e ecomorfológica de assembleias de peixes em córregos da bacia do rio Pirapó. As coletas ocorreram em nove pontos distribuídos ao longo de um gradiente rural e urbano nas proximidades de Maringá e Astorga.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_4e2b0460413fb754971489a8d6c499d3"
+      },
+      {
+        "cr": "Leonardo Bresolin Galafassi, Romano Augusto Bebber, Pery Francisco Assis Shikida. UMA ANÁLISE DA DISTRIBUIÇÃO ESPACIAL DA PRODUÇÃO DE CANA-DE-AÇÚCAR NO PARANÁ (1975-2018) (2021). Revista Teoria e Evidência Econômica.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": true,
+        "p": "C",
+        "prova": "Com isso, a produção canavieira passou a se concentrar nas microrregiões de Astorga, Cianorte, Paranavaí e Umuarama, onde as condições ambientais são menos favoráveis ao cultivo de grãos.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregiões do Paraná (incluindo a microrregião de Astorga)",
+        "s": "pronto",
+        "tx": "O artigo examina mudanças espaciais da produção de cana-de-açúcar nas microrregiões do Paraná entre 1975 e 2018. Os autores apontam que, com a mecanização voltada a grãos como soja, trigo e milho em outras áreas, a cultura canavieira concentrou-se nas microrregiões de Astorga, Cianorte, Paranavaí e Umuarama.",
+        "u": "https://ojs.upf.br/index.php/rtee/article/view/12137"
+      }
+    ]
+  },
+  {
+    "cidade": "Campina da Lagoa",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Campina da Lagoa desenvolveu-se no centro-oeste paranaense ao longo do Vale do Rio Piquiri, em território cuja história remonta à antiga Província Del Guairá e ao Tratado de Madri de 1750 antes da chegada dos primeiros pioneiros. No campo agronômico, Antonio Mendes de Oliveira Neto (2011) conduziu experimentos em Campina da Lagoa e Floresta para avaliar o controle outonal de Conyza spp. com diferentes herbicidas após a colheita do milho em áreas de plantio direto.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a ocupação histórica do Vale do Rio Piquiri se conecta com os desafios atuais da agricultura de plantio direto em Campina da Lagoa?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Campina da Lagoa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Vale do Rio Piquiri em Campina da Lagoa",
+        "s": "pronto",
+        "tx": "O documento do IBGE situa Campina da Lagoa no centro-oeste do Paraná, ao longo do Vale do Rio Piquiri, e recua às origens históricas da região oeste paranaense. O texto menciona o domínio espanhol na Província Del Guairá no século XVII, a resistência indígena e a passagem da área para o domínio português com o Tratado de Madri em 1750.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinadalagoa.pdf"
+      },
+      {
+        "cr": "Oliveira Neto, Antonio Mendes de. Manejo outonal de Conyza spp. baseado em glyphosate + 2,4-D, MSMA e amônio-glufosinato aplicados isoladamente ou em mistura com herbicidas residuais (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a eficácia de diferentes associações de herbicidas no controle outonal de Conyza spp., apontada como um grande desafio em áreas de plantio direto no Paraná. Para isso, foram conduzidos quatro experimentos após duas épocas de colheita de milho nos municípios de Campina da Lagoa e Floresta.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f2c097ba0e5eda4095edf76b235f5ba5"
+      }
+    ]
+  },
+  {
+    "cidade": "Campo do Tenente",
+    "leitura_cidade": "De acordo com o IBGE (s.d.), o território de Campo do Tenente foi habitado originalmente por povos indígenas das famílias tupi-guarani e jê, incluindo kaingangues e xoclengs, integrou a área da antiga Capitania de Sant'Ana doada em 1534 e figurou como distrito de Rio Negro antes da emancipação. Rosana Clara Victoria Higa (2013) avaliou os danos de geadas de 1994 e a recuperação de Eucalyptus dunnii plantado no município, destacando o clima submontano úmido com até 40 geadas anuais. Em estudo geológico regional, José Roberto Canuto (1985) descreveu rochas do Subgrupo Itararé no sul do Paraná e norte de Santa Catarina, citando cortes da BR-116 denominados informalmente de seção Campo do Tenente-Itaiópolis.",
+    "pendencias": [
+      "Trecho do trabalho regional (Canuto, 1985): \"The study was based on the megascopic examination of structural, textural features and of the stratigraphic relationships, besides the paleontologica1 analysis of the diamictites, and of other sediments exposed in road cuts along BR- 116 (between km 174, in Paraná State and 26, in Santa Catarina State), BR-476 (between km 48 and 114) and BR-277 (between km 158 and 226), both in Paraná State, also informally designated as Campo do Tenente-Itaiópolis, Lapa-São Mateus do Sul and Palmeira - Irati sections, respectively.\""
+    ],
+    "pergunta_estudo": "Como o clima frio sujeito a geadas frequentes e as formações rochosas antigas influenciam a paisagem e as atividades florestais em Campo do Tenente?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Higa, Rosana Clara Victoria. Avaliação e recuperação de Eucalyptus dunnii Maiden atingido por geadas em Campo do Tenente, PR (2013). UFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou os danos provocados por geadas de junho de 1994 em um experimento com 40 progênies australianas e duas testemunhas locais de Eucalyptus dunnii Maiden plantado em Campo do Tenente. A autora destaca que o clima local é submontano úmido e muito úmido, com ocorrência de até 40 geadas por ano.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_844de376435ad9ba28422b77dfaf27d5"
+      },
+      {
+        "cr": "IBGE. Campo do Tenente (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Material de leitura e contextualização histórica sobre a ocupação do território, sem indicação de visitação livre a áreas ou comunidades indígenas.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que a região de Campo do Tenente era habitada por povos indígenas tupi-guarani e jê, como kaingangues e xoclengs, e esteve incluída na doação da Capitania de Sant'Ana a Pero Lopes de Souza em 1534. Administrativamente, Campo do Tenente figurou como distrito do município de Rio Negro até ser elevado à categoria de município.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campodotenente.pdf"
+      },
+      {
+        "cr": "José Roberto Canuto. Origem dos diamictitos e de rochas associadas do subgrupo Itararé, no Sul do Estado do Paraná e Norte do Estado de Santa Catarina (1985). Digital Library of Theses and Dissertations  (Universidade de São Paulo).",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "The study was based on the megascopic examination of structural, textural features and of the stratigraphic relationships, besides the paleontologica1 analysis of the diamictites, and of other sediments exposed in road cuts along BR- 116 (between km 174, in Paraná State and 26, in Santa Catarina State), BR-476 (between km 48 and 114) and BR-277 (between km 158 and 226), both in Paraná State, also informally designated as Campo do Tenente-Itaiópolis, Lapa-São Mateus do Sul and Palmeira - Irati sections, respectively.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Sul do Estado do Paraná e Norte do Estado de Santa Catarina",
+        "s": "pronto",
+        "tx": "A dissertação estuda a origem e as características estratigráficas e paleontológicas dos diamictitos paleozoicos do Subgrupo Itararé no sul do Paraná e norte de Santa Catarina. Entre os afloramentos examinados em cortes de rodovias, o autor analisa a seção da BR-116 informalmente chamada de Campo do Tenente-Itaiópolis.",
+        "u": "https://teses.usp.br/teses/disponiveis/44/44132/tde-23042013-162900/"
+      }
+    ]
+  },
+  {
+    "cidade": "Campo Magro",
+    "leitura_cidade": "Conforme o histórico do IBGE (s.d.), Campo Magro integrou sucessivamente os municípios de Curitiba, Colombo, Timoneira e Almirante Tamandaré até sua emancipação em 1995 e instalação em 1997. Na área educacional, Francielle da Silva de Lima (2013) realizou diagnóstico em nove escolas públicas e desenvolveu ações de educação ambiental sobre separação e destinação de resíduos sólidos com turmas de 4º e 5º anos de duas escolas municipais de Campo Magro. Em escala inter-regional, o conjunto de dados publicado por Alexandre Claus (2021) mapeou a origem de populações do fungo da ferrugem asiática da soja coletadas na Bahia e em quatro municípios paranaenses, entre eles Campo Magro.",
+    "pendencias": [
+      "Trecho do trabalho regional (Claus, 2021): \"Brazilian States: BA - Bahia and PR - Paraná. Municipalities: BA - Luis Eduardo Magalhães; PR - Campo Magro, Palmeira, Palotina and Ponta Grossa.\""
+    ],
+    "pergunta_estudo": "Como as práticas de educação ambiental nas escolas de Campo Magro dialogam com a história recente de autonomia do município?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Lima, Francielle da Silva de. Estratégias de educação ambiental em duas escolas municipais de Campo Magro - PR (2013). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas municipais de Campo Magro",
+        "s": "pronto",
+        "tx": "A dissertação buscou sensibilizar estudantes do 4º e 5º anos de duas escolas municipais de Campo Magro sobre a separação e a destinação adequada de resíduos sólidos. Após entrevistas com diretores e diagnóstico em nove escolas públicas, a pesquisadora aplicou questionários e solicitou desenhos sobre o tema do lixo para analisar percepções e atitudes dos alunos.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/995"
+      },
+      {
+        "cr": "IBGE. Campo Magro (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE mostra que o distrito de Campo Magro pertenceu a Curitiba a partir de 1920, foi transferido para Colombo em 1943 e depois para Timoneira em 1947, município renomeado Almirante Tamandaré em 1956. Pela lei estadual nº 11.221, de 11 de dezembro de 1995, foi elevado à categoria de município e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campomagro.pdf"
+      },
+      {
+        "cr": "Alexandre Claus. Origin Populations (2021). Harvard Dataverse.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "Brazilian States: BA - Bahia and PR - Paraná. Municipalities: BA - Luis Eduardo Magalhães; PR - Campo Magro, Palmeira, Palotina and Ponta Grossa.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estados da Bahia e do Paraná (municípios amostrados)",
+        "s": "pronto",
+        "tx": "O conjunto de dados apresenta o mapa de origem de populações de Phakopsora pachyrhizi coletadas em folhas de soja infectadas com ferrugem asiática na safra 2017/2018. As amostras abrangem municípios da Bahia e do Paraná, incluindo Campo Magro, Palmeira, Palotina e Ponta Grossa.",
+        "u": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/XYMURV"
+      }
+    ]
+  },
+  {
+    "cidade": "Fernandes Pinheiro",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Fernandes Pinheiro foi distrito de Teixeira Soares entre 1936 e 1995, quando foi elevado a município, sendo instalado em 1997. Na área florestal, Emílio Carlos Zilli Ruiz, Carla Fernanda Mussio, Milayne Lopes Rickli e Carlos Henrique Boscardin Nauiack (2019) analisaram seis fragmentos de Floresta Ombrófila Mista em pequenas propriedades rurais de Fernandes Pinheiro, identificando 103 espécies, enquanto Attílio Antonio Disperati e Paulo Costa de Oliveira (2006) analisaram copas de araucária na Flona de Irati, situada nos municípios de Irati e Fernandes Pinheiro. Já em escala regional nos Campos Gerais e arredores, Solange Burgardt, Maysa de Lima Leite e Jorim Souza das Virgens Filho (2011) observaram que Fernandes Pinheiro apresenta tendência de variação da direção dos ventos no período da tarde.",
+    "pendencias": [
+      "Trecho do trabalho regional (Burgardt et al., 2011): \"Dessa forma, verificou-se que Cândido de Abreu, Fernandes Pinheiro e Jaguariaíva apresentaram tendência de variação da direção dos ventos relacionada ao período do dia, especificamente no período da tarde.\""
+    ],
+    "pergunta_estudo": "O que a presença da Floresta com Araucária em pequenas propriedades rurais e na Flona de Irati revela sobre a paisagem natural de Fernandes Pinheiro?",
+    "territorio_conferido": "Terra dos Pinheirais",
+    "trabalhos": [
+      {
+        "cr": "Emílio Carlos Zilli Ruiz, Carla Fernanda Mussio, Milayne Lopes Rickli, Carlos Henrique Boscardin Nauiack. Diversidade e fitossociologia de fragmentos de floresta com Araucária em pequenas propriedades rurais no Estado do Paraná - Brasil (2019). Investigación agraria.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisou a composição florística e a diversidade de seis fragmentos de Floresta Ombrófila Mista em pequenas propriedades rurais de Fernandes Pinheiro. Foram registradas 103 espécies de 69 gêneros e 35 famílias, com destaque para Myrtaceae, Lauraceae e a presença da araucária como principal espécie na maioria dos fragmentos.",
+        "u": "https://scielo.iics.una.py/scielo.php?script=sci_arttext&pid=S2305-06832019000200081&lng=es&nrm=iso&tlng=pt"
+      },
+      {
+        "cr": "Attílio Antonio Disperati, Paulo Costa de Oliveira. Copas de Araucária Observadas em Fotografias Aéreas 70 mm Colorido Normal em Escala Muito Grande (1:1.000) (2006). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Flona de Irati (Irati e Fernandes Pinheiro)",
+        "s": "pronto",
+        "tx": "O artigo descreve copas individuais e agrupadas de araucária por meio da fotointerpretação de 17 fotografias aéreas em escala 1:1.000. As imagens cobriram cerca de 60 hectares de floresta natural preservada há 50 anos na Flona de Irati, localizada nos municípios de Irati e Fernandes Pinheiro.",
+        "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/263"
+      },
+      {
+        "cr": "IBGE. Fernandes Pinheiro (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que Fernandes Pinheiro figurou como distrito de Teixeira Soares em divisões territoriais de 1936 a 1960. O município foi criado pela lei estadual nº 11.266, de 21 de dezembro de 1995, desmembrado de Teixeira Soares e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fernandespinheiro.pdf"
+      },
+      {
+        "cr": "Solange Burgardt, Maysa de Lima Leite, Jorim Souza das Virgens Filho. DIREÇÃO HORÁRIA PREDOMINANTE E DE RAJADA DE VENTO EM LOCALIDADES DOS CAMPOS GERAIS DO PARANÁ E ARREDORES (2011). Revista Brasileira de Climatologia.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "Dessa forma, verificou-se que Cândido de Abreu, Fernandes Pinheiro e Jaguariaíva apresentaram tendência de variação da direção dos ventos relacionada ao período do dia, especificamente no período da tarde.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Campos Gerais do Paraná e arredores (sete localidades)",
+        "s": "pronto",
+        "tx": "O estudo analisou dados horários de estações meteorológicas sobre direção predominante e rajadas de vento em sete localidades dos Campos Gerais e arredores. Entre elas, Fernandes Pinheiro, Cândido de Abreu e Jaguariaíva apresentaram variação da direção dos ventos associada ao período da tarde.",
+        "u": "https://revistas.ufpr.br/revistaabclima/article/view/25800"
+      }
+    ]
+  },
+  {
+    "cidade": "Guaraniaçu",
+    "leitura_cidade": "O município de Guaraniaçu conta com estudos aprofundados sobre sua trajetória e vida rural: o IBGE (s.d.) contextualiza a formação da cidade na faixa de fronteira oeste do Paraná, enquanto Tatiane Zanin (2013) reconstitui o percurso histórico da escola pública primária entre 1950 e 2010. Na relação entre produção familiar e cultura alimentar, Sergio Luiz Salvadori (2019) avaliou o potencial turístico de 24 agroindústrias familiares locais, e Rosilene Zanette Surdi (2016) pesquisou boas práticas e maturação do queijo colonial artesanal produzido com leite cru. Já José Augusto Leandro, Ariane Selma Schislowiscz da Costa, Fabiane Karine Pinheiro e Geane Caroline Wiltemburg (2020) analisaram a cobertura tardia do Diário do Paraná sobre a epidemia de meningite meningocócica em Guaraniaçu em 1973, sob censura do regime militar.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história das escolas primárias e das agroindústrias familiares produtoras de queijo artesanal ajuda a contar o desenvolvimento de Guaraniaçu?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Salvadori , Sergio Luiz. Potencial turístico de agroindústrias familiares como opção de desenvolvimento rural sustentável no município de Guaraniaçu/PR (2019). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Agroindústrias familiares de Guaraniaçu",
+        "s": "pronto",
+        "tx": "A dissertação avaliou o potencial turístico de 24 propriedades com agroindústrias ligadas à agricultura familiar em Guaraniaçu como alternativa de renda e desenvolvimento rural sustentável. Por meio de inventário, diagnóstico e matriz FOFA realizados em 2018, o autor analisou aspectos como acesso e produtos alimentícios locais.",
+        "u": "https://tede.unioeste.br/handle/tede/4568"
+      },
+      {
+        "cr": "Surdi, Rosilene Zanette. Queijo artesanal produzido com leite cru por agroindústrias familiares de Guaraniaçu- PR: Capacitação de Manipuladores e estudo do processo de maturação para melhoria de qualidade (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Agroindústrias familiares produtoras de queijo colonial em Guaraniaçu",
+        "s": "pronto",
+        "tx": "O trabalho acompanhou um grupo de produtores artesanais de Guaraniaçu entre 2014 e 2015 para avaliar a qualidade do queijo colonial produzido com leite cru. Foram realizados treinamentos em boas práticas de fabricação e análises microbiológicas, físico-químicas e sensoriais ao longo do processo de maturação.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d7100b01fb0167b09bec9125022543fd"
+      },
+      {
+        "cr": "Zanin , Tatiane. A constituição da escola pública primária no Município de Guaraniaçu: percursos históricos (2013). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "Escolas públicas primárias de Guaraniaçu",
+        "s": "pronto",
+        "tx": "A pesquisa investiga o processo de constituição da escola pública primária em Guaraniaçu entre 1950 e 2010. O estudo busca compreender o contexto socio-histórico de implantação dessas instituições, identificar a primeira escola criada e analisar sua criação e manutenção na cidade.",
+        "u": "https://tede.unioeste.br/handle/tede/3634"
+      },
+      {
+        "cr": "José Augusto Leandro, Ariane Selma Schislowiscz da Costa, Fabiane Karine Pinheiro, Geane Caroline Wiltemburg. Entre o surto e a epidemia: a meningite meningocócica em Guaraniaçu nas páginas do Diário do Paraná, 1973 (2020). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo analisa notícias do jornal Diário do Paraná em 1973 sobre a meningite meningocócica em Guaraniaçu, único município paranaense declarado em situação de epidemia naquele ano. Os autores mostram que, sob a censura do regime militar, o jornal publicou informações tardias que não retratavam a complexidade do contexto epidêmico local.",
+        "u": "https://periodicos.ufmg.br/index.php/temporalidades/article/view/23966"
+      },
+      {
+        "cr": "IBGE. Guaraniaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O texto do IBGE situa a origem de Guaraniaçu na faixa de fronteira oeste do Paraná, região que permaneceu pouco povoada entre os séculos anteriores e a fundação da Colônia Militar do Iguaçu em 1888. O município formou-se como parte da ocupação recente desse sertão ocidental paranaense.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaraniacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jaboti",
+    "leitura_cidade": "Segundo o IBGE (s.d.), o povoado de Jaboti surgiu de terras da Fazenda Jaboticabal doadas a Nossa Senhora das Dores pelos fundadores Antônio José de Azevedo e João de Paula, passando por desmembramentos em Tomazina e Japira até voltar a ser município autônomo em 1954. Pedro Henrique Carnevalli Fernandes e Patrícia Aparecida Rodrigues (2020) investigaram a colonização e a inserção atual de Jaboti na rede urbana do Norte do Paraná. Já Ricardo Cerveira (2003) realizou estudo de caso sobre o Grupo Curupira, em Jaboti, analisando a transição de pequenos produtores de açúcar mascavo para sistemas agroecológicos.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história da formação do patrimônio local e a produção agroecológica de açúcar mascavo se conectam ao papel de Jaboti no Norte Pioneiro?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Pedro Henrique Carnevalli Fernandes, Patrícia Aparecida Rodrigues. A (re)inserção de Jaboti na rede urbana do norte do Paraná (2020). Boletim Campineiro de Geografia.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Cidade de Jaboti na rede urbana do Norte do Paraná",
+        "s": "pronto",
+        "tx": "O artigo investiga o município de Jaboti, com menos de cinco mil habitantes, considerando sua inserção no processo de colonização e na rede urbana do Norte do Paraná. A pesquisa combinou levantamento documental e bibliográfico, coleta de dados municipais, trabalho de campo com questionários aplicados à população local e produção cartográfica.",
+        "u": "https://publicacoes.agb.org.br/boletim-campineiro/pt_BR/article/view/2789"
+      },
+      {
+        "cr": "Cerveira, Ricardo. \"Agroecologia & desenvolvimento: estudo de caso do Grupo Curupira, Jaboti-PR\" (2003). USP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Produção agroecológica de açúcar mascavo em Jaboti",
+        "s": "pronto",
+        "tx": "A pesquisa caracterizou a mudança do sistema agrícola convencional para o agroecológico em um grupo de pequenos produtores de açúcar mascavo denominado Grupo Curupira, em Jaboti-PR. O trabalho também envolveu experimento de campo na Estação Experimental de Agronomia de Piracicaba para aprofundar a avaliação da tecnologia adotada.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_868e3ee091b7499a93a38998a5ed622a"
+      },
+      {
+        "cr": "IBGE. Jaboti (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Patrimônio histórico de Jaboti (Nossa Senhora das Dores)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que Antônio José de Azevedo e João de Paula formaram um patrimônio doado a Nossa Senhora das Dores em terras da Fazenda Jaboticabal, adotando o nome Jaboti pela existência de outra cidade homônima. Distrito de Tomazina a partir de 1909 e elevado a município em 1929, foi extinto em 1934, anexado a Japira em 1951 e restabelecido como município autônomo em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jaboti.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Juranda",
+    "leitura_cidade": "O histórico do IBGE (s.d.) sobre Juranda contextualiza a ocupação antiga da região de Campo Mourão desde 1576, com a fundação de Villa Rica Del Espírito Santo, os caminhos do Peabiru, as reduções jesuíticas da Província Del Guairá e os ataques bandeirantes antes das concessões de terras do século XX. Em pesquisas aplicadas ao município, Daysa Ione Braga Amadei (2011) estudou o aproveitamento de resíduos de construção e demolição de Juranda para produzir blocos intertravados de concreto. Já Renan Valério Eduvirgem, Jully Jesús de La Cruz Cisneros, André Jesus Periçato e Diogo Yukio Uema (2025) mapearam o Índice de Umidade do Solo, a temperatura de superfície e a vegetação em Juranda e Luiziana em abril de 2022.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma tecnologias sustentáveis, como o reaproveitamento de resíduos da construção e o monitoramento da umidade do solo, contribuem para o planejamento de Juranda?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Renan Valério Eduvirgem, Jully Jesús de La Cruz Cisneros, André Jesus Periçato, Diogo Yukio Uema. Índice de Umidade do Solo (IUS) por meio da temperatura de superfície e Índice de Vegetação por Diferença Normalizada: estudo de caso nos municípios de Juranda-PR e Luiziana-PR, em abril de 2022 (2025). DELOS Desarrollo Local Sostenible.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": true,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo realiza a espacialização do Índice de Umidade do Solo (IUS), da Temperatura de Superfície e do NDVI nos municípios de Juranda e Luiziana em abril de 2022. Os resultados relacionam os usos da terra às variações espaciais de umidade para apoiar gestores municipais no planejamento territorial.",
+        "u": "https://ojs.revistadelos.com/ojs/index.php/delos/article/view/3665"
+      },
+      {
+        "cr": "Amadei, Daysa Ione Braga. Avaliação de blocos de concreto para pavimentação com resíduos de construção e demolição do Município de Juranda/PR (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga o reaproveitamento de resíduos de construção e demolição (RCD) do município de Juranda na fabricação de blocos intertravados de concreto para pavimentação. A autora destaca a reciclagem desses resíduos como alternativa para reduzir a extração de recursos naturais, a poluição e a sobrecarga de aterros.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_2a14571e0bbab2a70a5f83487957cbdb"
+      },
+      {
+        "cr": "IBGE. Juranda (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O levantamento histórico do IBGE apresenta os antecedentes da região de Campo Mourão onde se insere Juranda, desde a fundação de Villa Rica Del Espírito Santo em 1576 junto aos caminhos do Peabiru. O texto aborda as reduções jesuíticas da Província Del Guairá no século XVII, os ataques bandeirantes e a reabertura da colonização no início do século XX.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/juranda.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Mandaguaçu",
+    "leitura_cidade": "Para o município especificamente, o IBGE (s.d.) registra que Mandaguaçu foi implantada pela Companhia de Terras Norte do Paraná a partir de 1944, impulsionada pela lavoura de café, e emancipada diretamente de Marialva e Mandaguari em 1951. Segundo a pesquisa de Ana Paula Aparecida Cunha (2017), a região de que Mandaguaçu faz parte integrou inicialmente a extensa circunscrição de Mandaguari em 1947, então como distrito de Guaíra; segundo Eliene Moraes (2011), os sete municípios da Região Metropolitana de Maringá, da qual Mandaguaçu faz parte, apresentavam deficiências na gestão de resíduos sólidos urbanos. Já segundo Pedro Henrique Lopes Dal-Cól (2024), solos lateríticos representativos da região norte do Paraná estudados a partir de amostras de Londrina e Mandaguaçu serviram para analisar a estabilidade de taludes sob chuva, enquanto Maria Valdrinez Campana Lonardoni, Dennis Armando Bertolini, Thaís Gomes Verzignassi Silveira e Sandra Mara Alessi Aristides Arraes (1996) estudaram anticorpos ligados à cisticercose em cinco municípios norte-paranaenses, entre eles Mandaguaçu.",
+    "pendencias": [
+      "Cidade entra no segundo nível (regional): possui 1 estudo de escopo municipal (IBGE) e 4 estudos regionais com citação nominal a Mandaguaçu.",
+      "Trecho do trabalho regional (Cunha, 2017): \"Quando o município é fundado, este possui uma grande circunscrição, com uma área de aproximadamente 14.000km², abrigandoos Distritos de Marialva, Maringá, Guaíra (Mandaguaçu), Capelinha (Nova Esperança) e Paranavaí,sendo naquele momento o segundo maior município do Paraná.\"",
+      "Trecho do trabalho regional (Moraes, 2011): \"This paper presents the diagnosis of municipal solid waste management (MSWM) developed in seven municipalities in the Maringa's Metropolitan Region - Angle, Astorga, Mandaguaçu, Marialva Paiçandu, Sarandi - and Maringa City polo, Paraná State.\"",
+      "Trecho do trabalho regional (Dal-Cól, 2024): \"O presente estudo visa a análise dos efeitos da infiltração de um evento de chuva nos parâmetros hidromecânicos e na estabilidade de taludes de dois solos lateríticos, um argiloso e um arenoso, não saturados, típicos da região norte do estado do Paraná/BR Os solos estudados são provenientes das cidades de Londrina-PR e Mandaguaçu-PR\"",
+      "Trecho do trabalho regional (Lonardoni et al., 1996): \"No single significant difference between the proportion of reactivity in Sarandi (6.6%) and in Marialva (4.7%) was observed (Z = 1,319, P = 0.0936), but it was significantly higher than that observed in Mandaguaçu, Paiçandu and Maringá (P < 0.01).\""
+    ],
+    "pergunta_estudo": "Como a colonização cafeeira pela Companhia de Terras Norte do Paraná e os vínculos com a Região Metropolitana de Maringá explicam a trajetória de Mandaguaçu?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Mandaguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE narra que Mandaguaçu foi fundada pela Companhia de Terras Norte do Paraná a partir de 1944, atraindo moradores pela fertilidade das terras voltadas à lavoura cafeeira. Conhecida inicialmente como Vila Guaíra e Governador Lupion, foi elevada diretamente a município em 1951, com topônimo de origem indígena que significa \"abelha grande\".",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mandaguacu.pdf"
+      },
+      {
+        "cr": "Cunha, Ana Paula Aparecida. História de Mandaguari : a construção de uma narrativa acerca de seu desenvolvimento (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Quando o município é fundado, este possui uma grande circunscrição, com uma área de aproximadamente 14.000km², abrigandoos Distritos de Marialva, Maringá, Guaíra (Mandaguaçu), Capelinha (Nova Esperança) e Paranavaí,sendo naquele momento o segundo maior município do Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Circunscrição histórica de Mandaguari (Norte Novo do Paraná)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a história de Mandaguari e sua inserção na colonização do Norte Novo pela Companhia de Terras Norte do Paraná. Ao ser emancipado de Apucarana em 1947, o município abrangia uma circunscrição de cerca de 14.000 km² que incluía o distrito de Guaíra (Mandaguaçu), além de Marialva, Maringá, Capelinha e Paranavaí.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1a7cfda04ba4d5e7924194706af883b1"
+      },
+      {
+        "cr": "Moraes, Eliene. Diagnóstico da gestão de resíduos sólidos urbanos de sete municípios da região metropolitana de Maringá - Paraná (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "prova": "This paper presents the diagnosis of municipal solid waste management (MSWM) developed in seven municipalities in the Maringa's Metropolitan Region - Angle, Astorga, Mandaguaçu, Marialva Paiçandu, Sarandi - and Maringa City polo, Paraná State.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Metropolitana de Maringá (sete municípios)",
+        "s": "pronto",
+        "tx": "O trabalho diagnostica a gestão de resíduos sólidos urbanos em sete municípios da Região Metropolitana de Maringá, entre eles Mandaguaçu. A pesquisa identificou deficiências comuns ligadas à falta de planejamento, controle operacional, pessoal técnico capacitado, infraestrutura e investimentos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_a65f991e234033e8da32212a1954e0f3"
+      },
+      {
+        "cr": "Dal-Cól, Pedro Henrique Lopes. Efeito da infiltração de precipitação pluvial na análise de estabilidade de taludes de um solo argiloso e um solo arenoso não saturados da região norte do estado do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "O presente estudo visa a análise dos efeitos da infiltração de um evento de chuva nos parâmetros hidromecânicos e na estabilidade de taludes de dois solos lateríticos, um argiloso e um arenoso, não saturados, típicos da região norte do estado do Paraná/BR Os solos estudados são provenientes das cidades de Londrina-PR e Mandaguaçu-PR",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região norte do Estado do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa investiga o efeito da infiltração de chuvas nos parâmetros hidromecânicos e na estabilidade de taludes de dois solos lateríticos típicos da região norte do Paraná, um argiloso e um arenoso. As amostras analisadas em campo e laboratório foram coletadas nas cidades de Londrina e Mandaguaçu.",
+        "u": "https://repositorio.uel.br/items/5fd71c65-009b-42f2-8919-929607054620"
+      },
+      {
+        "cr": "Maria Valdrinez Campana Lonardoni, Dennis Armando Bertolini, Thaís Gomes Verzignassi Silveira, Sandra Mara Alessi Aristides Arraes. Freqüência de anticorpos anti-Cysticercus cellulosae em indivíduos de cinco municípios da região Norte do Estado do Paraná - Brasil (1996). Revista de Saúde Pública.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": true,
+        "p": "C",
+        "prova": "No single significant difference between the proportion of reactivity in Sarandi (6.6%) and in Marialva (4.7%) was observed (Z = 1,319, P = 0.0936), but it was significantly higher than that observed in Mandaguaçu, Paiçandu and Maringá (P < 0.01).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Cinco municípios da região Norte do Estado do Paraná",
+        "s": "pronto",
+        "tx": "O artigo apresenta estudo sorológico e epidemiológico com 2.180 indivíduos de cinco municípios da região Norte do Paraná para detectar anticorpos anti-Cysticercus cellulosae. A reatividade observada em Sarandi e Marialva foi significativamente maior do que a registrada em Mandaguaçu, Paiçandu e Maringá.",
+        "u": "https://doi.org/10.1590/s0034-89101996000300011"
+      }
+    ]
+  }
+]
