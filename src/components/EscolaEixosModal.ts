@@ -11,6 +11,7 @@ import {
   totalCidadesRede,
 } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
+import { ORDEM_TIPOS_OBRA, ROTULO_TIPO_OBRA, type TipoObra } from '../lib/tipoObra';
 import type { RegiaoId } from '../types';
 
 import { renderAula, type EscolhaAula } from './Aulas';
@@ -82,34 +83,7 @@ function carregarFestasLazy(): Promise<FestaRegistro[]> {
   return promessaFestas;
 }
 
-export type TipoObra =
-  | 'pesquisa'
-  | 'dado_oficial'
-  | 'poder_publico'
-  | 'registro_inpi'
-  | 'noticia'
-  | 'editorial_institucional'
-  | 'norma';
-
-const ORDEM_TIPOS_OBRA: TipoObra[] = [
-  'pesquisa',
-  'dado_oficial',
-  'poder_publico',
-  'registro_inpi',
-  'noticia',
-  'editorial_institucional',
-  'norma',
-];
-
-const ROTULO_TIPO_OBRA: Record<TipoObra, string> = {
-  pesquisa: 'Pesquisa acadêmica / científica',
-  dado_oficial: 'Dado oficial (IBGE / CNUC)',
-  poder_publico: 'Órgão público / tombamento',
-  registro_inpi: 'Registro INPI (IG)',
-  noticia: 'Notícia / imprensa',
-  editorial_institucional: 'Editorial institucional',
-  norma: 'Legislação / norma',
-};
+export type { TipoObra };
 
 export interface TrabalhoCidadeEscola {
   e: string; // Eixo

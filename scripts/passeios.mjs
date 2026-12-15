@@ -5,6 +5,7 @@ import { renderSVG } from 'uqr';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 import { writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { ehPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import {
   BASE,
   IRMA_URL,
@@ -78,18 +79,25 @@ export async function passeios(ctx) {
   const ponte = IRMA_URL;
   const rotas = new Map(ler('roteiros').map(r => [r.id, r]));
   const detalhes = ld ? {} : ler('atrativos-detalhes');
-  const estudosCidade = ld ? {} : ler('ficha-estudos');
+  const eixosEscola = ld ? null : ler('eixos-escola');
   const escolhas = ler('passeios');
   const dataGeracao =
     typeof ctx.lastmod === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ctx.lastmod)
       ? ctx.lastmod.split('-').reverse().join('/')
       : new Date().toISOString().slice(0, 10).split('-').reverse().join('/');
   const pesquisaParada = (a) => {
-    const lista = estudosCidade[a.cidade] || [];
-    if (!lista.length) return '';
-    const direto = lista.find((it) => it.pt && a.nomeCurto && it.pt.toLowerCase().includes(a.nomeCurto.toLowerCase().slice(0, 8)));
-    const escolhido = direto || lista[0];
-    return escolhido?.cr ? escolhido.cr.split(/\.\s+/)[0] + (escolhido.cr.match(/\(\d{4}\)/)?.[0] ? ' ' + escolhido.cr.match(/\(\d{4}\)/)[0] : '') : '';
+    const listaBruta = eixosEscola?.porCidade?.[a.cidade] || [];
+    const pesquisas = listaBruta.filter((it) => (it.s === 'pronto' || it.s === 'restricao') && ehPesquisaParaAula(it));
+    if (!pesquisas.length) return null;
+    const direto = pesquisas.find((it) => it.pt && a.nomeCurto && it.pt.toLowerCase().includes(a.nomeCurto.toLowerCase().slice(0, 8)));
+    const escolhido =
+      direto ||
+      pesquisas.find((it) => it.escopo === 'municipio') ||
+      pesquisas.find((it) => it.escopo !== 'regiao') ||
+      pesquisas[0];
+    if (!escolhido?.cr) return null;
+    const texto = escolhido.cr.split(/\.\s+/)[0] + (escolhido.cr.match(/\(\d{4}\)/)?.[0] ? ' ' + escolhido.cr.match(/\(\d{4}\)/)[0] : '');
+    return { texto, url: escolhido.u || '', tipo: escolhido.tipo || '' };
   };
   assert.deepEqual(new Set(escolhas.map(x => x.id)), new Set(rotas.keys()));
   const grupos = [...new Set(escolhas.map(x => x.grupo))];
@@ -186,7 +194,7 @@ export async function passeios(ctx) {
                 <div class="bil-ficha-print">
                   ${det.porQueVisitar ? `<p><strong>O que observar:</strong> ${h(det.porQueVisitar)}</p>` : ''}
                   <p><strong>Horários:</strong> ${h(horarioTxt)}. Confirme horários antes de ir.</p>
-                  ${pesq ? `<p><strong>Pesquisa relacionada:</strong> ${h(pesq)}</p>` : ''}
+                  ${pesq ? `<p data-pesquisa-parada data-pesquisa-parada-tipo="${h(pesq.tipo)}"${pesq.url ? ` data-pesquisa-parada-url="${h(pesq.url)}"` : ''}><strong>Pesquisa relacionada:</strong> ${h(pesq.texto)}</p>` : ''}
                 </div>
               </li>`;
               }).join('')}

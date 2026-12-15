@@ -14,6 +14,7 @@ import {
 } from '../src/lib/segundoNivel.ts';
 import { formatarDataBr, urlSugerirCorrecaoCidade } from '../src/lib/conferidoEm.ts';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import {
   BASE,
   IRMA_URL,
@@ -153,7 +154,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       .slice(0, 3)
       .map(([nomeLinha, qtd]) => ({ nomeLinha, qtd }));
     const lugarTurma = locaisCidade.find(a => !a.modoLeitura) || locaisCidade[0] || null;
-    const estudoTurma = estudosPublicaveis[0] || null;
+    const selecaoTurma = selecionarPesquisaParaAula(estudosPublicaveis);
+    const estudoTurma = selecaoTurma?.item || null;
+    const rotuloEstudoTurma = selecaoTurma?.rotulo || '';
     const perguntaTurma = perguntaCidade || (eixoEscolaPorNumero.get(cid.eixo)?.perguntaNorteadora || '');
     const vizinhasTerritorio = (cidadesPorTerritorio.get(cid.territorio) || [])
       .filter(c => c.nome !== cid.nome);
@@ -191,11 +194,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <p>Seleção catalogada para uso exclusivamente educativo e não comercial, sem venda, anúncio ou patrocinador. Itens em conferência exibem apenas a referência bibliográfica até a conclusão da leitura.</p>
           <ul class="hub-lista">
             ${estudosPublicaveis.slice(0, 12).map(it => `<li>
-              <strong>${h(it.pt || it.l)}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}</strong>
+              <strong>${h(it.pt || it.l)}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}</strong>
               <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
             </li>`).join('')}
             ${estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao').slice(0, 8).map(it => `<li>
-              <strong>${h(it.pt || it.l)} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})</strong>
+              <strong>${h(it.pt || it.l)}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})</strong>
               <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
             </li>`).join('')}
           </ul>
@@ -234,7 +237,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Para levar a turma</h2>
         <ul class="hub-lista">
           ${lugarTurma ? `<li><strong>Lugar em destaque</strong><span><a href="${BASE}/lugar/${h(lugarTurma.id)}/">${h(lugarTurma.nome)}</a>${lugarTurma.modoLeitura ? ' (somente leitura e pesquisa)' : ''}</span></li>` : ''}
-          ${estudoTurma ? `<li><strong>Pesquisa para preparar a aula</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
+          ${estudoTurma ? `<li data-estudo-turma data-estudo-turma-tipo="${h(estudoTurma.tipo || '')}"${estudoTurma.u ? ` data-estudo-turma-url="${h(estudoTurma.u)}"` : ''}><strong>${h(rotuloEstudoTurma)}</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
           ${perguntaTurma ? `<li><strong>Pergunta de estudo</strong><span>${h(perguntaTurma)}</span></li>` : ''}
         </ul>
       </section>` : ''}
