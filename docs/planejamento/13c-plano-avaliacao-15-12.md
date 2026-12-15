@@ -1,6 +1,6 @@
 # 13c. Plano depois da avaliação de 15/12/2026
 
-Estado: **planejada (15/12/2026)**. Nenhum passo desta página foi executado; ela só organiza o trabalho.
+Estado: **planejada (15/12/2026), D13 decidida no mesmo dia**. Nenhum passo desta página foi executado; ela só organiza o trabalho.
 
 Pedido do Guilherme, 15/12/2026: *"Construa um plano bastante sólido para todos os pontos e versione no repositório"*, sobre a avaliação a fundo do mesmo dia (main em `fd1d68f`, depois de M8, PR #101).
 
@@ -28,13 +28,13 @@ Números medidos com `pnpm qualidade:check` e leitura direta de `src/data/`. A c
 
 Observação sobre os 67: o número de P1 (cidades com 1 só `pesquisa`) não é a mesma lista dos "67 sem reserva regional" da frente 13, passo 3. As duas listas se cruzam, e o passo P1.2 grava as duas para comparação.
 
-## Decisões que são do Guilherme
+## Decisões do Guilherme
 
-Nenhum agente decide estes pontos. Quem chegar neles faz o resto e para ali (regra 23).
+A D13 foi decidida em 15/12/2026. A D14 e a D11 seguem abertas: quem chegar nelas faz o resto e para ali (regra 23).
 
 | Nº | Decisão | Onde trava | Registro |
 |---|---|---|---|
-| D13 | Pesquisa de saúde, agronomia ou engenharia feita na cidade, sem ligação com história, cultura, natureza, turismo ou escola, conta como base da cidade? | P3 e, por consequência, P4 | [decisoes.md](decisoes.md), D13 (aberta) |
+| D13 | Pesquisa de saúde, agronomia ou engenharia feita na cidade conta como base dela? | P3 e P4 | **decidida em 15/12/2026: conta se falar da cidade** (território, população ou ambiente); o critério está no P3 |
 | D14 | Quem recebe os pedidos (prefeituras, NREs, autores, museus), em que ordem e quando | P13 (fotos e acessibilidade) e o segundo trabalho do P4 quando depender de autor | [decisoes.md](decisoes.md), D14 (aberta); a D6 decidiu o formato e os modelos, e a regra 17 deixa o envio com ele |
 | D11 | Termo escrito Simprax–NCS | contatos institucionais formais | [decisoes.md](decisoes.md), D11 (aberta) |
 
@@ -78,36 +78,72 @@ Cada ponto traz: causa, arquivos, passos para agentes, critério de pronto, test
 
 **Depende de.** Nada. É o primeiro PR da fila.
 
-### P3. Pertinência: a pesquisa trata da cidade como lugar?
+### P3. Pertinência: a pesquisa fala da cidade? (D13 decidida)
 
-**Causa.** As ondas aceitaram qualquer trabalho feito no município. O critério de escopo (01b) pergunta se o objeto é a cidade ou a região, mas não pergunta se o trabalho diz algo da cidade que sirva ao guia e à escola. Um ensaio clínico ou um teste de solo feito ali passa.
+**Decisão.** D13, decidida em 15/12/2026 pelo Guilherme ("vai pela sua recomendação"): **a pesquisa de saúde, agrárias ou engenharia conta como base da cidade quando fala da cidade**, isto é, quando trata do território, da população ou do ambiente dali. Não conta quando só usa a cidade como lugar de coleta ou de experimento.
 
-**Arquivos.** `docs/planejamento/decisoes.md` (D13); `trabalho/qualidade/revisao-cidades-finas.json` (frente 13, passo 3); `scripts/conferir-qualidade.mjs`; `eixos-escola.json` (campo novo, só depois da D13).
+**Causa.** As ondas aceitaram qualquer trabalho feito no município. O critério de escopo (01b) pergunta se o objeto é a cidade ou a região, mas não pergunta se o trabalho diz algo da cidade. Um teste de receita ou de cultivar feito ali passa.
+
+**O critério, em três perguntas.** O agente lê o trabalho (resumo, resultados e conclusão; não basta o título) e responde, com o trecho lido (regra 1):
+
+1. **O resultado descreve algo do município?** A população dali (saúde, escola, trabalho, renda), o território (solo, relevo, uso da terra, água, clima), o ambiente (fauna, flora, rios, poluição) ou a economia e as instituições locais (lavouras, indústria, serviço de saúde, escola). Se sim, segue para a pergunta 2.
+2. **O nome da cidade aparece nos resultados ou na conclusão**, e não só no método, na tabela de locais ou na afiliação? Se sim, segue para a pergunta 3.
+3. **Dá para escrever uma frase verdadeira sobre a cidade a partir do trabalho**, no formato "Segundo [autoria], em [cidade], …"? Se sim, o veredito é `lugar`.
+
+Se a resposta for não em qualquer uma, o veredito é `coleta`. Se o agente não conseguir ler o trecho, o veredito é `duvida`, e o trabalho vai para um segundo agente; sem trecho lido, nada muda nos dados.
+
+**Exemplos.** Servem para calibrar; o veredito de cada um só vale com o trecho lido.
+
+| Trabalho | Provável | Por quê |
+|---|---|---|
+| Sorologia de cisticercose na população de Mandaguaçu | `lugar` | o resultado é sobre a população da cidade |
+| Declividade e solos de Mandaguaçu | `lugar` | o resultado é sobre o território da cidade |
+| Geleia diet de pimenta (Atalaia) | `coleta` | o resultado é sobre um produto, válido em qualquer lugar |
+| Teste de cultivar em estação experimental | `coleta` | a cidade é só o lugar do experimento |
+| Estudo de lima ácida em pomar comercial (Iguaraçu) | ler | `lugar` se descrever a produção local; `coleta` se só testar a planta |
+
+**O que muda para cada veredito.**
+
+- `lugar`: conta como pesquisa da cidade em todos os critérios (nível principal, P1, P2, abertura do P9).
+- `coleta`: continua no acervo, na página da cidade, na busca e nos dados abertos, com o crédito inteiro, porque o trabalho existe e foi feito ali. Não conta para o nível da cidade, não aparece como "Pesquisa para preparar a aula" e não abre a leitura da cidade.
+- Trabalhos de história, cultura, natureza, turismo e educação com `escopo` = `municipio` recebem `lugar` sem nova leitura, porque a regra de 01b já pede que o objeto seja a cidade. A D13 trata só das áreas técnicas.
+
+**Arquivos.** `docs/planejamento/decisoes.md` (D13); `trabalho/qualidade/revisao-cidades-finas.json` (frente 13, passo 3, com a coluna nova); `scripts/conferir-qualidade.mjs`; `eixos-escola.json` (campo `pertinencia`); `scripts/onda/integrar.mjs`; `scripts/hubs.mjs`; `scripts/dados-abertos.mjs` (coluna nova em `referencias.csv`); `tests/integridade.test.mjs`; `tests/integrar-onda.test.mjs`.
 
 **Passos.**
-1. Antes da D13, só levantar: `conferir-qualidade` grava `pertinencia-candidatos.csv` com os vínculos `pesquisa` cuja `linha` não cai em nenhuma das 6 linhas canônicas depois do P6, ou cujo título é de área da saúde, agrárias ou engenharias pela tabela de áreas do CNPq. A lista diz onde olhar, nunca o que mudar (Riscos da frente 13).
-2. A revisão da frente 13, passo 3, ganha a coluna `pertinencia` (`lugar`, `tecnica`, `duvida`), preenchida com trecho lido (regra 1).
-3. Depois da D13, gravar o veredito em `eixos-escola.json` como `pertinencia` e aplicar o que a D13 disser: por exemplo, `tecnica` continua no acervo e nos dados abertos, mas não conta para o nível da cidade e não aparece como "Pesquisa para preparar a aula".
 
-**Pronto quando.** A D13 está decidida e todos os vínculos `pesquisa` das 98 cidades do P4 têm `pertinencia` com trecho lido.
+1. **Triagem.** `conferir-qualidade` grava `pertinencia-candidatos.csv`: os vínculos `pesquisa` `pronto` de áreas técnicas pela tabela de áreas do CNPq (ciências da saúde, agrárias, engenharias, exatas e biológicas aplicadas), com a linha do P6 quando ela já existir. A lista diz onde ler, nunca o veredito.
+2. **Leitura.** Para cada candidato, as três perguntas, com trecho e página gravados em `trabalho/qualidade/pertinencia.json` (cidade, URL, veredito, trecho, página ou seção, data). Um em cada três vereditos passa por um segundo agente (D10). `duvida` sempre passa.
+3. **Dados.** PR de dados grava `pertinencia` (`lugar` ou `coleta`) em `eixos-escola.json`, em lotes por território, um PR por vez (regra 20).
+4. **Código.** O integrador passa a contar para o nível só `pesquisa` com `escopo` = `municipio` e `pertinencia` = `lugar`; a escolha do P2 e a abertura do P9 usam a mesma regra; `referencias.csv` ganha a coluna `pertinencia`.
+5. **Integrador.** Vínculo novo de `pesquisa` entra sem `pertinencia` só como `conferir`, nunca como `pronto`.
 
-**Teste.** Em `tests/integridade.test.mjs`: depois da D13, todo vínculo `pesquisa` de cidade principal tem `pertinencia`; o critério do nível usa só os vínculos que a D13 aceita.
+**Pronto quando.** Todo vínculo `pesquisa` `pronto` de cidade principal tem `pertinencia` com trecho lido, e nenhum `coleta` conta para o nível, aparece como pesquisa para a aula ou abre a leitura.
 
-**Depende de.** D13 (do Guilherme) para os passos 2 e 3; P6 para o filtro do passo 1.
+**Teste.**
+
+- `tests/integridade.test.mjs`: todo vínculo `pesquisa` `pronto` tem `pertinencia` em {`lugar`, `coleta`}. Enquanto a leitura não terminar, o teste usa uma constante com o número que falta e ela só pode baixar (regra 14).
+- `tests/integrar-onda.test.mjs`: uma cidade de teste com 1 pesquisa `lugar` e 1 `coleta` não fecha o nível principal; com 2 `lugar`, fecha.
+- Teste do P2, depois do build: o rótulo "Pesquisa para preparar a aula" nunca fica sobre um vínculo `coleta`.
+
+**Efeito esperado no número de cidades.** Não dá para saber antes da leitura. Uma triagem por palavras de área técnica feita em 15/12/2026 marcou **38 cidades** de base fina cuja única pesquisa `pronto` parece técnica (entre elas Abatiá, Atalaia, Campina da Lagoa, Lobato e Ourizona). A triagem é ruidosa e é um teto, não uma previsão: parte desses trabalhos vai dar `lugar` (como os dois de Mandaguaçu), parte das que caírem vai achar um segundo trabalho no lote 4, e parte vai fechar o segundo nível. Só a cidade que não passar por nenhuma das três sai da rede (D12). O número real entra no placar quando o lote 5 terminar.
+
+**Depende de.** D13 (decidida). P6 ajuda a triagem, mas não a bloqueia.
 
 ### P4. As 98 cidades de base fina
 
-Já planejado na frente 13, passos 3, 4 e 7. Esta página acrescenta três coisas:
+Já planejado na frente 13, passos 3, 4 e 7. Esta página acrescenta:
 
-1. **Ordem.** A revisão começa pelas cidades que estão nas duas listas do P1 (1 só `pesquisa` e sem reserva regional), porque são as que podem sair da rede.
-2. **Pertinência.** O veredito do passo 3 inclui a coluna do P3.
-3. **Contagem pelo tipo.** O critério do passo 7 é o do P1, passo 4.
+1. **Ordem.** Primeiro as cidades cuja única pesquisa parece técnica na triagem do P3 (as 38), porque são as que mais podem cair; depois as que estão nas duas listas do P1; depois as demais.
+2. **Pertinência.** O veredito do passo 3 da frente 13 inclui a coluna do P3, com o mesmo trecho lido.
+3. **Busca antes de cortar.** Cidade cuja base caiu por `coleta` entra na busca do segundo trabalho (frente 13, passo 4) antes de qualquer mudança de nível.
+4. **Contagem.** O critério do passo 7 da frente 13 é o do P3, passo 4: `pesquisa`, `escopo` = `municipio`, `pertinencia` = `lugar`.
 
 **Pronto quando.** As 98 cidades têm veredito com trecho lido, a busca do segundo trabalho rodou nas que precisavam e a D12 foi aplicada às que não fecharam.
 
-**Teste.** O de P1 e o critério do integrador; `tests/integridade.test.mjs` falha se uma cidade principal não fechar o critério.
+**Teste.** O do P3 e o critério do integrador; `tests/integridade.test.mjs` falha se uma cidade principal não fechar o critério.
 
-**Depende de.** P1, P3 (e D13). Contatos com autores só pela D14.
+**Depende de.** P1 e P3. Contato com autor só pela D14.
 
 ### P5. Escopo dos 490 e os 84 suspeitos
 
@@ -229,8 +265,8 @@ Já planejado na frente 13, passos 17 a 19, depois que a base das cidades estive
 | 1 | P2, P7, P11, P1 (passos 1 a 3) | Erros que o visitante vê hoje, sem mudar quem está na rede. Um PR por ponto. |
 | 2 | P8, depois P6 | Arrumam a estrutura antes da revisão. Dados primeiro, código depois. |
 | 3 | P5 e P10, em paralelo | Leitura e veredito, um PR de dados por lote (regra 20). |
-| 4 | P3 (levantamento) e P4 (revisão e busca) | A D13 entra aqui; sem ela, o P4 avança só no escopo e na busca. |
-| 5 | P1 (passo 4) e frente 13, passo 7 | Aplica a D12. É o único lote que pode diminuir a rede. |
+| 4 | P3 (triagem, leitura e dados) e P4 (revisão e busca) | Com a D13 decidida, a leitura começa pelas 38 cidades cuja única pesquisa parece técnica. Nada sai da rede neste lote. |
+| 5 | P1 (passo 4), P3 (passos 4 e 5) e frente 13, passo 7 | O integrador passa a contar só pesquisa `lugar` sobre o município e aplica a D12. É o único lote que pode diminuir a rede, e só depois da busca do lote 4. |
 | 6 | P9 | Reescrita depois que a pesquisa de cada cidade estiver firme. |
 | 7 | P13 | Lugar e foto em cidade de base firme; pedidos pela D14. |
 
