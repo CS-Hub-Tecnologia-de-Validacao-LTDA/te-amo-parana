@@ -238,12 +238,9 @@ test('Norte único (Frente 11, item 18): site e geradores sem narrativa superada
     }
   }
   const arquivosDadosNorte = [
-    'src/data/atrativos-detalhes.json',
-    'src/data/roteiros.json',
-    'src/data/i18n/atrativos.en.json',
-    'src/data/i18n/atrativos.es.json',
-    'src/data/i18n/roteiros.en.json',
-    'src/data/i18n/roteiros.es.json',
+    'index.html',
+    ...fs.readdirSync(path.join(root, 'src/data')).filter((f) => f.endsWith('.json')).map((f) => `src/data/${f}`),
+    ...fs.readdirSync(path.join(root, 'src/data/i18n')).filter((f) => f.endsWith('.json')).map((f) => `src/data/i18n/${f}`),
   ];
   for (const rel of arquivosDadosNorte) {
     const txt = fs.readFileSync(path.join(root, rel), 'utf8');

@@ -685,7 +685,13 @@ test('rede de 381 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/202
   assert.equal(resumo.eixos, 9);
   assert.equal(territorios.length, 18);
   assert.equal(new Set(cidades.map((c) => c.nome)).size, 381, 'cidades sem repetição');
-  assert.equal(cidades.filter((c) => c.papel === 'porta').length, 10, '10 portas de entrada');
+  // Substituição aprovada (Decisão 1 / Frente 13 passos 13-14): zero campos legados papel/papeis/fase/f/faseLabel
+  assert.equal(Object.hasOwn(redeParana, 'papeis'), false, 'rede-parana.json não deve manter chave legada papeis');
+  assert.equal(cidades.filter((c) => Object.hasOwn(c, 'papel') || Object.hasOwn(c, 'fase')).length, 0, 'rede-parana.json sem papel/fase');
+  assert.equal(eixosEscola.eixos.filter((e) => Object.hasOwn(e, 'fase')).length, 0, 'eixos-escola.json eixos sem fase');
+  assert.equal(Object.values(eixosEscola.porCidade).flat().filter((t) => Object.hasOwn(t, 'f')).length, 0, 'porCidade sem campo legado f');
+  assert.equal(acervoAcademico.destaques.filter((d) => Object.hasOwn(d, 'fase')).length, 0, 'acervo-academico destaques sem fase');
+  assert.equal(regioes.filter((r) => Object.hasOwn(r, 'faseLabel')).length, 0, 'regioes.json sem faseLabel');
   assert.equal(cidades.filter((c) => c.noMapa).length, resumo.cidadesNoMapa);
   assert.ok(/^https:\/\/www\.turismo\.pr\.gov\.br\//.test(fonteTerritorios.url) && /10\.256\/2025/.test(fonteTerritorios.norma));
   const noTerritorio = territorios.flatMap((t) => t.cidadesDaRede);

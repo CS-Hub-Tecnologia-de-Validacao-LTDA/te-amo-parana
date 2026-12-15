@@ -155,7 +155,7 @@ export async function lugaresDaEdicao(ctx) {
       </nav>
       <article id="historia" class="rt-pagina">
         <div class="rt-texto">
-          <div class="rt-rubrica">${h(categoria)} · <a href="${BASE}/cidade/${h(cSlug)}/">${h(a.cidade)}</a> · <a href="${BASE}/eixo/${h(a.regiao)}/">${h(regiao)}</a>${(() => { const m = a.anoMarco.startsWith('Fase ') ? '' : a.anoMarco; return m ? ` · ${h(m)}` : ''; })()}</div>
+          <div class="rt-rubrica">${h(categoria)} · <a href="${BASE}/cidade/${h(cSlug)}/">${h(a.cidade)}</a> · <a href="${BASE}/eixo/${h(a.regiao)}/">${h(regiao)}</a>${a.anoMarco ? ` · ${h(a.anoMarco)}` : ''}</div>
           ${a.nome !== titulo ? `<h2>${h(a.nome)}</h2>` : ''}
           ${a.seloEspecial ? `<span class="rt-selo-extra">${h(a.seloEspecial)}</span>` : ''}
           <p class="rt-abertura">${h(a.resumo)}</p>

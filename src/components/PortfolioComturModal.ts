@@ -26,7 +26,6 @@ import type { FonteReferencia } from '../types';
 const FONTES = fontesRaw as unknown as FonteReferencia[];
 interface TrabalhoAcademico {
   cidade: string;
-  fase?: string;
   eixo?: string;
   prioridade?: string;
   situacao?: string;
@@ -197,7 +196,7 @@ export class PortfolioComturModal {
           <p class="comtur-lead">
             <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto com a escola como público principal, reunindo <strong>${totalCidadesRede(redeParanaRaw.resumo)} cidades na rede (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) em ${REGIOES.length} eixos territoriais</strong> (${CIDADES_ORDENADAS.length} com lugares no mapa) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
-          <p class="comtur-nota-fase">
+          <p class="comtur-nota-rede">
             <strong>Crescimento por ondas de pesquisa em todos os ${REGIOES.length} eixos (rede de ${totalCidadesRede(redeParanaRaw.resumo)} cidades — ${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))} —, ${CIDADES_ORDENADAS.length} delas com lugares no mapa, passando pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
             ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)} Lugares no mapa entram como camada complementar, sempre com fonte pública e coordenada conferida no OpenStreetMap.
           </p>
@@ -446,7 +445,7 @@ export class PortfolioComturModal {
                   const u = safeHttpsUrl(t.url);
                   return `
                     <li>
-                      <strong>${escapeHtml(t.cidade)}${t.fase ? ` (${escapeHtml(t.fase)})` : ''} · ${escapeHtml(t.titulo)}</strong>
+                      <strong>${escapeHtml(t.cidade)} · ${escapeHtml(t.titulo)}</strong>
                       <span>(${escapeHtml(t.ano)} · ${escapeHtml(t.autoria)} — ${escapeHtml(t.instituicao)})</span>
                       <p class="mono-inline">${escapeHtml(t.licenca)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">Ler trabalho ${uiIconSvg('external', 12)}</a>` : ''}</p>
                       ${t.cuidado ? `<p class="acervo-cuidado-inline"><strong>Cuidado de uso:</strong> ${escapeHtml(t.cuidado)}</p>` : ''}

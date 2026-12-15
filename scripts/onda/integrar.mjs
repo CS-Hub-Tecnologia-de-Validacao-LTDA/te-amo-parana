@@ -17,7 +17,6 @@ const ESTADOS_VALIDOS = new Set(['pronto', 'complementar', 'restricao', 'conferi
 const PRIORIDADES_VALIDAS = new Set(['A', 'B', 'C']);
 const ORDEM_ESTADO = { pronto: 0, restricao: 1, complementar: 2, conferir: 3 };
 const ORDEM_PRIO = { A: 0, B: 1, C: 2 };
-const ORDEM_PAPEL = { porta: 0, trecho: 1, parada: 2 };
 
 const PARAMS_RUIDO_URL = new Set([
   'show', 'inline', 'sequence', 'mode', 'lang', 'version', 'popup',
@@ -198,7 +197,6 @@ export function normalizarTrabalho(raw, eixoNumero) {
   if (erros.length > 0) return { ok: false, erros };
 
   const item = {
-    f: 'Depois',
     e: `Eixo ${eixoNumero}`,
     p,
     l,
@@ -449,8 +447,6 @@ export function integrarOnda({
       const novaCidade = {
         nome: cidade,
         eixo: eixoNum,
-        papel: 'parada',
-        fase: 'Depois',
         territorio,
         noMapa: false,
         trabalhos: ordenados.length,
@@ -505,11 +501,11 @@ export function integrarOnda({
   const contagens = contarAcervo(eixosEscola.porCidade);
   eixosEscola.resumoContagens = contagens;
 
-  // Reordenar rede.cidades por eixo, papel (porta, trecho, parada) e nome
+  // Reordenar rede.cidades por eixo, território e nome
   redeParana.cidades.sort((a, b) => {
     if (a.eixo !== b.eixo) return a.eixo - b.eixo;
-    const dp = (ORDEM_PAPEL[a.papel] ?? 9) - (ORDEM_PAPEL[b.papel] ?? 9);
-    if (dp !== 0) return dp;
+    const dt = String(a.territorio || '').localeCompare(String(b.territorio || ''), 'pt-BR');
+    if (dt !== 0) return dt;
     return a.nome.localeCompare(b.nome, 'pt-BR');
   });
 

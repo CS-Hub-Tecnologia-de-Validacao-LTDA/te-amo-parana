@@ -44,7 +44,6 @@ export interface CategoriaMeta {
 export interface Regiao {
   id: RegiaoId;
   eixoNumero?: number;
-  faseLabel?: string;
   modoLeitura?: boolean;
   nome: string;
   nomeCurto: string;

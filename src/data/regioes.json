@@ -2,7 +2,6 @@
   {
     "id": "eixo-5-norte-cafe",
     "eixoNumero": 5,
-    "faseLabel": "Fase 1",
     "nome": "Eixo 5 — Norte do Café e da Ferrovia",
     "nomeCurto": "Norte do Café",
     "cor": "#9A3B26",
@@ -17,7 +16,6 @@
   {
     "id": "eixo-2-tropas-campos",
     "eixoNumero": 2,
-    "faseLabel": "Fase 1",
     "nome": "Eixo 2 — Caminho das Tropas e Campos Gerais",
     "nomeCurto": "Tropas & Campos",
     "cor": "#7C4716",
@@ -32,7 +30,6 @@
   {
     "id": "eixo-1-porto-serra",
     "eixoNumero": 1,
-    "faseLabel": "Fase 2",
     "nome": "Eixo 1 — Porto e Serra do Mar",
     "nomeCurto": "Porto & Serra",
     "cor": "#0B5D7A",
@@ -47,7 +44,6 @@
   {
     "id": "eixo-7-grande-curitiba",
     "eixoNumero": 7,
-    "faseLabel": "Fase 2",
     "nome": "Eixo 7 — Grande Curitiba, a Encruzilhada",
     "nomeCurto": "Grande Curitiba",
     "cor": "#1B5E42",
@@ -62,7 +58,6 @@
   {
     "id": "eixo-3-peabiru",
     "eixoNumero": 3,
-    "faseLabel": "Fase 2 · Leitura",
     "modoLeitura": true,
     "nome": "Eixo 3 — Caminhos do Peabiru (Modo Leitura)",
     "nomeCurto": "Peabiru (Leitura)",
@@ -78,7 +73,6 @@
   {
     "id": "eixo-6-oeste-fronteira",
     "eixoNumero": 6,
-    "faseLabel": "Fase 3",
     "nome": "Eixo 6 — Oeste, Lago e Fronteira (com o Sudoeste)",
     "nomeCurto": "Oeste & Fronteira",
     "cor": "#14665E",
@@ -93,7 +87,6 @@
   {
     "id": "eixo-4-araucaria-iguacu",
     "eixoNumero": 4,
-    "faseLabel": "Fase 4",
     "nome": "Eixo 4 — Araucária, Erva-Mate e Vale do Iguaçu",
     "nomeCurto": "Araucária & Iguaçu",
     "cor": "#5D3B6E",
@@ -108,7 +101,6 @@
   {
     "id": "eixo-8-noroeste",
     "eixoNumero": 8,
-    "faseLabel": "Fase 1b",
     "nome": "Eixo 8 — Noroeste: Arenito, Colonização e Rio Paraná",
     "nomeCurto": "Noroeste",
     "cor": "#2F5D8C",
@@ -123,7 +115,6 @@
   {
     "id": "eixo-9-vale-ivai",
     "eixoNumero": 9,
-    "faseLabel": "Fase 4",
     "nome": "Eixo 9 — Centro: Vale do Ivaí",
     "nomeCurto": "Vale do Ivaí",
     "cor": "#8A2D52",
@@ -132,7 +123,7 @@
       -51.72,
       -24.5
     ],
-    "zoom": 9.0,
+    "zoom": 9,
     "nomePill": "Ivaí"
   }
 ]
