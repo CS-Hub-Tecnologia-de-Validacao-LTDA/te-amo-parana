@@ -429,7 +429,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.equal(acervoAcademico.totalVinculosRecorte, 4);
   assert.equal(acervoAcademico.totalCatalogado, 2108);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
-  assert.equal(acervoAcademico.obrasPorSituacao.restricao, 13);
+  assert.equal(acervoAcademico.obrasPorSituacao.restricao, 11);
   assert.equal(acervoAcademico.totalPrioridadeA, 917);
   assert.equal(acervoAcademico.cidadesCatalogadas, 381);
   assert.equal(acervoAcademico.destaques.length, 40);

@@ -5,7 +5,12 @@
     "cidadesRegionais": 24,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 108
+    "cidadesNoMapa": 108,
+    "trabalhos": 1878,
+    "vinculos": 2108,
+    "pronto": 1278,
+    "pesquisas": 1486,
+    "obrasPronto": 1198
   },
   "eixos": [
     {
