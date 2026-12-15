@@ -11,9 +11,9 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01�
 | Cidades que subiram do segundo nível ao principal | 0 | **0** (18 em `sem-pesquisa-suficiente.csv`) | crescer | não se aplica | relatório de cada onda | 01b, 03 |
 | Municípios com texto de guia escolar | 37 | **381 de 381 (100%)** | todos os da rede | não têm | `leituras-cidades.json` | 02 |
 | Municípios principais com menos de 2 trabalhos `pronto` (qualquer `tipo`) | 9 | **0** | 0 | não se aplica | `pnpm qualidade:check` (`eixos-escola.json`) | 02, 13c |
-| Municípios principais com só 1 `pesquisa` `pronto` (`tipo` = `pesquisa`, qualquer escopo) | não medido | **70** (67 sem reserva regional; `cidades-uma-pesquisa.csv`) | diminuir; a cidade que não fechar segue a D12 | não se aplica | `pnpm qualidade:check` + CI | 13c |
-| Referências distintas (obras) no acervo | não separado | **1.878 obras** (**1.486** `pesquisa` + 392 outras fontes; `1.216 pronto`, `11 restricao`, `485 complementar`, `166 conferir`; `191 nc`) | crescer com rigor | não têm | `resumoContagens.obras` / `porTipo` | 01, 13b, 13c |
-| Vínculos obra×cidade (linhas em `porCidade` + recortes à parte em `porRecorte`) | 1.328 | **2.108 vínculos** (`1.295 pronto`, `11 restricao`, `611 complementar`, `191 conferir`; `214 nc`) + **4 vínculos em recortes regionais** (`porRecorte`) | crescer a cada onda | não têm | `resumoContagens.vinculos` / `vinculosRecorte` | 01, 02, 13b, 13c |
+| Municípios principais com só 1 `pesquisa` `pronto` (`tipo` = `pesquisa`, qualquer escopo) | não medido | **65** (56 sem reserva regional; `cidades-uma-pesquisa.csv`) | diminuir; a cidade que não fechar segue a D12 | não se aplica | `pnpm qualidade:check` + CI | 13c |
+| Referências distintas (obras) no acervo | não separado | **1.926 obras** (**1.529** `pesquisa` + 397 outras fontes; `1.267 pronto`, `10 restricao`, `483 complementar`, `166 conferir`; `191 nc`) | crescer com rigor | não têm | `resumoContagens.obras` / `porTipo` | 01, 13b, 13c |
+| Vínculos obra×cidade (linhas em `porCidade` + recortes à parte em `porRecorte`) | 1.328 | **2.157 vínculos** (`1.344 pronto`, `10 restricao`, `612 complementar`, `191 conferir`; `214 nc`) + **4 vínculos em recortes regionais** (`porRecorte`) | crescer a cada onda | não têm | `resumoContagens.vinculos` / `vinculosRecorte` | 01, 02, 13b, 13c |
 | Lugares com ponto no mapa | 322 | **322** (em 108 cidades) | registrar, sem meta de volume | a medir | `atrativos.json` | 01, 02 |
 | Fichas com acessibilidade descrita por fonte | 17 (texto) / 0 estruturadas | **8 estruturadas com fonte** (17 descrições existentes) | 150 (cresce via Frente 03) | a medir | campo `acessibilidade` | 02, 04 |
 | Fichas com foto de licença livre ou cedida | 122 | **122** (159 fotos totais) | 250 (cresce via cessões) | a medir | campo `fotoPrincipal` | 02 |
@@ -25,11 +25,11 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01�
 | Velocidade no celular (LCP 4G) | não medida | **8/8 páginas < 2,5 s** (652 ms a 2.496 ms; CLS ≤ 0,0155 — `medicoes/velocidade-2026-12-15.md`) | abaixo de 2,5 s nas 8 páginas | comparativo no Drive (`comparativo-2026-12-15.md`) | Chrome headless mobile 4G, 3 rodadas | 10 |
 | Links de fonte quebrados (`404`/`410`) | não medido | **0,00%** (0 de 2.584 URLs únicas — `medicoes/links-2026-12-15.md`, zerado em P10a/P10b) | menos de 2% | não se aplica | frente 12, passo 7 | 12, 13c |
 | Correções recebidas e aplicadas com crédito | 5 respostas em 14/12/2026 | **6 fichas com `confirmadoPor`** + `/quem-ajuda/` + canal `mailto:contato@ncs.org.br` + listas internas de prefeituras (313 portais / 182 e-mails) e autores (1.029 trabalhos) no Drive | crescer (envios mediante aprovação do Guilherme — Regra 17) | não têm | registro da frente 03 | 03 |
-| Cidades principais com só 1 pesquisa própria (fora o IBGE) | não medido | **124** (`medicoes/qualidade-2026-12-15.md`) | diminuir a cada onda | não se aplica | `pnpm qualidade:check` | 13 |
-| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | não medido | **20** / 0 | 0 | não se aplica | `pnpm qualidade:check` | 13 |
+| Cidades principais com só 1 pesquisa própria (fora o IBGE) | não medido | **123** (`medicoes/qualidade-2026-12-15.md`) | diminuir a cada onda | não se aplica | `pnpm qualidade:check` | 13 |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | não medido | **undefined** / undefined | 0 | não se aplica | `pnpm qualidade:check` | 13 |
 | Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | não medido | **7** (**0** `pronto` — 7 publicações Museu SJP com 403) | 0 | não se aplica | `pnpm qualidade:check` | 13, 13c |
 | Ocorrências de gênero adivinhado (`leituras-cidades` / `eixos-escola`) | não medido | **0 / 0** (zerado em M7, PR #100) | 0 | não se aplica | `pnpm qualidade:check` + CI | 13, M7 |
-| Leituras que abrem com o IBGE | não medido | **155 de 381 (40,7%)** | no máximo 10% | os portais do estado abrem pelo histórico oficial | `pnpm qualidade:check` | 13 |
+| Leituras que abrem com o IBGE | não medido | **undefined de 381 (NaN%)** | no máximo 10% | os portais do estado abrem pelo histórico oficial | `pnpm qualidade:check` | 13 |
 | NREs com prefixo `NRE ` / campos legados (`fase`, `papel`, `f`) | não medido | **0** / **0** (zerados em M2 e M5, PRs #93 e #96) | 0 | não se aplica | `pnpm qualidade:check` + CI | 13, M2, M5 |
 | Uso do site | não medido | **Contador agregado sem cookies/PII** (`src/lib/usoNcs.ts` → Relato de Impacto NCS, D8) | acompanhamento contínuo | não se aplica | Relato de Impacto NCS | — |
 
