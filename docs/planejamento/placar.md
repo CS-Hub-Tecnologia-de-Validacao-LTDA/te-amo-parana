@@ -11,7 +11,7 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01, 
 | Cidades que subiram do segundo nível ao principal | 0 | **0** (18 em `sem-pesquisa-suficiente.csv`) | crescer | não se aplica | relatório de cada onda | 01b, 03 |
 | Municípios com texto de guia escolar | 37 | **381 de 381 (100%)** | todos os da rede | não têm | `leituras-cidades.json` | 02 |
 | Municípios principais com menos de 2 pesquisas `pronto` | 9 | **0** | 0 | não se aplica | `eixos-escola.json`, `porCidade` | 02 |
-| Pesquisas creditadas | 1.328 | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`) | crescer a cada onda | não têm | `acervo-academico.json` | 01, 02 |
+| Pesquisas creditadas (vínculos obra×cidade; obras distintas: **1.883**, ver [13b](13b-numeros-do-site.md)) | 1.328 | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`) | crescer a cada onda | não têm | `acervo-academico.json` | 01, 02 |
 | Lugares com ponto no mapa | 322 | **322** (em 108 cidades) | registrar, sem meta de volume | a medir | `atrativos.json` | 01, 02 |
 | Fichas com acessibilidade descrita por fonte | 17 (texto) / 0 estruturadas | **8 estruturadas com fonte** (17 descrições existentes) | 150 (cresce via Frente 03) | a medir | campo `acessibilidade` | 02, 04 |
 | Fichas com foto de licença livre ou cedida | 122 | **122** (159 fotos totais) | 250 (cresce via cessões) | a medir | campo `fotoPrincipal` | 02 |
