@@ -29,7 +29,7 @@ test('Frente 03: helpers de correção e confirmação institucional geram mailt
 
 test('Frente 03: nre-municipios.json cobre 399/399 municípios do Paraná e atrativos-detalhes tem confirmações válidas', () => {
   const municipios = JSON.parse(readFileSync('src/data/municipios.json', 'utf8'));
-  const nres = JSON.parse(readFileSync('docs/planejamento/dados/nre-municipios.json', 'utf8'));
+  const nres = JSON.parse(readFileSync('src/data/nre-municipios.json', 'utf8'));
   assert.equal(nres.totalNres, 32);
   for (const m of municipios) {
     const info = nres.municipios[m.nome];

@@ -10,10 +10,22 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## 2. Dados Cartográficos e Fotográficos
+## 2. Dados Abertos (`/dados/`, CC BY 4.0)
+
+- **Conjuntos abertos gerados em `/dados/` (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv` e `versoes.json`):** distribuídos sob licença **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**, preservando a marcação `uso_nao_comercial` (`nc: true`) das referências acadêmicas originais e a supressão de coordenadas em registros `modoLeitura` (Regra 7).
+
+## 3. Dados Cartográficos e Fotográficos
 
 - **Contorno e 10 Mesorregiões do Paraná (divisão histórica anterior a 2017):** IBGE — Malhas Territoriais Oficiais (dados públicos abertos).
 - **Hidrografia Principal (`public/geo/rios-parana.geojson`):** OpenStreetMap Contributors (ODbL) & Natural Earth 10m Rivers (Domínio Público).
 - **Mapa Base e Coordenadas:** OpenStreetMap Contributors (ODbL) & OpenFreeMap.
 - **Mapa e Visão de Satélite:** Tiles © Esri, Maxar, Earthstar Geographics e GIS User Community.
 - **Acervo Fotográfico (`public/fotos/` e `src/data/fotos.json`):** 159 fotografias sob licenças abertas conferidas no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA), com crédito completo TASL preservado por registro e 159 miniaturas WebP (280 px).
+
+## 4. Tipografia (SIL Open Font License 1.1)
+
+Todas as fontes são auto-hospedadas (sem requisições a servidores externos de tipografia) sob a **SIL Open Font License 1.1**:
+
+- **Fraunces** (`@fontsource/fraunces`) — texto integral da licença em `public/fontes/OFL-Fraunces.txt`.
+- **IBM Plex Mono** (`@fontsource/ibm-plex-mono`) — texto integral da licença em `public/fontes/OFL-IBM-Plex-Mono.txt`.
+- **Caveat** (`public/fontes/caveat.woff`) — texto integral da licença em `public/fontes/OFL-Caveat.txt`.

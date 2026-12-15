@@ -9,7 +9,7 @@ Cole no corpo do PR e marque cada item.
 - [ ] Nenhum lugar sensível com ponto no mapa (regra 7).
 - [ ] Nenhuma palavra proibida (regra 8) e nenhuma URL com `parana.pr.gov.br` (regra 13).
 - [ ] Nenhuma dependência nova e nenhum teste afrouxado; só constantes de contagem mudaram (regra 14).
-- [ ] `node --test tests/*.test.mjs` passou local (os 7 que pedem build passam no CI).
+- [ ] `pnpm check` (`typecheck` + `test` + `build` + `test:seo`) passou local sem erros.
 - [ ] Nenhum outro PR aberto mexe nos mesmos arquivos de `src/data/` (frente 12, passo 5). Se houver, esperar e atualizar a branch a partir da `main`.
 - [ ] Todos os lugares que mostram contagem (página inicial, `/escola/`, imagem de compartilhamento, textos fixos) batem com os números novos.
 - [ ] A saída dos agentes e o relatório estão em `trabalho/ondas/onda-N/` no mesmo PR.

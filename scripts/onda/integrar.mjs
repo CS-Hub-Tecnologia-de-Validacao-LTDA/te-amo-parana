@@ -517,7 +517,7 @@ function cli() {
     ? fs.readdirSync(agentsDir).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(agentsDir, f))
     : [];
 
-  const terrPath = flag('--territorios') || 'docs/planejamento/dados/territorios-oficiais.json';
+  const terrPath = flag('--territorios') || 'src/data/territorios-oficiais.json';
   const territoriosOficiais = fs.existsSync(terrPath) ? JSON.parse(fs.readFileSync(terrPath, 'utf8')) : null;
 
   const rel = integrarOnda({

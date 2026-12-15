@@ -1,8 +1,8 @@
 # Planejamento do Te Amo Paraná
 
-Versão 3 · 15/12/2026 · **todas as 13 frentes executadas e no ar** (PRs #53 a #77): **381 de 399 cidades na rede** (`357 principais` + `24 regionais`), 322 lugares em 108 cidades, **2.117 referências acadêmicas**, **26 rotas**, **318 festas em 165 cidades**, **3 idiomas** (`/`, `/en/`, `/es/`), **dados abertos CC BY 4.0** (`/dados/`), **acessibilidade WCAG 2.1 AA + VLibras sob demanda** e **LCP < 2,5 s em 8/8 páginas no 4G**.
+Versão 3 · 15/12/2026 · **frentes 01 a 12 e rodada de higiene H1–H8 concluídas e no ar** (PRs #53 a #87): **381 de 399 cidades na rede** (`357 principais` + `24 regionais`), 322 lugares em 108 cidades, **2.116 referências acadêmicas**, **26 rotas**, **318 festas em 165 cidades**, **3 idiomas** (`/`, `/en/`, `/es/`), **dados abertos CC BY 4.0** (`/dados/`), **acessibilidade WCAG 2.1 AA + VLibras sob demanda** e **LCP < 2,5 s em 8/8 páginas no 4G**. Frente 13 (qualidade dos dados) planejada para a próxima etapa.
 
-Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. Ela foi escrita para ser executada em escala, por pessoas ou por agentes de IA, frente por frente. Nada aqui foi implementado ainda, salvo onde o texto diz "já no ar".
+Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. O estado de cada frente (concluída ou planejada) consta na tabela abaixo e os números correntes ficam em [00-estado-atual.md](00-estado-atual.md).
 
 ## A aposta
 
@@ -32,7 +32,7 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos** | #73, #75 |
-| — | Dados oficiais (territórios, NREs, Mapa Turismo, 18 sem pesquisa, dicionário) | [dados/](dados/) | **completos** | #62, #64, #74–#76 |
+| — | Dados auxiliares de planejamento (18 sem pesquisa, dicionário, listas da frente 13; bases oficiais promovidas para `src/data/`) | [dados/](dados/) | **completos** | #62, #64, #74–#76 |
 
 ## Ordem sugerida
 

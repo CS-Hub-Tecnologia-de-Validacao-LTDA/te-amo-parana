@@ -6,7 +6,7 @@ Regras que o integrador (`scripts/onda/integrar.mjs`, a criar) deve cumprir ao j
 
 - `trabalho/ondas/onda-N/agents/<grupo>.json`: saída dos agentes, no formato do [brief](brief-onda.md).
 - `trabalho/ondas/onda-N/entrada_<grupo>.json`: eixo e prefixo de cada município.
-- `docs/planejamento/dados/territorios-oficiais.json`: território de cada município.
+- `src/data/territorios-oficiais.json`: território de cada município.
 
 ## Arquivos de dados que mudam
 

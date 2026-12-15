@@ -2,13 +2,13 @@
 
 > **Registro histórico de 11/12/2026.** Este relatório descreve a rede daquele dia (32 cidades, 7 eixos) e usa a numeração antiga dos eixos, como "4 · Norte Verde", "5 · Oeste" e "6 · Sudoeste". Hoje a rede usa 9 eixos e cresce por ondas de pesquisa. Para o rumo atual, leia [NORTE.md](NORTE.md); para os números de hoje, [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md). Os achados técnicos sobre fotos 360° abertas continuam úteis, mas as contagens de cidades, lugares e eixos abaixo estão superadas.
 
-Gerado em: `2026-12-11` via [`scripts/sondar-xr-aberto.mjs`](../scripts/sondar-xr-aberto.mjs) + sondagem estadual das 32 cidades em repositórios abertos + inspeção visual individual de todas as prévias.
+Gerado em: `2026-12-11` via `scripts/sondar-xr-aberto.mjs` (script legado removido na higiene H8 e preservado no histórico git) + sondagem estadual das 32 cidades em repositórios abertos + inspeção visual individual de todas as prévias.
 
 ## Resumo Executivo (Custo Recorrente R$ 0 · 0 B no Boot)
 - **Atrativos públicos avaliados:** 133 em 32 cidades e 7 eixos territoriais (os 5 pontos em `modoLeitura: true` — TI Apucaraninha, propriedades privadas e áreas de proteção restrita — foram excluídos por ética territorial).
 - **Panoramax (`api.panoramax.xyz` e `panoramax.openstreetmap.fr`):** 26 registros totais no Paraná hoje (20 fotos planas MapComplete em Curitiba + 6 capturas de celular FOV 72°–76°) e **0 panoramas 360° equiretangulares** (`field_of_view=360` → 0). O script permanece pronto para novas rodadas conforme crescer o mapeamento colaborativo no estado.
 - **KartaView (`api.openstreetcam.org` / `api.kartaview.org`):** endpoint legado offline e API v2 sem retorno aberto CORS/equiretangular utilizável no Paraná (descartado).
-- **Mapillary Graph API v4:** suporte opcional em [`scripts/sondar-xr-aberto.mjs`](../scripts/sondar-xr-aberto.mjs) via `--mapillary-token=TOKEN` (gratuito com token de cliente; não exigido para operação Dia 1 com custo R$ 0).
+- **Mapillary Graph API v4:** suporte opcional no script legado `scripts/sondar-xr-aberto.mjs` (histórico git) via `--mapillary-token=TOKEN` (gratuito com token de cliente; não exigido para operação Dia 1 com custo R$ 0).
 - **Wikimedia Commons (API MediaWiki + categorias 360° + busca estadual de panoramas amplos):**
   - **2 esferas 360° equiretangulares reais aprovadas visualmente** (razão exata `2:1`, `CC BY-SA 4.0`, HTTP 200 e `Access-Control-Allow-Origin: *` nos degraus oficiais `3840px` desktop / `1920px` mobile / `960px` fallback via `thumb.wikimedia.org`).
   - **13 panoramas curvos panorâmicos em alta definição aprovados visualmente** (razão `2,89:1` a `6,65:1`, até `17002×3212 px`, `CC0 1.0`, `CC BY 2.0`, `CC BY-SA 3.0` e `CC BY-SA 4.0`, HTTP 200 + `CORS *` em `3840px` / `1920px` / `960px`), renderizados em **anfiteatro cilíndrico 3D sem distorção** dentro do motor WebGL/Cardboard/WebXR.
