@@ -262,6 +262,7 @@ test('13c P1: números do placar.md batem exatamente com analisarQualidade() sob
   );
   assert.equal(resumo.aberturasIbge, 0, 'Nenhuma leitura de cidade deve abrir pelo IBGE (13c P9)');
   assert.equal(resumo.resumosRepetidosLinhas, 0, 'Nenhum resumo tx deve se repetir entre cidades (Lista 06)');
+  assert.equal(resumo.patrimonioFeSemSublinha, 0, 'Todo vínculo em patrimonio-fe deve ter sublinha canônica (Plano 14 T3.3e / D15)');
 
   // Plano 14 T2.1: trava do número de principais com apenas 1 pesquisa própria pertinencia=lugar (desce a cada lote da F2)
   const MAX_PRINCIPAIS_UMA_PESQUISA_LUGAR = 40;
