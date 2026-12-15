@@ -209,12 +209,25 @@ test('hubs estaduais (381 cidades, 9 eixos, 18 territórios, escola, agenda-2030
     assert.ok(html.includes('data-mapa-turismo'), `Selo Mapa do Turismo 2026 ausente em /cidade/${slugCidade}/`);
   }
 
-  // Frente 02: linhas temáticas, bloco "Para levar a turma" e sequência de leitura do eixo
+  // Frente 02 + 13c P6: linhas temáticas canônicas (zero parênteses/compostos livres), bloco "Para levar a turma" e sequência de leitura do eixo
   const maripa = readFileSync('dist/cidade/maripa/index.html', 'utf8');
   assert.ok(maripa.includes('data-linhas-tematicas'), 'Linhas temáticas ausentes em /cidade/maripa/');
   assert.ok(maripa.includes('data-para-levar-turma'), 'Bloco Para levar a turma ausente em /cidade/maripa/');
+  for (const cid of redeParana.cidades) {
+    const slug = cid.nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const htmlCid = readFileSync(`dist/cidade/${slug}/index.html`, 'utf8');
+    const secLinhas = /<section data-linhas-tematicas[\s\S]*?<\/section>/.exec(htmlCid)?.[0] || '';
+    for (const m of secLinhas.matchAll(/<a[^>]*>([^<]+)<\/a>/g)) {
+      const rotuloSemContagem = m[1].replace(/\s*\(\d+\)\s*$/, '').trim();
+      assert.ok(
+        !/[();+]/.test(rotuloSemContagem),
+        `Linha temática suja em /cidade/${slug}/ (13c P6): "${m[1]}"`,
+      );
+    }
+  }
   const eixo6 = readFileSync('dist/eixo/eixo-6-oeste-fronteira/index.html', 'utf8');
   assert.ok(eixo6.includes('data-sequencia-leitura'), 'Sequência de leitura ausente em /eixo/eixo-6-oeste-fronteira/');
+  assert.ok(eixo6.includes('data-recorte-regional'), 'Recorte regional Oeste do Paraná ausente em /eixo/eixo-6-oeste-fronteira/');
 
   // Frente 03: /quem-ajuda/, NRE em cidades, "Sugerir correção", crédito confirmadoPor e Turismo na Escola em /escola/
   assert.ok(existsSync('dist/quem-ajuda/index.html'), 'Página /quem-ajuda/ ausente');

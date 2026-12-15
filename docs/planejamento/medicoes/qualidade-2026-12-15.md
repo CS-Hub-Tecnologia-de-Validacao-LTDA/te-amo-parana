@@ -11,7 +11,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **67** (**67** sem reserva) |
 | Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **98** (**98** por `tipo=pesquisa`) |
 | Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **239** vínculos (**38** cidades finas; 988 sem `pertinencia`) |
-| Valores distintos de linha temática no acervo | **126** |
+| Valores distintos de linha temática no acervo | **9** |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **490** / 33 |
 | `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **84** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **163** |
@@ -21,4 +21,4 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Linhas com resumo `tx` repetido — total / mesma cidade (Lista 06) | **87** (0 na mesma cidade) |
 | Cidades da rede sem lugar no mapa (Lista 07) | **273** |
 | NREs distintos brutos / limpos / com prefixo `NRE ` | **32** / **32** / **0** |
-| Campos legados (`f` / `eixos.fase` / `papel` / `cidade.fase` / `papeis` / `destaques.fase` / `faseLabel`) | 0 / 0 / 0 / 0 / 0 / 0 / 0 |
+| Campos legados (`f` / `l` / `eixos.fase` / `papel` / `cidade.fase` / `papeis` / `destaques.fase` / `faseLabel`) | 0 / 0 / 0 / 0 / 0 / 0 / 0 / 0 |

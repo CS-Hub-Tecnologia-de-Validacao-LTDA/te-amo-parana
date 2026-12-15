@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { TIPOS_OBRA } from '../scripts/onda/integrar.mjs';
+import { LINHAS_TEMATICAS_IDS, TIPOS_OBRA } from '../scripts/onda/integrar.mjs';
 
 function parseCsvRows(conteudo) {
   const linhas = conteudo.trim().split(/\r?\n/);
@@ -90,6 +90,7 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   const { header: headerRefs, rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
   assert.ok(headerRefs.includes('tipo'), 'Coluna tipo ausente em referencias.csv');
   assert.ok(headerRefs.includes('nivel_territorial'), 'Coluna nivel_territorial ausente em referencias.csv');
+  assert.ok(headerRefs.includes('sublinha'), 'Coluna sublinha ausente em referencias.csv');
   const totalEsperadoCsv = eixos.resumoContagens.vinculos + (eixos.resumoContagens.vinculosRecorte || 0);
   assert.equal(rowsRefs.length, totalEsperadoCsv, `referencias.csv deve ter ${totalEsperadoCsv} linhas`);
   assert.equal(rowsRefs.filter((r) => r.nivel_territorial === 'cidade').length, eixos.resumoContagens.vinculos, 'Linhas nivel_territorial=cidade devem igualar resumoContagens.vinculos');
@@ -106,6 +107,8 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   assert.equal(semEscopoCsv, semEscopoEsperado, `referencias.csv não deve fabricar escopo="municipio" em linhas sem escopo (${semEscopoCsv} !== ${semEscopoEsperado})`);
   const tipoInvalido = rowsRefs.find((r) => !TIPOS_OBRA.has(r.tipo));
   assert.equal(tipoInvalido, undefined, `referencias.csv contém tipo inválido ou vazio: ${JSON.stringify(tipoInvalido)}`);
+  const linhaInvalida = rowsRefs.find((r) => !LINHAS_TEMATICAS_IDS.has(r.linha_tematica));
+  assert.equal(linhaInvalida, undefined, `referencias.csv contém linha_tematica fora das 9 canônicas: ${JSON.stringify(linhaInvalida)}`);
 
   // 5. Página /dados/ com licença CC BY 4.0, links de download e JSON-LD Dataset
   const html = readFileSync('dist/dados/index.html', 'utf8');

@@ -4,7 +4,7 @@ Estado: concluída em sua camada editorial e de rotas (PRs #62, #63, #64 e #65 +
 
 ## Objetivo
 
-Fazer cada página de cidade falar melhor do lugar do que qualquer outro site do estado: um texto próprio do que as pesquisas contam, ligado aos 9 eixos e às 6 linhas temáticas, com lugares bem descritos e um roteiro de estudo e de visita.
+Fazer cada página de cidade falar melhor do lugar do que qualquer outro site do estado: um texto próprio do que as pesquisas contam, ligado aos 9 eixos e às 9 linhas temáticas (D15), com lugares bem descritos e um roteiro de estudo e de visita.
 
 ## Ponto de partida (14/12/2026)
 

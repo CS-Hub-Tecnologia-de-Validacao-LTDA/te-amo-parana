@@ -1,0 +1,127 @@
+valor_original,ocorrencias,linha_canonica,sublinha,conferido_d10
+Patrimônio e cidade,587,patrimonio-fe,,sim
+Natureza e águas,376,natureza-aguas,,nao
+Sabores e saberes,209,sabores-saberes,,nao
+Imigrações,182,imigracoes-migracoes,,sim
+Educação e escola,146,educacao-escola,,nao
+Memória e conflitos,95,memoria-conflitos,,nao
+Fé e patrimônio,89,patrimonio-fe,Fé e patrimônio,sim
+Povos indígenas,84,povos-originarios,,nao
+Memória negra,38,memoria-negra,,nao
+Trabalho e ferrovia,32,rotas-historicas,Trabalho e ferrovia,sim
+Caminho das Tropas,15,rotas-historicas,Caminho das Tropas,nao
+Imigrações (colonização),15,imigracoes-migracoes,Colonização,nao
+Memória negra no Paraná,13,memoria-negra,,sim
+Sabores,13,sabores-saberes,Sabores locais,nao
+Sabores e saberes (IGs),8,sabores-saberes,Indicações Geográficas,nao
+Fé e patrimônio (patrimônio ferroviário),7,rotas-historicas,Patrimônio ferroviário,sim
+Imigrações (migração interna),7,imigracoes-migracoes,Migração interna,nao
+Imigrações (colonização e terra: Revolta dos Posseiros),6,memoria-conflitos,Revolta dos Posseiros,nao
+Sabores e saberes (erva-mate),6,sabores-saberes,Erva-mate,sim
+Trabalho e território,6,sabores-saberes,Trabalho e território,nao
+Imigrações (colonização e conflito de terra),5,memoria-conflitos,Colonização e conflito de terra,nao
+Imigrações (conflito de terra),5,memoria-conflitos,Conflito de terra,sim
+Imigrações (contexto),5,imigracoes-migracoes,Contexto migratório,nao
+Sabores e saberes (fandango caiçara),5,sabores-saberes,Fandango caiçara,nao
+Fé e patrimônio (história local),4,patrimonio-fe,História local,sim
+Fé e patrimônio (memória da educação),4,educacao-escola,Memória da educação,nao
+Fé e patrimônio (memória da saúde),4,patrimonio-fe,Memória da saúde,nao
+"Fé e patrimônio (memória política, tema transversal)",4,memoria-conflitos,Memória política,sim
+Fé e patrimônio (patrimônio urbano),4,patrimonio-fe,Patrimônio urbano,nao
+Imigrações (colonização e terra),4,imigracoes-migracoes,Colonização e terra,nao
+Sabores e saberes (faxinal),4,sabores-saberes,Sistema faxinal,sim
+Sabores e saberes (pesca artesanal),4,sabores-saberes,Pesca artesanal,nao
+Colonização e terra,3,imigracoes-migracoes,Colonização e terra,nao
+Fé e patrimônio (história da educação),3,educacao-escola,História da educação,sim
+Fé e patrimônio (origens coloniais),3,patrimonio-fe,Origens coloniais,nao
+Fé e patrimônio + Natureza e águas,3,patrimonio-fe,"Fé, patrimônio e natureza",nao
+História da colonização,3,imigracoes-migracoes,História da colonização,sim
+Imigrações (italianos),3,imigracoes-migracoes,Imigração italiana,nao
+Povos indígenas: presença e memória,3,povos-originarios,Presença e memória,nao
+Sabores e saberes (trabalho e indústria),3,sabores-saberes,Trabalho e indústria,sim
+Economia local,2,sabores-saberes,Economia local,nao
+Fé e Imigrações,2,patrimonio-fe,Fé e imigrações,nao
+Fé e patrimônio (Contestado),2,memoria-conflitos,Guerra do Contestado,sim
+Fé e patrimônio (memória do trabalho e do carvão),2,patrimonio-fe,Memória do trabalho e do carvão,nao
+Fé e patrimônio (memória ferroviária),2,rotas-historicas,Memória ferroviária,nao
+Imigrações (fronteira agrícola),2,memoria-conflitos,Fronteira agrícola,sim
+Imigrações (memória),2,imigracoes-migracoes,Memória migratória,nao
+Imigrações (migração paulista e mineira),2,imigracoes-migracoes,Migração paulista e mineira,nao
+Imigrações (poloneses),2,imigracoes-migracoes,Imigração polonesa,sim
+Imigrações + Fé e patrimônio,2,imigracoes-migracoes,Imigrações e fé,nao
+Natureza e águas (educação ambiental urbana),2,natureza-aguas,Educação ambiental urbana,nao
+Natureza e águas (mineração e ambiente),2,natureza-aguas,Mineração e ambiente,sim
+Natureza e águas (região turística Vales do Iguaçu),2,natureza-aguas,Vales do Iguaçu,nao
+Natureza e águas + Caminho das Tropas,2,natureza-aguas,Natureza e Caminho das Tropas,nao
+Paisagem e ambiente,2,natureza-aguas,Paisagem e ambiente,sim
+Sabores e saberes (agroecologia),2,sabores-saberes,Agroecologia,nao
+Sabores e saberes (café),2,sabores-saberes,Cafeicultura,nao
+Sabores e saberes (contexto do café),2,sabores-saberes,Contexto do café,sim
+Sabores e saberes (educação),2,educacao-escola,Saberes e educação,nao
+Sabores e saberes (saberes do garimpo),2,sabores-saberes,Saberes do garimpo,nao
+Colonização e terra (Revolta dos Posseiros),1,memoria-conflitos,Revolta dos Posseiros,sim
+Fé e Natureza e águas,1,patrimonio-fe,Fé e natureza,nao
+Fé e patrimônio (calendário cultural),1,patrimonio-fe,Calendário cultural,nao
+Fé e patrimônio (educação patrimonial ferroviária),1,educacao-escola,Educação patrimonial ferroviária,sim
+Fé e patrimônio (história da cidade),1,patrimonio-fe,História da cidade,nao
+Fé e patrimônio (memória política),1,memoria-conflitos,Memória política,nao
+Fé e patrimônio (patrimônio documental),1,patrimonio-fe,Patrimônio documental,sim
+Fé e patrimônio (patrimônio escolar),1,educacao-escola,Patrimônio escolar,nao
+Fé e patrimônio (patrimônio imaterial ferroviário),1,rotas-historicas,Patrimônio imaterial ferroviário,nao
+Fé e patrimônio (patrimônio militar colonial),1,patrimonio-fe,Patrimônio militar colonial,sim
+Fé e patrimônio + Caminho das Tropas,1,rotas-historicas,Fé e Caminho das Tropas,nao
+Fé e Sabores,1,patrimonio-fe,Fé e sabores,nao
+"Fé, Imigrações e Natureza e águas",1,patrimonio-fe,"Fé, imigrações e natureza",sim
+História urbana,1,patrimonio-fe,História urbana,nao
+Imigrações (colonização e café),1,imigracoes-migracoes,Colonização e café,nao
+Imigrações (colonização planejada),1,imigracoes-migracoes,Colonização planejada,sim
+Imigrações (contexto regional),1,imigracoes-migracoes,Contexto regional,nao
+Imigrações (contexto urbano),1,imigracoes-migracoes,Contexto urbano,nao
+Imigrações (das ilhas para a cidade),1,imigracoes-migracoes,Das ilhas para a cidade,sim
+Imigrações (êxodo rural e cidade),1,imigracoes-migracoes,Êxodo rural e cidade,nao
+Imigrações (êxodo rural),1,imigracoes-migracoes,Êxodo rural,nao
+Imigrações (italianos vênetos),1,imigracoes-migracoes,Imigração italiana vêneta,sim
+Imigrações (migração nordestina e nortista),1,imigracoes-migracoes,Migração nordestina e nortista,nao
+Imigrações (migração nordestina),1,imigracoes-migracoes,Migração nordestina,nao
+Imigrações (migrantes do Sul e do Norte),1,imigracoes-migracoes,Migrantes do Sul e do Norte,sim
+Imigrações (ocupação dos campos),1,imigracoes-migracoes,Ocupação dos campos,nao
+Imigrações (poloneses e ucranianos),1,imigracoes-migracoes,Imigração polonesa e ucraniana,nao
+Imigrações (trabalhadores da fábrica),1,imigracoes-migracoes,Trabalhadores da fábrica,sim
+Imigrações + Natureza e águas,1,imigracoes-migracoes,Imigrações e natureza,nao
+Imigrações + Sabores e saberes,1,imigracoes-migracoes,Imigrações e sabores,nao
+Imigrações e Fé,1,imigracoes-migracoes,Imigrações e fé,sim
+Imigrações e Natureza e águas,1,imigracoes-migracoes,Imigrações e natureza,nao
+Memória e Contestado,1,memoria-conflitos,Guerra do Contestado,nao
+Memória negra; linha Natureza e águas (mineração),1,natureza-aguas,Mineração e memória negra,sim
+Memória negra; linha Sabores e saberes,1,memoria-negra,Memória negra e saberes,nao
+Natureza e águas (contexto),1,natureza-aguas,Contexto ambiental,nao
+Natureza e águas (geologia),1,natureza-aguas,Geologia,sim
+Natureza e águas (mata de araucária),1,natureza-aguas,Mata de araucária,nao
+Natureza e águas (rio Atuba),1,natureza-aguas,Rio Atuba,nao
+Natureza e águas + Povos indígenas,1,natureza-aguas,Natureza e povos indígenas,sim
+Povos indígenas (Mortandade),1,povos-originarios,Episódio da Mortandade,nao
+Povos indígenas (território Kaingang),1,povos-originarios,Território Kaingang,nao
+Povos indígenas e Caminhos do Peabiru (ligação ao Eixo 3),1,rotas-historicas,Povos indígenas e Caminhos do Peabiru,sim
+Povos indígenas e Memória negra (contexto historiográfico),1,povos-originarios,Povos indígenas e memória negra,nao
+Povos indígenas; linha Sabores e saberes,1,povos-originarios,Povos indígenas e saberes,nao
+Povos indígenas: presença e memória (sambaquis),1,povos-originarios,Sambaquis,sim
+Sabores e saberes (agroecologia e saber acadêmico),1,sabores-saberes,Agroecologia,nao
+Sabores e saberes (algodão e confecção),1,sabores-saberes,Algodão e confecção,nao
+Sabores e saberes (algodão e cooperativa),1,sabores-saberes,Algodão e cooperativismo,sim
+Sabores e saberes (arroz e agricultura familiar),1,sabores-saberes,Arroz e agricultura familiar,nao
+Sabores e saberes (ciclo da erva-mate),1,sabores-saberes,Ciclo da erva-mate,nao
+Sabores e saberes (contexto econômico),1,sabores-saberes,Contexto econômico,sim
+Sabores e saberes (cultura caiçara),1,sabores-saberes,Cultura caiçara,nao
+Sabores e saberes (cultura e festas),1,sabores-saberes,Cultura e festas,nao
+Sabores e saberes (educação e cultura),1,educacao-escola,Educação e cultura,sim
+"Sabores e saberes (erva-mate, safra de porcos)",1,sabores-saberes,Erva-mate e safra de porcos,nao
+"Sabores e saberes (faxinal, erva-mate)",1,sabores-saberes,Sistema faxinal e erva-mate,nao
+Sabores e saberes (hortelã),1,sabores-saberes,Ciclo da hortelã,sim
+Sabores e saberes (moda),1,sabores-saberes,Moda e vestuário,nao
+Sabores e saberes (música),1,sabores-saberes,Música e saberes,nao
+Sabores e saberes (saber fazer industrial),1,sabores-saberes,Saber fazer industrial,sim
+Sabores e saberes (saberes do garimpo) + Natureza e águas,1,sabores-saberes,Saberes do garimpo e natureza,nao
+Sabores e saberes (trabalho e moda),1,sabores-saberes,Trabalho e moda,nao
+"Sabores e saberes (tropeada de porcos, erva-mate)",1,sabores-saberes,Tropeada de porcos e erva-mate,sim
+Sabores e saberes + Caminho das Tropas,1,sabores-saberes,Sabores e Caminho das Tropas,nao
+Sabores e saberes; linha Memória negra,1,sabores-saberes,Saberes e memória negra,nao

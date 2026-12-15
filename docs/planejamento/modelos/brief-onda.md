@@ -29,7 +29,8 @@ Abra a página de cada trabalho (repositório, BDTD, SciELO, revista, editora). 
 {
  "e": "Eixo N" (o eixo da cidade),
  "p": "A" (objeto central, pesquisa de pós-graduação ou artigo em revista) | "B" (útil, mais estreito ou de graduação) | "C" (contexto regional),
- "l": linha temática curta, uma de: "Patrimônio e cidade", "Natureza e águas", "Imigrações", "Fé e patrimônio", "Povos indígenas", "Sabores e saberes", "Educação e escola", "Memória negra", "Memória e conflitos", "Trabalho e ferrovia", "Caminho das Tropas",
+ "linha": ID canônico obrigatório, um de: "povos-originarios", "memoria-negra", "rotas-historicas", "imigracoes-migracoes", "natureza-aguas", "sabores-saberes", "patrimonio-fe", "educacao-escola", "memoria-conflitos",
+ "sublinha": detalhe temático curto opcional (ex.: "Indicações Geográficas", "Patrimônio ferroviário", "Sistema faxinal"),
  "pt": lugar ou tema que o trabalho mostra ("leitura de contexto (sem ponto no mapa)" se não houver lugar),
  "s": "pronto" (você leu o resumo ou o texto e ele trata do município) | "complementar" (útil mas mais fraco: graduação, regional, só metadados lidos) | "conferir" (não conseguiu abrir o texto, só a página de registro),
  "escopo": "municipio" | "regiao",
