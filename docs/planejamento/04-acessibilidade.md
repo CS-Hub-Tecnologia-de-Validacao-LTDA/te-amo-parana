@@ -1,6 +1,6 @@
 # 04 · Acessibilidade do site e dos lugares
 
-Estado: planejada. Já no ar: link "Pular para o conteúdo" em todas as páginas (PR #48), `lang="pt-BR"`, texto alternativo na maioria das imagens, estilo de foco visível.
+Estado: parte técnica e estrutura concluídas em 14/12/2026 (PR #57 — medição em `medicoes/a11y-2026-12-14.md`, fonte 16px e ≥0,8rem, contraste, `prefers-reduced-motion`, `prefers-contrast`, barra persistente Alto contraste + A/A+/A++ + VLibras sob demanda conforme D3, teclado e `aria-live` no mapa, `/acessibilidade/`, campo estruturado `acessibilidade` e `tests/acessibilidade.test.mjs`). Filtro "Com informação de acessibilidade" entra na frente 08; preenchimento contínuo até 150 fichas segue com as fontes da frente 03.
 
 ## Objetivo
 

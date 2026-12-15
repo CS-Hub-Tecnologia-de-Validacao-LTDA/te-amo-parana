@@ -48,6 +48,13 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
     const mains = html.match(/<main\b/g) || [];
     assert.equal(mains.length, 1, `Esperado exatamente 1 <main> em ${loc}, encontrado ${mains.length}`);
 
+    assert.ok(html.includes('pular-conteudo'), `Link pular para o conteúdo ausente em ${loc}`);
+    assert.ok(html.includes('barra-a11y'), `Barra de acessibilidade ausente em ${loc}`);
+
+    for (const imgTag of html.matchAll(/<img\b([^>]*)>/gi)) {
+      assert.ok(/\balt\s*=/i.test(imgTag[1]), `Imagem sem alt em ${loc}: ${imgTag[0].slice(0, 80)}`);
+    }
+
     const jsonLdMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     assert.ok(jsonLdMatch, `JSON-LD ausente em ${loc}`);
     const parsed = JSON.parse(jsonLdMatch[1]);
@@ -98,7 +105,7 @@ test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /rotei
 test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
   assert.equal(redeParana.cidades.length, 145);
   assert.equal(redeParana.territorios.length, 18);
-  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/agenda-2030/', '/sobre/', '/aula/passeio/']) {
+  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/aula/passeio/']) {
     assert.ok(existsSync(`dist${p}index.html`), `Hub ausente: ${p}`);
   }
 

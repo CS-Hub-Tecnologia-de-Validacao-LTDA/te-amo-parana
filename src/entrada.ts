@@ -6,9 +6,13 @@ import { registrarUsoNcs } from './lib/usoNcs';
 import '@fontsource/fraunces/latin-700.css';
 import '@fontsource/ibm-plex-mono/latin-500.css';
 import './styles/capa.css';
+import './styles/acessibilidade.css';
 import './styles/passeios.css';
+import { montarBarraAcessibilidade } from './lib/a11yBarra';
 import { montarPasseios } from './passeios';
 import './styles/quarto-ano.css';
+
+montarBarraAcessibilidade();
 
 // Telemetria agregada sem cookies / sem PII para a NCS (somente sob ncs.org.br)
 registrarUsoNcs('abriu', 'sessao');

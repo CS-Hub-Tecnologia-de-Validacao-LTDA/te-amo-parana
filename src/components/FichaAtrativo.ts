@@ -12,6 +12,7 @@ import {
 } from '../data/catalogo';
 import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
+import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
 import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
@@ -99,16 +100,18 @@ function formatarCidadeRegiao(cidade: string, regiaoCurta: string): string {
 }
 
 function renderBlocoDetalhes(d: AtrativoDetalhe, modoLeitura = false): string {
-  const temFonteAcess = Boolean(d.acessibilidadeFonte && d.acessibilidade);
-  const textoAcessLimpo = (d.acessibilidade || '').trim();
-  const jaPedeConfirmar = /confirm|verif|consult/i.test(textoAcessLimpo);
+  const ac = formatarAcessibilidadeTexto(d);
+  const temFonteAcess = ac.temFonte;
+  const textoAcess = ac.partes.join(' ');
+  const jaPedeConfirmar = /confirm|consult/i.test(textoAcess);
+  const dataFmt = ac.data ? `, ${ac.data.split('-').reverse().join('/')}` : '';
   const htmlAcess = temFonteAcess
-    ? `${escapeHtml(textoAcessLimpo)} <em>(fonte: ${escapeHtml(d.acessibilidadeFonte!)})</em>`
-    : textoAcessLimpo
+    ? `${escapeHtml(textoAcess)} <em>(fonte: ${escapeHtml(ac.fonte)}${escapeHtml(dataFmt)})</em>`
+    : textoAcess
       ? jaPedeConfirmar
-        ? `${escapeHtml(textoAcessLimpo)} (informação não conferida em campo).`
-        : `${escapeHtml(textoAcessLimpo)} — informação não conferida; confirme antes de ir.`
-      : 'Informação não conferida; confirme com o local antes de ir.';
+        ? `${escapeHtml(textoAcess)}`
+        : `${escapeHtml(textoAcess)} — confirmar condições de acesso antes de ir.`
+      : 'Confirmar condições de acesso antes de ir.';
 
   return `
     ${

@@ -21,7 +21,7 @@
 .bil-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.8rem 2.2rem}
 .bil-lista article{display:flex;flex-direction:column;filter:drop-shadow(0 5px 4px #5f351a17)}
 .bil-lista article[hidden]{display:none}
-.bil-lista .credito{font-size:.69rem;margin-top:.65rem}
+.bil-lista .credito{font-size:0.8rem;margin-top:.65rem}
 .bil-cartao{display:flex;flex-direction:column;background:var(--creme) var(--grana);flex:1;box-shadow:inset 0 0 0 1px #562d191c}
 .bil-mini,.bil-foto{overflow:hidden;display:grid;place-items:center;color:var(--sol);background:var(--sombra) var(--grana)}
 .bil-mini{aspect-ratio:1.78;margin:.6rem .6rem 0}
@@ -85,7 +85,7 @@
   .bil-pauta{padding:1.6rem 1rem;font-size:1.7rem;background:repeating-linear-gradient(transparent 0 calc(1.2em - 1px),var(--fio) calc(1.2em - 1px) 1.2em) 0 1.6rem,var(--creme) var(--grana)}
   .bil-pauta .bil-letra{font-size:inherit;line-height:1.2;margin:0}
   .bil-postal img{display:block;width:100%;height:auto;max-height:17rem;object-fit:contain}
-  .bil-postal figcaption{padding:.5rem .2rem 0;font:500 .78rem/1.6 var(--legenda)}
+  .bil-postal figcaption{padding:.5rem .2rem 0;font:500 0.8rem/1.6 var(--legenda)}
   .bil-letra{display:block;margin-bottom:.35rem;color:var(--acento);font:600 1.55rem/1.05 var(--mao)}
   #edicao .bil-postal figcaption a{display:inline-block;min-height:24px;text-decoration:underline}
   .bil-postal p{font:400 1.12rem/1.5 Georgia,serif}
@@ -105,8 +105,8 @@
 }
 @media screen and (max-width:970px){.bil-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media screen and (max-width:720px){
-  .bil-topo{min-height:60px;font-size:.75rem}
-  .bil-inicio p{font-size:.73rem}
+  .bil-topo{min-height:60px;font-size:0.8rem}
+  .bil-inicio p{font-size:0.8rem}
   #edicao .bil-filtro{margin-bottom:1.6rem}
   .bil-filtro [role=group]{gap:0 1rem}
   .bil-lista{grid-template-columns:1fr;gap:1.9rem}
@@ -116,7 +116,7 @@
   .bil-dados{padding:.85rem .85rem .85rem .45rem}
   .bil-dados .bil-talao:before{display:none}
   .bil-dados .bil-talao:after{right:-1.47rem}
-  .bil-dados .bil-talao,.bil-dados>span{font-size:.74rem;gap:.2rem}
+  .bil-dados .bil-talao,.bil-dados>span{font-size:0.8rem;gap:.2rem}
   .bil-dados .bil-talao{padding-bottom:.55rem}
   #edicao .bil-dados h2{font-size:clamp(1.32rem,5.9vw,2rem)}
   .bil-lista .credito{margin-top:.4rem}

@@ -80,7 +80,7 @@
   background: rgba(27, 94, 66, 0.92);
   border: 1px solid rgba(229, 185, 92, 0.45);
   color: #f6f1e7;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -99,7 +99,7 @@
 
 .xr-subtitulo {
   margin: 2px 0 0;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: rgba(246, 241, 231, 0.86);
   white-space: nowrap;
   overflow: hidden;
@@ -124,7 +124,7 @@
   background: rgba(15, 32, 24, 0.88);
   color: #f6f1e7;
   font-family: inherit;
-  font-size: 0.79rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease;
@@ -213,7 +213,7 @@
 }
 
 .xr-pilotos-label {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: rgba(246, 241, 231, 0.72);
   text-transform: uppercase;
@@ -233,7 +233,7 @@
   background: rgba(15, 32, 24, 0.84);
   color: #f6f1e7;
   font-family: inherit;
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
@@ -277,7 +277,7 @@
   background: #13291f;
   color: #fffdf8;
   font-family: inherit;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   flex: 0 0 auto;
@@ -311,7 +311,7 @@
   border-radius: 999px;
   background: rgba(15, 32, 24, 0.85);
   border: 1px solid rgba(246, 241, 231, 0.18);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: #e5b95c;
   min-width: 68px;
   text-align: center;
@@ -344,7 +344,7 @@
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: rgba(246, 241, 231, 0.84);
   border-top: 1px solid rgba(246, 241, 231, 0.12);
   padding-top: 6px;
@@ -383,7 +383,7 @@
   background: rgba(14, 31, 23, 0.9);
   color: #fffdf8;
   font-family: inherit;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.42);
@@ -451,7 +451,7 @@
 
 .xr-hotspot-meta {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -498,7 +498,7 @@
   background: #1b5e42;
   color: #fffdf8;
   font-family: inherit;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -598,7 +598,7 @@
 
 .xr-shell[data-cardboard='true'] .xr-hotspot-pin {
   padding: 4px 8px;
-  font-size: 0.66rem;
+  font-size: 0.8rem;
   max-width: 150px;
 }
 
@@ -626,7 +626,7 @@
 }
 
 .xr-hotspot-eye .xr-hotspot-card p {
-  font-size: 0.73rem;
+  font-size: 0.8rem;
 }
 
 /* Fallback Panorâmico 2D (dispositivos sem WebGL) */
@@ -695,12 +695,12 @@
   display: flex;
   flex-direction: column;
   gap: 2px;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
 }
 
 .xr-2d-card figcaption span {
   color: rgba(246, 241, 231, 0.72);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
 }
 
 .xr-2d-hotspots {
@@ -724,7 +724,7 @@
 
 .xr-2d-hs p {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   line-height: 1.45;
   color: rgba(246, 241, 231, 0.88);
 }
@@ -751,7 +751,7 @@
     min-height: 40px;
     padding: 0 9px;
     gap: 4px;
-    font-size: 0.71rem;
+    font-size: 0.8rem;
   }
 
   .xr-btn-fechar {

@@ -23,8 +23,19 @@ import { cidadeSlug } from './bussola.mjs';
 import { ehCidadeRegional, resumoCidadesRedeTexto } from '../src/lib/segundoNivel.ts';
 import assert from 'node:assert/strict';
 
-// Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo.
-const PULAR = '<a class="pular-conteudo" href="#edicao">Pular para o conteúdo</a>';
+// Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo + barra de acessibilidade.
+const PULAR = `<a class="pular-conteudo" href="#edicao">Pular para o conteúdo</a>
+<nav class="barra-a11y" aria-label="Recursos de acessibilidade">
+  <div class="barra-a11y-grupo" role="group" aria-label="Tamanho da fonte">
+    <button type="button" data-a11y-fonte="0" aria-label="Fonte tamanho padrão" aria-pressed="true">A</button>
+    <button type="button" data-a11y-fonte="1" aria-label="Aumentar fonte (nível 1)" aria-pressed="false">A+</button>
+    <button type="button" data-a11y-fonte="2" aria-label="Aumentar fonte (nível 2)" aria-pressed="false">A++</button>
+  </div>
+  <button type="button" data-a11y-contraste aria-pressed="false">Alto contraste</button>
+  <button type="button" data-a11y-libras aria-pressed="false" title="Carregar tradutor oficial VLibras sob demanda">Libras</button>
+  <a href="${BASE}/acessibilidade/">Acessibilidade</a>
+  <span class="barra-a11y-status" role="status" aria-live="polite"></span>
+</nav>`;
 
 const ler = n => JSON.parse(readFileSync('src/data/' + n + '.json', 'utf8'));
 const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -56,7 +67,7 @@ async function publicar(
   foto,
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null } = {},
 ) {
-  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'agenda-2030', 'sobre'].includes(tipo) && slug === '';
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'agenda-2030', 'sobre', 'acessibilidade'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
   const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');

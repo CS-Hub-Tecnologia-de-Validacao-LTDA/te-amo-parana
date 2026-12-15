@@ -332,11 +332,13 @@ export function jsonLdPaginaSimples({ titulo, descricao, url, tipo = 'WebPage', 
 }
 
 export function rodapeInstitucionalHtml(escuro = false) {
+  const tag = escuro ? 'div' : 'footer';
   const cls = escuro ? 'rt-ncs-rodape' : 'hub-rodape';
-  return `<div class="${cls}">
+  return `<${tag} class="${cls}">
     <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40), com metodologia editorial de Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
     <div class="hub-rodape-links">
       <a href="${BASE}/sobre/">Sobre o Atlas</a>
+      <a href="${BASE}/acessibilidade/">Acessibilidade</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030 (ODS)</a>
       <a href="${BASE}/escola/">Para a Escola</a>
       <a href="${BASE}/quarto-ano/rotulo/">4º Ano</a>
@@ -344,7 +346,7 @@ export function rodapeInstitucionalHtml(escuro = false) {
       <a href="${L2D_URL}">Londrina 2D ↗</a>
       <a href="${NCS_URL}relato-de-impacto">Relato de Impacto NCS ↗</a>
     </div>
-  </div>`;
+  </${tag}>`;
 }
 
 export function scriptJsonLd(obj) {

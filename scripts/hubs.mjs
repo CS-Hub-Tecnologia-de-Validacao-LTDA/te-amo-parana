@@ -494,6 +494,58 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     });
   }
 
+  // 6b. Hub /acessibilidade/ (Frente 04, passo 7)
+  {
+    const url = `${SITE_URL}/acessibilidade/`;
+    const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
+    const desc = 'Recursos de acessibilidade do Te Amo Paraná: alto contraste, aumento de texto, teclado, VLibras sob demanda e informações de acesso dos lugares.';
+    const det = ler('atrativos-detalhes');
+    const comFonte = Object.values(det).filter(d => (d.acessibilidade && typeof d.acessibilidade === 'object' && d.acessibilidade.fonte) || d.acessibilidadeFonte).length;
+
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Acessibilidade · WCAG 2.1 AA · Leitura e Teclado</span>
+        <h1>Acessibilidade no Te Amo Paraná</h1>
+        <p class="hub-lead">Este guia foi construído para ser lido com teclado, leitor de tela, alto contraste, fonte ampliada e tradutor VLibras sob demanda — em celular ou computador, sem exigir cadastro.</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os lugares em lista</a>
+          <a class="hub-btn-sec" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Acessibilidade — Te Amo Paraná')}">Pedir ajuda ou sugerir melhoria</a>
+        </div>
+      </header>
+      <section aria-label="Recursos de navegação do site">
+        <h2>Recursos disponíveis em todas as páginas</h2>
+        <ul class="hub-lista">
+          <li><strong>Pular para o conteúdo</strong><span>Ao pressionar Tab no topo de qualquer página, o primeiro link leva direto ao conteúdo principal.</span></li>
+          <li><strong>Alto contraste e tamanho de fonte (A, A+, A++)</strong><span>A barra no topo ajusta o contraste e o tamanho do texto, lembrando sua escolha entre todas as páginas do guia. O site também respeita as preferências do sistema (<code>prefers-contrast</code> e <code>prefers-reduced-motion</code>).</span></li>
+          <li><strong>Tradução em Libras (VLibras sob demanda)</strong><span>O botão <em>Libras</em> na barra carrega o widget oficial do governo federal somente quando você clicar, evitando peso extra para quem não precisa.</span></li>
+          <li><strong>Mapa acessível por teclado e lista alternativa</strong><span>No mapa interativo, foque o mapa com Tab e use as setas ← e → para percorrer os lugares visíveis (Enter abre a ficha). Quem preferir pode usar o link <em>Ver estes lugares em lista</em> ou abrir <a href="${BASE}/lugares/">a lista completa de lugares</a>.</span></li>
+        </ul>
+      </section>
+      <section aria-label="Acessibilidade física dos lugares">
+        <h2>Informações de acessibilidade dos lugares</h2>
+        <p>Hoje ${comFonte} fichas trazem informações de acessibilidade descritas a partir de fonte oficial ou resposta escrita do próprio espaço. Onde não há fonte conferida, o guia avisa claramente para confirmar as condições de acesso antes de ir — nunca presumimos acessibilidade sem fonte.</p>
+      </section>
+      <section aria-label="Como pedir ajuda ou corrigir">
+        <h2>Encontrou alguma barreira?</h2>
+        <p>Escreva para <a href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Relato de acessibilidade — Te Amo Paraná')}">contato@ncs.org.br</a> informando o endereço da página e a dificuldade encontrada.</p>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Acessibilidade no Te Amo Paraná',
+      descricao: desc,
+      url,
+      tipo: 'WebPage',
+    });
+    await publicar('acessibilidade', '', 'Acessibilidade  /  NCS', 'Acessibilidade no Te Amo Paraná', desc, 'WCAG 2.1 AA · Teclado · Libras', capa, {
+      html,
+      estilo,
+      jsonLd,
+    });
+  }
+
   // 7. Promover 10 /aula/<id>/ de stubs SPA para páginas SSG ricas (LearningResource)
   for (const [idx, a] of aulas.entries()) {
     const prox = aulas[(idx + 1) % aulas.length];
