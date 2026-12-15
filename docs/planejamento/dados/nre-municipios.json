@@ -1,0 +1,2004 @@
+{
+  "fonte": "Secretaria de Estado da Educação do Paraná (SEED-PR) — 32 Núcleos Regionais de Educação (páginas /municipios-instituicoes-ensino)",
+  "urlBase": "https://www.educacao.pr.gov.br/",
+  "lidoEm": "2026-12-14",
+  "totalNres": 32,
+  "totalMunicipios": 399,
+  "municipios": {
+    "Abatiá": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Adrianópolis": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Agudos do Sul": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Almirante Tamandaré": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Altamira do Paraná": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Alto Paraíso": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Alto Paraná": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Alto Piquiri": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Altônia": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Alvorada do Sul": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Amaporã": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ampére": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Anahy": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Andirá": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ângulo": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Antonina": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Antônio Olinto": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Apucarana": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Arapongas": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Arapoti": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Arapuã": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Araruna": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Araucária": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ariranha do Ivaí": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Assaí": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Assis Chateaubriand": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Astorga": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Atalaia": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Balsa Nova": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bandeirantes": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Barbosa Ferraz": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Barra do Jacaré": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Barracão": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bela Vista da Caroba": {
+      "nre": "NRE Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bela Vista do Paraíso": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bituruna": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Boa Esperança": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Boa Esperança do Iguaçu": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Boa Ventura de São Roque": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Boa Vista da Aparecida": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bocaiúva do Sul": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bom Jesus do Sul": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bom Sucesso": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Bom Sucesso do Sul": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Borrazópolis": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Braganey": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Brasilândia do Sul": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cafeara": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cafelândia": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cafezal do Sul": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Califórnia": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cambará": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cambé": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cambira": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campina da Lagoa": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campina do Simão": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campina Grande do Sul": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campo Bonito": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campo do Tenente": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campo Largo": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campo Magro": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Campo Mourão": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cândido de Abreu": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Candói": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cantagalo": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Capanema": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Capitão Leônidas Marques": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Carambeí": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Carlópolis": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cascavel": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Castro": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Catanduvas": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Centenário do Sul": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cerro Azul": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Céu Azul": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Chopinzinho": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cianorte": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cidade Gaúcha": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Clevelândia": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Colombo": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Colorado": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Congonhinhas": {
+      "nre": "NRE Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Conselheiro Mairinck": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Contenda": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Corbélia": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cornélio Procópio": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Coronel Domingos Soares": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Coronel Vivida": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Corumbataí do Sul": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cruz Machado": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cruzeiro do Iguaçu": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cruzeiro do Oeste": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cruzeiro do Sul": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Cruzmaltina": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Curitiba": {
+      "nre": "Curitiba",
+      "slug": "curitiba",
+      "url": "https://nrecuritiba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Curiúva": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Diamante D'Oeste": {
+      "nre": "NRE Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Diamante do Norte": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Diamante do Sul": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Dois Vizinhos": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Douradina": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Doutor Camargo": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Doutor Ulysses": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Enéas Marques": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Engenheiro Beltrão": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Entre Rios do Oeste": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Esperança Nova": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Espigão Alto do Iguaçu": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Farol": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Faxinal": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Fazenda Rio Grande": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Fênix": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Fernandes Pinheiro": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Figueira": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Flor da Serra do Sul": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Floraí": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Floresta": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Florestópolis": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Flórida": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Formosa do Oeste": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Foz do Iguaçu": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Foz do Jordão": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Francisco Alves": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Francisco Beltrão": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "General Carneiro": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Godoy Moreira": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Goioerê": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Goioxim": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Grandes Rios": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaíra": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guairaçá": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guamiranga": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guapirama": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaporema": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaraci": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaraniaçu": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guarapuava": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaraqueçaba": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Guaratuba": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Honório Serpa": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ibaiti": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ibema": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ibiporã": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Icaraíma": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Iguaraçu": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Iguatu": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Imbaú": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Imbituva": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Inácio Martins": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Inajá": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Indianópolis": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ipiranga": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Iporã": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Iracema do Oeste": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Irati": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Iretama": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itaguajé": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itaipulândia": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itambaracá": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itambé": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itapejara d'Oeste": {
+      "nre": "NRE Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itaperuçu": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Itaúna do Sul": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ivaí": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ivaiporã": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ivaté": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ivatuba": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jaboti": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jacarezinho": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jaguapitã": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jaguariaíva": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jandaia do Sul": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Janiópolis": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Japira": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Japurá": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jardim Alegre": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jardim Olinda": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jataizinho": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jesuítas": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Joaquim Távora": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jundiaí do Sul": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Juranda": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Jussara": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Kaloré": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lapa": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Laranjal": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Laranjeiras do Sul": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Leópolis": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lidianópolis": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lindoeste": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Loanda": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lobato": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Londrina": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Luiziana": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lunardelli": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Lupionópolis": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mallet": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mamborê": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mandaguaçu": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mandaguari": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mandirituba": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Manfrinópolis": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mangueirinha": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Manoel Ribas": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marechal Cândido Rondon": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Maria Helena": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marialva": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marilândia do Sul": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marilena": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mariluz": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Maringá": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mariópolis": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Maripá": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marmeleiro": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marquinho": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Marumbi": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Matelândia": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Matinhos": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mato Rico": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mauá da Serra": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Medianeira": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mercedes": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Mirador": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Miraselva": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Missal": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Moreira Sales": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Morretes": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Munhoz de Melo": {
+      "nre": "NRE Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nossa Senhora das Graças": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Aliança do Ivaí": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova América da Colina": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Aurora": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Cantu": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Esperança": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Esperança do Sudoeste": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Fátima": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Laranjeiras": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Londrina": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Olímpia": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Prata do Iguaçu": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Santa Bárbara": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Santa Rosa": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Nova Tebas": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Novo Itacolomi": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ortigueira": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ourizona": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ouro Verde do Oeste": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paiçandu": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Palmas": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Palmeira": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Palmital": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Palotina": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paraíso do Norte": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paranacity": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paranaguá": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paranapoema": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paranavaí": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pato Bragado": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pato Branco": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paula Freitas": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Paulo Frontin": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Peabiru": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Perobal": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pérola": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pérola d'Oeste": {
+      "nre": "NRE Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Piên": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pinhais": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pinhal de São Bento": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pinhalão": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pinhão": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Piraí do Sul": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Piraquara": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pitanga": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pitangueiras": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Planaltina do Paraná": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Planalto": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ponta Grossa": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pontal do Paraná": {
+      "nre": "Paranaguá",
+      "slug": "paranagua",
+      "url": "https://nreparanagua.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Porecatu": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Porto Amazonas": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Porto Barreiro": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Porto Rico": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Porto Vitória": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Prado Ferreira": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Pranchita": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Presidente Castelo Branco": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Primeiro de Maio": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Prudentópolis": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quarto Centenário": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quatiguá": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quatro Barras": {
+      "nre": "NRE Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quatro Pontes": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quedas do Iguaçu": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Querência do Norte": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quinta do Sol": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Quitandinha": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ramilândia": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rancho Alegre": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rancho Alegre D'Oeste": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Realeza": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rebouças": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Renascença": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Reserva": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Reserva do Iguaçu": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ribeirão Claro": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ribeirão do Pinhal": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Azul": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Bom": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Bonito do Iguaçu": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Branco do Ivaí": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Branco do Sul": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rio Negro": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rolândia": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Roncador": {
+      "nre": "Campo Mourão",
+      "slug": "campomourao",
+      "url": "https://nrecampomourao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rondon": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Rosário do Ivaí": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sabáudia": {
+      "nre": "Apucarana",
+      "slug": "apucarana",
+      "url": "https://nreapucarana.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Salgado Filho": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Salto do Itararé": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Salto do Lontra": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Amélia": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Cecília do Pavão": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Cruz de Monte Castelo": {
+      "nre": "NRE Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Fé": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Helena": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Inês": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Isabel do Ivaí": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Izabel do Oeste": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Lúcia": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Maria do Oeste": {
+      "nre": "Pitanga",
+      "slug": "pitanga",
+      "url": "https://nrepitanga.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Mariana": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Mônica": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Tereza do Oeste": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santa Terezinha de Itaipu": {
+      "nre": "NRE Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santana do Itararé": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santo Antônio da Platina": {
+      "nre": "Jacarezinho",
+      "slug": "jacarezinho",
+      "url": "https://nrejacarezinho.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santo Antônio do Caiuá": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santo Antônio do Paraíso": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santo Antônio do Sudoeste": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Santo Inácio": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Carlos do Ivaí": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Jerônimo da Serra": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São João": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São João do Caiuá": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São João do Ivaí": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São João do Triunfo": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Jorge d'Oeste": {
+      "nre": "Dois Vizinhos",
+      "slug": "doisvizinhos",
+      "url": "https://nredoisvizinhos.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Jorge do Ivaí": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Jorge do Patrocínio": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São José da Boa Vista": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São José das Palmeiras": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São José dos Pinhais": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Manoel do Paraná": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Mateus do Sul": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Miguel do Iguaçu": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Pedro do Iguaçu": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Pedro do Ivaí": {
+      "nre": "Ivaiporã",
+      "slug": "ivaipora",
+      "url": "https://nreivaipora.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Pedro do Paraná": {
+      "nre": "Loanda",
+      "slug": "loanda",
+      "url": "https://nreloanda.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Sebastião da Amoreira": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "São Tomé": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sapopema": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sarandi": {
+      "nre": "Maringá",
+      "slug": "maringa",
+      "url": "https://nremaringa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Saudade do Iguaçu": {
+      "nre": "NRE Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sengés": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Serranópolis do Iguaçu": {
+      "nre": "Foz do Iguaçu",
+      "slug": "fozdoiguacu",
+      "url": "https://nrefozdoiguacu.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sertaneja": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sertanópolis": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Siqueira Campos": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Sulina": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tamarana": {
+      "nre": "Londrina",
+      "slug": "londrina",
+      "url": "https://nrelondrina.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tamboara": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tapejara": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tapira": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Teixeira Soares": {
+      "nre": "Irati",
+      "slug": "irati",
+      "url": "https://nreirati.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Telêmaco Borba": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Terra Boa": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Terra Rica": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Terra Roxa": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tibagi": {
+      "nre": "Ponta Grossa",
+      "slug": "pontagrossa",
+      "url": "https://nrepontagrossa.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tijucas do Sul": {
+      "nre": "Área Metropolitana Sul",
+      "slug": "ams",
+      "url": "https://nreams.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Toledo": {
+      "nre": "Toledo",
+      "slug": "toledo",
+      "url": "https://nretoledo.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tomazina": {
+      "nre": "Ibaiti",
+      "slug": "ibaiti",
+      "url": "https://nreibaiti.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Três Barras do Paraná": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tunas do Paraná": {
+      "nre": "Área Metropolitana Norte",
+      "slug": "amn",
+      "url": "https://nreamn.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tuneiras do Oeste": {
+      "nre": "Cianorte",
+      "slug": "cianorte",
+      "url": "https://nrecianorte.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Tupãssi": {
+      "nre": "Assis Chateaubriand",
+      "slug": "assischateaubriand",
+      "url": "https://nreassischateaubriand.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Turvo": {
+      "nre": "Guarapuava",
+      "slug": "guarapuava",
+      "url": "https://nreguarapuava.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ubiratã": {
+      "nre": "Goioerê",
+      "slug": "goioere",
+      "url": "https://nregoioere.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Umuarama": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "União da Vitória": {
+      "nre": "União da Vitória",
+      "slug": "uniaodavitoria",
+      "url": "https://nreuniaodavitoria.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Uniflor": {
+      "nre": "Paranavaí",
+      "slug": "paranavai",
+      "url": "https://nreparanavai.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Uraí": {
+      "nre": "Cornélio Procópio",
+      "slug": "cornelioprocopio",
+      "url": "https://nrecornelioprocopio.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Ventania": {
+      "nre": "Telêmaco Borba",
+      "slug": "telemacoborba",
+      "url": "https://nretelemacoborba.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Vera Cruz do Oeste": {
+      "nre": "Cascavel",
+      "slug": "cascavel",
+      "url": "https://nrecascavel.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Verê": {
+      "nre": "Francisco Beltrão",
+      "slug": "franciscobeltrao",
+      "url": "https://nrefranciscobeltrao.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Virmond": {
+      "nre": "Laranjeiras do Sul",
+      "slug": "laranjeirasdosul",
+      "url": "https://nrelaranjeirasdosul.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Vitorino": {
+      "nre": "Pato Branco",
+      "slug": "patobranco",
+      "url": "https://nrepatobranco.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Wenceslau Braz": {
+      "nre": "Wenceslau Braz",
+      "slug": "wenceslaubraz",
+      "url": "https://nrewenceslaubraz.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    },
+    "Xambrê": {
+      "nre": "Umuarama",
+      "slug": "umuarama",
+      "url": "https://nreumuarama.educacao.pr.gov.br/municipios-instituicoes-ensino"
+    }
+  }
+}
