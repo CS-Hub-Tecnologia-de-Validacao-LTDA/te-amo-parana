@@ -65,7 +65,7 @@ Atualize a coluna "Estado" no mesmo PR que fechar a tarefa: `aberta`, `em PR #N`
 | T2.2 a T2.10 | Lotes L1 a L9 da segunda pesquisa | `src/data/eixos-escola.json`, `acervo-academico.json` | T2.1, T3.1 | L1–L5 feitas (#135, #138, #141, #143, #150); L6–L9 abertas |
 | T3.1 | 37 pesquisas sem pertinência | `src/data/eixos-escola.json` | — | feita (#134) |
 | T3.2a–c | Lista 02b em 3 lotes (A–F, G–O, P–Z) | `src/data/eixos-escola.json` | T3.1 | T3.2a–b feitas (#137, #145); T3.2c aberta |
-| T3.3a–e | Sublinhas de `patrimonio-fe` em 5 lotes por eixo | `src/data/eixos-escola.json` | T3.1 | T3.3a–b feitas (#140, #153); T3.3c em PR; T3.3d–e abertas |
+| T3.3a–e | Sublinhas de `patrimonio-fe` em 5 lotes por eixo | `src/data/eixos-escola.json` | T3.1 | T3.3a–c feitas (#140, #153, #154); T3.3d em PR; T3.3e aberta |
 | T4.1 a T4.9 | Leituras das cidades de cada lote da F2 | `src/data/leituras-cidades.json` | lote da F2 | T4.1–T4.4 feitas (#136, #139, #142, #144); T4.5–T4.9 abertas |
 | T5.1, T5.2 | Busca nos 22 fora, em 2 lotes | `docs/planejamento/dados/sem-pesquisa-suficiente.csv` e, se entrar, dados | L9 | aberta |
 | T6.1 a T6.3 | Mapa, fotos e acessibilidade com fonte pública | `src/data/atrativos*.json`, `fotos.json` | F2 | aberta |
