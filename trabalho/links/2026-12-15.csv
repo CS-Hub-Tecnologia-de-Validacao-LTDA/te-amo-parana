@@ -1,433 +1,579 @@
-url,status,erro,origens
-https://www.curitiba.pr.gov.br/noticias/o-que-voce-sabe-sobre-a-presenca-negra-em-curitiba-ciclo-de-debates-e-livro-contam/66211,403,,acervo-academico.json:$.destaques[9].url | atrativos-detalhes.json:$.cwb-sociedade-13-de-maio.fontes[1].url | eixos-escola.json:$.porCidade.Curitiba[7].u
-https://hdl.handle.net/1884/40923,0,fetch failed,acervo-academico.json:$.destaques[16].url | atrativos-detalhes.json:$.grq-superagui-salto-morato.fontes[0].url | eixos-escola.json:$.porCidade.Guaraqueçaba[0].u
-https://dialnet.unirioja.es/descarga/articulo/5965974.pdf,0,fetch failed,acervo-academico.json:$.destaques[30].url | atrativos-detalhes.json:$.pg-igreja-polacos.fontes[0].url | eixos-escola.json:$.porCidade.Ponta Grossa[1].u
-https://www.sescpr.com.br/unidades/sesc-paco-da-liberdade/,404,,atrativos-detalhes.json:$.cwb-paco-da-liberdade.fontes[0].url | atrativos.json:$[6].linkOficial
-https://catedraldelondrina.com.br/,0,fetch failed,atrativos-detalhes.json:$.lnd-catedral-londrina.fontes[0].url | atrativos.json:$[22].linkOficial
-https://www2.uepg.br/mcg/,0,fetch failed,atrativos-detalhes.json:$.pg-museu-campos-gerais.fontes[0].url | atrativos.json:$[48].linkOficial
-https://aphc.com.br/,403,,atrativos-detalhes.json:$.cmb-parque-historico-carambei.fontes[2].url | atrativos.json:$[54].linkOficial
-https://museu.sjp.pr.gov.br/dancas-folcloricas-polonez-e-krakowiak-patrimonios-imateriais-da-polonidade-apresentados-pelo-wawel-grupo-folclorico-polones-de-colonia-murici/,403,,atrativos-detalhes.json:$.sjp-colonia-murici.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[3].u | ficha-estudos.json:$.São José dos Pinhais[3].u
-https://www.suabios.com.br/,0,fetch failed,atrativos-detalhes.json:$.gpv-museu-entre-rios.fontes[0].url | atrativos.json:$[91].linkOficial
-https://repositorio.uem.br:8080/jspui/handle/1/4587,0,This operation was aborted,acervo-academico.json:$.destaques[2].url | atrativos-detalhes.json:$.cmr-parque-exposicoes-getulio-ferrari.fontes[0].url | eixos-escola.json:$.porCidade.Campo Mourão[0].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/viewFile/9451/5800,0,This operation was aborted,acervo-academico.json:$.destaques[14].url | eixos-escola.json:$.porCidade.Guarapuava[0].u | ficha-estudos.json:$.Guarapuava[0].u
-https://parquedaspedreiras.com.br/,0,This operation was aborted,atrativos-detalhes.json:$.cwb-opera-de-arame.fontes[0].url
-https://core.ac.uk/download/328070529.pdf,403,,atrativos-detalhes.json:$.tbg-museu-historico.fontes[0].url | eixos-escola.json:$.porCidade.Tibagi[1].u | ficha-estudos.json:$.Tibagi[1].u
-https://revistaeletronica.icmbio.gov.br/BioBR/article/download/1991/1370/11918,403,,atrativos-detalhes.json:$.grq-superagui-salto-morato.fontes[2].url | eixos-escola.json:$.porCidade.Guaraqueçaba[2].u | ficha-estudos.json:$.Guaraqueçaba[2].u
-https://repositorio.utfpr.edu.br/jspui/bitstream/1/21954/2/MD_ENSCIE_III_2012_62.pdf,0,fetch failed,atrativos-detalhes.json:$.pnh-parque-da-ciencia.fontes[1].url | eixos-escola.json:$.porCidade.Pinhais[9].u
-https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/Dnn/Dnn10807.htm,0,fetch failed,atrativos-detalhes.json:$.pal-rvs-campos-de-palmas.fontes[0].url | eixos-escola.json:$.porCidade.Palmas[7].u
-https://revistas.unipar.br/index.php/empresarial/article/download/513/468/1922,500,,atrativos-detalhes.json:$.mdg-cafe-mandaguari.fontes[1].url | eixos-escola.json:$.porCidade.Mandaguari[1].u | ficha-estudos.json:$.Mandaguari[1].u
-https://www3.unicentro.br/cedoc/,0,This operation was aborted,atrativos-detalhes.json:$.gpv-cedoc-unicentro.fontes[0].url
-https://repositoriocopia.utfpr.edu.br/jspui/bitstream/1/24728/2/museuscienciaseducacaoambiental.pdf,0,fetch failed,atrativos-detalhes.json:$.pnh-parque-da-ciencia.fontes[0].url | eixos-escola.json:$.porCidade.Pinhais[0].u | ficha-estudos.json:$.Pinhais[0].u
-https://seer.ufu.br/index.php/Observatorium/article/view/67790,0,This operation was aborted,atrativos-detalhes.json:$.cmr-estacao-cerrado.fontes[0].url | eixos-escola.json:$.porCidade.Campo Mourão[1].u | ficha-estudos.json:$.Campo Mourão[1].u
-https://periodicos.unicesumar.edu.br/index.php/revcesumar/article/download/1028/864,403,,atrativos-detalhes.json:$.ara-estacao-e-avenida.fontes[2].url | eixos-escola.json:$.porCidade.Arapongas[0].u | festas.json:$[95].pesquisa.u
-https://paranavai.unespar.edu.br/menu-principal/pesquisa/seminario-sobre-genero/anais-2024/resolveuid/1cfd79a4041f470fbd6fc3f224e622be,404,,atrativos-detalhes.json:$.pr-pescadores-rio-parana-leitura.fontes[2].url | eixos-escola.json:$.porCidade.Porto Rico[1].u | ficha-estudos.json:$.Porto Rico[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/80432?show=full,0,fetch failed,atrativos-detalhes.json:$.qbr-centro-quatro-barras.fontes[6].url | eixos-escola.json:$.porCidade.Quatro Barras[3].u
-https://repositorio.ufu.br/bitstream/123456789/20568/3/historiadostrabalhadores.pdf,0,This operation was aborted,atrativos-detalhes.json:$.loa-matriz-aparecida.fontes[0].url | eixos-escola.json:$.porCidade.Loanda[0].u | eixos-escola.json:$.porCidade.Paranavaí[3].u
-https://www.researchgate.net/publication/375369563_Novas_morfologias_do_espaco_metropolitano_de_Curitiba_a_partir_do_Municipio_de_Mandirituba_-PR,403,,atrativos-detalhes.json:$.mdt-centro-mandirituba.fontes[0].url | eixos-escola.json:$.porCidade.Fazenda Rio Grande[10].u | eixos-escola.json:$.porCidade.Mandirituba[6].u
-https://rima.ufrrj.br/jspui/bitstream/20.500.14407/17957/1/2017%20-%20Adriano%20de%20Almeida%20Forigo.pdf,0,fetch failed,atrativos-detalhes.json:$.prc-museu-jose-jabur.fontes[1].url | eixos-escola.json:$.porCidade.Porecatu[1].u | ficha-estudos.json:$.Porecatu[1].u
-https://www.bemparana.com.br/blog/metropole/post/entregue-a-revitalizacao-de-predio-tombado-pelo-estado-em-almirante-tamandare,403,,atrativos-detalhes.json:$.atm-antiga-prefeitura.fontes[1].url
-https://ead.uepg.br/geocultura/200001086-8400d84f9f/PAP1092.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Palmeira[9].u
-https://sidalc.net/search/Record/cat-unco-ar-30536/Holdings,403,,eixos-escola.json:$.porCidade.Maringá[19].u
-https://ibl.kb.nl/article/0000000140063//2/54,403,,eixos-escola.json:$.porCidade.Maringá[15].u
-https://lume.ufrgs.br/handle/10183/81371,0,fetch failed,eixos-escola.json:$.porCidade.Rolândia[13].u
-https://revistas.face.ufmg.br/index.php/mtr/article/download/5755/3078/23217,0,fetch failed,eixos-escola.json:$.porCidade.Jacarezinho[8].u | eixos-escola.json:$.porCidade.Santa Mariana[6].u
-https://portaltainacan.funarte.gov.br/periodicos/the-fandango-in-the-popular-culture-of-parana-state-people-origin-and-characterizationo-fandango-na-cultura-popular-paranaense-origem-e-caracterizacao,0,fetch failed,eixos-escola.json:$.porCidade.Guaraqueçaba[4].u | eixos-escola.json:$.porCidade.Paranaguá[10].u
-https://repositorio.icmbio.gov.br/handle/cecav/506,0,fetch failed,eixos-escola.json:$.porCidade.Colombo[5].u
-https://oalib-perpustakaan.upi.edu/Record/doab_20_500_12854_48515,0,fetch failed,eixos-escola.json:$.porCidade.Ponta Grossa[31].u
-https://teses.usp.br/teses/disponiveis/16/16133/tde-12062017-092906/en.php,400,,eixos-escola.json:$.porCidade.Curitiba[16].u
-https://dioceseunivitoria.org.br/2022/10/retorno-da-romaria-diocesana-acolhe-mais-de-2-mil-romeiros-em-rio-claro-do-sul,0,This operation was aborted,atrativos-detalhes.json:$.mlt-santuario-rosario-rio-claro.fontes[3].url
-https://fozdoiguacu.osbrasil.org.br/wp-content/uploads/sites/43/2022/02/Caderno-Foz-do-Iguacu-UNILA-e-OSB-FI.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Foz do Iguaçu[24].u
-https://unipar.br/documentos/702/Museu_historico_de_Cruzeiro_do_Oeste.pdf,0,This operation was aborted,atrativos-detalhes.json:$.cro-matriz-fatima.fontes[0].url | eixos-escola.json:$.porCidade.Cruzeiro do Oeste[4].u
-https://www.parquedaspedreiras.com.br/,0,This operation was aborted,atrativos.json:$[2].linkOficial
-https://pem.assis.unesp.br/index.php/pem/en/article/view/3584,0,This operation was aborted,eixos-escola.json:$.porCidade.Lapa[12].u
-https://www5.unioeste.br/portalunioeste/arq/files/GEFHEMP/01_-_Revolta_dos_Posserios_Sudoeste_do_Paran%C3%A1.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Francisco Beltrão[4].u
-https://iniciacaocientifica.unespar.edu.br/index.php/eaic/EAIC/paper/download/3076/979,0,fetch failed,eixos-escola.json:$.porCidade.Apucarana[4].u
-https://periodicos.fclar.unesp.br/rpge/article/view/10744,0,This operation was aborted,eixos-escola.json:$.porCidade.Maringá[11].u
-https://portaldeperiodicos.animaeducacao.com.br/index.php/memorare_grupep/article/download/1906/1401/4001,403,,eixos-escola.json:$.porCidade.Cambé[4].u | eixos-escola.json:$.porCidade.Ibiporã[7].u
-https://portalojs.assis.unesp.br/index.php/pem/en/article/view/3336,0,This operation was aborted,eixos-escola.json:$.porCidade.Maringá[13].u
-https://riut.utfpr.edu.br/jspui/bitstream/1/7013/1/areasverdesbairrocianorte.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Cianorte[10].u
-https://dspace.ufgd.edu.br/jspui/bitstream/123456789/209/1/DISSERTA%c3%87%c3%83O_MarciaMariaPereira.pdf,0,This operation was aborted,eixos-escola.json:$.porCidade.Maringá[22].u
-https://periodicos.ufpa.br/index.php/ncn/article/download/9187/8096,0,fetch failed,eixos-escola.json:$.porCidade.Assis Chateaubriand[5].u
-https://scielosp.org/pdf/sausoc/2018.v27n4/1081-1093/pt,403,,eixos-escola.json:$.porCidade.Piraquara[1].u
-https://old.scielo.br/pdf/rbh/v35n70/1806-9347-rbh-2015v35n70007.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Palmas[1].u | ficha-estudos.json:$.Palmas[1].u
-https://revistas.unal.edu.co/index.php/historelo/article/download/119078/96898/766830,404,,eixos-escola.json:$.porCidade.Ibaiti[9].u
-https://www.sumarios.org/node/95142,403,,eixos-escola.json:$.porCidade.Nova Londrina[4].u
-https://tede.ufrrj.br/jspui/handle/jspui/5767,0,fetch failed,eixos-escola.json:$.porCidade.Manoel Ribas[7].u
-https://www.teses.usp.br/teses/disponiveis/16/16133/tde-19092007-095642/es.php,400,,eixos-escola.json:$.porCidade.Rio Negro[0].u | ficha-estudos.json:$.Rio Negro[0].u
-https://www.uel.br/projetos/lenpes/pages/arquivos/2010%20-%20POLON%20Paulo%20Henrique.%20Artigo%20de%20Licenciatura.pdf,502,,eixos-escola.json:$.porCidade.Ibiporã[5].u
-https://revistas.ucm.es/index.php/REAA/es/article/view/37233,0,This operation was aborted,eixos-escola.json:$.porCidade.Curitiba[11].u
-https://cadernos.ensp.fiocruz.br/ojs/index.php/csp/article/view/4613,0,fetch failed,eixos-escola.json:$.porCidade.Japurá[1].u | ficha-estudos.json:$.Japurá[1].u
-https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/29076,403,,eixos-escola.json:$.porCidade.Campina do Simão[0].u | ficha-estudos.json:$.Campina do Simão[0].u
-https://www.unipar.br/documentos/1009/Intervencao_do_Cine_Teatro_Sete_Quedas_de_Guaira-PR.pdf,0,This operation was aborted,eixos-escola.json:$.porCidade.Guaíra[10].u
-https://repositorio.cruzeirodosul.edu.br/handle/123456789/3301,403,,eixos-escola.json:$.porCidade.Tijucas do Sul[1].u | ficha-estudos.json:$.Tijucas do Sul[1].u
-https://www.journals.ufrpe.br/index.php/geama/article/view/872,0,fetch failed,eixos-escola.json:$.porCidade.Nova Esperança do Sudoeste[2].u | ficha-estudos.json:$.Nova Esperança do Sudoeste[2].u
-https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html,403,,fontes.json:$[2].url
-https://oasisbr.ibict.br/vufind/Record/UEM-1_f1bf31f97c3a94bdada16ba52e9a9f00,503,,eixos-escola.json:$.porCidade.Amaporã[1].u | ficha-estudos.json:$.Amaporã[1].u
-https://www.curitiba.pr.gov.br/,403,,atrativos-detalhes.json:$.cwb-parque-tangua.fontes[0].url
-https://hdl.handle.net/1884/63264,0,fetch failed,acervo-academico.json:$.destaques[27].url | eixos-escola.json:$.porCidade.Paranaguá[1].u | ficha-estudos.json:$.Paranaguá[1].u
-https://ariel.pucsp.br/bitstream/handle/4221/1/Aida%20Franco%20de%20Lima.pdf,0,This operation was aborted,eixos-escola.json:$.porCidade.Cianorte[5].u
-https://dialnet.unirioja.es/descarga/articulo/5161821.pdf,0,fetch failed,atrativos-detalhes.json:$.mam-praca-das-flores.fontes[0].url | eixos-escola.json:$.porCidade.Goioerê[8].u | eixos-escola.json:$.porCidade.Mamborê[7].u
-https://www2.uepg.br/mcn/,0,fetch failed,atrativos-detalhes.json:$.pg-museu-ciencias-uepg.fontes[0].url
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2021-04/plano_de_arborizacao_urbana_de_ibaiti.pdf,404,,atrativos-detalhes.json:$.iba-praca-julio-farah.fontes[0].url | atrativos-detalhes.json:$.iba-pista-da-saude.fontes[0].url | eixos-escola.json:$.porCidade.Ibaiti[2].u
-https://museu.sjp.pr.gov.br/publicacoes/,403,,atrativos-detalhes.json:$.sjp-catedral-sao-jose.fontes[0].url | atrativos-detalhes.json:$.sjp-museu-atilio-rocco.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[7].u
-https://revistaeletronica.icmbio.gov.br/index.php/BioBR/article/download/1257/941/6093,403,,eixos-escola.json:$.porCidade.Guaíra[13].u
-https://core.ac.uk/download/328079024.pdf,403,,atrativos-detalhes.json:$.clg-parque-historico-mate.fontes[3].url | eixos-escola.json:$.porCidade.Campo Largo[8].u
-https://repositoriocopia.utfpr.edu.br/jspui/bitstream/1/34309/1/cartografiadecolonialmemoriagenero.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Pato Branco[2].u
-https://revistas.unipar.br/index.php/akropolis/article/view/4030,500,,atrativos-detalhes.json:$.umu-praca-santos-dumont.fontes[1].url | eixos-escola.json:$.porCidade.Umuarama[0].u | ficha-estudos.json:$.Umuarama[0].u
-https://periodicos.unicesumar.edu.br/index.php/rama/article/download/1474/1192,403,,eixos-escola.json:$.porCidade.Loanda[8].u
-https://periodicos.ufam.edu.br/index.php/revista-geonorte/article/download/1267/1150/,0,This operation was aborted,eixos-escola.json:$.porCidade.Terra Rica[1].u | ficha-estudos.json:$.Terra Rica[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/88442,0,fetch failed,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[10].url | eixos-escola.json:$.porCidade.Fênix[9].u | ficha-estudos.json:$.Fênix[3].u
-https://rima.ufrrj.br/jspui/handle/20.500.14407/10067?mode=simple,0,fetch failed,aulas.json:$[7].fontes[1].url | eixos-escola.json:$.porCidade.Pitanga[0].u | ficha-estudos.json:$.Pitanga[0].u
-https://periodicos.ifsul.edu.br/index.php/educarmais/article/view/2733,0,This operation was aborted,eixos-escola.json:$.porCidade.Ivaté[2].u | ficha-estudos.json:$.Ivaté[2].u
-https://ead.uepg.br/geocultura/200001357-e8a30e99d9/GEODIVERSIDADE%20NA%20ANaLISE%20HISTORICA%20DO%20CENTRO%20ANTIGO%20DE.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Ponta Grossa[33].u
-https://ppgsed.unespar.edu.br/arquivos/dissertacoes-1/resolveuid/f835a3d174994f53a43dfda8879324f4,500,,eixos-escola.json:$.porCidade.Apucarana[11].u
-https://campomourao.unespar.edu.br/editora/documentos/mudancas_socioambientais-compactado.pdf/@@download/file/mudancas_socioambientais-compactado.pdf,500,,eixos-escola.json:$.porCidade.Engenheiro Beltrão[0].u | ficha-estudos.json:$.Engenheiro Beltrão[0].u
-https://teses.usp.br/teses/disponiveis/16/16139/tde-18092015-154553/en.php,400,,eixos-escola.json:$.porCidade.Curitiba[22].u
-https://iniciacaocientifica.unespar.edu.br/index.php/eaic/iieaic/paper/download/3940/1446,0,fetch failed,eixos-escola.json:$.porCidade.Nova Aliança do Ivaí[1].u | ficha-estudos.json:$.Nova Aliança do Ivaí[1].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/view/49748/751375140714,0,This operation was aborted,acervo-academico.json:$.destaques[23].url | eixos-escola.json:$.porCidade.Maringá[1].u | ficha-estudos.json:$.Maringá[1].u
-https://prh.uem.br/pph/dissertacoes-e-teses/dissertacoes/arleto-pereira-rocha.pdf/@@download/file/ARL%C3%89TO%20PEREIRA%20ROCHA.pdf,0,This operation was aborted,eixos-escola.json:$.porCidade.Campo Mourão[5].u | eixos-escola.json:$.porCidade.Peabiru[3].u | eixos-escola.json:$.porCidade.Fênix[8].u
-https://riut.utfpr.edu.br/jspui/bitstream/1/20868/2/MD_EDUMTE_2014_2_102.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Loanda[1].u | ficha-estudos.json:$.Loanda[1].u
-https://www.histedbr.fe.unicamp.br/acer_histedbr/seminario/seminario9/PDFs/2.64.pdf,404,,eixos-escola.json:$.porCidade.Araucária[13].u
-https://www.curitiba.pr.gov.br/noticias/sagradas-gameleiras-da-praca-tiradentes-agora-sao-patrimonio-imaterial-de-curitiba/74979,403,,atrativos-detalhes.json:$.cwb-catedral-curitiba.fontes[1].url
-https://ppghp.unespar.edu.br/editais/trabalhos-de-conclusao/dissertacoes/dissertacao-ppghp-fabio-vedovato.pdf,404,,eixos-escola.json:$.porCidade.Campo Mourão[6].u
-https://hdl.handle.net/1884/83553,0,fetch failed,acervo-academico.json:$.destaques[34].url | eixos-escola.json:$.porCidade.Morretes[1].u | eixos-escola.json:$.porCidade.São José dos Pinhais[1].u
-https://dialnet.unirioja.es/descarga/articulo/7897795.pdf,0,fetch failed,atrativos-detalhes.json:$.mrl-porto-maringa.fontes[0].url | eixos-escola.json:$.porCidade.Loanda[2].u | eixos-escola.json:$.porCidade.São Pedro do Paraná[0].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_lauraceas_4_lauraceas_i_iii.pdf,404,,atrativos-detalhes.json:$.adr-pe-lauraceas-leitura.fontes[0].url | eixos-escola.json:$.porCidade.Adrianópolis[1].u | ficha-estudos.json:$.Adrianópolis[1].u
-https://www2.uepg.br/mcn/wp-content/uploads/sites/250/2026/04/arquivo-em-baixa-LIVRO-TROPEIRISMO-PAGINAS-ESPELHADAS-compactado.pdf,0,fetch failed,atrativos-detalhes.json:$.cst-matriz-santana.fontes[0].url | atrativos-detalhes.json:$.lpa-gruta-do-monge.fontes[0].url | eixos-escola.json:$.porCidade.Carambeí[11].u
-https://pem.assis.unesp.br/index.php/pem/en/article/view/3492,0,fetch failed,eixos-escola.json:$.porCidade.Ponta Grossa[35].u
-https://museu.sjp.pr.gov.br/casa-garibaldi-primeira-casa-comercial-de-sao-jose-dos-pinhais/,403,,atrativos-detalhes.json:$.sjp-casa-garibaldi-leitura.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[5].u
-https://core.ac.uk/download/328079368.pdf,403,,atrativos-detalhes.json:$.mtn-mercado-peixes.fontes[0].url | eixos-escola.json:$.porCidade.Matinhos[3].u
-https://repositorio.utfpr.edu.br/jspui/bitstream/1/8990/2/CT_COLET_2013_1_02.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Palmeira[14].u
-https://revistas.unipar.br/index.php/akropolis/article/download/2083/1808/7550,500,,atrativos-detalhes.json:$.plt-parque-estadual-sao-camilo.fontes[0].url | eixos-escola.json:$.porCidade.Palotina[1].u | ficha-estudos.json:$.Palotina[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/32412,0,fetch failed,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[11].url | eixos-escola.json:$.porCidade.Fênix[10].u | ficha-estudos.json:$.Fênix[4].u
-https://rima.ufrrj.br/jspui/handle/20.500.14407/9003,0,fetch failed,eixos-escola.json:$.porCidade.Santa Maria do Oeste[0].u | ficha-estudos.json:$.Santa Maria do Oeste[0].u
-https://ead.uepg.br/geocultura/200001615-c6869c77f8/Guilherme%20Scheid.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Tibagi[3].u
-https://unipar.br/documentos/1118/Revitalizacao_urbana_o_resgate_da_memoria_da_igrejinha_de_pedra.pdf,0,This operation was aborted,eixos-escola.json:$.porCidade.Guaíra[2].u | ficha-estudos.json:$.Guaíra[2].u
-https://teses.usp.br/teses/disponiveis/11/11142/tde-20191108-105927/en.php,400,,eixos-escola.json:$.porCidade.Bocaiúva do Sul[1].u | ficha-estudos.json:$.Bocaiúva do Sul[1].u
-https://riut.utfpr.edu.br/jspui/bitstream/1/28774/1/patiocabodito.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Pato Branco[9].u
-https://www.curitiba.pr.gov.br/noticias/parques-bosques-e-portais-conectam-o-visitante-com-as-origens-de-curitiba/64332,403,,atrativos-detalhes.json:$.cwb-memorial-africano.fontes[0].url
-https://hdl.handle.net/1884/46451,0,fetch failed,atrativos-detalhes.json:$.ant-centro-pilar.fontes[0].url | eixos-escola.json:$.porCidade.Antonina[6].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_cerrado_cap_iii_infgerais.pdf,404,,atrativos-detalhes.json:$.jgv-parque-estadual-cerrado.fontes[0].url | eixos-escola.json:$.porCidade.Jaguariaíva[2].u | ficha-estudos.json:$.Jaguariaíva[1].u
-https://oasisbr.ibict.br/vufind/Record/UFRGS-2_b1505a844a30b4b0a5bf3b2c5e25ac2f,503,,eixos-escola.json:$.porCidade.Paraíso do Norte[1].u | ficha-estudos.json:$.Paraíso do Norte[1].u
-https://www2.uepg.br//turismo/wp-content/uploads/sites/21/2019/08/FERNANDA-GABRIELLI-RODRIGUES.pdf,0,fetch failed,atrativos-detalhes.json:$.sqc-praca-gruta-lourdes.fontes[0].url | eixos-escola.json:$.porCidade.Siqueira Campos[3].u | ficha-estudos.json:$.Siqueira Campos[2].u
-https://museu.sjp.pr.gov.br/a-tecnica-do-retoque-de-imagem-manipulacao-e-branqueamento-na-fotografia-dos-seculos-xix-e-inicio-do-xx/,403,,eixos-escola.json:$.porCidade.São José dos Pinhais[11].u
-https://oasisbr.ibict.br/vufind/Record/UNIFEI_5c7a604335a3628e484da5014738c73c,0,This operation was aborted,eixos-escola.json:$.porCidade.Amaporã[3].u | ficha-estudos.json:$.Amaporã[3].u
-https://core.ac.uk/download/328077611.pdf,403,,eixos-escola.json:$.porCidade.Paranaguá[5].u
-https://repositorio.utfpr.edu.br/jspui/bitstream/1/20629/1/MD_EDUMTE_II_2014_89.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Toledo[18].u
-https://repositorio.uem.br:8080/jspui/handle/1/2947,0,This operation was aborted,eixos-escola.json:$.porCidade.Lapa[14].u
-https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/11344/9377,0,This operation was aborted,atrativos-detalhes.json:$.plm-colonia-witmarsum.fontes[0].url | eixos-escola.json:$.porCidade.Palmeira[2].u | ficha-estudos.json:$.Palmeira[2].u
-https://acervodigital.ufpr.br/handle/1884/37262,0,fetch failed,atrativos-detalhes.json:$.gtb-morro-do-cristo.fontes[0].url | eixos-escola.json:$.porCidade.Guaratuba[0].u | ficha-estudos.json:$.Guaratuba[0].u
-https://revistas.unipar.br/index.php/akropolis/article/download/6108/3689/22908,500,,eixos-escola.json:$.porCidade.Marechal Cândido Rondon[1].u | ficha-estudos.json:$.Marechal Cândido Rondon[1].u
-https://doi.org/10.5935/ambiencia.2016.04.15,0,This operation was aborted,atrativos-detalhes.json:$.pru-igreja-sao-josafat.fontes[0].url | atrativos-detalhes.json:$.pru-museu-do-milenio.fontes[1].url | eixos-escola.json:$.porCidade.Prudentópolis[2].u
-https://ead.uepg.br/geocultura/200001190-b1724b26d6/Palestra%20DIAMANTE%20do%20PARANA.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Tibagi[6].u
-https://ppghp.unespar.edu.br/repositorios/dissertacoes-defendidas/resolveuid/3cb3b96fb67d4197a5829de0f3c57911,500,,eixos-escola.json:$.porCidade.Mamborê[3].u | ficha-estudos.json:$.Mamborê[2].u
-https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/status-pedidos/LISTADASINDICAESDEPROCEDNCIARECONHECIDAS.At21Julho2026.pdf,404,,atrativos-detalhes.json:$.mrv-parque-da-uva.fontes[2].url | eixos-escola.json:$.porCidade.Marialva[6].u
-https://www.curitiba.pr.gov.br/noticias/greca-assina-criacao-do-parque-da-africa-e-revitalizacao-da-praca-zumbi-dos-palmares/75489,403,,atrativos-detalhes.json:$.cwb-memorial-africano.fontes[1].url
-https://hdl.handle.net/1884/56219,0,fetch failed,atrativos-detalhes.json:$.tb-monte-alegre-leitura.fontes[0].url | atrativos-detalhes.json:$.tb-praca-horacio-klabin.fontes[0].url | eixos-escola.json:$.porCidade.Telêmaco Borba[1].u
-https://www2.uepg.br//turismo/wp-content/uploads/sites/21/2020/05/ALUANA-SIQUEIRA.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Carambeí[10].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/apa_escarpa_devoniana_resumopllanomanejoescarpa09set2014.pdf,404,,atrativos-detalhes.json:$.jgv-parque-estadual-cerrado.fontes[2].url | eixos-escola.json:$.porCidade.Porto Amazonas[5].u | eixos-escola.json:$.porCidade.Jaguariaíva[7].u
-https://museu.sjp.pr.gov.br/tem-estudante-no-museu-municipal-atilio-rocco-mumar-experiencias-de-ensino-e-aprendizagem-em-espacos-de-memoria-em-sao-jose-dos-pinhais/,403,,eixos-escola.json:$.porCidade.São José dos Pinhais[17].u
-https://core.ac.uk/download/228494587.pdf,403,,eixos-escola.json:$.porCidade.Guaíra[6].u
-https://revistas.unipar.br/index.php/saude/article/view/1518,500,,eixos-escola.json:$.porCidade.Guairaçá[1].u | ficha-estudos.json:$.Guairaçá[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/68833,0,fetch failed,eixos-escola.json:$.porCidade.Antonina[10].u | eixos-escola.json:$.porCidade.Paranaguá[22].u
-https://www.curitiba.pr.gov.br/conteudo/passeio-publico/324,403,,atrativos-detalhes.json:$.cwb-passeio-publico.fontes[0].url | aulas.json:$[0].fontes[1].url
-https://hdl.handle.net/1884/36014,0,fetch failed,eixos-escola.json:$.porCidade.Castro[7].u
-https://repositorio.uem.br:8080/jspui/handle/1/7001,0,This operation was aborted,eixos-escola.json:$.porCidade.Maringá[14].u
-https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/62307/751375155679,0,This operation was aborted,atrativos-detalhes.json:$.cp-catedral-cristo-rei.fontes[0].url | eixos-escola.json:$.porCidade.Cornélio Procópio[3].u | ficha-estudos.json:$.Cornélio Procópio[2].u
-https://www2.uepg.br/museu/wp-content/uploads/sites/31/2021/06/Percursos-de-um-historiador-historia-local-imprensa-e-intelectuais-Hugo-Reis-1908-1924.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Ponta Grossa[21].u
-https://e-revista.unioeste.br/index.php/cadernoedfisica/article/download/1373/1119/4784,404,,atrativos-detalhes.json:$.mcr-parque-annita-wanderer.fontes[1].url
-https://museu.sjp.pr.gov.br/disputas-de-poder-a-formacao-da-guarda-nacional-na-provincia-do-parana-1853-1854/,403,,eixos-escola.json:$.porCidade.São José dos Pinhais[35].u
-https://core.ac.uk/download/328071246.pdf,403,,eixos-escola.json:$.porCidade.Paranavaí[10].u
-https://repositorio.utfpr.edu.br/handle/1/39345,429,,eixos-escola.json:$.porCidade.Araruna[0].u | ficha-estudos.json:$.Araruna[0].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/88047,0,fetch failed,eixos-escola.json:$.porCidade.Colombo[15].u
-https://www.curitiba.pr.gov.br/noticias/arquivo-publico-mostra-o-passeio-publico-em-serie-de-imagens-da-curitiba-de-antigamente/76569,403,,atrativos-detalhes.json:$.cwb-passeio-publico.fontes[1].url | aulas.json:$[0].fontes[0].url | eixos-escola.json:$.porCidade.Curitiba[32].u
-https://dialnet.unirioja.es/descarga/articulo/6798481.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Guaíra[8].u | eixos-escola.json:$.porCidade.Ivaiporã[12].u
-https://hdl.handle.net/1884/26016,0,fetch failed,eixos-escola.json:$.porCidade.Lapa[16].u
-https://core.ac.uk/download/328066175.pdf,403,,eixos-escola.json:$.porCidade.Pinhais[11].u
-https://repositorio.utfpr.edu.br/handle/1/30137,429,,eixos-escola.json:$.porCidade.Araruna[1].u | ficha-estudos.json:$.Araruna[1].u
-https://acervodigital.ufpr.br/handle/1884/63047,0,fetch failed,eixos-escola.json:$.porCidade.Curitiba[31].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/view/65310/751375156997,0,This operation was aborted,atrativos-detalhes.json:$.cia-cinturao-verde.fontes[0].url | eixos-escola.json:$.porCidade.Cianorte[3].u
-https://www.curitiba.pr.gov.br/noticias/5-opcoes-gratuitas-de-passeio-em-familia-na-regiao-metropolitana-de-curitiba/81267,403,,atrativos-detalhes.json:$.pnh-parque-das-aguas.fontes[1].url
-https://hdl.handle.net/1884/97811,0,fetch failed,eixos-escola.json:$.porCidade.Antonina[8].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_vila_rica_sumario.pdf,404,,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[3].url | eixos-escola.json:$.porCidade.Campo Mourão[7].u | eixos-escola.json:$.porCidade.Fênix[6].u
-https://core.ac.uk/download/517340284.pdf,403,,eixos-escola.json:$.porCidade.Goioerê[10].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/23443,0,fetch failed,eixos-escola.json:$.porCidade.Apucarana[10].u
-https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_cb284b8da5f9c8bf0c5729515bbe1875,503,,eixos-escola.json:$.porCidade.São João do Caiuá[1].u | ficha-estudos.json:$.São João do Caiuá[1].u
-https://hdl.handle.net/1884/65627,0,fetch failed,eixos-escola.json:$.porCidade.Morretes[13].u
-https://periodicos.uem.br/ojs/index.php/ArqMudi/article/view/50141,0,This operation was aborted,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[5].url | eixos-escola.json:$.porCidade.Fênix[1].u | ficha-estudos.json:$.Fênix[0].u
-https://dialnet.unirioja.es/descarga/articulo/6324204.pdf,0,fetch failed,eixos-escola.json:$.porCidade.Loanda[7].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_vila_rica_introducao.pdf,404,,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[4].url | eixos-escola.json:$.porCidade.Fênix[5].u
-https://oasisbr.ibict.br/vufind/Record/UNSP_aa15f19d902bd8aa6f3e3904e4e7e0ab,503,,eixos-escola.json:$.porCidade.Alto Piquiri[1].u | ficha-estudos.json:$.Alto Piquiri[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/2872,0,fetch failed,eixos-escola.json:$.porCidade.Almirante Tamandaré[7].u
-https://hdl.handle.net/1884/38153,0,fetch failed,eixos-escola.json:$.porCidade.Paranaguá[4].u
-https://oasisbr.ibict.br/vufind/Record/UFC-8_91ad444fa1ac1a71f9c30418f53ac1ae,0,This operation was aborted,eixos-escola.json:$.porCidade.Paranapoema[3].u | ficha-estudos.json:$.Paranapoema[3].u
-https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49187/751375140366,0,This operation was aborted,atrativos-detalhes.json:$.mrv-parque-da-uva.fontes[1].url | eixos-escola.json:$.porCidade.Marialva[1].u | ficha-estudos.json:$.Marialva[1].u
-https://revistas.uepg.br/index.php/tel/en/article/view/2603,0,fetch failed,atrativos-detalhes.json:$.pit-museu-francisco-bobato.fontes[1].url | eixos-escola.json:$.porCidade.Pitanga[1].u | ficha-estudos.json:$.Pitanga[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/Plano_Manejo_Vol_3_MSF.pdf,404,,atrativos-detalhes.json:$.stm-mata-sao-francisco.fontes[0].url | eixos-escola.json:$.porCidade.Cornélio Procópio[4].u | eixos-escola.json:$.porCidade.Santa Mariana[3].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4dad61932bde0bc9ec98629e50738127,503,,eixos-escola.json:$.porCidade.Alto Piquiri[3].u | ficha-estudos.json:$.Alto Piquiri[3].u
-https://repositorio.utfpr.edu.br/handle/1/3322,429,,eixos-escola.json:$.porCidade.Rio Branco do Sul[0].u | ficha-estudos.json:$.Rio Branco do Sul[0].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/98454,0,fetch failed,eixos-escola.json:$.porCidade.Almirante Tamandaré[10].u
-https://hdl.handle.net/1884/80822,0,fetch failed,eixos-escola.json:$.porCidade.Paranaguá[19].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2025-10/previna-pe_matasao_francisco-2025.pdf,404,,atrativos-detalhes.json:$.stm-mata-sao-francisco.fontes[2].url
-https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/50322/751375151051,0,This operation was aborted,atrativos-detalhes.json:$.bdt-santuario-sao-miguel.fontes[0].url | eixos-escola.json:$.porCidade.Bandeirantes[0].u | ficha-estudos.json:$.Bandeirantes[0].u
-https://oasisbr.ibict.br/vufind/Record/UNSP_876dd13d88f6cb00921567d7b0394616,503,,eixos-escola.json:$.porCidade.Cafezal do Sul[1].u | ficha-estudos.json:$.Cafezal do Sul[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/85468,0,fetch failed,eixos-escola.json:$.porCidade.Almirante Tamandaré[12].u
-https://doi.org/10.25110/akropolis.v25i2.6295,0,This operation was aborted,eixos-escola.json:$.porCidade.Peabiru[6].u
-https://hdl.handle.net/1884/69111,0,fetch failed,eixos-escola.json:$.porCidade.São José dos Pinhais[6].u
-https://tede.unicentro.br:8080/jspui/handle/tede/507,0,This operation was aborted,eixos-escola.json:$.porCidade.Guarapuava[12].u
-https://acervodigital.ufpr.br/handle/1884/992,0,fetch failed,eixos-escola.json:$.porCidade.Araucária[10].u
-https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb,503,,eixos-escola.json:$.porCidade.Cafezal do Sul[3].u | ficha-estudos.json:$.Cafezal do Sul[3].u
-https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/23550/12746,0,This operation was aborted,atrativos-detalhes.json:$.lun-santuario-santa-rita.fontes[2].url | eixos-escola.json:$.porCidade.Lunardelli[2].u | ficha-estudos.json:$.Lunardelli[2].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_monge_8_cap_iii_infgerais.pdf,404,,atrativos-detalhes.json:$.lpa-gruta-do-monge.fontes[1].url
-https://hdl.handle.net/1884/26938,0,fetch failed,eixos-escola.json:$.porCidade.São José dos Pinhais[22].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/41642,0,fetch failed,eixos-escola.json:$.porCidade.Araucária[12].u
-https://hdl.handle.net/1884/31934,0,fetch failed,eixos-escola.json:$.porCidade.São José dos Pinhais[32].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/44756,0,fetch failed,eixos-escola.json:$.porCidade.Cerro Azul[0].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/view/49504/751375140554,0,This operation was aborted,eixos-escola.json:$.porCidade.Mandaguari[9].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/33907,0,fetch failed,eixos-escola.json:$.porCidade.Matinhos[0].u | festas.json:$[262].pesquisa.u | ficha-estudos.json:$.Matinhos[0].u
-https://hdl.handle.net/1884/83137,0,fetch failed,eixos-escola.json:$.porCidade.São José dos Pinhais[33].u
-https://hdl.handle.net/1884/27110,0,fetch failed,eixos-escola.json:$.porCidade.São José dos Pinhais[36].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_fa9f1b235814e97540dacedfb19f07c6,429,,eixos-escola.json:$.porCidade.Missal[0].u | festas.json:$[26].pesquisa.u | ficha-estudos.json:$.Missal[0].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/87098,0,fetch failed,eixos-escola.json:$.porCidade.Matinhos[1].u | ficha-estudos.json:$.Matinhos[1].u
-https://periodicos.uem.br/actascitechnol/index.php/ActaSciTechnol/article/view/11063,0,This operation was aborted,eixos-escola.json:$.porCidade.Maringá[21].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-08/PREVINA%20PE%20Ibipor%C3%A3.pdf,404,,atrativos-detalhes.json:$.ibp-parque-estadual-leitura.fontes[3].url | eixos-escola.json:$.porCidade.Ibiporã[4].u
-https://acervodigital.ufpr.br/handle/1884/61751,0,fetch failed,eixos-escola.json:$.porCidade.Guaratuba[1].u | ficha-estudos.json:$.Guaratuba[1].u
-https://periodicos.uem.br/ojs/index.php/EspacoAcademico/article/download/42302/751375137533,0,This operation was aborted,eixos-escola.json:$.porCidade.Rolândia[15].u
-https://bdtd.ibict.br/vufind/Record/UCEN_9b00504441a46de36e090df92a584bc5,404,,eixos-escola.json:$.porCidade.São Jerônimo da Serra[1].u | ficha-estudos.json:$.São Jerônimo da Serra[1].u
-https://acervodigital.ufpr.br/xmlui/handle/1884/58521,0,fetch failed,eixos-escola.json:$.porCidade.Campina Grande do Sul[0].u | ficha-estudos.json:$.Campina Grande do Sul[0].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_75d5a24b742fe757f85b1a986061a0fa,503,,eixos-escola.json:$.porCidade.Altamira do Paraná[0].u | ficha-estudos.json:$.Altamira do Paraná[0].u
-https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/30245/15812,0,This operation was aborted,eixos-escola.json:$.porCidade.Jacarezinho[5].u
-https://hdl.handle.net/1884/60546,0,fetch failed,eixos-escola.json:$.porCidade.Califórnia[2].u
-https://bdtd.ibict.br/vufind/Record/UFPR_c07095d1f3f699a21ec451d241ffb382,429,,eixos-escola.json:$.porCidade.General Carneiro[0].u | festas.json:$[241].pesquisa.u | ficha-estudos.json:$.General Carneiro[0].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf,404,,atrativos-detalhes.json:$.qbr-base-anhangava-pesb.fontes[2].url | eixos-escola.json:$.porCidade.Piraquara[3].u | eixos-escola.json:$.porCidade.Quatro Barras[0].u
-https://repositorio.utfpr.edu.br/handle/1/415,429,,eixos-escola.json:$.porCidade.Chopinzinho[2].u | ficha-estudos.json:$.Chopinzinho[2].u
-https://acervodigital.ufpr.br/handle/1884/37135,0,fetch failed,eixos-escola.json:$.porCidade.Imbituva[2].u | ficha-estudos.json:$.Imbituva[2].u
-https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49234/751375140387,0,This operation was aborted,eixos-escola.json:$.porCidade.União da Vitória[6].u
-https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8,503,,eixos-escola.json:$.porCidade.Altamira do Paraná[1].u | eixos-escola.json:$.porCidade.Nova Cantu[2].u | ficha-estudos.json:$.Altamira do Paraná[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/andressa_alves_watanabe.pdf,404,,atrativos-detalhes.json:$.mtn-parque-rio-da-onca.fontes[0].url | eixos-escola.json:$.porCidade.Matinhos[2].u | ficha-estudos.json:$.Matinhos[2].u
-https://periodicos.uem.br/ojs/index.php/revhist29abril/article/download/60283/751375153661,0,This operation was aborted,eixos-escola.json:$.porCidade.Telêmaco Borba[3].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_10fd5de1c3863f6cb714234be2501532,503,,eixos-escola.json:$.porCidade.Nova Cantu[0].u | ficha-estudos.json:$.Nova Cantu[0].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-02/estudo_tecnico_ampliacao_pe_do_rio_da_onca_2022.pdf,404,,atrativos-detalhes.json:$.mtn-parque-rio-da-onca.fontes[1].url
-https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/48845/751375148597,0,This operation was aborted,eixos-escola.json:$.porCidade.Apucarana[9].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b88feff5facaf8a69c40221a1e42c321,503,,eixos-escola.json:$.porCidade.Nova Cantu[1].u | ficha-estudos.json:$.Nova Cantu[1].u
-https://oasisbr.ibict.br/vufind/Record/SBD-1_7867bf26477024e2b449031a11218249,0,This operation was aborted,eixos-escola.json:$.porCidade.Japurá[2].u | ficha-estudos.json:$.Japurá[2].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/view/58736/751375153519,0,This operation was aborted,eixos-escola.json:$.porCidade.Sarandi[1].u | ficha-estudos.json:$.Sarandi[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_sao_camilo_3presentacao.pdf,404,,atrativos-detalhes.json:$.plt-parque-estadual-sao-camilo.fontes[1].url
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_cf7a6ec6a580feb3dd13ebbaba9769b0,503,,eixos-escola.json:$.porCidade.Ângulo[0].u | ficha-estudos.json:$.Ângulo[0].u
-https://periodicos.uem.br/ojs/index.php/Percurso/article/view/56378/751375151562,0,This operation was aborted,eixos-escola.json:$.porCidade.Loanda[3].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-08/PREVINA%20PE%20S%C3%A3o%20Camilo.pdf,404,,atrativos-detalhes.json:$.plt-parque-estadual-sao-camilo.fontes[2].url
-https://repositorio.utfpr.edu.br/handle/1/31751,429,,eixos-escola.json:$.porCidade.Verê[0].u | ficha-estudos.json:$.Verê[0].u
-https://oasisbr.ibict.br/vufind/Record/UNICESU-1_16f264c15b1852c9dc2e6d207cadefc7,503,,eixos-escola.json:$.porCidade.Ângulo[1].u | ficha-estudos.json:$.Ângulo[1].u
-https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/37426/19398,0,This operation was aborted,eixos-escola.json:$.porCidade.Loanda[12].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2021-04/plano_de_arborizacao_urbana_de_assis_chateaubriand.pdf,404,,atrativos-detalhes.json:$.ach-parque-sao-francisco.fontes[1].url
-https://oasisbr.ibict.br/vufind/Record/UEM-10_82a5513bea7bcc509c5b70d0801ca87c,503,,eixos-escola.json:$.porCidade.Floresta[0].u | ficha-estudos.json:$.Floresta[0].u
-https://periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/3639,0,This operation was aborted,eixos-escola.json:$.porCidade.Porto Rico[3].u | eixos-escola.json:$.porCidade.São Pedro do Paraná[1].u | ficha-estudos.json:$.São Pedro do Paraná[1].u
-https://oasisbr.ibict.br/vufind/Record/EMBR_550aec61f18c2ef139aae1cc2eda7843,503,,eixos-escola.json:$.porCidade.Floresta[1].u | ficha-estudos.json:$.Floresta[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-10/previna_pe_vitorio_piassa.pdf,404,,atrativos-detalhes.json:$.pb-parque-vitorio-piassa.fontes[0].url
-https://periodicos.uem.br/ojs/index.php/ActaSciHumanSocSci/article/view/2437,0,This operation was aborted,eixos-escola.json:$.porCidade.Porto Rico[7].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2026-08/anexo_1_planodemanejodoparqueestadualdomonge.pdf,404,,eixos-escola.json:$.porCidade.Lapa[11].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/218_10_henrique_simao_pontes_2.pdf,404,,eixos-escola.json:$.porCidade.Ponta Grossa[16].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_00ae56602399f0ef9ed8e5127d461544,503,,eixos-escola.json:$.porCidade.Uniflor[0].u | ficha-estudos.json:$.Uniflor[0].u
-https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/41257/751375150285,0,This operation was aborted,eixos-escola.json:$.porCidade.Pitanga[9].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/210_10_gilson_burigo_guimaraes.pdf,404,,eixos-escola.json:$.porCidade.Ponta Grossa[29].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_ee7a88d406140d8009503f8dd663ba04,503,,eixos-escola.json:$.porCidade.Uniflor[1].u | ficha-estudos.json:$.Uniflor[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_guartela_cap_iii_infosgerais.pdf,404,,eixos-escola.json:$.porCidade.Tibagi[9].u
-https://revistas.ufpr.br/historia/article/view/25740,0,This operation was aborted,eixos-escola.json:$.porCidade.Antonina[13].u | eixos-escola.json:$.porCidade.Morretes[12].u | eixos-escola.json:$.porCidade.Paranaguá[3].u
-https://periodicos.uem.br/ojs/index.php/ArqMudi/article/download/50139/751375148474,0,This operation was aborted,eixos-escola.json:$.porCidade.Goioerê[2].u | ficha-estudos.json:$.Goioerê[2].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4bafb3370d237de1a9b2df30c6b0631a,503,,eixos-escola.json:$.porCidade.Santa Maria do Oeste[1].u | ficha-estudos.json:$.Santa Maria do Oeste[1].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf,404,,eixos-escola.json:$.porCidade.Morretes[16].u | eixos-escola.json:$.porCidade.Quatro Barras[6].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_ilha_mel_item1_encarte1.pdf,404,,eixos-escola.json:$.porCidade.Paranaguá[15].u
-https://repositorio.utfpr.edu.br/handle/1/1697,429,,eixos-escola.json:$.porCidade.Porto Barreiro[0].u | ficha-estudos.json:$.Porto Barreiro[0].u
-https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/8436/4740,0,This operation was aborted,eixos-escola.json:$.porCidade.Paiçandu[6].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-03/estudo_tecnico_para_a_ampliacao_do_monumento_natural_salto_sao_joao.pdf,404,,eixos-escola.json:$.porCidade.Prudentópolis[16].u
-https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49297/751375140418,0,This operation was aborted,eixos-escola.json:$.porCidade.Jandaia do Sul[0].u | eixos-escola.json:$.porCidade.São Pedro do Ivaí[2].u | ficha-estudos.json:$.Jandaia do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7ebd5ca7d71b787166393d5f15dafe82,429,,eixos-escola.json:$.porCidade.Tupãssi[2].u | ficha-estudos.json:$.Tupãssi[2].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-03/quilombos.pdf,404,,eixos-escola.json:$.porCidade.Adrianópolis[4].u
-https://oasisbr.ibict.br/vufind/Record/CBPV-1_46a5a2681bf6baf07ff1479ab7e0c75b,429,,eixos-escola.json:$.porCidade.Japira[3].u | ficha-estudos.json:$.Japira[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_ca71c56c60f19b089197f663aff7a5db,429,,eixos-escola.json:$.porCidade.Tupãssi[3].u | ficha-estudos.json:$.Tupãssi[3].u
-https://repositorio.utfpr.edu.br/handle/1/35383,429,,eixos-escola.json:$.porCidade.Vitorino[0].u | ficha-estudos.json:$.Vitorino[0].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-05/territorios_tradicionalmente_ocupados_um_retrato_do_entorno_quilombola_do_pe_das_lauraceas_no_vale_do_ribeira.pdf,404,,eixos-escola.json:$.porCidade.Adrianópolis[5].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_da88b26c7c7e2d5688469d172d0a5b3b,429,,eixos-escola.json:$.porCidade.Jundiaí do Sul[2].u | ficha-estudos.json:$.Jundiaí do Sul[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7,429,,eixos-escola.json:$.porCidade.Araruna[2].u | eixos-escola.json:$.porCidade.Terra Boa[2].u | ficha-estudos.json:$.Araruna[2].u
-https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-05/estrutura_de_uma_floresta_riparia_na_estacao_ecologica_do_caiua_diamante_do_norte_pr_brasil.pdf,404,,eixos-escola.json:$.porCidade.Diamante do Norte[0].u | ficha-estudos.json:$.Diamante do Norte[0].u
-https://oasisbr.ibict.br/vufind/Record/EMBR_b6000da9e12ac29701397e00a61bfd9f,429,,eixos-escola.json:$.porCidade.Santa Amélia[3].u | ficha-estudos.json:$.Santa Amélia[3].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_3f4a1414caab59f72ed2ed2eb7a91f82,429,,eixos-escola.json:$.porCidade.Astorga[2].u | eixos-escola.json:$.porCidade.Pitangueiras[0].u | ficha-estudos.json:$.Astorga[2].u
-https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_00ed5709306c7527e180959b0c19d626,429,,eixos-escola.json:$.porCidade.Santana do Itararé[1].u | ficha-estudos.json:$.Santana do Itararé[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_4e2b0460413fb754971489a8d6c499d3,429,,eixos-escola.json:$.porCidade.Astorga[3].u | ficha-estudos.json:$.Astorga[3].u
-https://oasisbr.ibict.br/vufind/Record/IBIO-1_76e2985dd4eb8b7f7433cbd8b53f9ac5,429,,eixos-escola.json:$.porCidade.Santana do Itararé[2].u | ficha-estudos.json:$.Santana do Itararé[2].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e6ee0224b346d72adf43c5d576d8a855,429,,eixos-escola.json:$.porCidade.Formosa do Oeste[0].u | ficha-estudos.json:$.Formosa do Oeste[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_f2c097ba0e5eda4095edf76b235f5ba5,429,,eixos-escola.json:$.porCidade.Campina da Lagoa[1].u | ficha-estudos.json:$.Campina da Lagoa[1].u
-https://bdtd.ibict.br/vufind/Record/UFPR_844de376435ad9ba28422b77dfaf27d5,429,,eixos-escola.json:$.porCidade.Campo do Tenente[0].u | ficha-estudos.json:$.Campo do Tenente[0].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_482aa34d291173fd9142821f3a2897f3,429,,eixos-escola.json:$.porCidade.Formosa do Oeste[3].u | ficha-estudos.json:$.Formosa do Oeste[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d7100b01fb0167b09bec9125022543fd,429,,eixos-escola.json:$.porCidade.Guaraniaçu[1].u | ficha-estudos.json:$.Guaraniaçu[1].u
-https://oasisbr.ibict.br/vufind/Record/UNSP_95bc1ce2e8c6bac48e9e79714c1c26d6,429,,eixos-escola.json:$.porCidade.Jesuítas[0].u | ficha-estudos.json:$.Jesuítas[0].u
-https://bdtd.ibict.br/vufind/Record/USP_868e3ee091b7499a93a38998a5ed622a,429,,eixos-escola.json:$.porCidade.Jaboti[1].u | ficha-estudos.json:$.Jaboti[1].u
-https://oasisbr.ibict.br/vufind/Record/ABH-1_0020824a0f3e01be9e04c136d521a1a0,429,,eixos-escola.json:$.porCidade.Contenda[1].u | ficha-estudos.json:$.Contenda[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_2a14571e0bbab2a70a5f83487957cbdb,429,,eixos-escola.json:$.porCidade.Juranda[1].u | ficha-estudos.json:$.Juranda[1].u
-https://oasisbr.ibict.br/vufind/Record/UEPG-25_53facc9a0652999ec9dea76956c13754,429,,eixos-escola.json:$.porCidade.Doutor Ulysses[0].u | ficha-estudos.json:$.Doutor Ulysses[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_1a7cfda04ba4d5e7924194706af883b1,429,,eixos-escola.json:$.porCidade.Mandaguaçu[1].u | ficha-estudos.json:$.Mandaguaçu[1].u
-https://oasisbr.ibict.br/vufind/Record/UEPG-25_0a89b6a905abe16a6ca4fe39be7aa369,429,,eixos-escola.json:$.porCidade.Doutor Ulysses[1].u | ficha-estudos.json:$.Doutor Ulysses[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_a65f991e234033e8da32212a1954e0f3,429,,eixos-escola.json:$.porCidade.Mandaguaçu[2].u | ficha-estudos.json:$.Mandaguaçu[2].u
-https://oasisbr.ibict.br/vufind/Record/UNOCHAPO-4_7e99471d72bd3abfebdf43b0f63526e4,429,,eixos-escola.json:$.porCidade.Paulo Frontin[0].u | ficha-estudos.json:$.Paulo Frontin[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_3408549ce216fa3b168bb7ed1d67d80a,429,,eixos-escola.json:$.porCidade.Nova Aurora[0].u | ficha-estudos.json:$.Nova Aurora[0].u
-https://oasisbr.ibict.br/vufind/Record/UNICESU-1_78ede6f17ee73d0a8349d4b314c12fbf,429,,eixos-escola.json:$.porCidade.Kaloré[0].u | ficha-estudos.json:$.Kaloré[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e3786e0c65de13c80484371816e1c6f0,429,,eixos-escola.json:$.porCidade.Nova Aurora[1].u | ficha-estudos.json:$.Nova Aurora[1].u
-https://oasisbr.ibict.br/vufind/Record/UNICESU-1_4b410c3b1507bccbdb01b6c78e9c9209,429,,eixos-escola.json:$.porCidade.Kaloré[1].u | ficha-estudos.json:$.Kaloré[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_dc91e37c07b25e3e1bd4d54c2203f993,429,,eixos-escola.json:$.porCidade.Nova Tebas[0].u | ficha-estudos.json:$.Nova Tebas[0].u
-https://oasisbr.ibict.br/vufind/Record/APAPIEP_3b71141279eb784f272b64d269f9f01d,429,,eixos-escola.json:$.porCidade.Foz do Jordão[0].u | ficha-estudos.json:$.Foz do Jordão[0].u
-https://bdtd.ibict.br/vufind/Record/UFRRJ-1_6b04b570c79e667f368c1180e9f4c561,429,,eixos-escola.json:$.porCidade.Nova Tebas[1].u | ficha-estudos.json:$.Nova Tebas[1].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020,429,,eixos-escola.json:$.porCidade.Foz do Jordão[1].u | ficha-estudos.json:$.Foz do Jordão[1].u
-https://bdtd.ibict.br/vufind/Record/UFPR_175cb407ca326bd5e68759de27c53a84,429,,eixos-escola.json:$.porCidade.Quedas do Iguaçu[1].u | ficha-estudos.json:$.Quedas do Iguaçu[1].u
-https://oasisbr.ibict.br/vufind/Record/EMBR_ff1fdb69981dfb15b46de2c3dad69bbd,429,,eixos-escola.json:$.porCidade.Honório Serpa[0].u | ficha-estudos.json:$.Honório Serpa[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_412385cbf8f4dd48a358b1bf3ce485b3,429,,eixos-escola.json:$.porCidade.Salgado Filho[0].u | ficha-estudos.json:$.Salgado Filho[0].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_3366634134354aeb163c388e808cbdf4,429,,eixos-escola.json:$.porCidade.Honório Serpa[1].u | ficha-estudos.json:$.Honório Serpa[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_cbc9ae549859f3e8cb12a81cb077355e,429,,eixos-escola.json:$.porCidade.Turvo[1].u | ficha-estudos.json:$.Turvo[1].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e4f956a560e1e6ba3879a6a4610be550,429,,eixos-escola.json:$.porCidade.Honório Serpa[2].u | ficha-estudos.json:$.Honório Serpa[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_12f66b1788a754520f61601c4c6e3990,429,,eixos-escola.json:$.porCidade.Turvo[2].u | ficha-estudos.json:$.Turvo[2].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_8d6d14ac7eed6a1f7a4d6b68f2a928f0,429,,eixos-escola.json:$.porCidade.Nova Esperança do Sudoeste[0].u | ficha-estudos.json:$.Nova Esperança do Sudoeste[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_7f3cc8966b162f04638044c4428046cb,429,,eixos-escola.json:$.porCidade.Cambira[0].u | ficha-estudos.json:$.Cambira[0].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_86f4eebe1d346f93b2dc131c86be83c2,429,,eixos-escola.json:$.porCidade.Pinhal de São Bento[2].u | ficha-estudos.json:$.Pinhal de São Bento[2].u
-https://bdtd.ibict.br/vufind/Record/UFRGS-2_ba7fe164693e75aaf712e8d1c0e9c639,429,,eixos-escola.json:$.porCidade.Cândido de Abreu[0].u | ficha-estudos.json:$.Cândido de Abreu[0].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_df665e090e128415534ef99afc326c67,429,,eixos-escola.json:$.porCidade.Pinhal de São Bento[3].u | ficha-estudos.json:$.Pinhal de São Bento[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d68e64af44ee209aa9cbf3395a29713b,429,,eixos-escola.json:$.porCidade.Corumbataí do Sul[1].u | ficha-estudos.json:$.Corumbataí do Sul[1].u
-https://oasisbr.ibict.br/vufind/Record/UTFPR-12_34ffa13347cec85463211d241bf3cb3c,429,,eixos-escola.json:$.porCidade.Sulina[1].u | ficha-estudos.json:$.Sulina[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a60cc6b7e789343d816fde2418024c82,429,,eixos-escola.json:$.porCidade.Corumbataí do Sul[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_70e4ea710ae2f51df89690deb3419919,429,,eixos-escola.json:$.porCidade.Diamante D'Oeste[3].u | ficha-estudos.json:$.Diamante D'Oeste[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_19dad8c7803def746276add48111ee5b,429,,eixos-escola.json:$.porCidade.Enéas Marques[0].u | ficha-estudos.json:$.Enéas Marques[0].u
-https://bdtd.ibict.br/vufind/Record/UEPG-25_3fbd266f2d5908eaeb5edebdb7999671,429,,eixos-escola.json:$.porCidade.Ipiranga[0].u | ficha-estudos.json:$.Ipiranga[0].u
-https://bdtd.ibict.br/vufind/Record/UEPG-25_089f8cb62155db4a6ac24750d94c5d40,429,,eixos-escola.json:$.porCidade.Ipiranga[1].u | ficha-estudos.json:$.Ipiranga[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_40c962c86484282061f8190969e8dc65,429,,eixos-escola.json:$.porCidade.Jataizinho[2].u | ficha-estudos.json:$.Jataizinho[2].u
-https://bdtd.ibict.br/vufind/Record/USP_6eeac229f8a80c24a51e6295fabe7633,429,,eixos-escola.json:$.porCidade.Moreira Sales[0].u | ficha-estudos.json:$.Moreira Sales[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_115a279f04e27004e83bdd16296eb4b1,429,,eixos-escola.json:$.porCidade.Moreira Sales[2].u | eixos-escola.json:$.porCidade.Iporã[2].u | ficha-estudos.json:$.Moreira Sales[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_105f8b3a3d8aa3e99513227661ad0be5,429,,eixos-escola.json:$.porCidade.Quatro Pontes[0].u | ficha-estudos.json:$.Quatro Pontes[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_569046b359f42b5a78afd17296f7e9c6,429,,eixos-escola.json:$.porCidade.Sabáudia[2].u | ficha-estudos.json:$.Sabáudia[2].u
-https://bdtd.ibict.br/vufind/Record/UFPR_0792d2c68dc02d2dad4a600687ae6f52,429,,eixos-escola.json:$.porCidade.Tamboara[0].u | ficha-estudos.json:$.Tamboara[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_b7d18352480eff932ad4e2ec23f6b420,429,,eixos-escola.json:$.porCidade.Tamboara[2].u
-https://bdtd.ibict.br/vufind/Record/UFPR_1c05434d07b570dd532249bec36cbd97,429,,eixos-escola.json:$.porCidade.Tunas do Paraná[0].u | ficha-estudos.json:$.Tunas do Paraná[0].u
-https://bdtd.ibict.br/vufind/Record/USP_9fd85edf181aba32cf29cc15e518668c,429,,eixos-escola.json:$.porCidade.Tunas do Paraná[2].u | ficha-estudos.json:$.Tunas do Paraná[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_d3b8fc69510e4c885b0941021cd1cbb6,429,,eixos-escola.json:$.porCidade.Tuneiras do Oeste[0].u | ficha-estudos.json:$.Tuneiras do Oeste[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d,429,,eixos-escola.json:$.porCidade.Tuneiras do Oeste[1].u | eixos-escola.json:$.porCidade.Tapejara[3].u | eixos-escola.json:$.porCidade.Guaporema[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa,429,,eixos-escola.json:$.porCidade.Xambrê[1].u | eixos-escola.json:$.porCidade.Esperança Nova[2].u | ficha-estudos.json:$.Xambrê[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_9f09ab26ec72100cdf8b0d3c129e9b57,429,,eixos-escola.json:$.porCidade.Andirá[1].u | ficha-estudos.json:$.Andirá[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_c4700056908f227ed7c465dbfb974727,429,,eixos-escola.json:$.porCidade.Miraselva[2].u | ficha-estudos.json:$.Miraselva[2].u
-https://bdtd.ibict.br/vufind/Record/UFRRJ-1_d68b68fd029ebdfab086674dad73a135,429,,eixos-escola.json:$.porCidade.Alvorada do Sul[0].u | ficha-estudos.json:$.Alvorada do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/UEL_bb5bb7735f05fb320b48791a0725982b,429,,eixos-escola.json:$.porCidade.Alvorada do Sul[3].u | ficha-estudos.json:$.Alvorada do Sul[3].u
-https://bdtd.ibict.br/vufind/Record/UEL_81c6d2752ee86d3978f95702b9ef0ae9,429,,eixos-escola.json:$.porCidade.Centenário do Sul[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_b37e8fd2457ee380ad99e01f5544f0f3,429,,eixos-escola.json:$.porCidade.Congonhinhas[4].u | ficha-estudos.json:$.Congonhinhas[4].u
-https://repositorio.uel.br/items/c74aa79b-e557-48c0-b1ea-4e23ea404aa1,0,This operation was aborted,eixos-escola.json:$.porCidade.Itambaracá[1].u | ficha-estudos.json:$.Itambaracá[1].u
-https://bdtd.ibict.br/vufind/Record/USP_8f9dd2b4ffae0fcbbdbe7e5c8c7348a5,429,,eixos-escola.json:$.porCidade.Itambaracá[0].u | ficha-estudos.json:$.Itambaracá[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_ac328fd6a07bcd95196ecaa71e9f9c4f,429,,eixos-escola.json:$.porCidade.Lupionópolis[2].u | ficha-estudos.json:$.Lupionópolis[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_f77fa770723c9571c5f93132cc847ae6,429,,eixos-escola.json:$.porCidade.Mauá da Serra[1].u | eixos-escola.json:$.porCidade.Rio Bom[0].u | ficha-estudos.json:$.Mauá da Serra[1].u
-https://repositorio.uel.br/items/65ec7e45-8623-479e-ae4c-9c004821c5ea,0,This operation was aborted,eixos-escola.json:$.porCidade.Lupionópolis[4].u | ficha-estudos.json:$.Lupionópolis[4].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a,429,,eixos-escola.json:$.porCidade.Nova América da Colina[2].u | eixos-escola.json:$.porCidade.Mato Rico[2].u | ficha-estudos.json:$.Nova América da Colina[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_cd02e2da575b84b4303623e4e1691f0d,429,,eixos-escola.json:$.porCidade.Nova Santa Bárbara[0].u | ficha-estudos.json:$.Nova Santa Bárbara[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_40ef096ea77e07758752ad44601e8223,429,,eixos-escola.json:$.porCidade.Uraí[0].u | ficha-estudos.json:$.Uraí[0].u
-https://bdtd.ibict.br/vufind/Record/USP_5f16a9bbd1d9614eace55ea78716bcc9,429,,eixos-escola.json:$.porCidade.Uraí[3].u
-https://repositorio.uel.br/items/ae1ed2a9-50ed-4f41-82b5-ee4a22b0a5e6,0,This operation was aborted,eixos-escola.json:$.porCidade.Novo Itacolomi[0].u | eixos-escola.json:$.porCidade.Jardim Olinda[0].u | ficha-estudos.json:$.Novo Itacolomi[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_830acd37dc2830a29e6ad0823254a955,429,,eixos-escola.json:$.porCidade.Iguaraçu[0].u | ficha-estudos.json:$.Iguaraçu[0].u
-https://bdtd.ibict.br/vufind/Record/UOES_075181e7658f418c01164f958885cb6f,429,,eixos-escola.json:$.porCidade.Iguaraçu[2].u | ficha-estudos.json:$.Iguaraçu[2].u
-https://bdtd.ibict.br/vufind/Record/UFPR_935490ef7b7f62af5dc09ae3642e51a2,429,,eixos-escola.json:$.porCidade.Iporã[1].u | ficha-estudos.json:$.Iporã[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_910bb0793138636e714560d1134e5108,429,,eixos-escola.json:$.porCidade.Santa Fé[0].u | ficha-estudos.json:$.Santa Fé[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_ac5e57d6a5ef014046f52660991a045a,429,,eixos-escola.json:$.porCidade.Cidade Gaúcha[0].u | ficha-estudos.json:$.Cidade Gaúcha[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_bcfc236fa6b78b3b86ed8eb42f50f3ba,429,,eixos-escola.json:$.porCidade.Cidade Gaúcha[1].u | ficha-estudos.json:$.Cidade Gaúcha[1].u
-https://repositorio.uel.br/items/6f0d5499-8467-4015-a7cf-d7e6ac1ae7c8,0,This operation was aborted,eixos-escola.json:$.porCidade.Guaporema[0].u | ficha-estudos.json:$.Guaporema[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77,429,,eixos-escola.json:$.porCidade.Colorado[0].u | eixos-escola.json:$.porCidade.Terra Boa[0].u | ficha-estudos.json:$.Colorado[0].u
-https://repositorio.uel.br/items/c83bd387-eb02-4fce-a3d0-04e9dceb8e8c,0,This operation was aborted,eixos-escola.json:$.porCidade.Luiziana[2].u | ficha-estudos.json:$.Luiziana[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_6d64a886b6407cc296aa031da1be3fdf,429,,eixos-escola.json:$.porCidade.Cruzeiro do Sul[0].u | ficha-estudos.json:$.Cruzeiro do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_4ff6024918e2db9872965c5bfbde822a,429,,eixos-escola.json:$.porCidade.Doutor Camargo[0].u | ficha-estudos.json:$.Doutor Camargo[0].u
-https://bdtd.ibict.br/vufind/Record/USP_3733c8fed933ba09ef200280da3d9398,429,,eixos-escola.json:$.porCidade.Floraí[0].u | ficha-estudos.json:$.Floraí[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_feee50fb39f1c5fe6773ba57fe41afbe,429,,eixos-escola.json:$.porCidade.Floraí[1].u | ficha-estudos.json:$.Floraí[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_22354ca1963f92bbc6e663dc79e760c1,429,,eixos-escola.json:$.porCidade.Floraí[2].u | ficha-estudos.json:$.Floraí[2].u
-https://bdtd.ibict.br/vufind/Record/Krot_64bc1bfbb2e6da29d609a607655b42c7,429,,eixos-escola.json:$.porCidade.Flórida[0].u | ficha-estudos.json:$.Flórida[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_54fb4deb2c07022c2b3fca690a0a2a55,429,,eixos-escola.json:$.porCidade.Indianópolis[0].u | ficha-estudos.json:$.Indianópolis[0].u
-https://bdtd.ibict.br/vufind/Record/UFPR_917b51dd07803e1ee102976b7e2e8509,429,,eixos-escola.json:$.porCidade.Janiópolis[1].u | ficha-estudos.json:$.Janiópolis[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_8d362931bd8e0207ceacff604722ae06,429,,eixos-escola.json:$.porCidade.Lobato[1].u | ficha-estudos.json:$.Lobato[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_171bc8ac5870ac503545837ac0a4737a,429,,eixos-escola.json:$.porCidade.Luiziana[0].u | ficha-estudos.json:$.Luiziana[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a,429,,eixos-escola.json:$.porCidade.Nova Esperança[0].u | ficha-estudos.json:$.Nova Esperança[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_ab3e47ed4066cca8b82103b09d419843,429,,eixos-escola.json:$.porCidade.Nova Esperança[1].u | ficha-estudos.json:$.Nova Esperança[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_b86be896e9299cad509f1ce3dc9b61e4,429,,eixos-escola.json:$.porCidade.Nova Esperança[2].u | ficha-estudos.json:$.Nova Esperança[2].u
-https://repositorio.uel.br/items/643a388e-1ff4-4c50-a3fd-a2a09032541c,0,This operation was aborted,eixos-escola.json:$.porCidade.Braganey[3].u | ficha-estudos.json:$.Braganey[3].u
-https://bdtd.ibict.br/vufind/Record/USP_7c654e7dac726e9b4bf4ef08256045d4,429,,eixos-escola.json:$.porCidade.Ourizona[1].u | ficha-estudos.json:$.Ourizona[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_100000e819a95e8474a387a1e53d6af2,429,,eixos-escola.json:$.porCidade.Paranacity[0].u | ficha-estudos.json:$.Paranacity[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_b89ae33941083c3b5a8bb76af82d28bb,429,,eixos-escola.json:$.porCidade.Quinta do Sol[1].u | ficha-estudos.json:$.Quinta do Sol[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_e86985696e30b16b4052407c65798ddc,429,,eixos-escola.json:$.porCidade.Santa Mônica[1].u | ficha-estudos.json:$.Santa Mônica[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb,429,,eixos-escola.json:$.porCidade.Santa Mônica[2].u | eixos-escola.json:$.porCidade.Douradina[2].u | eixos-escola.json:$.porCidade.Ivaté[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_9fa1f9e529678384605601dec246af38,429,,eixos-escola.json:$.porCidade.Ampére[2].u | ficha-estudos.json:$.Ampére[2].u
-https://www.viajeparana.com/Mandaguari,404,,festas.json:$[42].fonte.url
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5972c9c9ab79749d371cbf951708beab,429,,eixos-escola.json:$.porCidade.Bom Jesus do Sul[0].u | ficha-estudos.json:$.Bom Jesus do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5a0197f33ebc2473b7796ecd6f01eb1b,429,,eixos-escola.json:$.porCidade.Chopinzinho[3].u | ficha-estudos.json:$.Chopinzinho[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_37a65ba5187cc22133998b70d5432624,429,,eixos-escola.json:$.porCidade.Corbélia[2].u | ficha-estudos.json:$.Corbélia[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5db4659b9b6fb0e3cab74c4e0b2f48e0,429,,eixos-escola.json:$.porCidade.Nova Santa Rosa[4].u
-https://bdtd.ibict.br/vufind/Record/UFRGS-2_509313114291ebcf7ee32203a48156c9,429,,eixos-escola.json:$.porCidade.Realeza[0].u | ficha-estudos.json:$.Realeza[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7a58b96f99a71f4ac0a538f846b60071,429,,eixos-escola.json:$.porCidade.Realeza[1].u | ficha-estudos.json:$.Realeza[1].u
-https://bdtd.ibict.br/vufind/Record/USP_e521e7e943fa29e87654d6123928cfcc,429,,eixos-escola.json:$.porCidade.Salto do Lontra[0].u | ficha-estudos.json:$.Salto do Lontra[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_4f3e9f4ac5b6b4c5c43dcde9db96b693,429,,eixos-escola.json:$.porCidade.Santa Izabel do Oeste[1].u | ficha-estudos.json:$.Santa Izabel do Oeste[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d764f3ffdcb5b83ee51dafbef80823f2,429,,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[0].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0c4ff7fcfdfbc03e11b101326ca64784,429,,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[1].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[1].u
-https://bdtd.ibict.br/vufind/Record/UFPR_b797b03981baeba4830b66e1c6abb850,429,,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[2].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[2].u
-https://bdtd.ibict.br/vufind/Record/SLMC-1_e4ea950fce5606fff332f5ebbdc6032b,429,,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c85158a492c77cea5c5c6eea9b7bb2a8,429,,eixos-escola.json:$.porCidade.Santo Antônio do Sudoeste[2].u | ficha-estudos.json:$.Santo Antônio do Sudoeste[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_2173477dadf171bb30cc84c8902320c1,429,,eixos-escola.json:$.porCidade.Santo Antônio do Sudoeste[3].u | ficha-estudos.json:$.Santo Antônio do Sudoeste[3].u
-https://bdtd.ibict.br/vufind/Record/UFRRJ-1_29385b1e83f7218e18f8bf0074900758,429,,eixos-escola.json:$.porCidade.Serranópolis do Iguaçu[0].u | ficha-estudos.json:$.Serranópolis do Iguaçu[0].u
-https://bdtd.ibict.br/vufind/Record/UCB-2_7e43aae31b0e531a984fa99d27be0459,429,,eixos-escola.json:$.porCidade.Serranópolis do Iguaçu[2].u | ficha-estudos.json:$.Serranópolis do Iguaçu[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_682b78405305f65072ccbace222cbcbb,429,,eixos-escola.json:$.porCidade.Vera Cruz do Oeste[0].u | ficha-estudos.json:$.Vera Cruz do Oeste[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f5d9e260deb5869acc3359ca2419f32c,429,,eixos-escola.json:$.porCidade.Verê[3].u | ficha-estudos.json:$.Verê[3].u
-https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8,429,,eixos-escola.json:$.porCidade.Virmond[1].u | eixos-escola.json:$.porCidade.Candói[0].u | ficha-estudos.json:$.Virmond[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f8683e27ba0b0a5a734a19fc3f007575,429,,eixos-escola.json:$.porCidade.Cafelândia[3].u | ficha-estudos.json:$.Cafelândia[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_50053cdf9c4ddf5be26f871ed02b0ec7,429,,eixos-escola.json:$.porCidade.Campo Bonito[0].u | ficha-estudos.json:$.Campo Bonito[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_24c9b759f6518d2495ad81eb78ce5fb3,429,,eixos-escola.json:$.porCidade.Campo Bonito[1].u | ficha-estudos.json:$.Campo Bonito[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0acb95dc020a05b25b171d334bf64930,429,,eixos-escola.json:$.porCidade.Catanduvas[0].u | ficha-estudos.json:$.Catanduvas[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f2b74e783891ce36b0b79437a57acff6,429,,eixos-escola.json:$.porCidade.Diamante do Sul[3].u | ficha-estudos.json:$.Diamante do Sul[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_1a30901fadbfe41fb74872b6dd8cae84,429,,eixos-escola.json:$.porCidade.Entre Rios do Oeste[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a9bf50ab43f6b5a88337e0319c80b973,429,,eixos-escola.json:$.porCidade.Flor da Serra do Sul[1].u | ficha-estudos.json:$.Flor da Serra do Sul[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_dba34689d93e2b7a55886e566a76e8ee,429,,eixos-escola.json:$.porCidade.Flor da Serra do Sul[4].u | ficha-estudos.json:$.Flor da Serra do Sul[4].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a5624ef57328ace843e4e4da66927a5,429,,eixos-escola.json:$.porCidade.Iracema do Oeste[0].u | ficha-estudos.json:$.Iracema do Oeste[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e029f42ad1dc2ad0f872f058b9790e40,429,,eixos-escola.json:$.porCidade.Itapejara d'Oeste[1].u | ficha-estudos.json:$.Itapejara d'Oeste[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c353bad8c7e13a8926cbab9d2de9d363,429,,eixos-escola.json:$.porCidade.Manfrinópolis[1].u | ficha-estudos.json:$.Manfrinópolis[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_b446bd27ba87d0ac2393f115c0c5ccbc,429,,eixos-escola.json:$.porCidade.Marmeleiro[2].u | ficha-estudos.json:$.Marmeleiro[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e6bdfcbd2bbfc0d055a5048f9899a280,429,,eixos-escola.json:$.porCidade.Mercedes[0].u | ficha-estudos.json:$.Mercedes[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e37f43ce5b2d9e61179d3d3870fab249,429,,eixos-escola.json:$.porCidade.Ouro Verde do Oeste[2].u | ficha-estudos.json:$.Ouro Verde do Oeste[2].u
-https://repositorio.uel.br/handle/123456789/16034,0,This operation was aborted,eixos-escola.json:$.porCidade.Sertanópolis[1].u | ficha-estudos.json:$.Sertanópolis[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a16b82c1690bb634d02ef2ac4563849,429,,eixos-escola.json:$.porCidade.Pranchita[3].u | eixos-escola.json:$.porCidade.Bela Vista da Caroba[0].u | ficha-estudos.json:$.Pranchita[3].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_10231514eef4e24e38173f7bd11bcc95,429,,eixos-escola.json:$.porCidade.Ramilândia[1].u | ficha-estudos.json:$.Ramilândia[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_3c6f8e4bc5c613d7b896facf1b5d1ef0,429,,eixos-escola.json:$.porCidade.São José das Palmeiras[1].u | ficha-estudos.json:$.São José das Palmeiras[1].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_97aafb7bcd90bc5e03b574cb18a05499,429,,eixos-escola.json:$.porCidade.Três Barras do Paraná[2].u | ficha-estudos.json:$.Três Barras do Paraná[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_0d33ca1d870d24e765864f3e4ff6ec3b,429,,eixos-escola.json:$.porCidade.Quitandinha[0].u | ficha-estudos.json:$.Quitandinha[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_ff484fcd7cda7f95c76cf924a36820cd,429,,eixos-escola.json:$.porCidade.Candói[1].u | ficha-estudos.json:$.Candói[1].u
-https://bdtd.ibict.br/vufind/Record/UFRGS-2_7cfa36e7897d5328a46084c92d717ddc,429,,eixos-escola.json:$.porCidade.Imbaú[0].u | ficha-estudos.json:$.Imbaú[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_8c9ce3f4507535d298dd602bdb4eb279,429,,eixos-escola.json:$.porCidade.Laranjal[0].u | ficha-estudos.json:$.Laranjal[0].u
-https://bdtd.ibict.br/vufind/Record/UEPG-25_a343a158b867da66c161d19a6388435b,429,,eixos-escola.json:$.porCidade.Paula Freitas[1].u | ficha-estudos.json:$.Paula Freitas[1].u
-https://repositorio.uel.br/handle/123456789/9369,0,This operation was aborted,eixos-escola.json:$.porCidade.Califórnia[0].u | ficha-estudos.json:$.Califórnia[0].u
-https://bdtd.ibict.br/vufind/Record/USP_c0d9f9dec2d6a3de98f0f3be82e6eb27,429,,eixos-escola.json:$.porCidade.Piên[0].u | ficha-estudos.json:$.Piên[0].u
-https://bdtd.ibict.br/vufind/Record/USP_ab9316c4e3d22bb3980864ee80cf907c,429,,eixos-escola.json:$.porCidade.Piên[1].u | ficha-estudos.json:$.Piên[1].u
-https://bdtd.ibict.br/vufind/Record/USP_4f23a733b518cab0593e9787a7d7ee0f,429,,eixos-escola.json:$.porCidade.Piên[2].u | ficha-estudos.json:$.Piên[2].u
-https://bdtd.ibict.br/vufind/Record/UEPG-25_67f818e3f0c057e9e89f4643b0729662,429,,eixos-escola.json:$.porCidade.Ventania[2].u | ficha-estudos.json:$.Ventania[2].u
-https://bdtd.ibict.br/vufind/Record/USP_bb5f2d81f64d1ee9a84c3ba2c7215587,429,,eixos-escola.json:$.porCidade.Mirador[2].u | ficha-estudos.json:$.Mirador[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_77414d662723e14ff1c86f3a5cc5761f,429,,eixos-escola.json:$.porCidade.Paraíso do Norte[2].u | ficha-estudos.json:$.Paraíso do Norte[2].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_81b09195ccf628c5996bc2214933fc9f,429,,eixos-escola.json:$.porCidade.Douradina[1].u | ficha-estudos.json:$.Douradina[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_f82ab22d9675bf9ed767904b281e76d0,429,,eixos-escola.json:$.porCidade.Mariluz[0].u | ficha-estudos.json:$.Mariluz[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_6750aba764b82836f911fc7833a7d946,429,,eixos-escola.json:$.porCidade.Mariluz[1].u | ficha-estudos.json:$.Mariluz[1].u
-https://bdtd.ibict.br/vufind/Record/UEPG_5025b2da949f72e6c8303c06f9001993,429,,eixos-escola.json:$.porCidade.São João do Triunfo[0].u | ficha-estudos.json:$.São João do Triunfo[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_57e25fcd73ee3e257c4a62eacabc5fc6,429,,eixos-escola.json:$.porCidade.Rancho Alegre D'Oeste[0].u | ficha-estudos.json:$.Rancho Alegre D'Oeste[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_80bf7cdcca71798fe6b3021ffd60a517,429,,eixos-escola.json:$.porCidade.Rancho Alegre D'Oeste[1].u | ficha-estudos.json:$.Rancho Alegre D'Oeste[1].u
-https://bdtd.ibict.br/vufind/Record/UNICESU-1_e7ebc1d3ab2f8bacd0eec5461a66e2a1,429,,eixos-escola.json:$.porCidade.Itaúna do Sul[0].u | ficha-estudos.json:$.Itaúna do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/USP_b68b2faa427dfabc30e9ba8465e29ac0,429,,eixos-escola.json:$.porCidade.Boa Ventura de São Roque[2].u | ficha-estudos.json:$.Boa Ventura de São Roque[2].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c9d038474d6a50ee143c756e591cc64d,429,,eixos-escola.json:$.porCidade.Marquinho[0].u | ficha-estudos.json:$.Marquinho[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7b710f7a667ebccb18a70715d5d31845,429,,eixos-escola.json:$.porCidade.Marquinho[1].u | ficha-estudos.json:$.Marquinho[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_5a7290974fd0489e9fa1e9539b5f6c20,429,,eixos-escola.json:$.porCidade.Prado Ferreira[2].u | ficha-estudos.json:$.Prado Ferreira[2].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_9ff9e148331197eec9f2dbb33b79b693,429,,eixos-escola.json:$.porCidade.Boa Vista da Aparecida[0].u | ficha-estudos.json:$.Boa Vista da Aparecida[0].u
-https://bdtd.ibict.br/vufind/Record/UFSC_44012da30a2457697aa02eeac0888fef,429,,eixos-escola.json:$.porCidade.Boa Vista da Aparecida[2].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_516e387d387cd170c0da798645fbe1b0,429,,eixos-escola.json:$.porCidade.São Pedro do Iguaçu[0].u | ficha-estudos.json:$.São Pedro do Iguaçu[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_bca86f402b1fb174eeed980a7c820a6c,429,,eixos-escola.json:$.porCidade.São Pedro do Iguaçu[1].u | ficha-estudos.json:$.São Pedro do Iguaçu[1].u
-https://bdtd.ibict.br/vufind/Record/UFSC_f88ebb0e45f0e25122e184e1cb5c5d79,429,,eixos-escola.json:$.porCidade.Agudos do Sul[0].u | ficha-estudos.json:$.Agudos do Sul[0].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_7638d67d82f4b728e1253959da8eb171,429,,eixos-escola.json:$.porCidade.Cruz Machado[0].u | ficha-estudos.json:$.Cruz Machado[0].u
-https://bdtd.ibict.br/vufind/Record/UEPG_498a0ea18c2da013820f4bab2b35a4c8,429,,eixos-escola.json:$.porCidade.Cruz Machado[1].u | ficha-estudos.json:$.Cruz Machado[1].u
-https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf,429,,eixos-escola.json:$.porCidade.Paulo Frontin[1].u | ficha-estudos.json:$.Paulo Frontin[1].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_009fc5874f205aee50ba0d52bb38aa3b,429,,eixos-escola.json:$.porCidade.Faxinal[0].u | ficha-estudos.json:$.Faxinal[0].u
-https://bdtd.ibict.br/vufind/Record/UEM-10_85fb73e5311f8808776f1d7991775c8f,429,,eixos-escola.json:$.porCidade.Marumbi[0].u | ficha-estudos.json:$.Marumbi[0].u
-https://bdtd.ibict.br/vufind/Record/UFRGS-2_e48422dc215c126f5f2e01394a1a7b3a,429,,eixos-escola.json:$.porCidade.Barracão[0].u | ficha-estudos.json:$.Barracão[0].u
-https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_07bf4c104051c88d4360c47f86844d23,429,,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[1].u | ficha-estudos.json:$.Nova Prata do Iguaçu[1].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_ee13b18198e1a2002ec913c6bca02038,429,,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[2].u | ficha-estudos.json:$.Nova Prata do Iguaçu[2].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_ce8c2ace3af7a76812c746d0d76389b8,429,,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[3].u | ficha-estudos.json:$.Nova Prata do Iguaçu[3].u
-https://bdtd.ibict.br/vufind/Record/UTFPR-12_4861bdc0f6ed7ed066f2a4c5c89a29e9,429,,eixos-escola.json:$.porCidade.Pinhal de São Bento[1].u | ficha-estudos.json:$.Pinhal de São Bento[1].u
-https://bdtd.ibict.br/vufind/Record/UEPG-25_6d77c85b1fcd0989c52ae7140ff58fc2,429,,eixos-escola.json:$.porCidade.Reserva do Iguaçu[1].u | ficha-estudos.json:$.Reserva do Iguaçu[1].u
+url,status,erro,reincidente_2x,origens
+https://acervodigital.ufpr.br/handle/1884/37135,0,fetch failed,sim,eixos-escola.json:$.porCidade.Imbituva[2].u | ficha-estudos.json:$.Imbituva[2].u
+https://acervodigital.ufpr.br/handle/1884/37262,0,fetch failed,sim,atrativos-detalhes.json:$.gtb-morro-do-cristo.fontes[0].url | eixos-escola.json:$.porCidade.Guaratuba[0].u | ficha-estudos.json:$.Guaratuba[0].u
+https://acervodigital.ufpr.br/handle/1884/61751,0,fetch failed,sim,eixos-escola.json:$.porCidade.Guaratuba[1].u | ficha-estudos.json:$.Guaratuba[1].u
+https://acervodigital.ufpr.br/handle/1884/63047,0,fetch failed,sim,eixos-escola.json:$.porCidade.Curitiba[31].u
+https://acervodigital.ufpr.br/handle/1884/992,0,fetch failed,sim,eixos-escola.json:$.porCidade.Araucária[10].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/23443,0,fetch failed,sim,eixos-escola.json:$.porCidade.Apucarana[10].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/2872,0,fetch failed,sim,eixos-escola.json:$.porCidade.Almirante Tamandaré[7].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/32412,0,fetch failed,sim,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[11].url | eixos-escola.json:$.porCidade.Fênix[10].u | ficha-estudos.json:$.Fênix[4].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/33907,0,fetch failed,sim,eixos-escola.json:$.porCidade.Matinhos[0].u | ficha-estudos.json:$.Matinhos[0].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/41642,0,fetch failed,sim,eixos-escola.json:$.porCidade.Araucária[12].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/44756,0,fetch failed,sim,eixos-escola.json:$.porCidade.Cerro Azul[0].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/58521,0,fetch failed,sim,eixos-escola.json:$.porCidade.Campina Grande do Sul[0].u | ficha-estudos.json:$.Campina Grande do Sul[0].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/68833,0,fetch failed,sim,eixos-escola.json:$.porCidade.Antonina[10].u | eixos-escola.json:$.porCidade.Paranaguá[22].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/80432?show=full,0,fetch failed,sim,atrativos-detalhes.json:$.qbr-centro-quatro-barras.fontes[6].url | eixos-escola.json:$.porCidade.Quatro Barras[1].u | ficha-estudos.json:$.Quatro Barras[1].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/85468,0,fetch failed,sim,eixos-escola.json:$.porCidade.Almirante Tamandaré[12].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/87098,0,fetch failed,sim,eixos-escola.json:$.porCidade.Matinhos[1].u | ficha-estudos.json:$.Matinhos[1].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/88047,0,fetch failed,sim,eixos-escola.json:$.porCidade.Colombo[15].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/88442,0,fetch failed,sim,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[10].url | eixos-escola.json:$.porCidade.Fênix[9].u | ficha-estudos.json:$.Fênix[3].u
+https://acervodigital.ufpr.br/xmlui/handle/1884/98454,0,fetch failed,sim,eixos-escola.json:$.porCidade.Almirante Tamandaré[10].u
+https://anais.uel.br/portal/index.php/lerr/article/download/2302/3110,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jacarezinho[4].u
+https://ariel.pucsp.br/bitstream/handle/4221/1/Aida%20Franco%20de%20Lima.pdf,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Cianorte[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/almirantetamandare.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Almirante Tamandaré[9].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altonia.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Altônia[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altoparaiso.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Alto Paraíso[2].u | ficha-estudos.json:$.Alto Paraíso[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/alvoradadosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Alvorada do Sul[1].u | ficha-estudos.json:$.Alvorada do Sul[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/andira.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Andirá[2].u | ficha-estudos.json:$.Andirá[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapongas.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.ara-estacao-e-avenida.fontes[1].url | eixos-escola.json:$.porCidade.Arapongas[2].u | ficha-estudos.json:$.Arapongas[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapoti.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.apt-centro-arapoti.fontes[1].url | eixos-escola.json:$.porCidade.Arapoti[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapua.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Arapuã[1].u | ficha-estudos.json:$.Arapuã[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/araucaria.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Araucária[13].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/assischateaubriand.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Assis Chateaubriand[11].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/astorga.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Astorga[0].u | ficha-estudos.json:$.Astorga[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/atalaia.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Atalaia[1].u | ficha-estudos.json:$.Atalaia[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/balsanova.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Balsa Nova[2].u | ficha-estudos.json:$.Balsa Nova[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/barbosaferraz.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Barbosa Ferraz[1].u | ficha-estudos.json:$.Barbosa Ferraz[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/belavistadoparaiso.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Bela Vista do Paraíso[2].u | ficha-estudos.json:$.Bela Vista do Paraíso[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bituruna.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Bituruna[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaesperanca.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Boa Esperança[1].u | ficha-estudos.json:$.Boa Esperança[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaesperancadoiguacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Boa Esperança do Iguaçu[0].u | ficha-estudos.json:$.Boa Esperança do Iguaçu[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bocaiuvadosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Bocaiúva do Sul[2].u | ficha-estudos.json:$.Bocaiúva do Sul[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bomsucessodosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Bom Sucesso do Sul[2].u | ficha-estudos.json:$.Bom Sucesso do Sul[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/brasilandiadosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Brasilândia do Sul[2].u | ficha-estudos.json:$.Brasilândia do Sul[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cambe.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cambé[10].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cambira.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cambira[2].u | ficha-estudos.json:$.Cambira[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinadalagoa.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campina da Lagoa[0].u | ficha-estudos.json:$.Campina da Lagoa[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinagrandedosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campina Grande do Sul[1].u | ficha-estudos.json:$.Campina Grande do Sul[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campodotenente.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campo do Tenente[1].u | ficha-estudos.json:$.Campo do Tenente[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campolargo.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campo Largo[6].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campomagro.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campo Magro[1].u | ficha-estudos.json:$.Campo Magro[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/candidodeabreu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cândido de Abreu[3].u | ficha-estudos.json:$.Cândido de Abreu[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cantagalo.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cantagalo[1].u | ficha-estudos.json:$.Cantagalo[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/centenariodosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Centenário do Sul[1].u | ficha-estudos.json:$.Centenário do Sul[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cerroazul.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.cza-praca-monsenhor-celso.fontes[0].url | eixos-escola.json:$.porCidade.Cerro Azul[7].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ceuazul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Céu Azul[3].u | ficha-estudos.json:$.Céu Azul[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/clevelandia.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.clv-centro-clevelandia.fontes[2].url | atrativos-detalhes.json:$.clv-matriz-luz.fontes[1].url | eixos-escola.json:$.porCidade.Clevelândia[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/colombo.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Colombo[7].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/congonhinhas.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Congonhinhas[2].u | ficha-estudos.json:$.Congonhinhas[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/conselheiromairinck.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Conselheiro Mairinck[2].u | ficha-estudos.json:$.Conselheiro Mairinck[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/coroneldomingossoares.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Coronel Domingos Soares[0].u | ficha-estudos.json:$.Coronel Domingos Soares[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/corumbataidosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Corumbataí do Sul[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzeirodoiguacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cruzeiro do Iguaçu[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/curiuva.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Curiúva[1].u | ficha-estudos.json:$.Curiúva[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/diamantedoeste.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Diamante D'Oeste[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doisvizinhos.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Dois Vizinhos[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/eneasmarques.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Enéas Marques[3].u | ficha-estudos.json:$.Enéas Marques[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/engenheirobeltrao.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Engenheiro Beltrão[2].u | ficha-estudos.json:$.Engenheiro Beltrão[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/esperancanova.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Esperança Nova[1].u | ficha-estudos.json:$.Esperança Nova[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fazendariogrande.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Fazenda Rio Grande[4].u | eixos-escola.json:$.porCidade.Mandirituba[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fenix.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.fnx-paroquia-divino-espirito-santo.fontes[1].url | eixos-escola.json:$.porCidade.Fênix[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fernandespinheiro.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Fernandes Pinheiro[2].u | ficha-estudos.json:$.Fernandes Pinheiro[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/figueira.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Figueira[2].u | ficha-estudos.json:$.Figueira[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/franciscoalves.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Francisco Alves[0].u | ficha-estudos.json:$.Francisco Alves[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/generalcarneiro.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.General Carneiro[2].u | ficha-estudos.json:$.General Carneiro[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/godoymoreira.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Godoy Moreira[2].u | ficha-estudos.json:$.Godoy Moreira[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/goioere.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Goioerê[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaraci.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guaraci[2].u | ficha-estudos.json:$.Guaraci[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaraniacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guaraniaçu[4].u | ficha-estudos.json:$.Guaraniaçu[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guarapuava.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.gpv-catedral-belem.fontes[2].url
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaraquecaba.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.grq-igreja-bom-jesus-perdoes.fontes[1].url
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ibaiti.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ibaiti[3].u | eixos-escola.json:$.porCidade.Tomazina[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ibipora.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ibiporã[9].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iguaracu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Iguaraçu[1].u | ficha-estudos.json:$.Iguaraçu[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/imbituva.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Imbituva[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ipiranga.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ipiranga[2].u | ficha-estudos.json:$.Ipiranga[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ipora.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Iporã[0].u | ficha-estudos.json:$.Iporã[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iretama.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Iretama[2].u | ficha-estudos.json:$.Iretama[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaguaje.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Itaguajé[0].u | ficha-estudos.json:$.Itaguajé[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itambaraca.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Itambaracá[2].u | ficha-estudos.json:$.Itambaracá[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivaipora.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.ivp-largo-dom-pedro.fontes[2].url | eixos-escola.json:$.porCidade.Ivaiporã[7].u | eixos-escola.json:$.porCidade.Manoel Ribas[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jaboti.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jaboti[2].u | ficha-estudos.json:$.Jaboti[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jaguapita.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jaguapitã[2].u | ficha-estudos.json:$.Jaguapitã[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jaguariaiva.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jaguariaíva[6].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jandaiadosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jandaia do Sul[2].u | ficha-estudos.json:$.Jandaia do Sul[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jataizinho.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jataizinho[1].u | ficha-estudos.json:$.Jataizinho[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/juranda.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Juranda[2].u | ficha-estudos.json:$.Juranda[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jussara.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Jussara[1].u | ficha-estudos.json:$.Jussara[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lidianopolis.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Lidianópolis[2].u | ficha-estudos.json:$.Lidianópolis[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lupionopolis.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Lupionópolis[1].u | ficha-estudos.json:$.Lupionópolis[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mambore.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.mam-praca-das-flores.fontes[3].url | eixos-escola.json:$.porCidade.Mamborê[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mandaguacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Mandaguaçu[0].u | ficha-estudos.json:$.Mandaguaçu[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mandirituba.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.mdt-centro-mandirituba.fontes[1].url | eixos-escola.json:$.porCidade.Mandirituba[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/manoelribas.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.mrb-praca-igreja-santo-antonio.fontes[0].url | eixos-escola.json:$.porCidade.Manoel Ribas[2].u | ficha-estudos.json:$.Manoel Ribas[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marialva.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Marialva[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marilena.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.mrl-porto-maringa.fontes[3].url | atrativos-detalhes.json:$.mrl-praca-henrique-palma.fontes[0].url | eixos-escola.json:$.porCidade.Marilena[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/maripa.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Maripá[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/matelandia.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Matelândia[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mauadaserra.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Mauá da Serra[0].u | ficha-estudos.json:$.Mauá da Serra[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/miraselva.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Miraselva[0].u | ficha-estudos.json:$.Miraselva[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/moreirasales.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Moreira Sales[1].u | ficha-estudos.json:$.Moreira Sales[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/nossasenhoradasgracas.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nossa Senhora das Graças[1].u | ficha-estudos.json:$.Nossa Senhora das Graças[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaaliancadoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova Aliança do Ivaí[2].u | ficha-estudos.json:$.Nova Aliança do Ivaí[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaamericadacolina.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova América da Colina[1].u | ficha-estudos.json:$.Nova América da Colina[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaaurora.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova Aurora[2].u | ficha-estudos.json:$.Nova Aurora[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novalaranjeiras.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova Laranjeiras[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novalondrina.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.nlo-igreja-matriz.fontes[2].url | atrativos-detalhes.json:$.dmn-matriz-sao-jose.fontes[1].url | eixos-escola.json:$.porCidade.Nova Londrina[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novasantabarbara.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova Santa Bárbara[1].u | ficha-estudos.json:$.Nova Santa Bárbara[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novatebas.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Nova Tebas[2].u | ficha-estudos.json:$.Nova Tebas[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novoitacolomi.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Novo Itacolomi[1].u | ficha-estudos.json:$.Novo Itacolomi[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ortigueira.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ortigueira[2].u | ficha-estudos.json:$.Ortigueira[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paicandu.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.pcd-praca-central.fontes[1].url | eixos-escola.json:$.porCidade.Paiçandu[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/palmas.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.pal-praca-bom-jesus.fontes[1].url | eixos-escola.json:$.porCidade.Palmas[15].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/patobranco.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Pato Branco[10].u | eixos-escola.json:$.porCidade.Clevelândia[7].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/peabiru.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Peabiru[8].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhais.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Pinhais[8].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhalao.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Pinhalão[1].u | ficha-estudos.json:$.Pinhalão[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/piraidosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Piraí do Sul[2].u | ficha-estudos.json:$.Piraí do Sul[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/piraquara.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.piq-casa-da-memoria-centro.fontes[0].url | eixos-escola.json:$.porCidade.Piraquara[7].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pitangueiras.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Pitangueiras[1].u | ficha-estudos.json:$.Pitangueiras[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portoamazonas.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.pam-centro-porto-amazonas.fontes[2].url | eixos-escola.json:$.porCidade.Porto Amazonas[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portorico.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Porto Rico[14].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portovitoria.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Porto Vitória[1].u | ficha-estudos.json:$.Porto Vitória[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/primeirodemaio.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Primeiro de Maio[2].u | ficha-estudos.json:$.Primeiro de Maio[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quartocentenario.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Quarto Centenário[1].u | ficha-estudos.json:$.Quarto Centenário[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatrobarras.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.qbr-centro-quatro-barras.fontes[1].url | eixos-escola.json:$.porCidade.Quatro Barras[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatropontes.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Quatro Pontes[4].u | ficha-estudos.json:$.Quatro Pontes[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quedasdoiguacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Quedas do Iguaçu[2].u | ficha-estudos.json:$.Quedas do Iguaçu[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/querenciadonorte.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Querência do Norte[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ranchoalegre.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rancho Alegre[2].u | ficha-estudos.json:$.Rancho Alegre[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reboucas.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rebouças[1].u | ficha-estudos.json:$.Rebouças[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ribeiraodopinhal.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ribeirão do Pinhal[1].u | ficha-estudos.json:$.Ribeirão do Pinhal[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobonitodoiguacu.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rio Bonito do Iguaçu[4].u | ficha-estudos.json:$.Rio Bonito do Iguaçu[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobrancodoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rio Branco do Ivaí[1].u | ficha-estudos.json:$.Rio Branco do Ivaí[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobrancodosul.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rio Branco do Sul[1].u | ficha-estudos.json:$.Rio Branco do Sul[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rionegro.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rio Negro[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rondon.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rondon[2].u | ficha-estudos.json:$.Rondon[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rosariodoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rosário do Ivaí[1].u | ficha-estudos.json:$.Rosário do Ivaí[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sabaudia.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Sabáudia[0].u | ficha-estudos.json:$.Sabáudia[0].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/salgadofilho.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Salgado Filho[1].u | ficha-estudos.json:$.Salgado Filho[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saltodoitarare.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Salto do Itararé[1].u | ficha-estudos.json:$.Salto do Itararé[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaceciliadopavao.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santa Cecília do Pavão[1].u | ficha-estudos.json:$.Santa Cecília do Pavão[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santacruzdomontecastelo.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santa Cruz de Monte Castelo[1].u | ficha-estudos.json:$.Santa Cruz de Monte Castelo[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaisabeldoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santa Isabel do Ivaí[2].u | ficha-estudos.json:$.Santa Isabel do Ivaí[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santamariana.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santa Mariana[5].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoinacio.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santo Inácio[2].u | ficha-estudos.json:$.Santo Inácio[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saocarlosdoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Carlos do Ivaí[1].u | ficha-estudos.json:$.São Carlos do Ivaí[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojeronimodaserra.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Jerônimo da Serra[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoao.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São João[2].u | ficha-estudos.json:$.São João[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodoivai.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.sji-praca-da-biblia.fontes[0].url | eixos-escola.json:$.porCidade.São João do Ivaí[2].u | ficha-estudos.json:$.São João do Ivaí[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Jorge do Ivaí[1].u | ficha-estudos.json:$.São Jorge do Ivaí[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedopatrocinio.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Jorge do Patrocínio[1].u | ficha-estudos.json:$.São Jorge do Patrocínio[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedospinhais.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.sjp-catedral-sao-jose.fontes[1].url | eixos-escola.json:$.porCidade.São José dos Pinhais[25].u | eixos-escola.json:$.porCidade.Mandirituba[7].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoivai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Pedro do Ivaí[1].u | ficha-estudos.json:$.São Pedro do Ivaí[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoparana.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.spp-orla-porto-sao-jose.fontes[3].url | eixos-escola.json:$.porCidade.São Pedro do Paraná[2].u | ficha-estudos.json:$.São Pedro do Paraná[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sarandi.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.sar-igreja-matriz-gracas.fontes[0].url | eixos-escola.json:$.porCidade.Sarandi[4].u | eixos-escola.json:$.porCidade.Marialva[8].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/senges.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Sengés[1].u | ficha-estudos.json:$.Sengés[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/soatome.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.São Tomé[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tamarana.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tamarana[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tamboara.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tamboara[1].u | ficha-estudos.json:$.Tamboara[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tapejara.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tapejara[2].u | ficha-estudos.json:$.Tapejara[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/teixeirasoares.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Teixeira Soares[2].u | ficha-estudos.json:$.Teixeira Soares[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraroxa.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Terra Roxa[4].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tomazina.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.tmz-nucleo-rio-das-cinzas-leitura.fontes[1].url | eixos-escola.json:$.porCidade.Tomazina[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tunasdoparana.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tunas do Paraná[3].u | ficha-estudos.json:$.Tunas do Paraná[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tuneirasdooeste.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tuneiras do Oeste[2].u | ficha-estudos.json:$.Tuneiras do Oeste[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tupassi.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Tupãssi[1].u | ficha-estudos.json:$.Tupãssi[1].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/turvo.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Turvo[3].u | ficha-estudos.json:$.Turvo[3].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ubirata.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ubiratã[2].u | ficha-estudos.json:$.Ubiratã[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/umuarama.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Umuarama[11].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/urai.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Uraí[2].u | ficha-estudos.json:$.Uraí[2].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/wenceslaubras.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Wenceslau Braz[5].u | eixos-escola.json:$.porCidade.Tomazina[6].u
+https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/xambre.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Xambrê[2].u | ficha-estudos.json:$.Xambrê[2].u
+https://biblioteca.ibge.gov.br/visualizacao/periodicos/112/col_mono_ns_n195_marechalcandidorondon.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Marechal Cândido Rondon[6].u
+https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n502_cornelioprocopio.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cornélio Procópio[9].u
+https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n571_assischateaubriand.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Assis Chateaubriand[9].u
+https://biblioteca.ibge.gov.br/visualizacao/periodicos/114/col_mono_b_n86_clevelandia.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.clv-centro-clevelandia.fontes[4].url | eixos-escola.json:$.porCidade.Clevelândia[4].u
+https://cadernos.ensp.fiocruz.br/ojs/index.php/csp/article/view/4613,0,fetch failed,sim,eixos-escola.json:$.porCidade.Japurá[1].u | ficha-estudos.json:$.Japurá[1].u
+https://catedraldelondrina.com.br/,0,fetch failed,sim,atrativos-detalhes.json:$.lnd-catedral-londrina.fontes[0].url | atrativos.json:$[22].linkOficial
+https://claretianos.com.br/paroquias/clavelandia-parana/,0,This operation was aborted,nao,atrativos-detalhes.json:$.clv-centro-clevelandia.fontes[6].url | atrativos-detalhes.json:$.clv-matriz-luz.fontes[0].url
+https://dialnet.unirioja.es/descarga/articulo/4150445.pdf,0,fetch failed,nao,eixos-escola.json:$.porCidade.Pinhais[3].u | ficha-estudos.json:$.Pinhais[2].u
+https://dialnet.unirioja.es/descarga/articulo/5965974.pdf,0,fetch failed,sim,acervo-academico.json:$.destaques[30].url | atrativos-detalhes.json:$.pg-igreja-polacos.fontes[0].url | eixos-escola.json:$.porCidade.Ponta Grossa[1].u
+https://dialnet.unirioja.es/descarga/articulo/6123503.pdf,0,fetch failed,nao,eixos-escola.json:$.porCidade.Carambeí[4].u | eixos-escola.json:$.porCidade.Castro[14].u
+https://dialnet.unirioja.es/descarga/articulo/6324204.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Loanda[7].u
+https://dialnet.unirioja.es/descarga/articulo/6798481.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Guaíra[8].u | eixos-escola.json:$.porCidade.Ivaiporã[12].u
+https://dialnet.unirioja.es/descarga/articulo/7052675.pdf,0,fetch failed,nao,atrativos-detalhes.json:$.arc-parque-cachoeira.fontes[1].url | eixos-escola.json:$.porCidade.Campo Largo[10].u | eixos-escola.json:$.porCidade.Araucária[6].u
+https://dialnet.unirioja.es/descarga/articulo/7897795.pdf,0,This operation was aborted,sim,atrativos-detalhes.json:$.mrl-porto-maringa.fontes[0].url | eixos-escola.json:$.porCidade.Loanda[2].u | eixos-escola.json:$.porCidade.São Pedro do Paraná[0].u
+https://dialnet.unirioja.es/descarga/articulo/8088982.pdf,0,fetch failed,nao,eixos-escola.json:$.porCidade.Telêmaco Borba[5].u
+https://documentacao.socioambiental.org/ato_normativo/UC/3320_20180417_124202.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.spp-orla-porto-sao-jose.fontes[1].url | eixos-escola.json:$.porCidade.Porto Rico[13].u | eixos-escola.json:$.porCidade.São Pedro do Paraná[7].u
+https://doi.org/10.25110/akropolis.v25i2.6295,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Peabiru[6].u
+https://doi.org/10.5935/ambiencia.2016.04.15,0,This operation was aborted,sim,atrativos-detalhes.json:$.pru-igreja-sao-josafat.fontes[0].url | atrativos-detalhes.json:$.pru-museu-do-milenio.fontes[1].url
+https://dspace.ufgd.edu.br/jspui/bitstream/123456789/209/1/DISSERTA%c3%87%c3%83O_MarciaMariaPereira.pdf,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Maringá[22].u
+https://ead.uepg.br/geocultura/200001086-8400d84f9f/PAP1092.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Palmeira[9].u
+https://ead.uepg.br/geocultura/200001190-b1724b26d6/Palestra%20DIAMANTE%20do%20PARANA.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Tibagi[6].u
+https://ead.uepg.br/geocultura/200001357-e8a30e99d9/GEODIVERSIDADE%20NA%20ANaLISE%20HISTORICA%20DO%20CENTRO%20ANTIGO%20DE.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Ponta Grossa[33].u
+https://ead.uepg.br/geocultura/200001615-c6869c77f8/Guilherme%20Scheid.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Tibagi[3].u
+https://fozdoiguacu.osbrasil.org.br/wp-content/uploads/sites/43/2022/02/Caderno-Foz-do-Iguacu-UNILA-e-OSB-FI.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Foz do Iguaçu[24].u
+https://hdl.handle.net/1884/26016,0,fetch failed,sim,eixos-escola.json:$.porCidade.Lapa[16].u
+https://hdl.handle.net/1884/26938,0,fetch failed,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[22].u
+https://hdl.handle.net/1884/27110,0,fetch failed,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[36].u
+https://hdl.handle.net/1884/31934,0,fetch failed,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[32].u
+https://hdl.handle.net/1884/36014,0,fetch failed,sim,eixos-escola.json:$.porCidade.Castro[7].u
+https://hdl.handle.net/1884/38153,0,fetch failed,sim,eixos-escola.json:$.porCidade.Paranaguá[4].u
+https://hdl.handle.net/1884/40923,0,fetch failed,sim,acervo-academico.json:$.destaques[16].url | atrativos-detalhes.json:$.grq-superagui-salto-morato.fontes[0].url | eixos-escola.json:$.porCidade.Guaraqueçaba[0].u
+https://hdl.handle.net/1884/46451,0,fetch failed,sim,atrativos-detalhes.json:$.ant-centro-pilar.fontes[0].url | eixos-escola.json:$.porCidade.Antonina[6].u
+https://hdl.handle.net/1884/56219,0,fetch failed,sim,atrativos-detalhes.json:$.tb-monte-alegre-leitura.fontes[0].url | atrativos-detalhes.json:$.tb-praca-horacio-klabin.fontes[0].url | eixos-escola.json:$.porCidade.Telêmaco Borba[1].u
+https://hdl.handle.net/1884/60546,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Califórnia[2].u
+https://hdl.handle.net/1884/63264,0,fetch failed,sim,acervo-academico.json:$.destaques[27].url | eixos-escola.json:$.porCidade.Paranaguá[1].u | ficha-estudos.json:$.Paranaguá[1].u
+https://hdl.handle.net/1884/65627,0,fetch failed,sim,eixos-escola.json:$.porCidade.Morretes[13].u
+https://hdl.handle.net/1884/69111,0,fetch failed,sim,acervo-academico.json:$.destaques[25].url | eixos-escola.json:$.porCidade.São José dos Pinhais[6].u
+https://hdl.handle.net/1884/80822,0,fetch failed,sim,eixos-escola.json:$.porCidade.Paranaguá[19].u
+https://hdl.handle.net/1884/83137,0,fetch failed,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[33].u
+https://hdl.handle.net/1884/83553,0,fetch failed,sim,acervo-academico.json:$.destaques[34].url | eixos-escola.json:$.porCidade.Morretes[1].u | eixos-escola.json:$.porCidade.São José dos Pinhais[1].u
+https://hdl.handle.net/1884/97811,0,fetch failed,sim,eixos-escola.json:$.porCidade.Antonina[8].u
+https://iniciacaocientifica.unespar.edu.br/index.php/eaic/EAIC/paper/download/3076/979,0,fetch failed,sim,eixos-escola.json:$.porCidade.Apucarana[4].u
+https://iniciacaocientifica.unespar.edu.br/index.php/eaic/iieaic/paper/download/3940/1446,0,fetch failed,sim,eixos-escola.json:$.porCidade.Nova Aliança do Ivaí[1].u | ficha-estudos.json:$.Nova Aliança do Ivaí[1].u
+https://oalib-perpustakaan.upi.edu/Record/doab_20_500_12854_48515,0,fetch failed,sim,eixos-escola.json:$.porCidade.Ponta Grossa[31].u
+https://oasisbr.ibict.br/vufind/Record/UEM-1_f1bf31f97c3a94bdada16ba52e9a9f00,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Amaporã[1].u | ficha-estudos.json:$.Amaporã[1].u
+https://oasisbr.ibict.br/vufind/Record/UNICESU-1_4b410c3b1507bccbdb01b6c78e9c9209,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Kaloré[1].u | ficha-estudos.json:$.Kaloré[1].u
+https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_a4c22622dc0b6d6513ec8159affc2885,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Munhoz de Melo[0].u | ficha-estudos.json:$.Munhoz de Melo[0].u
+https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Cafezal do Sul[3].u | ficha-estudos.json:$.Cafezal do Sul[3].u
+https://oasisbr.ibict.br/vufind/Record/UNSP_aa15f19d902bd8aa6f3e3904e4e7e0ab,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Alto Piquiri[1].u | ficha-estudos.json:$.Alto Piquiri[1].u
+https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4dad61932bde0bc9ec98629e50738127,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Alto Piquiri[3].u | ficha-estudos.json:$.Alto Piquiri[3].u
+https://oasisbr.ibict.br/vufind/Record/UTFPR-12_75d5a24b742fe757f85b1a986061a0fa,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Altamira do Paraná[0].u | ficha-estudos.json:$.Altamira do Paraná[0].u
+https://oasisbr.ibict.br/vufind/Record/UTFPR-12_8d6d14ac7eed6a1f7a4d6b68f2a928f0,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Nova Esperança do Sudoeste[0].u | ficha-estudos.json:$.Nova Esperança do Sudoeste[0].u
+https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Foz do Jordão[1].u | ficha-estudos.json:$.Foz do Jordão[1].u
+https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/9862,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ibaiti[10].u
+https://old.scielo.br/pdf/rbh/v35n70/1806-9347-rbh-2015v35n70007.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Palmas[1].u | ficha-estudos.json:$.Palmas[1].u
+https://paranavai.unespar.edu.br/divisoes/extensao/seminario-sobre-genero/anais-2024,0,This operation was aborted,nao,atrativos-detalhes.json:$.pr-pescadores-rio-parana-leitura.fontes[2].url | eixos-escola.json:$.porCidade.Porto Rico[1].u | ficha-estudos.json:$.Porto Rico[1].u
+https://parquedaspedreiras.com.br/,0,This operation was aborted,sim,atrativos-detalhes.json:$.cwb-opera-de-arame.fontes[0].url
+https://pcs.uem.br/dge/trabalhos-de-conclusao-de-curso-tcc/2009/tcc-jessica-waldhelm-bassoli.pdf/@@download/file/TCC%20-%20Jessica%20Waldhelm%20Bassoli.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Mandaguari[5].u
+https://pem.assis.unesp.br/index.php/pem/en/article/view/3492,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Ponta Grossa[35].u
+https://pem.assis.unesp.br/index.php/pem/en/article/view/3584,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Lapa[12].u
+https://periodicos.fclar.unesp.br/rpge/article/view/10744,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Maringá[11].u
+https://periodicos.ifsul.edu.br/index.php/educarmais/article/view/2733,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Ivaté[2].u | ficha-estudos.json:$.Ivaté[2].u
+https://periodicos.uem.br/actascitechnol/index.php/ActaSciTechnol/article/view/11063,0,fetch failed,sim,eixos-escola.json:$.porCidade.Maringá[21].u
+https://periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/3639,0,fetch failed,sim,eixos-escola.json:$.porCidade.Porto Rico[3].u | eixos-escola.json:$.porCidade.São Pedro do Paraná[1].u | ficha-estudos.json:$.São Pedro do Paraná[1].u
+https://periodicos.uem.br/ojs/index.php/ActaSciHumanSocSci/article/view/2437,0,fetch failed,sim,eixos-escola.json:$.porCidade.Porto Rico[7].u
+https://periodicos.uem.br/ojs/index.php/ArqMudi/article/download/50139/751375148474,0,fetch failed,sim,eixos-escola.json:$.porCidade.Goioerê[2].u | ficha-estudos.json:$.Goioerê[2].u
+https://periodicos.uem.br/ojs/index.php/ArqMudi/article/view/50141,0,fetch failed,sim,atrativos-detalhes.json:$.fnx-parque-vila-rica.fontes[5].url | eixos-escola.json:$.porCidade.Fênix[1].u | ficha-estudos.json:$.Fênix[0].u
+https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/11344/9377,0,fetch failed,sim,atrativos-detalhes.json:$.plm-colonia-witmarsum.fontes[0].url | eixos-escola.json:$.porCidade.Palmeira[2].u | ficha-estudos.json:$.Palmeira[2].u
+https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/41257/751375150285,0,fetch failed,sim,eixos-escola.json:$.porCidade.Pitanga[9].u
+https://periodicos.uem.br/ojs/index.php/BolGeogr/article/download/8436/4740,0,fetch failed,sim,eixos-escola.json:$.porCidade.Paiçandu[6].u
+https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/37426/19398,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Loanda[12].u
+https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/48845/751375148597,0,fetch failed,sim,eixos-escola.json:$.porCidade.Apucarana[9].u
+https://periodicos.uem.br/ojs/index.php/EspacoAcademico/article/download/42302/751375137533,0,fetch failed,sim,eixos-escola.json:$.porCidade.Rolândia[15].u
+https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49187/751375140366,0,fetch failed,sim,atrativos-detalhes.json:$.mrv-parque-da-uva.fontes[1].url | eixos-escola.json:$.porCidade.Marialva[1].u | ficha-estudos.json:$.Marialva[1].u
+https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49234/751375140387,0,fetch failed,sim,eixos-escola.json:$.porCidade.União da Vitória[6].u
+https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49297/751375140418,0,fetch failed,sim,eixos-escola.json:$.porCidade.Jandaia do Sul[0].u | eixos-escola.json:$.porCidade.São Pedro do Ivaí[2].u | ficha-estudos.json:$.Jandaia do Sul[0].u
+https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/50322/751375151051,0,This operation was aborted,sim,atrativos-detalhes.json:$.bdt-santuario-sao-miguel.fontes[0].url | eixos-escola.json:$.porCidade.Bandeirantes[0].u | ficha-estudos.json:$.Bandeirantes[0].u
+https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/62307/751375155679,0,fetch failed,sim,atrativos-detalhes.json:$.cp-catedral-cristo-rei.fontes[0].url | eixos-escola.json:$.porCidade.Cornélio Procópio[3].u | ficha-estudos.json:$.Cornélio Procópio[2].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/view/49504/751375140554,0,fetch failed,sim,eixos-escola.json:$.porCidade.Mandaguari[9].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/view/49748/751375140714,0,fetch failed,sim,acervo-academico.json:$.destaques[23].url | eixos-escola.json:$.porCidade.Maringá[1].u | ficha-estudos.json:$.Maringá[1].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/view/56378/751375151562,0,fetch failed,sim,eixos-escola.json:$.porCidade.Loanda[3].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/view/58736/751375153519,0,fetch failed,sim,eixos-escola.json:$.porCidade.Sarandi[1].u | ficha-estudos.json:$.Sarandi[1].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/view/65310/751375156997,0,fetch failed,sim,atrativos-detalhes.json:$.cia-cinturao-verde.fontes[0].url | eixos-escola.json:$.porCidade.Cianorte[3].u
+https://periodicos.uem.br/ojs/index.php/Percurso/article/viewFile/9451/5800,0,fetch failed,sim,acervo-academico.json:$.destaques[14].url | eixos-escola.json:$.porCidade.Guarapuava[0].u | ficha-estudos.json:$.Guarapuava[0].u
+https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/23550/12746,0,fetch failed,sim,atrativos-detalhes.json:$.lun-santuario-santa-rita.fontes[2].url | eixos-escola.json:$.porCidade.Lunardelli[2].u | ficha-estudos.json:$.Lunardelli[2].u
+https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/30245/15812,0,fetch failed,sim,eixos-escola.json:$.porCidade.Jacarezinho[5].u
+https://periodicos.uem.br/ojs/index.php/revhist29abril/article/download/60283/751375153661,0,fetch failed,sim,eixos-escola.json:$.porCidade.Telêmaco Borba[3].u
+https://periodicos.uepa.br/index.php/cocar/article/download/9160/4216/40811,0,This operation was aborted,nao,atrativos-detalhes.json:$.clv-centro-clevelandia.fontes[3].url | eixos-escola.json:$.porCidade.Clevelândia[0].u | ficha-estudos.json:$.Clevelândia[0].u
+https://periodicos.ufam.edu.br/index.php/revista-geonorte/article/download/1267/1150/,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Terra Rica[1].u | ficha-estudos.json:$.Terra Rica[1].u
+https://periodicos.ufpa.br/index.php/ncn/article/download/9187/8096,0,fetch failed,sim,eixos-escola.json:$.porCidade.Assis Chateaubriand[5].u
+https://periodicos.unespar.edu.br/geomae/article/download/7683/5291/23248,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Cruzeiro do Oeste[3].u
+https://pge.uem.br/teses/2015,0,This operation was aborted,nao,atrativos-detalhes.json:$.mrv-parque-da-uva.fontes[4].url
+https://portalojs.assis.unesp.br/index.php/pem/en/article/view/3336,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Maringá[13].u
+https://portaltainacan.funarte.gov.br/periodicos/the-fandango-in-the-popular-culture-of-parana-state-people-origin-and-characterizationo-fandango-na-cultura-popular-paranaense-origem-e-caracterizacao,0,fetch failed,sim,eixos-escola.json:$.porCidade.Guaraqueçaba[4].u | eixos-escola.json:$.porCidade.Paranaguá[10].u
+https://quatrobarras.pr.gov.br/entidades/?categoria=6,0,This operation was aborted,nao,atrativos-detalhes.json:$.qbr-centro-quatro-barras.fontes[4].url
+https://repositorio.icmbio.gov.br/handle/cecav/506,0,fetch failed,sim,eixos-escola.json:$.porCidade.Colombo[5].u
+https://repositorio.uel.br/handle/123456789/9369,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Califórnia[0].u | ficha-estudos.json:$.Califórnia[0].u
+https://repositorio.uel.br/items/15c8e66e-99a2-4d04-8278-0b9ea4e3c60d,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guaraci[1].u | ficha-estudos.json:$.Guaraci[1].u
+https://repositorio.uel.br/items/a629efcf-890f-41e9-b928-c6785c109ebd,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guaraci[0].u | ficha-estudos.json:$.Guaraci[0].u
+https://repositorio.uem.br:8080/jspui/handle/1/2947,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Lapa[14].u
+https://repositorio.uem.br:8080/jspui/handle/1/4587,0,This operation was aborted,sim,acervo-academico.json:$.destaques[2].url | atrativos-detalhes.json:$.cmr-parque-exposicoes-getulio-ferrari.fontes[0].url | eixos-escola.json:$.porCidade.Campo Mourão[0].u
+https://repositorio.uem.br:8080/jspui/handle/1/7001,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Maringá[14].u
+https://repositorio.ufu.br/bitstream/123456789/20568/3/historiadostrabalhadores.pdf,0,This operation was aborted,sim,atrativos-detalhes.json:$.loa-matriz-aparecida.fontes[0].url | eixos-escola.json:$.porCidade.Loanda[0].u | eixos-escola.json:$.porCidade.Paranavaí[3].u
+https://repositorio.unespar.edu.br/bitstreams/dd026406-a467-4be8-bf27-285caee57a56/download,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guaraqueçaba[7].u
+https://repositorio.unespar.edu.br/items/b16a8e69-e8f9-49b3-9001-2d82a8c1e9cd,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Campo Mourão[6].u
+https://repositorio.utfpr.edu.br/jspui/bitstream/1/20629/1/MD_EDUMTE_II_2014_89.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Toledo[18].u
+https://repositorio.utfpr.edu.br/jspui/bitstream/1/21954/2/MD_ENSCIE_III_2012_62.pdf,0,fetch failed,sim,atrativos-detalhes.json:$.pnh-parque-da-ciencia.fontes[1].url | eixos-escola.json:$.porCidade.Pinhais[9].u
+https://repositorio.utfpr.edu.br/jspui/bitstream/1/8990/2/CT_COLET_2013_1_02.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Palmeira[14].u
+https://repositoriocopia.utfpr.edu.br/jspui/bitstream/1/24728/2/museuscienciaseducacaoambiental.pdf,0,fetch failed,sim,atrativos-detalhes.json:$.pnh-parque-da-ciencia.fontes[0].url | eixos-escola.json:$.porCidade.Pinhais[0].u | ficha-estudos.json:$.Pinhais[0].u
+https://repositoriocopia.utfpr.edu.br/jspui/bitstream/1/34309/1/cartografiadecolonialmemoriagenero.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Pato Branco[2].u
+https://revistas.uepg.br/index.php/tel/en/article/view/2603,0,fetch failed,sim,atrativos-detalhes.json:$.pit-museu-francisco-bobato.fontes[1].url | eixos-escola.json:$.porCidade.Pitanga[1].u | ficha-estudos.json:$.Pitanga[1].u
+https://revistas.ufpr.br/geografar/article/view/100920,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Paiçandu[1].u | ficha-estudos.json:$.Paiçandu[1].u
+https://revistas.ufpr.br/nep/article/view/95760,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Quatro Barras[0].u | ficha-estudos.json:$.Quatro Barras[0].u
+https://revistas.ufpr.br/revsbau/article/view/63210,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Godoy Moreira[1].u | ficha-estudos.json:$.Godoy Moreira[1].u
+https://revistas.ufpr.br/turismo/article/download/19632/12829,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Araucária[9].u
+https://revistas.ulusofona.pt/index.php/cadernosociomuseologia/article/view/10369/5923,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Castro[10].u
+https://revistas.uneb.br/index.php/faeeba/article/download/14638/10319/45486,0,This operation was aborted,nao,atrativos-detalhes.json:$.arc-colonia-e-emancipacao-leitura.fontes[2].url | eixos-escola.json:$.porCidade.Araucária[8].u
+https://revistas.unipar.br/index.php/akropolis/article/download/2083/1808/7550,0,This operation was aborted,sim,atrativos-detalhes.json:$.plt-parque-estadual-sao-camilo.fontes[0].url | eixos-escola.json:$.porCidade.Palotina[1].u | ficha-estudos.json:$.Palotina[1].u
+https://revistas.unipar.br/index.php/akropolis/article/download/6108/3689/22908,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Marechal Cândido Rondon[1].u | ficha-estudos.json:$.Marechal Cândido Rondon[1].u
+https://revistas.unipar.br/index.php/akropolis/article/view/4030,0,This operation was aborted,sim,atrativos-detalhes.json:$.umu-praca-santos-dumont.fontes[1].url | eixos-escola.json:$.porCidade.Umuarama[0].u | ficha-estudos.json:$.Umuarama[0].u
+https://revistas.unipar.br/index.php/empresarial/article/download/513/468/1922,0,This operation was aborted,sim,atrativos-detalhes.json:$.mdg-cafe-mandaguari.fontes[1].url | eixos-escola.json:$.porCidade.Mandaguari[1].u | ficha-estudos.json:$.Mandaguari[1].u
+https://revistas.unipar.br/index.php/saude/article/view/1518,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Guairaçá[1].u | ficha-estudos.json:$.Guairaçá[1].u
+https://revistas.usp.br/bigsc/pt_BR/article/view/45114,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Rio Branco do Sul[2].u | ficha-estudos.json:$.Rio Branco do Sul[2].u
+https://revistas.usp.br/cpc/article/view/226054,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Curitiba[4].u
+https://revistas.usp.br/epigrafe/article/download/221883/212779/750109,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ponta Grossa[17].u
+https://revistas.usp.br/rimtsp/article/view/48392,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Japurá[0].u | ficha-estudos.json:$.Japurá[0].u
+https://rima.ufrrj.br/jspui/bitstream/20.500.14407/17957/1/2017%20-%20Adriano%20de%20Almeida%20Forigo.pdf,0,fetch failed,sim,atrativos-detalhes.json:$.prc-museu-jose-jabur.fontes[1].url | eixos-escola.json:$.porCidade.Porecatu[1].u | ficha-estudos.json:$.Porecatu[1].u
+https://rima.ufrrj.br/jspui/handle/20.500.14407/10067,0,fetch failed,nao,eixos-escola.json:$.porCidade.Pitanga[0].u | eixos-escola.json:$.porCidade.Manoel Ribas[7].u | ficha-estudos.json:$.Pitanga[0].u
+https://rima.ufrrj.br/jspui/handle/20.500.14407/10067?mode=simple,0,fetch failed,sim,aulas.json:$[7].fontes[1].url
+https://rima.ufrrj.br/jspui/handle/20.500.14407/9003,0,fetch failed,sim,eixos-escola.json:$.porCidade.Santa Maria do Oeste[0].u | ficha-estudos.json:$.Santa Maria do Oeste[0].u
+https://riut.utfpr.edu.br/jspui/bitstream/1/20868/2/MD_EDUMTE_2014_2_102.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Loanda[1].u | ficha-estudos.json:$.Loanda[1].u
+https://riut.utfpr.edu.br/jspui/bitstream/1/28774/1/patiocabodito.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Pato Branco[9].u
+https://riut.utfpr.edu.br/jspui/bitstream/1/7013/1/areasverdesbairrocianorte.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Cianorte[10].u
+https://romaria.app/missas/pr/nova-londrina/paroquia-sao-pio-x-e-santa-rita-de-cassia,0,This operation was aborted,nao,atrativos-detalhes.json:$.nlo-igreja-matriz.fontes[4].url
+https://seer.assis.unesp.br/index.php/facesdahistoria/article/view/1349,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Boa Ventura de São Roque[0].u | ficha-estudos.json:$.Boa Ventura de São Roque[0].u
+https://seer.assis.unesp.br/index.php/facesdahistoria/article/view/1959,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Ivaiporã[5].u | eixos-escola.json:$.porCidade.Lidianópolis[1].u | ficha-estudos.json:$.Lidianópolis[1].u
+https://seer.assis.unesp.br/index.php/pem/pt_BR/article/view/3785,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Santo Inácio[0].u | ficha-estudos.json:$.Santo Inácio[0].u
+https://seer.ufu.br/index.php/Observatorium/article/view/67790,0,This operation was aborted,sim,atrativos-detalhes.json:$.cmr-estacao-cerrado.fontes[0].url | eixos-escola.json:$.porCidade.Campo Mourão[1].u | ficha-estudos.json:$.Campo Mourão[1].u
+https://sites.uel.br/ndph/wp-content/uploads/2026/04/OSWALD-NIXDORF.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.rld-estacao-museu.fontes[1].url | eixos-escola.json:$.porCidade.Rolândia[4].u
+https://sites.uem.br/dge/pge/documentos-para-publicacao/dissertacoes-1/defesas-2009-pdfs/DISSERTACAO%20DEFINITIVA_2009.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Porto Rico[8].u
+https://tede.unicentro.br:8080/jspui/handle/tede/507,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Guarapuava[12].u
+https://tede.unicentro.br/jspui/handle/jspui/1298,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Guarapuava[15].u
+https://tede2.uepg.br/jspui/handle/prefix/507,0,This operation was aborted,nao,acervo-academico.json:$.destaques[39].url | atrativos-detalhes.json:$.sms-rua-do-mate.fontes[1].url | atrativos-detalhes.json:$.uva-estacao-uniao.fontes[1].url
+https://uninter.com/mestrado/wp-content/uploads/2023/02/Dissertação-Final_Sueli-de-Fatima-Ferreira-de-Andrade.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.arc-colonia-e-emancipacao-leitura.fontes[0].url | eixos-escola.json:$.porCidade.Araucária[0].u | ficha-estudos.json:$.Araucária[0].u
+https://www.buser.com.br/destinos/pontos-turisticos/pr/marialva/parque-da-uva,0,This operation was aborted,nao,atrativos-detalhes.json:$.mrv-parque-da-uva.fontes[3].url
+https://www.camposgeraisdoparana.com.br/cidades/porto-amazonas/cais-do-porto/,0,This operation was aborted,nao,atrativos-detalhes.json:$.pam-centro-porto-amazonas.fontes[3].url
+https://www.colombo.pr.gov.br/,0,This operation was aborted,nao,atrativos-detalhes.json:$.clb-parque-da-uva.fontes[0].url | festas.json:$[6].fonte.url
+https://www.journals.ufrpe.br/index.php/geama/article/view/872,0,This operation was aborted,sim,eixos-escola.json:$.porCidade.Nova Esperança do Sudoeste[2].u | ficha-estudos.json:$.Nova Esperança do Sudoeste[2].u
+https://www.parquedaspedreiras.com.br/,0,This operation was aborted,sim,atrativos.json:$[2].linkOficial
+https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/Dnn/Dnn10807.htm,0,fetch failed,sim,atrativos-detalhes.json:$.pal-rvs-campos-de-palmas.fontes[0].url | eixos-escola.json:$.porCidade.Palmas[7].u
+https://www.quatrobarras.pr.gov.br/uploads/pagina/arquivos/11-ANEXO-I-do-Edital-Termo-de-Referencia.pdf,0,This operation was aborted,nao,atrativos-detalhes.json:$.qbr-centro-quatro-barras.fontes[5].url
+https://www.redalyc.org/pdf/4716/471655307006.pdf,0,This operation was aborted,nao,eixos-escola.json:$.porCidade.Wenceslau Braz[7].u
+https://www.researchgate.net/publication/375369563_Novas_morfologias_do_espaco_metropolitano_de_Curitiba_a_partir_do_Municipio_de_Mandirituba_-PR,0,This operation was aborted,sim,atrativos-detalhes.json:$.mdt-centro-mandirituba.fontes[0].url | eixos-escola.json:$.porCidade.Fazenda Rio Grande[10].u | eixos-escola.json:$.porCidade.Mandirituba[6].u
+https://www.suabios.com.br/,0,fetch failed,sim,atrativos-detalhes.json:$.gpv-museu-entre-rios.fontes[0].url | atrativos.json:$[91].linkOficial
+https://www.uepg.br/painel-araucarias-gupe/,0,fetch failed,nao,eixos-escola.json:$.porCidade.Ponta Grossa[6].u
+https://www.viajeparana.com/Francisco-Alves,0,This operation was aborted,nao,festas.json:$[195].fonte.url | festas.json:$[240].fonte.url
+https://www.viajeparana.com/Nova-Londrina,0,This operation was aborted,nao,festas.json:$[202].fonte.url | festas.json:$[265].fonte.url
+https://www.viajeparana.com/Santa-Izabel-do-Oeste,0,This operation was aborted,nao,festas.json:$[152].fonte.url
+https://www.viajeparana.com/Tomazina,0,This operation was aborted,nao,festas.json:$[210].fonte.url | festas.json:$[314].fonte.url
+https://www2.uepg.br//turismo/wp-content/uploads/sites/21/2019/08/FERNANDA-GABRIELLI-RODRIGUES.pdf,0,fetch failed,sim,atrativos-detalhes.json:$.sqc-praca-gruta-lourdes.fontes[0].url | eixos-escola.json:$.porCidade.Siqueira Campos[3].u | ficha-estudos.json:$.Siqueira Campos[2].u
+https://www2.uepg.br//turismo/wp-content/uploads/sites/21/2020/05/ALUANA-SIQUEIRA.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Carambeí[10].u
+https://www2.uepg.br/mcg/,0,fetch failed,sim,atrativos-detalhes.json:$.pg-museu-campos-gerais.fontes[0].url | atrativos.json:$[48].linkOficial
+https://www2.uepg.br/mcn/,0,fetch failed,sim,atrativos-detalhes.json:$.pg-museu-ciencias-uepg.fontes[0].url
+https://www2.uepg.br/mcn/wp-content/uploads/sites/250/2026/04/arquivo-em-baixa-LIVRO-TROPEIRISMO-PAGINAS-ESPELHADAS-compactado.pdf,0,fetch failed,sim,atrativos-detalhes.json:$.cst-matriz-santana.fontes[0].url | atrativos-detalhes.json:$.lpa-gruta-do-monge.fontes[0].url | eixos-escola.json:$.porCidade.Carambeí[11].u
+https://www2.uepg.br/museu/wp-content/uploads/sites/31/2021/06/Percursos-de-um-historiador-historia-local-imprensa-e-intelectuais-Hugo-Reis-1908-1924.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Ponta Grossa[21].u
+https://www5.unioeste.br/portalunioeste/arq/files/GEFHEMP/01_-_Revolta_dos_Posserios_Sudoeste_do_Paran%C3%A1.pdf,0,fetch failed,sim,eixos-escola.json:$.porCidade.Francisco Beltrão[4].u
+https://teses.usp.br/teses/disponiveis/11/11142/tde-20191108-105927/en.php,400,,sim,eixos-escola.json:$.porCidade.Bocaiúva do Sul[1].u | ficha-estudos.json:$.Bocaiúva do Sul[1].u
+https://teses.usp.br/teses/disponiveis/16/16133/tde-12062017-092906/en.php,400,,sim,eixos-escola.json:$.porCidade.Curitiba[16].u
+https://teses.usp.br/teses/disponiveis/16/16139/tde-18092015-154553/en.php,400,,sim,eixos-escola.json:$.porCidade.Curitiba[22].u
+https://www.teses.usp.br/teses/disponiveis/16/16133/tde-19092007-095642/es.php,400,,sim,eixos-escola.json:$.porCidade.Rio Negro[0].u | ficha-estudos.json:$.Rio Negro[0].u
+https://aphc.com.br/,403,,sim,atrativos-detalhes.json:$.cmb-parque-historico-carambei.fontes[2].url | atrativos.json:$[54].linkOficial
+https://core.ac.uk/download/228494587.pdf,403,,sim,eixos-escola.json:$.porCidade.Guaíra[6].u
+https://core.ac.uk/download/328066175.pdf,403,,sim,eixos-escola.json:$.porCidade.Pinhais[11].u
+https://core.ac.uk/download/328070529.pdf,403,,sim,atrativos-detalhes.json:$.tbg-museu-historico.fontes[0].url | eixos-escola.json:$.porCidade.Tibagi[1].u | ficha-estudos.json:$.Tibagi[1].u
+https://core.ac.uk/download/328071246.pdf,403,,sim,eixos-escola.json:$.porCidade.Paranavaí[10].u
+https://core.ac.uk/download/328077611.pdf,403,,sim,eixos-escola.json:$.porCidade.Paranaguá[5].u
+https://core.ac.uk/download/328079024.pdf,403,,sim,atrativos-detalhes.json:$.clg-parque-historico-mate.fontes[3].url | eixos-escola.json:$.porCidade.Campo Largo[8].u
+https://core.ac.uk/download/328079368.pdf,403,,sim,atrativos-detalhes.json:$.mtn-mercado-peixes.fontes[0].url | eixos-escola.json:$.porCidade.Matinhos[3].u
+https://core.ac.uk/download/517340284.pdf,403,,sim,eixos-escola.json:$.porCidade.Goioerê[10].u
+https://ibl.kb.nl/article/0000000140063//2/54,403,,sim,eixos-escola.json:$.porCidade.Maringá[15].u
+https://museu.sjp.pr.gov.br/a-tecnica-do-retoque-de-imagem-manipulacao-e-branqueamento-na-fotografia-dos-seculos-xix-e-inicio-do-xx/,403,,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[11].u
+https://museu.sjp.pr.gov.br/casa-garibaldi-primeira-casa-comercial-de-sao-jose-dos-pinhais/,403,,sim,atrativos-detalhes.json:$.sjp-casa-garibaldi-leitura.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[5].u
+https://museu.sjp.pr.gov.br/dancas-folcloricas-polonez-e-krakowiak-patrimonios-imateriais-da-polonidade-apresentados-pelo-wawel-grupo-folclorico-polones-de-colonia-murici/,403,,sim,atrativos-detalhes.json:$.sjp-colonia-murici.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[3].u | ficha-estudos.json:$.São José dos Pinhais[3].u
+https://museu.sjp.pr.gov.br/disputas-de-poder-a-formacao-da-guarda-nacional-na-provincia-do-parana-1853-1854/,403,,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[35].u
+https://museu.sjp.pr.gov.br/publicacoes/,403,,sim,atrativos-detalhes.json:$.sjp-catedral-sao-jose.fontes[0].url | atrativos-detalhes.json:$.sjp-museu-atilio-rocco.fontes[0].url | eixos-escola.json:$.porCidade.São José dos Pinhais[7].u
+https://museu.sjp.pr.gov.br/tem-estudante-no-museu-municipal-atilio-rocco-mumar-experiencias-de-ensino-e-aprendizagem-em-espacos-de-memoria-em-sao-jose-dos-pinhais/,403,,sim,eixos-escola.json:$.porCidade.São José dos Pinhais[17].u
+https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/29076,403,,sim,eixos-escola.json:$.porCidade.Campina do Simão[0].u | ficha-estudos.json:$.Campina do Simão[0].u
+https://periodicos.unicesumar.edu.br/index.php/rama/article/download/1474/1192,403,,sim,eixos-escola.json:$.porCidade.Loanda[8].u
+https://periodicos.unicesumar.edu.br/index.php/revcesumar/article/download/1028/864,403,,sim,atrativos-detalhes.json:$.ara-estacao-e-avenida.fontes[2].url | eixos-escola.json:$.porCidade.Arapongas[0].u | ficha-estudos.json:$.Arapongas[0].u
+https://portaldeperiodicos.animaeducacao.com.br/index.php/memorare_grupep/article/download/1906/1401/4001,403,,sim,eixos-escola.json:$.porCidade.Cambé[4].u | eixos-escola.json:$.porCidade.Ibiporã[7].u
+https://repositorio.cruzeirodosul.edu.br/handle/123456789/3301,403,,sim,eixos-escola.json:$.porCidade.Tijucas do Sul[1].u | ficha-estudos.json:$.Tijucas do Sul[1].u
+https://revistaeletronica.icmbio.gov.br/BioBR/article/download/1991/1370/11918,403,,sim,atrativos-detalhes.json:$.grq-superagui-salto-morato.fontes[2].url | eixos-escola.json:$.porCidade.Guaraqueçaba[2].u | ficha-estudos.json:$.Guaraqueçaba[2].u
+https://revistaeletronica.icmbio.gov.br/index.php/BioBR/article/download/1257/941/6093,403,,sim,eixos-escola.json:$.porCidade.Guaíra[13].u
+https://scielosp.org/pdf/sausoc/2018.v27n4/1081-1093/pt,403,,sim,eixos-escola.json:$.porCidade.Piraquara[1].u
+https://sidalc.net/search/Record/cat-unco-ar-30536/Holdings,403,,sim,eixos-escola.json:$.porCidade.Maringá[19].u
+https://www.bemparana.com.br/blog/metropole/post/entregue-a-revitalizacao-de-predio-tombado-pelo-estado-em-almirante-tamandare,403,,sim,atrativos-detalhes.json:$.atm-antiga-prefeitura.fontes[1].url
+https://www.bemparana.com.br/noticias/parana/cartao-postal-do-litoral-do-parana-passa-por-revitalizacao-saiba-o-que-vai-mudar/,403,,nao,atrativos-detalhes.json:$.gtb-morro-do-cristo.fontes[1].url
+https://www.bemparana.com.br/noticias/parana/cidadesdoparana/fotos-de-1930-a-1932-revelam-inicio-da-ferrovia-e-chegam-a-acervo-publico-em-cornelio-procopio/,403,,nao,eixos-escola.json:$.porCidade.Cornélio Procópio[8].u
+https://www.curitiba.pr.gov.br/,403,,sim,atrativos-detalhes.json:$.cwb-parque-tangua.fontes[0].url
+https://www.curitiba.pr.gov.br/conteudo/passeio-publico/324,403,,sim,atrativos-detalhes.json:$.cwb-passeio-publico.fontes[0].url | aulas.json:$[0].fontes[1].url
+https://www.curitiba.pr.gov.br/noticias/5-opcoes-gratuitas-de-passeio-em-familia-na-regiao-metropolitana-de-curitiba/81267,403,,sim,atrativos-detalhes.json:$.pnh-parque-das-aguas.fontes[1].url
+https://www.curitiba.pr.gov.br/noticias/arquivo-publico-mostra-o-passeio-publico-em-serie-de-imagens-da-curitiba-de-antigamente/76569,403,,sim,atrativos-detalhes.json:$.cwb-passeio-publico.fontes[1].url | aulas.json:$[0].fontes[0].url | eixos-escola.json:$.porCidade.Curitiba[32].u
+https://www.curitiba.pr.gov.br/noticias/greca-assina-criacao-do-parque-da-africa-e-revitalizacao-da-praca-zumbi-dos-palmares/75489,403,,sim,atrativos-detalhes.json:$.cwb-memorial-africano.fontes[1].url
+https://www.curitiba.pr.gov.br/noticias/o-que-voce-sabe-sobre-a-presenca-negra-em-curitiba-ciclo-de-debates-e-livro-contam/66211,403,,sim,atrativos-detalhes.json:$.cwb-sociedade-13-de-maio.fontes[1].url | eixos-escola.json:$.porCidade.Curitiba[7].u | ficha-estudos.json:$.Curitiba[4].u
+https://www.curitiba.pr.gov.br/noticias/parques-bosques-e-portais-conectam-o-visitante-com-as-origens-de-curitiba/64332,403,,sim,atrativos-detalhes.json:$.cwb-memorial-africano.fontes[0].url
+https://www.curitiba.pr.gov.br/noticias/sagradas-gameleiras-da-praca-tiradentes-agora-sao-patrimonio-imaterial-de-curitiba/74979,403,,sim,atrativos-detalhes.json:$.cwb-catedral-curitiba.fontes[1].url
+https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html,403,,sim,fontes.json:$[2].url
+https://www.sumarios.org/node/95142,403,,sim,eixos-escola.json:$.porCidade.Nova Londrina[4].u
+https://bdtd.ibict.br/vufind/Record/Krot_64bc1bfbb2e6da29d609a607655b42c7,429,,sim,eixos-escola.json:$.porCidade.Flórida[0].u | ficha-estudos.json:$.Flórida[0].u
+https://bdtd.ibict.br/vufind/Record/SLMC-1_e4ea950fce5606fff332f5ebbdc6032b,429,,sim,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[3].u
+https://bdtd.ibict.br/vufind/Record/UCB-2_7e43aae31b0e531a984fa99d27be0459,429,,sim,eixos-escola.json:$.porCidade.Serranópolis do Iguaçu[2].u | ficha-estudos.json:$.Serranópolis do Iguaçu[2].u
+https://bdtd.ibict.br/vufind/Record/UCEN_2c78d79cbb4689157eadc77b9c3f5e8f,429,,nao,eixos-escola.json:$.porCidade.Prudentópolis[13].u
+https://bdtd.ibict.br/vufind/Record/UCEN_419b2ea82c40e8ebc8ff7d781ff1b8b9,429,,nao,eixos-escola.json:$.porCidade.Prudentópolis[9].u
+https://bdtd.ibict.br/vufind/Record/UEL_81c6d2752ee86d3978f95702b9ef0ae9,429,,sim,eixos-escola.json:$.porCidade.Centenário do Sul[2].u
+https://bdtd.ibict.br/vufind/Record/UEL_bb5bb7735f05fb320b48791a0725982b,429,,sim,eixos-escola.json:$.porCidade.Alvorada do Sul[3].u | ficha-estudos.json:$.Alvorada do Sul[3].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_009fc5874f205aee50ba0d52bb38aa3b,429,,sim,eixos-escola.json:$.porCidade.Faxinal[0].u | ficha-estudos.json:$.Faxinal[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_0bf63b2c04f2f87c9c76940e46f09194,429,,nao,eixos-escola.json:$.porCidade.Sarandi[10].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_0d33ca1d870d24e765864f3e4ff6ec3b,429,,sim,eixos-escola.json:$.porCidade.Quitandinha[0].u | ficha-estudos.json:$.Quitandinha[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb,429,,sim,eixos-escola.json:$.porCidade.Santa Mônica[2].u | eixos-escola.json:$.porCidade.Douradina[2].u | eixos-escola.json:$.porCidade.Ivaté[3].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_100000e819a95e8474a387a1e53d6af2,429,,sim,eixos-escola.json:$.porCidade.Paranacity[0].u | ficha-estudos.json:$.Paranacity[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_12f66b1788a754520f61601c4c6e3990,429,,sim,eixos-escola.json:$.porCidade.Turvo[2].u | ficha-estudos.json:$.Turvo[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_171bc8ac5870ac503545837ac0a4737a,429,,sim,eixos-escola.json:$.porCidade.Luiziana[0].u | ficha-estudos.json:$.Luiziana[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7,429,,sim,eixos-escola.json:$.porCidade.Araruna[2].u | eixos-escola.json:$.porCidade.Terra Boa[2].u | ficha-estudos.json:$.Araruna[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_22354ca1963f92bbc6e663dc79e760c1,429,,sim,eixos-escola.json:$.porCidade.Floraí[2].u | ficha-estudos.json:$.Floraí[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_28630c5fd0b8cba7ec85a43568be559d,429,,nao,eixos-escola.json:$.porCidade.Maringá[25].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_2a14571e0bbab2a70a5f83487957cbdb,429,,sim,eixos-escola.json:$.porCidade.Juranda[1].u | ficha-estudos.json:$.Juranda[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_3408549ce216fa3b168bb7ed1d67d80a,429,,sim,eixos-escola.json:$.porCidade.Nova Aurora[0].u | ficha-estudos.json:$.Nova Aurora[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_3f4a1414caab59f72ed2ed2eb7a91f82,429,,sim,eixos-escola.json:$.porCidade.Astorga[2].u | eixos-escola.json:$.porCidade.Pitangueiras[0].u | ficha-estudos.json:$.Astorga[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_40c962c86484282061f8190969e8dc65,429,,sim,eixos-escola.json:$.porCidade.Jataizinho[2].u | ficha-estudos.json:$.Jataizinho[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_40ef096ea77e07758752ad44601e8223,429,,sim,eixos-escola.json:$.porCidade.Marialva[10].u | eixos-escola.json:$.porCidade.Uraí[0].u | ficha-estudos.json:$.Marialva[3].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_41a4f1534e17eb9c70d28969d3c298bb,429,,nao,eixos-escola.json:$.porCidade.Atalaia[0].u | ficha-estudos.json:$.Atalaia[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_43f6d21a25df235d31b3c9cc9e176fab,429,,nao,eixos-escola.json:$.porCidade.Nossa Senhora das Graças[2].u | ficha-estudos.json:$.Nossa Senhora das Graças[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_4e2b0460413fb754971489a8d6c499d3,429,,sim,eixos-escola.json:$.porCidade.Astorga[3].u | ficha-estudos.json:$.Astorga[3].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_4f3e9f4ac5b6b4c5c43dcde9db96b693,429,,sim,eixos-escola.json:$.porCidade.Santa Izabel do Oeste[1].u | ficha-estudos.json:$.Santa Izabel do Oeste[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_4ff6024918e2db9872965c5bfbde822a,429,,sim,eixos-escola.json:$.porCidade.Doutor Camargo[0].u | ficha-estudos.json:$.Doutor Camargo[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_569046b359f42b5a78afd17296f7e9c6,429,,sim,eixos-escola.json:$.porCidade.Sabáudia[2].u | ficha-estudos.json:$.Sabáudia[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_57e25fcd73ee3e257c4a62eacabc5fc6,429,,sim,eixos-escola.json:$.porCidade.Rancho Alegre D'Oeste[0].u | ficha-estudos.json:$.Rancho Alegre D'Oeste[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77,429,,sim,eixos-escola.json:$.porCidade.Colorado[0].u | eixos-escola.json:$.porCidade.Terra Boa[0].u | ficha-estudos.json:$.Colorado[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_5a7290974fd0489e9fa1e9539b5f6c20,429,,sim,eixos-escola.json:$.porCidade.Prado Ferreira[2].u | ficha-estudos.json:$.Prado Ferreira[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d,429,,sim,eixos-escola.json:$.porCidade.Tuneiras do Oeste[1].u | eixos-escola.json:$.porCidade.Tapejara[3].u | eixos-escola.json:$.porCidade.Guaporema[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_6d64a886b6407cc296aa031da1be3fdf,429,,sim,eixos-escola.json:$.porCidade.Cruzeiro do Sul[0].u | ficha-estudos.json:$.Cruzeiro do Sul[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_77414d662723e14ff1c86f3a5cc5761f,429,,sim,eixos-escola.json:$.porCidade.Paraíso do Norte[2].u | ficha-estudos.json:$.Paraíso do Norte[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_7f3cc8966b162f04638044c4428046cb,429,,sim,eixos-escola.json:$.porCidade.Cambira[0].u | ficha-estudos.json:$.Cambira[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_80bf7cdcca71798fe6b3021ffd60a517,429,,sim,eixos-escola.json:$.porCidade.Rancho Alegre D'Oeste[1].u | ficha-estudos.json:$.Rancho Alegre D'Oeste[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_81b09195ccf628c5996bc2214933fc9f,429,,sim,eixos-escola.json:$.porCidade.Douradina[1].u | ficha-estudos.json:$.Douradina[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_830acd37dc2830a29e6ad0823254a955,429,,sim,eixos-escola.json:$.porCidade.Iguaraçu[0].u | ficha-estudos.json:$.Iguaraçu[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_85fb73e5311f8808776f1d7991775c8f,429,,sim,eixos-escola.json:$.porCidade.Marumbi[0].u | ficha-estudos.json:$.Marumbi[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_8d362931bd8e0207ceacff604722ae06,429,,sim,eixos-escola.json:$.porCidade.Lobato[1].u | ficha-estudos.json:$.Lobato[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_910bb0793138636e714560d1134e5108,429,,sim,eixos-escola.json:$.porCidade.Santa Fé[0].u | ficha-estudos.json:$.Santa Fé[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a,429,,sim,eixos-escola.json:$.porCidade.Nova América da Colina[2].u | eixos-escola.json:$.porCidade.Mato Rico[2].u | ficha-estudos.json:$.Nova América da Colina[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_9f09ab26ec72100cdf8b0d3c129e9b57,429,,sim,eixos-escola.json:$.porCidade.Andirá[1].u | ficha-estudos.json:$.Andirá[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_a65f991e234033e8da32212a1954e0f3,429,,sim,eixos-escola.json:$.porCidade.Mandaguaçu[2].u | ficha-estudos.json:$.Mandaguaçu[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_ab3e47ed4066cca8b82103b09d419843,429,,sim,eixos-escola.json:$.porCidade.Nova Esperança[1].u | ficha-estudos.json:$.Nova Esperança[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_ac328fd6a07bcd95196ecaa71e9f9c4f,429,,sim,eixos-escola.json:$.porCidade.Lupionópolis[2].u | ficha-estudos.json:$.Lupionópolis[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_ac5e57d6a5ef014046f52660991a045a,429,,sim,eixos-escola.json:$.porCidade.Cidade Gaúcha[0].u | ficha-estudos.json:$.Cidade Gaúcha[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_b37e8fd2457ee380ad99e01f5544f0f3,429,,sim,eixos-escola.json:$.porCidade.Congonhinhas[4].u | ficha-estudos.json:$.Congonhinhas[4].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_b7d18352480eff932ad4e2ec23f6b420,429,,sim,eixos-escola.json:$.porCidade.Tamboara[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_b86be896e9299cad509f1ce3dc9b61e4,429,,sim,eixos-escola.json:$.porCidade.Nova Esperança[2].u | ficha-estudos.json:$.Nova Esperança[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_b89ae33941083c3b5a8bb76af82d28bb,429,,sim,eixos-escola.json:$.porCidade.Quinta do Sol[1].u | ficha-estudos.json:$.Quinta do Sol[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_bb42a8f9d53dbc45425ea21d193e4a35,429,,nao,eixos-escola.json:$.porCidade.Santo Inácio[1].u | ficha-estudos.json:$.Santo Inácio[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_bcfc236fa6b78b3b86ed8eb42f50f3ba,429,,sim,eixos-escola.json:$.porCidade.Cidade Gaúcha[1].u | ficha-estudos.json:$.Cidade Gaúcha[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_c4700056908f227ed7c465dbfb974727,429,,sim,eixos-escola.json:$.porCidade.Miraselva[2].u | ficha-estudos.json:$.Miraselva[2].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_cbc9ae549859f3e8cb12a81cb077355e,429,,sim,eixos-escola.json:$.porCidade.Turvo[1].u | ficha-estudos.json:$.Turvo[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_cd02e2da575b84b4303623e4e1691f0d,429,,sim,eixos-escola.json:$.porCidade.Nova Santa Bárbara[0].u | ficha-estudos.json:$.Nova Santa Bárbara[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_d3b8fc69510e4c885b0941021cd1cbb6,429,,sim,eixos-escola.json:$.porCidade.Tuneiras do Oeste[0].u | ficha-estudos.json:$.Tuneiras do Oeste[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_dc91e37c07b25e3e1bd4d54c2203f993,429,,sim,eixos-escola.json:$.porCidade.Nova Tebas[0].u | ficha-estudos.json:$.Nova Tebas[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_e86985696e30b16b4052407c65798ddc,429,,sim,eixos-escola.json:$.porCidade.Santa Mônica[1].u | ficha-estudos.json:$.Santa Mônica[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa,429,,sim,eixos-escola.json:$.porCidade.Xambrê[1].u | eixos-escola.json:$.porCidade.Esperança Nova[2].u | eixos-escola.json:$.porCidade.Pérola[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_efc0ad7846d15b2dacf092c7ddc23408,429,,nao,eixos-escola.json:$.porCidade.Maringá[18].u | eixos-escola.json:$.porCidade.Santo Inácio[3].u | eixos-escola.json:$.porCidade.Itaguajé[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_f2c097ba0e5eda4095edf76b235f5ba5,429,,sim,eixos-escola.json:$.porCidade.Campina da Lagoa[1].u | ficha-estudos.json:$.Campina da Lagoa[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a,429,,sim,eixos-escola.json:$.porCidade.Nova Aliança do Ivaí[0].u | eixos-escola.json:$.porCidade.Nova Esperança[0].u | ficha-estudos.json:$.Nova Aliança do Ivaí[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_f77fa770723c9571c5f93132cc847ae6,429,,sim,eixos-escola.json:$.porCidade.Mauá da Serra[1].u | eixos-escola.json:$.porCidade.Rio Bom[0].u | ficha-estudos.json:$.Mauá da Serra[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_f82ab22d9675bf9ed767904b281e76d0,429,,sim,eixos-escola.json:$.porCidade.Mariluz[0].u | ficha-estudos.json:$.Mariluz[0].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_feee50fb39f1c5fe6773ba57fe41afbe,429,,sim,eixos-escola.json:$.porCidade.Floraí[1].u | ficha-estudos.json:$.Floraí[1].u
+https://bdtd.ibict.br/vufind/Record/UEM-10_ff484fcd7cda7f95c76cf924a36820cd,429,,sim,eixos-escola.json:$.porCidade.Candói[1].u | ficha-estudos.json:$.Candói[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG_498a0ea18c2da013820f4bab2b35a4c8,429,,sim,eixos-escola.json:$.porCidade.Cruz Machado[1].u | ficha-estudos.json:$.Cruz Machado[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG_5025b2da949f72e6c8303c06f9001993,429,,sim,eixos-escola.json:$.porCidade.São João do Triunfo[0].u | ficha-estudos.json:$.São João do Triunfo[0].u
+https://bdtd.ibict.br/vufind/Record/UEPG_c496f9d7f22ad8e2ecdc880cbda108a0,429,,nao,eixos-escola.json:$.porCidade.Rio Negro[1].u | ficha-estudos.json:$.Rio Negro[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf,429,,sim,eixos-escola.json:$.porCidade.Paulo Frontin[1].u | ficha-estudos.json:$.Paulo Frontin[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG-25_089f8cb62155db4a6ac24750d94c5d40,429,,sim,eixos-escola.json:$.porCidade.Ipiranga[1].u | ficha-estudos.json:$.Ipiranga[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG-25_3fbd266f2d5908eaeb5edebdb7999671,429,,sim,eixos-escola.json:$.porCidade.Ipiranga[0].u | ficha-estudos.json:$.Ipiranga[0].u
+https://bdtd.ibict.br/vufind/Record/UEPG-25_67f818e3f0c057e9e89f4643b0729662,429,,sim,eixos-escola.json:$.porCidade.Ventania[2].u | ficha-estudos.json:$.Ventania[2].u
+https://bdtd.ibict.br/vufind/Record/UEPG-25_6d77c85b1fcd0989c52ae7140ff58fc2,429,,sim,eixos-escola.json:$.porCidade.Reserva do Iguaçu[1].u | ficha-estudos.json:$.Reserva do Iguaçu[1].u
+https://bdtd.ibict.br/vufind/Record/UEPG-25_a343a158b867da66c161d19a6388435b,429,,sim,eixos-escola.json:$.porCidade.Paula Freitas[1].u | ficha-estudos.json:$.Paula Freitas[1].u
+https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8,429,,sim,eixos-escola.json:$.porCidade.Virmond[1].u | eixos-escola.json:$.porCidade.Candói[0].u | ficha-estudos.json:$.Virmond[1].u
+https://bdtd.ibict.br/vufind/Record/UFPR_0792d2c68dc02d2dad4a600687ae6f52,429,,sim,eixos-escola.json:$.porCidade.Tamboara[0].u | ficha-estudos.json:$.Tamboara[0].u
+https://bdtd.ibict.br/vufind/Record/UFPR_175cb407ca326bd5e68759de27c53a84,429,,sim,eixos-escola.json:$.porCidade.Quedas do Iguaçu[1].u | ficha-estudos.json:$.Quedas do Iguaçu[1].u
+https://bdtd.ibict.br/vufind/Record/UFPR_1c05434d07b570dd532249bec36cbd97,429,,sim,eixos-escola.json:$.porCidade.Tunas do Paraná[0].u | ficha-estudos.json:$.Tunas do Paraná[0].u
+https://bdtd.ibict.br/vufind/Record/UFPR_844de376435ad9ba28422b77dfaf27d5,429,,sim,eixos-escola.json:$.porCidade.Campo do Tenente[0].u | ficha-estudos.json:$.Campo do Tenente[0].u
+https://bdtd.ibict.br/vufind/Record/UFPR_917b51dd07803e1ee102976b7e2e8509,429,,sim,eixos-escola.json:$.porCidade.Janiópolis[1].u | ficha-estudos.json:$.Janiópolis[1].u
+https://bdtd.ibict.br/vufind/Record/UFPR_935490ef7b7f62af5dc09ae3642e51a2,429,,sim,eixos-escola.json:$.porCidade.Iporã[1].u | ficha-estudos.json:$.Iporã[1].u
+https://bdtd.ibict.br/vufind/Record/UFPR_9cab468789aebaf903f0fc61d4b4f164,429,,nao,eixos-escola.json:$.porCidade.Campo Largo[3].u
+https://bdtd.ibict.br/vufind/Record/UFPR_b797b03981baeba4830b66e1c6abb850,429,,sim,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[2].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[2].u
+https://bdtd.ibict.br/vufind/Record/UFPR_c07095d1f3f699a21ec451d241ffb382,429,,sim,eixos-escola.json:$.porCidade.General Carneiro[0].u | ficha-estudos.json:$.General Carneiro[0].u
+https://bdtd.ibict.br/vufind/Record/UFPR_f576ffc0206881c889d0fdfe60a89107,429,,nao,eixos-escola.json:$.porCidade.Sengés[2].u | ficha-estudos.json:$.Sengés[2].u
+https://bdtd.ibict.br/vufind/Record/UFRGS-2_509313114291ebcf7ee32203a48156c9,429,,sim,eixos-escola.json:$.porCidade.Realeza[0].u | ficha-estudos.json:$.Realeza[0].u
+https://bdtd.ibict.br/vufind/Record/UFRGS-2_7cfa36e7897d5328a46084c92d717ddc,429,,sim,eixos-escola.json:$.porCidade.Imbaú[0].u | ficha-estudos.json:$.Imbaú[0].u
+https://bdtd.ibict.br/vufind/Record/UFRGS-2_ba7fe164693e75aaf712e8d1c0e9c639,429,,sim,eixos-escola.json:$.porCidade.Cândido de Abreu[0].u | ficha-estudos.json:$.Cândido de Abreu[0].u
+https://bdtd.ibict.br/vufind/Record/UFRGS-2_e48422dc215c126f5f2e01394a1a7b3a,429,,sim,eixos-escola.json:$.porCidade.Barracão[0].u | ficha-estudos.json:$.Barracão[0].u
+https://bdtd.ibict.br/vufind/Record/UFRRJ-1_29385b1e83f7218e18f8bf0074900758,429,,sim,eixos-escola.json:$.porCidade.Serranópolis do Iguaçu[0].u | ficha-estudos.json:$.Serranópolis do Iguaçu[0].u
+https://bdtd.ibict.br/vufind/Record/UFRRJ-1_6b04b570c79e667f368c1180e9f4c561,429,,sim,eixos-escola.json:$.porCidade.Nova Tebas[1].u | ficha-estudos.json:$.Nova Tebas[1].u
+https://bdtd.ibict.br/vufind/Record/UFRRJ-1_d68b68fd029ebdfab086674dad73a135,429,,sim,eixos-escola.json:$.porCidade.Alvorada do Sul[0].u | ficha-estudos.json:$.Alvorada do Sul[0].u
+https://bdtd.ibict.br/vufind/Record/UFSC_44012da30a2457697aa02eeac0888fef,429,,sim,eixos-escola.json:$.porCidade.Boa Vista da Aparecida[2].u
+https://bdtd.ibict.br/vufind/Record/UFSC_f88ebb0e45f0e25122e184e1cb5c5d79,429,,sim,eixos-escola.json:$.porCidade.Agudos do Sul[0].u | ficha-estudos.json:$.Agudos do Sul[0].u
+https://bdtd.ibict.br/vufind/Record/UNICESU-1_e7ebc1d3ab2f8bacd0eec5461a66e2a1,429,,sim,eixos-escola.json:$.porCidade.Itaúna do Sul[0].u | ficha-estudos.json:$.Itaúna do Sul[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_07bf4c104051c88d4360c47f86844d23,429,,sim,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[1].u | ficha-estudos.json:$.Nova Prata do Iguaçu[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_09041b43dd14715065526a536a422e31,429,,nao,eixos-escola.json:$.porCidade.Terra Roxa[0].u | ficha-estudos.json:$.Terra Roxa[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0acb95dc020a05b25b171d334bf64930,429,,sim,eixos-escola.json:$.porCidade.Catanduvas[0].u | ficha-estudos.json:$.Catanduvas[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0aea9829fb8b98d33b96aa9ad350aed1,429,,nao,eixos-escola.json:$.porCidade.Matelândia[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0c4ff7fcfdfbc03e11b101326ca64784,429,,sim,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[1].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_10231514eef4e24e38173f7bd11bcc95,429,,sim,eixos-escola.json:$.porCidade.Ramilândia[1].u | ficha-estudos.json:$.Ramilândia[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_105f8b3a3d8aa3e99513227661ad0be5,429,,sim,eixos-escola.json:$.porCidade.Quatro Pontes[0].u | ficha-estudos.json:$.Quatro Pontes[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_115a279f04e27004e83bdd16296eb4b1,429,,sim,eixos-escola.json:$.porCidade.Moreira Sales[2].u | eixos-escola.json:$.porCidade.Iporã[2].u | ficha-estudos.json:$.Moreira Sales[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_19dad8c7803def746276add48111ee5b,429,,sim,eixos-escola.json:$.porCidade.Enéas Marques[0].u | ficha-estudos.json:$.Enéas Marques[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_1a30901fadbfe41fb74872b6dd8cae84,429,,sim,eixos-escola.json:$.porCidade.Entre Rios do Oeste[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_2173477dadf171bb30cc84c8902320c1,429,,sim,eixos-escola.json:$.porCidade.Santo Antônio do Sudoeste[3].u | ficha-estudos.json:$.Santo Antônio do Sudoeste[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_24c9b759f6518d2495ad81eb78ce5fb3,429,,sim,eixos-escola.json:$.porCidade.Campo Bonito[1].u | ficha-estudos.json:$.Campo Bonito[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_2e2c73674d37b3da12ef02e39f80c86b,429,,nao,eixos-escola.json:$.porCidade.Cruzeiro do Iguaçu[0].u | ficha-estudos.json:$.Cruzeiro do Iguaçu[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_37a65ba5187cc22133998b70d5432624,429,,sim,eixos-escola.json:$.porCidade.Corbélia[2].u | ficha-estudos.json:$.Corbélia[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_3c6f8e4bc5c613d7b896facf1b5d1ef0,429,,sim,eixos-escola.json:$.porCidade.São José das Palmeiras[1].u | ficha-estudos.json:$.São José das Palmeiras[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_412385cbf8f4dd48a358b1bf3ce485b3,429,,sim,eixos-escola.json:$.porCidade.Salgado Filho[0].u | ficha-estudos.json:$.Salgado Filho[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a16b82c1690bb634d02ef2ac4563849,429,,sim,eixos-escola.json:$.porCidade.Pranchita[3].u | eixos-escola.json:$.porCidade.Bela Vista da Caroba[0].u | ficha-estudos.json:$.Pranchita[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a5624ef57328ace843e4e4da66927a5,429,,sim,eixos-escola.json:$.porCidade.Iracema do Oeste[0].u | ficha-estudos.json:$.Iracema do Oeste[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4c26b4a3c8cd07cd62fdb8cc93ff7e46,429,,nao,atrativos-detalhes.json:$.cpn-ponte-rio-santo-antonio.fontes[0].url | eixos-escola.json:$.porCidade.Capanema[1].u | ficha-estudos.json:$.Capanema[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_50053cdf9c4ddf5be26f871ed02b0ec7,429,,sim,eixos-escola.json:$.porCidade.Campo Bonito[0].u | ficha-estudos.json:$.Campo Bonito[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_54fb4deb2c07022c2b3fca690a0a2a55,429,,sim,eixos-escola.json:$.porCidade.Indianópolis[0].u | ficha-estudos.json:$.Indianópolis[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5972c9c9ab79749d371cbf951708beab,429,,sim,eixos-escola.json:$.porCidade.Bom Jesus do Sul[0].u | ficha-estudos.json:$.Bom Jesus do Sul[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5995f84bcae3397a7c4b7afd38dda300,429,,nao,eixos-escola.json:$.porCidade.Maripá[2].u | ficha-estudos.json:$.Maripá[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5a0197f33ebc2473b7796ecd6f01eb1b,429,,sim,eixos-escola.json:$.porCidade.Chopinzinho[3].u | ficha-estudos.json:$.Chopinzinho[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_5db4659b9b6fb0e3cab74c4e0b2f48e0,429,,sim,eixos-escola.json:$.porCidade.Nova Santa Rosa[4].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_6750aba764b82836f911fc7833a7d946,429,,sim,eixos-escola.json:$.porCidade.Mariluz[1].u | ficha-estudos.json:$.Mariluz[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_682b78405305f65072ccbace222cbcbb,429,,sim,eixos-escola.json:$.porCidade.Vera Cruz do Oeste[0].u | ficha-estudos.json:$.Vera Cruz do Oeste[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_70e4ea710ae2f51df89690deb3419919,429,,sim,eixos-escola.json:$.porCidade.Diamante D'Oeste[3].u | ficha-estudos.json:$.Diamante D'Oeste[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7409f41ff18a88393a623edc55fac652,429,,nao,eixos-escola.json:$.porCidade.Palotina[2].u | ficha-estudos.json:$.Palotina[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7a58b96f99a71f4ac0a538f846b60071,429,,sim,eixos-escola.json:$.porCidade.Realeza[1].u | ficha-estudos.json:$.Realeza[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7b710f7a667ebccb18a70715d5d31845,429,,sim,eixos-escola.json:$.porCidade.Marquinho[1].u | ficha-estudos.json:$.Marquinho[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7ebd5ca7d71b787166393d5f15dafe82,429,,sim,eixos-escola.json:$.porCidade.Tupãssi[2].u | ficha-estudos.json:$.Tupãssi[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7f610fbfe5a401c9fda9ceb7b87b0840,429,,nao,eixos-escola.json:$.porCidade.Matelândia[0].u | ficha-estudos.json:$.Matelândia[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_8c9ce3f4507535d298dd602bdb4eb279,429,,sim,eixos-escola.json:$.porCidade.Laranjal[0].u | ficha-estudos.json:$.Laranjal[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_97aafb7bcd90bc5e03b574cb18a05499,429,,sim,eixos-escola.json:$.porCidade.Três Barras do Paraná[2].u | ficha-estudos.json:$.Três Barras do Paraná[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_9fa1f9e529678384605601dec246af38,429,,sim,eixos-escola.json:$.porCidade.Ampére[2].u | ficha-estudos.json:$.Ampére[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a265bd5b8d5e7f56bb982c18cb92cec1,429,,nao,eixos-escola.json:$.porCidade.Matelândia[1].u | ficha-estudos.json:$.Matelândia[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a60cc6b7e789343d816fde2418024c82,429,,sim,eixos-escola.json:$.porCidade.Corumbataí do Sul[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a9bf50ab43f6b5a88337e0319c80b973,429,,sim,eixos-escola.json:$.porCidade.Flor da Serra do Sul[1].u | ficha-estudos.json:$.Flor da Serra do Sul[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_b446bd27ba87d0ac2393f115c0c5ccbc,429,,sim,eixos-escola.json:$.porCidade.Marmeleiro[2].u | ficha-estudos.json:$.Marmeleiro[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_bca86f402b1fb174eeed980a7c820a6c,429,,sim,eixos-escola.json:$.porCidade.São Pedro do Iguaçu[1].u | ficha-estudos.json:$.São Pedro do Iguaçu[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c353bad8c7e13a8926cbab9d2de9d363,429,,sim,eixos-escola.json:$.porCidade.Manfrinópolis[1].u | ficha-estudos.json:$.Manfrinópolis[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c85158a492c77cea5c5c6eea9b7bb2a8,429,,sim,eixos-escola.json:$.porCidade.Santo Antônio do Sudoeste[2].u | ficha-estudos.json:$.Santo Antônio do Sudoeste[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c9d038474d6a50ee143c756e591cc64d,429,,sim,eixos-escola.json:$.porCidade.Marquinho[0].u | ficha-estudos.json:$.Marquinho[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_ca71c56c60f19b089197f663aff7a5db,429,,sim,eixos-escola.json:$.porCidade.Tupãssi[3].u | ficha-estudos.json:$.Tupãssi[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_cbf4ce85a8e887dce9ccc248771d61fa,429,,nao,eixos-escola.json:$.porCidade.Maripá[1].u | ficha-estudos.json:$.Maripá[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d68e64af44ee209aa9cbf3395a29713b,429,,sim,eixos-escola.json:$.porCidade.Corumbataí do Sul[1].u | ficha-estudos.json:$.Corumbataí do Sul[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d7100b01fb0167b09bec9125022543fd,429,,sim,eixos-escola.json:$.porCidade.Guaraniaçu[1].u | ficha-estudos.json:$.Guaraniaçu[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d764f3ffdcb5b83ee51dafbef80823f2,429,,sim,eixos-escola.json:$.porCidade.Santa Terezinha de Itaipu[0].u | ficha-estudos.json:$.Santa Terezinha de Itaipu[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_dba34689d93e2b7a55886e566a76e8ee,429,,sim,eixos-escola.json:$.porCidade.Flor da Serra do Sul[4].u | ficha-estudos.json:$.Flor da Serra do Sul[4].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e029f42ad1dc2ad0f872f058b9790e40,429,,sim,eixos-escola.json:$.porCidade.Itapejara d'Oeste[1].u | ficha-estudos.json:$.Itapejara d'Oeste[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e3786e0c65de13c80484371816e1c6f0,429,,sim,eixos-escola.json:$.porCidade.Nova Aurora[1].u | ficha-estudos.json:$.Nova Aurora[1].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e37f43ce5b2d9e61179d3d3870fab249,429,,sim,eixos-escola.json:$.porCidade.Ouro Verde do Oeste[2].u | ficha-estudos.json:$.Ouro Verde do Oeste[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e6bdfcbd2bbfc0d055a5048f9899a280,429,,sim,eixos-escola.json:$.porCidade.Mercedes[0].u | ficha-estudos.json:$.Mercedes[0].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f1f2b56a31cf2160b96c4014fd600eb9,429,,nao,atrativos-detalhes.json:$.ptb-porto-britania.fontes[1].url | eixos-escola.json:$.porCidade.Pato Bragado[0].u | eixos-escola.json:$.porCidade.São José das Palmeiras[2].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f2b74e783891ce36b0b79437a57acff6,429,,sim,eixos-escola.json:$.porCidade.Diamante do Sul[3].u | ficha-estudos.json:$.Diamante do Sul[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f5d9e260deb5869acc3359ca2419f32c,429,,sim,eixos-escola.json:$.porCidade.Verê[3].u | ficha-estudos.json:$.Verê[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f8683e27ba0b0a5a734a19fc3f007575,429,,sim,eixos-escola.json:$.porCidade.Cafelândia[3].u | ficha-estudos.json:$.Cafelândia[3].u
+https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_fa9f1b235814e97540dacedfb19f07c6,429,,sim,eixos-escola.json:$.porCidade.Missal[0].u | festas.json:$[26].pesquisa.u | ficha-estudos.json:$.Missal[0].u
+https://bdtd.ibict.br/vufind/Record/UOES_075181e7658f418c01164f958885cb6f,429,,sim,eixos-escola.json:$.porCidade.Iguaraçu[2].u | ficha-estudos.json:$.Iguaraçu[2].u
+https://bdtd.ibict.br/vufind/Record/UOES_144f6566e22b91a13f96dd032bdb7aaa,429,,nao,eixos-escola.json:$.porCidade.Rancho Alegre[3].u | ficha-estudos.json:$.Rancho Alegre[3].u
+https://bdtd.ibict.br/vufind/Record/USP_3733c8fed933ba09ef200280da3d9398,429,,sim,eixos-escola.json:$.porCidade.Floraí[0].u | ficha-estudos.json:$.Floraí[0].u
+https://bdtd.ibict.br/vufind/Record/USP_4f23a733b518cab0593e9787a7d7ee0f,429,,sim,eixos-escola.json:$.porCidade.Piên[2].u | ficha-estudos.json:$.Piên[2].u
+https://bdtd.ibict.br/vufind/Record/USP_5f16a9bbd1d9614eace55ea78716bcc9,429,,sim,eixos-escola.json:$.porCidade.Uraí[3].u
+https://bdtd.ibict.br/vufind/Record/USP_6eeac229f8a80c24a51e6295fabe7633,429,,sim,eixos-escola.json:$.porCidade.Moreira Sales[0].u | ficha-estudos.json:$.Moreira Sales[0].u
+https://bdtd.ibict.br/vufind/Record/USP_7c654e7dac726e9b4bf4ef08256045d4,429,,sim,eixos-escola.json:$.porCidade.Ourizona[1].u | ficha-estudos.json:$.Ourizona[1].u
+https://bdtd.ibict.br/vufind/Record/USP_868e3ee091b7499a93a38998a5ed622a,429,,sim,eixos-escola.json:$.porCidade.Jaboti[1].u | ficha-estudos.json:$.Jaboti[1].u
+https://bdtd.ibict.br/vufind/Record/USP_8f9dd2b4ffae0fcbbdbe7e5c8c7348a5,429,,sim,eixos-escola.json:$.porCidade.Itambaracá[0].u | ficha-estudos.json:$.Itambaracá[0].u
+https://bdtd.ibict.br/vufind/Record/USP_9fd85edf181aba32cf29cc15e518668c,429,,sim,eixos-escola.json:$.porCidade.Tunas do Paraná[2].u | ficha-estudos.json:$.Tunas do Paraná[2].u
+https://bdtd.ibict.br/vufind/Record/USP_ab9316c4e3d22bb3980864ee80cf907c,429,,sim,eixos-escola.json:$.porCidade.Piên[1].u | ficha-estudos.json:$.Piên[1].u
+https://bdtd.ibict.br/vufind/Record/USP_b68b2faa427dfabc30e9ba8465e29ac0,429,,sim,eixos-escola.json:$.porCidade.Boa Ventura de São Roque[2].u | ficha-estudos.json:$.Boa Ventura de São Roque[2].u
+https://bdtd.ibict.br/vufind/Record/USP_bb5f2d81f64d1ee9a84c3ba2c7215587,429,,sim,eixos-escola.json:$.porCidade.Mirador[2].u | ficha-estudos.json:$.Mirador[2].u
+https://bdtd.ibict.br/vufind/Record/USP_c0d9f9dec2d6a3de98f0f3be82e6eb27,429,,sim,eixos-escola.json:$.porCidade.Piên[0].u | ficha-estudos.json:$.Piên[0].u
+https://bdtd.ibict.br/vufind/Record/USP_e521e7e943fa29e87654d6123928cfcc,429,,sim,eixos-escola.json:$.porCidade.Salto do Lontra[0].u | ficha-estudos.json:$.Salto do Lontra[0].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_4861bdc0f6ed7ed066f2a4c5c89a29e9,429,,sim,eixos-escola.json:$.porCidade.Pinhal de São Bento[1].u | ficha-estudos.json:$.Pinhal de São Bento[1].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_516e387d387cd170c0da798645fbe1b0,429,,sim,eixos-escola.json:$.porCidade.São Pedro do Iguaçu[0].u | ficha-estudos.json:$.São Pedro do Iguaçu[0].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_534365e98c1399bdb3e6bb8e07bab77d,429,,nao,eixos-escola.json:$.porCidade.Mandirituba[5].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_7638d67d82f4b728e1253959da8eb171,429,,sim,eixos-escola.json:$.porCidade.Cruz Machado[0].u | ficha-estudos.json:$.Cruz Machado[0].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_89fd5b4f79ad242fca6a71d033a58f96,429,,nao,eixos-escola.json:$.porCidade.Cruzeiro do Iguaçu[4].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_9ff9e148331197eec9f2dbb33b79b693,429,,sim,eixos-escola.json:$.porCidade.Boa Vista da Aparecida[0].u | ficha-estudos.json:$.Boa Vista da Aparecida[0].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_ce8c2ace3af7a76812c746d0d76389b8,429,,sim,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[3].u | ficha-estudos.json:$.Nova Prata do Iguaçu[3].u
+https://bdtd.ibict.br/vufind/Record/UTFPR-12_ee13b18198e1a2002ec913c6bca02038,429,,sim,eixos-escola.json:$.porCidade.Nova Prata do Iguaçu[2].u | ficha-estudos.json:$.Nova Prata do Iguaçu[2].u
+https://periodicos.furg.br/remea/article/download/12530/9475/47566,429,,nao,eixos-escola.json:$.porCidade.Pinhais[1].u | ficha-estudos.json:$.Pinhais[1].u
+https://periodicos.furg.br/remea/article/view/4429,429,,nao,eixos-escola.json:$.porCidade.Bela Vista da Caroba[1].u | ficha-estudos.json:$.Bela Vista da Caroba[1].u
+https://campomourao.unespar.edu.br/editora/documentos/mudancas_socioambientais-compactado.pdf/@@download/file/mudancas_socioambientais-compactado.pdf,500,,sim,eixos-escola.json:$.porCidade.Engenheiro Beltrão[0].u | ficha-estudos.json:$.Engenheiro Beltrão[0].u
+https://ppghp.unespar.edu.br/repositorios/dissertacoes-defendidas/resolveuid/3cb3b96fb67d4197a5829de0f3c57911,500,,sim,eixos-escola.json:$.porCidade.Mamborê[3].u | ficha-estudos.json:$.Mamborê[2].u
+https://ppgsed.unespar.edu.br/arquivos/dissertacoes-1/resolveuid/f835a3d174994f53a43dfda8879324f4,500,,sim,eixos-escola.json:$.porCidade.Apucarana[11].u
+https://revistas.usp.br/geousp/en/article/view/81091,502,,nao,eixos-escola.json:$.porCidade.Antonina[5].u
+https://revistas.usp.br/rta/article/download/14197/16015/17175,502,,nao,eixos-escola.json:$.porCidade.Antonina[3].u | eixos-escola.json:$.porCidade.Morretes[5].u
+https://www.uel.br/projetos/lenpes/pages/arquivos/2010%20-%20POLON%20Paulo%20Henrique.%20Artigo%20de%20Licenciatura.pdf,502,,sim,eixos-escola.json:$.porCidade.Ibiporã[5].u
+https://oasisbr.ibict.br/vufind/Record/UEPG-25_0a89b6a905abe16a6ca4fe39be7aa369,503,,sim,eixos-escola.json:$.porCidade.Doutor Ulysses[1].u | ficha-estudos.json:$.Doutor Ulysses[1].u
+https://oasisbr.ibict.br/vufind/Record/UEPG-25_53facc9a0652999ec9dea76956c13754,503,,sim,eixos-escola.json:$.porCidade.Doutor Ulysses[0].u | ficha-estudos.json:$.Doutor Ulysses[0].u
