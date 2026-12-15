@@ -33,6 +33,10 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01�
 | Leituras que abrem com o IBGE | não medido | **0 de 377 (0,0%)** | no máximo 10% | os portais do estado abrem pelo histórico oficial | `pnpm qualidade:check` | 13 |
 | NREs com prefixo `NRE ` / campos legados (`fase`, `papel`, `f`) | não medido | **0** / **0** (zerados em M2 e M5, PRs #93 e #96) | 0 | não se aplica | `pnpm qualidade:check` + CI | 13, M2, M5 |
 | Uso do site | não medido | **Contador agregado sem cookies/PII** (`src/lib/usoNcs.ts` → Relato de Impacto NCS, D8) | acompanhamento contínuo | não se aplica | Relato de Impacto NCS | — |
+| Lotes mesclados com leitura do Claude (regra 25) | 0 | **0 de 5** (L5 a L9) | 5 de 5, cada um com 5 fichas `confere` | não se aplica | `trabalho/qualidade/*/leitura-claude-*.csv` | 15, P1 |
+| Fichas já no ar lidas na fonte, amostra retroativa L1–L4 | 0 | **0 de 20** | 20, erros corrigidos e listados na errata | não se aplica | `leitura-claude-retro-l1-l4.csv` | 15, P1 |
+| Como citar, versão datada e metadados de DOI | não havia | **ausentes** | `/como-citar/`, `edicao.json`, `CITATION.cff`, `.zenodo.json` no ar; DOI publicado pelo Guilherme | Atlas RS tem ISBN; nenhum atlas estadual achado tem DOI de dados | repositório e site | 15, P2 |
+| Uso em sala de aula documentado | não medido | **nenhum registro** | ao menos 1 aula com ficha de observação do professor (modo A) | não se aplica | `docs/piloto/` | 15, P6 |
 
 ## Regras do placar
 

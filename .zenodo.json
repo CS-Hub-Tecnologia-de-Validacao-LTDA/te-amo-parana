@@ -1,0 +1,18 @@
+{
+  "title": "Te Amo Paraná: atlas cultural e turístico do Paraná",
+  "upload_type": "dataset",
+  "version": "2026.12",
+  "publication_date": "2026-12-15",
+  "description": "<p>Atlas escolar e turístico que liga os municípios do Paraná às pesquisas acadêmicas e fontes públicas sobre cada um, com crédito aos autores, pertinência declarada e conjunto de dados aberto em CSV e GeoJSON.</p><p>Os metadados são CC BY 4.0. Obras com restrição de uso não comercial mantêm a restrição e vêm marcadas no arquivo de referências. Fotografias não fazem parte do pacote.</p><p>Os dados foram reunidos com apoio de agentes de inteligência artificial e conferidos por amostragem antes de cada publicação; o método está descrito no repositório.</p>",
+  "creators": [
+    { "name": "Nossa Comunidade Sustentável (NCS)" },
+    { "name": "Simprax" }
+  ],
+  "license": "cc-by-4.0",
+  "language": "por",
+  "keywords": ["Paraná", "educação", "patrimônio cultural", "turismo pedagógico", "dados abertos", "estudo do meio"],
+  "related_identifiers": [
+    { "identifier": "https://ncs.org.br/te-amo-parana/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}

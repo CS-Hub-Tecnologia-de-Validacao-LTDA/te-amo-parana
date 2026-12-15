@@ -897,8 +897,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section aria-label="Como citar este conjunto de dados">
         <h2>Como citar</h2>
-        <p class="hub-aviso">Nossa Comunidade Sustentável (NCS); Simprax. <em>Te Amo Paraná — Conjunto de dados abertos (versão ${h(dadosAbertos.versao)})</em>. Licença CC BY 4.0. Disponível em: <code>${h(url)}</code>. Acesso em: ${h(dataBr)}.</p>
-        <p>O dicionário detalhado de colunas, tipos e origens está versionado no repositório aberto em <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/docs/planejamento/dados/dicionario.md" target="_blank" rel="noopener noreferrer">docs/planejamento/dados/dicionario.md ↗</a>.</p>
+        <p class="hub-aviso">NOSSA COMUNIDADE SUSTENTÁVEL (NCS); SIMPRAX. <em>Te Amo Paraná: conjunto de dados abertos</em>. Edição ${h(dadosAbertos.edicao)}, versão de ${h(dataBr)}. Londrina: NCS, ${h(dadosAbertos.versao.slice(0, 4))}. Licença CC BY 4.0. Disponível em: <code>${h(url)}</code>. Acesso em: ${h(dataBr)}.</p>
+        <p>Outros formatos (APA), como citar uma cidade ou uma ficha e a lista de correções feitas depois da publicação estão em <a href="${BASE}/como-citar/">Como citar</a> e em <a href="${BASE}/errata/">Erratas</a>. O dicionário de colunas, tipos e origens está no repositório aberto em <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/docs/planejamento/dados/dicionario.md" target="_blank" rel="noopener noreferrer">docs/planejamento/dados/dicionario.md ↗</a>.</p>
       </section>
       <section aria-label="Últimas versões publicadas">
         <h2>Últimas versões publicadas</h2>
@@ -914,6 +914,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       descricao: desc,
       url,
       versao: dadosAbertos.versao,
+      edicao: dadosAbertos.edicao,
       licencaUrl: dadosAbertos.licencaUrl,
       arquivos: dadosAbertos.arquivos,
     });
@@ -922,6 +923,90 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       estilo,
       jsonLd,
       chamada: 'Dados abertos',
+    });
+  }
+
+  // 6e. Hub /como-citar/ (plano 15, P2)
+  {
+    const url = `${SITE_URL}/como-citar/`;
+    const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
+    const ed = ler('edicao');
+    const ano = (dadosAbertos?.versao || ed.inicio).slice(0, 4);
+    const versaoBr = formatarDataBr(dadosAbertos?.versao || ed.inicio) || ed.inicio;
+    const desc = `Como citar o Te Amo Paraná, seus dados abertos e cada página de cidade, em ABNT e APA. Edição ${ed.edicao}.`;
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Como citar · Edição ${h(ed.edicao)}</span>
+        <h1>Como citar o Te Amo Paraná</h1>
+        <p class="hub-lead">O Te Amo Paraná reúne pesquisas feitas por outras pessoas. Quando usar uma informação daqui, cite a obra original pelos seus autores e cite o Te Amo Paraná como o lugar onde você a encontrou.</p>
+      </header>
+      <section aria-label="O site e os dados">
+        <h2>O site e o conjunto de dados</h2>
+        <h3>ABNT</h3>
+        <p class="hub-aviso">NOSSA COMUNIDADE SUSTENTÁVEL (NCS); SIMPRAX. <em>Te Amo Paraná: atlas cultural e turístico do Paraná</em>. Edição ${h(ed.edicao)}. Londrina: NCS, ${h(ano)}. Disponível em: <code>${h(SITE_URL)}/</code>. Acesso em: dia mês ano.</p>
+        <p class="hub-aviso">NOSSA COMUNIDADE SUSTENTÁVEL (NCS); SIMPRAX. <em>Te Amo Paraná: conjunto de dados abertos</em>. Edição ${h(ed.edicao)}, versão de ${h(versaoBr)}. Londrina: NCS, ${h(ano)}. Licença CC BY 4.0. Disponível em: <code>${h(SITE_URL)}/dados/</code>. Acesso em: dia mês ano.</p>
+        <h3>APA</h3>
+        <p class="hub-aviso">Nossa Comunidade Sustentável &amp; Simprax. (${h(ano)}). <em>Te Amo Paraná: Conjunto de dados abertos</em> (Edição ${h(ed.edicao)}) [Conjunto de dados]. ${h(SITE_URL)}/dados/</p>
+        <p>${h(ed.nota)}</p>
+      </section>
+      <section aria-label="Uma cidade ou uma ficha">
+        <h2>Uma página de cidade ou de lugar</h2>
+        <p class="hub-aviso">NOSSA COMUNIDADE SUSTENTÁVEL (NCS); SIMPRAX. Nome da cidade. In: <em>Te Amo Paraná: atlas cultural e turístico do Paraná</em>. Edição ${h(ed.edicao)}. Londrina: NCS, ${h(ano)}. Disponível em: endereço da página. Acesso em: dia mês ano.</p>
+        <p>Cada página mostra a data em que foi conferida. Use essa data junto da citação: o conteúdo pode mudar em edições seguintes, e as correções ficam em <a href="${BASE}/errata/">Erratas</a>.</p>
+      </section>
+      <section aria-label="A obra original">
+        <h2>A pesquisa original</h2>
+        <p>Toda ficha de pesquisa traz autoria, ano, instituição e o link da fonte. Para citar o que a pesquisa diz, abra a fonte e cite a obra pelos seus autores, nas normas que a sua escola ou revista pede. Obras marcadas como de uso não comercial mantêm essa restrição.</p>
+      </section>
+      <section aria-label="Arquivos de citação">
+        <h2>Arquivos de citação no repositório</h2>
+        <p>O repositório aberto traz <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/CITATION.cff" target="_blank" rel="noopener noreferrer">CITATION.cff ↗</a>, que o GitHub usa para oferecer a citação pronta.</p>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+    const jsonLd = jsonLdPaginaSimples({ titulo: 'Como citar o Te Amo Paraná', descricao: desc, url });
+    await publicar('como-citar', '', 'Como citar  /  ABNT e APA', 'Como citar o Te Amo Paraná', desc, `Edição ${ed.edicao}`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Como citar',
+    });
+  }
+
+  // 6f. Hub /errata/ (plano 15, P2)
+  {
+    const url = `${SITE_URL}/errata/`;
+    const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
+    const erratas = ler('erratas');
+    const rotulos = { credito: 'Crédito e autoria', escopo: 'Escopo da pesquisa', licenca: 'Licença', linha: 'Linha temática', pertinencia: 'Pertinência', retirada: 'Obra retirada' };
+    const itens = [...erratas.itens].sort((a, b) => b.data.localeCompare(a.data));
+    const desc = `Erratas do Te Amo Paraná: ${itens.length} correções de crédito, escopo, licença e linha temática feitas depois da publicação, com data.`;
+    const html = `<main id="edicao" class="hub-ncs">
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Erratas · ${itens.length} correções</span>
+        <h1>Erratas</h1>
+        <p class="hub-lead">${h(erratas.politica)}</p>
+      </header>
+      <section aria-label="Correções publicadas">
+        <h2>Correções publicadas</h2>
+        <ul class="hub-lista">
+          ${itens.map((e) => `<li><strong>${h(formatarDataBr(e.data) || e.data)} · ${h(rotulos[e.tipo] || e.tipo)}</strong><span>${h(e.texto)} <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/pull/${Number(e.pr)}" target="_blank" rel="noopener noreferrer">Mudança no repositório ↗</a></span></li>`).join('')}
+        </ul>
+      </section>
+      <section aria-label="Achou um erro">
+        <h2>Achou um erro?</h2>
+        <p>Cada página de cidade tem o link para sugerir correção. Toda correção aceita depois da publicação entra nesta lista.</p>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+    const jsonLd = jsonLdPaginaSimples({ titulo: 'Erratas do Te Amo Paraná', descricao: desc, url });
+    await publicar('errata', '', 'Erratas  /  Correções', 'Erratas do Te Amo Paraná', desc, `${itens.length} correções`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Erratas',
     });
   }
 

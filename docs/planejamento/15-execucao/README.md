@@ -18,14 +18,14 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 
 | Tarefa | O que | Pronto quando | Estado |
 |---|---|---|---|
-| T15.1 | Regra 25, modelo da leitura, guarda no CI | regra, modelo e workflow mesclados | este PR |
+| T15.1 | Regra 25, modelo da leitura, guarda no CI | regra, modelo e workflow mesclados | **feita (#146)** |
 | T15.2 | Leitura retroativa de 20 fichas de L1 a L4 | CSV com 20 vereditos; erros corrigidos por PR e listados na errata | aberta |
-| T15.3 | Página `/como-citar/` (ABNT e APA, site, dados e ficha) | página no ar, teste no CI | aberta |
-| T15.4 | `CITATION.cff` e `.zenodo.json` | arquivos na raiz, válidos; nada publicado fora | aberta |
-| T15.5 | Versão datada: `src/data/edicao.json` e pacote `/dados/` dizendo a edição | `versao.json` e CSVs com a edição; teste no CI | aberta |
-| T15.6 | Dicionário de dados | todas as colunas dos CSVs descritas | aberta |
-| T15.7 | Página `/errata/` com as correções já conhecidas | página no ar, ligada de `/sobre/` e `/como-citar/` | aberta |
-| T15.8 | Teste de licença: obra `nc` nunca sai no pacote sem a marca | teste no CI | aberta |
+| T15.3 | Página `/como-citar/` (ABNT e APA, site, dados e ficha) | página no ar, teste no CI | **feita (#147)** |
+| T15.4 | `CITATION.cff` e `.zenodo.json` | arquivos na raiz, válidos; nada publicado fora | **feita (#147); publicar é passo do Guilherme (D19)** |
+| T15.5 | Versão datada: `src/data/edicao.json` e pacote `/dados/` dizendo a edição | `versoes.json` e o JSON-LD do Dataset com a edição; teste no CI | **feita (#147)** |
+| T15.6 | Dicionário de dados | todas as colunas dos CSVs descritas | **já existia** em `dados/dicionario.md` (frente 07); a página `/dados/` aponta para ele |
+| T15.7 | Página `/errata/` com as correções já conhecidas | página no ar, ligada do rodapé, de `/dados/` e de `/como-citar/` | **feita (#147), 5 correções dos PRs #133 e #145** |
+| T15.8 | Teste de licença: obra `nc` nunca sai no pacote sem a marca | teste no CI | **já coberta** pelo teste da frente 07 (`nc: true` preservado em `referencias.csv`) |
 | T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | aberta |
 | T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | aberta |
 | T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | aberta |

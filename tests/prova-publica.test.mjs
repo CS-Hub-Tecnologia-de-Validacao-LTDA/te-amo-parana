@@ -1,0 +1,46 @@
+// Plano 15, P2: prova pública (edição, CITATION.cff, metadados de DOI e erratas).
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+
+const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
+
+test('P2: edição numerada e datada em src/data/edicao.json', () => {
+  const ed = json('src/data/edicao.json');
+  assert.match(ed.edicao, /^\d{4}\.\d{2}$/);
+  assert.match(ed.inicio, /^\d{4}-\d{2}-\d{2}$/);
+  assert.ok(ed.inicio.startsWith(ed.edicao.replace('.', '-')), 'A data de início deve cair no mês da edição');
+  assert.ok(ed.doi === null || /^10\.\d{4,}\/\S+$/.test(ed.doi), 'DOI vazio até ser publicado, ou no formato 10.xxxx/...');
+});
+
+test('P2: CITATION.cff e .zenodo.json existem e batem com a edição', () => {
+  const ed = json('src/data/edicao.json');
+  assert.ok(existsSync('CITATION.cff'), 'CITATION.cff ausente');
+  const cff = readFileSync('CITATION.cff', 'utf8');
+  assert.match(cff, /^cff-version: 1\.2\.0$/m);
+  assert.match(cff, new RegExp(`^version: "${ed.edicao.replace('.', '\\.')}"$`, 'm'));
+  assert.match(cff, /^license: CC-BY-4\.0$/m);
+  assert.match(cff, /^title: /m);
+  assert.match(cff, /^authors:/m);
+  const z = json('.zenodo.json');
+  assert.equal(z.version, ed.edicao);
+  assert.equal(z.license, 'cc-by-4.0');
+  assert.equal(z.upload_type, 'dataset');
+  assert.ok(Array.isArray(z.creators) && z.creators.length > 0);
+  assert.ok(!/verificad/i.test(JSON.stringify(z)) && !/verificad/i.test(cff));
+});
+
+test('P2: erratas com data, PR, tipo conhecido e texto sem conversa de processo', () => {
+  const e = json('src/data/erratas.json');
+  assert.ok(e.politica && e.politica.length > 40);
+  const tipos = new Set(['credito', 'escopo', 'licenca', 'linha', 'pertinencia', 'retirada']);
+  const rede = new Set(json('src/data/rede-parana.json').cidades.map((c) => c.nome));
+  for (const it of e.itens) {
+    assert.match(it.data, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(Number.isInteger(it.pr) && it.pr > 0);
+    assert.ok(tipos.has(it.tipo), `Tipo desconhecido: ${it.tipo}`);
+    assert.ok(it.texto.length >= 30);
+    assert.ok(!/\b(agente|onda|lote)\b/i.test(it.texto), `Conversa de processo na errata: ${it.texto}`);
+    for (const c of it.cidades) assert.ok(rede.has(c), `Cidade fora da rede na errata: ${c}`);
+  }
+});
