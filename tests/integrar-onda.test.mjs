@@ -1,0 +1,261 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { integrarOnda } from '../scripts/onda/integrar.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, '..');
+
+function clonarDadosSemCidades(cidadesRemover) {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'te-amo-integrar-'));
+  const copiar = (nome) => JSON.parse(fs.readFileSync(path.join(root, 'src/data', nome), 'utf8'));
+
+  const eixosEscola = copiar('eixos-escola.json');
+  const redeParana = copiar('rede-parana.json');
+  const leituras = copiar('leituras-cidades.json');
+  const acervo = copiar('acervo-academico.json');
+  const fichaEstudos = copiar('ficha-estudos.json');
+  const municipios = copiar('municipios.json');
+
+  const removerSet = new Set(cidadesRemover);
+  const snapshot = {
+    porCidade: {},
+    rede: {},
+    leituras: {},
+    ficha: {},
+    territorios: {},
+    eixo: {},
+  };
+
+  for (const cid of cidadesRemover) {
+    snapshot.porCidade[cid] = eixosEscola.porCidade[cid];
+    snapshot.rede[cid] = redeParana.cidades.find((c) => c.nome === cid);
+    snapshot.leituras[cid] = leituras[cid];
+    snapshot.ficha[cid] = fichaEstudos[cid];
+    snapshot.territorios[cid] = snapshot.rede[cid].territorio;
+    snapshot.eixo[cid] = snapshot.rede[cid].eixo;
+
+    delete eixosEscola.porCidade[cid];
+    delete leituras[cid];
+    delete fichaEstudos[cid];
+  }
+
+  redeParana.cidades = redeParana.cidades.filter((c) => !removerSet.has(c.nome));
+  for (const t of redeParana.territorios) {
+    t.cidadesDaRede = t.cidadesDaRede.filter((nome) => !removerSet.has(nome));
+  }
+  for (const e of eixosEscola.eixos) {
+    if (Array.isArray(e.cidadesRede)) {
+      e.cidadesRede = e.cidadesRede.filter((nome) => !removerSet.has(nome));
+    }
+  }
+
+  const salvar = (nome, obj) => fs.writeFileSync(path.join(tmpDir, nome), JSON.stringify(obj, null, 2));
+  salvar('eixos-escola.json', eixosEscola);
+  salvar('rede-parana.json', redeParana);
+  salvar('leituras-cidades.json', leituras);
+  salvar('acervo-academico.json', acervo);
+  salvar('ficha-estudos.json', fichaEstudos);
+  salvar('municipios.json', municipios);
+
+  return { tmpDir, snapshot };
+}
+
+test('integrar.mjs reproduz fielmente 3 cidades reais da onda 1 (Arapuã, Balsa Nova e Maripá)', () => {
+  const cidades = ['Arapuã', 'Balsa Nova', 'Maripá'];
+  const { tmpDir, snapshot } = clonarDadosSemCidades(cidades);
+  try {
+    const entradas = cidades.map((c) => ({
+      cidade: c,
+      eixo: snapshot.eixo[c],
+      territorio: snapshot.territorios[c],
+    }));
+    const saidasAgentes = cidades.map((c) => ({
+      cidade: c,
+      leitura_cidade: typeof snapshot.leituras[c] === 'string' ? snapshot.leituras[c] : snapshot.leituras[c].texto,
+      pergunta_estudo: typeof snapshot.leituras[c] === 'object' ? snapshot.leituras[c].pergunta : undefined,
+      territorio_conferido: snapshot.territorios[c],
+      trabalhos: snapshot.porCidade[c],
+      pendencias: [],
+    }));
+
+    const geradosPath = path.join(tmpDir, 'gerados.json');
+    const rel = integrarOnda({
+      dataDir: tmpDir,
+      entradas,
+      saidasAgentes,
+      dataReferencia: '14/12/2026',
+      saidaGeradosPath: geradosPath,
+    });
+
+    assert.equal(rel.entradasPrincipais.length, 3);
+    assert.equal(rel.recusadas.length, 0);
+    assert.ok(fs.existsSync(geradosPath), 'gerados.json deve ser gravado');
+
+    const eixosPos = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
+    const redePos = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
+    const leiturasPos = JSON.parse(fs.readFileSync(path.join(tmpDir, 'leituras-cidades.json'), 'utf8'));
+    const fichaPos = JSON.parse(fs.readFileSync(path.join(tmpDir, 'ficha-estudos.json'), 'utf8'));
+    const acervoPos = JSON.parse(fs.readFileSync(path.join(tmpDir, 'acervo-academico.json'), 'utf8'));
+
+    const eixosOrig = JSON.parse(fs.readFileSync(path.join(root, 'src/data/eixos-escola.json'), 'utf8'));
+    const acervoOrig = JSON.parse(fs.readFileSync(path.join(root, 'src/data/acervo-academico.json'), 'utf8'));
+
+    for (const c of cidades) {
+      assert.deepEqual(eixosPos.porCidade[c], snapshot.porCidade[c], `porCidade divergente em ${c}`);
+      assert.deepEqual(redePos.cidades.find((x) => x.nome === c), snapshot.rede[c], `rede divergente em ${c}`);
+      assert.deepEqual(leiturasPos[c], snapshot.leituras[c], `leitura divergente em ${c}`);
+      assert.equal(fichaPos[c].length, snapshot.ficha[c].length, `ficha-estudos divergente em ${c}`);
+    }
+    assert.deepEqual(eixosPos.resumoContagens, eixosOrig.resumoContagens);
+    assert.equal(acervoPos.totalCatalogado, acervoOrig.totalCatalogado);
+    assert.equal(acervoPos.totalProntoTextoBase, acervoOrig.totalProntoTextoBase);
+    assert.equal(acervoPos.cidadesCatalogadas, acervoOrig.cidadesCatalogadas);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e suporta segundo nível + promoção', () => {
+  const { tmpDir } = clonarDadosSemCidades([]);
+  try {
+    // 1. Recusa só-IBGE, URL com parana.pr.gov.br e palavra proibida
+    const relRecusas = integrarOnda({
+      dataDir: tmpDir,
+      entradas: [
+        { cidade: 'Abatiá', eixo: 5, territorio: 'Norte Pioneiro' },
+        { cidade: 'Agudos do Sul', eixo: 7, territorio: 'Rotas do Pinhão' },
+        { cidade: 'Ampére', eixo: 6, territorio: 'Vales do Iguaçu' },
+      ],
+      saidasAgentes: [
+        {
+          cidade: 'Abatiá',
+          leitura_cidade: 'Segundo o IBGE, o município foi emancipado em 1947.',
+          trabalhos: [
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE. Abatiá (s.d.).', u: 'https://biblioteca.ibge.gov.br/1.pdf', nc: false, tx: 'Resumo IBGE 1.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE. Censo Abatiá (2022).', u: 'https://cidades.ibge.gov.br/2', nc: false, tx: 'Resumo IBGE 2.' },
+          ],
+        },
+        {
+          cidade: 'Agudos do Sul',
+          leitura_cidade: 'Estudo com auditoria da prefeitura local.',
+          trabalhos: [
+            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', cr: 'Autor X (2020). UFPR.', u: 'https://ufpr.br/1', nc: false, tx: 'Texto.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/1', nc: false, tx: 'Texto.' },
+          ],
+        },
+        {
+          cidade: 'Ampére',
+          leitura_cidade: 'Segundo Autor Y, a cidade cresceu no sudoeste.',
+          trabalhos: [
+            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', cr: 'Autor Y (2021).', u: 'https://www.parana.pr.gov.br/proibido', nc: false, tx: 'Texto.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/2', nc: false, tx: 'Texto.' },
+          ],
+        },
+      ],
+    });
+    assert.equal(relRecusas.entradasPrincipais.length, 0);
+    assert.equal(relRecusas.recusadas.length, 3);
+
+    // 2. Entrada no segundo nível (regional) com prova textual gravada + sanitização de conferir sem tx
+    const relRegional = integrarOnda({
+      dataDir: tmpDir,
+      entradas: [{ cidade: 'Abatiá', eixo: 5, territorio: 'Norte Pioneiro' }],
+      saidasAgentes: [
+        {
+          cidade: 'Abatiá',
+          leitura_cidade: 'Segundo a pesquisa de Silva (2020), a região do Norte Pioneiro de que Abatiá faz parte cresceu com a lavoura cafeeira.',
+          trabalhos: [
+            {
+              p: 'A',
+              l: 'Trabalho e ferrovia',
+              s: 'pronto',
+              escopo: 'regiao',
+              recorte: 'Norte Pioneiro do Paraná',
+              cr: 'Silva. Cafeicultura no Norte Pioneiro (2020). UEL.',
+              u: 'https://repositorio.uel.br/exemplo',
+              nc: false,
+              tx: 'A dissertação analisa a cafeicultura no Norte Pioneiro e cita Abatiá entre os municípios cafeeiros.',
+              prova: 'No capítulo 2, a autora cita Abatiá entre os municípios que expandiram a lavoura nos anos 1950.',
+            },
+            {
+              p: 'B',
+              l: 'Patrimônio e cidade',
+              s: 'pronto',
+              escopo: 'regiao',
+              recorte: 'Microrregião de Cornélio Procópio',
+              cr: 'Souza. Formação urbana no Norte Pioneiro (2019). UENP.',
+              u: 'https://uenp.edu.br/exemplo',
+              nc: false,
+              tx: 'Estudo regional sobre pequenos municípios da microrregião, mencionando Abatiá.',
+              prova: 'Abatiá integra a rede de pequenos municípios analisados na tabela e no texto da página 42.',
+            },
+            {
+              p: 'C',
+              l: 'Patrimônio e cidade',
+              s: 'conferir',
+              cr: 'Outro registro em conferência (2018).',
+              u: 'https://example.org/conf',
+              nc: false,
+              tx: 'Este texto deve ser removido porque s=conferir.',
+            },
+          ],
+        },
+      ],
+    });
+    assert.equal(relRegional.entradasRegionais.length, 1);
+    const rede1 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
+    const abatia1 = rede1.cidades.find((c) => c.nome === 'Abatiá');
+    assert.equal(abatia1.nivel, 'regional');
+    assert.equal(rede1.resumo.cidadesRegionais, 1);
+    const eixos1 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
+    const itemConferir = eixos1.porCidade['Abatiá'].find((t) => t.s === 'conferir');
+    assert.equal(itemConferir.tx, undefined, 'trabalho conferir perde tx automaticamente');
+
+    // 3. Promoção de regional para principal mantendo trabalhos regionais abaixo como contexto
+    const relPromo = integrarOnda({
+      dataDir: tmpDir,
+      entradas: [{ cidade: 'Abatiá', eixo: 5, territorio: 'Norte Pioneiro' }],
+      saidasAgentes: [
+        {
+          cidade: 'Abatiá',
+          leitura_cidade: 'Segundo Oliveira (2023) e o histórico do IBGE, Abatiá formou-se junto à frente cafeeira.',
+          trabalhos: [
+            {
+              p: 'A',
+              l: 'Patrimônio e cidade',
+              s: 'pronto',
+              escopo: 'municipio',
+              cr: 'Oliveira. História escolar de Abatiá (2023). UEL.',
+              u: 'https://repositorio.uel.br/abatia',
+              nc: false,
+              tx: 'Estudo específico sobre as escolas e a formação urbana de Abatiá.',
+            },
+            {
+              p: 'C',
+              l: 'Patrimônio e cidade',
+              s: 'pronto',
+              escopo: 'municipio',
+              cr: 'IBGE. Abatiá (PR): histórico (s.d.). Biblioteca do IBGE.',
+              u: 'https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf',
+              nc: false,
+              tx: 'Histórico administrativo oficial de Abatiá.',
+            },
+          ],
+        },
+      ],
+    });
+    assert.equal(relPromo.promovidas.length, 1);
+    const rede2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
+    assert.equal(rede2.cidades.find((c) => c.nome === 'Abatiá').nivel, 'principal');
+    assert.equal(rede2.resumo.cidadesRegionais, 0);
+    const eixos2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
+    assert.equal(eixos2.porCidade['Abatiá'].length, 5, 'trabalhos regionais preservados como contexto');
+    assert.equal(eixos2.porCidade['Abatiá'][0].escopo, 'municipio', 'trabalhos do município ordenados antes dos regionais');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});

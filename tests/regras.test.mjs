@@ -1,0 +1,153 @@
+// Testes-guarda gerais para as regras inegociáveis (Frente 12, passo 6).
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, '..');
+
+function lerJson(rel) {
+  return JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'));
+}
+
+// Exceções explicitamente justificadas para lugares públicos (museus, praças, igrejas, parques IAT)
+// que mencionam temas sensíveis apenas como contexto histórico/expositivo, sem localizar comunidade ou sítio vulnerável.
+const EXCECOES_SENSIVEIS = {
+  'cwb-memorial-africano': 'Praça pública Zumbi dos Palmares; cita memória afro-brasileira sem endereço de terreiro.',
+  'cwb-museu-arte-indigena': 'Museu público (MAI Curitiba); expõe acervos indígenas sem localizar aldeia ou TI.',
+  'gpv-museu-entre-rios': 'Museu histórico público em Entre Rios; menciona contexto histórico regional sem localizar quilombo.',
+  'pgu-colegio-jesuitas': 'Museu de Arqueologia e Etnologia da UFPR (acervo público); não localiza sambaqui vulnerável.',
+  'fnx-parque-vila-rica': 'Unidade de conservação estadual com visitação pública gerida pelo IAT.',
+  'mrl-porto-maringa': 'Orla/prainha pública do Rio Paraná; cita contexto regional histórico sem localizar assentamento.',
+  'nlo-igreja-matriz': 'Igreja Matriz pública no centro urbano; cita contexto histórico sem localizar assentamento.',
+  'mrb-praca-igreja-santo-antonio': 'Praça pública da Matriz; cita presença histórica Kaingang sem localizar terra indígena.',
+  'cst-museu-do-tropeiro': 'Museu público municipal; contextualiza história regional sem localizar comunidade quilombola.',
+};
+
+const RE_SENSIVEL =
+  /quilombo|terra\s+ind[ií]gena|aldeia|tekoha|terreiro|sambaqui|s[ií]tio\s+arqueol[oó]gico|arte\s+rupestre|faxinal|assentamento/i;
+
+const PALAVRAS_PROIBIDAS_REGRA_8 = [
+  /\bauditori[ao]s?\b/i,
+  /\bauditad[ao]s?\b/i,
+  /certifica[çc][ãa]o\s+de\s+conformidade/i,
+  /assegura[çc][ãa]o\s+independente/i,
+  /\bverificad[oa]s?\b/i,
+  /cidade-dormit[óo]rio/i,
+];
+
+test('Regra 7: nenhum lugar sensível tem ponto no mapa fora de modoLeitura ou exceção justificada', () => {
+  const atrativos = lerJson('src/data/atrativos.json');
+  const detalhes = lerJson('src/data/atrativos-detalhes.json');
+  const idsAtrativos = new Set(atrativos.map((a) => a.id));
+
+  // Evita exceções obsoletas
+  for (const [id, motivo] of Object.entries(EXCECOES_SENSIVEIS)) {
+    assert.ok(idsAtrativos.has(id), `Exceção obsoleta em EXCECOES_SENSIVEIS: ${id}`);
+    assert.ok(motivo && motivo.trim().length >= 15, `Exceção sem motivo escrito: ${id}`);
+  }
+
+  for (const a of atrativos) {
+    if (a.modoLeitura) continue;
+    const d = detalhes[a.id] || {};
+    const texto = [a.nome, a.resumo, d.porQueVisitar, d.dicaPratica, d.situacaoConferencia].filter(Boolean).join(' ');
+    const match = texto.match(RE_SENSIVEL);
+    if (match) {
+      assert.ok(
+        Object.hasOwn(EXCECOES_SENSIVEIS, a.id),
+        `Lugar "${a.id}" (${a.cidade}) menciona termo sensível "${match[0]}" sem modoLeitura=true nem exceção justificada.`,
+      );
+    }
+  }
+});
+
+test('Regra 13: todo u, url, linkOficial, origem e licencaUrl em src/data/ usa https:// e nunca parana.pr.gov.br', () => {
+  const dataDir = path.join(root, 'src/data');
+  const camposUrl = new Set(['u', 'url', 'linkOficial', 'origem', 'licencaUrl']);
+
+  function inspecionar(valor, arqRel, caminho) {
+    if (Array.isArray(valor)) {
+      valor.forEach((item, i) => inspecionar(item, arqRel, `${caminho}[${i}]`));
+    } else if (valor && typeof valor === 'object') {
+      for (const [k, v] of Object.entries(valor)) {
+        if (camposUrl.has(k) && typeof v === 'string' && v.trim() !== '') {
+          // quarto-ano.json usa rotas internas relativas começando por "/"
+          if (arqRel === 'quarto-ano.json' && k === 'url' && v.startsWith('/')) continue;
+          assert.match(v, /^https:\/\/[^\s]+$/, `URL inválida em ${arqRel} (${caminho}.${k}): ${v}`);
+          assert.doesNotMatch(v, /parana\.pr\.gov\.br/i, `Domínio proibido em ${arqRel} (${caminho}.${k}): ${v}`);
+        }
+        inspecionar(v, arqRel, `${caminho}.${k}`);
+      }
+    }
+  }
+
+  function percorrerDir(dir, prefixo = '') {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const rel = prefixo ? `${prefixo}/${entry.name}` : entry.name;
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) percorrerDir(full, rel);
+      else if (entry.name.endsWith('.json')) {
+        inspecionar(JSON.parse(fs.readFileSync(full, 'utf8')), rel, '$');
+      }
+    }
+  }
+
+  percorrerDir(dataDir);
+});
+
+test('Regra 8: nenhuma palavra proibida aparece em qualquer arquivo JSON de src/data/', () => {
+  const dataDir = path.join(root, 'src/data');
+
+  function percorrerDir(dir, prefixo = '') {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const rel = prefixo ? `${prefixo}/${entry.name}` : entry.name;
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) percorrerDir(full, rel);
+      else if (entry.name.endsWith('.json')) {
+        const txt = fs.readFileSync(full, 'utf8');
+        for (const re of PALAVRAS_PROIBIDAS_REGRA_8) {
+          assert.doesNotMatch(txt, re, `Palavra proibida (${re}) encontrada em src/data/${rel}`);
+        }
+      }
+    }
+  }
+
+  percorrerDir(dataDir);
+});
+
+test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 não-IBGE) e texto em leituras-cidades.json', () => {
+  const rede = lerJson('src/data/rede-parana.json');
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const leituras = lerJson('src/data/leituras-cidades.json');
+
+  const semMapa = rede.cidades.filter((c) => !c.noMapa);
+  assert.ok(semMapa.length >= 37, 'Deve haver pelo menos 37 cidades que entraram pelas pesquisas');
+
+  for (const cid of semMapa) {
+    const trabalhos = eixos.porCidade[cid.nome] || [];
+    const regional = cid.nivel === 'regional';
+    const prontosNivel = regional
+      ? trabalhos.filter((t) => t.s === 'pronto' && t.escopo === 'regiao')
+      : trabalhos.filter((t) => t.s === 'pronto' && t.escopo !== 'regiao');
+
+    assert.ok(
+      prontosNivel.length >= 2,
+      `Cidade ${cid.nome} (${regional ? 'regional' : 'principal'}) tem apenas ${prontosNivel.length} trabalhos pronto do seu nível`,
+    );
+
+    const naoIbge = prontosNivel.filter((t) => !/\bibge\b/i.test(`${t.cr || ''} ${t.u || ''}`));
+    assert.ok(
+      naoIbge.length >= 1,
+      `Cidade ${cid.nome} não possui nenhum trabalho pronto fora do IBGE`,
+    );
+
+    const leitura = leituras[cid.nome];
+    const texto = typeof leitura === 'string' ? leitura : leitura?.texto;
+    assert.ok(
+      typeof texto === 'string' && texto.trim().length >= 80,
+      `Cidade ${cid.nome} sem texto de leitura escolar em leituras-cidades.json`,
+    );
+  }
+});
