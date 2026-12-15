@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -489,21 +490,27 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(licMd.includes('159 fotografias'), 'LICENSE.md deve refletir 159 fotografias');
 });
 
-test('Open Graph e Twitter refletem os números atuais do atlas', () => {
+test('Open Graph, Twitter e descrição dinâmica da capa refletem os números atuais do atlas (13c P11)', () => {
   const html = lerTexto('index.html');
   const meta = (attr, nome) => {
     const m = new RegExp(`<meta\\s+${attr}="${nome}"\\s+content="([^"]*)"`).exec(html.replace(/\n\s+/g, ' '));
     return m ? m[1] : '';
   };
-  const ogDesc = meta('property', 'og:description');
+  const descCapa = descricaoCapaCurta();
   const nFotos = (fotosPayload.fotos || fotosPayload).length;
-  assert.ok(ogDesc.includes(`${atrativos.length} lugares`), `og:description deve citar ${atrativos.length} lugares`);
-  assert.ok(ogDesc.includes(`${roteiros.length} rotas`), `og:description deve citar ${roteiros.length} rotas`);
-  assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
-  assert.ok(ogDesc.includes(`${acervoAcademico.totalObras} obras`), 'og:description deve citar o total de obras distintas do acervo');
-  assert.ok(ogDesc.includes(`${new Set(atrativos.map((a) => a.cidade)).size} cidades`) && ogDesc.includes(`${regioes.length} eixos`), 'og:description deve citar as cidades e os eixos do mapa');
-  assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de cidades em 9 eixos');
-  assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
+  const fichasComFoto = new Set((fotosPayload.fotos || fotosPayload).map((f) => f.espaco)).size;
+  const fmt = (n) => Number(n).toLocaleString('pt-BR');
+  assert.ok(descCapa.length >= 80 && descCapa.length <= 165, `descricaoCapaCurta fora da faixa SEO 80..165 (${descCapa.length} chars): ${descCapa}`);
+  assert.ok(descCapa.includes(`${fmt(atrativos.length)} lugares`), `descricaoCapaCurta deve citar ${atrativos.length} lugares`);
+  assert.ok(descCapa.includes(`${fmt(roteiros.length)} rotas`), `descricaoCapaCurta deve citar ${roteiros.length} rotas`);
+  assert.ok(descCapa.includes(`${fmt(nFotos)} fotos em ${fmt(fichasComFoto)} lugares`), `descricaoCapaCurta deve distinguir ${nFotos} fotos em ${fichasComFoto} lugares`);
+  assert.ok(descCapa.includes(`${fmt(acervoAcademico.totalObras)} referências`), 'descricaoCapaCurta deve citar obras distintas com separador de milhar');
+  assert.ok(descCapa.includes(`${fmt(eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0)} pesquisas`), 'descricaoCapaCurta deve citar total de pesquisas pelo tipo');
+  assert.ok(descCapa.includes(`${fmt(new Set(atrativos.map((a) => a.cidade)).size)} cidades`) && descCapa.includes(`${fmt(regioes.length)} eixos`), 'descricaoCapaCurta deve citar cidades no mapa e eixos');
+  assert.ok(descCapa.includes(`${fmt(redeParana.resumo.cidades)} cidades (+${fmt(redeParana.resumo.cidadesRegionais || 0)} reg.)`), 'descricaoCapaCurta deve citar cidades principais e regionais');
+  assert.ok(!/\b\d{4}\b/.test(descCapa), `descricaoCapaCurta não pode ter número de 4 dígitos sem separador de milhar: ${descCapa}`);
+
+  assert.equal(meta('name', 'twitter:description'), meta('property', 'og:description'), 'twitter:description igual ao og:description em index.html');
   assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
   const ogImg = meta('property', 'og:image');
   assert.ok(/^https:\/\/ncs\.org\.br\/te-amo-parana\/og-te-amo-parana\.png(\?v=\d{8})?$/.test(ogImg), 'og:image absoluto no domínio canônico da NCS');

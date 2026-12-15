@@ -1,6 +1,25 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
+import { descricaoCapaCurta } from './scripts/seo-jsonld.mjs';
+
+function injetarMetasCapaDinamicas(): Plugin {
+  return {
+    name: 'injetar-metas-capa-dinamicas',
+    transformIndexHtml(html) {
+      const desc = descricaoCapaCurta()
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;');
+      // Preserva estritamente a ordem de atributos (<meta (name|property)="..." content="...">) exigida por scripts/edicao.mjs e scripts/idiomas.mjs.
+      return html.replace(
+        /(<meta\s+(?:property|name)="(?:description|og:description|twitter:description)"\s+content=")[^"]*"/g,
+        `$1${desc}"`,
+      );
+    },
+  };
+}
 
 // Plugin Node puro (zero dependências novas — Regra 14):
 // 1) Sanitiza registros modoLeitura (Regra 7) em src/data/atrativos.json apenas no bundle cliente.
@@ -120,7 +139,7 @@ function otimizarPayloadsCliente(): Plugin {
 
 export default defineConfig({
   base: '/te-amo-parana/',
-  plugins: [sanitizarModoLeituraCliente(), otimizarPayloadsCliente()],
+  plugins: [injetarMetasCapaDinamicas(), sanitizarModoLeituraCliente(), otimizarPayloadsCliente()],
   build: {
     outDir: 'dist',
     sourcemap: false,
