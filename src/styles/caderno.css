@@ -1,7 +1,3 @@
-@font-face {
-  font-family:'Caveat'; font-style:normal; font-weight:600; font-display:swap;
-  src:url('/te-amo-parana/fontes/caveat.woff') format('woff');
-}
 :root {
   --manuscrita:'Caveat',cursive;
   --tinta:#123f36; --grafite:#a43e20; --papel:#faf4e5; --fio:#bdb19a;

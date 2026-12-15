@@ -2,12 +2,12 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { quartoAno } from './quarto-ano.mjs';
-import { lugaresDaEdicao } from './lugares.mjs';
+import { lugaresDaEdicao, preparar } from './lugares.mjs';
 import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
 import { gerarHubs } from './hubs.mjs';
 import { gerarDadosAbertos } from './dados-abertos.mjs';
-import { gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
+import { carregarTraducoes, gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
 import { gerarSitemaps } from './sitemap.mjs';
 import { dividirEixosSeGrande } from './dividir-eixos.mjs';
@@ -42,7 +42,13 @@ const PULAR = `<a class="pular-conteudo" href="#edicao">Pular para o conteúdo</
   <span class="barra-a11y-status" role="status" aria-live="polite"></span>
 </nav>`;
 
-const ler = n => JSON.parse(readFileSync('src/data/' + n + '.json', 'utf8'));
+const cacheJson = new Map();
+const ler = n => {
+  if (!cacheJson.has(n)) {
+    cacheJson.set(n, JSON.parse(readFileSync('src/data/' + n + '.json', 'utf8')));
+  }
+  return cacheJson.get(n);
+};
 const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const xmlEsc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 const pagina = readFileSync('dist/index.html', 'utf8');
@@ -53,14 +59,20 @@ const fotos = new Map(ler('fotos').fotos.map(f => [f.id, f]));
 const lugares = new Map(ler('atrativos').map(a => [a.id, a]));
 const links = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
 const indexaveis = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
+const traducoes = ld ? null : carregarTraducoes();
+const caminhosTraduzidos = traducoes ? traducoes.caminhosTraduzidos : new Set();
 const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/, '')
   .replace(/\s*<link rel="preload" as="image" href="\/te-amo-parana\/fotos\/pg-buraco-padre-cach-960\.webp"[^>]*\/>/, '')
+  .replace(/\s*<link rel="preload" href="\/te-amo-parana\/fontes\/caveat\.woff"[^>]*\/>/, '')
   .replace('<head>', `<head>\n    <base href="${BASE}/" />`);
 const raiz = 'dist/previas';
 mkdirSync(raiz, { recursive: true });
 
-// Injeta JSON-LD estruturado na capa (dist/index.html)
-const capaComJsonLd = pagina.replace('</head>', () => `    ${scriptJsonLd(jsonLdHome())}\n  </head>`);
+// Injeta JSON-LD estruturado e hreflang/seletor de idiomas na capa (dist/index.html)
+let capaComJsonLd = pagina.replace('</head>', () => `    ${scriptJsonLd(jsonLdHome())}\n  </head>`);
+if (caminhosTraduzidos.has('/')) {
+  capaComJsonLd = injetarTraducaoNaPaginaPt(capaComJsonLd, '/', dominio, BASE);
+}
 writeFileSync('dist/index.html', capaComJsonLd);
 
 async function publicar(
@@ -71,7 +83,7 @@ async function publicar(
   descricao,
   etiqueta,
   foto,
-  { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null } = {},
+  { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null, ogCompartilhada = false } = {},
 ) {
   const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
@@ -81,20 +93,27 @@ async function publicar(
   links.add(path);
   if (!noindex) indexaveis.add(path);
   const destino = tipo + '=' + slug + (verso ? '&verso=1' : '');
-  const imagem = await imprimir({ local, foto, serie, etiqueta, titulo: chamada });
-  assert(imagem[0] === 255 && imagem[1] === 216 && imagem.length < 1024 * 1024, path);
-  const hash = createHash('sha256').update(imagem).digest('hex').slice(0, 14);
-  writeFileSync(raiz + '/' + hash + '.jpg', imagem);
   const url = dominio + path;
   const canon = canonicalUrl || url;
-  const arte = dominio + '/previas/' + hash + '.jpg';
+  let arte;
+  let tipoOgImagem = 'image/jpeg';
+  if (ogCompartilhada) {
+    arte = `${dominio}/og-te-amo-parana.png?v=20261213`;
+    tipoOgImagem = 'image/png';
+  } else {
+    const imagem = await imprimir({ local, foto, serie, etiqueta, titulo: chamada });
+    assert(imagem[0] === 255 && imagem[1] === 216 && imagem.length < 1024 * 1024, path);
+    const hash = createHash('sha256').update(imagem).digest('hex').slice(0, 14);
+    writeFileSync(raiz + '/' + hash + '.jpg', imagem);
+    arte = dominio + '/previas/' + hash + '.jpg';
+  }
   const alt = foto ? foto.legenda + ' · ' + foto.autor + ' · ' + foto.licenca + ' · recorte' : 'Carimbo ilustrado do Te Amo ' + local + ' · ' + titulo;
   const nome = normalizarTitulo(titulo, 'Te Amo ' + local);
   const resumo = normalizarDescricao(descricao);
   const campos = {
     description: resumo, 'og:description': resumo, 'twitter:description': resumo,
     'og:title': nome, 'twitter:title': nome, 'og:type': 'article', 'og:url': canon,
-    'og:image': arte, 'og:image:secure_url': arte, 'twitter:image': arte, 'og:image:type': 'image/jpeg',
+    'og:image': arte, 'og:image:secure_url': arte, 'twitter:image': arte, 'og:image:type': tipoOgImagem,
     'og:image:alt': alt, 'twitter:image:alt': alt,
   };
   let doc = modelo.replace(/<title>.*?<\/title>/, () => '<title>' + h(nome) + '</title>')
@@ -125,12 +144,16 @@ async function publicar(
         ${foto ? `<p><img src="${BASE}/${h(foto.arquivo)}" width="310" alt="${h(foto.legenda)}"><br><a href="${h(foto.origem)}">${h(foto.autor)}</a> · <a href="${h(foto.licencaUrl)}">${h(foto.licenca)}</a></p>` : ''}
         <p>Ative o JavaScript para abrir o mapa. <a href="${BASE}/">Voltar à capa</a></p></noscript>`);
   }
+  if (caminhosTraduzidos.has(path)) {
+    doc = injetarTraducaoNaPaginaPt(doc, path, dominio, BASE);
+  }
   assert(doc.includes('property="og:image" content="' + arte + '"') && doc.includes('href="' + canon + '"') && !doc.includes('class="frontispicio"'), path);
   mkdirSync('dist' + path, { recursive: true });
   writeFileSync('dist' + path + 'index.html', doc);
 }
 
-await lugaresDaEdicao({ ler, h, fotos, lugares, publicar, ld, dominio, local });
+const preparados = preparar({ ler, lugares, fotos, ld });
+await lugaresDaEdicao({ ler, h, fotos, lugares, publicar, ld, dominio, local, preparados });
 
 // /foto/<id>/ preservado para compartilhamento social/QR, com noindex + canonical para /lugar/<espaco>/ (fora do sitemap.xml)
 for (const f of fotos.values()) {
@@ -149,21 +172,14 @@ for (const f of fotos.values()) {
 
 if (!ld) await quartoAno({ ler, h, fotos, lugares, publicar });
 await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
-await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local });
+await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local, preparados });
 const dadosAbertos = ld ? null : gerarDadosAbertos({ ler, outDir: 'dist' });
 await gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos });
 
-// Frente 05: páginas traduzidas (/en/ e /es/) + hreflang recíproco e seletor condicional só nas páginas traduzidas
-let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos: new Set() };
+// Frente 05: páginas traduzidas (/en/ e /es/) — hreflang e seletor já injetados nas páginas PT durante publicar()
+let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos };
 if (!ld) {
-  idiomasInfo = await gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio, modelo, indexaveis, links });
-  for (const ptPath of idiomasInfo.caminhosTraduzidos) {
-    const arq = ptPath === '/' ? 'dist/index.html' : `dist${ptPath}index.html`;
-    if (existsSync(arq)) {
-      const atual = readFileSync(arq, 'utf8');
-      writeFileSync(arq, injetarTraducaoNaPaginaPt(atual, ptPath, dominio, BASE));
-    }
-  }
+  idiomasInfo = await gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio, modelo, indexaveis, links, traducoes });
 }
 
 // Verifica links internos da capa
@@ -277,5 +293,5 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 );
 
 const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
-const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist' });
+const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist', forcar: true });
 console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);

@@ -1,7 +1,18 @@
-// Divide eixos-escola.json por eixo quando ultrapassa 2 MB (Frente 10, passo 2c).
+// Divide eixos-escola.json por eixo (1..9) para carregamento sob demanda no cliente (Frente 10, passo 2c).
 import { mkdirSync, statSync, writeFileSync } from 'node:fs';
 
 export const LIMITE_DIVISAO_EIXOS_BYTES = 2 * 1024 * 1024;
+
+export function resolverNumeroEixo(chave, eixoPorCidade, eixosLista = []) {
+  const direto = eixoPorCidade.get(chave);
+  if (direto >= 1 && direto <= 9) return direto;
+  const eixoContendo = eixosLista.find(
+    (e) => e.cidades?.includes(chave) || e.cidadesRede?.includes(chave),
+  );
+  if (eixoContendo?.numero >= 1 && eixoContendo.numero <= 9) return eixoContendo.numero;
+  if (/oeste/i.test(chave)) return 6;
+  return 1;
+}
 
 export function dividirEixosSeGrande({ ler, outDir = 'dist', forcar = false }) {
   const bytes = statSync('src/data/eixos-escola.json').size;
@@ -14,8 +25,7 @@ export function dividirEixosSeGrande({ ler, outDir = 'dist', forcar = false }) {
   const porEixo = new Map();
   for (let i = 1; i <= 9; i++) porEixo.set(i, {});
   for (const [cidade, itens] of Object.entries(eixosEscola.porCidade || {})) {
-    const n = eixoPorCidade.get(cidade) || 0;
-    if (!porEixo.has(n)) porEixo.set(n, {});
+    const n = resolverNumeroEixo(cidade, eixoPorCidade, eixosEscola.eixos);
     porEixo.get(n)[cidade] = itens;
   }
   const dir = `${outDir}/dados/eixos`;

@@ -1,12 +1,12 @@
 // Gerador do índice de busca global no build (Frente 08, passo 1).
-// Node puro, sem dependências externas. Particiona automaticamente se passar de 400 KB gzip.
+// Node puro, sem dependências externas. Particiona automaticamente se passar de 280 KB gzip (teto CI: 300 KB).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { cidadeSlug } from './bussola.mjs';
 import { BASE } from './seo-jsonld.mjs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 
-const LIMITE_GZIP_BYTES = 400 * 1024;
+export const LIMITE_GZIP_BYTES = 280 * 1024;
 
 export function normalizarTermo(s) {
   return String(s || '')
@@ -106,7 +106,7 @@ export function montarIndiceBusca({ ler }) {
   return { core, trabalhos, municipios: listaMunicipios };
 }
 
-export function gerarIndiceBusca({ ler, outDir = 'dist' }) {
+export function gerarIndiceBusca({ ler, outDir = 'dist', limiteGzipBytes = LIMITE_GZIP_BYTES }) {
   mkdirSync(outDir, { recursive: true });
   const { core, trabalhos, municipios } = montarIndiceBusca({ ler });
 
@@ -119,12 +119,12 @@ export function gerarIndiceBusca({ ler, outDir = 'dist' }) {
   const jsonCompleto = JSON.stringify(completo);
   const gzCompleto = gzipSync(jsonCompleto).length;
 
-  if (gzCompleto <= LIMITE_GZIP_BYTES) {
+  if (gzCompleto <= limiteGzipBytes) {
     writeFileSync(`${outDir}/busca.json`, jsonCompleto, 'utf8');
     return { particionado: false, itens: completo.itens.length, gzipBytes: gzCompleto };
   }
 
-  // Particiona automaticamente se ultrapassar 400 KB comprimido
+  // Particiona automaticamente quando ultrapassa o limite comprimido (mantém busca.json sob 300 KB gz)
   const payloadCore = JSON.stringify({
     versao: 1,
     particionado: true,

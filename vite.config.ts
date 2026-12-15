@@ -1,8 +1,11 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 
 // Plugin Node puro (zero dependências novas — Regra 14):
-// No empacotamento cliente, omite coords e mascara endereço de registros modoLeitura (Regra 7)
-// sem alterar src/data/atrativos.json nem enfraquecer testes de integridade do JSON-fonte.
+// 1) Sanitiza registros modoLeitura (Regra 7) em src/data/atrativos.json apenas no bundle cliente.
+// 2) No build de produção, projeta ficha-estudos.json para conter apenas cidades do mapa (exceto Londrina, ~68% menor)
+//    e projeta eixos-escola.json para metadados + índices leves (~97% menor), deixando porCidade sob demanda via /dados/eixos/eixo-{1..9}.json.
 function sanitizarModoLeituraCliente(): Plugin {
   return {
     name: 'sanitizar-modo-leitura-cliente',
@@ -24,9 +27,100 @@ function sanitizarModoLeituraCliente(): Plugin {
   };
 }
 
+function otimizarPayloadsCliente(): Plugin {
+  let cidadesMapaCache: Set<string> | null = null;
+  let eixoPorCidadeCache: Map<string, number> | null = null;
+
+  const obterCidadesMapa = (): Set<string> => {
+    if (!cidadesMapaCache) {
+      const atr = JSON.parse(readFileSync(path.resolve('src/data/atrativos.json'), 'utf8')) as Array<{ cidade?: string }>;
+      cidadesMapaCache = new Set(atr.map((a) => a.cidade || '').filter(Boolean));
+      cidadesMapaCache.delete('Londrina');
+    }
+    return cidadesMapaCache;
+  };
+
+  const obterEixoPorCidade = (): Map<string, number> => {
+    if (!eixoPorCidadeCache) {
+      const rede = JSON.parse(readFileSync(path.resolve('src/data/rede-parana.json'), 'utf8')) as {
+        cidades: Array<{ nome: string; eixo: number }>;
+      };
+      eixoPorCidadeCache = new Map(rede.cidades.map((c) => [c.nome, c.eixo]));
+    }
+    return eixoPorCidadeCache;
+  };
+
+  return {
+    name: 'otimizar-payloads-cliente',
+    apply: 'build',
+    enforce: 'pre',
+    transform(code, id) {
+      if (/[\\/]src[\\/]data[\\/]ficha-estudos\.json$/.test(id)) {
+        const mapa = JSON.parse(code) as Record<string, unknown>;
+        const permitidas = obterCidadesMapa();
+        const podado: Record<string, unknown> = {};
+        for (const [cidade, estudos] of Object.entries(mapa)) {
+          if (permitidas.has(cidade)) podado[cidade] = estudos;
+        }
+        return { code: JSON.stringify(podado), map: null };
+      }
+
+      if (/[\\/]src[\\/]data[\\/]eixos-escola\.json$/.test(id)) {
+        const bruto = JSON.parse(code) as {
+          versao: string;
+          resumoContagens: unknown;
+          regrasPublicacao: unknown;
+          linhasTematicas: unknown;
+          eixos: Array<{ numero: number; cidades?: string[]; cidadesRede?: string[] }>;
+          porCidade?: Record<string, Array<{ l?: string; cr?: string }>>;
+        };
+        const porCidade = bruto.porCidade || {};
+        const eixoMapa = obterEixoPorCidade();
+        const cidadesContagem: Record<string, number> = {};
+        const eixoPorCidade: Record<string, number> = {};
+        const linhasSet = new Set<string>();
+        const anosSet = new Set<string>();
+
+        for (const [cidade, lista] of Object.entries(porCidade)) {
+          cidadesContagem[cidade] = lista.length;
+          let num = eixoMapa.get(cidade);
+          if (!num) {
+            const eixoContendo = bruto.eixos.find(
+              (e) => e.cidades?.includes(cidade) || e.cidadesRede?.includes(cidade),
+            );
+            num = eixoContendo?.numero || (/oeste/i.test(cidade) ? 6 : 1);
+          }
+          eixoPorCidade[cidade] = num;
+          for (const it of lista) {
+            if (it.l) linhasSet.add(it.l);
+            const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(it.cr || '');
+            if (m) anosSet.add(m[1]);
+          }
+        }
+
+        const leve = {
+          versao: bruto.versao,
+          resumoContagens: bruto.resumoContagens,
+          regrasPublicacao: bruto.regrasPublicacao,
+          linhasTematicas: bruto.linhasTematicas,
+          eixos: bruto.eixos,
+          cidadesContagem,
+          eixoPorCidade,
+          todasLinhas: [...linhasSet].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+          todosAnos: [...anosSet].sort((a, b) => b.localeCompare(a)),
+          porCidade: {},
+        };
+        return { code: JSON.stringify(leve), map: null };
+      }
+
+      return null;
+    },
+  };
+}
+
 export default defineConfig({
   base: '/te-amo-parana/',
-  plugins: [sanitizarModoLeituraCliente()],
+  plugins: [sanitizarModoLeituraCliente(), otimizarPayloadsCliente()],
   build: {
     outDir: 'dist',
     sourcemap: false,
@@ -34,8 +128,8 @@ export default defineConfig({
     chunkSizeWarningLimit: 1100,
     modulePreload: {
       resolveDependencies(_url, deps) {
-        // Nunca faz modulepreload de chunks estritamente sob demanda (ex.: maplibre-gl em modo 2D, modais, QR, XR 360°/VR, detalhes/estudos lazy, eixos-escola).
-        return deps.filter((d) => !/maplibre|Mapa2DFallback|Modal|displayQr|atrativos-detalhes|ficha-estudos|eixos-escola|xrModal|pontos-xr/i.test(d));
+        // Nunca faz modulepreload de chunks estritamente sob demanda (ex.: maplibre-gl em modo 2D, modais, QR, XR 360°/VR, detalhes/estudos lazy, eixos-escola, festas).
+        return deps.filter((d) => !/maplibre|Mapa2DFallback|Modal|displayQr|atrativos-detalhes|ficha-estudos|eixos-escola|festas|xrModal|pontos-xr/i.test(d));
       },
     },
     rollupOptions: {

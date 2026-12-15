@@ -290,8 +290,8 @@ function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, html
   return { pathFinal, doc };
 }
 
-export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SITE_URL, modelo, indexaveis, links }) {
-  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos } = carregarTraducoes();
+export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SITE_URL, modelo, indexaveis, links, traducoes = null }) {
+  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos } = traducoes || carregarTraducoes();
   const hubCssConteudo = readFileSync('src/styles/hub.css', 'utf8');
   const estilo = `${BASE}/assets/hub-${createHash('sha256').update(hubCssConteudo).digest('hex').slice(0, 12)}.css`;
   const detalhes = ler('atrativos-detalhes');
