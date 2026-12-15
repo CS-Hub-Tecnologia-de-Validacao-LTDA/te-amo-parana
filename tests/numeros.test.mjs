@@ -41,11 +41,6 @@ function removerComentariosCodigo(txt, rel) {
   return txt;
 }
 
-function removerMetasSincronizadasIndex(html) {
-  // As 3 meta descriptions de index.html já são travadas 1:1 contra os JSONs em tests/integridade.test.mjs
-  return html.replace(/<meta\s+(?:name|property)="(?:description|og:description|twitter:description)"[^>]*>/gi, '');
-}
-
 function conferirRatchet(mapaAtual, excecoesDatadas, nomeGuarda) {
   for (const [arq, qtd] of Object.entries(mapaAtual)) {
     const limite = excecoesDatadas[arq]?.max ?? 0;
@@ -145,8 +140,7 @@ test('13b (guarda 2): proíbe números escritos à mão de obras/trabalhos e "14
   ];
   const encontrados = {};
   for (const rel of alvos) {
-    let txt = fs.readFileSync(path.join(root, rel), 'utf8');
-    if (rel === 'index.html') txt = removerMetasSincronizadasIndex(txt);
+    const txt = fs.readFileSync(path.join(root, rel), 'utf8');
     const hits = [...txt.matchAll(RE_NUM_MANUAL)];
     if (hits.length) encontrados[rel] = hits.length;
   }

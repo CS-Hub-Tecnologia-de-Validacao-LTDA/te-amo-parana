@@ -3,26 +3,53 @@ import { BASE, IRMA_URL, L2D_URL, NCS_URL, ORIGEM, SITE_URL } from '../src/lib/r
 
 const _descricaoSiteCache = new Map();
 
+function lerResumoCapa() {
+  const atr = JSON.parse(readFileSync('src/data/atrativos.json', 'utf8'));
+  const rot = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
+  const fot = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
+  const rede = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
+  const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
+  const cidadesMapa = new Set(atr.map((a) => a.cidade)).size;
+  const fichasComFoto = new Set(fot.map((f) => f.espaco)).size;
+  const principais = rede.resumo.cidades;
+  const regionais = rede.resumo.cidadesRegionais || 0;
+  const totalObras = eixos.resumoContagens.obras;
+  const totalPesquisas = eixos.resumoContagens.porTipo?.pesquisa ?? 0;
+  return {
+    totalCidades: rede.cidades.length,
+    principais,
+    regionais,
+    totalLugares: atr.length,
+    cidadesMapa,
+    eixos: rede.resumo.eixos,
+    rotas: rot.length,
+    fotos: fot.length,
+    fichasComFoto,
+    totalObras,
+    totalPesquisas,
+  };
+}
+
+export function descricaoCapaCurta() {
+  const r = lerResumoCapa();
+  const fmt = (n) => Number(n).toLocaleString('pt-BR');
+  return `Guia do Paraná: ${fmt(r.principais)} cidades (+${fmt(r.regionais)} reg.), ${fmt(r.totalLugares)} lugares em ${fmt(r.cidadesMapa)} cidades (${fmt(r.fotos)} fotos em ${fmt(r.fichasComFoto)} lugares), ${fmt(r.eixos)} eixos, ${fmt(r.rotas)} rotas e ${fmt(r.totalObras)} referências (${fmt(r.totalPesquisas)} pesquisas).`;
+}
+
 function descricaoSiteDinamica(lang = 'pt-BR') {
   if (_descricaoSiteCache.has(lang)) return _descricaoSiteCache.get(lang);
   let txt;
   try {
-    const atr = JSON.parse(readFileSync('src/data/atrativos.json', 'utf8'));
-    const rot = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
-    const fot = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
-    const rede = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
-    const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
-    const cidadesMapa = new Set(atr.map((a) => a.cidade)).size;
-    const principais = rede.resumo.cidades;
-    const regionais = rede.resumo.cidadesRegionais || 0;
-    const totalObras = eixos.resumoContagens.obras;
-    const totalPesquisas = eixos.resumoContagens.porTipo?.pesquisa ?? 0;
+    const r = lerResumoCapa();
+    const fmtPt = (n) => Number(n).toLocaleString('pt-BR');
+    const fmtEn = (n) => Number(n).toLocaleString('en-US');
+    const fmtEs = (n) => Number(n).toLocaleString('es-ES');
     if (lang === 'en') {
-      txt = `Free cultural and nature atlas of Paraná (Brazil): ${rede.cidades.length} cities (${principais} with dedicated research and ${regionais} via regional research), ${atr.length} places in ${cidadesMapa} mapped cities, ${rede.resumo.eixos} axes, ${rot.length} routes, ${fot.length} open-license photos, and ${totalObras} references (${totalPesquisas} research studies and other public sources). Built by Simprax, donated to NCS.`;
+      txt = `Free cultural and nature atlas of Paraná (Brazil): ${fmtEn(r.totalCidades)} cities (${fmtEn(r.principais)} with dedicated research and ${fmtEn(r.regionais)} via regional research), ${fmtEn(r.totalLugares)} places in ${fmtEn(r.cidadesMapa)} mapped cities, ${fmtEn(r.eixos)} axes, ${fmtEn(r.rotas)} routes, ${fmtEn(r.fotos)} open-license photos (${fmtEn(r.fichasComFoto)} illustrated places), and ${fmtEn(r.totalObras)} references (${fmtEn(r.totalPesquisas)} research studies and other public sources). Built by Simprax, donated to NCS.`;
     } else if (lang === 'es') {
-      txt = `Atlas cultural y natural gratuito de Paraná (Brasil): ${rede.cidades.length} ciudades (${principais} con investigación propia y ${regionais} mediante investigación regional), ${atr.length} lugares en ${cidadesMapa} ciudades en el mapa, ${rede.resumo.eixos} ejes, ${rot.length} rutas, ${fot.length} fotos con licencia abierta y ${totalObras} referencias (${totalPesquisas} investigaciones y otras fuentes públicas). Producto Simprax cedido a NCS.`;
+      txt = `Atlas cultural y natural gratuito de Paraná (Brasil): ${fmtEs(r.totalCidades)} ciudades (${fmtEs(r.principais)} con investigación propia y ${fmtEs(r.regionais)} mediante investigación regional), ${fmtEs(r.totalLugares)} lugares en ${fmtEs(r.cidadesMapa)} ciudades en el mapa, ${fmtEs(r.eixos)} ejes, ${fmtEs(r.rotas)} rutas, ${fmtEs(r.fotos)} fotos con licencia abierta (${fmtEs(r.fichasComFoto)} lugares ilustrados) y ${fmtEs(r.totalObras)} referencias (${fmtEs(r.totalPesquisas)} investigaciones y otras fuentes públicas). Producto Simprax cedido a NCS.`;
     } else {
-      txt = `Guia gratuito do Paraná: ${rede.cidades.length} cidades (${principais} com pesquisa própria e ${regionais} pela pesquisa regional), ${atr.length} lugares em ${cidadesMapa} cidades no mapa, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${totalObras} referências (${totalPesquisas} pesquisas e outras fontes públicas). Produto Simprax cedido à NCS.`;
+      txt = `Guia gratuito do Paraná: ${fmtPt(r.totalCidades)} cidades (${fmtPt(r.principais)} com pesquisa própria e ${fmtPt(r.regionais)} pela pesquisa regional), ${fmtPt(r.totalLugares)} lugares em ${fmtPt(r.cidadesMapa)} cidades no mapa, ${fmtPt(r.eixos)} eixos, ${fmtPt(r.rotas)} rotas, ${fmtPt(r.fotos)} fotos abertas (${fmtPt(r.fichasComFoto)} lugares com foto) e ${fmtPt(r.totalObras)} referências (${fmtPt(r.totalPesquisas)} pesquisas e outras fontes públicas). Produto Simprax cedido à NCS.`;
     }
   } catch {
     if (lang === 'en') {

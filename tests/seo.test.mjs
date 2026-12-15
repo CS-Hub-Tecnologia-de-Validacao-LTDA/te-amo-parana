@@ -7,6 +7,7 @@ import {
   DEFINICAO_PESQUISA_REGIONAL_ES,
   avisoSegundoNivelTexto,
 } from '../src/lib/segundoNivel.ts';
+import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
 const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
@@ -429,4 +430,21 @@ test('P2: bloco "Pesquisa para preparar a aula" e "Pesquisa relacionada" só apo
     }
   }
   assert.ok(paradasConferidas >= 100, `Esperadas >=100 paradas com pesquisa relacionada, obtidas ${paradasConferidas}`);
+});
+
+test('P11: dist/index.html injeta metas dinâmicas com separador de milhar e números iguais aos dados', () => {
+  const html = readFileSync('dist/index.html', 'utf8');
+  const meta = (attr, nome) => {
+    const m = new RegExp(`<meta\\s+${attr}="${nome}"\\s+content="([^"]*)"`).exec(html);
+    return m ? m[1] : '';
+  };
+  const esperada = descricaoCapaCurta();
+  const desc = meta('name', 'description');
+  const og = meta('property', 'og:description');
+  const tw = meta('name', 'twitter:description');
+  assert.equal(desc, esperada, 'dist/index.html meta description deve bater com descricaoCapaCurta()');
+  assert.equal(og, esperada, 'dist/index.html og:description deve bater com descricaoCapaCurta()');
+  assert.equal(tw, esperada, 'dist/index.html twitter:description deve bater com descricaoCapaCurta()');
+  assert.ok(desc.length >= 80 && desc.length <= 165, `Meta description fora de 80..165: ${desc.length}`);
+  assert.ok(!/\b\d{4}\b/.test(desc), `Meta description em dist/index.html não pode conter número de 4 dígitos sem ponto: ${desc}`);
 });
