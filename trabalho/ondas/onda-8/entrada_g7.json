@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Cruzmaltina",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4106852
+  },
+  {
+    "cidade": "Faxinal",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4107603
+  },
+  {
+    "cidade": "Grandes Rios",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4108700
+  },
+  {
+    "cidade": "Jardim Alegre",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4112504
+  },
+  {
+    "cidade": "Kaloré",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4113106
+  },
+  {
+    "cidade": "Marilândia do Sul",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4114906
+  },
+  {
+    "cidade": "Marumbi",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4115507
+  },
+  {
+    "cidade": "Rio Bom",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4122107
+  },
+  {
+    "cidade": "Barracão",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_imediata": "",
+    "ibge": 4102604
+  },
+  {
+    "cidade": "Bela Vista da Caroba",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_imediata": "",
+    "ibge": 4102752
+  },
+  {
+    "cidade": "Foz do Jordão",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_imediata": "",
+    "ibge": 4108452
+  },
+  {
+    "cidade": "Honório Serpa",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_imediata": "",
+    "ibge": 4109658
+  },
+  {
+    "cidade": "Nova Esperança do Sudoeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_imediata": "",
+    "ibge": 4116950
+  }
+]

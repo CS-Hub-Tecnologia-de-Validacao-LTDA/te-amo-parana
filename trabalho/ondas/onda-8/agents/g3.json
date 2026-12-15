@@ -1,0 +1,488 @@
+[
+  {
+    "cidade": "Ângulo",
+    "leitura_cidade": "A formação histórica de Ângulo, registrada pelo IBGE, remonta à década de 1940, quando três pioneiros de origem russa adquiriram terras da Companhia de Terras Norte do Paraná para cultivar café e reservaram parte da Fazenda Dois Irmãos para a área urbana. No campo ambiental urbano, as pesquisas de Sara Machado de Morais Pazini (2019) e de Barbara Losano Barbieri (2019) investigam, respectivamente, indicadores de cobertura do solo e saneamento básico e alternativas tecnológicas para o tratamento de esgoto sanitário no município. Juntas, essas leituras conectam a origem planejada da cidade aos desafios contemporâneos de infraestrutura e conservação ambiental.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o planejamento urbano iniciado na década de 1940 em Ângulo se relaciona com os desafios atuais de saneamento básico e qualidade ambiental estudados na cidade?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Pazini, Sara Machado de Morais. Análise da qualidade ambiental urbana de Ângulo-PR (2019). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a qualidade ambiental urbana de Ângulo-PR como ferramenta de gestão e planejamento da paisagem municipal. Para avaliar o acesso a direitos básicos e a conservação ambiental na cidade, o estudo aplica indicadores de cobertura do solo e saneamento básico fornecidos pelo Programa Cidades Sustentáveis.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_cf7a6ec6a580feb3dd13ebbaba9769b0"
+      },
+      {
+        "cr": "BARBIERI, Barbara Losano. TECNOLOGIAS DE TRATAMENTO DE ESGOTO SANITÁRIO, UM ESTUDO DE CASO NO MUNICÍPIO DE ÂNGULO/PR (2019). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo apresenta dados de pesquisa sobre a situação do esgoto sanitário no município de Ângulo/PR. A autora levanta diferentes tecnologias de tratamento disponíveis no mercado e as avalia segundo critérios espaciais, econômicos e de capacidade para indicar a solução mais adequada à proteção dos corpos hídricos.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_16f264c15b1852c9dc2e6d207cadefc7"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Ângulo (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico relata que a primeira povoação de Ângulo foi formada na década de 1940 por três desbravadores de origem russa — Basílio Pertesew, Dimitri Novikov e George Felmanas —, que adquiriram terras da Companhia de Terras Norte do Paraná para cultivar café. A localidade recebeu inicialmente o nome de Fazenda Dois Irmãos, tendo os pioneiros separado trinta alqueires para formar a área urbana.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/angulo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Floresta",
+    "leitura_cidade": "Segundo o histórico do IBGE, a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná no vale do rio Ivaí, dando origem ao patrimônio Km 12 e ao loteamento urbano projetado a partir de 1951 por Fukumatsu Kimura em homenagem à fazenda onde sua família se instalara ao imigrar para São Paulo. Os estudos de Michelle Cristina Duarte (2009) e de N. Neumaier (2025) aprofundam questões ambientais e agrícolas locais ao analisar o gerenciamento dos resíduos sólidos urbanos e o comportamento de cultivares de soja no município. Assim, o percurso escolar articula memória de colonização, gestão urbana e produção agrícola no norte paranaense.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a história de colonização de Floresta no vale do rio Ivaí dialoga com os desafios atuais da gestão de resíduos sólidos urbanos e da agricultura local?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Duarte, Michelle Cristina. Avaliação do gerenciamento dos resíduos sólidos urbanos do município de Floresta/PR (2009). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho consiste em um estudo de caso sobre as condições de gerenciamento dos resíduos sólidos urbanos no município de Floresta/PR, com visitas técnicas e questionários aplicados aos responsáveis pelo serviço. A pesquisa aponta falhas na coleta, nas rotas de transporte e na destinação final, incluindo abertura de valas sem dimensionamento e falta de planejamento para resíduos de construção.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-10_82a5513bea7bcc509c5b70d0801ca87c"
+      },
+      {
+        "cr": "NEUMAIER, N. Quebra das hastes em soja, nos municípios de Floresta-PR e Cambé-PR. (2025). EMBRAPA.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou a força necessária para quebrar as hastes de dez cultivares de soja em lavouras localizadas em Floresta-PR e Cambé-PR. Os resultados demonstraram influência da genética, do estádio de desenvolvimento, do ambiente e do manejo, registrando menor percentual de quebra em Floresta do que em Cambé.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_550aec61f18c2ef139aae1cc2eda7843"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Floresta (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE informa que a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná junto ao vale do rio Ivaí, quando pioneiros fundaram o patrimônio denominado Km 12 à margem da rodovia entre Mandaguari, Maringá e Campo Mourão. A partir de 1951, o loteamento urbano foi promovido por Fukumatsu Kimura e passou a chamar-se Floresta em homenagem a uma fazenda localizada em São Paulo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/floresta.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itambé",
+    "leitura_cidade": "O levantamento histórico do IBGE mostra que Itambé surgiu entre o final de 1946 e janeiro de 1947 por iniciativa do pioneiro João Cortez Capel junto à Companhia de Terras Norte do Paraná, crescendo paralelamente às lavouras de café e cereais. No campo ambiental e educacional, a pesquisa de Eliza Maria Teixeira Monteiro Meirelles (2008) examina o programa de reflorestamento ciliar com proprietários rurais de Itambé e Astorga, enquanto o estudo de Maiara Romagnoli Romeiro (2017) avalia a saúde bucal e a autopercepção de escolares de 10 a 16 anos no município. O conjunto permite explorar tanto a preservação das matas ciliares quanto o cuidado com estudantes locais.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a experiência de reflorestamento das matas ciliares em Itambé se conecta à educação ambiental e ao cuidado com a saúde dos estudantes no município?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Meirelles, Eliza Maria Teixeira Monteiro. Comparative analysis of the riparian reforestation program in two municipalities the northwest of state of Parana - DOI: 10.4025/actasciagron.v26i2.1886 (2008). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a execução do Programa Florestas Municipais por meio de entrevistas com proprietários rurais participantes em Astorga e Itambé, no noroeste do Paraná. Os resultados destacam sucesso no número de árvores plantadas e maior consciência ambiental em Itambé, apontando ainda a necessidade de educação ambiental e melhoria na comunicação entre executores e proprietários.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-5_b3199659650f14c16ab24e57064d700f"
+      },
+      {
+        "cr": "ROMEIRO, MAIARA ROMAGNOLI. PREVALÊNCIA DE MALOCLUSÃO E AUTOPERCEPÇÃO EM ESCOLARES DE 10 A 16 ANOS DE IDADE EM ITAMBÉ, PARANÁ, BRASIL (2017). UNINGA.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa teve como objetivo avaliar a prevalência de maloclusões e a autopercepção de alunos entre 10 e 16 anos de idade no município de Itambé, no Paraná. O mapeamento oclusal busca orientar futuras estratégias preventivas e tratamentos voltados a esse grupo escolar.",
+        "u": "https://revista.uninga.br/uningareviews/article/view/1932"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Itambé (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a colonização de Itambé foi conduzida pela Companhia de Terras Norte do Paraná a partir do fim de 1946 e início de 1947, mediante pedido do pioneiro João Cortez Capel para abertura de um novo patrimônio. O traçado urbano desenvolveu-se junto às lavouras de café e cereais, atraindo famílias de diferentes regiões do país.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itambe.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Munhoz de Melo",
+    "leitura_cidade": "O histórico do IBGE registra que Munhoz de Melo, originalmente denominado Interventor Manoel Ribas e desmembrado de Astorga em 1955, desenvolveu-se sob a influência da cafeicultura e do comércio de terras. A pesquisa de Marina Tiemi Kobiyama Sonohara (2007) investiga o cotidiano, a socialização e o desenvolvimento de crianças moradoras da Vila Rural do município, enquanto o estudo de Juliana Ceccon Voll (2010) avalia parâmetros químicos e moluscos bioindicadores da qualidade da água em uma piscicultura local. Essas fontes oferecem um retrato vivo da infância rural e do uso responsável da água em Munhoz de Melo.",
+    "pendencias": [],
+    "pergunta_estudo": "Que elementos do cotidiano na Vila Rural e dos cuidados com a água na piscicultura ajudam a compreender a vida e o trabalho no campo em Munhoz de Melo?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "SONOHARA, Marina Tiemi Kobiyama. SER CRIANÇA NA VILA RURAL (2007). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa qualitativa e descritiva estuda o processo de desenvolvimento e socialização de crianças de três a dez anos residentes na Vila Rural de Munhoz de Melo. Apoiado no referencial sócio-histórico, o trabalho caracteriza o contexto familiar e as condições socioambientais em que essas crianças vivem.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_a4c22622dc0b6d6513ec8159affc2885"
+      },
+      {
+        "cr": "VOLL, JULIANA CECCON. Avaliação da qualidade de água de tanques de piscicultura por meio de parâmetros químicos e biológicos (2010). UNINGA.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo foi conduzido entre abril e agosto de 2007 em uma piscicultura de Munhoz de Melo, no Paraná, analisando tanques de cultivo, efluente e ponto de captação. Com exceção da amônia no tanque de estufa, os parâmetros químicos avaliados e a coleta de moluscos bioindicadores mantiveram-se dentro dos limites legais sem indicar impacto significativo ao corpo receptor.",
+        "u": "https://revista.uninga.br/uninga/article/view/863"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Munhoz de Melo (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE aponta que Munhoz de Melo integrou originalmente o município de Astorga, desenvolvendo-se a partir do cultivo de café e cereais e do comércio de terras. Denominada inicialmente Interventor Manoel Ribas, a localidade foi emancipada diretamente como município em 1955 sob o nome de Interventor.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/munhozdemelo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Presidente Castelo Branco",
+    "leitura_cidade": "De acordo com o histórico oficial do IBGE, Presidente Castelo Branco localiza-se no norte do Paraná e teve sua colonização planejada no final da década de 1940 pela Companhia Melhoramentos Norte do Paraná, originando-se do patrimônio Iroi, termo indígena que significa Água Fria. Nesta passada, os demais registros retornados tratavam de homônimos em outros estados ou não confirmavam o município paranaense, mantendo-se apenas a fonte do IBGE para consulta escolar inicial.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Como a origem indígena do antigo nome Iroi (Água Fria) e a atuação da Companhia Melhoramentos Norte do Paraná ajudam a contar a formação de Presidente Castelo Branco?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Presidente Castelo Branco (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O documento do IBGE relata que a região teve colonização planejada pela Companhia de Terras Norte do Paraná, posteriormente Companhia Melhoramentos Norte do Paraná. No final dos anos 1940, iniciou-se o patrimônio Iroi — palavra de origem indígena que significa Água Fria —, mais tarde denominado Presidente Castelo Branco.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/presidentecastelobranco.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Inês",
+    "leitura_cidade": "O histórico oficial do IBGE relaciona as origens de Santa Inês à antiga redução jesuítica de Santo Inácio Mini, no século XVI, bem como à presença de posseiros às margens do rio Paranapanema em 1940 e à chegada de caravanas paulistas a partir de 1947. Como os trabalhos acadêmicos encontrados nesta busca tratavam apenas da raça ovina Santa Inês e não do município paranaense, o registro permanece apoiado exclusivamente na síntese do IBGE.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Que relações históricas ligam a ocupação ribeirinha do rio Paranapanema em Santa Inês à memória da antiga redução de Santo Inácio Mini e às caravanas da década de 1940?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santa Inês (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O IBGE remonta o passado de Santa Inês ao século XVI, vinculando-o à antiga redução de Santo Inácio Mini, fundada por missionários espanhóis da Companhia de Jesus. Situada à margem esquerda do rio Paranapanema, na altura do ribeirão Santa Inês, a área abrigava posseiros em 1940 e recebeu caravanas vindas de São Paulo a partir de 1947.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaines.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Uniflor",
+    "leitura_cidade": "Segundo o histórico do IBGE, Uniflor foi fundada pela Companhia de Terras Norte do Paraná em meados de 1950 na região do Norte Novo, a partir do loteamento de terras então pertencentes a Mandaguari, com forte impulso da cafeicultura. Em perspectiva contemporânea, a pesquisa de Raíssa Martins Amadeo (2015) diagnostica a área de disposição final de resíduos sólidos urbanos do município pelo Índice de Qualidade de Aterro de Resíduos (IQR), enquanto Neymar Ulysses Ferrari (2014) analisa o controle interno no setor de compras da prefeitura. Essas referências permitem trabalhar história local, gestão pública e cuidado ambiental em sala de aula.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o crescimento urbano de Uniflor desde a colonização cafeeira de 1950 exige boas práticas tanto na gestão das compras públicas quanto na destinação dos resíduos sólidos?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Amadeo, Raíssa Martins. Avaliação da área de disposição final de resíduos sólidos urbanos do município de Uniflor - PR com base no Índice de Qualidade de Aterro de Resíduos (IQR) (2015). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho realiza um diagnóstico da área de disposição final de resíduos sólidos urbanos de Uniflor-PR, combinando visita de campo, observação e análise documental. A autora aplica a proposta do Índice de Qualidade de Aterro de Resíduos (IQR) da CETESB para avaliar riscos à água, ao solo, à atmosfera e à saúde pública.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_00ae56602399f0ef9ed8e5127d461544"
+      },
+      {
+        "cr": "Ferrari, Neymar Ulysses. Controle interno municipal: análise do setor de compras do Município de Uniflor - PR (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa bibliográfica e de campo analisa o funcionamento do controle interno no setor de compras da administração municipal de Uniflor-PR. O estudo aborda as normas que regem licitações e contratos públicos e o papel do controle interno na fiscalização do cumprimento legal pelos órgãos municipais.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_ee7a88d406140d8009503f8dd663ba04"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Uniflor (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE explica que Uniflor originou-se por volta de 1950, quando a Companhia de Terras Norte do Paraná subdividiu lotes no interior de Mandaguari, na região do Norte Novo. Os primeiros moradores dedicaram-se à agricultura, transformando o café na principal riqueza inicial do povoado.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/uniflor.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itaúna do Sul",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Itaúna do Sul — cujo nome tupi-guarani significa pedra dura — foi fundada pela imobiliária Ferreira e Toledo Piza Ltda, de Tupã (SP), tornando-se distrito de Nova Londrina em 1958 e município emancipado em 1961. No âmbito da educação em saúde no município, o estudo de caso de Ana Paula de Oliveira (2014) investiga como metodologias ativas de aprendizagem fortalecem o empoderamento e a autonomia de pessoas que convivem com doenças crônicas. A combinação dessas leituras aproxima a história da emancipação local das práticas comunitárias de promoção da saúde.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma ações educativas com metodologias ativas podem fortalecer o autocuidado e a autonomia da comunidade de Itaúna do Sul?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "OLIVEIRA, Ana Paula de. O empoderamento para o autocuidado de pessoas que convivem com doenças crônicas por meio de metodologias ativas de aprendizagem (2014). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Trata-se de um estudo de caso realizado com métodos mistos no município de Itaúna do Sul-PR sobre promoção da saúde e cuidado contínuo a pessoas com doenças crônicas. A pesquisa analisa ações educativas baseadas em metodologias ativas voltadas a estimular a autonomia, a consciência e a responsabilidade dos usuários sobre o próprio autocuidado.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNICESU-1_e7ebc1d3ab2f8bacd0eec5461a66e2a1"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Itaúna do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE informa que Itaúna do Sul foi fundada pela imobiliária Ferreira e Toledo Piza Ltda, subdividindo terras férteis em pequenos lotes para formar o patrimônio de Itaúna, palavra tupi-guarani que significa pedra dura. O povoado foi elevado a distrito de Nova Londrina em 1958 e conquistou sua autonomia político-administrativa em 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaunadosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Planaltina do Paraná",
+    "leitura_cidade": "Conforme o histórico oficial do IBGE, Planaltina do Paraná foi colonizada pela Imobiliária Agrícola Madalozzo, recebendo pioneiros vindos de Erechim (RS), de São Paulo e de Minas Gerais em busca de terras para o plantio de café. Criada como distrito em 1956 e elevada a município em 1960 a partir de Paranavaí, a cidade recebeu esse nome por situar-se em planalto e para diferenciar-se de Planaltina em Goiás. Não houve candidatos acadêmicos não-IBGE disponíveis para o município nesta passada.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Por que famílias vindas do Rio Grande do Sul, de São Paulo e de Minas Gerais escolheram o planalto de Planaltina do Paraná para iniciar novas lavouras de café na década de 1950?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Planaltina do Paraná (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O documento do IBGE relata que a colonização de Planaltina do Paraná ficou a cargo da Imobiliária Agrícola Madalozzo e atraiu moradores de Erechim (RS), São Paulo e Minas Gerais interessados na cafeicultura. Emancipado de Paranavaí em 1960, o município recebeu seu nome devido à localização em planalto e à existência prévia de Planaltina em Goiás.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/planaltinadoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Boa Ventura de São Roque",
+    "leitura_cidade": "O histórico do IBGE liga as origens de Boa Ventura de São Roque a famílias francesas que deixaram a Colônia Tereza, fundada por Jean Maurice Faivre por volta de 1847, e cruzaram as corredeiras do rio Ivaí pela mata fechada. Na produção acadêmica contemporânea, Éder Dias do Nascimento (2019) analisa como a página comunitária Boa Ventura de São Roque é Assim difunde memórias locais, enquanto Maria do Carmo Ramos Fasiaben (2002) e Daniel Fritsch (2025) estudam os sistemas de produção da agricultura familiar e a importância da pecuária leiteira para a renda dos agricultores do município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a memória comunitária compartilhada em redes sociais e a força da agricultura familiar leiteira expressam a identidade de Boa Ventura de São Roque desde a travessia do rio Ivaí?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "do Nascimento, Éder Dias. “Boa Ventura de São Roque is like this” virtual community: a history made by the public (2019). UNESP.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo reflete sobre a comunidade virtual Boa Ventura de São Roque é Assim no Facebook como um projeto de história pública voltado ao município paranaense. O estudo exploratório mostra a importância dessas iniciativas informais nas redes sociais para a circulação de memórias e narrativas históricas locais.",
+        "u": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/view/1349"
+      },
+      {
+        "cr": "Fritsch, Daniel. Family farming and dairy activity:: a study on the “competitive milk” project in the municipality of Boa Ventura de São Roque/PR (2025). UFSM.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa o papel da atividade leiteira na agricultura familiar de Boa Ventura de São Roque/PR, município em que 72,21% dos estabelecimentos são familiares. Por meio de estudo de caso com 18 agricultores participantes do projeto Leite Competitivo, constata-se que o leite é a principal fonte de renda, gerando 64,4% dos ganhos.",
+        "u": "https://periodicos.ufsm.br/extensaorural/article/view/88730"
+      },
+      {
+        "cr": "Fasiaben, Maria do Carmo Ramos. Fronteira de eficiência econômica em condições de risco: análise de sistemas de produção familiares da região Centro-Sul do Paraná (2002). USP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese foi conduzida em Boa Ventura de São Roque com o objetivo de conhecer a diversidade dos sistemas de produção agropecuários familiares no município. A partir de uma amostra de 34 estabelecimentos agrícolas validada por agricultores e técnicos locais, foram descritos quatro grupos produtivos e analisadas decisões econômicas em condições de risco.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_b68b2faa427dfabc30e9ba8465e29ac0"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Boa Ventura de São Roque (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O IBGE relata que a colonização remonta a 1847, quando o médico e pesquisador francês Jean Maurice Faivre organizou um grupo de franceses na Colônia Tereza, em Cândido de Abreu. Acometidas por doenças, famílias como os Cailott deixaram a colônia, atravessaram o rio Ivaí e a mata fechada e deram origem ao nome Boa Ventura de São Roque em referência à aventura da travessia.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaventuradesaoroque.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Campina do Simão",
+    "leitura_cidade": "Segundo o histórico administrativo do IBGE, Campina do Simão foi criada como distrito de Guarapuava em 1964, emancipada em novembro de 1995 e instalada como município em janeiro de 1997. Na área ambiental, a pesquisa de Mônica Bonanato Couto (2021) avalia a qualidade da água de um afluente do rio Capivara na Estação Ecológica Municipal Capivara II por meio de análises físicas, químicas e de macroinvertebrados bentônicos. As duas fontes permitem trabalhar a formação recente do município em diálogo com a conservação de suas bacias e unidades de proteção ambiental.",
+    "pendencias": [],
+    "pergunta_estudo": "Por que os macroinvertebrados bentônicos são bons indicadores para acompanhar a saúde da água na Estação Ecológica Municipal Capivara II, em Campina do Simão?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Couto, Mônica Bonanato. Avaliação de qualidade de água de um afluente do rio Capivara presente numa Unidade de Conservação, Campina do Simão, PR / Water quality assessment of a tributary of the Capivara River in a Conservation Unit, Campina do Simão, PR (2021). VERACRUZ.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Estação Ecológica Municipal Capivara II",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a qualidade da água de um afluente do rio Capivara localizado na Estação Ecológica Municipal Capivara II, em Campina do Simão-PR. Foram realizadas coletas em dois pontos nos meses de agosto e dezembro de 2018 para análise da composição de macroinvertebrados bentônicos e de parâmetros como pH, oxigênio dissolvido, temperatura, amônia, nitrito, nitrato e fosfato.",
+        "u": "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/29076"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Campina do Simão (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE informa que Campina do Simão foi criada como distrito do município de Guarapuava pela lei estadual n.º 4838, de 26 de fevereiro de 1964. Em 16 de novembro de 1995 foi elevada à categoria de município pela lei estadual n.º 11180, sendo instalada em 1.º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinadosimao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Goioxim",
+    "leitura_cidade": "O histórico do IBGE registra a trajetória administrativa de Goioxim desde o antigo distrito de Juquiá em Guarapuava, renomeado Goioxim em 1943, transferido para Cantagalo em 1982 e posteriormente emancipado. A pesquisa de Liamar Bonatti Zorzanello (2016) analisa como essa emancipação político-administrativa promoveu justiça espacial e ampliação do acesso à saúde e à educação, enquanto Daniele Aparecida Ferreira de Morais (2019) examina o planejamento estratégico e as leis da prefeitura municipal. Complementando o olhar territorial, Douglas Knopf de Lima (2018) estuda o aproveitamento da guabiroba nativa como alternativa de renda e soberania alimentar na unidade de produção Nossa Senhora da Conquista, em Goioxim.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a emancipação político-administrativa de Goioxim e a valorização de frutas nativas como a guabiroba contribuem para a autonomia e o bem-estar da população local?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Zorzanello, Liamar Bonatti. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo investiga como a emancipação de Goioxim e Marquinho, entre os 81 municípios criados no Paraná após a Constituição de 1988, impulsionou transformações socioeconômicas. Por meio de entrevistas e questionários, o estudo analisa em que medida a autonomia municipal ampliou o acesso à saúde e à educação e promoveu justiça espacial.",
+        "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181"
+      },
+      {
+        "cr": "Lima, Douglas Knopf de. Frutas nativas como alternativa de renda: guabiroba (Campomanesia xanthocarpa) na unidade de produção Nossa Senhora da Conquista, Goioxim-PR (2018). UFFS.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investiga a produção e a utilização da fruta nativa guabiroba (Campomanesia xanthocarpa) na unidade de produção Nossa Senhora da Conquista, em Goioxim-PR. Em contraponto ao modelo de monocultivo, a pesquisa busca valorizar o conhecimento local sobre a espécie como alternativa de renda e de soberania alimentar.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/2276"
+      },
+      {
+        "cr": "Ferreira de Morais, Daniele Aparecida. Planejamento estratégico: um estudo de caso da prefeitura municipal de Goioxim (2019). UTFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa como a equipe gestora da prefeitura municipal de Goioxim organiza suas ações de Planejamento Estratégico e articula leis municipais ao desenvolvimento sustentável. A partir de análise documental das leis aprovadas em 22 anos de emancipação e entrevistas com sete participantes, observa-se concentração do planejamento nos setores financeiro e de planejamento.",
+        "u": "https://periodicos.utfpr.edu.br/rbpd/article/view/8650"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Goioxim (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Goioxim figurava na década de 1930 como distrito de Juquiá, pertencente a Guarapuava, passando a denominar-se Goioxim pelo decreto-lei estadual n.º 199, de 30 de dezembro de 1943. Em 1982 o distrito foi transferido para o novo município de Cantagalo e posteriormente alcançou a emancipação municipal.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/goioxim.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Marquinho",
+    "leitura_cidade": "Conforme o histórico do IBGE, a formação de Marquinho iniciou-se com a demarcação de terras por Francisco Tororó entre o cemitério e o Rio Bonito, seguida pelo povoamento de Marquinho Velho em 1899 e pela fundação da atual sede em 1942. No campo agronômico, as duas pesquisas de Nicanor Pilarski Henkemeier (2015 e 2018) incluem experimentos de campo realizados em Marquinho-PR, investigando solos locais sob clima subtropical úmido e o uso de fungos do gênero Trichoderma no controle biológico de doenças do feijoeiro. O conjunto articula história territorial e ciência agrícola aplicada às condições locais.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira o estudo dos solos de Marquinho e do controle biológico com Trichoderma pode tornar o cultivo do feijão mais sustentável no município?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Henkemeier, Nicanor Pilarski. Associação entre feijoeiro e isolados de Trichoderma sp. no desenvolvimento, produtividade e severidade de antracnose e crestamento bacteriano comum (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avalia o uso de isolados de Trichoderma sp. como alternativa de controle biológico e indução de resistência contra a antracnose e o crestamento bacteriano comum no feijoeiro. Entre os experimentos de campo conduzidos, o estudo analisa cultivos realizados em Marquinho-PR sobre solo caracterizado e clima subtropical úmido mesotérmico.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c9d038474d6a50ee143c756e591cc64d"
+      },
+      {
+        "cr": "Henkemeier, Nicanor Pilarski. Interação Trichoderma-feijoeiro em diferentes condições edafoclimáticas e seu efeito na severidade de crestamento bacteriano comum (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investiga o efeito de isolados de Trichoderma sp. na redução da severidade do crestamento bacteriano comum e no aumento de produtividade do feijão-comum em diferentes substratos. Os ensaios em campo nas safras 2015/2016 e 2016/2017 contemplaram Marquinho-PR, associado ao Neossolo Regolítico Eutrófico.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7b710f7a667ebccb18a70715d5d31845"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Marquinho (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que a história de Marquinho começou com a demarcação das terras pelo índio Francisco Tororó entre o cemitério e o Rio Bonito, sendo o local habitado em 1899 na área de Marquinho Velho pela família Ribeiro e atendido por missas celebradas pelo padre Gino, vindo a cavalo de Virmond. Em 1942 foi fundada a atual sede do município, com a chegada de novos moradores.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marquinho.pdf"
+      }
+    ]
+  }
+]

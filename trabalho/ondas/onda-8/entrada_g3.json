@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Ângulo",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4101150
+  },
+  {
+    "cidade": "Floresta",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4107900
+  },
+  {
+    "cidade": "Itambé",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4111100
+  },
+  {
+    "cidade": "Munhoz de Melo",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4116307
+  },
+  {
+    "cidade": "Presidente Castelo Branco",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4120408
+  },
+  {
+    "cidade": "Santa Inês",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4123600
+  },
+  {
+    "cidade": "Uniflor",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_imediata": "",
+    "ibge": 4128302
+  },
+  {
+    "cidade": "Itaúna do Sul",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_imediata": "",
+    "ibge": 4111308
+  },
+  {
+    "cidade": "Planaltina do Paraná",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_imediata": "",
+    "ibge": 4119707
+  },
+  {
+    "cidade": "Boa Ventura de São Roque",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4103040
+  },
+  {
+    "cidade": "Campina do Simão",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4103958
+  },
+  {
+    "cidade": "Goioxim",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4108650
+  },
+  {
+    "cidade": "Marquinho",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4115457
+  }
+]

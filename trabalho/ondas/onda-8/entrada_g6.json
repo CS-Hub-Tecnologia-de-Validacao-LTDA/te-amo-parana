@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "São Pedro do Iguaçu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4125753
+  },
+  {
+    "cidade": "Agudos do Sul",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_imediata": "",
+    "ibge": 4100301
+  },
+  {
+    "cidade": "Contenda",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_imediata": "",
+    "ibge": 4106209
+  },
+  {
+    "cidade": "Doutor Ulysses",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_imediata": "",
+    "ibge": 4128633
+  },
+  {
+    "cidade": "Tijucas do Sul",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_imediata": "",
+    "ibge": 4127601
+  },
+  {
+    "cidade": "Cruz Machado",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4106803
+  },
+  {
+    "cidade": "Paulo Frontin",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4118709
+  },
+  {
+    "cidade": "Pinhão",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4119301
+  },
+  {
+    "cidade": "Inácio Martins",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_imediata": "",
+    "ibge": 4110201
+  },
+  {
+    "cidade": "Ariranha do Ivaí",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4101853
+  },
+  {
+    "cidade": "Bom Sucesso",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4103206
+  },
+  {
+    "cidade": "Borrazópolis",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4103305
+  },
+  {
+    "cidade": "Califórnia",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_imediata": "",
+    "ibge": 4103503
+  }
+]

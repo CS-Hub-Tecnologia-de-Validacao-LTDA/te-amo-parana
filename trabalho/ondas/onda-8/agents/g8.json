@@ -1,0 +1,243 @@
+[
+  {
+    "cidade": "Nova Prata do Iguaçu",
+    "leitura_cidade": "De acordo com o histórico do IBGE, a sede de Nova Prata do Iguaçu começou a ser ocupada em 1959 e recebeu, em 1960, colonizadores vindos de Nova Prata (RS) que escolheram o nome da nova localidade em homenagem à cidade de origem. As pesquisas de Costa (2014) e Brandão (2024) mostram temas produtivos ligados ao município, respectivamente no processamento de tilápias na unidade da UNIOESTE e no manejo biológico de doenças do feijoeiro. Já o estudo de Herpich (2014) analisa a perspectiva social e os conflitos vividos por moradores atingidos pela implantação da Hidrelétrica Baixo Iguaçu, incluindo residentes de Nova Prata do Iguaçu.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história da colonização gaúcha, a produção de pescado e feijão e os impactos da Hidrelétrica Baixo Iguaçu ajudam a explicar as transformações no território de Nova Prata do Iguaçu?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Nova Prata do Iguaçu (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico oficial registra a chegada das famílias de José Ribeiro da Silva e Venuto Borges em 1959, seguida em 1960 pelo primeiro grupo de colonizadores de Nova Prata (RS), liderado por Virgílio Fernandes Serraglio, Anselmo Gralh e Adolfo Menegat. Em eleição local, o grupo escolheu o nome Nova Prata pela exuberância das terras e em homenagem à cidade gaúcha de origem, sendo o distrito criado pela Lei Estadual nº 5022, de 12 de março de 1965, subordinado a Salto do Lontra.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novapratadoiguacu.pdf"
+      },
+      {
+        "cr": "Costa, Celso Soares. Tecnologia para indústria de pescado: software para gestão de processamento de tilápias (2014). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Unidade frigorífica escola da UNIOESTE em Nova Prata do Iguaçu",
+        "s": "pronto",
+        "tx": "A pesquisa desenvolveu e implantou um software para monitoramento e rastreabilidade de produtos e processos industriais na cadeia produtiva do pescado. Os dados sobre a industrialização e suas demandas foram coletados entre março de 2013 e março de 2014 no frigorífico-escola da UNIOESTE em Nova Prata do Iguaçu, utilizando metodologia UML para apoiar a gestão administrativa e gerar relatórios.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_07bf4c104051c88d4360c47f86844d23"
+      },
+      {
+        "cr": "Herpich, Francine. A perspectiva social dos moradores atingidos pela implantação da Hidrelétrica Baixo Iguaçu (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "Comunidades atingidas pela Hidrelétrica Baixo Iguaçu em Nova Prata do Iguaçu",
+        "s": "pronto",
+        "tx": "O estudo investigou a perspectiva social de moradores atingidos pela implantação da Hidrelétrica Baixo Iguaçu por meio de entrevistas semiestruturadas e análise de conteúdo. A pesquisa de campo envolveu moradores e lideranças de municípios paranaenses diretamente afetados, incluindo Nova Prata do Iguaçu, abordando o licenciamento ambiental e os conflitos gerados pelos diferentes usos da terra.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_ee13b18198e1a2002ec913c6bca02038"
+      },
+      {
+        "cr": "Brandão, Robson Ferreira. Biológicos no manejo de doenças foliares na cultura do feijoeiro (2024). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Lavouras de feijão em Nova Prata do Iguaçu",
+        "s": "pronto",
+        "tx": "O trabalho avaliou o potencial de produtos biológicos comerciais no manejo de doenças foliares e na produtividade da cultura do feijoeiro. O experimento foi conduzido entre fevereiro e junho de 2022 em lavoura comercial no município de Nova Prata do Iguaçu, comparando cinco tratamentos associados ao manejo fitossanitário do produtor.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_ce8c2ace3af7a76812c746d0d76389b8"
+      }
+    ]
+  },
+  {
+    "cidade": "Pérola d'Oeste",
+    "leitura_cidade": "Segundo o histórico do IBGE, Pérola d'Oeste situa-se entre três colinas a cerca de 400 metros de altitude e recebeu expressivo aporte de colonizadores gaúchos e catarinenses na região Sudoeste do Paraná. A pesquisa botânica de Klauss (2015) acrescenta o olhar sobre a biodiversidade local ao inventariar espécies de orquídeas em fragmentos de Floresta Estacional Semidecidual no município.",
+    "pendencias": [],
+    "pergunta_estudo": "Que relação existe entre a conservação de pequenos fragmentos de floresta em Pérola d'Oeste e a diversidade de espécies de orquídeas registradas no município?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Pérola d'Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE descreve Pérola d'Oeste como município situado entre três colinas, a 400 metros de altitude, marcado por ruas ajardinadas e pela vinda de colonizadores gaúchos e catarinenses. Sobre a origem do nome, os relatos locais mencionam a lenda de um missionário que teria admirado a fertilidade do solo e a riqueza madeireira do antigo povoado.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/peroladoeste.pdf"
+      },
+      {
+        "cr": "Klauss, Adriano Rodrigo. Diversidade de Orchidaceae em fragmentos florestais no município de Pérola d'Oeste, Paraná, Brasil (2015). UFFS.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Fragmentos de Floresta Estacional Semidecidual em Pérola d'Oeste",
+        "s": "pronto",
+        "tx": "O estudo inventariou espécies da família Orchidaceae por meio de 17 excursões em 15 fragmentos de Floresta Estacional Semidecidual em Pérola d'Oeste, totalizando 87,1 hectares. As coletas em trilhas, bordas e áreas úmidas próximas a cursos d'água identificaram nove espécies distribuídas em nove gêneros, demonstrando diversidade mesmo em fragmentos pequenos.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/2653"
+      }
+    ]
+  },
+  {
+    "cidade": "Pinhal de São Bento",
+    "leitura_cidade": "O histórico do IBGE aponta que Pinhal de São Bento surgiu na década de 1940 como colônia agrícola e teve sua denominação inicial ligada a Pinhal dos Rutes, comunidade religiosa que praticava subsistência e troca de mercadorias antes da emancipação em 1990. No campo educacional, a pesquisa de Camera (2024) relata a aplicação de uma sequência de ensino investigativa sobre energia com estudantes do ensino médio em uma escola pública do município. Em estudos regionais do Sudoeste do Paraná, Laurindo (2017) e Cabreira (2021) citam o município ao comparar indicadores municipais de sustentabilidade e desempenho econômico-financeiro.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a trajetória histórica de Pinhal de São Bento, desde a colônia agrícola e a comunidade dos Rutes até o cotidiano escolar atual, se conecta aos desafios de desenvolvimento sustentável no Sudoeste do Paraná?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Pinhal de São Bento (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico registra a ocupação da área em meados da década de 1940 com uma colônia agrícola e associa o nome à localidade de Pinhal dos Rutes, comunidade religiosa que vivia de pesca, caça, ervas e trocas de mercadorias sem uso de dinheiro. Criado como distrito em 1962 e emancipado pela Lei Estadual nº 9278, de 29 de março de 1990, o município foi desmembrado de Santo Antônio do Sudoeste.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhaldesaobento.pdf"
+      },
+      {
+        "cr": "Camera, Maria Lucia Geittenes. Proposição e uso de uma sequência de ensino investigativa para a abordagem do conceito de energia em aulas de física do ensino médio (2024). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola pública de ensino médio em Pinhal de São Bento",
+        "s": "pronto",
+        "tx": "A dissertação apresenta uma pesquisa qualitativa sobre uma Sequência de Ensino Investigativa voltada ao ensino de Energia e Conservação da Energia Mecânica com metodologias ativas e simulação online PhET Colorado. A sequência foi desenvolvida em seis aulas presenciais com 32 estudantes do 1º ano do ensino médio de uma instituição pública localizada em Pinhal de São Bento.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_4861bdc0f6ed7ed066f2a4c5c89a29e9"
+      },
+      {
+        "cr": "Laurindo, Kelvin Teixeira dos Santos Souza. Avaliação do desenvolvimento sustentável dos municípios do sudoeste do Paraná (2017). UTFPR.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "Already Bom Jesus do Sul, Verê, Colonel Domingos Soares and Pinhal de São Bento occupied the last positions.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Sudoeste do Paraná",
+        "s": "pronto",
+        "tx": "O estudo criou e aplicou o Índice de Desenvolvimento Sustentável Municipal (IDSM) aos municípios do Sudoeste do Paraná utilizando quatro indicadores sociais, econômicos e ambientais. Na classificação regional obtida pelo índice, Pinhal de São Bento aparece entre os municípios que ocuparam as últimas posições.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_86f4eebe1d346f93b2dc131c86be83c2"
+      },
+      {
+        "cr": "Cabreira, Jessica Borges de Oliveira. Ranking dos municípios do sudoeste do Paraná na persspectiva dos índices economicos e financeiros (2021). UTFPR.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "prova": "As for the classification, the first place in the ranking of the municipality of Cruzeiro do Iguaçu, and the last position was occupied by the municipality of Pinhal de São Bento.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Sudoeste do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou o desempenho econômico e financeiro dos municípios do Sudoeste do Paraná entre 2017 e 2020 por meio de indicadores orçamentários extraídos de balanços municipais. No ranking regional construído pelo trabalho, Pinhal de São Bento ocupou a última colocação do período analisado.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_df665e090e128415534ef99afc326c67"
+      }
+    ]
+  },
+  {
+    "cidade": "Planalto",
+    "leitura_cidade": "De acordo com o histórico do IBGE, a ocupação de Planalto teve início a partir de 1950 com a chegada de famílias vindas de áreas próximas ao rio Uruguai, em Santa Catarina e no Rio Grande do Sul, atraídas pela disponibilidade de matas e terras. O documento destaca ainda que a localidade integrou inicialmente o território de Capanema até conquistar sua emancipação política. Nesta etapa do levantamento, não foram encontrados estudos acadêmicos não-IBGE sobre o município do Paraná após o descarte de homônimos de outras regiões brasileiras.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada.",
+      "Os três candidatos listados tratavam de homônimos fora do Paraná (Planalto de Campos do Jordão/SP, Planalto da Bocaina/Sudeste e Palácio do Planalto/DF) e foram descartados."
+    ],
+    "pergunta_estudo": "Como as rotas de deslocamento vindas de Santa Catarina e do Rio Grande do Sul na década de 1950 moldaram a formação territorial de Planalto e sua separação de Capanema?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Planalto (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que, a partir de 1950, colonizadores oriundos de municípios de Santa Catarina e do Rio Grande do Sul próximos ao rio Uruguai migraram para a área atraídos pelas matas e terras disponíveis. A localidade era inicialmente vinculada a Capanema, da qual se desmembrou posteriormente com a emancipação política.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/planalto.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Reserva do Iguaçu",
+    "leitura_cidade": "O histórico do IBGE situa a origem de Reserva do Iguaçu em desmembramentos ligados a Guarapuava e Pinhão, mencionando antigos conflitos territoriais e a construção de casas de pedra para defesa dos povoadores. A pesquisa de Cararo (2016) aprofunda a memória negra no município ao estudar a comunidade quilombola Invernada Paiol de Telha, formada em 1868 por treze pessoas libertas e envolvida em longa disputa judicial e processo de titulação fundiária pelo INCRA. Também consta registro acadêmico de Raimondo (2017) sobre a resistência quilombola no espaço escolar do município, cujo resumo completo ainda precisa ser consultado.",
+    "pendencias": [
+      "O registro de Raimondo (2017) trouxe apenas título e dados do programa de pós-graduação, sem resumo detalhado; recomenda-se leitura do texto completo na fonte."
+    ],
+    "pergunta_estudo": "De que maneira a trajetória da comunidade quilombola Invernada Paiol de Telha desde 1868 ajuda a compreender as disputas por terra e direitos em Reserva do Iguaçu?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Reserva do Iguaçu (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O texto do IBGE vincula a formação de Reserva do Iguaçu aos antigos territórios e administrações de Pinhão e Guarapuava. A narrativa histórica registra conflitos entre povoadores e grupos indígenas que circulavam pela região, levando à construção de casas de pedra com paredes de quase um metro de espessura para proteção coletiva.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reservadoiguacu.pdf"
+      },
+      {
+        "cr": "Cararo, Adriana Ribas Adriano. A INVERNADA PAIOL DE TELHA E A NOVA LEGISLAÇÃO QUILOMBOLA (1975-2015) (2016). UEPG.",
+        "cu": "Uso exclusivo para leitura em sala de aula e estudo documental; sem indicação de visitação livre à comunidade quilombola.",
+        "escopo": "municipio",
+        "l": "Memória negra",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a trajetória da Comunidade Quilombola Invernada Paiol de Telha, fundada em 1868 em Reserva do Iguaçu quando treze pessoas libertas tomaram posse das terras deixadas em testamento de 1860 por Balbina Francisca de Siqueira. O trabalho acompanha as ações judiciais após a saída forçada das terras em 1975 e a busca pelo reconhecimento e pela titulação territorial conduzida pelo INCRA desde 2005 para cerca de 350 famílias distribuídas em quatro núcleos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_6d77c85b1fcd0989c52ae7140ff58fc2"
+      },
+      {
+        "cr": "Raimondo, Marilene Aparecida Soares Uchak. As implicações do processo de resistência quilombola no espaço escolar no município de Reserva do Iguaçu (2017). UNICENTRO.",
+        "cu": "Uso exclusivo para leitura e referência bibliográfica; sem indicação de visitação livre à comunidade quilombola.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Dissertação de mestrado em Educação defendida na UNICENTRO sobre as implicações da resistência quilombola no ambiente escolar de Reserva do Iguaçu. Como o registro catalográfico fornecido não apresenta o corpo do resumo, os achados da pesquisa dependem de leitura complementar da obra.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156258"
+      }
+    ]
+  },
+  {
+    "cidade": "Sulina",
+    "leitura_cidade": "De acordo com o histórico do IBGE, as terras onde se formou Sulina integravam o antigo imóvel Chopinzinho, transferido em 1918 à Companhia Estrada de Ferro São Paulo–Rio Grande, cedido à BRAVIACO em 1939 e parcialmente vendido à colonizadora Dona Leopoldina em 1957, recebendo caravanas de colonizadores do Rio Grande do Sul em 1956. Na produção acadêmica recente, Marangon (2014) realizou um experimento em tanques-rede na comunidade Linha Surubí, em Sulina, avaliando o efeito de dietas prebióticas no crescimento e na sobrevivência de tilápias-do-nilo.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição das antigas terras ligadas à companhia ferroviária e à colonização gaúcha para a piscicultura em comunidades rurais como a Linha Surubí caracteriza a história de Sulina?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Sulina (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico detalha a transferência do imóvel Chopinzinho pelo governo federal à Companhia Estrada de Ferro São Paulo–Rio Grande em 1918, sua cessão à BRAVIACO em 1939 e a venda de parte da área à colonizadora Dona Leopoldina em 1957. Em julho e agosto de 1956, caravanas vindas do Rio Grande do Sul, com pioneiros como Avelino Rubi Erhart, Guilherme Goldschimidt e Maximiliano Jung, iniciaram a abertura das terras e o cultivo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sulina.pdf"
+      },
+      {
+        "cr": "Marangon, Ricardo Junior. Desempenho de tilapias do Nilo Oreochromis niloticus suplementados com derivados da parede celular de leveduras Saccharomyces cerevisiae (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade Linha Surubí em Sulina",
+        "s": "pronto",
+        "tx": "O estudo avaliou a eficácia de suplementos prebióticos derivados de parede celular de leveduras na sobrevivência e no crescimento de tilápias-do-nilo (Oreochromis niloticus) como alternativa para sistemas de cultivo com maior densidade. O experimento foi instalado na comunidade Linha Surubí, no município de Sulina, utilizando 12 tanques-rede de 1 m³ e dois aeradores para manutenção do oxigênio dissolvido.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_34ffa13347cec85463211d241bf3cb3c"
+      }
+    ]
+  }
+]

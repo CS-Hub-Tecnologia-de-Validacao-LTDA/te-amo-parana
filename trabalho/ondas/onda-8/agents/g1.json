@@ -1,0 +1,572 @@
+[
+  {
+    "cidade": "Alto Paraná",
+    "leitura_cidade": "Segundo o histórico oficial do IBGE, Alto Paraná surgiu em agosto de 1948 como um empreendimento da Imobiliária Ypiranga, de Boralli & Held, em terras adquiridas da Companhia de Terras Norte do Paraná. Localizado no espigão divisor das águas dos rios Ivaí e Paraná, na microrregião Norte Novo do Paraná, o povoado teve suas matas derrubadas e divididas em lotes urbanos e chácaras rapidamente negociados. Os trabalhos acadêmicos candidatos disponíveis nesta passada referiam-se à Bacia do Alto Paraná ou a regiões de fora do município, não havendo estudo não-IBGE específico sobre a cidade.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "De que maneira a divisão das terras em lotes urbanos e chácaras pela Imobiliária Ypiranga em 1948 influenciou a organização atual da cidade de Alto Paraná?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Alto Paraná (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O município de Alto Paraná localiza-se no espigão divisor das águas dos rios Ivaí e Paraná, na microrregião conhecida como Norte Novo do Paraná, e teve sua fundação conduzida pela Imobiliária Ypiranga, de Boralli & Held, em área de 150.000 alqueires adquirida da Companhia de Terras Norte do Paraná. O povoado surgiu em agosto de 1948 com a derrubada das matas e o loteamento em datas urbanas e chácaras, que foram rapidamente negociados e deram origem às primeiras residências e a um hotel.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Amaporã",
+    "leitura_cidade": "O histórico do IBGE registra que as terras da sede de Amaporã foram adquiridas em 1948 por lavradores voltados ao café, milho, algodão, feijão e à pecuária de gado zebu, formando o povoado de Jurema, emancipado em 1960. No campo científico, a pesquisa de Naiara Zanatta (2012) analisou populações de peixes nos riachos Conceição, Scherer e Jurema, em Diamante do Norte e Amaporã, enquanto Letícia Zamberlan Pistillo (2022) estudou características de carcaça em bovinos Nelore da Fazenda Santa Nice, em Amaporã, e Ana Paula de Abreu (2021) investigou triatomíneos em residências rurais de quatro municípios paranaenses, incluindo um exemplar em Amaporã.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a convivência histórica entre a pecuária bovina e os riachos locais, como o Jurema, aparece nas transformações ambientais e econômicas de Amaporã?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Amaporã (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "As terras da atual sede de Amaporã pertenciam ao Estado e foram adquiridas em 1948 por lavradores para o plantio de café, destacando-se os primeiros colonos Justino Rodrigues de Souza, Mariano Viana, José Viana e Gustavo Marques de Oliveira. Outros moradores desenvolveram cultivos de milho, algodão e feijão, além da criação de gado zebu trazido de São Paulo e Mato Grosso, originando o povoado de Jurema, elevado a distrito de Paranavaí em 1955 e a município em 1960.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/amapora.pdf"
+      },
+      {
+        "cr": "Zanatta, Naiara. Reproductive strategies of fish populations from three Neotropical streams - doi: 10.4025/actascibiolsci.v35i2.10932 (2012). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Ribeirões Conceição, Scherer e Jurema (Diamante do Norte e Amaporã)",
+        "s": "pronto",
+        "tx": "O estudo caracterizou as estratégias reprodutivas de peixes de riachos de primeira ordem por meio de coletas trimestrais realizadas entre junho de 2008 e março de 2009 nos riachos Conceição, Scherer e Jurema, localizados em Diamante do Norte e Amaporã. Foram analisadas oito espécies quanto a peso, comprimento, sexo, proporção sexual, estágio de maturação e dados limnológicos, demonstrando que os peixes responderam de formas distintas às pressões ambientais nos riachos amostrados.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-1_f1bf31f97c3a94bdada16ba52e9a9f00"
+      },
+      {
+        "cr": "Pistillo, Letícia Zamberlan. CORRELATION AND REGRESSION BETWEEN POSTERIOR HEIGHT AND THORACIC PERIMETER OVER THE LONGISSIMUS MUSCLE AREA, FAT THICKNESS AND INTRAMUSCULAR FAT IN NELLORE CATTLE (2022). UNEAL.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "pt": "Fazenda Santa Nice (Amaporã-PR)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a relação entre medidas corporais e características de carcaça obtidas por ultrassonografia em bovinos da raça Nelore, usando dados de arquivos da Fazenda Santa Nice, em Amaporã-PR. Foram analisados 543 animais medidos aos 490 dias de idade por meio de correlação linear de Pearson e regressão linear, identificando correlações moderadas a fracas entre altura posterior, perímetro torácico e indicadores de musculosidade e gordura.",
+        "u": "https://diversitasjournal.com.br/diversitas_journal/article/view/1944"
+      },
+      {
+        "cr": "Abreu, Ana Paula de. Investigation regarding the presence of Trypanosoma cruzi in triatomines and humans in rural households in the State of Paraná, southern Brazil (2021). UNIFEI.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investigou a presença de Trypanosoma cruzi em triatomíneos e moradores de domicílios rurais em quatro municípios do Norte e Centro-Oeste do Paraná, após notificações feitas pelos moradores. As análises parasitológicas, sorológicas e moleculares em 27 insetos e cinco moradores indicaram que o único exemplar adulto de Panstrongylus geniculatus capturado no intradomicílio em Amaporã testou negativo.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNIFEI_5c7a604335a3628e484da5014738c73c"
+      }
+    ]
+  },
+  {
+    "cidade": "Guairaçá",
+    "leitura_cidade": "Segundo o histórico do IBGE, Guairaçá teve sua colonização iniciada em 1946 no noroeste do Paraná para o plantio de café e cereais, reunindo agricultores de origem italiana, japonesa, alemã, espanhola e portuguesa e homenageando no nome o Rio Guaíra e a figura lendária do índio Guairaçá. Na produção acadêmica, o estudo transversal de base populacional de José Costa Araújo Junior (2008) entrevistou 360 moradores entre 20 e 80 anos na cidade para investigar a prevalência e as características da prática de automedicação na saúde pública local.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história de formação multicultural de Guairaçá e os hábitos cotidianos de cuidado com a saúde observados na pesquisa de 2008 se refletem na vida da comunidade hoje?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Guairaçá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Guairaçá recebeu esse nome em homenagem ao Rio Guaíra e à figura lendária do índio Guairaçá, situando-se na região noroeste do Paraná. Sua colonização começou em 1946 com agricultores que adquiriram lotes urbanos e rurais para formar lavouras de café e cereais, com predominância de grupos étnicos italiano, japonês, alemão, espanhol e português, além de desbravadores como Cândido Berthier Fortes e Rodrigues Ayres de Oliveira.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guairaca.pdf"
+      },
+      {
+        "cr": "Araújo Junior, José Costa. Automedicação em Adultos na cidade de Guairaçá - PR (2008). UNIPAR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo realizou um estudo transversal de base populacional com 360 moradores de Guairaçá-PR, entre 20 e 80 anos, de ambos os sexos e diferentes níveis sociais, para levantar a prevalência da automedicação no município. Os resultados apontaram a prática de automedicação em 74,72% da população entrevistada, distribuída igualmente entre os sexos, buscando subsidiar diagnósticos regionais e programas de prevenção na saúde pública.",
+        "u": "https://revistas.unipar.br/index.php/saude/article/view/1518"
+      }
+    ]
+  },
+  {
+    "cidade": "Mirador",
+    "leitura_cidade": "De acordo com o histórico do IBGE, os primeiros moradores chegaram a Mirador por volta de 1951 atraídos pelas terras férteis para o cultivo do café, recebendo a cidade esse nome por situar-se em terreno alto de onde se avistam várias localidades. Em pesquisas universitárias, Ivonete de Almeida Souza Domingues (2010) analisou a variabilidade climática e a produtividade da cana-de-açúcar nas regiões norte e noroeste do Paraná representadas por Cambé e Mirador, João Paulo Assis Gobo (2021) examinou os episódios ENOS nos dois municípios, e Marcos Aurélio Brambilla (2023) destacou Mirador entre os oito municípios paranaenses eficientes no cumprimento do ODS 15 devido à presença de parques ecológicos.",
+    "pendencias": [],
+    "pergunta_estudo": "Qual é a relação entre as características do solo arenoso e do clima de Mirador, observadas nas pesquisas sobre cana-de-açúcar, e a conservação das áreas florestais do município?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Mirador (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Os primeiros moradores da região de Mirador chegaram por volta de 1951 atraídos pela fertilidade das terras para o café, contando em 1954 com casas comerciais de Eleutério Ghenon e Sney Natsuga. O nome do município deriva de sua localização em terreno alto, de onde se avistam outras localidades, tendo sido criado como distrito subordinado a Paraíso do Norte em 1955.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mirador.pdf"
+      },
+      {
+        "cr": "Domingues, Ivonete de Almeida Souza. Variabilidade climática e sua influência na produtividade da cultura da cana-de-açúcar (Saccharum spp) na região norte e noroeste do Paraná (2010). USP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "A atividade agrícola é essencialmente importante para o estado do Paraná, onde a região deste estudo é a porção Norte e Noroeste, representadas pelos municípios de Cambé e Mirador.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região Norte e Noroeste do Paraná (Cambé e Mirador)",
+        "s": "pronto",
+        "tx": "A tese estudou a relação entre variabilidade térmica e hídrica e a produtividade da cana-de-açúcar no norte e noroeste do Paraná, representados respectivamente pelos municípios de Cambé (solos argilosos) e Mirador (solos arenosos). O trabalho destaca que o ciclo vegetativo da cultura, de 12 a 18 meses, requer uma estação quente e úmida no desenvolvimento e outra seca ou fria na maturação, com exigências em torno de 20º a 30º C e cerca de 1.000 milímetros de chuva.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_bb5f2d81f64d1ee9a84c3ba2c7215587"
+      },
+      {
+        "cr": "Gobo, João Paulo Assis. VARIABILIDADE CLIMÁTICA EM EPISÓDIOS ENOS NA PRODUTIVIDADE DA CULTURA DA CANA-DE-AÇÚCAR (Saccharum spp.) NOS MUNICÍPIOS DE CAMBÉ E MIRADOR - PR (2021). ABCLIMA.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisou a variabilidade de chuvas e temperaturas em anos de episódios ENOS (El Niño, La Niña e Neutro) e seus efeitos sobre a produtividade da cana-de-açúcar em Cambé e Mirador-PR. Utilizando dados de clima e produção do Instituto Agronômico do Paraná e do IBGE, o estudo avaliou como a distribuição hídrica entre as fases vegetativa e de maturação condiciona o desempenho médio da lavoura nos dois municípios.",
+        "u": "https://ojs.ufgd.edu.br/rbclima/article/view/14082"
+      },
+      {
+        "cr": "Brambilla, Marcos Aurélio. Analysis of the efficiency of sustainable development goal (SDG 15): Protecting terrestrial life in the municipalities of Paraná state (2023). UNIFESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo aplicou Análise Envoltória de Dados para medir a eficiência dos municípios paranaenses no atendimento ao ODS 15 (Vida Terrestre), relacionando o ICMS Ecológico ao percentual de áreas florestais municipais. Os resultados apontaram Mirador entre os oito municípios eficientes do estado, tendo como característica principal a presença de parques ecológicos.",
+        "u": "https://periodicos.unifesp.br/index.php/prometeica/article/view/15263"
+      }
+    ]
+  },
+  {
+    "cidade": "Paraíso do Norte",
+    "leitura_cidade": "Segundo o IBGE, Paraíso do Norte foi planejada e fundada em fins de 1949 pelo engenheiro civil Leôncio de Oliveira Cunha na Gleba Pacheco, na região de Paranavaí, atraindo moradores de São Paulo, Minas Gerais e outros estados e conquistando autonomia em 1954. No meio acadêmico, Leandro Pessoto (2011) desenvolveu uma proposta de indicadores estratégicos com balanced scorecard para a vara criminal da comarca de Paraíso do Norte-PR, enquanto Marcelo Hussar Manfiolli (2014) pesquisou os efeitos do PAA e do PNAE na agricultura familiar em cinco municípios da Região Administrativa de Paranavaí, incluindo Paraíso do Norte.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma políticas públicas como o PAA e o PNAE fortalecem as organizações de agricultores familiares que tiveram origem no processo de ocupação da Gleba Pacheco em Paraíso do Norte?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Paraíso do Norte (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Em fins de 1949, o engenheiro civil Leôncio de Oliveira Cunha adquiriu terras da Gleba Pacheco, na região de Paranavaí, realizando o levantamento topográfico e fundando o Patrimônio de Paraíso do Norte. Entre os primeiros moradores estavam José Gonçalves da Silva, Alcides Fernandes Godói e José Tomaz, surgindo em 1951 a primeira casa comercial e uma farmácia, com rápido crescimento até a criação do distrito em 1953 e a autonomia municipal em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paraisodonorte.pdf"
+      },
+      {
+        "cr": "Pessoto, Leandro. Gestão estratégica no poder judiciário : uma proposta de criação de indicadores estratégicos para unidades criminais do Tribunal de Justiça do Paraná utlizando o balanced scorecard (2011). UFRGS.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Vara Criminal da Comarca de Paraíso do Norte-PR",
+        "s": "pronto",
+        "tx": "A dissertação aborda o planejamento estratégico no setor público e propõe o uso da metodologia do balanced scorecard para o gerenciamento administrativo no Poder Judiciário brasileiro. Como recorte empírico, os indicadores estratégicos foram desenvolvidos especificamente para a vara criminal da comarca de Paraíso do Norte-PR, vinculada ao Tribunal de Justiça do Paraná.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_b1505a844a30b4b0a5bf3b2c5e25ac2f"
+      },
+      {
+        "cr": "Manfiolli, Marcelo Hussar. Os efeitos do PAA e do PNAE na agricultura familiar da Região Administrativa de Paranavaí (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "The selected counties to the questionnaires application, based on the results of the FAP application in the years from 2009 to 2013, were: Alto Paraná, Paraíso do Norte, Paranacity, Paranavaí and Querência do Norte.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Administrativa de Paranavaí",
+        "s": "pronto",
+        "tx": "O estudo analisou os mercados institucionais do Programa de Aquisição de Alimentos (PAA) e do Programa Nacional de Alimentação Escolar (PNAE) na agricultura familiar da Região Administrativa de Paranavaí. A aplicação de questionários entre 2009 e 2013 abrangeu cinco municípios selecionados — Alto Paraná, Paraíso do Norte, Paranacity, Paranavaí e Querência do Norte — para avaliar o fortalecimento de associações, cooperativas e grupos informais de produtores.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_77414d662723e14ff1c86f3a5cc5761f"
+      }
+    ]
+  },
+  {
+    "cidade": "Paranapoema",
+    "leitura_cidade": "Segundo o histórico do IBGE, Paranapoema foi fundada em 1952 em área pertencente à firma Irmãos Victorelli, com planta urbana elaborada pelo engenheiro Kleper Gonçalves Palhano e formação inicial como distrito de Paranacity em 1954. Entre as pesquisas acadêmicas sobre o município, Selma Regina Maggiotto (2014) mediu o sequestro de carbono no solo de seringais em Paranapoema, Jomar da Paes Pereira (2018) avaliou clones de seringueira e sistemas de sangria na Fazenda Guanabara, e Lineu Erlei D'Agostin (2020) demonstrou em estudo de caso que a arrecadação potencial do ITR no município para 2018 seria 318% superior à efetivamente auferida.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o cultivo da seringueira estudado em Paranapoema contribui tanto para a produção agrícola quanto para o acúmulo de carbono no solo da região?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Paranapoema (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A área onde se situa a sede de Paranapoema pertencia à firma Irmãos Victorelli, tendo a Vila de Paranapoema sido fundada em 1952 por pioneiros como José Cordeiro de Souza, Justo Domingos Sierra, Pedro Paiva, Olímpio Ferreira Pinto, José Estevan de Freitas e Julio José da Silva. A planta da cidade foi elaborada pelo engenheiro Dr. Kleper Gonçalves Palhano, e a localidade foi criada como distrito subordinado a Paranacity em novembro de 1954 antes de alcançar a categoria de município.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paranapoema.pdf"
+      },
+      {
+        "cr": "Maggiotto, Selma Regina. Potential carbon sequestration in rubber tree plantations in the northwestern region of the Paraná State, Brazil (2014). UNB.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Seringais em Paranapoema-PR",
+        "s": "pronto",
+        "tx": "Conduzido em seringais localizados em Paranapoema, no noroeste do Paraná, o estudo mediu a biomassa e o conteúdo de carbono até 60 cm de profundidade no solo em plantios de diferentes idades. Os estoques de carbono atingiram 63,4 Mg C ha-1 em pastagem adjacente e 66,8 e 79,3 Mg C ha-1 em seringais de 4 e 15 anos, correspondendo a taxas anuais de acúmulo no solo de 0,85 e 1,06 Mg ha-1.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNB_91d44d608d2f61c02cde79f0577cc6e5"
+      },
+      {
+        "cr": "Pereira, Jomar da Paes. Evaluation of Rubber Tree Clones Under Different Tapping Systems in Northwestern Paraná State, Brazil (2018). TECPAR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Fazenda Guanabara (Paranapoema-PR)",
+        "s": "pronto",
+        "tx": "O experimento foi instalado na Fazenda Guanabara, no município de Paranapoema-PR, com o objetivo de ampliar a diversificação genética e a produção de borracha natural no noroeste paranaense. Foram testados durante dois anos 12 clones de seringueira combinados a quatro sistemas de sangria, em delineamento de blocos ao acaso com parcelas subdivididas.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/TECPAR-1_4b78e90b8d443bd3944a195ed3a26ee3"
+      },
+      {
+        "cr": "D'Agostin, Lineu Erlei. PROPOSTA DE METODOLOGIA PARA DETERMINAÇÃO DA ARRECADAÇÃO POTENCIAL DO IMPOSTO TERRITORIAL RURAL EM MUNICÍPIOS PARANAENSES (2020). UFC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa propõe uma metodologia baseada no cruzamento de dados de entidades oficiais para estimar a arrecadação potencial do Imposto Territorial Rural (ITR) pelos municípios e evitar a evasão fiscal. No estudo de caso realizado em Paranapoema, os resultados mostraram que a arrecadação potencial referente a 2018 seria 318% maior do que a efetivamente recebida.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UFC-8_91ad444fa1ac1a71f9c30418f53ac1ae"
+      }
+    ]
+  },
+  {
+    "cidade": "Santo Antônio do Caiuá",
+    "leitura_cidade": "De acordo com o histórico oficial do IBGE, o povoado de Santo Antônio do Caiuá teve implantação iniciada em 13 de dezembro de 1951 pela Companhia Melhoramentos Norte do Paraná, inicialmente sob responsabilidade administrativa de Mandaguari e emancipado pela lei estadual nº 4.338 de 1961, trazendo no nome a referência guarani \"cai guara\". Nos acervos universitários consultados consta o registro do trabalho de Rosângela Carvalho dos Santos Mendonça (2023) na UEM sobre memória, história e historiografia do município entre 1950 e 1975, cujo resumo completo não estava disponível nesta coleta para análise.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada.",
+      "O registro de Mendonça (2023) sobre Santo Antônio do Caiuá/PR apresenta apenas o nome do orientador no resumo coletado; é necessário conferir o texto completo na UEM/OASISBR."
+    ],
+    "pergunta_estudo": "Como o planejamento urbano promovido pela Companhia Melhoramentos Norte do Paraná a partir de 1951 moldou a memória e a organização espacial de Santo Antônio do Caiuá?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santo Antônio do Caiuá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A Companhia Melhoramentos Norte do Paraná iniciou a implantação do patrimônio Santo Antônio do Caiuá em 13 de dezembro de 1951, definindo a planta da cidade inicialmente sob responsabilidade administrativa de Mandaguari até sua elevação a município em janeiro de 1961. O texto do IBGE também registra a etimologia guarani do termo Caiuá (\"cai guara\", o que habita os montes) em referência aos indígenas guaranis tradicionalmente ligados à denominação.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodocaiua.pdf"
+      },
+      {
+        "cr": "Mendonça, Rosângela Carvalho dos Santos. Santo Antônio do Caiuá/PR : memória, história e historiografia (1950-1975) (2023). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Trabalho acadêmico vinculado à UEM sobre memória, história e historiografia de Santo Antônio do Caiuá no período de 1950 a 1975, sob orientação do Prof. Dr. Lúcio Tadeu Mota. O resumo coletado na base traz apenas a indicação da orientação, exigindo consulta ao texto completo para registro de achados.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-10_1bc2740b63115c1620af84986166092b"
+      }
+    ]
+  },
+  {
+    "cidade": "São João do Caiuá",
+    "leitura_cidade": "Segundo a pesquisa de Jefferson R. de Azevedo (2004), a região de que São João do Caiuá faz parte no norte do Paraná foi analisada em um levantamento do Serviço de Inspeção Federal sobre euritrematose bovina em animais abatidos no ano 2000, no qual a Região G (identificada pelo nome São João do Caiuá) registrou prevalência de 8,3% (1.069 em 12.914 bovinos). No contexto histórico regional registrado pelo IBGE para a região fisiográfica do Norte do Paraná, São João do Caiuá originou-se em 1951 em um patrimônio planejado e demarcado pela Companhia Melhoramentos Norte do Paraná após a derrubada das matas.",
+    "pendencias": [
+      "Segundo nível regional — trecho literal em Azevedo (2004): \"Prevalence of animals parasitized by Eurytrema spp varied from 8.3% (Region G, São João do Caiuá, 1,069/12,914) to 40.5% (Region R, Ponta Grossa, 225/555).\"",
+      "Segundo nível regional — trecho literal no IBGE: \"A exemplo da quase totalidade das cidades localizadas na região fisiográfica do Norte do Paraná, a de São João do Caiuá teve origem num patrimônio planejado e formado pela Companhia Melhoramentos Norte do Paraná, entidade privada a que se deve a colonização e povoamento da região.\""
+    ],
+    "pergunta_estudo": "O que diferencia o planejamento territorial da Companhia Melhoramentos Norte do Paraná na região de São João do Caiuá e como a pecuária bovina se consolidou nesse recorte regional?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de São João do Caiuá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "A exemplo da quase totalidade das cidades localizadas na região fisiográfica do Norte do Paraná, a de São João do Caiuá teve origem num patrimônio planejado e formado pela Companhia Melhoramentos Norte do Paraná, entidade privada a que se deve a colonização e povoamento da região.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região fisiográfica do Norte do Paraná",
+        "s": "pronto",
+        "tx": "O histórico do IBGE situa São João do Caiuá na região fisiográfica do Norte do Paraná, destacando a atuação da Companhia Melhoramentos Norte do Paraná no planejamento e povoamento dessa área. Em 1951, após adquirir vasta área de terras do governo estadual, a companhia mandou medir e demarcar a área onde surgiu o patrimônio São João, procedendo à derrubada das matas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodocaiua.pdf"
+      },
+      {
+        "cr": "Azevedo, Jefferson R. de. Prevalence and geographical distribution of bovine eurytrematosis in cattle slaughtered in northern Paraná, Brazil (2004). EMBRAPA.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Prevalence of animals parasitized by Eurytrema spp varied from 8.3% (Region G, São João do Caiuá, 1,069/12,914) to 40.5% (Region R, Ponta Grossa, 225/555).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do Paraná (Região G, São João do Caiuá)",
+        "s": "pronto",
+        "tx": "O estudo retrospectivo avaliou registros do Serviço de Inspeção Federal sobre bovinos abatidos no norte do Paraná em 2000 para mapear a prevalência e a distribuição geográfica da euritrematose bovina no estado. A doença foi identificada em 12,1% do total inspecionado (12.534 de 103.411 animais), variando de 8,3% na Região G (denominada São João do Caiuá, com 1.069 casos em 12.914 bovinos) até 40,5% na Região R (Ponta Grossa), com maior ocorrência entre dezembro e março.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_cb284b8da5f9c8bf0c5729515bbe1875"
+      }
+    ]
+  },
+  {
+    "cidade": "Alto Piquiri",
+    "leitura_cidade": "Conforme o histórico do IBGE, Alto Piquiri teve seu povoamento iniciado em 1952 por famílias pioneiras que abriram picadas e implantaram os primeiros cafezais e casas comerciais. A produção científica sobre o município é variada: Maria Cleide Baldo (2021) analisou o regime de chuvas entre 1976 e 2019 (média de 1.651 mm anuais), Caroline Marques Gomes (2022) estudou as etapas produtivas e o controle de qualidade em um laticínio produtor de queijos da cidade, e João da Mata Alves da Silva (2012) investigou o uso do jogo de xadrez como recurso lúdico na educação inclusiva em escola estadual de Alto Piquiri.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a regularidade das chuvas e a produção agroindustrial de laticínios dialogam com a vida cotidiana e as práticas educativas nas escolas de Alto Piquiri?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Alto Piquiri (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O povoamento das terras de Alto Piquiri iniciou-se em 1952, quando pioneiros vieram atraídos pela fertilidade do solo e pelo clima favorável à agricultura para implantar os primeiros cafezais e casas comerciais. Entre os primeiros moradores destacaram-se diversas famílias pioneiras que enfrentaram obstáculos de acesso, abrindo picadas para alcançar e demarcar suas posses no território municipal.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altopiquiri.pdf"
+      },
+      {
+        "cr": "Baldo, Maria Cleide. ANNUAL RAINFALL TREND AND THE NUMBER OF DAYS WITH RAIN IN THE MUNICIPALITY OF ALTO PIQUIRI- PR THROUGH THE MANN KENDALL TEST (2021). UNESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo analisou a distribuição temporal das chuvas diárias, mensais, sazonais e anuais em Alto Piquiri-PR entre 1976 e 2019, aplicando o teste não paramétrico de Mann-Kendall. Os resultados indicaram precipitação média anual de 1.651 mm e média de 90 dias chuvosos por ano, com maiores volumes na primavera, anos chuvosos anômalos em 1982, 1983, 2015 e 2016, seca em 1991 e ausência de tendência significativa na série histórica.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_aa15f19d902bd8aa6f3e3904e4e7e0ab"
+      },
+      {
+        "cr": "Gomes, Caroline Marques. CADEIA PRODUTIVA DO LEITE: um estudo sobre a produção de queijo em um laticínio de Alto Piquiri-PR (2022). UFMS.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Por meio de pesquisa participante com observação direta e entrevistas em um laticínio de Alto Piquiri-PR, o trabalho descreveu como ocorrem a produção e a comercialização de queijos no município. Identificaram-se etapas comuns aos queijos finos — como recebimento do leite, pasteurização, coagulação, prensagem, filagem e expedição — além de fases específicas como salmoura, maturação e defumação sob rigoroso controle de qualidade.",
+        "u": "https://repositorio.ufms.br/handle/123456789/5524"
+      },
+      {
+        "cr": "Silva, João da Mata Alves da. O lúdico como metodologia para o ensino de crianças com deficiência intelectual (2012). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "Escola Estadual Pequeno Príncipe (Alto Piquiri-PR)",
+        "s": "pronto",
+        "tx": "O trabalho investigou o uso de jogos e brinquedos educativos como recurso metodológico para o ensino de crianças com deficiência intelectual, com foco em estudantes da Escola Estadual Pequeno Príncipe, em Alto Piquiri. A pesquisa de campo, baseada em observações e entrevistas, concluiu que o jogo de xadrez desempenha papel relevante como ferramenta pedagógica de inclusão escolar.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4dad61932bde0bc9ec98629e50738127"
+      }
+    ]
+  },
+  {
+    "cidade": "Cafezal do Sul",
+    "leitura_cidade": "O histórico do IBGE aponta que Cafezal do Sul começou a ser colonizada em 1952 pela Colonizadora Cafezal, com forte participação de trabalhadores de origem nordestina vindos sobretudo de São Paulo até Umuarama e dali por caminhos abertos na mata. Na pesquisa acadêmica, Aguinaldo José Freitas Leal (2009) analisou a viabilidade econômica do cultivo de abacaxi no arenito Caiuá visitando produtores de Umuarama, Cafezal do Sul e Cruzeiro do Oeste, Bruno Yamada Danilussi (2025) conduziu experimentos com milho consorciado em Cafezal do Sul-PR e Brasilândia do Sul-PR, e Estevão Pastori Garbin (2017) mapeou os postos de combustível para caminhoneiros ao longo da rodovia PR-323 no trecho Maringá–Cafezal do Sul.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a ligação rodoviária pela PR-323 e a diversificação agrícola no arenito Caiuá transformaram o antigo território de difícil acesso descrito na fundação de Cafezal do Sul?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Cafezal do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A colonização de Cafezal do Sul iniciou-se em 1952 pela Colonizadora Cafezal, que adquiriu 18.000 alqueires do Estado do Paraná e promoveu a abertura de estradas e a derrubada das matas. O desbravamento contou com a vinda de pessoas principalmente de origem nordestina, que enfrentavam dificuldades de acesso partindo de São Paulo de ônibus até Umuarama e seguindo a pé, a cavalo ou de jipe até a localidade.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafezaldosul.pdf"
+      },
+      {
+        "cr": "Leal, Aguinaldo José Freitas. Viabilidade econômica do cultivo de abacaxi no arenito Caiuá, região noroeste do estado do Paraná (2009). UNESP.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "For this purpose, three producers in Umuarama, Cafezal do Sul and Cruzeiro do Oeste were visited, in order to survey the technical coefficient of this culture and its profit indicators.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "arenito Caiuá, região noroeste do Paraná (região de Umuarama)",
+        "s": "pronto",
+        "tx": "Diante da busca por alternativas agrícolas rentáveis para o arenito Caiuá, o estudo avaliou a viabilidade econômica do cultivo de abacaxi na região noroeste do Paraná visitando três produtores em Umuarama, Cafezal do Sul e Cruzeiro do Oeste. A análise dos coeficientes técnicos e indicadores de lucro mostrou que a fruticultura apresenta boa competitividade pela proximidade de mercados consumidores e constitui opção promissora para a agricultura familiar.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_876dd13d88f6cb00921567d7b0394616"
+      },
+      {
+        "cr": "Yamada Danilussi, Bruno. WEED MANAGEMENT IN CORN INTERCROPPED WITH Urochloa ruziziensis (2025). UEMS.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo buscou alternativas de controle químico de plantas daninhas no cultivo de milho consorciado com Urochloa ruziziensis, visando reduzir infestações comuns em monocultivos. Foram conduzidos dois experimentos de campo na safra de inverno de 2022 nos municípios de Cafezal do Sul-PR e Brasilândia do Sul-PR, testando dez tratamentos em blocos casualizados.",
+        "u": "https://periodicosonline.uems.br/index.php/agrineo/article/view/8701"
+      },
+      {
+        "cr": "Garbin, Estevão Pastori. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Rodovia PR-323 (trecho Maringá – Cafezal do Sul)",
+        "s": "pronto",
+        "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul. Com entrevistas e visitas de campo, a pesquisa identificou os fatores de acesso e os serviços que tornam essas paradas mais adequadas ao público rodoviário.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb"
+      }
+    ]
+  },
+  {
+    "cidade": "Douradina",
+    "leitura_cidade": "Segundo o IBGE, Douradina começou a ser ocupada em 1951 por Antônio Lustosa de Freitas e Mariano Rodrigues, vindos de Guarapuava até a margem esquerda do rio Ivaí, em área de floresta densa habitada pelos indígenas Xetá. Na pesquisa acadêmica, João Cláudio Alcantara dos Santos (2013) reconstruiu paleoambientes do baixo curso do rio Ivaí analisando perfis da Formação Caiuá e do Terraço do Ivaí na região de Douradina-PR com datações de até cerca de 10.195 anos calibrados AP, enquanto Angelo Ricardo Marcotti (2013) inventariou o potencial turístico da região dos oito municípios lindeiros à planície aluvial do rio Ivaí (incluindo Douradina) e Édina Carine de Souza Kinzler (2023) analisou o controle interno e a governança pública municipal no Paraná citando o município.",
+    "pendencias": [],
+    "pergunta_estudo": "O que os sedimentos e vestígios vegetais milenares preservados nos terraços do rio Ivaí em Douradina revelam sobre a história ambiental da região antes da ocupação do século XX?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Douradina (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "No início de 1951, Antônio Lustosa de Freitas e Mariano Rodrigues partiram de Guarapuava rumo ao povoado de Cruzeiro do Oeste e seguiram por picadão até a margem esquerda do rio Ivaí, encontrando uma região de densa floresta habitada por indígenas da tribo Xetá, com quem mantiveram bom relacionamento. Em junho de 1951 fixaram residência com suas famílias e 20 peões, e em fins de 1954 a área passou a integrar o território do novo município de Cruzeiro do Oeste.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/douradina.pdf"
+      },
+      {
+        "cr": "Santos, João Cláudio Alcantara dos. Paleogeografia e Paleoambientes do baixo curso do rio Ivaí-PR (2013). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Baixo curso do rio Ivaí e Formação Caiuá (região de Douradina-PR)",
+        "s": "pronto",
+        "tx": "A tese realizou reconstruções paleogeográficas e paleoambientais a partir de fitólitos, espículas de esponjas, diatomáceas e sinais isotópicos em um perfil de solo da Formação Caiuá e em sedimentos do Terraço do Ivaí, na região de Douradina-PR. As análises determinaram predominância de plantas C3 pelo sinal de carbono no solo e obtiveram duas datações por radiocarbono em 10.195 anos cal. AP e 5.963 anos cal. AP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_81b09195ccf628c5996bc2214933fc9f"
+      },
+      {
+        "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.",
+        "pt": "Planície aluvial do rio Ivaí (noroeste do Paraná)",
+        "recorte": "região dos municípios lindeiros com a planície aluvial do rio Ivaí (noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "O estudo levantou o potencial turístico de oito municípios do noroeste paranaense limítrofes à planície aluvial do rio Ivaí: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica e Tapira. Por meio de entrevistas, levantamento da oferta turística e mapeamento geoambiental, apontou atrativos naturais relevantes e reduzida atuação do Estado na organização turística regional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb"
+      },
+      {
+        "cr": "Kinzler, Édina Carine de Souza. Influência do Controle Interno na efetividade da Governança Pública nos Municípios Paranaenses (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa quantitativa avaliou se o controle interno dos municípios paranaenses contribui para a efetividade da governança pública municipal, analisando ambiente de controle, avaliação de riscos, comunicação e monitoramento. Nos índices comparativos da amostra, Douradina figurou entre os municípios com menores pontuações, em contraste com cidades como Maringá, Toledo e Marechal Cândido Rondon.",
+        "u": "https://tede.unioeste.br/handle/tede/6555"
+      }
+    ]
+  },
+  {
+    "cidade": "Ivaté",
+    "leitura_cidade": "Conforme o IBGE, o território de Ivaté foi alcançado por volta de 1955 pela frente cafeeira do noroeste paranaense, com ocupação conduzida pela Cobrinco (Companhia Brasileira de Imigração e Colonização) e chegada de famílias vindas de áreas já colonizadas do Norte do Paraná. Entre as pesquisas acadêmicas sobre a cidade, André Felipe Santiago (2018) realizou um inventário de 2.936 árvores de 100 espécies na área central de Ivaté, Juliana Vieira de Souza (2022) analisou as representações de mulheres nos livros didáticos de ciências e biologia escolhidos por professores do município, e Angelo Ricardo Marcotti (2013) incluiu Ivaté no levantamento turístico regional da planície aluvial do rio Ivaí.",
+    "pendencias": [],
+    "pergunta_estudo": "O que o levantamento da arborização urbana no centro de Ivaté e a análise dos livros escolares adotados no município ensinam sobre cuidado ambiental e cidadania local?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Ivaté (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Atraída pelas terras roxas e pela expansão cafeeira das décadas de 1940 e 1950, a frente migratória atingiu a região de Umuarama e o atual território de Ivaté por volta de 1955. A ocupação foi promovida pela Cobrinco (Companhia Brasileira de Imigração e Colonização), que efetuou o levantamento topográfico, dividiu a gleba em lotes rurais e reservou área para o patrimônio, recebendo famílias vindas do Norte do Paraná.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivate.pdf"
+      },
+      {
+        "cr": "Santiago, André Felipe. Levantamento da arborização da área central do município de Ivaté - PR (2018). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Área central de Ivaté-PR",
+        "s": "pronto",
+        "tx": "O trabalho inventariou o patrimônio arbóreo da área central de Ivaté-PR, somando 3.068 registros, dos quais 2.936 eram árvores distribuídas em 100 espécies, além de 109 tocos e 23 áreas livres. O oiti (Licania tomentosa) correspondeu a 44,01% dos indivíduos e a sibipiruna (Caesalpinia peltophoroides) a 12,13%, sendo observada baixa proporção de mudas jovens dessa segunda espécie.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b164c46440bddda7eeaf8ca8e5431e51"
+      },
+      {
+        "cr": "Vieira de Souza, Juliana. What woman is this? The representation of women in science and biology teaching books (2022). IFSUL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investigou de que maneira as mulheres são representadas em livros didáticos de ciências do ensino fundamental e de biologia do ensino médio escolhidos no PNLD por professores do município de Ivaté-PR. A leitura crítica das representações identificou a necessidade de novas práticas pedagógicas que valorizem o protagonismo feminino e a igualdade de gênero na história da ciência.",
+        "u": "https://periodicos.ifsul.edu.br/index.php/educarmais/article/view/2733"
+      },
+      {
+        "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.",
+        "pt": "Planície aluvial do rio Ivaí (noroeste do Paraná)",
+        "recorte": "região dos municípios lindeiros com a planície aluvial do rio Ivaí (noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "A dissertação analisou o potencial turístico de oito municípios paranaenses lindeiros à planície aluvial do rio Ivaí, entre eles Ivaté, combinando entrevistas, levantamento da oferta turística e mapeamento geoambiental. Os resultados mostraram riqueza de atrativos naturais aliada à baixa atuação estatal no planejamento e organização do turismo regional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb"
+      }
+    ]
+  },
+  {
+    "cidade": "Maria Helena",
+    "leitura_cidade": "De acordo com o histórico oficial do IBGE, Maria Helena foi fundada em 1953 com o levantamento de um cruzeiro no local da igreja matriz pela Sociedade Colonizadora Paraná Ltda., recebendo esse nome em homenagem à filha do pioneiro Mário de Abreu. A formação do patrimônio reuniu colonizadores de São Paulo, Minas Gerais e outros estados, além de imigrantes de origem japonesa vindos de Marialva, e teve na serraria Santa Terezinha sua primeira indústria. Todos os trabalhos candidatos listados nesta busca tratavam de pessoas homônimas chamadas Maria Helena, permanecendo pendente pesquisa acadêmica não-IBGE sobre o município.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Como a chegada de migrantes de outros estados e de imigrantes japoneses vindos de Marialva marcou a formação social e econômica inicial de Maria Helena a partir de 1953?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Maria Helena (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O povoado de Maria Helena foi fundado em 1953 pela Sociedade Colonizadora Paraná Ltda., dirigida por Moacyr Loures Pacheco, com o levantamento de um cruzeiro onde hoje fica a igreja matriz e o nome dado em homenagem à filha do pioneiro Mário de Abreu. Os colonizadores vieram principalmente de São Paulo, além de Minas Gerais, outros estados e imigrantes de origem japonesa procedentes de Marialva-PR, instalando-se como primeira indústria a serraria Santa Terezinha.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mariahelena.pdf"
+      }
+    ]
+  }
+]
