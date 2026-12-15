@@ -11,6 +11,7 @@ import {
   totalCidadesRede,
 } from '../src/lib/segundoNivel.ts';
 import { TIPOS_OBRA, chaveObraUnica, contarAcervo } from '../scripts/onda/integrar.mjs';
+import { analisarQualidade } from '../scripts/conferir-qualidade.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -210,4 +211,38 @@ test('13b (guarda 5): frase única de pesquisa regional e soma totalCidadesRede 
   assert.ok(escola.includes('totalCidadesRede('), 'EscolaEixosModal deve exibir totalCidadesRede(REDE.resumo)');
   assert.ok(escola.includes('DEFINICAO_PESQUISA_REGIONAL'), 'EscolaEixosModal deve usar DEFINICAO_PESQUISA_REGIONAL');
   assert.ok(!escola.includes('detectarTipoCredito'), 'Heurística detectarTipoCredito removida no PR M6c não pode voltar');
+});
+
+test('13c P1: números do placar.md batem exatamente com analisarQualidade() sobre src/data/', () => {
+  const placar = fs.readFileSync(path.join(root, 'docs/planejamento/placar.md'), 'utf8');
+  const { resumo } = analisarQualidade({ dataDir: path.join(root, 'src/data') });
+  const fmt = (n) => Number(n).toLocaleString('pt-BR');
+
+  const linhaTabela = (prefixo) => {
+    const line = placar.split(/\r?\n/).find((l) => l.startsWith(`| ${prefixo}`));
+    assert.ok(line, `Linha não encontrada em placar.md: ${prefixo}`);
+    return line.split('|').map((c) => c.trim());
+  };
+
+  assert.ok(linhaTabela('Municípios com página, nível principal')[3].includes(`**${resumo.cidadesPrincipais}**`));
+  assert.ok(linhaTabela('Municípios com página, segundo nível (regional)')[3].includes(`**${resumo.cidadesRegionais}**`));
+  assert.ok(
+    linhaTabela('Municípios principais com menos de 2 trabalhos `pronto`')[3].includes(
+      `**${resumo.cidadesPrincipaisMenosDe2TrabalhosPronto}**`,
+    ),
+  );
+  assert.ok(
+    linhaTabela('Municípios principais com só 1 `pesquisa` `pronto`')[3].includes(
+      `**${resumo.cidadesPrincipaisUmaPesquisa}**`,
+    ),
+  );
+  assert.ok(
+    linhaTabela('Cidades principais com só 1 pesquisa própria')[3].includes(`**${resumo.cidadesFinas}**`),
+  );
+  const celObras = linhaTabela('Referências distintas (obras) no acervo')[3];
+  assert.ok(celObras.includes(`**${fmt(resumo.obras)} obras**`) && celObras.includes(`**${fmt(resumo.porTipo.pesquisa)}**`), `Obras/pesquisas divergentes no placar: ${celObras}`);
+  assert.ok(
+    linhaTabela('Vínculos obra×cidade')[3].includes(`**${fmt(resumo.vinculos)} vínculos**`),
+    'Vínculos divergentes no placar.md',
+  );
 });

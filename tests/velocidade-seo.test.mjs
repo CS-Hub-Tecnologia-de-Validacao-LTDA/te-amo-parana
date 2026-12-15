@@ -168,6 +168,10 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
   const { resumo } = analisarQualidade({ dataDir: 'src/data' });
   assert.equal(resumo.cidadesRede, 381);
   assert.equal(resumo.nresDistintosLimpos, 32);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 67);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 98);
+  assert.equal(resumo.cidadesFinasSemReservaRegional, 67);
+  assert.equal(resumo.obras, 1882);
 
   const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-qual-'));
   try {
@@ -175,9 +179,13 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
     const outMed = path.join(dir, 'qualidade.md');
     executarConferenciaQualidade({ dataDir: 'src/data', dataIso: '2026-12-15', outCsvDir, outMedicaoPath: outMed });
     assert.ok(existsSync(path.join(outCsvDir, '01-cidades-principais-finas.csv')));
+    assert.ok(existsSync(path.join(outCsvDir, 'cidades-uma-pesquisa.csv')));
+    assert.ok(existsSync(path.join(outCsvDir, 'pertinencia-candidatos.csv')));
     assert.ok(existsSync(path.join(outCsvDir, '08-cidades-regionais.csv')));
     const md = readFileSync(outMed, 'utf8');
     assert.ok(md.includes('Medição de Qualidade dos Dados · 2026-12-15'));
+    assert.ok(md.includes('cidades-uma-pesquisa.csv'));
+    assert.ok(md.includes('pertinencia-candidatos.csv'));
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

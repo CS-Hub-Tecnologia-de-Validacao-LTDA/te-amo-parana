@@ -56,9 +56,9 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 
 - `pnpm check` — executa toda a cadeia abaixo em sequência:
   - `pnpm typecheck` (`tsc --noEmit`)
-  - `pnpm test` (`102/102` testes unitários em 15/12/2026, pós-M8 em `tests/`)
+  - `pnpm test` (`97/97` testes unitários em 20 arquivos de `tests/`)
   - `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca, eixos sob demanda e sitemaps)
-  - `pnpm test:seo` (`10/10` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
+  - `pnpm test:seo` (`12/12` testes pós-build em 3 arquivos: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
 - `pnpm qualidade:check` — geração offline das listas e do resumo em `docs/planejamento/medicoes/qualidade-AAAA-MM-DD.md` (`scripts/conferir-qualidade.mjs`).
 - `pnpm links:check` — checagem manual de links externos (`scripts/conferir-links.mjs`, fora do CI).
 - O CI `verificar` executa toda a cadeia acima em cada PR. Publicação automática pela Cloudflare Pages ao mesclar na `main`.
