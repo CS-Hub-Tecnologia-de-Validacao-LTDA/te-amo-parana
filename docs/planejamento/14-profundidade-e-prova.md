@@ -1,6 +1,6 @@
 # 14. Profundidade e prova
 
-Versão de 15/12/2026. Plano seguinte ao [13c](13c-plano-avaliacao-15-12.md), escrito depois que os lotes 1 a 7 dele foram executados (PRs #104 a #124). O rumo geral está no [Norte](../NORTE.md); este arquivo diz o que vem agora e como saber que ficou pronto.
+Versão de 15/12/2026. Plano seguinte ao [13c](13c-plano-avaliacao-15-12.md), escrito depois que os lotes 1 a 7 dele foram executados (PRs #104 a #124). O rumo geral está no [Norte](../NORTE.md); este arquivo diz o que vem agora e por quê. **Para executar, comece por [14-execucao/README.md](14-execucao/README.md)**, com escopo, ordem, quadro de tarefas e o pronto de cada PR.
 
 ## Onde estamos (medição de 15/12/2026, main `ac77177`, `pnpm qualidade:check`)
 
@@ -38,7 +38,7 @@ Parar de crescer em número e fazer cada página provar o que diz: toda cidade p
 
 **Passos.**
 1. Regra 24 (ver [regras.md](regras.md)): todo PR que mexe em `src/data/` traz na descrição o que mudou, os números antes e depois, como foi conferido e o que ficou de fora.
-2. Completar por comentário a descrição dos PRs #118 e #119 com essas quatro partes, a partir de `trabalho/qualidade/2026-12-15/consequencias.csv` e dos commits.
+2. Completar por comentário a descrição dos PRs #118 e #119 com essas quatro partes, a partir de `trabalho/qualidade/consequencias.csv` e dos commits.
 3. Conferência independente de 1 em cada 3 (D10) também para o que o 13c gerou em lote: as 43 pesquisas do P4b, a pertinência do P3 e os 22 que saíram ou desceram de nível. Resultado gravado em `trabalho/qualidade/`.
 
 **Pronto quando.** Os PRs #118 e #119 têm descrição legível; a amostra de 1 em 3 está gravada, com o que deu certo e o que foi corrigido.

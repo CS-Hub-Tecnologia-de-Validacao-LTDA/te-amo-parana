@@ -2,7 +2,7 @@
 
 Versão 4 · 15/12/2026 · **frentes 01 a 12, série Higiene H1–H8 e Unificação Metodológica M1–M8 concluídas e no ar** (PRs #53 a #101): **381 de 399 cidades na rede** (`357 principais` + `24 regionais`), 322 lugares em 108 cidades, **1.882 referências distintas** (**1.490 pesquisas** + 392 outras fontes públicas; **2.116 vínculos** por cidade), **26 rotas**, **318 festas em 165 cidades**, **3 idiomas** (`/`, `/en/`, `/es/`), **dados abertos CC BY 4.0** (`/dados/`, com coluna `tipo`), **acessibilidade (critérios WCAG 2.1 AA + medição de contraste real + VLibras sob demanda)** e **LCP < 2,5 s em 8/8 páginas no 4G**. Passos de revisão editorial da Frente 13 (listas 01, 02a, 02b, 02c, 05, 06 e mapa) seguem como trabalho contínuo.
 
-Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. O estado de cada frente (concluída ou planejada) consta na tabela abaixo e os números correntes ficam em [00-estado-atual.md](00-estado-atual.md).
+Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. **Quem executa agora começa por [14-execucao/README.md](14-execucao/README.md).** O estado de cada frente (concluída ou planejada) consta na tabela abaixo e os números correntes ficam em [00-estado-atual.md](00-estado-atual.md).
 
 ## A aposta
 
@@ -30,8 +30,8 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **passos técnicos concluídos (1, 2, 10, 13–15b: PRs #92–#101); passos editoriais B/C/D/F contínuos** | #81, #88, #92–#101 |
 | 13b | Números do site: um número para cada coisa (obras, vínculos, cidades, rótulos, Erros 1–5) | [13b-numeros-do-site.md](13b-numeros-do-site.md) | **concluída (Erros 1 a 5 resolvidos e travados no CI)** | #91–#99, #101 |
 | 13c | Plano depois da avaliação de 15/12/2026: tipo nas contagens, rótulo da aula, pertinência, linhas temáticas, aviso regional, recorte Oeste e números da capa | [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md) | **executada (lotes 1 a 7, PRs #104 a #124)** | #102, #103, #104–#124 |
-| 14 | Profundidade e prova: segunda pesquisa nas 87 cidades no mínimo, rastro em todo PR, classificação completa e leituras que cruzam pesquisas | [14-profundidade-e-prova.md](14-profundidade-e-prova.md) | **planejada (próximo Norte)** | este PR |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53, #83, #101 |
+| 14 | Profundidade e prova: segunda pesquisa nas 87 cidades no mínimo, rastro em todo PR, classificação completa e leituras que cruzam pesquisas | [14-profundidade-e-prova.md](14-profundidade-e-prova.md) · execução em [14-execucao/](14-execucao/README.md) | **em execução (comece por 14-execucao/README.md)** | #125 |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10, D12, D13 e D15 decididas; D11 em formalização jurídica; D14 com rascunhos sem envio** | #53, #83, #101 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais (15/12/2026)** | #77, #101 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54, #101 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos (6 modelos)** | #73, #75, #101 |
