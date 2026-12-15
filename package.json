@@ -12,7 +12,7 @@
     "build": "vite build && node scripts/edicao.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/acessibilidade.test.mjs tests/atlas.test.mjs tests/busca.test.mjs tests/bussola.test.mjs tests/capa.test.mjs tests/festas.test.mjs tests/impressao.test.mjs tests/integracao.test.mjs tests/integrar-onda.test.mjs tests/integridade.test.mjs tests/logica-seguranca.test.mjs tests/lugares.test.mjs tests/passeios.test.mjs tests/quarto-ano.test.mjs tests/rede-gente.test.mjs tests/regras.test.mjs tests/velocidade-seo.test.mjs",
+    "test": "node --test tests/acessibilidade.test.mjs tests/atlas.test.mjs tests/busca.test.mjs tests/bussola.test.mjs tests/capa.test.mjs tests/festas.test.mjs tests/idiomas.test.mjs tests/impressao.test.mjs tests/integracao.test.mjs tests/integrar-onda.test.mjs tests/integridade.test.mjs tests/logica-seguranca.test.mjs tests/lugares.test.mjs tests/passeios.test.mjs tests/quarto-ano.test.mjs tests/rede-gente.test.mjs tests/regras.test.mjs tests/velocidade-seo.test.mjs",
     "test:seo": "node --test tests/seo.test.mjs tests/peso-bundle.test.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },

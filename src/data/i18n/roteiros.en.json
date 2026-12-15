@@ -1,0 +1,128 @@
+{
+  "linha-do-cafe-catedrais": {
+    "hashOriginal": "8af58309f9b0580b",
+    "nome": "Territorial Corridor 5 — Coffee & Railway North",
+    "subtitulo": "From Londrina to Maringá via Rolândia and Mandaguari: terra roxa (reddish-purple soil), railway, and modernism",
+    "descricao": "Territorial Corridor 5: connects Londrina's railway and modernist collections to memories of colonization and refuge in Rolândia, the coffee-growing formation of Mandaguari, and Maringá's garden-city plan.",
+    "tituloPasseio": "Along the coffee tracks",
+    "convite": "In Londrina, the old train station and bus terminal became museums. At each stop, discover what remained of the places where people waited for a departure. Maringá closes the trip.",
+    "pergunta": "What would you pack in your suitcase if you boarded at this station?"
+  },
+  "caminho-das-tropas": {
+    "hashOriginal": "67c309635b30b293",
+    "nome": "Territorial Corridor 2 — Caminho das Tropas (Drovers' Trail) & Campos Gerais",
+    "subtitulo": "From Lapa and Palmeira to Ponta Grossa, Carambeí, Castro, and Tibagi along the tropeiro (drovers') corridor",
+    "descricao": "Territorial Corridor 2: crosses the heritage-listed historic ensemble of Lapa, Ponte dos Papagaios in Palmeira, the sandstone formations and museums of Ponta Grossa, Parque Histórico de Carambeí, Castrolanda in Castro, and Cânion Guartelá (Guartelá Canyon) in Tibagi.",
+    "tituloPasseio": "High in the Campos Gerais",
+    "convite": "From Lapa to Guartelá, pause before the sandstones of Vila Velha. Then, compare the scale of the rocks with that of the windmill blades in Castrolanda.",
+    "pergunta": "If the rocks of Vila Velha had names given by you, what would they be called?"
+  },
+  "aguas-e-geopatrimonio": {
+    "hashOriginal": "339840b2b5b0b06f",
+    "nome": "Waters & Geoheritage: From the Karst to the Falls",
+    "subtitulo": "Limestone cave, 300-million-year-old sandstones, canyons, and monumental waterfalls",
+    "descricao": "Crosses Paraná's geological diversity from east to west across the three plateaus: the Karst Aquifer at Gruta do Bacaetava, the sandstones and sinkholes (furnas) of the Escarpa Devoniana (Devonian Escarpment) in Ponta Grossa, Salto São Francisco (196 m), Lago Municipal de Cascavel, and ending at Cataratas do Iguaçu (Iguaçu Falls).",
+    "tituloPasseio": "Where the water flows",
+    "convite": "From the cave in Colombo to the mist of the Falls, collect the sounds water makes when crossing rock, falling from an edge, or resting in a lake.",
+    "pergunta": "Write three words for three water sounds."
+  },
+  "terra-de-todas-as-gentes": {
+    "hashOriginal": "159ac88aa9bb88f3",
+    "nome": "Land of All Peoples of Paraná",
+    "subtitulo": "Poles, Venetians, Dutch, Japanese, Ukrainians, Swabians, migrants, and Arabs",
+    "descricao": "Follows a continuous east–west axis through Paraná's human mosaic: Colônia Murici and Bosque do Papa (Poles), Praça do Japão (Nikkei), Santa Felicidade (Italians), Carambeí (Dutch), Prudentópolis (Ukrainians), Entre Rios (Swabians), Praça do Migrante in Cascavel, and Mesquita Omar (Omar Mosque) in Foz.",
+    "tituloPasseio": "What travels with us",
+    "convite": "A log house, a church dome, a square. What memories of other places did people rebuild in Paraná?",
+    "pergunta": "Which place in Paraná reminds you of a distant place? Why?"
+  },
+  "memoria-negra-parana": {
+    "hashOriginal": "f00ebb0fe4621084",
+    "nome": "Black Memory in Paraná — Reading, Public Landmarks & Collections",
+    "subtitulo": "Historic Black clubs, brotherhoods, public museums, and university collections (Law 10.639/2003)",
+    "descricao": "An itinerary of historical reading and ethical visitation to public landmarks and museums linked to the Black presence in Paraná — including the \"Personalidades Negras\" (Black Personalities) series at Museu Municipal Atílio Rocco (São José dos Pinhais), Igreja do Rosário and Sociedade 13 de Maio (Curitiba), Igreja de São Benedito (Antonina), Clube 13 de Maio (Ponta Grossa), the memory of AROL (Londrina), and Casa Luanda (Maringá).",
+    "tituloPasseio": "Places of Black memory",
+    "convite": "In Curitiba, look for the name of Igreja do Rosário. In Londrina, learn about the AROL school in Dr. Oscar's album. Who preserved the images that reached us?",
+    "pergunta": "Which name from the AROL album deserves to be remembered at your school?"
+  },
+  "povos-indigenas-acervos": {
+    "hashOriginal": "5986298cf15d532c",
+    "nome": "Indigenous Peoples — Reading, Collections & Public Museums (Law 11.645)",
+    "subtitulo": "Kaingang, Guarani, and Xetá through public museums, universities, and landscapes",
+    "descricao": "An educational and documentary itinerary dedicated to the Guarani, Kaingang, Xetá, and sambaqui (shell-mound) peoples through university and public museums (MAE-UFPR in Paranaguá, MUPA in Curitiba, Museu Visconde de Guarapuava, and Museu Histórico de Londrina), Museu de Arte Indígena (MAI — a private museum open to visitors in Curitiba), and the documentary reading landmark in Peabiru.",
+    "tituloPasseio": "Who tells this story?",
+    "convite": "Between Paranaguá and Londrina, read the museum captions. Look for the name of the people, the authorship, and the words of those who produced the object.",
+    "pergunta": "What would you ask the person who made the piece?"
+  },
+  "rota-do-oeste-br277": {
+    "hashOriginal": "af9b25f4cff35f3c",
+    "nome": "BR-277 Crossing: From the Capital to the Triple Frontier",
+    "subtitulo": "Curitiba → Ponta Grossa → Guarapuava → Cascavel → Foz do Iguaçu",
+    "descricao": "Turns the state's main highway corridor into a scenic trip with strategic stops for rest and discovery: from Jardim Botânico de Curitiba to the sandstones of Vila Velha, Parque do Lago de Guarapuava, the Cathedral and Lake of Cascavel, closing at Itaipu and the Marco das Três Fronteiras (Triple Frontier Landmark).",
+    "tituloPasseio": "From Curitiba to the border",
+    "convite": "The Jardim Botânico greenhouse is at the beginning. On the other side of the state, two rivers meet. Between them, set aside time for the rocks of Vila Velha and the lake in Cascavel.",
+    "pergunta": "What change in the landscape would make you ask to stop?"
+  },
+  "sabores-vinho-cafe-malte": {
+    "hashOriginal": "e65a12895a34d63f",
+    "nome": "Flavors of Paraná: Wine, Coffee, Malt & Frontier",
+    "subtitulo": "Municipal markets, wine-growing colonies, Capital of Malt, and trinational cuisines",
+    "descricao": "Maps Paraná at the table across four complementary axes: the colonial wines of São José dos Pinhais and Colombo and the Mercado Municipal de Curitiba; the coffee and cultural scene of Londrina and Maringá; the Capital of Malt in Guarapuava; and the Arab, Latin, and everyday flavors of Foz do Iguaçu.",
+    "tituloPasseio": "Paraná at the table",
+    "convite": "Start at a market stall. From Colombo to Foz, choose a region and ask about an ingredient found only there.",
+    "pergunta": "Write down the name of the person who taught you a recipe and the ingredient that makes the difference."
+  },
+  "fe-e-arquitetura-parana": {
+    "hashOriginal": "fa10c4c379b458e7",
+    "nome": "Faith & Sacred Architecture in Paraná",
+    "subtitulo": "From Neo-Gothic and 20th-century wood to the Ukrainian Byzantine rite, Buddhism, and Brutalism",
+    "descricao": "Connects seven emblematic temples of faith and architecture in Paraná: from Catedral Basílica de Curitiba to Catedral Sant'Ana (Ponta Grossa), Igreja de São Josafat (Ukrainian Byzantine rite, Prudentópolis), Catedral Nossa Senhora de Belém (Guarapuava), Igreja do Lago (20th-century wood, Cascavel), Templo Budista Chen Tien (Chen Tien Buddhist Temple), and Catedral Nossa Senhora de Guadalupe (Foz do Iguaçu).",
+    "tituloPasseio": "Towers on the horizon",
+    "convite": "A church by the lake, a dome in Prudentópolis, a temple in Foz. Choose a city and discover where the building is first seen from.",
+    "pergunta": "Trace the outline of a tower without lifting your pencil from the paper."
+  },
+  "porto-serra-do-mar": {
+    "hashOriginal": "23c3ba38b2504014",
+    "nome": "Territorial Corridor 1 — Port & Serra do Mar: From Graciosa to Ilha do Mel",
+    "subtitulo": "Descent of the Serra do Mar through Morretes and Antonina to Paranaguá, Ilha do Mel, and Superagui (Phase 2)",
+    "descricao": "Connects the capital to the coast via Estrada da Graciosa (PR-410), passing by the Rio Nhundiaquara in Morretes (Cachaça GI 2023), the IPHAN heritage ensemble in Antonina, MAE-UFPR and Rua da Praia in Paranaguá, Fortaleza da Ilha do Mel, and Parque Nacional do Superagui (1989).",
+    "tituloPasseio": "From the mountains to the quay",
+    "convite": "Estrada da Graciosa winds down among the trees. In Antonina, look for the station. In Paranaguá, follow with your eyes the facades that the Itiberê turns upside down.",
+    "pergunta": "What color did the Itiberê give back to the houses on Rua da Praia?"
+  },
+  "caminhos-do-peabiru-leitura": {
+    "hashOriginal": "f2cce3d45f902d98",
+    "nome": "Territorial Corridor 3 — Caminhos do Peabiru (Peabiru Trails): Reading, Memory & Collections",
+    "subtitulo": "Statewide backbone in reading and research mode (Law 21.046/2022 · Decree 8.025/2024 · 84 municipalities in the decree, 92 participating in 2025)",
+    "descricao": "Follows the East–West backbone associated with the Caminhos do Peabiru (Intangible Cultural Heritage under State Law 21.046/2022), connecting public museums from the coast, the capital, Campos Gerais, Peabiru, Campo Mourão, Guaíra, and Foz do Iguaçu.",
+    "tituloPasseio": "The Peabiru trails",
+    "convite": "Explore the collections from the coast to the west and compare the clues of the Indigenous trails. What can a map show, and what remains in the narratives?",
+    "pergunta": "Write down a clue from the map and a question it left open."
+  },
+  "noroeste-mata-e-rio": {
+    "hashOriginal": "484675727160171f",
+    "nome": "Northwest, from the urban forest to the Paraná River",
+    "subtitulo": "Labor, urban layout, and life along the banks",
+    "descricao": "Compare the forest that remains in Cianorte with the town centers of Umuarama, Paranavaí, and Loanda. At the final stops, examine the role of ports and canoes. Who worked to open up these cities, and who depends on the river today?",
+    "tituloPasseio": "When the river becomes the horizon",
+    "convite": "Squares, forests, and ports of the Northwest. Investigate how the river's presence changes labor and the layout of the cities.",
+    "pergunta": "What job would cease to exist here if the river changed course?"
+  },
+  "vale-ivai-terra-trabalho": {
+    "hashOriginal": "7c4f9ea05d28f060",
+    "nome": "Vale do Ivaí (Ivaí Valley), land and labor",
+    "subtitulo": "From the yerba mate groves of Pitanga to the valley squares and the urban landscape of Apucarana",
+    "descricao": "In Pitanga, investigate the uses of the forest. Compare the names and monuments of the squares in Manoel Ribas, Ivaiporã, and São João do Ivaí. Finish with a comparison between the valley and Apucarana, in Territorial Corridor 5. Which stories about land tenure appear in the sources, and which are left out of the tributes?",
+    "tituloPasseio": "Who built the square?",
+    "convite": "From Pitanga to Apucarana, read the landscape of each square. Which forms of labor appear in the monuments, and which were left out?",
+    "pergunta": "Who would you build a monument for in this square?"
+  },
+  "conhecendo-o-parana": {
+    "hashOriginal": "256a8057d91fa782",
+    "nome": "Getting to Know Paraná",
+    "subtitulo": "From the coast to the north, across rivers, grasslands, and railways",
+    "descricao": "Start in Paranaguá. Pass through Curitiba, São Mateus do Sul, Guarapuava, Ponta Grossa, Castro, and Tibagi to Londrina. At each stop, record a means of movement, a form of labor, and a question the monument leaves open. Compare the historical routes with the current layout. To expand research beyond the atlas network, locate Tamarana and Santo Inácio on a political map of the state.",
+    "tituloPasseio": "Paraná through the window",
+    "convite": "Leave the historic townhouses of Paranaguá, step aboard the steamship Pery through photography, and arrive at the tracks of Londrina. Eight places to investigate how people traveled.",
+    "pergunta": "Choose a window. What could be seen from it when the journey began?"
+  }
+}

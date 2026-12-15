@@ -1,0 +1,128 @@
+{
+  "linha-do-cafe-catedrais": {
+    "hashOriginal": "8af58309f9b0580b",
+    "nome": "Eje territorial 5 — Norte del Café y Ferrocarril",
+    "subtitulo": "De Londrina a Maringá pasando por Rolândia y Mandaguari: terra roxa (tierra roja), ferrocarril y modernismo",
+    "descricao": "Eje territorial 5: conecta los acervos ferroviarios y modernistas de Londrina con las memorias de colonización y refugio en Rolândia, la formación cafetalera de Mandaguari y el plan de ciudad jardín de Maringá.",
+    "tituloPasseio": "Por los rieles del café",
+    "convite": "En Londrina, la antigua estación de tren y la terminal de autobuses se convirtieron en museos. En cada parada, descubra qué quedó de los lugares donde se esperaba una partida. Maringá cierra el viaje.",
+    "pergunta": "¿Qué llevaría en la maleta si embarcara en esta estación?"
+  },
+  "caminho-das-tropas": {
+    "hashOriginal": "67c309635b30b293",
+    "nome": "Eje territorial 2 — Caminho das Tropas y Campos Gerais",
+    "subtitulo": "De Lapa y Palmeira a Ponta Grossa, Carambeí, Castro y Tibagi por el eje tropero",
+    "descricao": "Eje territorial 2: atraviesa el conjunto patrimonial protegido de Lapa, el Ponte dos Papagaios en Palmeira, las areniscas y museos de Ponta Grossa, el Parque Histórico de Carambeí, Castrolanda en Castro y el Cânion Guartelá (Cañón Guartelá) en Tibagi.",
+    "tituloPasseio": "En lo alto de los Campos Gerais",
+    "convite": "De Lapa al Guartelá, deténgase ante las areniscas de Vila Velha. Después, compare la escala de las piedras con la de las aspas del molino de Castrolanda.",
+    "pergunta": "Si las piedras de Vila Velha llevaran nombres elegidos por usted, ¿cómo se llamarían?"
+  },
+  "aguas-e-geopatrimonio": {
+    "hashOriginal": "339840b2b5b0b06f",
+    "nome": "Aguas y Geopatrimonio: Del Karst a las Cataratas",
+    "subtitulo": "Cueva caliza, areniscas de 300 millones de años, cañones y saltos monumentales",
+    "descricao": "Atraviesa la diversidad geológica de Paraná de este a oeste por las tres mesetas: el Acuífero Karst en la Gruta do Bacaetava, las areniscas y furnas (dolinas) de la Escarpa Devoniana en Ponta Grossa, el Salto São Francisco (196 m), el Lago Municipal de Cascavel y el cierre en las Cataratas do Iguaçu (Cataratas del Iguazú).",
+    "tituloPasseio": "Por donde pasa el agua",
+    "convite": "Desde la gruta de Colombo hasta la bruma de las Cataratas, coleccione los sonidos que hace el agua al atravesar la roca, caer por un borde o reposar en un lago.",
+    "pergunta": "Escriba tres palabras para tres sonidos del agua."
+  },
+  "terra-de-todas-as-gentes": {
+    "hashOriginal": "159ac88aa9bb88f3",
+    "nome": "Tierra de Todas las Gentes de Paraná",
+    "subtitulo": "Polacos, vénetos, neerlandeses, japoneses, ucranianos, suabos, migrantes y árabes",
+    "descricao": "Recorre en un eje continuo este–oeste el mosaico humano de Paraná: Colônia Murici y Bosque do Papa (polacos), Praça do Japão (nikkeis), Santa Felicidade (italianos), Carambeí (neerlandeses), Prudentópolis (ucranianos), Entre Rios (suabos), Praça do Migrante en Cascavel y Mesquita Omar (Mezquita Omar) en Foz.",
+    "tituloPasseio": "Lo que viaja con nosotros",
+    "convite": "Una casa de troncos, la cúpula de una iglesia, una plaza. ¿Qué recuerdos de otros lugares reconstruyó la gente en Paraná?",
+    "pergunta": "¿Qué lugar de Paraná recuerda a un lugar lejano? ¿Por qué?"
+  },
+  "memoria-negra-parana": {
+    "hashOriginal": "f00ebb0fe4621084",
+    "nome": "Memoria Negra en Paraná — Lectura, Hitos Públicos y Acervos",
+    "subtitulo": "Clubes negros históricos, cofradías, museos públicos y acervos universitarios (Ley 10.639/2003)",
+    "descricao": "Recorrido de lectura histórica y visita ética a hitos públicos y museos vinculados a la presencia negra en Paraná — incluyendo la serie \"Personalidades Negras\" del Museu Municipal Atílio Rocco (São José dos Pinhais), la Igreja do Rosário y la Sociedade 13 de Maio (Curitiba), la Igreja de São Benedito (Antonina), el Clube 13 de Maio (Ponta Grossa), la memoria de la AROL (Londrina) y la Casa Luanda (Maringá).",
+    "tituloPasseio": "Lugares de la memoria negra",
+    "convite": "En Curitiba, busque el nombre de la Igreja do Rosário. En Londrina, conozca la escuela de la AROL en el álbum del Dr. Oscar. ¿Quién guardó las imágenes que llegaron hasta nosotros?",
+    "pergunta": "¿Qué nombre del álbum de la AROL merece ser recordado en su escuela?"
+  },
+  "povos-indigenas-acervos": {
+    "hashOriginal": "5986298cf15d532c",
+    "nome": "Pueblos Indígenas — Lectura, Acervos y Museos Públicos (Ley 11.645)",
+    "subtitulo": "Kaingang, Guaraní y Xetá a través de museos públicos, universidades y paisajes",
+    "descricao": "Recorrido educativo y documental dedicado a la presencia Guaraní, Kaingang, Xetá y de los pueblos sambaquieros por medio de museos universitarios y públicos (MAE-UFPR en Paranaguá, MUPA en Curitiba, Museu Visconde de Guarapuava y Museu Histórico de Londrina), del Museu de Arte Indígena (MAI — museo privado abierto a visitas en Curitiba) y del hito de lectura documental en Peabiru.",
+    "tituloPasseio": "¿Quién cuenta esta historia?",
+    "convite": "Entre Paranaguá y Londrina, lea las leyendas de los museos. Busque el nombre del pueblo, la autoría y las palabras de quien produjo el objeto.",
+    "pergunta": "¿Qué le preguntaría a quien hizo la pieza?"
+  },
+  "rota-do-oeste-br277": {
+    "hashOriginal": "af9b25f4cff35f3c",
+    "nome": "Travesía de la BR-277: De la Capital a las Tres Fronteras",
+    "subtitulo": "Curitiba → Ponta Grossa → Guarapuava → Cascavel → Foz do Iguaçu",
+    "descricao": "Transforma el principal corredor vial del estado en un viaje panorámico con paradas estratégicas de descanso y descubrimiento: del Jardim Botânico de Curitiba a las areniscas de Vila Velha, el Parque do Lago de Guarapuava, la Catedral y el Lago de Cascavel, cerrando en Itaipu y en el Marco das Três Fronteiras (Hito de las Tres Fronteras).",
+    "tituloPasseio": "De Curitiba a la frontera",
+    "convite": "El invernadero del Jardim Botânico está al comienzo. Al otro lado del estado, dos ríos se encuentran. Entre ambos, reserve tiempo para las piedras de Vila Velha y el lago de Cascavel.",
+    "pergunta": "¿Qué cambio en el paisaje haría que pidiera detenerse?"
+  },
+  "sabores-vinho-cafe-malte": {
+    "hashOriginal": "e65a12895a34d63f",
+    "nome": "Sabores de Paraná: Vino, Café, Malta y Frontera",
+    "subtitulo": "Mercados municipales, colonias vitivinícolas, Capital de la Malta y cocinas trinacionales",
+    "descricao": "Mapea Paraná en la mesa en cuatro ejes complementarios: los vinos coloniales de São José dos Pinhais y Colombo y el Mercado Municipal de Curitiba; el café y la escena cultural de Londrina y Maringá; la Capital de la Malta en Guarapuava; y los sabores árabes, latinos y populares de Foz do Iguaçu.",
+    "tituloPasseio": "Paraná en la mesa",
+    "convite": "Comience en un puesto de mercado. De Colombo a Foz, elija una región y pregunte por un ingrediente que solo se encuentra allí.",
+    "pergunta": "Anote el nombre de quien le enseñó una receta y el ingrediente que marca la diferencia."
+  },
+  "fe-e-arquitetura-parana": {
+    "hashOriginal": "fa10c4c379b458e7",
+    "nome": "Fe y Arquitectura Sacra en Paraná",
+    "subtitulo": "Del neogótico y la madera del siglo XX al rito bizantino-ucraniano, el budismo y el brutalismo",
+    "descricao": "Conecta siete templos emblemáticos de fe y arquitectura en Paraná: desde la Catedral Basílica de Curitiba hasta la Catedral Sant'Ana (Ponta Grossa), la Igreja de São Josafat (rito bizantino-ucraniano, Prudentópolis), la Catedral Nossa Senhora de Belém (Guarapuava), la Igreja do Lago (madera del siglo XX, Cascavel), el Templo Budista Chen Tien y la Catedral Nossa Senhora de Guadalupe (Foz do Iguaçu).",
+    "tituloPasseio": "Torres en el horizonte",
+    "convite": "Una iglesia a orillas del lago, una cúpula en Prudentópolis, un templo en Foz. Elija una ciudad y descubra desde dónde se ve el edificio por primera vez.",
+    "pergunta": "Trace el contorno de una torre sin levantar el lápiz del papel."
+  },
+  "porto-serra-do-mar": {
+    "hashOriginal": "23c3ba38b2504014",
+    "nome": "Eje territorial 1 — Puerto y Serra do Mar: De la Graciosa a la Ilha do Mel",
+    "subtitulo": "Descenso de la Serra do Mar por Morretes y Antonina hasta Paranaguá, Ilha do Mel y Superagui (Fase 2)",
+    "descricao": "Conecta la capital con el litoral por la Estrada da Graciosa (PR-410), pasando por el Rio Nhundiaquara en Morretes (IG Cachaça 2023), el conjunto IPHAN de Antonina, el MAE-UFPR y la Rua da Praia en Paranaguá, la Fortaleza da Ilha do Mel y el Parque Nacional do Superagui (1989).",
+    "tituloPasseio": "De la sierra al muelle",
+    "convite": "La Graciosa desciende entre los árboles. En Antonina, busque la estación. En Paranaguá, siga con la mirada las fachadas que el Itiberê pone boca abajo.",
+    "pergunta": "¿Qué color devolvió el Itiberê a las casas de la Rua da Praia?"
+  },
+  "caminhos-do-peabiru-leitura": {
+    "hashOriginal": "f2cce3d45f902d98",
+    "nome": "Eje territorial 3 — Caminhos do Peabiru (Caminos del Peabiru): Lectura, Memoria y Acervos",
+    "subtitulo": "Columna vertebral estatal en modo lectura e investigación (Ley 21.046/2022 · Decreto 8.025/2024 · 84 municipios en el decreto, 92 adheridos en 2025)",
+    "descricao": "Acompaña la columna vertebral Este–Oeste asociada a los Caminhos do Peabiru (Patrimonio Cultural Inmaterial por la Ley Estatal 21.046/2022), conectando museos públicos del litoral, la capital, Campos Gerais, Peabiru, Campo Mourão, Guaíra y Foz do Iguaçu.",
+    "tituloPasseio": "Los caminos del Peabiru",
+    "convite": "Recorra los acervos de la costa al oeste y compare las pistas de los caminos indígenas. ¿Qué logra mostrar un mapa y qué queda en las narrativas?",
+    "pergunta": "Anote una pista del mapa y una pregunta que dejó abierta."
+  },
+  "noroeste-mata-e-rio": {
+    "hashOriginal": "484675727160171f",
+    "nome": "Noroeste, del bosque urbano al río Paraná",
+    "subtitulo": "Trabajo, trazado de las ciudades y vida en las riberas",
+    "descricao": "Compare el bosque que permanece en Cianorte con los centros de Umuarama, Paranavaí y Loanda. En las últimas paradas, examine el papel de los puertos y las canoas. ¿Quién trabajó para abrir estas ciudades y quién depende hoy del río?",
+    "tituloPasseio": "Cuando el río se vuelve horizonte",
+    "convite": "Plazas, bosques y puertos del Noroeste. Investigue cómo la presencia del río cambia el trabajo y el trazado de las ciudades.",
+    "pergunta": "¿Qué trabajo dejaría de existir aquí si el río cambiara de curso?"
+  },
+  "vale-ivai-terra-trabalho": {
+    "hashOriginal": "7c4f9ea05d28f060",
+    "nome": "Vale do Ivaí (Valle del Ivaí), tierra y trabajo",
+    "subtitulo": "Del yerbal de Pitanga a las plazas del valle y al paisaje urbano de Apucarana",
+    "descricao": "En Pitanga, investigue los usos del bosque. Compare los nombres y monumentos de las plazas de Manoel Ribas, Ivaiporã y São João do Ivaí. Termine con una comparación entre el valle y Apucarana, en el Eje territorial 5. ¿Qué historias sobre la tenencia de la tierra aparecen en las fuentes y cuáles quedan fuera de los homenajes?",
+    "tituloPasseio": "¿Quién hizo la plaza?",
+    "convite": "De Pitanga a Apucarana, lea el paisaje de cada plaza. ¿Qué trabajos aparecen en los monumentos y cuáles quedaron fuera?",
+    "pergunta": "¿Para quién haría un monumento en esta plaza?"
+  },
+  "conhecendo-o-parana": {
+    "hashOriginal": "256a8057d91fa782",
+    "nome": "Conociendo Paraná",
+    "subtitulo": "Del litoral al norte, por ríos, campos y ferrocarriles",
+    "descricao": "Parta de Paranaguá. Pase por Curitiba, São Mateus do Sul, Guarapuava, Ponta Grossa, Castro y Tibagi hasta Londrina. En cada parada, registre un medio de circulación, un trabajo y una pregunta que el monumento deja abierta. Compare los caminos históricos con el trazado actual. Para ampliar la investigación fuera de la red del atlas, ubique Tamarana y Santo Inácio en un mapa político del estado.",
+    "tituloPasseio": "Paraná por la ventana",
+    "convite": "Salga del caserío de Paranaguá, suba a bordo del vapor Pery a través de la fotografía y llegue a los rieles de Londrina. Ocho lugares para investigar cómo se viajaba.",
+    "pergunta": "Elija una ventana. ¿Qué se veía desde ella cuando comenzaba el viaje?"
+  }
+}

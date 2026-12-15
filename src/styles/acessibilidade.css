@@ -43,10 +43,15 @@
   text-decoration: underline;
 }
 
-.barra-a11y button[aria-pressed='true'] {
+.barra-a11y button[aria-pressed='true'],
+.barra-a11y a[aria-current='page'] {
   background: #ffcc80;
   color: #0b2c25;
   border-color: #ffcc80;
+}
+
+.barra-a11y-idiomas {
+  margin-left: 0.25rem;
 }
 
 .barra-a11y :focus-visible {
