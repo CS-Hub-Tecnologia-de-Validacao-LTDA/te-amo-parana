@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Andirá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Barra do Jacaré",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Borrazópolis",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Califórnia",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Faxinal",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Grandes Rios",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Ivaiporã"
+  },
+  {
+    "cidade": "Japira",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Ibaiti"
+  },
+  {
+    "cidade": "Kaloré",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Leópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Miraselva",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Londrina"
+  }
+]

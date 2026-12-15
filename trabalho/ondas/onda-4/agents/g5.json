@@ -1,0 +1,79 @@
+[
+  {
+    "cidade": "Sertaneja",
+    "leitura_cidade": "O único levantamento aproveitável localizado para Sertaneja é a documentação territorial do IBGE, que registra a origem do núcleo colonial em 1945 em terras de Cornélio Procópio, no antigo Sertão do Paranapanema, com colonizadores vindos principalmente de São Paulo e Minas Gerais. Emancipado em 1951 após ser elevado a distrito em 1947, o município recebeu o topônimo Sertaneja ('cidade do sertão') em razão das densas florestas originais. Os demais candidatos disponíveis tratavam apenas da música sertaneja enquanto gênero musical e foram descartados, mantendo pendência de novas pesquisas acadêmicas sobre o município.",
+    "pendencias": [
+      "Pesquisa insuficiente para completar 2 trabalhos municipais (apenas 1 trabalho aproveitável: IBGE, s.d.). Os outros dois candidatos da BDTD (Terra, 2007; Silva, 2018) analisam a música sertaneja como gênero musical e foram descartados por não tratarem do município de Sertaneja (PR)."
+    ],
+    "pergunta_estudo": "Como a chegada de colonizadores paulistas e mineiros ao antigo Sertão do Paranapanema, a partir de 1945, transformou a área de florestas densas no município de Sertaneja?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Sertaneja (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o levantamento do IBGE, o núcleo colonial de Sertaneja teve início em 1945 em terras pertencentes a Cornélio Procópio, no então chamado Sertão do Paranapanema, atraindo colonizadores oriundos em sua maioria de São Paulo e Minas Gerais pela fertilidade do solo. O local era primitivamente coberto por densas florestas, o que originou o topônimo Sertaneja ('cidade do sertão'). O povoado foi elevado a distrito administrativo em 1947 e à categoria de município em 1951, desmembrado de Cornélio Procópio.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sertaneja.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Uraí",
+    "leitura_cidade": "As pesquisas de Ana Claudia Silva Almeida, Cleuza Batista de Oliveira e do IBGE mostram como Uraí se formou a partir da Colônia Pirianito, iniciada em 1936 por colonos japoneses ligados à Companhia Nambei Tochi Kabushiri Kaisha em terras então pertencentes a Assaí, tornando-se município autônomo em 1947. Os estudos destacam a contribuição dos imigrantes japoneses para a agricultura local e os desafios recentes da agricultura familiar, registrando a resistência de produtores que permanecem no campo, como no distrito de Cruzeiro do Norte. O levantamento do IBGE aponta ainda que a denominação Uraí foi escolhida em referência a uma planta ligada aos povos Guarani que habitavam originalmente a região.",
+    "pendencias": [
+      "O trabalho de Yoshikazu Yamochi (1991) cita Uraí no título, mas o trecho de resumo disponível na BDTD está truncado e aborda apenas o processo migratório no Norte do Paraná e em regiões de São Paulo, permanecendo classificado como complementar."
+    ],
+    "pergunta_estudo": "De que maneira a colonização japonesa na antiga Colônia Pirianito e a resistência da agricultura familiar no distrito de Cruzeiro do Norte moldaram o espaço rural de Uraí?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Almeida, Ana Claudia Silva. O papel dos imigrantes japoneses na agricultura do norte do Paraná : o caso dos municípios de Assaí, Marialva e Uraí (2015). UEM.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Área rural de Uraí (agricultura e imigração japonesa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a chegada de imigrantes japoneses ao Brasil e a aquisição de pequenas propriedades rurais no norte do Paraná, conferindo nova dinâmica às localidades receptoras. A pesquisa identifica e analisa especificamente a influência desses imigrantes nas áreas rurais e sua contribuição para a agricultura nos municípios de Assaí, Marialva e Uraí. Para isso, utiliza dados quantitativos sobre as propriedades rurais coletados junto ao instituto paranaense de assistência técnica e extensão rural.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_40ef096ea77e07758752ad44601e8223"
+      },
+      {
+        "cr": "Oliveira, Cleuza Batista de. Produção familiar e formas de permanência no campo : distrito de Cruzeiro do Norte - Uraí/PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Distrito de Cruzeiro do Norte (Uraí)",
+        "s": "pronto",
+        "tx": "O estudo investiga a agricultura familiar no distrito de Cruzeiro do Norte, em Uraí, diante das políticas de modernização conservadora voltadas principalmente a médios e grandes proprietários. Na região de Uraí, a manutenção da estrutura agrária somada a juros altos, falta de crédito, escassez de subsídios e restrições de acesso a tecnologias impulsionou uma intensa migração rural-urbana. Ainda assim, a pesquisa registra a resistência de agricultores familiares que permaneceram na terra, sustentados por fatores como suas raízes agrárias e a aposta na produção agrícola familiar.",
+        "u": "https://repositorio.uel.br/items/f016d76d-fe93-4593-a04f-57bf60ef7684"
+      },
+      {
+        "cr": "IBGE. Uraí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, as terras de Uraí pertenciam à Companhia Nambei Tochi Kabushiri Kaisha e integravam Assaí quando, em maio de 1936, colonos japoneses liderados por Manjiro Watanabe fundaram a Colônia Pirianito. Em 1943, a colônia tornou-se distrito administrativo de Assaí já com o nome de Uraí e, em 1947, alcançou autonomia municipal. Os primeiros moradores escolheram o nome Uraí em alusão a uma planta conhecida pelos antigos habitantes Guarani da região, da qual extraíam o curare usado em flechas e lanças.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/urai.pdf"
+      },
+      {
+        "cr": "Yamochi, Yoshikazu. Imigração japonesa: ontem e hoje o exemplo dos japoneses da comunidade Nikkei de UraÍ (PR - Brasil) (1991). USP.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "Comunidade Nikkei de Uraí",
+        "s": "complementar",
+        "tx": "A pesquisa insere-se na compreensão do processo migratório japonês para o Norte do Paraná, tomando como exemplo no título a comunidade Nikkei de Uraí. Conforme o trecho de resumo disponível, o estudo baseia-se em sondagens em colônias e comunidades japonesas das regiões Noroeste e Alta Paulista, no estado de São Paulo, e em pesquisas realizadas nas colônias e comunidades do Norte do Paraná.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_5f16a9bbd1d9614eace55ea78716bcc9"
+      }
+    ]
+  }
+]

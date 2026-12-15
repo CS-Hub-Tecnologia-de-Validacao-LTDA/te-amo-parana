@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Nova Santa Bárbara",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Novo Itacolomi",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Pitangueiras",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Prado Ferreira",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Quatiguá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Salto do Itararé",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Wenceslau Braz"
+  },
+  {
+    "cidade": "Santa Cecília do Pavão",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Santana do Itararé",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Wenceslau Braz"
+  },
+  {
+    "cidade": "Santo Antônio do Paraíso",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "São Sebastião da Amoreira",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  }
+]

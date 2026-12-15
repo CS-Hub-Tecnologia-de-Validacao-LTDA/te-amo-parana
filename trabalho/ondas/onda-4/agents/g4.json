@@ -1,0 +1,334 @@
+[
+  {
+    "cidade": "Nova Santa Bárbara",
+    "leitura_cidade": "Segundo o levantamento do IBGE (s.d.), Nova Santa Bárbara formou-se na década de 1940 na área conhecida como Água do Sabiá, onde a abertura da estrada estadual do Cerne impulsionou comércios de apoio a safristas de porcos e tropeiros antes do loteamento de 1947. Já a pesquisa de Coaracy Eleutério da Luz (2015) analisa o município junto a São Jerônimo da Serra sob a ótica da geografia cultural, destacando a diversidade de componentes naturais e culturais da paisagem como potencial turístico diante de uma dinâmica socioeconômica pouco expressiva.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a abertura da estrada do Cerne e os antigos pousos de tropeiros em Água do Sabiá se relacionam com as paisagens culturais e naturais estudadas hoje em Nova Santa Bárbara?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Luz, Coaracy Eleutério da. A percepção da paisagem turística em São Jerônimo da Serra e Nova Santa Bárbara : uma reflexão a partir da geografia cultural (2015). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa os municípios de Nova Santa Bárbara e São Jerônimo da Serra, na região do Norte Pioneiro Paranaense, caracterizados por baixo dinamismo socioeconômico ao longo deste século. A partir da geografia cultural e da categoria de paisagem, o estudo interpreta a diversidade de elementos naturais e culturais locais para identificar o potencial turístico dos municípios analisados.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_cd02e2da575b84b4303623e4e1691f0d"
+      },
+      {
+        "cr": "IBGE. Nova Santa Bárbara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Água do Sabiá e Estrada do Cerne",
+        "s": "pronto",
+        "tx": "A partir de 1940, a gleba Santa Bárbara Congonhas, conhecida como Água do Sabiá e adquirida majoritariamente pela família Couto de Camargo, passou a ser desmatada para a abertura da estrada estadual do Cerne, servindo de pouso para safristas de porcos e tropeiros. Em 1943 instalou-se o primeiro comércio, pertencente a José Kunisiki, e em 1947 o topógrafo Edson Gonçalves Palhano demarcou o loteamento, ano em que também foram erguidos o primeiro cruzeiro e celebrada a primeira missa. Com a conclusão da estrada em 1948, a localidade já apresentava feição urbana com seus primeiros moradores.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novasantabarbara.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Novo Itacolomi",
+    "leitura_cidade": "A ficha histórica do IBGE (s.d.) registra a chegada de famílias mineiras a partir de 1947, lideradas por Adelino de Mello Franco e pioneiros vindos de Bom Jardim de Minas, até a construção do cruzeiro e da primeira igreja em 1952 no local da atual Matriz de Novo Itacolomi. No campo do planejamento urbano, Osmani Jurandyr Vicente Junior (2024) analisa o impacto e a aplicabilidade do Plano Diretor Municipal em Novo Itacolomi e Jardim Olinda, apontando diferenças socioeconômicas ligadas à localização geográfica e dificuldades comuns na captação de recursos. Complementarmente, Robson Rogério Rego (2024) estuda topônimos de acidentes físico-geográficos na Mesorregião Norte Central, na qual o município está inserido, relacionando os nomes ao ambiente físico e ao ciclo do café.",
+    "pendencias": [
+      "Escopo regional em Rego (2024): \"Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente\""
+    ],
+    "pergunta_estudo": "Que marcas da chegada dos pioneiros mineiros e das regras do Plano Diretor podem ser observadas na organização atual da cidade de Novo Itacolomi?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Vicente Junior, Osmani Jurandyr. Análise do impacto do plano diretor em municípios com pouca população : um estudo de caso nos municípios de Jardim Olinda e Novo Itacolomi - PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo compara os municípios de pouca população de Jardim Olinda (Noroeste Paranaense) e Novo Itacolomi (Norte Central Paranaense) para avaliar o impacto da elaboração e da aplicabilidade do Plano Diretor Municipal quatro anos após sua implementação. Os resultados indicam que a localização geográfica gerou distinções sobretudo no aspecto socioeconômico, embora ambos enfrentem dificuldades semelhantes para obter recursos e carência de meios institucionais.",
+        "u": "https://repositorio.uel.br/items/ae1ed2a9-50ed-4f41-82b5-ee4a22b0a5e6"
+      },
+      {
+        "cr": "IBGE. Novo Itacolomi (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Matriz de Novo Itacolomi",
+        "s": "pronto",
+        "tx": "O histórico relata que Adelino de Mello Franco soube das terras da região por um marinheiro polonês e, a partir de maio de 1947, articulou a vinda de compradores de Bom Jardim de Minas, que adquiriram lotes por indicação obtida em Mandaguari. Em agosto de 1947 chegou Cabral Ribeiro Franco e, no ano seguinte, novas terras foram compradas em sociedade, radicando-se inicialmente a família de Francisco Ribeiro Franco. Em 1952, os moradores ergueram um cruzeiro e construíram uma igreja no ponto onde se encontra a atual Matriz de Novo Itacolomi.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novoitacolomi.pdf"
+      },
+      {
+        "cr": "Rego, Robson Rogério. Estudos toponímicos do norte central paranaense : em busca do café (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Central Paranaense (Microrregiões de Apucarana, Maringá e Londrina)",
+        "s": "pronto",
+        "tx": "A pesquisa cataloga, classifica e analisa nomes de acidentes físico-geográficos em municípios da Mesorregião Norte Central do Paraná, conjunto no qual Novo Itacolomi é citado. O estudo investiga a motivação toponímica considerando o ambiente físico e ciclos econômicos marcantes do estado, com destaque para o ciclo do café.",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e"
+      }
+    ]
+  },
+  {
+    "cidade": "Pitangueiras",
+    "leitura_cidade": "Conforme o IBGE (s.d.), Pitangueiras surgiu em 1942 com a doação de um alqueire em Rolândia para formar o Patrimônio de Santo Antônio, crescendo em torno da igreja matriz, adotando o nome em referência ao rio Pitangueiras e às árvores locais, e emancipando-se em 1990. No âmbito ambiental, Lourenço José Neto Moreira (2014) analisou fragmentos da floresta estacional semidecidual na bacia do Ribeirão Dríades, abrangendo Pitangueiras e Astorga, para identificar espécies arbóreas e avaliar o estádio sucessional da vegetação em áreas protegidas.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o crescimento urbano iniciado no Patrimônio de Santo Antônio convive hoje com a conservação das matas nativas na bacia do Ribeirão Dríades em Pitangueiras?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Moreira, Lourenço José Neto. Estudo fitogeográfico dos estádios sucessionais das espécies arbóreas da floresta estacional semidecidual na bacia do Ribeirão Dríades, nos municípios de Astorga e Pitangueiras - Paraná (2014). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia do Ribeirão Dríades",
+        "s": "pronto",
+        "tx": "A pesquisa realizou levantamento estrutural de fragmentos florestais, análise geográfica e identificação de espécies arbóreas para avaliar o estádio sucessional da vegetação em Áreas de Preservação Permanente e Reservas Legais da bacia do ribeirão Dríades, nos municípios de Astorga e Pitangueiras, abrangendo cerca de 68,5 km². O estudo utilizou parcelas de amostragem e tomou como referência de conservação a Reserva Legal da Fazenda Jaboticabal, em Astorga.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_3f4a1414caab59f72ed2ed2eb7a91f82"
+      },
+      {
+        "cr": "IBGE. Pitangueiras (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Patrimônio de Santo Antônio e Rio Pitangueiras",
+        "s": "pronto",
+        "tx": "Em 1942, Antônio Rodrigues Paes doou um alqueire de terras em Rolândia para constituir o Patrimônio de Santo Antônio, onde a igreja matriz foi inaugurada no ano seguinte e surgiu um pequeno núcleo comercial. Elevada a distrito administrativo em 1954 com o nome de Pitangueiras — em referência ao rio homônimo e à abundância de pitangueiras —, a localidade cresceu com mutirões de casas populares estimulados pelo padre Cózimo Damiani, sendo desmembrada de Rolândia em 1990 e instalada em 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pitangueiras.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Prado Ferreira",
+    "leitura_cidade": "A dissertação de Adriana Pereira dos Santos (2025) pesquisou 75 pessoas idosas atendidas em uma Unidade Básica de Saúde de Prado Ferreira, avaliando os efeitos de uma cartilha educativa sobre o conhecimento e a prática de atividade física. Em escala regional, Vinícius Oguido (2024) analisou o gerenciamento de resíduos sólidos urbanos nos nove municípios do consórcio CIRES, grupo do qual Prado Ferreira faz parte. Os dados do IBGE (s.d.) precisam de conferência na fonte original porque a seção de histórico da ficha mistura texto de outro município, aproveitando-se apenas o registro de criação distrital em 1958.",
+    "pendencias": [
+      "Escopo regional em Oguido (2024): \"Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo\"",
+      "A ficha do IBGE (s.d.) traz na seção Histórico texto referente ao município de Capitão Leônidas Marques, exigindo conferência da fonte original; assim, Prado Ferreira fecha apenas 1 trabalho municipal pronto (Santos, 2025) e 1 trabalho regional pronto (Oguido, 2024), insuficientes para fechar 2 trabalhos municipais ou 2 regionais."
+    ],
+    "pergunta_estudo": "De que modo ações educativas na atenção básica à saúde e parcerias entre municípios vizinhos contribuem para o bem-estar e a gestão local em Prado Ferreira?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Santos, Adriana Pereira dos. Efetividade de uma cartilha para incentivo à atividade física, aplicada por abordagens autoinstrucional e orientada, sobre variáveis comportamentais, de saúde e aptidão física de pessoas idosas da atenção primária à saúde (2025). UEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Unidade Básica de Saúde de Prado Ferreira",
+        "s": "pronto",
+        "tx": "O estudo investigou se uma cartilha educativa de incentivo à atividade física, aplicada com abordagens autoinstrucional e orientada, amplia o conhecimento e melhora indicadores de saúde e aptidão física de pessoas idosas na atenção primária à saúde. A pesquisa acompanhou 75 idosos fisicamente independentes recrutados em uma Unidade Básica de Saúde do município de Prado Ferreira.",
+        "u": "https://repositorio.uel.br/items/2753c580-6140-4061-8e6c-2ac4adb80963"
+      },
+      {
+        "cr": "Oguido, Vinícius. Gestão intermunicipal de resíduos sólidos urbanos em municípios de pequeno porte - estudo de caso do consórcio CIRES (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Consórcio Intermunicipal de Resíduos Sólidos (CIRES) — 9 municípios do Paraná",
+        "s": "pronto",
+        "tx": "A dissertação diagnostica a gestão de resíduos sólidos urbanos pelas prefeituras de nove municípios paranaenses integrantes do Consórcio Intermunicipal de Resíduos Sólidos (CIRES), entre eles Prado Ferreira. O trabalho avaliou resíduos domiciliares, volumosos, podas, construção civil e logística reversa para estruturar um modelo integrado de gestão intermunicipal.",
+        "u": "https://repositorio.uel.br/items/dc70a3ac-de70-42b6-9f03-a19b47a1f7be"
+      },
+      {
+        "cr": "IBGE. Prado Ferreira (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "A seção Histórico deste documento do IBGE reproduz texto de Capitão Leônidas Marques e foi desconsiderada; usar somente após conferência em fonte oficial a seção de Formação Administrativa sobre Prado Ferreira.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Na seção de formação administrativa referente a Prado Ferreira, registra-se a criação do distrito pela lei estadual nº 3527, de 16 de janeiro de 1958, subordinado a Florestópolis. Em 15 de julho de 1960, pela lei estadual nº 4245, o distrito foi transferido para constituir o novo município de Miraselva, constando também o gentílico prado-ferreirense.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pradoferreira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Quatiguá",
+    "leitura_cidade": "Segundo a ficha histórica do IBGE (s.d.), Quatiguá foi povoada a partir de 1903 por migrantes de Minas Gerais e São Paulo, liderados por João Ferreira de Paiva, que abriram áreas florestais para o cultivo de café e cereais nos locais antes chamados de Chapada e Jaboticabal. Não há pesquisas acadêmicas disponíveis neste levantamento para complementar o registro territorial, permanecendo o município com pesquisa insuficiente.",
+    "pendencias": [
+      "Menos de 2 trabalhos aproveitáveis: há apenas 1 ficha do IBGE (s.d.) e nenhum trabalho acadêmico entre os candidatos recebidos, não fechando pesquisa suficiente para o município."
+    ],
+    "pergunta_estudo": "Quais memórias e registros do antigo povoado fundado em 1903 por famílias de Minas Gerais e São Paulo ainda permanecem em Quatiguá?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Quatiguá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A localidade teve seus primeiros moradores vindos de Minas Gerais e São Paulo, sendo inicialmente conhecida como Chapada e Jaboticabal na comarca de São José da Boa Vista. Em 1903, o sertanista João Ferreira de Paiva construiu a primeira casa e, junto a outros pioneiros, iniciou o desbravamento da floresta para o plantio de café e cereais, passando administrativamente por Tomazina, Santo Antônio da Platina e Joaquim Távora antes de seu desmembramento em 1947.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatigua.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Salto do Itararé",
+    "leitura_cidade": "De acordo com o IBGE (s.d.), a região de Salto do Itararé era ocupada por indígenas guaranis e conhecida como Balsa dos Índios antes da chegada de famílias mineiras por volta de 1900 e da divisão de terras iniciada por Narciso Marinho, alcançando a emancipação em 1960. A pesquisa de Paulo José de Paiva (2022) propõe o ensino da história local no Ensino Médio por meio de uma sequência didática que aborda justamente a colonização, a invisibilidade indígena, documentos do poder político e fotografias do cotidiano saltense.",
+    "pendencias": [],
+    "pergunta_estudo": "Como documentos históricos e fotografias locais ajudam a resgatar a presença guarani e a memória da população de Salto do Itararé?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Paiva, Paulo José de. \"Norte Pioneiro\" e Salto do Itararé: História regional e local em sala de aula. (2022). UEPG.",
+        "cu": "Conteúdo trata da colonização e da invisibilidade indígena no território; utilizar apenas como leitura de contexto em sala de aula, sem indicação de visitação livre a áreas sensíveis.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investiga estratégias para dar sentido ao ensino da história regional do Norte Pioneiro e da história local de Salto do Itararé com estudantes do Ensino Médio. A partir de bibliografia e documentação local, elabora uma sequência didática que aborda a colonização com foco na invisibilidade indígena, além de documentos oficiais, fotografias e imagens sobre o cotidiano da sociedade saltense.",
+        "u": "https://ri.uepg.br/"
+      },
+      {
+        "cr": "IBGE. Salto do Itararé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Registro menciona ocupação anterior por indígenas guaranis (Balsa dos Índios); utilizar exclusivamente para leitura histórica de contexto, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Por volta de 1900, famílias mineiras chegaram à região então ocupada por indígenas guaranis e conhecida como Balsa dos Índios, onde o primeiro proprietário, Narciso Marinho, dividiu e vendeu terras aos novos moradores. Antigo distrito de Siqueira Campos, Salto do Itararé foi elevado a município pela lei estadual nº 4245, de 25 de julho de 1960, e instalado em novembro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saltodoitarare.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Cecília do Pavão",
+    "leitura_cidade": "Conforme o IBGE (s.d.), Santa Cecília do Pavão começou a ser formada em 1945 na região da Água do Pavão por Lupércio do Amaral Soares e companheiros, ganhando em 1947 uma capela dedicada à padroeira e recebendo em 1948 famílias japonesas além de migrantes de vários estados brasileiros. No campo educacional, Maria Cecília Fonseca de Lima (2022) desenvolveu uma investigação qualitativa com estudantes do 9º ano do Ensino Fundamental de um colégio estadual do município para estimular a participação ativa na aprendizagem do conceito de densidade.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a chegada de famílias japonesas e de migrantes de diferentes regiões do Brasil moldou as tradições e o cotidiano escolar em Santa Cecília do Pavão?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "LIMA, Maria Cecília Fonseca de. Investigação no ensino de ciências (2022). UENP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo propõe atividades investigativas para promover a participação ativa de estudantes do Ensino Fundamental na construção de conceitos científicos, especialmente o de densidade. A pesquisa qualitativa foi aplicada em uma turma do 9º ano de um colégio estadual do município de Santa Cecília do Pavão, analisando as atividades avaliativas à luz da Análise de Conteúdo.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/659"
+      },
+      {
+        "cr": "IBGE. Santa Cecília do Pavão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Água do Pavão (núcleo de formação do município)",
+        "s": "pronto",
+        "tx": "Em 1945, Lupércio do Amaral Soares e 26 homens construíram o primeiro barracão no alto da Água do Pavão, então município de São Jerônimo da Serra, onde em 1947 Abdala Derbli ergueu a capela de Santa Cecília. Em maio de 1948, famílias japonesas como as de Sussumo Nakamura, Eiji e Tatsuo Sakai iniciaram o trabalho na lavoura, acompanhadas pelo loteamento que atraiu migrantes de São Paulo, Minas Gerais, Pernambuco e de outros estados do Nordeste.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaceciliadopavao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santana do Itararé",
+    "leitura_cidade": "Segundo o registro do IBGE (s.d.), Santana do Itararé foi fundada em 1854 por frei Matias de Gênova em terras doadas a Nossa Senhora Santa Ana por Ana Barbosa, passando da criação de suínos à agricultura ao longo dos antigos caminhos regionais até tornar-se município em 1961. Não foram encontrados estudos acadêmicos adicionais entre os candidatos recebidos, mantendo o município sem pesquisa suficiente para fechamento completo.",
+    "pendencias": [
+      "Menos de 2 trabalhos aproveitáveis: há apenas 1 ficha do IBGE (s.d.) e nenhum trabalho acadêmico entre os candidatos recebidos, não fechando pesquisa suficiente para o município."
+    ],
+    "pergunta_estudo": "Como os antigos caminhos entre Wenceslau Brás, Siqueira Campos e Santana do Itararé influenciaram a história do município desde sua fundação em 1854?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santana do Itararé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Fundada em 1854 por frei Matias de Gênova em cerca de 30 alqueires doados por Ana Barbosa a Nossa Senhora Santa Ana, a localidade foi elevada a distrito em 1893 e teve como base econômica inicial a criação de suínos, substituída depois pela agricultura. Articulada por caminhos ligando Wenceslau Brás, Itaporanga e Siqueira Campos, foi elevada a município pela lei estadual nº 4338, de 25 de janeiro de 1961, e instalada em outubro do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santanadoitarare.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santo Antônio do Paraíso",
+    "leitura_cidade": "Conforme a ficha do IBGE (s.d.), o povoamento de Santo Antônio do Paraíso iniciou-se em 1936 com famílias dedicadas ao cultivo de café e cereais, consolidando-se em 1950 com o loteamento promovido por João Gerardis e a construção da primeira capela dedicada ao padroeiro. Como há apenas essa fonte documental disponível no levantamento atual, o município permanece com pesquisa insuficiente.",
+    "pendencias": [
+      "Menos de 2 trabalhos aproveitáveis: há apenas 1 ficha do IBGE (s.d.) e nenhum trabalho acadêmico entre os candidatos recebidos, não fechando pesquisa suficiente para o município."
+    ],
+    "pergunta_estudo": "De que forma a cafeicultura dos anos 1930 e o loteamento de 1950 estruturaram os bairros e espaços de Santo Antônio do Paraíso?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santo Antônio do Paraíso (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Em 1936, famílias como as de Sebastião Alves, Pedro Veiga, Salvador Dias Machado, Francisco Dias e Diogo Navarro Urupês instalaram-se na região para cultivar café e cereais. A colonização efetiva ocorreu em 1950, quando o proprietário João Gerardis mandou dividir a gleba em lotes e datas — originando o patrimônio do dez e a primeira capela dedicada a Santo Antônio —, sendo o distrito criado em 1954 sob o nome de Santo Antônio do Pari, subordinado a São Jerônimo da Serra.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodoparaiso.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São Sebastião da Amoreira",
+    "leitura_cidade": "As pesquisas acadêmicas sobre São Sebastião da Amoreira concentram-se no ambiente escolar: Ana Paula de Melo Correa (2023) analisou estratégias de enfrentamento ao abandono e à evasão no Colégio Estadual João Turin, enquanto Patrícia Romanisio Pereira (2021) elaborou uma sequência de leitura literária de poemas juvenis para uma escola pública do município. Em escala regional, Daniela Fernanda Klesener (2024) avaliou insetos-praga e alternativas de controle orgânico em pomares de macieira no norte do Paraná, incluindo o município entre os quatro polos estudados.",
+    "pendencias": [
+      "Escopo regional em Klesener (2024): \"O estudo objetivou avaliar a ocorrência de insetos-praga em pomares de macieira, cultivar Eva no norte do estado do Paraná, nos municípios de Londrina, Cambé, São Sebastião da Amoreira e Uraí, com o uso de armadilhas de feromônios e atrativos alimentares; analisar o impacto de suas populações à produção e qualidade dos frutos; e avaliar a eficiência de produtos fitossanitários compatíveis com o sistema orgânico, na proteção destes frutos\""
+    ],
+    "pergunta_estudo": "Quais iniciativas escolares de acolhimento e incentivo à leitura literária fortalecem a permanência dos estudantes em São Sebastião da Amoreira?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Correa, Ana Paula de Melo. Acesso e permanência do estudante na escola : uma perspectiva cultural ao trato pedagógico referente à diferença (2023). UEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Colégio Estadual João Turin",
+        "s": "pronto",
+        "tx": "A pesquisa analisou a construção de dados sobre abandono e evasão escolar e as estratégias de enfrentamento adotadas pelo Colégio Estadual João Turin, em São Sebastião da Amoreira. Com abordagem qualitativa e análise documental do Programa de Enfrentamento ao Abandono e à Evasão da SEED-PR e do Projeto Político-Pedagógico da escola, o trabalho reflete sobre a permanência estudantil.",
+        "u": "https://repositorio.uel.br/items/8adf4b4b-5a97-49a0-87d6-c36039bf361d"
+      },
+      {
+        "cr": "Pereira, Patrícia Romanisio. Educação literária em cena: prática de leitura da obra O Rapaz do Metrô - Poemas Para Jovens em Oito Chacinas ou Capítulos, de Sérgio Capparelli (2021). UENP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho aborda desafios da formação de leitores na escola ao propor a leitura de poesia narrativa juvenil sobre relações familiares, violência e morte em sala de aula. A investigação analisou o contexto educacional de uma escola pública de São Sebastião da Amoreira para elaborar uma sequência didática expandida da obra O rapaz do metrô, de Sérgio Capparelli.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/704"
+      },
+      {
+        "cr": "Klesener, Daniela Fernanda. Insetos associados ao cultivo de macieira no norte do estado do Paraná : identificação, flutuação e produtos alternativos para controle (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "O estudo objetivou avaliar a ocorrência de insetos-praga em pomares de macieira, cultivar Eva no norte do estado do Paraná, nos municípios de Londrina, Cambé, São Sebastião da Amoreira e Uraí, com o uso de armadilhas de feromônios e atrativos alimentares; analisar o impacto de suas populações à produção e qualidade dos frutos; e avaliar a eficiência de produtos fitossanitários compatíveis com o sistema orgânico, na proteção destes frutos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do estado do Paraná (Londrina, Cambé, São Sebastião da Amoreira e Uraí)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a ocorrência de insetos-praga em pomares de macieira da cultivar Eva em quatro municípios do norte do Paraná — Londrina, Cambé, São Sebastião da Amoreira e Uraí — como parte da diversificação agrícola familiar no estado. Também analisou o impacto dessas populações na produção e testou produtos fitossanitários compatíveis com o sistema orgânico.",
+        "u": "https://repositorio.uel.br/items/44e58f5c-0f1a-4ccf-8d9d-86e12d0a3fe5"
+      }
+    ]
+  }
+]

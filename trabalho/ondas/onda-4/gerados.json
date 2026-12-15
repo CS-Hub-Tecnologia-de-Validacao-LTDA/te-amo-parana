@@ -1,0 +1,231 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Andirá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Pinhalão",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Alvorada do Sul",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Centenário do Sul",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Congonhinhas",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Guaraci",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Itambaracá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Jaguapitã",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Lupionópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Nova América da Colina",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Nova Santa Bárbara",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Novo Itacolomi",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Pitangueiras",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Salto do Itararé",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Santa Cecília do Pavão",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "São Sebastião da Amoreira",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Uraí",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 4
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "Miraselva",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Mauá da Serra",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 5
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Barra do Jacaré",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Borrazópolis",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Califórnia",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Faxinal",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Grandes Rios",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Japira",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Kaloré",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Leópolis",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Rio Bom",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Abatiá",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Cafeara",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Cruzmaltina",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Florestópolis",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Guapirama",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Jardim Alegre",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Jundiaí do Sul",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Marilândia do Sul",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Nova Fátima",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Prado Ferreira",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=1); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Quatiguá",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Santana do Itararé",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Santo Antônio do Paraíso",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Sertaneja",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 209,
+    "cidadesRegionais": 10,
+    "cidadesNoMapa": 108,
+    "totalRede": 219,
+    "total": 1593,
+    "pronto": 768,
+    "restricao": 13,
+    "complementar": 623,
+    "conferir": 189,
+    "priA": 653,
+    "nc": 209
+  }
+}

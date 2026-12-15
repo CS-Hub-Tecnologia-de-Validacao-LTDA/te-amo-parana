@@ -1,0 +1,326 @@
+[
+  {
+    "cidade": "Andirá",
+    "leitura_cidade": "A história urbana de Andirá remonta a 1927, quando a passagem dos trilhos da Estrada de Ferro São Paulo-Paraná e a instalação da Estação Ferroviária Ingá impulsionaram o loteamento e a formação do povoado, emancipado em 1943, segundo levantamento do IBGE. A trajetória política e social do município no século XX é analisada por Angélica Ramos Alvares (2017), que investigou a atuação do sindicalismo rural da União dos Lavradores e Trabalhadores em Geral de Andirá e a repressão no alvorecer da ditadura civil-militar em 1964. Já a educação básica local é focalizada por Silvane Marcela Mazur (2024), que estudou a percepção de professoras dos anos iniciais do ensino fundamental da rede pública de Andirá sobre a formação continuada e suas contribuições para a prática pedagógica.",
+    "pendencias": [
+      "O trabalho de André Jesus Periçato (2023) trata do zoneamento geoambiental na bacia hidrográfica do rio Andirá (Paraná), mas o trecho de resumo disponível é genérico sobre metodologia e não menciona diretamente o município de Andirá; marcado como regional a conferir, sem impacto no nível principal já atendido por três fontes municipais."
+    ],
+    "pergunta_estudo": "Como a chegada da ferrovia em 1927, a organização dos trabalhadores rurais até 1964 e a formação continuada de professoras ajudam a compreender a história de Andirá?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Mazur, Silvane Marcela. Formação continuada e contribuições para a prática pedagógica na perspectiva de professoras dos anos iniciais do ensino fundamental de Andirá-PR (2024). UNINOVE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Rede pública de ensino de Andirá (anos iniciais do Ensino Fundamental)",
+        "s": "pronto",
+        "tx": "A tese tem como foco a formação continuada de docentes a partir das metas 7, 15 e 16 do Plano Nacional de Educação. A pesquisa teve como lócus o município de Andirá-PR e envolveu um grupo de professoras dos anos iniciais do ensino fundamental da rede pública. O estudo buscou compreender a percepção dessas docentes sobre os processos de formação continuada realizados, especialmente quanto à progressão na carreira e às condições de formação para o desenvolvimento da prática pedagógica.",
+        "u": "https://bibliotecatede.uninove.br/handle/tede/3645"
+      },
+      {
+        "cr": "Alvares, Angélica Ramos. Luta por direitos, memória e repressão no alvorecer da ditadura civil-militar : o caso do sindicalismo rural na cidade de Andirá/PR (2017). UEM.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "União dos Lavradores e Trabalhadores em Geral de Andirá (ULTGA)",
+        "s": "pronto",
+        "tx": "A dissertação examina a luta por direitos sociais dos trabalhadores rurais no limiar da ditadura civil-militar, tomando como estudo de caso as lideranças do movimento sindical dos trabalhadores rurais de Andirá, no norte do Paraná. Como fontes principais, analisa o Inquérito Policial Militar nº 384 (Brasil Nunca Mais nº 238), instaurado em 29 de maio de 1964 em Andirá, além de relatos biográficos de Edmundo Bonesso, uma das principais lideranças da União dos Lavradores e Trabalhadores em Geral de Andirá/PR (ULTGA). O trabalho contextualiza o papel dos sindicatos e associações rurais no período anterior a 1964 como porta-vozes dos trabalhadores.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_9f09ab26ec72100cdf8b0d3c129e9b57"
+      },
+      {
+        "cr": "IBGE. Andirá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "Estação Ferroviária Ingá / sede urbana de Andirá",
+        "s": "pronto",
+        "tx": "O povoado que originou Andirá foi fundado em 1927, em terras pertencentes a Cambará, quando os trilhos da Estrada de Ferro São Paulo-Paraná passaram pela propriedade de Bráulio Barbosa Ferraz e ali foi construída a Estação Ferroviária Ingá. Com a venda de lotes de aproximadamente cinco alqueires, formou-se o núcleo urbano, elevado a Distrito Judiciário em 1935. Desmembrado de Cambará em 30 de dezembro de 1943, recebeu o nome de origem tupi Andirá (que designa uma espécie de morcego) por já existir município homônimo a Ingá na Paraíba.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/andira.pdf"
+      },
+      {
+        "cr": "Periçato, André Jesus [UNESP]. Contribuição metodológica aos estudos de zoneamento geoambiental como subsídio ao planejamento ambiental na bacia hidrográfica do rio Andirá, Paraná (2023). UNESP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia hidrográfica do rio Andirá, Paraná",
+        "s": "conferir",
+        "tx": "O trabalho aborda estudos ambientais e metodologias de identificação e mapeamento de unidades geoambientais voltadas ao planejamento ambiental na bacia hidrográfica do rio Andirá, no Paraná. A proposta busca integrar análises físicas, sociais e de vulnerabilidade ambiental na compreensão da paisagem.",
+        "u": "https://repositorio.unesp.br/handle/11449/254964"
+      }
+    ]
+  },
+  {
+    "cidade": "Barra do Jacaré",
+    "leitura_cidade": "Segundo a documentação territorial do IBGE, Barra do Jacaré teve sua ocupação iniciada em 1881 com a chegada de José Pedro Lopes e família, vindos de Minas Gerais, transformando-se em povoado em 1936 ao redor de uma capela e adotando o nome do rio Jacaré, que limita o município com Santo Antônio da Platina. Já em escala regional, segundo a pesquisa de Fernando Emmanuel Gonçalves Vieira (2024), a região norte do Paraná de que Barra do Jacaré faz parte foi estudada em levantamento parasitológico sobre a ocorrência de helmintos em frangos criados em sistema colonial ou caipira em propriedades rurais de oito municípios.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o nível principal (2 trabalhos municipais) nem para o segundo nível regional (2 trabalhos regionais): conta com 1 fonte municipal (IBGE) e 1 trabalho regional (Vieira, 2024), necessitando de busca complementar de pesquisa acadêmica com foco no município.",
+      "Trecho de prova (Vieira, 2024): \"A pesquisa helmintológica foi realizada em quatorze propriedades rurais localizadas nos municípios de Jacarezinho, Santo Antônio da Platina, Cambará, Barra do Jacaré, Cornélio Procópio, Santa Mariana, Apucarana e Conselheiro Mairinck\""
+    ],
+    "pergunta_estudo": "De que maneira a formação rural iniciada em 1881 às margens do rio Jacaré se relaciona com a criação tradicional de aves estudada na região norte do Paraná?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Barra do Jacaré (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Capela e núcleo inicial de Barra do Jacaré (antiga Fazenda Dourada)",
+        "s": "pronto",
+        "tx": "Barra do Jacaré abrangia cerca de 1.200 alqueires paulistas na comarca de São José da Boa Vista, recebendo denominações como Fazenda Dourada e Água do Barreiro. Sua fundação data de 1881, com o estabelecimento de José Pedro Lopes e família, vindos de Minas Gerais, e em 1936 tornou-se povoado com a construção de uma capela em terreno doado por Jacynto Cândido Lopes. O nome do município deriva do rio Jacaré, que marca seu limite com Santo Antônio da Platina, tendo sido criado como distrito de Jacarezinho em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/barradojacare.pdf"
+      },
+      {
+        "cr": "Vieira, Fernando Emmanuel Gonçalves. Helmintofauna em frangos (Gallus gallus domesticus Linnaeus, 1758) criados em sistema colonial/caipira na região norte do estado do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "A pesquisa helmintológica foi realizada em quatorze propriedades rurais localizadas nos municípios de Jacarezinho, Santo Antônio da Platina, Cambará, Barra do Jacaré, Cornélio Procópio, Santa Mariana, Apucarana e Conselheiro Mairinck",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região norte do estado do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a ocorrência de helmintos em frangos criados em sistema colonial ou caipira na região norte do Paraná. Foram examinadas as vísceras de 262 frangos abatidos para consumo, coletados em quatorze propriedades rurais distribuídas por oito municípios da região, entre eles Barra do Jacaré.",
+        "u": "https://repositorio.uel.br/items/8a4d53be-d9de-4095-be50-4feb745ef3c7"
+      }
+    ]
+  },
+  {
+    "cidade": "Borrazópolis",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE, a formação de Borrazópolis iniciou-se em 1948 por iniciativa da Colonizadora Rio Bom, ligada ao Banco do Rio Grande do Sul S/A, que demarcou datas no Vale do Rio Ivaí para a cultura do café e fundou o patrimônio originalmente chamado Catugi. Em apenas cinco anos, o povoado passou de patrimônio de Apucarana a sede municipal (em 1953), recebendo em 1954 o nome de Borrazópolis em homenagem a Francisco José Borraz, superintendente do banco. Não há outras pesquisas acadêmicas nos dados disponíveis para complementar o histórico territorial.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE), sem candidatos acadêmicos da BDTD/OpenAlex, exigindo busca complementar para atingir o mínimo de 2 trabalhos."
+    ],
+    "pergunta_estudo": "Como a atuação de uma colonizadora voltada à cafeicultura no Vale do Ivaí transformou o patrimônio de Catugi no município de Borrazópolis entre 1948 e 1954?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Borrazópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana de Borrazópolis (antigo Patrimônio de Catugi)",
+        "s": "pronto",
+        "tx": "A história de Borrazópolis está ligada à Colonizadora Rio Bom, de propriedade do Banco do Rio Grande do Sul S/A, que em 1948 iniciou no Vale do Rio Ivaí a abertura de um patrimônio voltado à cultura do café, originalmente denominado Catugi. Em 1951, Catugi tornou-se distrito do recém-criado município de Rio Bom e, em junho de 1953, recebeu a transferência da sede municipal. Em 18 de novembro de 1954, pela Lei nº 250, o município passou a chamar-se Borrazópolis em homenagem a Francisco José Borraz, superintendente geral do banco.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/borrazopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Califórnia",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Califórnia foi fundada pelo engenheiro civil francês Alberto L. V. Duplessés, com auxílio do topógrafo Minotti Bolinelli, recebendo a partir de 1942 numerosos colonos vindos de Minas Gerais até se emancipar em 1954 e adotar o nome escolhido por seu fundador. Em âmbito regional, segundo a pesquisa de Robson Rogério Rego (2024), a Mesorregião Norte Central paranaense de que Califórnia faz parte teve seus nomes de acidentes físico-geográficos catalogados e analisados sob a ótica da toponímia, considerando as influências do ambiente físico e de ciclos econômicos como o do café.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o nível principal (2 trabalhos municipais) nem para o segundo nível regional (2 trabalhos regionais): possui 1 fonte municipal (IBGE) e 1 estudo regional (Rego, 2024). O candidato de John James Loomis (2019) foi descartado por tratar da Califórnia nos Estados Unidos (homônimo), sem relação com o município paranaense.",
+      "Trecho de prova (Rego, 2024): \"Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente\""
+    ],
+    "pergunta_estudo": "Por que os nomes de lugares e acidentes geográficos da região de Califórnia refletem tanto a memória dos fundadores e colonos quanto o ciclo do café?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Califórnia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Núcleo urbano inicial de Califórnia",
+        "s": "pronto",
+        "tx": "A fundação de Califórnia resultou da iniciativa do engenheiro civil francês Alberto L. V. Duplessés, auxiliado pelo topógrafo Minotti Bolinelli, que demarcaram terrenos em meio à mata virgem. A partir de 1942, numerosos colonos oriundos de Minas Gerais adquiriram datas e deram início ao povoado, elevado a distrito de Araruva (atual Marilândia do Sul) em 1948 e a município em 1954. A denominação Califórnia foi escolhida por Duplessés pela semelhança que encontrou entre a localidade e a região norte-americana homônima.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/california.pdf"
+      },
+      {
+        "cr": "Rego, Robson Rogério. Estudos toponímicos do norte central paranaense : em busca do café (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "prova": "Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Central paranaense (Microrregiões de Apucarana, Maringá e Londrina)",
+        "s": "pronto",
+        "tx": "A pesquisa catalogou, classificou e descreveu os nomes dos acidentes físico-geográficos de municípios da Mesorregião Norte Central do Paraná, incluindo a Microrregião de Apucarana, na qual Califórnia é listada. Na análise da motivação toponímica, foram consideradas as influências do ambiente físico do território e de ciclos econômicos marcantes do estado, com destaque para o ciclo do café.",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e"
+      }
+    ]
+  },
+  {
+    "cidade": "Faxinal",
+    "leitura_cidade": "Segundo a documentação histórica do IBGE, a ocupação pioneira de Faxinal começou em 1920, quando Cecílio Caetano dos Santos, João Vacheski, Evaldo Vekerkin e Francisco Leocádio dos Santos, com suas famílias, ergueram as primeiras casas em um outeiro de terras roxas férteis, atraindo colonizadores para a área cafeeira. Criado como Distrito Policial de Faxinal de São Sebastião em 1926, o território passou pelas jurisdições de Tibagi, Londrina e Apucarana antes de alcançar autonomia. Os quatro trabalhos acadêmicos listados inicialmente tratavam de outras localidades paranaenses com o termo Faxinal no nome e foram descartados, restando apenas o registro do IBGE sobre o município.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: apenas 1 trabalho aproveitável (IBGE) trata do município de Faxinal, sendo necessária pesquisa complementar. Foram descartados os 4 candidatos da BDTD por não tratarem do município de Faxinal: Rissardo (2012) e Borghi (2013) abordam a Terra Indígena Faxinal (localizada no município de Cândido de Abreu, PR); Silva (2012) estuda o Faxinal Taquari dos Ribeiros, em Rio Azul (PR); e Lopes (2004) trata de Faxinal do Céu (distrito de Pinhão, PR)."
+    ],
+    "pergunta_estudo": "Por que a fertilidade da terra roxa atraiu os primeiros moradores para o outeiro de Faxinal a partir de 1920 e como o povoado mudou de jurisdição até sua autonomia?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Faxinal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Outeiro da sede urbana de Faxinal (antigo Faxinal de São Sebastião)",
+        "s": "pronto",
+        "tx": "A região de Faxinal, situada em área cafeeira de terras roxas férteis, recebeu seus primeiros desbravadores em 1920, quando Cecílio Caetano dos Santos, João Vacheski, Evaldo Vekerkin e Francisco Leocádio dos Santos construíram casas no outeiro onde hoje fica a sede municipal. Em 1926 foi criado o Distrito Policial de Faxinal de São Sebastião e, em 1931, o Distrito Judiciário subordinado a Tibagi. Em 1938 passou a se chamar São Sebastião no município de Londrina, recuperando o nome Faxinal em 1943 ao integrar o município de Apucarana.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/faxinal.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Grandes Rios",
+    "leitura_cidade": "Segundo o levantamento do IBGE, as terras onde hoje se localiza Grandes Rios pertenciam originalmente à Fazenda Ribeirão Bonito, registrada em Tibagi em 1856, dividida judicialmente em 1892 e adquirida em 1951 por Olympio Nogueira Monteiro e Irene do Nascimento Monteiro para loteamento por meio da imobiliária Cidade de Grandes Rios. O povoado foi elevado a distrito de Cândido de Abreu em 1965 e emancipado em 1967. O estudo acadêmico candidato sobre \"grandes rios\" tratava do alto curso do rio Paraná em municípios da tríplice fronteira e foi descartado, deixando apenas o registro do IBGE.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: apenas 1 trabalho aproveitável (IBGE) trata do município de Grandes Rios, exigindo busca complementar de estudos acadêmicos locais. O candidato de Valdecir Galvão (2013) foi descartado por usar \"grandes rios\" em sentido genérico sobre o alto curso do Rio Paraná (municípios de Porto Rico, São Pedro do Paraná, Marilena e Querência do Norte), sem relação com o município de Grandes Rios."
+    ],
+    "pergunta_estudo": "Como o loteamento de antigas terras da Fazenda Ribeirão Bonito a partir de 1951 deu origem ao município de Grandes Rios?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Grandes Rios (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana de Grandes Rios (antiga Fazenda Ribeirão Bonito)",
+        "s": "pronto",
+        "tx": "As terras de Grandes Rios integravam a gleba I, quinhão VIII da Fazenda Ribeirão Bonito, registrada em Tibagi em 1856, dividida judicialmente em 1892 e vendida em 1923 a Roque de Cunto e Teresa Longo. Em julho de 1951, a área foi adquirida por Olympio Nogueira Monteiro e Irene do Nascimento Monteiro, que organizaram a imobiliária Cidade de Grandes Rios para loteamento e colonização. Criado como distrito de Cândido de Abreu em 1965, o núcleo foi elevado à categoria de município pela Lei Estadual nº 5.514, de 11 de fevereiro de 1967.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/grandesrios.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Japira",
+    "leitura_cidade": "De acordo com a documentação administrativa do IBGE, Japira foi criada como distrito subordinado ao município de Tomazina em setembro de 1948 e elevada à categoria de município em novembro de 1951, sendo instalada em novembro de 1952. Em sua formação territorial inicial, incorporou os distritos de Conselheiro Mairinck e Jaboti (desmembrados em 1954) e passou a contar com o distrito de Novo Jardim a partir de 1967. Os dados disponíveis não trazem pesquisas acadêmicas adicionais sobre o município.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE), sem candidatos acadêmicos na base fornecida, sendo necessária busca complementar para completar ao menos 2 fontes."
+    ],
+    "pergunta_estudo": "Quais mudanças territoriais e desmembramentos de distritos marcaram a formação administrativa de Japira entre 1948 e 1967?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Japira (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede administrativa de Japira",
+        "s": "pronto",
+        "tx": "O distrito de Japira foi criado em 19 de setembro de 1948, subordinado ao município de Tomazina, e emancipado pela Lei Estadual nº 790, de 14 de novembro de 1951, com instalação em 9 de novembro de 1952. Inicialmente era constituído pelos distritos de Japira, Conselheiro Mairinck e Jaboti, tendo estes dois últimos sido desmembrados em 1954 para reconstituir o município de Jaboti. Em 24 de agosto de 1967, foi criado e anexado a Japira o distrito de Novo Jardim.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Kaloré",
+    "leitura_cidade": "Segundo o histórico territorial do IBGE, a gleba Kaloré foi colonizada pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, tendo sido aberta em 1948 por Heleno Justino da Silva, conhecido como Gato Preto, vindo de Minas Gerais. Situada a 32 quilômetros de Jandaia do Sul, a vila recebeu o nome Kaloré em referência a uma expressão indígena Kaingang ou Kaicãns que significa terra fofa, terra fértil ou terra cultivável, recebendo em 1949 famílias pioneiras que impulsionaram o café, a serraria e o comércio. Não constam outros estudos acadêmicos entre os candidatos recebidos.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE), sem estudos acadêmicos fornecidos, necessitando pesquisa complementar para atingir o mínimo de 2 trabalhos."
+    ],
+    "pergunta_estudo": "O que o significado indígena do nome Kaloré e a chegada das famílias pioneiras em 1949 revelam sobre o início da ocupação cafeeira no município?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Kaloré (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Núcleo pioneiro de Kaloré",
+        "s": "pronto",
+        "tx": "A gleba Kaloré foi colonizada pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, sendo inicialmente desbravada em 1948 por Heleno Justino da Silva, popularmente chamado Gato Preto, vindo de Minas Gerais. A vila, aberta a 32 quilômetros de Jandaia do Sul para a formação de lavouras de café, recebeu o nome Kaloré, termo derivado da língua dos Kaingang ou Kaicãns que significa terra fofa, fértil ou cultivável. Em 1949 chegaram as famílias Impossetto, Fernandes, Darienso, Labegaline e Junqueira, que abriram serraria e comércio local.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/kalore.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Leópolis",
+    "leitura_cidade": "Segundo a documentação histórica do IBGE, as primeiras entradas no território de Leópolis datam de 1926, e em 1940 a Companhia Agrícola Barboza fundou o patrimônio na faixa de terra roxa do Norte do Paraná, então pertencente a Cornélio Procópio, em homenagem ao proprietário Léo Barboza, que promoveu a colonização por pequenas propriedades até a emancipação em 1951. Em perspectiva estadual, segundo a pesquisa de Leandro Rissieri Licorini (2014), o conjunto de localidades do Paraná de que Leópolis faz parte forneceu sementes de Digitaria insularis para ensaios de laboratório sobre resistência da planta aos herbicidas glyphosate e clethodim.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o nível principal (2 trabalhos municipais) nem para o segundo nível regional (2 trabalhos regionais): conta com 1 fonte municipal (IBGE) e 1 trabalho regional/estadual (Licorini, 2014), necessitando busca complementar de pesquisas sobre o município.",
+      "Trecho de prova (Licorini, 2014): \"Diante disso, o objetivo deste trabalho foi avaliar a resistência de Digitaria insularis, de sementes coletadas em diferentes locais do Estado do Paraná (Cascavel, Palotina, Maringá Santa Mariana e Leópolis), por um modelo de avaliação de curva dose-resposta, levando em consideração doses variáveis de herbicidas glyphosate 0; 480; 960; 1920; 2880 e 3840 g a.i. ha-1 e de clethodim 0; 48; 96; 192; 288 e 384 g a.i.. ha-1.\""
+    ],
+    "pergunta_estudo": "Como o modelo de pequenas propriedades promovido a partir de 1940 em Leópolis se conecta aos desafios atuais da agricultura paranaense estudados na região?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Leópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio inicial de Leópolis",
+        "s": "pronto",
+        "tx": "As primeiras penetrações na área de Leópolis ocorreram em 1926, mas o Patrimônio de Leópolis foi fundado em 1940 pela Companhia Agrícola Barboza, em terras pertencentes a Cornélio Procópio na faixa de terra roxa. A gleba pertencia a Léo Barboza, sócio da companhia que desenvolveu a colonização baseada na política da pequena propriedade, dando seu nome ao futuro município. Elevado a distrito em 1947, Leópolis tornou-se município autônomo em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/leopolis.pdf"
+      },
+      {
+        "cr": "Licorini, Leandro Rissieri. Resistência de biótipos de Digitaria insularis (L.) Fedde aos herbicidas glyphosate e clethodim (2014). UENP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "Diante disso, o objetivo deste trabalho foi avaliar a resistência de Digitaria insularis, de sementes coletadas em diferentes locais do Estado do Paraná (Cascavel, Palotina, Maringá Santa Mariana e Leópolis), por um modelo de avaliação de curva dose-resposta, levando em consideração doses variáveis de herbicidas glyphosate 0; 480; 960; 1920; 2880 e 3840 g a.i. ha-1 e de clethodim 0; 48; 96; 192; 288 e 384 g a.i.. ha-1.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (Cascavel, Palotina, Maringá, Santa Mariana e Leópolis)",
+        "s": "pronto",
+        "tx": "O estudo avaliou a resistência de biótipos da planta Digitaria insularis aos herbicidas glyphosate e clethodim por meio de curvas dose-resposta. Os experimentos utilizaram sementes coletadas em cinco localidades diferentes do Paraná, incluindo Leópolis, sem detalhamento específico sobre o município isoladamente.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/271"
+      }
+    ]
+  },
+  {
+    "cidade": "Miraselva",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE, Miraselva surgiu entre 1948 e 1950 pela iniciativa do corretor Izac Junqueira, em terras obtidas das famílias Tonin, Cósimo, Volpato e Cavalheri, devendo seu nome à exclamação \"mira selva\" (\"olha a mata\") de um explorador de ascendência espanhola, antes de se emancipar de Florestópolis em 1960. Em nível regional, segundo a pesquisa de Vinícius Oguido (2024), a região dos nove municípios integrantes do consórcio CIRES de que Miraselva faz parte enfrenta dificuldades no gerenciamento de resíduos sólidos urbanos e foi diagnosticada para propor um modelo de gestão intermunicipal. Além disso, segundo a pesquisa de Maria Luzia Lomba de Sousa (2016), a bacia hidrográfica do Paranapanema III (analisada junto às bacias do Pirapó e Paranapanema IV) de que Miraselva faz parte apresenta abundância hídrica, mas desperta preocupação entre moradores quanto à erosão e compactação do solo.",
+    "pendencias": [
+      "Segundo nível (regional): possui 1 fonte municipal (IBGE) e 2 estudos regionais com prova textual (Oguido, 2024; Sousa, 2016), necessitando busca complementar apenas caso se deseje atingir o nível principal com mais um trabalho focado exclusivamente no município.",
+      "Trecho de prova (Oguido, 2024): \"Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo\"",
+      "Trecho de prova (Sousa, 2016): \"Therefore, the thesis was to analyze the use of water resources and the current socio-economic conditions of selected municipalities in the watershed of Pirapó (Arapongas, Colorado, Maringa and Paranacity), Paranapanema III (Bela View of Paradise, Cambridge and Miraselva) and Paranapanema IV (Alto Parana, Paranavaí and Terra Rica).\""
+    ],
+    "pergunta_estudo": "Como a história de formação do núcleo urbano de Miraselva em meio à mata se relaciona aos desafios regionais atuais de água, solo e gestão consorciada de resíduos?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Miraselva (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Núcleo urbano inicial de Miraselva",
+        "s": "pronto",
+        "tx": "Entre 1948 e 1950, aproveitando os acessos a Bela Vista do Paraíso e Centenário do Sul, o corretor de terras Izac Junqueira idealizou o povoado com terras das famílias Tonin, Cósimo, Volpato e Cavalheri para loteamento. O topônimo Miraselva originou-se da exclamação \"mira selva\" (\"olha a mata\") feita por um explorador de descendência espanhola ao avistar a floresta. Criada como distrito de Florestópolis em 1958, foi elevada a município em 15 de julho de 1960, inicialmente composta pelos distritos de Miraselva e Prado Ferreira.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/miraselva.pdf"
+      },
+      {
+        "cr": "Oguido, Vinícius. Gestão intermunicipal de resíduos sólidos urbanos em municípios de pequeno porte - estudo de caso do consórcio CIRES (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "prova": "Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Municípios integrantes do Consórcio Intermunicipal de Resíduos Sólidos (CIRES), Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa propõe um modelo de gestão intermunicipal de resíduos sólidos urbanos para municípios de pequeno porte, tomando como estudo de caso o Consórcio Intermunicipal de Resíduos Sólidos (CIRES). Por meio de entrevistas e visitas a campo em prefeituras, foi diagnosticado o gerenciamento de resíduos domiciliares, volumosos, podas, construção civil e logística reversa em nove municípios paranaenses, entre os quais Miraselva.",
+        "u": "https://repositorio.uel.br/items/dc70a3ac-de70-42b6-9f03-a19b47a1f7be"
+      },
+      {
+        "cr": "Sousa, Maria Luzia Lomba de. Recursos hídricos, poluição e condições socioambientais nas Bacias Hidrográficas do Pirapó e Paranapanema III e IV : uma análise sob a perspectiva do desevolvimento sustentável (2016). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "Therefore, the thesis was to analyze the use of water resources and the current socio-economic conditions of selected municipalities in the watershed of Pirapó (Arapongas, Colorado, Maringa and Paranacity), Paranapanema III (Bela View of Paradise, Cambridge and Miraselva) and Paranapanema IV (Alto Parana, Paranavaí and Terra Rica).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacias Hidrográficas do Pirapó e Paranapanema III e IV (Paraná)",
+        "s": "pronto",
+        "tx": "A tese analisou o uso dos recursos hídricos e as condições socioeconômicas de municípios selecionados nas bacias hidrográficas do Pirapó, Paranapanema III (incluindo Miraselva) e Paranapanema IV. Por meio de pesquisa bibliográfica e aplicação de questionários em campo em 2013, concluiu-se que a área de estudo possui recursos hídricos abundantes, com preocupação dos entrevistados quanto a problemas de erosão e compactação.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_c4700056908f227ed7c465dbfb974727"
+      }
+    ]
+  }
+]

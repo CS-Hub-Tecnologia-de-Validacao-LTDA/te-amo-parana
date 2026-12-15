@@ -1,0 +1,455 @@
+[
+  {
+    "cidade": "Guaraci",
+    "leitura_cidade": "Em Guaraci, a pesquisa de Silva (2023) investiga identidade e memória a partir das fotografias de Manoel Vieira de Lima, que registrou construções, pontes, lojas, o cinema e retratos de famílias do município. Complementarmente, Pina (2024) analisa os impactos socioambientais dos resíduos sólidos urbanos em Guaraci e as formas de tratamento e gerenciamento voltadas à preservação ambiental e à valorização social. Já o histórico do IBGE (s.d.) contextualiza o início do povoamento em 1945, ligado a Jaguapitã e à expansão cafeeira no Norte do Paraná por meio da formação de patrimônios em terras roxas.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as fotografias históricas de Manoel Vieira de Lima e os desafios atuais dos resíduos sólidos ajudam a entender as transformações urbanas de Guaraci desde o ciclo do café?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Pina, Cleverson Naldo. Os resíduos sólidos urbanos de Guaraci-PR : cenários e desafios (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa os impactos socioambientais provocados pela destinação dos resíduos sólidos urbanos no município de Guaraci-PR. Segundo o autor, o tratamento adequado de resíduos de diferentes origens e composições busca conciliar a preservação do meio ambiente e a valorização social. O trabalho destaca ainda o gerenciamento desses resíduos como uma ação importante diante dos problemas ambientais urbanos.",
+        "u": "https://repositorio.uel.br/items/a629efcf-890f-41e9-b928-c6785c109ebd"
+      },
+      {
+        "cr": "Silva, Gustavo do Nascimento. Lentes ao horizonte: as representações de progresso em Guaraci-PR por Manoel Vieira de Lima (2023). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Construções, pontes, comércio e cinema de Guaraci nos registros de Manoel Vieira de Lima",
+        "s": "pronto",
+        "tx": "A dissertação explora identidade e memória no município de Guaraci-PR por meio da análise de fotografias produzidas por Manoel Vieira de Lima, à luz da História Social. A pesquisa examina registros de estruturas urbanas, como construções e pontes, cenas do cotidiano em lojas e no cinema da cidade, além de retratos de famílias e moradores. Esses conjuntos fotográficos são tratados como fontes relevantes para a história social e cultural local.",
+        "u": "https://repositorio.uel.br/items/15c8e66e-99a2-4d04-8278-0b9ea4e3c60d"
+      },
+      {
+        "cr": "IBGE. Guaraci (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana e antigos loteamentos de terras roxas em Guaraci",
+        "s": "pronto",
+        "tx": "O documento registra que o povoamento da área onde hoje está o município de Guaraci começou em 1945, com história vinculada à de Jaguapitã. Esse processo integrou o avanço do cultivo do café no norte do Paraná, marcado pela derrubada de matas e pelo loteamento de terras roxas para a criação de patrimônios que originaram novas cidades.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaraci.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itambaracá",
+    "leitura_cidade": "Em Itambaracá, a pesquisa de Cruz (2008) investiga a transmissão da Leishmaniose Tegumentar Americana nas áreas urbana, periurbana e rural do município, incluindo localidades próximas às hidrelétricas de Canoas I e II no rio Paranapanema. Já Pires (2024) aborda saúde ambiental e geoindicadores com foco na água, analisando o caso de Itambaracá-PR diante de anomalias geoquímicas de flúor e da fluorose dentária, enquanto o IBGE (s.d.) registra a fundação do antigo Patrimônio de Jaborandi em 1922 às margens do córrego Jaborandi. Em escala regional, Antonucci (2016) diagnostica a produção e o consumo de peixes no Norte Pioneiro do Paraná, incluindo Itambaracá entre os seis municípios amostrados para o perfil de consumidores.",
+    "pendencias": [
+      "Antonucci (2016) — trecho exato de menção no resumo: \"Pararealização do perfil dos consumidores foram selecionados os municípios de Andirá,Bandeirantes, Cambará, Cornélio Procópio, Itambaracá e Santo Antônio da Platina.O questionário foi elaborado com 17 questões de múltipla escolha e foi aplicado em346 entrevistados.\""
+    ],
+    "pergunta_estudo": "De que maneira as águas da bacia do rio Paranapanema, do córrego Jaborandi e as características geoquímicas locais influenciam a saúde ambiental e o cotidiano de Itambaracá?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Cruz, Mariza Fordelone Rosa. Estudo epidemiológico de Leishmaniose Tegumentar Americana (LTA) no município de Itambaracá, região norte do Estado do Paraná, Brasil, em áreas de influência do complexo hidrelétrico na bacia do rio Paranapanema, 2004-2006 (2008). USP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Áreas urbana, periurbana e rural de Itambaracá, Vila Rural, Porto Almeida e São Joaquim do Pontal (bacia do rio Paranapanema)",
+        "s": "pronto",
+        "tx": "O estudo epidemiológico analisou fatores determinantes da transmissão da Leishmaniose Tegumentar Americana nas áreas urbana, periurbana e rural de Itambaracá, abrangendo a Vila Rural e as localidades de Porto Almeida e São Joaquim do Pontal, próximas às hidrelétricas de Canoas I e II no rio Paranapanema. Entre fevereiro de 2004 e junho de 2006, foram capturados 3.187 flebotomíneos, com predominância de cinco espécies vetoras com capacidade de transmissão da doença.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_8f9dd2b4ffae0fcbbdbe7e5c8c7348a5"
+      },
+      {
+        "cr": "Pires, Ewerton de Oliveira. Geografia da saúde e geologia médica como instrumentos de planejamento e gestão em saúde ambiental : o caso das anomalias de flúor e da fluorose dentária em Itambaracá-Pr (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho discute a relação entre meio ambiente e saúde humana sob a perspectiva da Saúde Ambiental, com destaque para a água e o uso de geoindicadores no planejamento. Ao tratar do caso de Itambaracá-PR, o estudo aponta que o município se situa em área de anomalias geoquímicas associadas a problemas de saúde coletiva e séria prevalência de fluorose dentária.",
+        "u": "https://repositorio.uel.br/items/c74aa79b-e557-48c0-b1ea-4e23ea404aa1"
+      },
+      {
+        "cr": "Antonucci, Miguel Cesar. Caracterização da produção e consumo de peixes da região do norte pioneiro do paraná (2016). UENP.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Pararealização do perfil dos consumidores foram selecionados os municípios de Andirá,Bandeirantes, Cambará, Cornélio Procópio, Itambaracá e Santo Antônio da Platina.O questionário foi elaborado com 17 questões de múltipla escolha e foi aplicado em346 entrevistados.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região do Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa realiza um diagnóstico da produção e do consumo de peixes voltado ao desenvolvimento da aquicultura na região do Norte Pioneiro do Paraná. Entre os 346 entrevistados de seis municípios da região, incluindo Itambaracá, observou-se que 92% consomem peixes, com média de 18 kg por habitante ao ano.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/457"
+      },
+      {
+        "cr": "IBGE. Itambaracá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio de Itambaracá (antigo Jaborandi, às margens do córrego Jaborandi)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, o centro urbano de Itambaracá foi fundado em 1922 por iniciativa da Prefeitura de Jacarezinho, inicialmente com o nome de Jaborandi, em uma gleba de 35 alqueires às margens do córrego Jaborandi. A fertilidade das terras e as reservas florestais atraíram moradores que impulsionaram a agricultura, a pecuária e a introdução da cultura do café.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itambaraca.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jaguapitã",
+    "leitura_cidade": "Em Jaguapitã, Veiga (2024) analisa a trajetória da pequena cidade na rede urbana norte-paranaense e sua especialização produtiva na fabricação industrial de mesas para bilhar a partir de iniciativas locais. Santana (2024) examina o circuito superior da economia urbana e os ciclos econômicos em Jaguapitã ao lado de Centenário do Sul e Porecatu-PR. O histórico do IBGE (s.d.) completa o quadro ao narrar a chegada das famílias fundadoras em 1937, a formação do Patrimônio São José dos Bandeirantes, a emancipação de Sertanópolis em 1947 e a origem indígena do topônimo.",
+    "pendencias": [],
+    "pergunta_estudo": "Como Jaguapitã passou de colônia dedicada ao cultivo de cereais e café a uma pequena cidade reconhecida pela produção industrial de mesas para bilhar?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Veiga, Léia Aparecida. Jaguapitã-PR : pequena cidade da rede urbana norte-paranaense especializada na produção industrial de mesas para bilhar (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo urbano e indústrias de mesas para bilhar de Jaguapitã",
+        "s": "pronto",
+        "tx": "O estudo investiga a reinserção de Jaguapitã-PR na rede urbana norte-paranaense por meio de sua especialização produtiva na fabricação industrial de mesas para bilhar. A pesquisa aborda a gênese do núcleo urbano nos aspectos econômico, social e político e mostra como iniciativas de agentes sociais locais, incluindo agricultores e filhos de agricultores, impulsionaram novas indústrias na cidade.",
+        "u": "https://repositorio.uel.br/items/de7d49ce-1788-4d49-b269-516c1cf15155"
+      },
+      {
+        "cr": "Santana, Thiago Henrique de Abreu. A presença do circuito superior da economia urbana nas cidades pequenas : uma análise das cidades de Centenário do Sul, Jaguapitã e Porecatu-Pr (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Área urbana de Jaguapitã (circuito superior da economia urbana)",
+        "s": "pronto",
+        "tx": "A pesquisa discute os dois circuitos da economia urbana, com ênfase no circuito superior, nas pequenas cidades paranaenses de Centenário do Sul, Jaguapitã e Porecatu. Para compreender a realidade atual desses municípios, o trabalho recorre a registros históricos, ciclos econômicos, marcos temporais, dados econômicos e à descrição do aparato urbano.",
+        "u": "https://repositorio.uel.br/items/0397dec9-d3af-4b2a-b5d8-42e088636bb3"
+      },
+      {
+        "cr": "IBGE. Jaguapitã (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Jaguapitã (antigo Patrimônio São José dos Bandeirantes)",
+        "s": "pronto",
+        "tx": "O IBGE registra que a localidade recebeu em 1937 uma caravana de famílias, destacando-se as de Antonio Pinto e Izaltino Rodrigues, formando o Patrimônio São José dos Bandeirantes voltado ao cultivo de cereais e café. Elevada a distrito de Sertanópolis em 1943, Jaguapitã tornou-se município autônomo em 1947, com nome de origem indígena que significa onça pintada.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jaguapita.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jardim Alegre",
+    "leitura_cidade": "O registro histórico do IBGE (s.d.) apresenta a colonização de Jardim Alegre a partir de 1952 em terras da Sociedade Territorial Ubá Ltda., junto à Fazenda Rancho Alegre na estrada entre Ivaiporã e Faxinal, passando pelos nomes de Placa Rancho Alegre e Patrimônio Três Machado. A dissertação de Denez (2011) trata de estruturas territoriais no Assentamento 08 de Abril em Jardim Alegre/PR, mas o registro aberto disponibiliza apenas a referência do programa de pós-graduação, sem resumo do conteúdo, deixando o município sem pesquisa suficiente para fechar dois trabalhos aproveitáveis.",
+    "pendencias": [
+      "Pesquisa insuficiente (sem-pesquisa-suficiente): apenas 1 trabalho possui resumo aproveitável com status pronto (IBGE, s.d.). O candidato de Denez (2011) não traz resumo no registro aberto — apresenta apenas a referência institucional de dissertação da UNICENTRO — e precisa de consulta ao resumo ou texto completo para eventual aproveitamento."
+    ],
+    "pergunta_estudo": "De que forma a Fazenda Rancho Alegre e a estrada entre Ivaiporã e Faxinal marcaram a formação inicial do núcleo urbano de Jardim Alegre a partir de 1952?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "DENEZ, Cleiton Costa. A produção e representação de estruturas territoriais : o caso do assentamento 08 de abril - Jardim Alegre/PR (2011). UNICENTRO.",
+        "cu": "Uso exclusivamente para leitura em contexto escolar, sem visitação livre ao assentamento.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Trata-se de dissertação do Programa de Pós-Graduação em Geografia da UNICENTRO sobre a produção e representação de estruturas territoriais no Assentamento 08 de Abril, em Jardim Alegre/PR. O registro aberto fornecido contém apenas os dados da titulação acadêmica, sem resumo disponível para detalhar os resultados do estudo.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155020"
+      },
+      {
+        "cr": "IBGE. Jardim Alegre (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio de Jardim Alegre (antiga Placa Rancho Alegre / Patrimônio Três Machado)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a colonização de Jardim Alegre começou em 1952 com integrantes da família Machado e Acincino Aires Vidal, proprietário da Fazenda Rancho Alegre, em terras da Sociedade Territorial Ubá Ltda. Por causa da placa da fazenda na estrada entre Ivaiporã e Faxinal, o povoado foi chamado inicialmente de Placa Rancho Alegre e depois de Patrimônio Três Machado até adotar o nome atual.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jardimalegre.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jundiaí do Sul",
+    "leitura_cidade": "Para Jundiaí do Sul, há apenas o documento do IBGE (s.d.) disponível nos dados abertos, o qual detalha a evolução administrativa do lugar desde a criação do distrito de Jundiaí, em 1937, subordinado a Santo Antônio da Platina. O registro acompanha as mudanças de nome para Cinzas (1943), município de Cinzas (1947), Rio Cinzas (1951) e Jundiaí do Sul (1956), indicando a necessidade de novas pesquisas acadêmicas locais para completar o estudo escolar.",
+    "pendencias": [
+      "Pesquisa insuficiente (sem-pesquisa-suficiente): há apenas 1 trabalho aproveitável (IBGE, s.d.), faltando ao menos mais uma pesquisa acadêmica sobre o município ou sua região com resumo disponível."
+    ],
+    "pergunta_estudo": "Por que o município de Jundiaí do Sul recebeu anteriormente os nomes de Jundiaí, Cinzas e Rio Cinzas ao longo de sua formação administrativa?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Jundiaí do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Jundiaí do Sul (antigas denominações Jundiaí, Cinzas e Rio Cinzas)",
+        "s": "pronto",
+        "tx": "O histórico administrativo do IBGE registra que o distrito de Jundiaí foi criado em 1937 no município de Santo Antônio da Platina, passando a se chamar Cinzas em 1943. Em 1947 foi elevado à categoria de município com o nome de Cinzas, renomeado para Rio Cinzas em 1951 e, finalmente, para Jundiaí do Sul pela lei estadual nº 2618, de 7 de março de 1956.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jundiaidosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Lupionópolis",
+    "leitura_cidade": "Em Lupionópolis, Carneiro (2007) estuda as plantas trepadeiras da Mata São Pedro, fragmento de floresta estacional semidecidual às margens do rio Paranapanema, registrando 24 famílias, 51 gêneros e 69 espécies. O histórico do IBGE (s.d.) explica que o povoado surgiu de concessão à Empresa Imobiliária Aniz Abud & Cia. Ltda., impulsionado pela cultura do café até a emancipação de Jaguapitã em 1951. Em escala regional, pesquisas como as de Oguido (2024), sobre gestão intermunicipal de resíduos no consórcio CIRES, e Leocádio (2024), sobre conflitos pela terra nos arredores de Porecatu, situam Lupionópolis em dinâmicas compartilhadas do Norte do Paraná.",
+    "pendencias": [
+      "Yamamoto (2009) — trecho exato de menção no resumo: \"Citrus canker was introduced for the first time in the State of Paraná in the county of Lupionópolis in 1957 and causes large damage to the orange-producing countries, being one of the most important diseases of citrus.\"",
+      "Oguido (2024) — trecho exato de menção no resumo: \"Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo\"",
+      "Leocádio (2024) — trecho exato de menção no resumo: \"As disputas pela terra que ocorreram no Norte do Paraná, de forma mais precisa onde atualmente concentram-se as cidades de Porecatu, Jaguapitã, Guaraci, Miraselva, Florestópolis, Alvorada do Sul, Centenário do Sul, Lupionópolis, Cafeara, terminaram em meados dos anos de 195, mas outro confronto está em andamento nos dias atuais\""
+    ],
+    "pergunta_estudo": "O que a biodiversidade da Mata São Pedro, às margens do rio Paranapanema, e a história do loteamento cafeeiro revelam sobre as transformações da paisagem de Lupionópolis?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Carneiro, Juliana de Souza. Trepadeiras em fragmentos de floresta estacional semidecidual - Paraná, Brasil (2007). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Mata São Pedro, às margens do rio Paranapanema (Lupionópolis)",
+        "s": "pronto",
+        "tx": "O trabalho levanta as espécies de plantas trepadeiras da Mata São Pedro, no município de Lupionópolis/PR, em comparação com a Estação Ecológica do Caiuá, em Diamante do Norte/PR, ambas em floresta estacional semidecidual submontana às margens do rio Paranapanema. Na Mata São Pedro, foram identificadas 24 famílias, 51 gêneros e 69 espécies com hábito trepador, destacando a relevância ecológica dessas plantas para o fragmento florestal.",
+        "u": "https://repositorio.uel.br/items/6305de67-614a-414e-85e2-62b2a3328fe7"
+      },
+      {
+        "cr": "Yamamoto, Akemi Yamagata. Análise por regressão não-linear da incidência do cancro cítrico e determinação do tamanho da amostra na região noroeste do Estado do Paraná (2009). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Citrus canker was introduced for the first time in the State of Paraná in the county of Lupionópolis in 1957 and causes large damage to the orange-producing countries, being one of the most important diseases of citrus.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região noroeste do Estado do Paraná (com menção histórica a Lupionópolis em 1957)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa o progresso temporal do cancro cítrico, causado pela bactéria Xanthomonas citri subsp. citri, em pomares de laranja doce em dois municípios do Noroeste do Paraná. Na contextualização inicial, o resumo registra que a doença foi introduzida pela primeira vez no Estado do Paraná no município de Lupionópolis, em 1957.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ac328fd6a07bcd95196ecaa71e9f9c4f"
+      },
+      {
+        "cr": "Oguido, Vinícius. Gestão intermunicipal de resíduos sólidos urbanos em municípios de pequeno porte - estudo de caso do consórcio CIRES (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Foram diagnosticados em 9 municípios (Cafeara, Centenário do Sul, Florestópolis, Guaraci, Jaguapitã, Lupionópolis, Miraselva, Porecatu e Prado Ferreira) do estado do Paraná o gerenciamento dos RSU pelas prefeituras, através de entrevistas e visitas a campo",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Consórcio Intermunicipal de Resíduos Sólidos (CIRES) — 9 municípios do Norte do Paraná",
+        "s": "pronto",
+        "tx": "O estudo analisa o Consórcio Intermunicipal de Resíduos Sólidos (CIRES) e propõe um modelo de gestão integrada para municípios de pequeno porte com duas centrais de gerenciamento. O diagnóstico abrangeu o gerenciamento de resíduos sólidos urbanos pelas prefeituras de nove municípios paranaenses, entre eles Lupionópolis.",
+        "u": "https://repositorio.uel.br/items/dc70a3ac-de70-42b6-9f03-a19b47a1f7be"
+      },
+      {
+        "cr": "Leocádio, Leandro Cesar. Disputas territoriais e divergências conceituais : os conflitos pela terra nos arredores de Porecatu/PR - guerra, guerrilha ou revolta? (1940-2014) (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "prova": "As disputas pela terra que ocorreram no Norte do Paraná, de forma mais precisa onde atualmente concentram-se as cidades de Porecatu, Jaguapitã, Guaraci, Miraselva, Florestópolis, Alvorada do Sul, Centenário do Sul, Lupionópolis, Cafeara, terminaram em meados dos anos de 195, mas outro confronto está em andamento nos dias atuais",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do Paraná (arredores de Porecatu/PR)",
+        "s": "pronto",
+        "tx": "A pesquisa examina, sob a ótica da História Conceitual, as divergências entre Jornalismo, Sociologia e História na nomeação das disputas pela terra ocorridas no Norte do Paraná entre 1940 e 2014. O recorte territorial engloba a área onde hoje se concentram nove municípios da região, incluindo Lupionópolis.",
+        "u": "https://repositorio.uel.br/items/65ec7e45-8623-479e-ae4c-9c004821c5ea"
+      },
+      {
+        "cr": "IBGE. Lupionópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana de Lupionópolis",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, a Empresa Imobiliária Aniz Abud & Cia. Ltda. obteve concessão de terras, demarcou os perímetros urbano e rural e construiu cerca de 30% das casas do povoado para venda facilitada aos moradores. Impulsionada pela cultura do café, a localidade cresceu rapidamente e foi elevada diretamente a município em 1951, desmembrada de Jaguapitã, recebendo o nome em homenagem ao governador Moysés Lupion.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lupionopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Marilândia do Sul",
+    "leitura_cidade": "O documento do IBGE (s.d.) relata que os primeiros moradores Santiago Lopes, José e João Pedro Juliano fundaram o povoado de Marilândia (terra de Marília), que integrou Londrina como distrito em 1938, passou a Apucarana como Araruva em 1943, emancipou-se em 1951 e adotou o nome Marilândia do Sul em 1967. Segundo a pesquisa de Rego (2024), a região da Mesorregião Norte Central de que Marilândia do Sul faz parte teve os nomes de seus acidentes físico-geográficos marcados pelo ambiente físico e por ciclos econômicos, em especial o ciclo do café, restando ainda insuficiência de pesquisas municipais específicas.",
+    "pendencias": [
+      "Pesquisa insuficiente (sem-pesquisa-suficiente): há apenas 1 trabalho com escopo municipal (IBGE, s.d.) e 1 trabalho com escopo regional (Rego, 2024), não alcançando 2 trabalhos municipais nem 2 regionais.",
+      "Rego (2024) — trecho exato de menção no resumo: \"Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente\""
+    ],
+    "pergunta_estudo": "Como as mudanças de nome e de pertencimento administrativo entre Londrina e Apucarana refletem a história de formação de Marilândia do Sul?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Rego, Robson Rogério. Estudos toponímicos do norte central paranaense : em busca do café (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Central do Paraná",
+        "s": "pronto",
+        "tx": "O estudo cataloga, classifica e analisa a motivação toponímica dos acidentes físico-geográficos em municípios da Mesorregião Norte Central do Paraná, grupo que inclui Marilândia do Sul. A investigação considera influências do ambiente físico e de ciclos econômicos na história estadual, com foco especial no ciclo do café.",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e"
+      },
+      {
+        "cr": "IBGE. Marilândia do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Marilândia do Sul (antiga Marilândia e Araruva)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, o povoado foi fundado por Santiago Lopes e por José e João Pedro Juliano, recebendo inicialmente o nome de Marilândia. Criado distrito de Londrina em 1938, foi transferido para Apucarana em 1943 com a denominação de Araruva, tornou-se município autônomo em 1951 e passou a chamar-se Marilândia do Sul em 1967.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marilandiadosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Mauá da Serra",
+    "leitura_cidade": "Segundo a pesquisa de Vargas (2017), a região do Centro-Norte paranaense de que Mauá da Serra faz parte situa-se na transição entre o Segundo e o Terceiro Planalto do Paraná, na Serra do Cadeado, com relevo moldado por aspectos paleoclimáticos e tectono-estruturais. Também em âmbito regional, Rego (2024) analisa a toponímia dos acidentes físico-geográficos na Mesorregião Norte Central ligada ao ciclo do café, enquanto Carvalhal (2024) e Berger Neto (2015) conduzem experimentos agrícolas de aveia branca e soja envolvendo áreas do município. Já para o histórico local, o IBGE (s.d.) registra os núcleos iniciais de Bairro dos Mirandas (1928), Lagoa Bonita (1930), Munhoz da Rocha e o empreendimento Cidade Mauá, lançado em 1954.",
+    "pendencias": [
+      "Vargas (2017) — trecho exato de menção no resumo: \"The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.\"",
+      "Rego (2024) — trecho exato de menção no resumo: \"Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente\"",
+      "Carvalhal (2024) — trecho exato de menção no resumo: \"Foram cultivadas 17 cultivares de aveia branca nos municípios de Londrina e Mauá da Serra, em duas safras (211/211 e 212/212), seguindo o delineamen\"",
+      "Berger Neto (2015) — trecho exato de menção no resumo: \"In order to get the best spraying technology for the chemical control of white mold in Paraná, two experiments were made in soybeans. The first in Ivaí-PR (2012/13), in fatorial design (2 x 3) +1, two spraying volumes, 100 and 200 L ha-1 and three nozzles, hollow cone, flat fan and low drift venture-type nozzle, in the spraying of fluazinam, and more the control treatment. And another in Mauá da Serra-PR, in season 2013/14, was fatorial design (2x2x3) +1, two spraying volume\"",
+      "Observação de URL em Berger Neto (2015): a URL fornecida (https://ri.uepg.br/) aponta para a raiz do repositório institucional da UEPG, sem link direto para o registro específico."
+    ],
+    "pergunta_estudo": "Como a transição entre o Segundo e o Terceiro Planalto do Paraná na Serra do Cadeado se relaciona com a ocupação histórica e a agricultura praticada em Mauá da Serra?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Vargas, Karine Bueno. Superfícies geomorfológicas do centro norte paranaense e evolução do relevo regional (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Centro-Norte do Paraná (Serra do Cadeado — cartas de Rio Bom, Mauá da Serra, Faxinal e Bairro dos França)",
+        "s": "pronto",
+        "tx": "A tese analisa a gênese das superfícies geomorfológicas e a evolução do relevo em uma área de 2.930 km² no Centro-Norte do Paraná, na transição entre o Segundo e o Terceiro Planalto, conhecida regionalmente como Serra do Cadeado. O estudo cruza mapeamentos geomorfológicos, geológicos e estruturais para avaliar a influência de deformações crustais e aspectos paleoclimáticos no relevo moderno da região que engloba a carta de Mauá da Serra.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f77fa770723c9571c5f93132cc847ae6"
+      },
+      {
+        "cr": "Rego, Robson Rogério. Estudos toponímicos do norte central paranaense : em busca do café (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Central do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa cataloga, classifica e analisa os topônimos de acidentes físico-geográficos em municípios da Mesorregião Norte Central do Paraná, entre eles Mauá da Serra. O trabalho investiga como características do ambiente físico e ciclos econômicos, especialmente o ciclo do café, influenciaram a formação desses nomes.",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e"
+      },
+      {
+        "cr": "Carvalhal, Renan. Cultivares e locais de cultivo na qualidade fisiológica de sementes e tecnológica de grãos de aveia branca (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Foram cultivadas 17 cultivares de aveia branca nos municípios de Londrina e Mauá da Serra, em duas safras (211/211 e 212/212), seguindo o delineamen",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "ambientes de cultivo no Paraná (Londrina e Mauá da Serra)",
+        "s": "pronto",
+        "tx": "O trabalho avalia os efeitos do ambiente e da interação entre cultivares e locais de cultivo sobre a qualidade fisiológica de sementes e tecnológica de grãos de aveia branca. Para essa análise comparativa no Paraná, 17 cultivares foram cultivadas nos municípios de Londrina e Mauá da Serra ao longo de duas safras.",
+        "u": "https://repositorio.uel.br/items/573f2f20-362f-4762-b766-68433ec3e030"
+      },
+      {
+        "cr": "Berger Neto, Ayrton. CONTROLE DO MOFO BRANCO: EFEITO DE PONTAS E VOLUMES DE PULVERIZAÇÃO EM SOJA E PRODUTOS BIOLÓGICOS EM SOJA E CANOLA (2015). UEPG.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "In order to get the best spraying technology for the chemical control of white mold in Paraná, two experiments were made in soybeans. The first in Ivaí-PR (2012/13), in fatorial design (2 x 3) +1, two spraying volumes, 100 and 200 L ha-1 and three nozzles, hollow cone, flat fan and low drift venture-type nozzle, in the spraying of fluazinam, and more the control treatment. And another in Mauá da Serra-PR, in season 2013/14, was fatorial design (2x2x3) +1, two spraying volume",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Paraná (experimentos em Ivaí-PR e Mauá da Serra-PR)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga tecnologias de pulverização para o controle químico do mofo branco (Sclerotinia sclerotiorum) na cultura da soja no Paraná, doença cujo manejo é difícil pela longa persistência dos escleródios no solo. Para testar volumes e pontas de pulverização, o estudo realizou dois experimentos em campo, sendo um em Ivaí-PR e outro em Mauá da Serra-PR.",
+        "u": "https://ri.uepg.br/"
+      },
+      {
+        "cr": "IBGE. Mauá da Serra (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede de Mauá da Serra (antigos núcleos Bairro dos Mirandas, Lagoa Bonita e Munhoz da Rocha)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, no antigo território de Araruva formou-se por volta de 1928 o Bairro dos Mirandas, seguido pelo núcleo de Lagoa Bonita em 1930 e, na área da atual sede, pela localidade de Munhoz da Rocha, com o pioneiro Donato José dos Santos e os primeiros comerciantes. Em 1954, o colonizador Jamil Assad Jamus lançou no local o empreendimento imobiliário Cidade Mauá.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mauadaserra.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova América da Colina",
+    "leitura_cidade": "Em Nova América da Colina, Sales (2019) desenvolveu uma pesquisa com duas turmas de quinto ano de uma escola pública municipal para investigar a recepção de quatro narrativas literárias infantojuvenis por crianças do Ensino Fundamental I. O histórico do IBGE (s.d.) registra a criação do distrito em 1951, o desmembramento de São Sebastião da Amoreira em 1960 e a explicação de que o nome se deve à localização no alto. Em escala estadual, Costa (2013) inclui Nova América da Colina entre sete pequenos municípios periféricos analisados para discutir desigualdades territoriais no Paraná.",
+    "pendencias": [
+      "Costa (2013) — trecho exato de menção no resumo: \"Seven peripheric municipalities were chosen for data collecting taking into consideration the number of their inhabitants - less than five thousand inhabitants (Brasilândia do Sul, Cruzeiro do Iguaçu, Farol, Godoy Moreira, Mato Rico, Nova América da Colina and Sulina).\""
+    ],
+    "pergunta_estudo": "Como a leitura de narrativas longas na escola pública e os desafios dos municípios com menos de cinco mil habitantes ajudam a compreender a vida cotidiana em Nova América da Colina?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Costa, Fábio Rodrigues da. A noção de municípios periféricos : contradições e desigualdades no estado do Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Seven peripheric municipalities were chosen for data collecting taking into consideration the number of their inhabitants - less than five thousand inhabitants (Brasilândia do Sul, Cruzeiro do Iguaçu, Farol, Godoy Moreira, Mato Rico, Nova América da Colina and Sulina).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (sete municípios periféricos com menos de cinco mil habitantes)",
+        "s": "pronto",
+        "tx": "A tese analisa contradições e desigualdades na produção do espaço no Estado do Paraná e classifica os 399 municípios paranaenses em quatro grupos a partir de critérios como despovoamento, dependência econômica, subordinação territorial e indicadores sociais críticos. Para coleta de dados empíricos, foram selecionados sete municípios periféricos com menos de cinco mil habitantes, entre os quais Nova América da Colina.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a"
+      },
+      {
+        "cr": "Sales, Ester Valquiria Pereira Furtado [UNESP]. A recepção de narrativas longas por crianças do Ensino Fundamental I (2019). UNESP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola pública municipal de Nova América da Colina (turmas de 5º ano do Ensino Fundamental)",
+        "s": "pronto",
+        "tx": "A dissertação de mestrado foi desenvolvida em 2017 no município de Nova América da Colina (PR), com duas turmas de quinto ano do Ensino Fundamental de uma escola pública municipal. Apoiado na Estética da Recepção de Hans Robert Jauss, o projeto utilizou quatro obras literárias infantojuvenis — de Helena Gomes, Pedro Bandeira, Monteiro Lobato e Lygia Bojunga — para estudar a leitura e a recepção literária pelas crianças.",
+        "u": "https://repositorio.unesp.br/handle/11449/182098"
+      },
+      {
+        "cr": "IBGE. Nova América da Colina (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana de Nova América da Colina (antigo distrito de São Sebastião da Amoreira)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Nova América da Colina originou-se da expansão territorial, da agricultura e do povoamento liderado por pioneiros como Oberom França de Oliveira, Athaide Rosa de Lima, Eugênio Messa e Eurico Rocco, recebendo esse nome por situar-se no alto. Criado como distrito de São Sebastião da Amoreira em 1951, o município foi elevado pela lei estadual nº 4245, de 25 de julho de 1960, e instalado em 31 de outubro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaamericadacolina.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Fátima",
+    "leitura_cidade": "Para Nova Fátima, os dados abertos contam apenas com o registro histórico do IBGE (s.d.), segundo o qual o povoado inicial recebeu o nome de Divisora por situar-se na divisa entre três fazendas em terras de Maria da Conceição de Carvalho Macedo. Em 1940, Antônio José Fogaça, conhecido como Antônio da Luz, loteou 10 alqueires dando origem ao Patrimônio da Luz, posteriormente denominado Nossa Senhora da Luz (após a inauguração da capela em 1944) e Tulhas (distrito criado em 1947), restando pendência de pesquisas acadêmicas complementares.",
+    "pendencias": [
+      "Pesquisa insuficiente (sem-pesquisa-suficiente): há apenas 1 trabalho aproveitável (IBGE, s.d.), faltando ao menos mais uma pesquisa acadêmica sobre o município ou sua região com resumo disponível."
+    ],
+    "pergunta_estudo": "Quais histórias conectam as antigas denominações Divisora, Patrimônio da Luz, Nossa Senhora da Luz e Tulhas à formação da cidade de Nova Fátima?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Nova Fátima (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Nova Fátima (antigos povoados Divisora, Patrimônio da Luz e Tulhas)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que os primeiros moradores fundaram o povoado de Divisora na divisa entre três fazendas, em terras de Maria da Conceição de Carvalho Macedo. A partir de 1940, Antônio José Fogaça (Antônio da Luz) e outros fundadores lotearam terras dando origem ao Patrimônio da Luz, depois chamado Nossa Senhora da Luz com a capela inaugurada em 1944 e, em seguida, Tulhas, elevado a distrito em 1947.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novafatima.pdf"
+      }
+    ]
+  }
+]
