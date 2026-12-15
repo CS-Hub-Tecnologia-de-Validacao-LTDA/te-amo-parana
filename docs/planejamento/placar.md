@@ -10,7 +10,8 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01�
 | Municípios com página, segundo nível (regional) | 0 | **24** (total **381/399 = 95,5%**) | os restantes, até somar 380 a 399 | a medir | `resumo.cidadesRegionais` | 01b |
 | Cidades que subiram do segundo nível ao principal | 0 | **0** (18 em `sem-pesquisa-suficiente.csv`) | crescer | não se aplica | relatório de cada onda | 01b, 03 |
 | Municípios com texto de guia escolar | 37 | **381 de 381 (100%)** | todos os da rede | não têm | `leituras-cidades.json` | 02 |
-| Municípios principais com menos de 2 pesquisas `pronto` | 9 | **0** | 0 | não se aplica | `eixos-escola.json`, `porCidade` | 02 |
+| Municípios principais com menos de 2 trabalhos `pronto` (qualquer `tipo`) | 9 | **0** | 0 | não se aplica | `eixos-escola.json`, `porCidade` | 02 |
+| Municípios principais com só 1 `pesquisa` `pronto` (`tipo` = `pesquisa`) | não medido | **67** (medição de 15/12/2026, ver [13c](13c-plano-avaliacao-15-12.md), P1) | diminuir; a cidade que não fechar segue a D12 | não se aplica | `pnpm qualidade:check` (a partir do P1) | 13c |
 | Referências distintas (obras) no acervo | não separado | **1.882 obras** (**1.490** `pesquisa` + 392 outras fontes; `1.189 pronto`, `13 restricao`, `507 complementar`, `173 conferir`; `191 nc`) | crescer com rigor | não têm | `resumoContagens.obras` / `porTipo` | 01, 13b |
 | Vínculos obra×cidade (linhas em `porCidade` / `referencias.csv`) | 1.328 | **2.116 vínculos** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`; `217 nc`) | crescer a cada onda | não têm | `resumoContagens.vinculos` | 01, 02, 13b |
 | Lugares com ponto no mapa | 322 | **322** (em 108 cidades) | registrar, sem meta de volume | a medir | `atrativos.json` | 01, 02 |

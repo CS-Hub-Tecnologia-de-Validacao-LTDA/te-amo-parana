@@ -58,7 +58,7 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 | Cidade nova entra "com um lugar de leitura por cidade" | README antigo ("Rede ampliada") | Lugar no mapa é extra; a cidade entra pela pesquisa |
 | "Domínio oficial: teamoparana.com.br" | README antigo | `https://ncs.org.br/te-amo-parana/` |
 | 32 cidades em 7 eixos, com "Norte Verde", "Oeste" e "Sudoeste" como eixos separados | [relatorio-sondagem-xr.md](relatorio-sondagem-xr.md) (11/12/2026) | 9 eixos (lista abaixo); o relatório fica como registro daquele dia |
-| "1130 prontos" | README antigo | 511 `pronto` e 619 `complementar`; juntos, 1130 utilizáveis com crédito |
+| "1130 prontos" | README antigo | Contagem antiga, por vínculo. Os números de hoje (obras, vínculos e `tipo`) estão em [00-estado-atual.md](planejamento/00-estado-atual.md) e no [placar](planejamento/placar.md), lidos do `pnpm qualidade:check` |
 | "Ondas 2 e 3 podem rodar juntas" | Frente 01, versão 2 | A pesquisa de ondas diferentes pode correr junto; a integração entra em fila, um PR por arquivo de dados (regra 20) |
 | Chegar a quase todo o estado "depende da decisão D1" | Plano, versão 2 | D1 decidida em 14/12/2026: segundo nível |
 | Listas de pendências "das 79 cidades" | Drive, rodadas de 11/12/2026 | Registro histórico; o que ainda vale está na frente 11 |
