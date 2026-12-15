@@ -15,9 +15,9 @@
 | Fichas com data real de conferência (`conferidoEm`) | **126** | `atrativos-detalhes.json` (PRs #21–#45) |
 | Fichas com confirmação institucional (`confirmadoPor`) | **6** | `atrativos-detalhes.json` + `/quem-ajuda/` |
 | Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
-| Referências distintas (obras) | **1.878** (`1.186 pronto`, `13 restricao`, `507 complementar`, `172 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
+| Referências distintas (obras) | **1.878** (`1.198 pronto`, `11 restricao`, `500 complementar`, `169 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
 | Distribuição das 1.878 obras por `tipo` | **1.486** `pesquisa`, **313** `dado_oficial`, **42** `poder_publico`, **14** `noticia`, **12** `registro_inpi`, **9** `editorial_institucional`, **2** `norma` | `resumoContagens.porTipo` em `eixos-escola.json` |
-| Vínculos obra×cidade (`porCidade`) + recortes (`porRecorte`) | **2.108** (`1.272 pronto`, `13 restricao`, `626 complementar`, `197 conferir`; `917` pri A, `214` nc) + **4** em recortes (`Oeste do Paraná`) | `src/data/eixos-escola.json` |
+| Vínculos obra×cidade (`porCidade`) + recortes (`porRecorte`) | **2.108** (`1.278 pronto`, `11 restricao`, `625 complementar`, `194 conferir`; `917` pri A, `214` nc) + **4** em recortes (`Oeste do Paraná`) | `src/data/eixos-escola.json` |
 | Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
 | Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
 | Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
@@ -32,9 +32,9 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 
 | Item | Valor |
 |---|---|
-| Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** |
-| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **487** / 0 |
-| `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** |
+| Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **103** |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **231** / 0 |
+| `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **108** |
 | Vínculos em URL usada em ≥ 3 cidades | **155** |
 | Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | **7** (**0** `pronto` — zerado em P10a) |
 | Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0** / **0** (zerado em M7, PR #100) |

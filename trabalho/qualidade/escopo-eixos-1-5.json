@@ -1,0 +1,1985 @@
+{
+  "data": "2026-12-15",
+  "revisaoD10": "170/170 (100% concordancia na amostra 1 em 3 da Lista 02a)",
+  "promocoesMunicipaisConferidas": [
+    {
+      "m": "Arapoti",
+      "i": 2,
+      "ev": "PDF RHR-UEPG: \"O Museu do Imigrante Holandês de Arapoti (PR) passou por um processo de musealização...\""
+    },
+    {
+      "m": "Arapoti",
+      "i": 5,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: arapoti.pdf)"
+    },
+    {
+      "m": "Piraí do Sul",
+      "i": 2,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: piraidosul.pdf)"
+    },
+    {
+      "m": "Tibagi",
+      "i": 8,
+      "ev": "PDF Anuário IGEO-UFRJ p.1: \"A região de Tibagi, no centro-leste do Paraná... extração de diamantes\""
+    },
+    {
+      "m": "Tibagi",
+      "i": 10,
+      "ev": "PDF Dissertação UEM p.8: \"O presente trabalho foi realizado no município de Tibagi... paisagem local\""
+    },
+    {
+      "m": "Goioerê",
+      "i": 3,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: goioere.pdf)"
+    },
+    {
+      "m": "Goioerê",
+      "i": 9,
+      "ev": "PDF Revista Valore p.1: plano de arborização urbana do município de Goioerê (UEM/CRG)"
+    },
+    {
+      "m": "Mamborê",
+      "i": 2,
+      "ev": "PDF GeoUERJ p.1: \"estudo de caso sobre a cidade de Mamborê (PR)\""
+    },
+    {
+      "m": "Mamborê",
+      "i": 3,
+      "ev": "PDF Dissertação Unespar p.8: \"Vivências teuto-brasileiras na comunidade do Lageado em Mamborê – PR\""
+    },
+    {
+      "m": "Paiçandu",
+      "i": 2,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: paicandu.pdf)"
+    },
+    {
+      "m": "Paiçandu",
+      "i": 4,
+      "ev": "PDF Revista PPP-UEMG p.1: \"moradores de bairros periféricos de Paiçandu\""
+    },
+    {
+      "m": "Santa Mariana",
+      "i": 4,
+      "ev": "TEDE Unioeste handle/5438: \"Mulheres de Santa Mariana - PR entre as décadas de 1920...\""
+    },
+    {
+      "m": "Santa Mariana",
+      "i": 5,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: santamariana.pdf)"
+    },
+    {
+      "m": "Tomazina",
+      "i": 3,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Paraná: tomazina.pdf)"
+    }
+  ],
+  "aplicados": [
+    {
+      "municipio": "Antonina",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: objetivo investigar processo de obtenção da IG Antonina para bala de banana",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título/PDF: Paisagem cultural de Antonina: 'Deitada à beira do mar'",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF INPI: Certificado de Indicação Geográfica Antonina (bala de banana)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "PDF: corredores do Colégio Estadual Cívico Militar Moysés Lupion de Antonina/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "tx/pt: turismo cultural e interpretação do patrimônio no centro histórico de Antonina",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Título: estudo no conjunto histórico e paisagístico de Antonina, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: catálogo MAE-UFPR sobre estandartes de 19 capelas e igrejas de Antonina",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaraqueçaba",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título: turismo de base comunitária em Superagüi - Guaraqueçaba, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaraqueçaba",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "PDF: comunidades litorâneas e unidades de proteção — o caso de Guaraqueçaba, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaraqueçaba",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "OA: Plano de Uso Público e Turismo do Parque Nacional do Superagui/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: Igreja de São Sebastião do Porto de Cima, situada no município de Morretes",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "PDF: Do início do turismo gastronômico em Morretes (PR): notas introdutórias",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "PDF INPI: Ficha técnica da Indicação Geográfica Morretes (aguardente e cachaça)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranaguá",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título: abordagem cultural no planejamento do destino turístico Paranaguá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranaguá",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Resumo: significados atribuídos ao Colégio dos Jesuítas de Paranaguá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranaguá",
+      "indice": 18,
+      "escopo": "municipio",
+      "evidencia": "PDF: desenvolvimento comunitário na Ilha do Mel (entrada da Baía de Paranaguá)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pontal do Paraná",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: produção socioespacial de Pontal do Paraná a partir do turismo",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pontal do Paraná",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Resumo: Estrada do Mar, Praia de Leste e Guaraguaçu, em Pontal do Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pontal do Paraná",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Título/resumo: o conto de Pontal e o porto e a criação do município",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pontal do Paraná",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "PDF: estudo de caso da comunidade pesqueira de Guapê, em Pontal do Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matinhos",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título: protagonismo das mulheres caiçaras do município de Matinhos",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matinhos",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF: Parque Estadual do Rio da Onça, localizado no município de Matinhos/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaratuba",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título: Entre marés — pesca artesanal e náutica na Baía de Guaratuba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaratuba",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: análise de ocupações irregulares em Guaratuba-PR (Bairro Carvoeiro)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Carambeí",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: A constituição da Escola Evangélica de Carambeí (imigração holandesa)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Carambeí",
+      "indice": 8,
+      "escopo": "municipio",
+      "evidencia": "Resumo: geodiversidade da Cachoeira do Rio Tamanduá, município de Carambeí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: artefatos musicais em inventários da vila de Castro e seu termo (1800-1870)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Resumo: trajetória do Museu do Tropeiro, localizado na cidade de Castro, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF: patrimônio cultural histórico e arquitetônico da região central de Castro - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Resumo: escravos carmelitas da Fazenda Capão Alto e região de Castro (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 14,
+      "escopo": "municipio",
+      "evidencia": "PDF: legado étnico holandês na comunidade de Castrolanda (distrito de Castro)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 15,
+      "escopo": "municipio",
+      "evidencia": "PDF: políticas públicas de preservação do patrimônio arquitetônico em Castro-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lapa",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/resumo: interpretação patrimonial de edificações do município de Lapa (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lapa",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Resumo: estudo sobre as Congadas na cidade de Lapa - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lapa",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Título/OA: representações do Cerco da Lapa na obra de David Carneiro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmeira",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF INPI: Caderno da Indicação de Procedência 'Palmeira' para Pão no Bafo",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmeira",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Resumo: identidade católica polonesa na Colônia Santa Bárbara, Palmeira-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmeira",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "OA/pt: mudanças geoambientais e econômicas na Colônia Witmarsum (Palmeira)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmeira",
+      "indice": 11,
+      "escopo": "municipio",
+      "evidencia": "Resumo: Colônia Cecília e memória histórica de Palmeira-PR (Gazeta de Palmeira)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: discursos em torno do clube negro 13 de Maio, situado em Ponta Grossa (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "OA: Igreja Católica e imaginário imigrante em Ponta Grossa (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF: eventos culturais em espaços públicos em Ponta Grossa (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "PDF: concursos de beleza negra do Clube Treze de Maio, cidade de Ponta Grossa",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "PDF: Praça Marechal Floriano Peixoto e memória da cidade de Ponta Grossa",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: comunidade quilombola de Santa Cruz – Ponta Grossa/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 25,
+      "escopo": "municipio",
+      "evidencia": "PDF: levantamento das rochas do patrimônio histórico construído de Ponta Grossa",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ponta Grossa",
+      "indice": 26,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: restauro e significação da Estação Ferroviária Ponta Grossa – PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Largo",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "HTML CPC: bem tombado Antigo Engenho de Mate da Rondinha, Município de Campo Largo",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Largo",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Resumo: imigrantes italianos instalados no município de Campo Largo (1878-1937)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Largo",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Resumo: principais agentes políticos e econômicos da cidade de Campo Largo-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Largo",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "PDF: mulher polonesa na comunidade da Colônia Dom Pedro II, em Campo Largo",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Telêmaco Borba",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: análise do discurso fundador de Telêmaco Borba no jornal O Tibagi",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Telêmaco Borba",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: colonização da Fazenda Monte Alegre pela Klabin (company town, Telêmaco Borba)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Telêmaco Borba",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF: fotografia e gatilho da memória aplicados à história de Telêmaco Borba - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Telêmaco Borba",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "OA: lembranças operárias dos trabalhadores de Telêmaco Borba (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "PDF: transformações da paisagem no município de Palmas/PR (1950 a 1980)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Resumo: comunidade quilombola Adelaide Maria Trindade Batista em Palmas - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Wenceslau Braz",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: patrimônio ferroviário da Antiga Estação Ferroviária de Wenceslau Braz/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Wenceslau Braz",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF/tx: entrevistas e memórias dos ex-ferroviários de Wenceslau Braz (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Wenceslau Braz",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "PDF: alunos do Colégio Estadual Dr. Sebastião Paraná, em Wenceslau Braz (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: ensino de história por meio do patrimônio cultural de Jaguariaíva-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título: composição florística do Parque Estadual do Cerrado de Jaguariaíva, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "PDF: Plano de Manejo do Parque Estadual do Cerrado, município de Jaguariaíva",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapoti",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: reconstrução histórica do Colégio Colônia Holandesa em Arapoti-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rio Negro",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título: Análise do processo de inundação da cidade de Rio Negro/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rio Negro",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Resumo: Parque Ecoturístico Municipal São Luís de Tolosa, na cidade de Rio Negro-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraí do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título: organização socioespacial do Santuário de N. S. das Brotas, Piraí do Sul, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curiúva",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: fontes para História da Educação no município de Curiúva, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ivaí",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF/tx: formação da Colônia Federal Ivay, que deu origem ao município de Ivaí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Mourão",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/OA: Festa Nacional do Carneiro no Buraco de Campo Mourão - Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Mourão",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "OA: preservação da Estação Ecológica do Cerrado em Campo Mourão",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Mourão",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "tx: HQ sobre retomada territorial da comunidade Tekoha Verá Tupã'i (Campo Mourão)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Mourão",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "PDF: Perfil e presença indígena em Campo Mourão (PR) no espaço urbano e rural",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Peabiru",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: Projeto Caminhos de Peabiru, trilha no município de Peabiru",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Peabiru",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "PDF: história do Obelisco na Praça Central de Peabiru, Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Goioerê",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: estudo da paisagem no município de Goioerê a partir da COAGEL",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fênix",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: Villa Rica del Espiritu Santu e memórias do município de Fênix (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fênix",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "cr/OA: trilha do Parque Estadual Vila Rica do Espírito Santo, Fênix - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fênix",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "OA: análise da malha urbana de Villa Rica del Espiritu Santo (1589-1632), Fênix-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mamborê",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: colonização e formação do espaço urbano no município de Mamborê-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Barbosa Ferraz",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título: colonização, território e conflitos rurais em Barbosa Ferraz – PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Boa Esperança",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: exposições fotográficas da Casa da Cultura da cidade de Boa Esperança (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Engenheiro Beltrão",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "PDF: livro Mudanças socioambientais no município de Engenheiro Beltrão, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ubiratã",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: influência da cooperativa Unitá na mobilidade para o município de Ubiratã",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ubiratã",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: turismo rural e agroindústria em 12 propriedades do município de Ubiratã/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bituruna",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa potencial para o desenvolvimento do enoturismo em Bituruna (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bituruna",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Vitivinicultura e desenvolvimento do enoturismo no município de Bituruna",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bituruna",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "IP 'Bituruna' para vinhos; área abrange todo o município de Bituruna",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Colonização suábia em Entre Rios, no município de Guarapuava (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Família imigrante da Colônia Entre Rios, no município de Guarapuava (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso da comunidade Monte Alvão, em Guarapuava (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "História ambiental da paisagem do distrito de Entre Rios, em Guarapuava",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Prudentópolis",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Atividades turísticas e rede de agentes no município de Prudentópolis - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Prudentópolis",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: geopatrimônio e geoturismo no município de Prudentópolis (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Prudentópolis",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Livro sobre cultura, história e identidade de Prudentópolis (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Navegação a vapor no Rio Iguaçu e desenvolvimento de São Mateus do Sul-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Territorialização da erva-mate em São Mateus do Sul - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Imigração polonesa na Colônia Água Branca, município de São Mateus do Sul",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "União da Vitória",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Evolução da gestão de riscos e inundações em União da Vitória (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "História local indígena com alunos do Ensino Médio do município de Irati-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Colonização e escolarização de imigrantes poloneses em Irati-PR (1900-1939)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Faxinais do Rio do Couro e dos Mellos em Irati-PR na década de 1940",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Uso comum da terra no Faxinal Rio do Couro, município de Irati (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Relação entre faxinalenses e a cidade de Irati (PR) entre 1960 e 1970",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Presença das crenças afro-brasileiras na história de Irati/PR (1957-2021)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Irati",
+      "indice": 17,
+      "escopo": "municipio",
+      "evidencia": "Patrimônio cultural ferroviário e turismo na cidade de Irati (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mallet",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Inquérito de 1928 entre ucranianos na Serra do Tigre, São Pedro de Mallet-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mallet",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Festa das Nações (Mallet/PR) e fronteiras entre poloneses e ucranianos",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mallet",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "tx: escolarização e identidade polonesa em comunidade de Mallet (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "General Carneiro",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: biomassa e nutrientes em floresta de araucária em General Carneiro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Imbituva",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Colônia Bella Vista e práticas de imigrantes italianos em Imbituva/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Imbituva",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Comunidade Evangélica Luterana Ressurreição, em Imbituva-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Imbituva",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: composição das famílias luteranas de Imbituva, Paraná (1943-1959)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mandaguari",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "História de Mandaguari e construção da narrativa sobre seu desenvolvimento",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mandaguari",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Colonização e formação econômica do município de Mandaguari-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Plano urbanístico inicial e requalificações urbanas da cidade de Maringá, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Qualidade paisagística para uso turístico do Parque do Ingá, Maringá (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Paisagem urbana e sistema de espaços livres da cidade planejada de Maringá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Projeto da paisagem e espaços livres públicos na cidade de Maringá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Potencial turístico da arborização viária na cidade de Maringá/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "Memórias sobre o processo de construção da Catedral de Maringá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 8,
+      "escopo": "municipio",
+      "evidencia": "História dos Movimentos Negros em Maringá - PR (1985-2019)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 9,
+      "escopo": "municipio",
+      "evidencia": "Espaço e papel das religiões afro-brasileiras em Maringá-PR (século XXI)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 21,
+      "escopo": "municipio",
+      "evidencia": "Patrimônio histórico de Maringá: estudo de caso da Catedral",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 23,
+      "escopo": "municipio",
+      "evidencia": "Imigração japonesa e representações da cultura nipo-brasileira em Maringá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Cemitério Municipal Central e preservação da história de Rolândia (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Trajetória imagética de Hans Kopp, primeiro fotógrafo de Rolândia (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Identidade e finitude entre os refugiados da Shoah em Rolândia - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Refúgio de imigrantes de Gross-Breesen a Rolândia no interior brasileiro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Inventário do Fundo Oswald Nixdorf, fundador da colônia Roland/Rolândia",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rolândia",
+      "indice": 11,
+      "escopo": "municipio",
+      "evidencia": "Ações do DOPS contra imigrantes alemães na cidade de Rolândia/PR (1942-1945)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jacarezinho",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Painéis pintados por Eugênio Sigaud na Catedral Diocesana de Jacarezinho",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jacarezinho",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Arte de Eugênio Sigaud e o urbano na Catedral Diocesana de Jacarezinho-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Apucarana",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: construções identitárias do município de Apucarana (1944-2015)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Apucarana",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Caso do vereador de Apucarana/PR José Godoy Vianna torturado em 1975",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Apucarana",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Militância iniciada em Apucarana e homenagens locais a José Idésio Brianezi",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapongas",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Fundação da Colônia Esperança, localizada no município de Arapongas (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambé",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "História e arqueologia indígena no Museu Histórico de Cambé (1985-2023)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambé",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Presença indígena e ações educativas no Museu Histórico de Cambé (1985-2019)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambé",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Colônia Neu-Danzig (1931-1935), núcleo originário do atual município de Cambé",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambé",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Avaliação da paisagem da antiga Estrada Mestre em Cambé - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cornélio Procópio",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estudo de Geografia Histórica Urbana de Cornélio Procópio (1930-2021)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cornélio Procópio",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Ferrovia São Paulo-Paraná e a paisagem urbana de Cornélio Procópio (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cornélio Procópio",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Catedral Diocesana Cristo Rei e territorialização em Cornélio Procópio (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibaiti",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Imigração japonesa e memória da Seicho-no-ie em Ibaiti (1981-1999)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibaiti",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Plano Municipal de Arborização Urbana do município de Ibaiti - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibiporã",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "cr/tx: ferrovia e estação ferroviária de Ibiporã (resumo OA é de outra obra)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibiporã",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Uso do solo na Zona de Amortecimento do Parque Estadual de Ibiporã (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sarandi",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Memória coletiva dos migrantes na cidade de Sarandi-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sarandi",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Material didático de geografia para as realidades locais de Sarandi/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paiçandu",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Nível e ritmo de crescimento econômico do município de Paiçandu (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marialva",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Implantação e fortalecimento da viticultura no município de Marialva-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marialva",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Viticultura e mão de obra familiar no município de Marialva-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Mariana",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Pioneirismo e relações patriarcais em Santa Mariana - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tomazina",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Contribuições para o estudo do núcleo urbano de Tomazina - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porecatu",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Questão agrária no município de Porecatu/PR a partir de narrativas locais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porecatu",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Conflitualidade no território da Guerrilha de Porecatu/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambará",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso da reocupação de Cambará (antiga Alambary) no início séc. XX",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cambará",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Cartas da família Rodrigues Ferreira e história do município de Cambará (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bandeirantes",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Santuário de São Miguel Arcanjo no município de Bandeirantes - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bandeirantes",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Impactos do Código Florestal nas microbacias do município de Bandeirantes-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Carlópolis",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "IG e desenvolvimento local na produção de goiabas em Carlópolis - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Carlópolis",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Efeito da IG na economia local da produção de goiabas em Carlópolis - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ribeirão Claro",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: reconstrução histórica do Grupo Escolar de Ribeirão Claro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ribeirão Claro",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Reconstrução histórica do Grupo Escolar de Ribeirão Claro (1932-1969)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santo Antônio da Platina",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Cultura escolar do Ginásio Estadual de Santo Antônio da Platina-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santo Antônio da Platina",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Proposta de georoteiro para o município de Santo Antônio da Platina",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Assaí",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Papel dos migrantes japoneses na formação do território de Assaí-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Assaí",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Imigração japonesa e agricultura no município de Assaí - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Assaí",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Devoção a uma imigrante japonesa no Cemitério Municipal de Assaí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sapopema",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Relação entre turismo rural e camponeses no município de Sapopema/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sapopema",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Recorte espacial da pesquisa sobre turismo é o município de Sapopema/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Siqueira Campos",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Memórias da migração mineira em Siqueira Campos/PR (1940-1960)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Siqueira Campos",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Santuário Bom Jesus da Cana Verde, no município de Siqueira Campos - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bela Vista do Paraíso",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Diagnóstico turístico da estrada do Cardoso em Bela Vista do Paraíso - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bela Vista do Paraíso",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Resíduos sólidos em bairro (Santa Margarida) de Bela Vista do Paraíso-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Figueira",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "História local e memórias da exploração carbonífera de Figueira/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Figueira",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Impactos da mineração de carvão e termelétrica no município de Figueira (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jandaia do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Polarização comercial exercida pelo município de Jandaia do Sul (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jandaia do Sul",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Segregação socioespacial no município de Jandaia do Sul-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Jerônimo da Serra",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Indígenas de São Jerônimo (TIs ambas no município de São Jerônimo da Serra)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Jerônimo da Serra",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Aldeamento São Jerônimo da Serra (1859-1882) e espaço social Kaingang",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Jerônimo da Serra",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Solo e dinâmica socioambiental do município de São Jerônimo da Serra - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Pedro do Ivaí",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Efeitos da Geada Negra de 1975 para lavradores de São Pedro do Ivaí (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tamarana",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "História da emancipação política de Tamarana e seu ensino na escola",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tamarana",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo geográfico e histórico do então Distrito de Tamarana (1983)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tamarana",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Organização espacial do Assentamento Serraria em Tamarana - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Londrina",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Título/tx: Lago Igapó II em Londrina (PR) como patrimônio cultural",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Londrina",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Vivências e ações políticas da população LGBTI+ na cidade de Londrina (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Antonina",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "PDF: oferta do Barreado no litoral paranaense em Antonina, Morretes e Paranaguá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Serra do Mar paranaense",
+      "evidencia": "cr/tx: Caminho do Arraial na Serra do Mar, 38,6 km entre Morretes e Arraial Grande",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 2,
+      "statusNovo": "complementar",
+      "evidencia": "PDF: objeto são italianos em Curitiba; p.2 só cita colônia Nova Itália (Morretes)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "PDF INPI: IG Litoral do Paraná (barreado), pedida pela associação de Morretes",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "PDF: IGs no litoral paranaense; inclui cachaça de Morretes e barreado",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Morretes",
+      "indice": 5,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "PDF: oferta do Barreado no litoral paranaense em Antonina, Morretes e Paranaguá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranaguá",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "PDF INPI: IG Litoral do Paraná (barreado) em Antonina, Morretes e Paranaguá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranaguá",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "Título/resumo: Barreado — sabor, história e cultura no litoral paranaense",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matinhos",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "cr: área de ocupação contínua do litoral do PR; tx: Matinhos como recorte urbano",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaratuba",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Litoral do Paraná",
+      "evidencia": "cr/tx: analisa quatro igrejas barrocas do século XVIII no litoral, inclui Guaratuba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Carambeí",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Campos Gerais do Paraná",
+      "evidencia": "PDF: museus de imigrantes holandeses em Carambeí e Castrolanda (Castro), PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Castro",
+      "indice": 13,
+      "escopo": "regiao",
+      "recorte": "Tropeirismo no Paraná",
+      "evidencia": "cr/tx: livro Tropeirismo e geodiversidade no Paraná com capítulo 'Castro' (p.154)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lapa",
+      "indice": 10,
+      "escopo": "regiao",
+      "recorte": "Tropeirismo no Paraná",
+      "evidencia": "cr/tx: livro Tropeirismo e geodiversidade no Paraná com capítulo 'Lapa' (p.82)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tibagi",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Região de Piraí da Serra",
+      "evidencia": "PDF: Piraí da Serra (513 km²) integra parte de Tibagi, Piraí do Sul e Castro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tibagi",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Bacia do Rio Tibagi",
+      "evidencia": "OA/tx: extração de diamantes na Bacia do Rio Tibagi (Tibagi a Telêmaco Borba)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tibagi",
+      "indice": 7,
+      "escopo": "regiao",
+      "recorte": "Tropeirismo no Paraná",
+      "evidencia": "cr/tx: livro Tropeirismo e geodiversidade no Paraná com capítulo 'Tibagi' (p.165)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Campos de Palmas",
+      "evidencia": "PDF: invasão das terras Kaingang nos Campos de Palmas no Planalto meridional",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Planalto Meridional",
+      "evidencia": "OA/tx: Lei de Terras e luta de Vitorino Condá no Planalto Meridional (cita Palmas)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Região de Palmas",
+      "evidencia": "Resumo/pt: etnohistória Kaingang na região de Palmas/PR (Campos de Palmas)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Estrada de Palmas-Palmeira",
+      "evidencia": "PDF: escolarização no percurso da Estrada de Palmas-Palmeira (vários municípios)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palmas",
+      "indice": 7,
+      "escopo": "regiao",
+      "recorte": "Campos de Palmas (Palmas e General Carneiro)",
+      "evidencia": "cr/tx: decreto cria RVS dos Campos de Palmas (16.582 ha em Palmas e General Carneiro)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Wenceslau Braz",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Ramal do Paranapanema",
+      "evidencia": "Resumo: Ramal do Paranapanema em Jaguariaíva, Arapoti e Wenceslau Braz",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Rota do Rosário",
+      "evidencia": "PDF: lojas de santuários da Rota do Rosário (Norte Pioneiro/Campos Gerais); cita cidade",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Ramal do Paranapanema",
+      "evidencia": "Resumo: Ramal do Paranapanema em Jaguariaíva, Arapoti e Wenceslau Braz",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jaguariaíva",
+      "indice": 5,
+      "statusNovo": "complementar",
+      "evidencia": "PDF/tx: trata do Hospital São Roque (Deodoro/PR); não cita Jaguariaíva no PDF",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapoti",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Rota do Rosário",
+      "evidencia": "PDF: lojas de santuários da Rota do Rosário; p.2 lista Santuário Diocesano em Arapoti",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapoti",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Ramal do Paranapanema",
+      "evidencia": "Resumo: Ramal do Paranapanema em Jaguariaíva, Arapoti e Wenceslau Braz",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rio Negro",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Rio Negro (PR) e Mafra (SC)",
+      "evidencia": "pt/tx: arquitetura e cultura da colônia alemã-bucovina de Rio Negro (PR) e Mafra (SC)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraí do Sul",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Região de Piraí da Serra",
+      "evidencia": "PDF: Piraí da Serra (513 km²) integra parte de Tibagi, Piraí do Sul e Castro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Mourão",
+      "indice": 2,
+      "statusNovo": "complementar",
+      "evidencia": "OA/pt: objeto é Villa Rica del Espiritu Santo em Fênix-PR; não trata de Campo Mourão",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Peabiru",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "COMCAM (Caminho de Peabiru)",
+      "evidencia": "PDF: criação de roteiros turísticos do Caminho de Peabiru na COMCAM",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Peabiru",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Caminhos de Peabiru",
+      "evidencia": "PDF: investiga história, arqueologia e reinvenção dos Caminhos de Peabiru",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Goioerê",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Mesorregião Centro-Ocidental do Paraná",
+      "evidencia": "cr/tx: COAMO e COAGEL na Mesorregião Centro-Ocidental paranaense",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fênix",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "COMCAM (Caminho de Peabiru)",
+      "evidencia": "PDF: Caminho de Peabiru na COMCAM; p.40 cita Vila Rica no município de Fênix",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mamborê",
+      "indice": 1,
+      "statusNovo": "complementar",
+      "evidencia": "PDF: trata da bacia Paranapanema/Tibagi; p.7 só cita Mamborê em nota sobre Payquerê",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Engenheiro Beltrão",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Engenheiro Beltrão e Perobal",
+      "evidencia": "Resumo: estrutura produtiva e emprego nos municípios de Engenheiro Beltrão e Perobal",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Invernada Paiol de Telha (Guarapuava, Reserva do Iguaçu e Pinhão)",
+      "evidencia": "Comunidade quilombola localizada em Guarapuava, Reserva do Iguaçu e Pinhão",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Centro-Sul paranaense / região de Guarapuava (Invernada Paiol de Telha)",
+      "evidencia": "Comunidade Invernada Paiol de Telha no Centro-Sul, região de Guarapuava",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guarapuava",
+      "indice": 6,
+      "escopo": "regiao",
+      "recorte": "Guarapuava e região (Comunidade Invernada Paiol de Telha / Fundão)",
+      "evidencia": "Comunidade Invernada Paiol de Telha (Fundão); famílias em Guarapuava e região",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (340 km navegáveis no Paraná)",
+      "evidencia": "Título/tx: patrimônio cultural da extinta hidrovia do rio Iguaçu (340 km)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (Porto Caiacanga a Porto Salto, PR)",
+      "evidencia": "Memória da hidrovia do Rio Iguaçu (1882-1953) e cidades ao longo do rio",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Mateus do Sul",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (Porto Amazonas, São Mateus do Sul e União da Vitória)",
+      "evidencia": "Patrimônio da hidrovia em Porto Amazonas, São Mateus do Sul e União da Vitória",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "União da Vitória",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (quatro municípios ao longo de 340 km)",
+      "evidencia": "Inventário do patrimônio da extinta hidrovia do rio Iguaçu (4 municípios)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "União da Vitória",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Cidades gêmeas de União da Vitória (PR) e Porto União (SC)",
+      "evidencia": "Paisagens de União da Vitória (PR) e Porto União (SC) no Contestado",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Amazonas",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Navegação a vapor no Rio Iguaçu (rota São Mateus do Sul–Porto Amazonas)",
+      "evidencia": "Trajetória da navegação no Iguaçu (foco São Mateus do Sul; cita Porto Amazonas)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Amazonas",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (340 km navegáveis no Paraná)",
+      "evidencia": "Título/tx: patrimônio cultural da extinta hidrovia do rio Iguaçu (340 km)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "General Carneiro",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Duas florestas de araucária no Paraná (São João do Triunfo, General Carneiro e entorno)",
+      "evidencia": "Parcelas em São João do Triunfo e entre General Carneiro e município vizinho",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mandaguari",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "DO Café Mandaguari (Mandaguari, Cambira, Apucarana, Arapongas, Jandaia do Sul e Marialva)",
+      "evidencia": "p.1: DO 'Mandaguari' abrange 6 municípios (Mandaguari a Marialva)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Norte do Paraná",
+      "evidencia": "Povos indígenas na ocupação do Norte do Paraná (resumo OA não cita Maringá)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maringá",
+      "indice": 5,
+      "statusNovo": "complementar",
+      "evidencia": "Objeto é bacia Paranapanema/Tibagi; Maringá citada só na afiliação (UEM)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jacarezinho",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Rota do Rosário (Norte Pioneiro e Campos Gerais do Paraná)",
+      "evidencia": "Lojas de santuários da Rota do Rosário; cita 2 santuários em Jacarezinho",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jacarezinho",
+      "indice": 6,
+      "escopo": "regiao",
+      "recorte": "Norte Pioneiro do Paraná (1880-1930)",
+      "evidencia": "Conflitos e coronelismo no Norte Pioneiro do Paraná; cita Jacarezinho",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapongas",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Cidades e patrimônios da CMNP no Norte do Paraná (10 cidades)",
+      "evidencia": "Forma urbana de 10 cidades/patrimônios da CMNP, incluindo Arapongas",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cornélio Procópio",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Parque Estadual Mata São Francisco (Cornélio Procópio e Santa Mariana)",
+      "evidencia": "Plano de Manejo do PE Mata São Francisco (Cornélio Procópio e Santa Mariana)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibaiti",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Rota do Rosário (Norte Pioneiro e Campos Gerais do Paraná)",
+      "evidencia": "Lojas de santuários da Rota do Rosário; cita 2 santuários em Ibaiti",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ibiporã",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Rota do Café no Norte do Paraná (sete municípios)",
+      "evidencia": "Tese sobre a Rota do Café (7 municípios do norte do PR); cita Ibiporã",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sarandi",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Cidades e patrimônios da CMNP no Norte do Paraná (10 cidades)",
+      "evidencia": "Forma urbana de 10 cidades/patrimônios da CMNP, incluindo Sarandi",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Sarandi",
+      "indice": 12,
+      "statusNovo": "complementar",
+      "evidencia": "Trata exclusivamente de religiões afro-brasileiras em Maringá-PR; sem Sarandi",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paiçandu",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Cidades e patrimônios da CMNP no Norte do Paraná (10 cidades)",
+      "evidencia": "Forma urbana de 10 cidades/patrimônios da CMNP, incluindo Paiçandu",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marialva",
+      "indice": 2,
+      "statusNovo": "complementar",
+      "evidencia": "Objeto é Mandaguari; cita Marialva só como ex-distrito na área de 1947 (p.8)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marialva",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Cidades e patrimônios da CMNP no Norte do Paraná (10 cidades)",
+      "evidencia": "Forma urbana de 10 cidades/patrimônios da CMNP, incluindo Marialva",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Mariana",
+      "indice": 2,
+      "statusNovo": "complementar",
+      "evidencia": "Objeto é Cornélio Procópio; Santa Mariana só em lista de vizinhos (p.14)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Mariana",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Parque Estadual Mata São Francisco (Cornélio Procópio e Santa Mariana)",
+      "evidencia": "Plano de Manejo do PE Mata São Francisco (Cornélio Procópio e Santa Mariana)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tomazina",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Norte Pioneiro do Paraná (1880-1930)",
+      "evidencia": "Conflitos no Norte Pioneiro (1880-1930); cita ocupação em Tomazina (p.18)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Tomazina",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Rota do Rosário (Norte Pioneiro e Campos Gerais do Paraná)",
+      "evidencia": "Lojas de santuários da Rota do Rosário; cita santuário em Tomazina",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porecatu",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Norte do Paraná / arredores de Porecatu (9 municípios)",
+      "evidencia": "Disputas pela terra em Porecatu, Jaguapitã, Guaraci e mais 6 cidades",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Londrina",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Norte do Paraná (sete cidades com bens tombados)",
+      "evidencia": "Patrimonialização no norte do PR; lista 7 cidades tombadas, incl. Londrina",
+      "data": "2026-12-15"
+    }
+  ],
+  "adiadosLote4D12": [
+    {
+      "municipio": "Quarto Centenário",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Mesorregião Centro-Ocidental do Paraná",
+      "evidencia": "PDF/tx: emancipações na Mesorregião Centro-Ocidental (inclui Quarto Centenário)",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "União da Vitória",
+      "indice": 3,
+      "veredito": "regiao",
+      "recorte": "Cidades gêmeas de União da Vitória (PR) e Porto União (SC)",
+      "evidencia": "Monumentos e comemorações de Porto União da Vitória (PR/SC), dois municípios",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Amazonas",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (Porto Amazonas a Porto Salto, PR)",
+      "evidencia": "Hidrovia do Rio Iguaçu do Porto Caiacanga (Porto Amazonas) ao Porto Salto",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Amazonas",
+      "indice": 3,
+      "veredito": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (Porto Amazonas, São Mateus do Sul e União da Vitória)",
+      "evidencia": "Patrimônio da hidrovia em Porto Amazonas, São Mateus do Sul e União da Vitória",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Vitória",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Hidrovia do Rio Iguaçu (PR)",
+      "evidencia": "Memória da hidrovia do Rio Iguaçu (resumo HTML não cita Porto Vitória)",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Jorge do Ivaí",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Região Metropolitana de Maringá (destaque a São Jorge do Ivaí e Floraí)",
+      "evidencia": "Interações na RM de Maringá, destacando São Jorge do Ivaí e Floraí",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5 (preserva regra >=2 pronto municipal sem relaxar teste)",
+      "data": "2026-12-15"
+    }
+  ]
+}
