@@ -25,7 +25,11 @@ import {
   scriptJsonLd,
 } from './seo-jsonld.mjs';
 import { cidadeSlug } from './bussola.mjs';
-import { ehCidadeRegional, resumoCidadesRedeTexto } from '../src/lib/segundoNivel.ts';
+import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  ehCidadeRegional,
+  resumoCidadesRedeTexto,
+} from '../src/lib/segundoNivel.ts';
 import assert from 'node:assert/strict';
 
 // Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo + barra de acessibilidade.
@@ -240,7 +244,7 @@ writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} referências acadêmicas para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/
@@ -281,7 +285,9 @@ Contato institucional: contato@ncs.org.br
 ## Agenda 2030 (ODS)
 ${ods.map(o => `- ODS ${o.numero} — ${o.titulo}: ${o.descricaoCurta}`).join('\n')}
 
-## Cidades da Rede (${resumoCidadesRedeTexto(redeParana.resumo)})
+## Cidades da Rede (${resumoCidadesRedeTexto(redeParana.resumo)}; ${redeParana.resumo.cidadesNoMapa} cidades no mapa)
+${DEFINICAO_PESQUISA_REGIONAL}
+
 ${redeParana.cidades.map(c => `- ${c.nome}${ehCidadeRegional(c) ? ' [pesquisa regional]' : ''} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
 
 ## ${roteiros.length} Roteiros

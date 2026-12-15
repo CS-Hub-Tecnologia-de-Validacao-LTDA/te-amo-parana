@@ -11,6 +11,19 @@ export interface ResumoRedeMinimo {
 
 export const EMAIL_CORRECAO = 'contato@ncs.org.br';
 
+export const DEFINICAO_PESQUISA_REGIONAL =
+  'Pesquisa regional: o município ainda não atingiu o mínimo de duas pesquisas próprias no acervo; a página reúne estudos sobre a região que o citam pelo nome.';
+
+export const DEFINICAO_PESQUISA_REGIONAL_EN =
+  'Regional research: this municipality has not yet reached two dedicated studies in our catalog; its page gathers regional studies that cite it by name.';
+
+export const DEFINICAO_PESQUISA_REGIONAL_ES =
+  'Investigación regional: el municipio aún no alcanza dos estudios propios en el acervo; la página reúne estudios regionales que lo citan por su nombre.';
+
+export function totalCidadesRede(resumo: ResumoRedeMinimo): number {
+  return (resumo.cidades || 0) + (resumo.cidadesRegionais || 0);
+}
+
 export function ehCidadeRegional(cidade: { nivel?: string } | null | undefined): boolean {
   return cidade?.nivel === 'regional';
 }

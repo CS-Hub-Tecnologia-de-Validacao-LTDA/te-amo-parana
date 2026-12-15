@@ -5,6 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { cidadeSlug } from './bussola.mjs';
 import { SITE_URL } from './seo-jsonld.mjs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { DEFINICAO_PESQUISA_REGIONAL, resumoCidadesRedeTexto } from '../src/lib/segundoNivel.ts';
 
 export const LICENCA_DADOS_NOME = 'CC BY 4.0';
 export const LICENCA_DADOS_URL = 'https://creativecommons.org/licenses/by/4.0/';
@@ -255,7 +256,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
       formato: 'text/csv',
       bytes: bytesCidadesCsv,
       linhas: linhasCidades.length,
-      descricao: `Rede estadual com ${linhasCidades.length} municípios (${redeParana.resumo.cidades} principais + ${redeParana.resumo.cidadesRegionais || 0} regionais), código IBGE, eixo, território SETU, NRE e Mapa do Turismo 2026.`,
+      descricao: `Rede estadual com ${linhasCidades.length} municípios (${resumoCidadesRedeTexto(redeParana.resumo)}), código IBGE, eixo, território SETU, NRE e Mapa do Turismo 2026. ${DEFINICAO_PESQUISA_REGIONAL}`,
       licenca: LICENCA_DADOS_NOME,
     },
     {
@@ -273,7 +274,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   const historico = [
     {
       versao,
-      nota: `Publicação inicial do pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede e ${linhasRefs.length} referências acadêmicas.`,
+      nota: `Pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede (${resumoCidadesRedeTexto(redeParana.resumo)}) e ${linhasRefs.length} referências acadêmicas.`,
     },
   ].slice(0, 3);
 

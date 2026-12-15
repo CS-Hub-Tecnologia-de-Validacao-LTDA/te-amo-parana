@@ -200,7 +200,7 @@ export async function renderizarDisplayQr(
     ? `Rota: ${roteiro.nome} · ${roteiro.duracao}`
     : regiao
       ? `Eixo: ${regiao.nome}`
-      : `${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades · ${ROTEIROS.length} rotas no Paraná`;
+      : `${ATRATIVOS.length} lugares · ${CIDADES_ORDENADAS.length} cidades no mapa · ${ROTEIROS.length} rotas no Paraná`;
   // Quebra natural em 2 linhas se exceder a largura útil (ZERO compressão horizontal de glifos!)
   const maxLarguraSub = W - 180;
   if (ctx.measureText(sub).width <= maxLarguraSub) {

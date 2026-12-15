@@ -4,6 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  DEFINICAO_PESQUISA_REGIONAL_EN,
+  DEFINICAO_PESQUISA_REGIONAL_ES,
+  totalCidadesRede,
+} from '../src/lib/segundoNivel.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -168,4 +174,21 @@ test('13b (guarda 4): proíbe "fps" sem medição em texto público e nota caduc
     if (hits.length) encontrados[rel] = hits.length;
   }
   conferirRatchet(encontrados, EXCECOES_FPS_E_2025, 'Texto sem medição / nota 2025 (13b Erros 4 e 5)');
+});
+
+test('13b (guarda 5): frase única de pesquisa regional e soma totalCidadesRede nos componentes e geradores', () => {
+  const rede = lerJson('src/data/rede-parana.json');
+  assert.equal(totalCidadesRede(rede.resumo), rede.cidades.length);
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL.includes('mínimo de duas pesquisas próprias'));
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL_EN.includes('two dedicated studies'));
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL_ES.includes('dos estudios propios'));
+
+  const comtur = fs.readFileSync(path.join(root, 'src/components/PortfolioComturModal.ts'), 'utf8');
+  assert.ok(!comtur.includes('cidadesCatalogadas - 1'), 'Bug off-by-one cidadesCatalogadas - 1 não pode voltar');
+  assert.ok(comtur.includes('DEFINICAO_PESQUISA_REGIONAL'), 'PortfolioComturModal deve usar DEFINICAO_PESQUISA_REGIONAL');
+  assert.ok(!comtur.includes('Patrocínio de Rota'), 'Oferta comercial Patrocínio de Rota não deve voltar');
+
+  const escola = fs.readFileSync(path.join(root, 'src/components/EscolaEixosModal.ts'), 'utf8');
+  assert.ok(escola.includes('totalCidadesRede('), 'EscolaEixosModal deve exibir totalCidadesRede(REDE.resumo)');
+  assert.ok(escola.includes('DEFINICAO_PESQUISA_REGIONAL'), 'EscolaEixosModal deve usar DEFINICAO_PESQUISA_REGIONAL');
 });

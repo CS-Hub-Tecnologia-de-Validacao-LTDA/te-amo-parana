@@ -4,7 +4,12 @@ import redeParanaRaw from '../data/rede-parana.json';
 import { ROTEIROS_POR_ID } from '../data/catalogo';
 import { BASE } from '../lib/rotas';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
-import { ehCidadeRegional, resumoCidadesRedeTexto } from '../lib/segundoNivel';
+import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  ehCidadeRegional,
+  resumoCidadesRedeTexto,
+  totalCidadesRede,
+} from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
 import type { RegiaoId } from '../types';
 
@@ -323,7 +328,7 @@ export class EscolaEixosModal {
         <div class="modal-header">
           <div>
             <span class="modal-kicker">Para a Escola · ODS 4 · Leis 10.639/2003 &amp; 11.645/2008 · Sem fins comerciais</span>
-            <h2>Aprender o Paraná — ${DADOS.eixos.length} Eixos &amp; ${REDE.resumo.cidades} Cidades</h2>
+            <h2>Aprender o Paraná — ${DADOS.eixos.length} Eixos &amp; ${totalCidadesRede(REDE.resumo)} Cidades</h2>
           </div>
           <button type="button" class="modal-fechar" aria-label="Fechar janela Para a Escola" data-fechar>
             ${uiIconSvg('close', 18)}
@@ -387,7 +392,12 @@ export class EscolaEixosModal {
     } else if (this.abaAtiva === 'sequencias') {
       const eixo = DADOS.eixos.find((e) => e.id === this.eixoAtivoId) || DADOS.eixos[0];
       const versao = this.nivelAtivo === 'fundamental' ? eixo.fundamental : eixo.medio;
-      const cidadesNovas = eixo.cidadesRede || [];
+      const cidadesEixoNoMapa = REDE.cidades
+        .filter((c) => c.eixo === eixo.numero && c.noMapa)
+        .map((c) => c.nome);
+      const cidadesEixoSemMapa = REDE.cidades
+        .filter((c) => c.eixo === eixo.numero && !c.noMapa)
+        .map((c) => c.nome);
 
       const sequenciaPronta = versao.passos.length > 0;
       const rotasButtons = eixo.rotasIds
@@ -401,7 +411,7 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, que cresce por ondas de pesquisa rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${totalCidadesRede(REDE.resumo)} cidades (${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))}) em ${DADOS.eixos.length} eixos</strong>, que cresce por ondas de pesquisa rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
           </p>
 
           <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">
@@ -426,8 +436,8 @@ export class EscolaEixosModal {
               <div>
                 <span class="slot-etiqueta">Eixo ${eixo.numero} · ${escapeHtml(eixo.statusSequencia)}</span>
                 <h3>${escapeHtml(eixo.nome)}</h3>
-                ${eixo.cidades.length ? `<p class="escola-cidades-linha"><strong>Cidades do eixo no mapa:</strong> ${escapeHtml(eixo.cidades.join(' · '))}</p>` : ''}
-                ${cidadesNovas.length ? `<p class="escola-cidades-linha"><strong>Cidades novas da rede (acervo; ainda sem lugares no mapa):</strong> ${escapeHtml(cidadesNovas.join(' · '))}</p>` : ''}
+                ${cidadesEixoNoMapa.length ? `<p class="escola-cidades-linha"><strong>Cidades do eixo no mapa (${cidadesEixoNoMapa.length}):</strong> ${escapeHtml(cidadesEixoNoMapa.join(' · '))}</p>` : ''}
+                ${cidadesEixoSemMapa.length ? `<p class="escola-cidades-linha"><strong>Cidades do eixo com página pelas referências, sem lugar no mapa (${cidadesEixoSemMapa.length}):</strong> ${escapeHtml(cidadesEixoSemMapa.join(' · '))}</p>` : ''}
               </div>
               <div class="escola-nivel-toggle" role="group" aria-label="Alternar etapa escolar">
                 <button
@@ -866,8 +876,8 @@ export class EscolaEixosModal {
           A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
-          <li><strong>Nível principal:</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
-          <li><strong>Segundo nível (pesquisa regional):</strong> município que entra pelas pesquisas sobre a região de que faz parte, com aviso claro na página até fechar pesquisas próprias.</li>
+          <li><strong>Nível principal (${REDE.resumo.cidades} cidades):</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
+          <li><strong>Segundo nível (${REDE.resumo.cidadesRegionais || 0} cidades):</strong> ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)}</li>
           <li><strong>Lugares no mapa:</strong> extra adicionado com fonte oficial e ponto conferido no OpenStreetMap, sem condicionar a entrada da cidade na rede.</li>
         </ul>
       </section>

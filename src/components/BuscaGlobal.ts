@@ -2,6 +2,11 @@
 import { BASE } from '../lib/rotas.ts';
 import { escapeHtml } from '../lib/html.ts';
 import {
+  DEFINICAO_PESQUISA_REGIONAL,
+  DEFINICAO_PESQUISA_REGIONAL_EN,
+  DEFINICAO_PESQUISA_REGIONAL_ES,
+} from '../lib/segundoNivel.ts';
+import {
   buscarNoIndice,
   hrefBuscaSeguro,
   sugerirMunicipiosProximos,
@@ -154,7 +159,8 @@ export function montarBuscaGlobal(): void {
   const barra = document.querySelector<HTMLElement>('.barra-a11y');
   if (!barra || barra.querySelector('.busca-global')) return;
 
-  const txt = TEXTOS_BUSCA[idiomaBuscaAtual()];
+  const idioma = idiomaBuscaAtual();
+  const txt = TEXTOS_BUSCA[idioma];
   const wrap = document.createElement('div');
   wrap.className = 'busca-global';
   wrap.setAttribute('role', 'search');
@@ -265,7 +271,14 @@ export function montarBuscaGlobal(): void {
               .map((it) => {
                 const candidato = noMapa && it.tipo === 'lugar' && it.mapaUrl ? it.mapaUrl : it.url;
                 const href = hrefBuscaSeguro(candidato, BASE) || `${BASE}/lugares/`;
-                return `<a role="option" aria-selected="false" class="busca-global-item" href="${escapeHtml(href)}">
+                const tituloRegional = it.regional
+                  ? idioma === 'en'
+                    ? DEFINICAO_PESQUISA_REGIONAL_EN
+                    : idioma === 'es'
+                      ? DEFINICAO_PESQUISA_REGIONAL_ES
+                      : DEFINICAO_PESQUISA_REGIONAL
+                  : '';
+                return `<a role="option" aria-selected="false" class="busca-global-item" href="${escapeHtml(href)}"${tituloRegional ? ` title="${escapeHtml(tituloRegional)}"` : ''}>
                   <strong>${escapeHtml(it.titulo)}</strong>
                   ${it.cidade ? `<small>${escapeHtml(it.cidade)}</small>` : ''}
                 </a>`;
