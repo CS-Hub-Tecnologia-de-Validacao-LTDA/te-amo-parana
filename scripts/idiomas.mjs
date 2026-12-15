@@ -329,7 +329,18 @@ function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, html
   return { pathFinal, doc };
 }
 
-export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SITE_URL, modelo, indexaveis, links, traducoes = null }) {
+export async function gerarPaginasIdiomas({
+  ler,
+  h,
+  fotos,
+  lugares,
+  dominio = SITE_URL,
+  modelo,
+  indexaveis,
+  links,
+  traducoes = null,
+  outDir = 'dist',
+}) {
   const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos } = traducoes || carregarTraducoes();
   const hubCssConteudo = readFileSync('src/styles/hub.css', 'utf8');
   const estilo = `${BASE}/assets/hub-${createHash('sha256').update(hubCssConteudo).digest('hex').slice(0, 12)}.css`;
@@ -444,8 +455,8 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         dominio,
         ogType: 'website',
       });
-      mkdirSync(`dist${pathFinal}`, { recursive: true });
-      writeFileSync(`dist${pathFinal}index.html`, doc);
+      mkdirSync(`${outDir}${pathFinal}`, { recursive: true });
+      writeFileSync(`${outDir}${pathFinal}index.html`, doc);
       indexaveis.add(pathFinal);
       links.add(pathFinal);
       totalGeradas++;
@@ -518,8 +529,8 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         h,
         dominio,
       });
-      mkdirSync(`dist${pathFinal}`, { recursive: true });
-      writeFileSync(`dist${pathFinal}index.html`, doc);
+      mkdirSync(`${outDir}${pathFinal}`, { recursive: true });
+      writeFileSync(`${outDir}${pathFinal}index.html`, doc);
       indexaveis.add(pathFinal);
       links.add(pathFinal);
       totalGeradas++;
@@ -644,8 +655,8 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         dominio,
         ogImageAlt: `${tr.nome} — ${a.cidade}, Paraná · Te Amo Paraná`,
       });
-      mkdirSync(`dist${pathFinal}`, { recursive: true });
-      writeFileSync(`dist${pathFinal}index.html`, doc);
+      mkdirSync(`${outDir}${pathFinal}`, { recursive: true });
+      writeFileSync(`${outDir}${pathFinal}index.html`, doc);
       indexaveis.add(pathFinal);
       links.add(pathFinal);
       totalGeradas++;
@@ -732,8 +743,8 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         dominio,
         ogImageAlt: `${tr.tituloPasseio} — ${tr.nome} · Te Amo Paraná`,
       });
-      mkdirSync(`dist${pathFinal}`, { recursive: true });
-      writeFileSync(`dist${pathFinal}index.html`, doc);
+      mkdirSync(`${outDir}${pathFinal}`, { recursive: true });
+      writeFileSync(`${outDir}${pathFinal}index.html`, doc);
       indexaveis.add(pathFinal);
       links.add(pathFinal);
       totalGeradas++;

@@ -100,13 +100,21 @@ test('sitemap-imagens.xml cobre 100% das 159 fotos abertas com licença e URL ca
   }
 });
 
-test('ética modoLeitura: ZERO GeoCoordinates e ZERO CTA de GPS em todos os lugares de leitura', () => {
+test('ética modoLeitura: ZERO GeoCoordinates e ZERO CTA de GPS em todos os lugares de leitura (PT, EN e ES)', () => {
   const reservados = atrativos.filter(a => a.modoLeitura || /restrito/i.test(a.acesso));
   assert.ok(reservados.length >= 20, `Esperados >= 20 registros modoLeitura, encontrados ${reservados.length}`);
   for (const a of reservados) {
     const html = readFileSync(`dist/lugar/${a.id}/index.html`, 'utf8');
     assert.ok(!html.includes('"GeoCoordinates"'), `GeoCoordinates vazou em registro modoLeitura: ${a.id}`);
     assert.ok(!html.includes('data-gps-cta'), `CTA de GPS vazou em registro modoLeitura: ${a.id}`);
+    for (const lang of ['en', 'es']) {
+      const arqLang = `dist/${lang}/lugar/${a.id}/index.html`;
+      if (existsSync(arqLang)) {
+        const htmlLang = readFileSync(arqLang, 'utf8');
+        assert.ok(!htmlLang.includes('"GeoCoordinates"'), `GeoCoordinates vazou em /${lang}/lugar/${a.id}/`);
+        assert.ok(!htmlLang.includes('data-gps-cta'), `CTA de GPS vazou em /${lang}/lugar/${a.id}/`);
+      }
+    }
   }
 });
 
@@ -125,7 +133,7 @@ test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /rotei
   assert.ok(redirects.includes('/roteiro/:id /te-amo-parana/passeios/:id/ 301'));
 });
 
-test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
+test('hubs estaduais (381 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
   assert.equal(redeParana.cidades.length, 381);
   assert.equal(redeParana.territorios.length, 18);
   for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/aula/passeio/']) {
@@ -230,4 +238,91 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.equal((enTitle.match(/Te Amo Paraná/g) || []).length, 1, `Marca duplicada no <title> de /en/: ${enTitle}`);
   assert.ok(!enFoz.includes('Foz do Iguaçu — Foz do Iguaçu'), 'Cidade duplicada no endereço em /en/lugar/foz-cataratas-iguacu/');
   assert.ok(!festasCspHtml.includes('<div class="hub-festa-aviso">'), 'Aviso de festa deve usar <span> em vez de <div> dentro de <span>');
+});
+
+test('H7: 100% de dist/**/*.html sem handlers inline on*=, sem <script> inline (fora JSON-LD), sem Regra 8 trilíngue e 100% de links internos válidos em busca.json e /dados/*.csv', () => {
+  const PROIBIDAS_3_IDIOMAS =
+    /\b(auditoria|auditad[oa]s?|certifica[çc][ãa]o\s+de\s+conformidade|assegura[çc][ãa]o\s+independente|verificad[oa]s?|cidade-dormit[óo]rio|audit|audited|auditing|compliance\s+certification|independent\s+assurance|verified|dormitory\s+town|bedroom\s+community|auditor[íi]a|certificaci[óo]n\s+de\s+conformidad|aseguramiento\s+independiente|ciudad\s+dormitorio)\b/i;
+
+  let totalHtml = 0;
+  const walkHtml = (dir) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const full = `${dir}/${e.name}`;
+      if (e.isDirectory()) walkHtml(full);
+      else if (e.name.endsWith('.html')) {
+        totalHtml++;
+        const html = readFileSync(full, 'utf8');
+        const semLd = html.replace(/<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/gi, '');
+        const onMatch = semLd.match(/<[a-z][^>]*\son[a-z]+\s*=/i);
+        assert.equal(onMatch, null, `Handler inline on*= proibido pela CSP em ${full}: ${onMatch?.[0]?.slice(0, 80)}`);
+        for (const m of semLd.matchAll(/<script\b([^>]*)>/gi)) {
+          assert.ok(/\bsrc\s*=/i.test(m[1]), `Script inline não-JSON-LD proibido pela CSP em ${full}: ${m[0]}`);
+        }
+        assert.doesNotMatch(semLd, PROIBIDAS_3_IDIOMAS, `Palavra proibida (Regra 8 trilíngue) encontrada em ${full}`);
+      }
+    }
+  };
+  walkHtml('dist');
+  assert.ok(totalHtml >= 1000, `Esperadas >= 1000 páginas HTML em dist/, encontradas ${totalHtml}`);
+
+  // Resolve 100% dos caminhos internos /te-amo-parana/... em busca.json (+ busca-trabalhos.json) e /dados/*.csv
+  const BASE = '/te-amo-parana';
+  const resolverDist = (urlInterna) => {
+    let rel = urlInterna;
+    if (rel.startsWith(SITE)) rel = rel.slice(SITE.length);
+    else if (rel.startsWith(BASE)) rel = rel.slice(BASE.length);
+    else return null;
+    const semHash = rel.split('#')[0];
+    const semQuery = semHash.split('?')[0];
+    if (semQuery === '' || semQuery === '/') return 'dist/index.html';
+    if (semQuery.endsWith('/')) return `dist${semQuery}index.html`;
+    return `dist${semQuery}`;
+  };
+
+  const busca = JSON.parse(readFileSync('dist/busca.json', 'utf8'));
+  const itensBusca = [...(busca.itens || [])];
+  if (busca.particionado && existsSync('dist/busca-trabalhos.json')) {
+    const extra = JSON.parse(readFileSync('dist/busca-trabalhos.json', 'utf8'));
+    itensBusca.push(...(extra.itens || []));
+  }
+  assert.ok(itensBusca.length >= 2000, 'busca.json deve conter o acervo indexado');
+  for (const it of itensBusca) {
+    for (const campo of [it.url, it.mapaUrl].filter(Boolean)) {
+      const alvo = resolverDist(campo);
+      assert.ok(alvo && existsSync(alvo), `Link interno quebrado em busca.json (${it.titulo}): ${campo} -> ${alvo}`);
+    }
+  }
+
+  for (const csvArq of ['dist/dados/lugares.csv', 'dist/dados/cidades.csv', 'dist/dados/referencias.csv']) {
+    const txt = readFileSync(csvArq, 'utf8');
+    const urls = [...txt.matchAll(/https:\/\/ncs\.org\.br\/te-amo-parana\/[^\s,"]*/g)].map((m) => m[0]);
+    assert.ok(urls.length >= 100, `Esperados links internos canônicos em ${csvArq}`);
+    for (const u of new Set(urls)) {
+      const alvo = resolverDist(u);
+      assert.ok(alvo && existsSync(alvo), `Link interno quebrado em ${csvArq}: ${u} -> ${alvo}`);
+    }
+  }
+
+  // Sem colisões de Cache-Control em public/_headers (Cloudflare Pages concatena headers de blocos coincidentes)
+  const headersRaw = readFileSync('dist/_headers', 'utf8');
+  const blocos = [];
+  let atual = null;
+  for (const l of headersRaw.split(/\r?\n/)) {
+    const t = l.trim();
+    if (!t || t.startsWith('#')) continue;
+    if (!/^\s/.test(l)) {
+      atual = { padrao: t, headers: new Map() };
+      blocos.push(atual);
+    } else if (atual) {
+      const idx = t.indexOf(':');
+      if (idx > 0) {
+        const k = t.slice(0, idx).trim().toLowerCase();
+        atual.headers.set(k, (atual.headers.get(k) || 0) + 1);
+      }
+    }
+  }
+  const blocoGlobal = blocos.find((b) => b.padrao === '/*');
+  assert.ok(blocoGlobal && !blocoGlobal.headers.has('cache-control'), '/* não pode definir Cache-Control (causaria cabeçalho duplicado no Cloudflare Pages)');
+  const padroesCache = blocos.filter((b) => b.headers.has('cache-control')).map((b) => b.padrao);
+  assert.equal(new Set(padroesCache).size, padroesCache.length, 'Blocos duplicados de Cache-Control em _headers');
 });

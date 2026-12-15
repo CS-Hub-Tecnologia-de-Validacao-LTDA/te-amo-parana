@@ -1,4 +1,4 @@
-import test from 'node:test';
+import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
 import pontos from '../src/data/atrativos.json' with { type:'json' };
 import roteiros from '../src/data/roteiros.json' with { type:'json' };
@@ -11,10 +11,15 @@ const ids = new Set(pontos.map(p=>p.id));
 const leitura = pontos.find(p=>p.modoLeitura).id;
 const visita = pontos.find(p=>!p.modoLeitura).id;
 const memoria = new Map();
+const prevWindow = globalThis.window;
 globalThis.window = {localStorage:{
   getItem(k){return memoria.get(k) ?? null},
   setItem(k,v){memoria.set(k,v)}
 }};
+after(() => {
+  if (prevWindow === undefined) delete globalThis.window;
+  else globalThis.window = prevWindow;
+});
 
 test('fichas de leitura têm o mesmo recorte na edição e no mapa',()=>{
   assert.deepEqual(IDS_LEITURA,new Set(pontos.filter(p=>p.modoLeitura).map(p=>p.id)));

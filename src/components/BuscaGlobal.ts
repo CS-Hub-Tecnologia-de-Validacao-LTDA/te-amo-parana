@@ -1,6 +1,6 @@
 // Componente de busca global única no cabeçalho de todas as páginas (Frente 08, passos 2, 3 e 6).
-import { BASE } from '../lib/rotas';
-import { escapeHtml } from '../lib/html';
+import { BASE } from '../lib/rotas.ts';
+import { escapeHtml } from '../lib/html.ts';
 import {
   buscarNoIndice,
   hrefBuscaSeguro,
@@ -8,7 +8,7 @@ import {
   type IndiceBuscaPayload,
   type ItemBusca,
   type TipoItemBusca,
-} from '../lib/buscaMotor';
+} from '../lib/buscaMotor.ts';
 
 const FETCH_TIMEOUT_MS = 8_000;
 const DEBOUNCE_INPUT_MS = 130;
@@ -84,6 +84,13 @@ let cacheIndice: IndiceBuscaPayload | null = null;
 let promessaIndice: Promise<IndiceBuscaPayload> | null = null;
 let promessaTrabalhos: Promise<boolean> | null = null;
 const ouvintesTrabalhos = new Set<() => void>();
+
+export function resetarCacheBusca(): void {
+  cacheIndice = null;
+  promessaIndice = null;
+  promessaTrabalhos = null;
+  ouvintesTrabalhos.clear();
+}
 
 async function fetchJsonComTimeout<T>(url: string, timeoutMs = FETCH_TIMEOUT_MS): Promise<T> {
   const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;

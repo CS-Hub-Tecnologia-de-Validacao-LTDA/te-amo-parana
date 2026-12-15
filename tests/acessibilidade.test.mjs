@@ -2,9 +2,16 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import test from 'node:test';
+import test, { after } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { formatarAcessibilidadeTexto, temInfoAcessibilidadeComFonte } from '../src/lib/acessibilidadeLocal.ts';
+import {
+  carregarPrefsA11y,
+  montarBarraAcessibilidade,
+  obterEstadoVLibras,
+  resetarEstadoVLibras,
+  salvarPrefsA11y,
+} from '../src/lib/a11yBarra.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -73,4 +80,174 @@ test('Frente 04: campo acessibilidade estruturado nos registros com fonte e sem 
   const vazio = formatarAcessibilidadeTexto({});
   assert.equal(vazio.temFonte, false);
   assert.match(vazio.partes[0], /Confirmar condições de acesso/);
+});
+
+test('H7: a11yBarra runtime — persistência, idempotência, VLibras offline/erro e i18n EN/ES', () => {
+  const prevWin = globalThis.window;
+  const prevDoc = globalThis.document;
+  const prevNavDesc = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+
+  const restore = () => {
+    resetarEstadoVLibras();
+    if (prevWin === undefined) delete globalThis.window;
+    else globalThis.window = prevWin;
+    if (prevDoc === undefined) delete globalThis.document;
+    else globalThis.document = prevDoc;
+    if (prevNavDesc) Object.defineProperty(globalThis, 'navigator', prevNavDesc);
+    else delete globalThis.navigator;
+  };
+  after(restore);
+
+  const criarEl = (tag = 'div', attrs = {}) => {
+    const listeners = new Map();
+    const classes = new Set();
+    const attrMap = new Map(Object.entries(attrs));
+    const el = {
+      tagName: tag.toUpperCase(),
+      className: '',
+      textContent: '',
+      innerHTML: '',
+      dataset: {},
+      children: [],
+      removed: false,
+      classList: {
+        toggle(cls, force) {
+          if (force === undefined) {
+            if (classes.has(cls)) classes.delete(cls);
+            else classes.add(cls);
+          } else if (force) classes.add(cls);
+          else classes.delete(cls);
+        },
+        contains: (cls) => classes.has(cls),
+      },
+      setAttribute(k, v) {
+        attrMap.set(k, String(v));
+      },
+      getAttribute(k) {
+        return attrMap.get(k) ?? null;
+      },
+      addEventListener(ev, fn) {
+        if (!listeners.has(ev)) listeners.set(ev, []);
+        listeners.get(ev).push(fn);
+      },
+      dispatch(ev, payload = {}) {
+        for (const fn of listeners.get(ev) || []) fn(payload);
+      },
+      appendChild(child) {
+        el.children.push(child);
+        return child;
+      },
+      remove() {
+        el.removed = true;
+      },
+    };
+    return el;
+  };
+
+  try {
+    const store = new Map();
+    const winListeners = new Map();
+    const htmlEl = criarEl('html');
+    htmlEl.lang = 'pt-BR';
+    const statusEl = criarEl('span');
+    const btnContraste = criarEl('button');
+    const btnLibras = criarEl('button');
+    const btnF0 = criarEl('button');
+    btnF0.dataset.a11yFonte = '0';
+    const btnF1 = criarEl('button');
+    btnF1.dataset.a11yFonte = '1';
+    const btnF2 = criarEl('button');
+    btnF2.dataset.a11yFonte = '2';
+
+    const barraEl = criarEl('nav');
+    barraEl.querySelector = (sel) => {
+      if (sel === '.barra-a11y-status') return statusEl;
+      if (sel === '[data-a11y-contraste]') return btnContraste;
+      if (sel === '[data-a11y-libras]') return btnLibras;
+      return null;
+    };
+    barraEl.querySelectorAll = (sel) => (sel === '[data-a11y-fonte]' ? [btnF0, btnF1, btnF2] : []);
+
+    const scriptsAdicionados = [];
+    const bodyEl = criarEl('body');
+    const headEl = criarEl('head');
+    headEl.appendChild = (child) => {
+      scriptsAdicionados.push(child);
+      return child;
+    };
+
+    globalThis.window = {
+      localStorage: {
+        getItem: (k) => (store.has(k) ? store.get(k) : null),
+        setItem: (k, v) => store.set(k, String(v)),
+      },
+      addEventListener(ev, fn) {
+        if (!winListeners.has(ev)) winListeners.set(ev, []);
+        winListeners.get(ev).push(fn);
+      },
+    };
+    globalThis.document = {
+      documentElement: htmlEl,
+      body: bodyEl,
+      head: headEl,
+      createElement: (tag) => criarEl(tag),
+      querySelector: (sel) => (sel === '.barra-a11y' ? barraEl : null),
+      querySelectorAll: () => [],
+    };
+    Object.defineProperty(globalThis, 'navigator', {
+      configurable: true,
+      value: { onLine: true },
+    });
+
+    // 1. Recuperação de JSON corrompido e fonte fora de faixa
+    store.set('te-amo-parana-a11y', '{invalido');
+    assert.deepEqual(carregarPrefsA11y(), { contraste: false, fonte: 0 });
+    salvarPrefsA11y({ contraste: true, fonte: 99 });
+    assert.deepEqual(carregarPrefsA11y(), { contraste: true, fonte: 0 });
+    store.clear();
+
+    // 2. Montagem idempotente (chamar 2x não duplica listeners)
+    montarBarraAcessibilidade();
+    montarBarraAcessibilidade();
+    assert.equal(barraEl.dataset.a11yLigada, '1');
+
+    btnContraste.dispatch('click');
+    assert.equal(htmlEl.classList.contains('a11y-contraste'), true, 'Clique único após montagem 2x deve ativar contraste sem reverter');
+    assert.equal(btnContraste.getAttribute('aria-pressed'), 'true');
+    assert.equal(statusEl.textContent, 'Alto contraste ativado.');
+
+    btnF2.dispatch('click');
+    assert.equal(htmlEl.classList.contains('a11y-fonte-2'), true);
+    assert.equal(btnF2.getAttribute('aria-pressed'), 'true');
+
+    // 3. Localização de anúncios em EN e ES
+    htmlEl.lang = 'en';
+    btnContraste.dispatch('click');
+    assert.equal(statusEl.textContent, 'High contrast disabled.');
+    htmlEl.lang = 'es';
+    btnF1.dispatch('click');
+    assert.equal(statusEl.textContent, 'Fuente ampliada (A+).');
+
+    // 4. VLibras offline guarda estado idle e anuncia mensagem traduzida
+    Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { onLine: false } });
+    btnLibras.dispatch('click');
+    assert.equal(obterEstadoVLibras(), 'idle');
+    assert.equal(btnLibras.getAttribute('aria-pressed'), 'false');
+    assert.match(statusEl.textContent, /Sin conexión/);
+
+    // 5. VLibras erro de carga reseta estado para idle e remove script
+    Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { onLine: true } });
+    htmlEl.lang = 'en';
+    btnLibras.dispatch('click');
+    assert.equal(obterEstadoVLibras(), 'loading');
+    assert.equal(scriptsAdicionados.length, 1);
+    assert.equal(scriptsAdicionados[0].referrerPolicy, 'no-referrer');
+    scriptsAdicionados[0].onerror();
+    assert.equal(obterEstadoVLibras(), 'idle');
+    assert.equal(scriptsAdicionados[0].removed, true);
+    assert.equal(btnLibras.getAttribute('aria-pressed'), 'false');
+    assert.match(statusEl.textContent, /unavailable/i);
+  } finally {
+    restore();
+  }
 });
