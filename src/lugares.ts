@@ -136,8 +136,13 @@ export function abrirRetrato(raiz: HTMLElement) {
 const termos = normalizar;
 export function abrirIndice(raiz: HTMLElement) {
   const form = raiz.querySelector('form')!;
-  const busca = form.querySelector('input')!;
-  const filtro = form.querySelector('select')!;
+  const busca = form.querySelector<HTMLInputElement>('input[name="busca"]') || form.querySelector('input')!;
+  const selEixo = form.querySelector<HTMLSelectElement>('select[name="eixo"]');
+  const selTerr = form.querySelector<HTMLSelectElement>('select[name="territorio"]');
+  const selCat = form.querySelector<HTMLSelectElement>('select[name="categoria"]');
+  const selMom = form.querySelector<HTMLSelectElement>('select[name="momento"]');
+  const btnGratuito = form.querySelector<HTMLButtonElement>('[data-filtro-gratuito]');
+  const btnAcess = form.querySelector<HTMLButtonElement>('[data-filtro-acessibilidade]');
   const sortear = raiz.querySelector<HTMLButtonElement>('[data-sortear]')!;
   const status = raiz.querySelector<HTMLElement>('[role=status]')!;
   const secoes = [...raiz.querySelectorAll<HTMLElement>('[data-grupo]')].map(grupo => ({
@@ -148,17 +153,48 @@ export function abrirIndice(raiz: HTMLElement) {
   let visiveis: HTMLAnchorElement[] = [];
   const url = new URL(location.href);
   busca.value = (url.searchParams.get('busca') || '').slice(0,90);
-  filtro.value = url.searchParams.get('area') || '';
-  if (filtro.selectedIndex<0) filtro.selectedIndex = 0;
+  if (selEixo) {
+    selEixo.value = url.searchParams.get('eixo') || '';
+    if (selEixo.selectedIndex < 0) selEixo.selectedIndex = 0;
+  }
+  if (selTerr) {
+    selTerr.value = url.searchParams.get('territorio') || '';
+    if (selTerr.selectedIndex < 0) selTerr.selectedIndex = 0;
+  }
+  if (selCat) {
+    selCat.value = url.searchParams.get('categoria') || '';
+    if (selCat.selectedIndex < 0) selCat.selectedIndex = 0;
+  }
+  if (selMom) {
+    selMom.value = url.searchParams.get('momento') || '';
+    if (selMom.selectedIndex < 0) selMom.selectedIndex = 0;
+  }
+  let filtroGratuito = url.searchParams.get('gratuito') === '1';
+  let filtroAcess = url.searchParams.get('acessibilidade') === '1';
+  const sincronizarChips = () => {
+    btnGratuito?.setAttribute('aria-pressed', String(filtroGratuito));
+    btnAcess?.setAttribute('aria-pressed', String(filtroAcess));
+  };
+  sincronizarChips();
   const ordem = secoes.map(({grupo})=>grupo);
   function aplicar() {
     visiveis = [];
-    const palavras = termos(busca.value).split(/\s+/);
+    const palavras = termos(busca.value).split(/\s+/).filter(Boolean);
+    const eixoVal = selEixo?.value || '';
+    const terrVal = selTerr?.value || '';
+    const catVal = selCat?.value || '';
+    const momVal = selMom?.value || '';
     for (const {grupo, links} of secoes) {
       const inicio = visiveis.length;
-      const area = !filtro.value || grupo.dataset.grupo === filtro.value;
       for (const {link,texto} of links) {
-        link.hidden = !area || !palavras.every(p=>texto.includes(p));
+        const okEixo = !eixoVal || link.dataset.eixo === eixoVal;
+        const okTerr = !terrVal || link.dataset.territorio === terrVal;
+        const okCat = !catVal || link.dataset.categoria === catVal;
+        const okMom = !momVal || (link.dataset.momentos || '').split(',').includes(momVal);
+        const okGrat = !filtroGratuito || link.dataset.gratuito === '1';
+        const okAcess = !filtroAcess || link.dataset.acessibilidade === '1';
+        const okTxt = !palavras.length || palavras.every(p=>texto.includes(p));
+        link.hidden = !(okEixo && okTerr && okCat && okMom && okGrat && okAcess && okTxt);
         if (!link.hidden) visiveis.push(link);
       }
       grupo.hidden = visiveis.length === inicio;
@@ -177,18 +213,43 @@ export function abrirIndice(raiz: HTMLElement) {
     const grupos = destaque ? [destaque,...ordem.filter(g=>g!==destaque)] : ordem;
     if (raiz.querySelector('[data-grupo]') !== grupos[0]) raiz.querySelector('footer')!.before(...grupos);
     const n = visiveis.length;
-    status.textContent = n ? (n===1 ? '1 lugar' : n+' lugares') : 'Nada por aqui. Tente outro nome ou limpe a busca.';
+    status.textContent = n ? (n===1 ? '1 lugar' : n+' lugares') : 'Nada por aqui. Tente outro filtro ou abra Minha cidade (399 municípios).';
     sortear.hidden = !n;
-    for (const [k,v] of [['busca',busca.value],['area',filtro.value]]) {
+    const params: Array<[string, string]> = [
+      ['busca', busca.value],
+      ['eixo', eixoVal],
+      ['territorio', terrVal],
+      ['categoria', catVal],
+      ['momento', momVal],
+      ['gratuito', filtroGratuito ? '1' : ''],
+      ['acessibilidade', filtroAcess ? '1' : ''],
+    ];
+    for (const [k,v] of params) {
       if (v) url.searchParams.set(k,v);
       else url.searchParams.delete(k);
     }
     if (url.href !== location.href) history.replaceState(null,'',url.href);
   }
+  btnGratuito?.addEventListener('click', () => {
+    filtroGratuito = !filtroGratuito;
+    sincronizarChips();
+    aplicar();
+  });
+  btnAcess?.addEventListener('click', () => {
+    filtroAcess = !filtroAcess;
+    sincronizarChips();
+    aplicar();
+  });
   form.hidden = false;
   form.addEventListener('input', aplicar);
+  form.addEventListener('change', aplicar);
   form.addEventListener('submit',e=>e.preventDefault());
-  form.addEventListener('reset',()=>requestAnimationFrame(aplicar));
+  form.addEventListener('reset',()=> {
+    filtroGratuito = false;
+    filtroAcess = false;
+    sincronizarChips();
+    requestAnimationFrame(aplicar);
+  });
   sortear.addEventListener('click',()=>visiveis[Math.floor(Math.random()*visiveis.length)]?.click());
   aplicar();
 }

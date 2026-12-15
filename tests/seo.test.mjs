@@ -120,6 +120,7 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
 
   const headers = readFileSync('dist/_headers', 'utf8');
   assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));
+  assert.ok(existsSync('dist/busca.json'), 'Índice dist/busca.json deve ser gerado no build');
 
   // Cidades no segundo nível (pesquisa regional) exibem aviso obrigatório e título próprio
   for (const c of redeParana.cidades.filter((x) => x.nivel === 'regional')) {

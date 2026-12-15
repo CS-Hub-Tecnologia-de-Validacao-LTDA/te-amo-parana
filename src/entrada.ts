@@ -9,10 +9,12 @@ import './styles/capa.css';
 import './styles/acessibilidade.css';
 import './styles/passeios.css';
 import { montarBarraAcessibilidade } from './lib/a11yBarra';
+import { montarBuscaGlobal } from './components/BuscaGlobal';
 import { montarPasseios } from './passeios';
 import './styles/quarto-ano.css';
 
 montarBarraAcessibilidade();
+montarBuscaGlobal();
 
 // Telemetria agregada sem cookies / sem PII para a NCS (somente sob ncs.org.br)
 registrarUsoNcs('abriu', 'sessao');
