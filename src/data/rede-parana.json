@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1998,
-    "vinculos": 2229,
-    "pronto": 1398,
-    "pesquisas": 1605,
-    "obrasPronto": 1324
+    "trabalhos": 2008,
+    "vinculos": 2239,
+    "pronto": 1408,
+    "pesquisas": 1615,
+    "obrasPronto": 1334
   },
   "eixos": [
     {
@@ -698,7 +698,7 @@
       "eixo": 2,
       "territorio": "Campos Gerais",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Telêmaco Borba",
@@ -1449,7 +1449,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Londrina",
@@ -1479,7 +1479,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Nova Fátima",
@@ -1581,7 +1581,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Sertanópolis",
@@ -1609,7 +1609,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Andirá",
@@ -1702,7 +1702,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Jundiaí do Sul",
@@ -1716,14 +1716,14 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Quatiguá",
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Ribeirão Claro",
@@ -1737,14 +1737,14 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Salto do Itararé",
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Santa Amélia",

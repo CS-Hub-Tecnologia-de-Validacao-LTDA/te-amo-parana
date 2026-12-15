@@ -1,15 +1,15 @@
 {
-  "totalObras": 1998,
-  "totalVinculos": 2229,
-  "totalCatalogado": 2229,
+  "totalObras": 2008,
+  "totalVinculos": 2239,
+  "totalCatalogado": 2239,
   "obrasPorSituacao": {
-    "pronto": 1324,
+    "pronto": 1334,
     "restricao": 10,
     "complementar": 482,
     "conferir": 182
   },
   "obrasPorTipo": {
-    "pesquisa": 1605,
+    "pesquisa": 1615,
     "dado_oficial": 314,
     "poder_publico": 42,
     "norma": 2,
@@ -17,14 +17,14 @@
     "noticia": 14,
     "editorial_institucional": 9
   },
-  "obrasPrioridadeA": 949,
-  "obrasUsoNaoComercial": 208,
-  "totalProntoTextoBase": 1398,
+  "obrasPrioridadeA": 959,
+  "obrasUsoNaoComercial": 209,
+  "totalProntoTextoBase": 1408,
   "totalComplementar": 612,
   "totalProntoComRestricao": 10,
   "totalConferirAntes": 209,
-  "totalPrioridadeA": 1011,
-  "totalUsoNaoComercial": 231,
+  "totalPrioridadeA": 1021,
+  "totalUsoNaoComercial": 232,
   "cidadesCatalogadas": 377,
   "destaques": [
     {

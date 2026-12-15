@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1998 obras (2229 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 2008 obras (2239 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2229,
+    "vinculos": 2239,
     "vinculosRecorte": 4,
-    "obras": 1998,
-    "pronto": 1398,
+    "obras": 2008,
+    "pronto": 1408,
     "restricao": 10,
     "complementar": 612,
     "conferir": 209,
-    "priA": 1011,
-    "nc": 231,
+    "priA": 1021,
+    "nc": 232,
     "obrasPorSituacao": {
-      "pronto": 1324,
+      "pronto": 1334,
       "restricao": 10,
       "complementar": 482,
       "conferir": 182
     },
-    "obrasPriA": 949,
-    "obrasNc": 208,
+    "obrasPriA": 959,
+    "obrasNc": 209,
     "porTipo": {
-      "pesquisa": 1605,
+      "pesquisa": 1615,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -20315,6 +20315,20 @@
       },
       {
         "e": "Eixo 2",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto — Sengés (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Spoladore, Angelo; Cottas, Luiz Roberto. A gruta do Portão de Cima e a gruta do Portão de Baixo: duas cavernas areníticas no município de Sengés - PR (2005). Geografia (UEL), v. 14, n. 2, p. 71-84.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/6687",
+        "nc": true,
+        "tx": "O artigo apresenta o levantamento geológico da Gruta do Portão de Baixo e da Gruta do Portão de Cima, duas cavernas areníticas interligadas por claraboias nas rochas do Grupo Itararé no município de Sengés (PR). Spoladore e Cottas discutem a gênese dessas cavidades naturais em arenitos e a aplicação do conceito de carste a formações não carbonáticas na Bacia Sedimentar do Paraná.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 2",
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -22444,6 +22458,20 @@
       },
       {
         "e": "Eixo 5",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto — Ribeirão do Pinhal (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Jacometi, Érica Cavalcanti. A extração de argila : uma visão aproximada da realidade desta prática no interior do Paraná (2011). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/38495",
+        "nc": false,
+        "tx": "O estudo de caso analisa os procedimentos de extração de argila na zona rural de Ribeirão do Pinhal (PR), no bairro de Triolândia, onde a economia local se liga às cerâmicas que abastecem municípios vizinhos com tijolos. Jacometi discute a carência de orientação técnica para prevenir impactos ambientais na exploração do solo e aponta medidas para conciliar cuidado ambiental e renda comunitária.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -22906,6 +22934,21 @@
         "tx": "O estudo define um modelo referencial para obtenção e tratamento de informações técnicas, sociais, econômicas e ambientais dos principais sistemas de produção municipais com apoio de Sistema de Informações Geográficas (SIG). Em Pinhalão, o desenvolvimento municipal sustentável foi potencializado pelo uso de SIG e pela instituição de um núcleo de informações voltado a mediar as forças do governo e da comunidade local. Segundo o resumo, essa abordagem busca melhorar as condições de vida das famílias de agricultores e favorecer o aproveitamento e a preservação dos recursos naturais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "leitura de contexto — Pinhalão (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Domingues, Weslaine Silveira. Plano de ação para diminuir a prevalência da hipertensão e do diabetes mellitus e melhorar a adesão ao tratamento (2019). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/71009",
+        "nc": false,
+        "tx": "A pesquisa-ação realizada na Unidade Básica de Saúde do Distrito da Lavrinha, em Pinhalão (PR), baseou-se em diagnóstico situacional de 2018 voltado ao risco cardiovascular entre moradores com hipertensão e diabetes mellitus. Domingues relata a produção de folhetos educativos, encontros sistemáticos e os limites impostos pela sobrecarga da livre demanda na unidade de saúde.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
       },
       {
@@ -23426,6 +23469,20 @@
       },
       {
         "e": "Eixo 5",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto — Nova América da Colina (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sanches, Eduardo Tadeu. A importância da extensão rural na formação das organizações rurais : um estudo de caso (s.d.). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/54535",
+        "nc": false,
+        "tx": "O estudo de caso relata a formação e a consolidação da Associação de Produtores de Frutas Nova Citrus em Nova América da Colina (PR), acompanhada por 14 anos pela extensão rural pública (EMATER Paraná). Sanches analisa como reuniões técnicas, cursos e excursões apoiaram pequenos agricultores a superar entraves de mercado e gerir coletivamente a fruticultura no Norte do Paraná.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "Sede urbana de Nova América da Colina (antigo distrito de São Sebastião da Amoreira)",
@@ -23587,6 +23644,21 @@
         "cu": "Registro menciona ocupação anterior por indígenas guaranis (Balsa dos Índios); utilizar exclusivamente para leitura histórica de contexto, sem visitação livre.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "leitura de contexto — Salto do Itararé (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Berlanda, Julio Cesar. Diabetes Mellitus : fortalecimento da adesão ao tratamento (2021). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/74030",
+        "nc": false,
+        "tx": "O plano de intervenção propõe ações educativas e de acompanhamento na Atenção Básica de Salto do Itararé (PR) voltadas a moradores com diagnóstico de Diabetes Mellitus. Berlanda organiza estratégias para formar grupo de diabéticos, oferecer consultas individuais, difundir orientações de reeducação alimentar e fortalecer a adesão ao tratamento medicamentoso no município.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       }
     ],
     "Santa Cecília do Pavão": [
@@ -29972,6 +30044,20 @@
         "e": "Eixo 5",
         "p": "A",
         "linha": "natureza-aguas",
+        "pt": "leitura de contexto — Leópolis (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Lima, R. T. de. CARACTERIZAÇÃO E DISTRIBUIÇÃO DA PRECIPITAÇÃO NO MUNICÍPIO DE LEÓPOLIS, PR (2019). Revista Brasileira de Engenharia de Biossistemas (UNESP), v. 13, n. 2, p. 178-186.",
+        "u": "https://seer.tupa.unesp.br/index.php/BIOENG/article/view/781",
+        "nc": false,
+        "tx": "O artigo caracteriza a variabilidade anual e mensal das chuvas em Leópolis (PR) a partir de uma série ininterrupta de 42 anos (1976 a 2017) obtida junto ao Instituto das Águas do Paraná. Lima quantifica dias secos e chuvosos e níveis de probabilidade de precipitação, apontando maior volume entre setembro e maio e menor incidência entre junho e agosto, como subsídio ao planejamento agrícola e urbano.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Caldana, Nathan Felipe da Silva. ANALYSES OF WATER BALANCE AND ANNUAL, SEASONAL AND MONTHLY PLUVIOMETRIC VARIABILITY IN PIONEER NORTHERN PARANÁ STATE MESOREGION, BRAZIL (2021). ABCLIMA.",
@@ -30097,6 +30183,21 @@
         "tx": "A partir de Cornélio Procópio, colonizadores oriundos sobretudo de São Paulo e Minas Gerais estabeleceram-se no Sertão do Paranapanema por meio de plano acessível de venda de terras. Iniciado em 1945 em área originalmente coberta por densas florestas, o povoado de Sertaneja tornou-se distrito administrativo em 1947 e município em 1951.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "leitura de contexto — Sertaneja (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Valerio, Polyana Fernanda Belussi Ribeiro. Uso de medicamentos psicoativos sem avaliação regular em UBS uso de medicamentos psicoativos na Atenção Básica : uma experiência de promoção à saúde no município de Sertaneja/PR (2019). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/70902",
+        "nc": false,
+        "tx": "O projeto de intervenção conduzido na Unidade Básica de Saúde Doutor Waldemar Scardazzi, em Sertaneja (PR), partiu de um diagnóstico situacional sobre quadros de ansiedade, depressão e uso prolongado de medicamentos psicoativos sem acompanhamento regular. Por meio de pesquisa-ação com a equipe de Atenção Básica, Valerio estruturou estratégias de captação, acolhimento e promoção da saúde mental no município.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       }
     ],
     "Sertanópolis": [
@@ -30184,6 +30285,20 @@
         "tx": "Em 1925, pioneiros como Antonio Maria, João Carvalho, Cândido Coelho, José Vicente Ramalheiro e Manoel José Pereira estabeleceram-se com suas famílias em Lageado, às margens do Rio Laranjinhas, originando Abatiá. A cultura do café foi a principal base econômica da localidade, elevada a distrito em 1938 sob o nome de Carvalhópolis e depois renomeada Lageado.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Abatiá (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Felix, Anágela Cristina Morete. Estudo dos registros de representação semiótica mediados por um objeto de aprendizagem (2014). Universidade Estadual de Londrina (UEL).",
+        "u": "https://repositorio.uel.br/items/9fbefc8d-e569-4ad9-8585-82903734be3e",
+        "nc": false,
+        "tx": "A dissertação investiga o uso do objeto de aprendizagem \"Balança Interativa\" com estudantes da Sala de Apoio à Aprendizagem de Matemática em uma escola pública do município de Abatiá (PR). Apoiada na teoria dos registros de representação semiótica de Raymond Duval, Felix analisa como os estudantes realizam tratamentos e conversões em tarefas mediadas por tecnologia educacional.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       }
     ],
     "Barra do Jacaré": [
@@ -30295,6 +30410,34 @@
       {
         "e": "Eixo 5",
         "p": "A",
+        "linha": "rotas-historicas",
+        "sublinha": "Trabalho e ferrovia",
+        "pt": "Sede municipal e antiga linha férrea de Joaquim Távora",
+        "s": "pronto",
+        "cr": "IBGE. Histórico e formação administrativa de Joaquim Távora (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/joaquimtavora.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE relata que a povoação começou como Distrito de Afonso Camargo, tendo entre seus pioneiros o Capitão Miguel Dias, e progrediu com a fertilidade do solo e a passagem da Estrada de Ferro da Rede de Viação Paraná-Santa Catarina. Posteriormente recebeu o nome de Joaquim Távora, desenvolvendo atividades ligadas à retirada de madeira transportada à estação ferroviária e serrarias, além da agricultura, com destaque para o café.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Joaquim Távora (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Parmezan, Sonia Maria Negrini. Aprendizagem na adolescência : visão dos professores (2014). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/47089",
+        "nc": false,
+        "tx": "A monografia analisa a percepção de vinte professores de diferentes disciplinas do Colégio Estadual Miguel Dias, no município de Joaquim Távora (PR), sobre a aprendizagem na adolescência. A partir de questionários, Parmezan mostra que os docentes destacam metodologias voltadas ao pensamento crítico e à participação ativa dos estudantes, sobretudo entre educadores em formação continuada.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -30306,20 +30449,6 @@
         "tipo": "pesquisa",
         "pertinencia": "lugar",
         "recorte": "Norte Pioneiro (recorte regional com citação a Joaquim Távora)"
-      },
-      {
-        "e": "Eixo 5",
-        "p": "A",
-        "linha": "rotas-historicas",
-        "sublinha": "Trabalho e ferrovia",
-        "pt": "Sede municipal e antiga linha férrea de Joaquim Távora",
-        "s": "pronto",
-        "cr": "IBGE. Histórico e formação administrativa de Joaquim Távora (PR). Instituto Brasileiro de Geografia e Estatística.",
-        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/joaquimtavora.pdf",
-        "nc": false,
-        "tx": "O histórico do IBGE relata que a povoação começou como Distrito de Afonso Camargo, tendo entre seus pioneiros o Capitão Miguel Dias, e progrediu com a fertilidade do solo e a passagem da Estrada de Ferro da Rede de Viação Paraná-Santa Catarina. Posteriormente recebeu o nome de Joaquim Távora, desenvolvendo atividades ligadas à retirada de madeira transportada à estação ferroviária e serrarias, além da agricultura, com destaque para o café.",
-        "escopo": "municipio",
-        "tipo": "dado_oficial"
       },
       {
         "e": "Eixo 5",
@@ -30408,6 +30537,20 @@
         "tx": "O histórico do IBGE informa que os primeiros moradores de Quatiguá vieram de Minas Gerais e de São Paulo, quando a localidade pertencia à comarca de São José da Boa Vista e era conhecida como Chapada e Jaboticabal. A partir de 1903, com a chegada do fundador João Ferreira de Paiva e de outros pioneiros, iniciou-se o povoamento voltado ao plantio de café e cereais, antes da vinculação ao município de Tomazina criado em 1911.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Quatiguá (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Azevedo, Sandra Selene Pereira de. A importância de um programa de inclusão digital no município de Quatiguá (2011). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/33165",
+        "nc": false,
+        "tx": "A monografia combina pesquisa bibliográfica, observação participativa e questionários para acompanhar a recepção de um programa de inclusão digital no município de Quatiguá (PR). Motivada pelas dificuldades enfrentadas por docentes ao usar mídias em sala de aula, Azevedo discute o alcance das políticas públicas de acesso às tecnologias e os desafios de adaptação da população local.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       }
     ],
     "Santa Amélia": [
