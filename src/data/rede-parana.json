@@ -1,8 +1,8 @@
 {
-  "versao": "Rede de 291 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 302 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 277,
-    "cidadesRegionais": 14,
+    "cidades": 287,
+    "cidadesRegionais": 15,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108
@@ -106,7 +106,9 @@
         "Ivaí",
         "Sengés",
         "Ortigueira",
-        "Ipiranga"
+        "Ipiranga",
+        "Imbaú",
+        "Ventania"
       ]
     },
     {
@@ -234,7 +236,9 @@
         "Turvo",
         "Cândido de Abreu",
         "Cantagalo",
-        "Virmond"
+        "Virmond",
+        "Laranjal",
+        "Mato Rico"
       ]
     },
     {
@@ -367,7 +371,10 @@
         "Campo do Tenente",
         "Campo Magro",
         "Rio Branco do Sul",
-        "Tunas do Paraná"
+        "Tunas do Paraná",
+        "Quitandinha",
+        "Itaperuçu",
+        "Piên"
       ]
     },
     {
@@ -379,7 +386,8 @@
         "Bituruna",
         "General Carneiro",
         "Porto Vitória",
-        "Antônio Olinto"
+        "Antônio Olinto",
+        "Paula Freitas"
       ],
       "situacao": "a implantar, segundo a página oficial"
     },
@@ -394,7 +402,9 @@
         "Imbituva",
         "Rebouças",
         "Teixeira Soares",
-        "Fernandes Pinheiro"
+        "Fernandes Pinheiro",
+        "Guamiranga",
+        "Rio Azul"
       ]
     },
     {
@@ -455,7 +465,8 @@
         "Porto Barreiro",
         "Pranchita",
         "São Jorge d'Oeste",
-        "Vitorino"
+        "Vitorino",
+        "Candói"
       ]
     }
   ],
@@ -614,6 +625,15 @@
       "trabalhos": 2
     },
     {
+      "nome": "Imbaú",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Ipiranga",
       "eixo": 2,
       "papel": "parada",
@@ -678,6 +698,15 @@
     },
     {
       "nome": "Sengés",
+      "eixo": 2,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Campos Gerais",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Ventania",
       "eixo": 2,
       "papel": "parada",
       "fase": "Depois",
@@ -957,6 +986,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Guamiranga",
+      "eixo": 4,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Imbituva",
       "eixo": 4,
       "papel": "parada",
@@ -972,6 +1010,15 @@
       "fase": "Depois",
       "territorio": "Terra dos Pinheirais",
       "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Paula Freitas",
+      "eixo": 4,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Sul do Paraná",
+      "noMapa": false,
       "trabalhos": 3
     },
     {
@@ -1000,6 +1047,15 @@
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
       "trabalhos": 5
+    },
+    {
+      "nome": "Rio Azul",
+      "eixo": 4,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 4
     },
     {
       "nome": "Teixeira Soares",
@@ -1372,6 +1428,15 @@
       "trabalhos": 5
     },
     {
+      "nome": "Laranjal",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Lobato",
       "eixo": 5,
       "papel": "parada",
@@ -1407,6 +1472,16 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 11
+    },
+    {
+      "nome": "Mato Rico",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Miraselva",
@@ -1879,6 +1954,15 @@
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 4
+    },
+    {
+      "nome": "Candói",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
     },
     {
       "nome": "Capanema",
@@ -2594,6 +2678,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Itaperuçu",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Mandirituba",
       "eixo": 7,
       "papel": "parada",
@@ -2601,6 +2694,15 @@
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 10
+    },
+    {
+      "nome": "Piên",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 4
     },
     {
       "nome": "Pinhais",
@@ -2619,6 +2721,15 @@
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 7
+    },
+    {
+      "nome": "Quitandinha",
+      "eixo": 7,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Rio Branco do Sul",

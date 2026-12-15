@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Goioxim",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Guamiranga",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Imbaú",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Telêmaco Borba"
+  },
+  {
+    "cidade": "Inácio Martins",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Itaperuçu",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "Área Metropolitana Norte"
+  },
+  {
+    "cidade": "Laranjal",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Mato Rico",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Palmital",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Paula Freitas",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "União da Vitória"
+  },
+  {
+    "cidade": "Paulo Frontin",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "União da Vitória"
+  }
+]

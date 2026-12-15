@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Boa Ventura de São Roque",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": true,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Pinhão",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": true,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Quitandinha",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": true,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Agudos do Sul",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Campina do Simão",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Candói",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Contenda",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Cruz Machado",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "União da Vitória"
+  },
+  {
+    "cidade": "Doutor Ulysses",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "Área Metropolitana Norte"
+  },
+  {
+    "cidade": "Foz do Jordão",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Guarapuava"
+  }
+]

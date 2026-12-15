@@ -422,9 +422,9 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalCatalogado, 1835);
-  assert.equal(acervoAcademico.totalPrioridadeA, 773);
-  assert.equal(acervoAcademico.cidadesCatalogadas, 291);
+  assert.equal(acervoAcademico.totalCatalogado, 1870);
+  assert.equal(acervoAcademico.totalPrioridadeA, 789);
+  assert.equal(acervoAcademico.cidadesCatalogadas, 302);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
     assert.equal(t.prioridade, 'A', `Destaque deve ser Prioridade A: ${t.titulo}`);
@@ -437,7 +437,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   // Valida eixos-escola.json (1328 URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 1835, 'eixos-escola.json deve indexar todos os 1835 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.total, 1870, 'eixos-escola.json deve indexar todos os 1870 trabalhos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
@@ -653,16 +653,16 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1
 
 test('rede de 145 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
   const { cidades, territorios, resumo, fonteTerritorios } = redeParana;
-  assert.equal(cidades.length, 291);
-  assert.equal(resumo.cidades, 277);
+  assert.equal(cidades.length, 302);
+  assert.equal(resumo.cidades, 287);
   assert.equal(resumo.eixos, 9);
   assert.equal(territorios.length, 18);
-  assert.equal(new Set(cidades.map((c) => c.nome)).size, 291, 'cidades sem repetição');
+  assert.equal(new Set(cidades.map((c) => c.nome)).size, 302, 'cidades sem repetição');
   assert.equal(cidades.filter((c) => c.papel === 'porta').length, 10, '10 portas de entrada');
   assert.equal(cidades.filter((c) => c.noMapa).length, resumo.cidadesNoMapa);
   assert.ok(/^https:\/\/www\.turismo\.pr\.gov\.br\//.test(fonteTerritorios.url) && /10\.256\/2025/.test(fonteTerritorios.norma));
   const noTerritorio = territorios.flatMap((t) => t.cidadesDaRede);
-  assert.equal(noTerritorio.length, 291, 'cada cidade aparece em um território só');
+  assert.equal(noTerritorio.length, 302, 'cada cidade aparece em um território só');
   for (const c of cidades) {
     assert.ok(c.eixo >= 1 && c.eixo <= 9, `eixo válido: ${c.nome}`);
     assert.ok(noTerritorio.includes(c.nome) && territorios.find((t) => t.nome === c.territorio)?.cidadesDaRede.includes(c.nome), `território coerente: ${c.nome}`);

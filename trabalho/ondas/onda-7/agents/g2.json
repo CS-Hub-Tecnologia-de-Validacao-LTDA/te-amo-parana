@@ -1,0 +1,417 @@
+[
+  {
+    "cidade": "Goioxim",
+    "leitura_cidade": "Conforme o IBGE, o antigo distrito de Juquiá, pertencente a Guarapuava, passou a se chamar Goioxim em 1943, foi transferido para Cantagalo em 1982 e tornou-se município autônomo instalado em 1997. Segundo a pesquisa de Luis Claudio Krajevski (2018), a região do Território Cantuquiriguaçu, da qual Goioxim faz parte, foi incluída no Programa Territórios da Cidadania em 2009 e ainda enfrenta desigualdades regionais frente a outras áreas do Paraná. Há também a dissertação de Liamar Bonatti Zorzanello (2015) sobre a emancipação político-administrativa de Goioxim e Marquinho, cujo resumo completo aguarda consulta na fonte.",
+    "pendencias": [
+      "O Território Cantuquiriguaçu (TC) é considerado uma das regiões menos desenvolvidas do Estado do Paraná, tanto que a região foi incluída no Programa Territórios da Cidadania em 2009. O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.",
+      "A dissertação de Zorzanello (2015) apresenta apenas a referência do programa de pós-graduação no campo resumo, exigindo consulta direta na URL para leitura do resumo completo. Goioxim não fechou pesquisa suficiente com dois trabalhos prontos de mesmo escopo (possui 1 ficha histórica municipal do IBGE e 1 estudo regional de Krajevski, 2018)."
+    ],
+    "pergunta_estudo": "Como a trajetória de emancipação de Goioxim, de antigo distrito de Juquiá a município instalado em 1997, se relaciona com os desafios regionais do Território Cantuquiriguaçu?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Zorzanello, Liamar Bonatti. Território e justiça espacial : Goioxim e Marquinho e o processo de emancipação político-administrativa (2015). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155040"
+      },
+      {
+        "cr": "Krajevski, Luis Claudio. A importância da UFFS/campus Laranjeiras do Sul (PR) e o desenvolvimento do território Cantuquiriguaçu (2018). UFFS.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "prova": "O Território Cantuquiriguaçu (TC) é considerado uma das regiões menos desenvolvidas do Estado do Paraná, tanto que a região foi incluída no Programa Territórios da Cidadania em 2009. O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Território Cantuquiriguaçu",
+        "s": "pronto",
+        "tx": "A pesquisa analisa o Território Cantuquiriguaçu, composto por vinte municípios paranaenses — entre eles Goioxim — e considerado uma das regiões menos desenvolvidas do Paraná, incluída no Programa Territórios da Cidadania em 2009. Segundo o resumo, apesar das ações e políticas de desenvolvimento regional adotadas, as iniciativas não promoveram redução significativa das desigualdades em comparação com outras regiões do estado, permanecendo segmentos da população à margem dessas ações.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3722"
+      },
+      {
+        "cr": "IBGE. Goioxim (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, a localidade figurava em 1936 e 1937 como distrito de Juquiá no município de Guarapuava, passando a se denominar Goioxim pelo decreto-lei estadual nº 199, de 30 de dezembro de 1943. Em 1982, a lei estadual nº 7575 transferiu o distrito de Goioxim para o município de Cantagalo. Elevado à categoria de município pela lei estadual nº 11183, de 30 de outubro de 1995, Goioxim foi instalado oficialmente em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/goioxim.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Guamiranga",
+    "leitura_cidade": "Segundo o IBGE, o antigo distrito de Natal, pertencente a Imbituva, recebeu o nome de Guamiranga em 1943 e foi elevado à categoria de município em 1995, com instalação em 1997. Na pesquisa de Cristiane Tabarro (2018), o município de Guamiranga é o foco de uma investigação qualitativa sobre os desafios enfrentados por jovens rurais diante da sucessão geracional na agricultura familiar e da diversificação das áreas cultivadas com tabaco. O estudo dialoga ainda com as relações entre esses jovens e os atores do território Centro-Sul do Paraná.",
+    "pendencias": [],
+    "pergunta_estudo": "Como os jovens da agricultura familiar em Guamiranga percebem a sucessão geracional e a diversificação dos cultivos no campo?",
+    "territorio_conferido": "Terra dos Pinheirais",
+    "trabalhos": [
+      {
+        "cr": "Tabarro, Cristiane. Tramas e dramas da sucessão na agricultura familiar: percepção dos jovens no território Centro-Sul do Paraná (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga os dilemas e trajetórias da juventude rural no sul do Paraná, tendo como foco o município de Guamiranga e suas conexões com os atores do território. O estudo analisa as percepções dos jovens diante da sucessão geracional na agricultura familiar e da permanência no meio rural. Por meio de abordagem qualitativa baseada na análise documental de Karl Mannheim, o trabalho examina essas relações em sintonia com a diversificação das áreas cultivadas com tabaco.",
+        "u": "https://tede.unioeste.br/handle/tede/4064"
+      },
+      {
+        "cr": "IBGE. Guamiranga (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, o território figurava nas divisões de 1936 e 1937 como distrito de Natal, subordinado ao município de Imbituva. Pelo decreto-lei estadual nº 199, de 30 de dezembro de 1943, passou a denominar-se Guamiranga. Foi elevado à categoria de município pela lei estadual nº 11203, de 16 de novembro de 1995, desmembrado de Imbituva, e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guamiranga.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Imbaú",
+    "leitura_cidade": "Conforme o IBGE, Imbaú foi criado como distrito de Telêmaco Borba em 1966, emancipado pela lei estadual de 1995 e instalado em 1997. As pesquisas de Mailane Junkes Raizer da Cruz (2016) e Heitor de Lima Saballo (2021) analisam as transformações da paisagem local, respectivamente a partir dos impactos socioambientais das plantações de eucalipto — que ocupam mais da metade da superfície municipal — e do planejamento territorial na Bacia Hidrográfica do Rio São Pedro. Já Paula Martins Pimenta (2025) examina a experiência de gestão pública do Planejamento Estratégico Situacional na Secretaria Municipal de Assistência Social de Imbaú e Telêmaco Borba.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a expansão do cultivo de eucalipto e as estratégias de planejamento territorial na Bacia do Rio São Pedro afetam o cotidiano socioambiental de Imbaú?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Cruz, Mailane Junkes Raizer da. À sombra dos eucaliptos : impactos socioambientais e dinâmicas sociais no município de Imbaú, Paraná (2016). UFRGS.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa os impactos socioambientais e as mudanças nas dinâmicas sociais locais gerados pela expansão da produção industrial de madeira em Imbaú, onde mais da metade da superfície municipal é ocupada por plantações florestais. A pesquisa qualitativa busca compreender essa realidade pela perspectiva dos sujeitos envolvidos ou afetados pela atividade, dialogando com estudos sobre conflitos socioambientais. O trabalho mostra como a ocupação em larga escala modifica paisagens, ecossistemas e modos de vida locais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_7cfa36e7897d5328a46084c92d717ddc"
+      },
+      {
+        "cr": "Saballo, Heitor de Lima [UNESP]. Estratégias land sharing e land sparing no planejamento territorial da Bacia Hidrográfica do Rio São Pedro - Imbaú/PR (2021). UNESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia Hidrográfica do Rio São Pedro (Imbaú)",
+        "s": "pronto",
+        "tx": "A pesquisa discute critérios e objetivos para o planejamento da paisagem diante das alterações antrópicas e da competição pelo uso do solo. Por meio de revisão bibliográfica e de um estudo de caso na Bacia Hidrográfica do Rio São Pedro, em Imbaú, utilizando técnicas de geoprocessamento, o autor avalia as estratégias de uso do solo land sharing e land sparing. O objetivo é verificar em que medida cada estratégia contribui para conciliar produção agrícola e redução de impactos ambientais no planejamento territorial.",
+        "u": "https://repositorio.unesp.br/handle/11449/215091"
+      },
+      {
+        "cr": "Pimenta, Paula Martins. [UNESP]. O Planejamento Estratégico Situacional como instrumento de gestão: uma análise do Programa de Apoio à Gestão Pública desenvolvido nas Secretarias Municipais de Assistência Social de Imbaú e Telêmaco Borba-PR. (2025). UNESP.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa aborda o conceito de Planejamento Estratégico Situacional (PES) aplicado à gestão pública e suas diferenças em relação ao planejamento tradicional. O trabalho analisa as experiências desenvolvidas nas Secretarias Municipais de Assistência Social de Imbaú e Telêmaco Borba, no Paraná, com assessoria da consultoria Interação Urbana LTDA. O estudo destaca o papel do planejamento estruturado na eficácia das políticas públicas e na capacidade institucional de governança.",
+        "u": "https://repositorio.unesp.br/handle/11449/312067"
+      },
+      {
+        "cr": "IBGE. Imbaú (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, o distrito de Imbaú foi criado pela lei municipal nº 58, de 16 de agosto de 1966, subordinado ao município de Telêmaco Borba. Elevado à categoria de município pela lei estadual nº 11220, de 8 de dezembro de 1995, foi desmembrado de Telêmaco Borba e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/imbau.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Inácio Martins",
+    "leitura_cidade": "Segundo o IBGE, Inácio Martins teve origem no antigo distrito de Guarapuavinha, pertencente a Guarapuava, sendo elevado a município em 1960 e instalado em 1961. Existem três pesquisas da UNICENTRO dedicadas a temas locais — a de Maricléia Aparecida Leite Novak (2023) e a de Ingridi Daiele Mollmann (2022) sobre assentamentos rurais, além da dissertação de Lucélia Santos de Lima (2011) sobre a Comunidade de Faxinal do Posto —, mas os registros disponíveis trazem apenas a referência institucional, sem resumo completo para leitura escolar.",
+    "pendencias": [
+      "Inácio Martins não fechou pesquisa suficiente com resumos lidos: apenas a ficha histórica do IBGE possui resumo completo. Os três trabalhos da UNICENTRO (Novak, 2023; Lima, 2011; Mollmann, 2022) apresentam apenas o vínculo do programa de pós-graduação no campo resumo, necessitando consulta direta nas URLs, e abordam temas sensíveis (assentamentos rurais e comunidade faxinalense)."
+    ],
+    "pergunta_estudo": "Como ocorreu a emancipação de Inácio Martins a partir do antigo distrito de Guarapuavinha em 1960 e quais aspectos das comunidades rurais locais precisam ser consultados nas pesquisas da UNICENTRO?",
+    "territorio_conferido": "Terra dos Pinheirais",
+    "trabalhos": [
+      {
+        "cr": "NOVAK, Maricléia Aparecida Leite. Consequências socioambientais após descontinuação do Programa Bolsa Verde em assentamentos rurais no município de Inácio Martins (Paraná) (2023). UNICENTRO.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre, por envolver assentamentos rurais.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155389"
+      },
+      {
+        "cr": "Lima, Lucélia Santos de. A dinâmica das territorialidades na Comunidade de Faxinal do Posto Inácio Martins-PR (2011). UNICENTRO.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre, por envolver comunidade faxinalense.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155075"
+      },
+      {
+        "cr": "Mollmann, Ingridi Daiele. Entre cartelas e pedras : a construção da sociabilidade e os papéis de gênero no centro comunitário do assentamento José Dias - Inácio Martins/PR (1991-2021) (2022). UNICENTRO.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre, por envolver assentamento rural.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155675"
+      },
+      {
+        "cr": "IBGE. Inácio Martins (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, o território figurava em 1936 e 1937 como distrito de Guarapuavinha, pertencente ao município de Guarapuava, situação mantida até 1960. Foi elevado à categoria de município com a denominação de Inácio Martins pela lei estadual nº 4245, de 25 de julho de 1960, e instalado oficialmente em 25 de novembro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/inaciomartins.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itaperuçu",
+    "leitura_cidade": "Segundo o IBGE, Itaperuçu foi elevado à categoria de município em novembro de 1990, desmembrado de Rio Branco do Sul, e instalado em 1º de janeiro de 1993. No campo ambiental e industrial, a pesquisa de Ana Carolina Ricardo da Costa (2026) desenvolve um estudo de caso sobre a unidade de preparação de resíduos da Verdera, vinculada à Votorantim Cimentos, em Itaperuçu, analisando os fatores que viabilizam a valorização energética de resíduos sólidos urbanos por meio do coprocessamento em fornos de cimento.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o coprocessamento de resíduos sólidos urbanos em fornos de cimento, estudado em Itaperuçu, busca reduzir impactos ambientais e substituir combustíveis fósseis?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Costa, Ana Carolina Ricardo da. Valorização energética dos resíduos sólidos urbanos via coprocessamento: estudo de caso: unidade de preparação de resíduos Itaperuçu - Paraná (2026). FGV.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investiga os fatores que viabilizam a valorização energética de resíduos sólidos urbanos pelo coprocessamento em fornos de cimento, considerando as perspectivas dos geradores de resíduos e da indústria cimenteira. Diante da baixa taxa de reaproveitamento e da disposição inadequada de resíduos no Brasil, o estudo apresenta o coprocessamento como alternativa tecnológica para substituir combustíveis fósseis e reduzir impactos ambientais. A pesquisa utiliza abordagem qualitativa com estudo de caso único na unidade de preparação de resíduos da Verdera, vinculada à Votorantim Cimentos, conforme indicado no título para Itaperuçu.",
+        "u": "https://repositorio.fgv.br/handle/10438/38722"
+      },
+      {
+        "cr": "IBGE. Itaperuçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Itaperuçu foi elevado à categoria de município pela lei estadual nº 9437, de 9 de novembro de 1990, desmembrado do município de Rio Branco do Sul. Constituído pelo distrito sede, o município foi instalado oficialmente em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaperucu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Laranjal",
+    "leitura_cidade": "Segundo o IBGE, Laranjal foi criado como distrito de Palmital em 1967, emancipado pela lei estadual de janeiro de 1991 e instalado em 1993. A pesquisa de Marcio Giovani Loesch (2014) analisa diretamente a agricultura familiar em Laranjal-PR por meio de indicadores de sustentabilidade econômica e social aplicados a propriedades rurais. Em âmbito estadual, o estudo de Douglas Paz (2024) sobre os 399 municípios do Paraná em 2010 aponta que o conjunto dos municípios nas últimas posições do índice socioeconômico inclui Laranjal ao lado de outros pequenos municípios.",
+    "pendencias": [
+      "Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios",
+      "O candidato de Ferreira (2023) foi descartado por tratar de Laranjal do Jari, no estado do Amapá, e não de Laranjal-PR."
+    ],
+    "pergunta_estudo": "Quais caminhos a agricultura familiar de Laranjal pode seguir para fortalecer sua sustentabilidade econômica e social frente aos desafios apontados nos indicadores do Paraná?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Loesch, Marcio Giovani. Indicadores de desenvolvimento rural : desafios e perspectivas para a sustentabilidade do setor no Município de Laranjal - PR (2014). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo destaca o papel da agricultura familiar na produção de alimentos básicos no Brasil e tem como objetivo diagnosticar o modelo adotado no município de Laranjal-PR. Para avaliar o sistema de produção local e promover o desenvolvimento rural sustentável, o autor aplicou entrevistas com base no questionário do Ministério do Desenvolvimento Agrário. A partir de uma matriz de descritores, foram construídos indicadores de sustentabilidade contemplando dimensões como a econômica e a social.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_8c9ce3f4507535d298dd602bdb4eb279"
+      },
+      {
+        "cr": "Paz, Douglas. Nível de desenvolvimento sócio econômico dos municípios paranaenses em 2010: análise fatorial (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (399 municípios)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa o nível de desenvolvimento socioeconômico dos 399 municípios do Paraná em 2010 por meio de análise fatorial com 21 variáveis reunidas em quatro fatores. Enquanto municípios maiores e industriais lideraram o ranking estadual, o grupo das últimas posições reuniu pequenos municípios como Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná.",
+        "u": "https://repositorio.uel.br/items/4f26fce6-4029-4744-9e4c-8a69f056a36e"
+      },
+      {
+        "cr": "IBGE. Laranjal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, o distrito de Laranjal foi criado pela lei estadual nº 5492, de 31 de janeiro de 1967, subordinado ao município de Palmital. Foi elevado à categoria de município pela lei estadual nº 9533, de 9 de janeiro de 1991, desmembrado de Palmital, e instalado oficialmente em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/laranjal.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Mato Rico",
+    "leitura_cidade": "Segundo o IBGE, a ocupação de Mato Rico remonta à década de 1940, com a implantação do cemitério (1942), da primeira escola (1945), da igreja católica (anos 1950) e da chegada da família Dal Santo (1952), recebendo demarcação de lotes pela prefeitura de Pitanga por volta de 1975. Segundo as pesquisas de Fábio Rodrigues da Costa (2013) e Douglas Paz (2024), o grupo estadual de pequenos municípios paranaenses de que Mato Rico faz parte apresenta indicadores sociais críticos, dependência econômica e subordinação territorial, situando-se nas posições finais do índice de desenvolvimento socioeconômico do Paraná em 2010.",
+    "pendencias": [
+      "Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios",
+      "Seven peripheric municipalities were chosen for data collecting taking into consideration the number of their inhabitants - less than five thousand inhabitants (Brasilândia do Sul, Cruzeiro do Iguaçu, Farol, Godoy Moreira, Mato Rico, Nova América da Colina and Sulina).",
+      "Os estudos acadêmicos disponíveis tratam de recortes estaduais e conjuntos de pequenos municípios (Segundo Nível regional), não havendo tese ou dissertação exclusiva sobre Mato Rico além da documentação histórica do IBGE."
+    ],
+    "pergunta_estudo": "Como a formação histórica de Mato Rico ao longo da estrada principal se conecta com os desafios econômicos e sociais comuns aos pequenos municípios periféricos do Paraná?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Paz, Douglas. Nível de desenvolvimento sócio econômico dos municípios paranaenses em 2010: análise fatorial (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Por outro lado, nas últimas posições ficaram os municípios de Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná, dentre outros pequenos municípios",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (399 municípios)",
+        "s": "pronto",
+        "tx": "O estudo calcula um índice de desenvolvimento socioeconômico para os 399 municípios do Paraná em 2010, utilizando análise fatorial sobre 21 variáveis agrupadas em quatro fatores que explicam 84,7% da variância total. No ranking estadual elaborado, pequenos municípios como Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná figuraram nas últimas posições.",
+        "u": "https://repositorio.uel.br/items/4f26fce6-4029-4744-9e4c-8a69f056a36e"
+      },
+      {
+        "cr": "Costa, Fábio Rodrigues da. A noção de municípios periféricos : contradições e desigualdades no estado do Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Seven peripheric municipalities were chosen for data collecting taking into consideration the number of their inhabitants - less than five thousand inhabitants (Brasilândia do Sul, Cruzeiro do Iguaçu, Farol, Godoy Moreira, Mato Rico, Nova América da Colina and Sulina).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (municípios periféricos)",
+        "s": "pronto",
+        "tx": "A tese de doutorado analisa a produção do espaço e as desigualdades regionais no estado do Paraná, propondo a noção de municípios periféricos com base em despovoamento, dependência econômica, subordinação territorial e indicadores sociais críticos. Após classificar os 399 municípios paranaenses em quatro grupos, o autor selecionou sete municípios periféricos com menos de cinco mil habitantes para coleta de dados empíricos, incluindo Mato Rico.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a"
+      },
+      {
+        "cr": "IBGE. Mato Rico (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, o histórico local registra a implantação do cemitério por volta de 1942, a construção da primeira escola por volta de 1945 e a chegada da família Dal Santo em 1952 para criação de suínos. A igreja católica foi erguida na década de 1950 e, em 1968, Luiz Bini adquiriu o armazém local junto à estrada principal, onde casas de madeira eram construídas sem delimitação formal de lotes. Por volta de 1975, a prefeitura de Pitanga contratou um agrimensor para elaborar o projeto de loteamento em chácaras ao longo da estrada principal.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/matorico.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Palmital",
+    "leitura_cidade": "Segundo o IBGE, a história de Palmital começou em março de 1929, quando Maximiliano Vicentin e um grupo de 15 homens abriram picada pelo sertão após a queda do preço da erva-mate para plantar e criar suínos, chegando à localidade no dia 25 daquele mês. Emancipado de Pitanga em janeiro de 1961 e instalado em novembro do mesmo ano, o município conta apenas com esse registro histórico aproveitável, sem pesquisas acadêmicas locais fechadas nesta etapa.",
+    "pendencias": [
+      "Palmital não fechou pesquisa suficiente: possui apenas 1 trabalho aproveitável (a documentação histórica do IBGE). O candidato de Silva (2009) foi descartado porque trata da vila rural de Alto Palmital, localizada no município de Boa Esperança-PR, e não do município de Palmital-PR."
+    ],
+    "pergunta_estudo": "Como a expedição liderada por Maximiliano Vicentin em 1929, após a crise da erva-mate, explica o surgimento dos primeiros povoados e a formação de Palmital?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Palmital (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, em 1929, diante da queda do preço da erva-mate, Maximiliano Vicentin fechou sua casa comercial em Rio Capivari e organizou um grupo de 15 homens para abrir picada pelo sertão, nomeando localidades no trajeto até chegar a Palmital em 25 de março de 1929. Criado como distrito de Pitanga pela lei estadual nº 790, de 14 de novembro de 1951, Palmital foi elevado a município pela lei estadual nº 4338, de 25 de janeiro de 1961. A instalação oficial do município desmembrado de Pitanga ocorreu em 15 de novembro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/palmital.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Paula Freitas",
+    "leitura_cidade": "Conforme o IBGE, a região de Paula Freitas era conhecida no fim do século XIX pelo Porto dos Estácios, no rio Iguaçu, ganhando impulso com a estação ferroviária da Estrada de Ferro São Paulo-Rio Grande inaugurada em 1905 e com a chegada de colonizadores a partir da década de 1920. Na produção acadêmica, Silas Rafael da Fonseca (2024) analisa em General Carneiro, Bituruna e Paula Freitas os impactos da silvicultura e da permanência do latifúndio frente à agricultura camponesa. Já Hudson Cleiton Ressai Baskoski (2026) investiga as territorialidades e dimensões simbólicas e cotidianas no acampamento Reduto de Caraguatá, situado no município.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma a passagem da estrada de ferro em 1905 e os conflitos entre latifúndio, silvicultura e agricultura camponesa marcaram o território de Paula Freitas?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Fonseca, Silas Rafael da. Latifúndio (im)produtivo e impasses à recriação camponesa no sudeste paranaense (2024). UEL.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre, por abordar assentamentos e acampamentos da reforma agrária.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese analisa a permanência do latifúndio e seus impasses diante da agricultura camponesa no Sudeste paranaense, concentrando a investigação em General Carneiro, Bituruna e Paula Freitas. O objetivo é compreender os impactos da silvicultura e do descumprimento da função social da terra a partir de suas repercussões territoriais. O estudo apoia-se em trabalhos de campo e entrevistas com camponeses, assentados e acampados da reforma agrária, destacando o papel do monopólio da terra na formação territorial do Paraná.",
+        "u": "https://repositorio.uel.br/items/1ab9339b-d2ec-41f2-b360-621873bbe696"
+      },
+      {
+        "cr": "Baskoski, Hudson Cleiton Ressai. Territorialidades nos acampamentos do Movimento dos Trabalhadores Rurais Sem Terra na região Sudeste do Paraná (2005-2025) (2026). UEPG.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre aos acampamentos estudados.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho examina como as territorialidades se manifestam em acampamentos do Movimento dos Trabalhadores Rurais Sem Terra (MST), compreendendo-os como territórios multidimensionais que articulam relações de poder com dimensões simbólicas, identitárias e cotidianas. Para a análise, foram obtidas informações sobre dois acampamentos no Sudeste do Paraná: o acampamento Reduto de Caraguatá, no município de Paula Freitas, e o acampamento Vitória do Contestado. A pesquisa aborda esses espaços como pontos iniciais da territorialização camponesa.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_a343a158b867da66c161d19a6388435b"
+      },
+      {
+        "cr": "IBGE. Paula Freitas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, no final do século XIX a região era conhecida como Porto dos Estácios, às margens do rio Iguaçu, onde Manoel Estácio de Paula se instalou em 1871 na margem esquerda do rio Macacos. Com a construção da Estrada de Ferro São Paulo-Rio Grande, foi inaugurada em 26 de fevereiro de 1905 a estação ferroviária de Paula Freitas, em homenagem ao engenheiro civil Antônio de Paula Freitas. A partir da década de 1920, a região recebeu um fluxo heterogêneo de famílias pioneiras que consolidaram o povoado.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paulafreitas.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Paulo Frontin",
+    "leitura_cidade": "Segundo o IBGE, Paulo Frontin originou-se do Núcleo Federal Vera Guarani, fundado em 1902 para receber imigrantes ucranianos e poloneses, recebendo forte impulso com a inauguração do trecho ferroviário da Estrada de Ferro São Paulo-Rio Grande em 1904 e emancipando-se de Mallet em 1951. Segundo a pesquisa de Marina Fernanda da Silva Junges (2024), o estado do Paraná — onde foram obtidas amostras de trigo em Arapoti, Paulo Frontin e Ponta Grossa — é avaliado quanto às propriedades físico-químicas e reológicas das farinhas de trigo cultivadas localmente.",
+    "pendencias": [
+      "Samples of wheat cultivated in the state of Paraná, from the cities of Arapoti, Paulo Frontin, and Ponta Grossa, were obtained.",
+      "Paulo Frontin não fechou pesquisa suficiente para o nível principal nem para dois estudos regionais: possui 1 documentação histórica municipal do IBGE e 1 pesquisa estadual (Junges, 2024) que apenas cita a coleta de amostras de trigo no município."
+    ],
+    "pergunta_estudo": "Como a implantação do Núcleo Federal Vera Guarani por imigrantes ucranianos e poloneses e a inauguração da estação ferroviária em 1904 moldaram o desenvolvimento de Paulo Frontin?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Junges, Marina Fernanda da Silva. Qualidade tecnológica da farinha trigo (triticum aestivum l.) obtida a partir de variedades cultivadas no Paraná (2024). UEPG.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Samples of wheat cultivated in the state of Paraná, from the cities of Arapoti, Paulo Frontin, and Ponta Grossa, were obtained.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa avalia parâmetros físico-químicos e reológicos de farinhas obtidas a partir de variedades de trigo cultivadas no Paraná, visando compreender suas propriedades tecnológicas para diferentes aplicações industriais. Para a realização das análises de peso do hectolitro, peso de mil grãos e moagem experimental, foram obtidas amostras de trigo cultivadas nos municípios paranaenses de Arapoti, Paulo Frontin e Ponta Grossa.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_a59d1f6191ba26d590205f7450359d40"
+      },
+      {
+        "cr": "IBGE. Paulo Frontin (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, após a chegada de 825 famílias de imigrantes poloneses, ucranianos e russos à Colônia Rio Claro (Mallet) em 1900, o Governo Federal fundou em 20 de janeiro de 1902 o Núcleo Federal Vera Guarani, encaminhando numerosos imigrantes ucranianos e poloneses para a área do atual município. A inauguração do trecho ferroviário entre Dorizon e Paulo Frontin pela Estrada de Ferro São Paulo-Rio Grande, em 20 de abril de 1904, impulsionou a colônia e deu à sede o nome do engenheiro Paulo Frontin. Criado como distrito judiciário de Mallet em 1921, Paulo Frontin foi elevado a município autônomo em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paulofrontin.pdf"
+      }
+    ]
+  }
+]

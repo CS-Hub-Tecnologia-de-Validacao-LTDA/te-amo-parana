@@ -26,7 +26,7 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   }
   // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
-  assert.ok(locs.length <= 971, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.ok(locs.length <= 982, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
   assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
 
   const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
@@ -116,7 +116,7 @@ test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /rotei
 });
 
 test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
-  assert.equal(redeParana.cidades.length, 291);
+  assert.equal(redeParana.cidades.length, 302);
   assert.equal(redeParana.territorios.length, 18);
   for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/aula/passeio/']) {
     assert.ok(existsSync(`dist${p}index.html`), `Hub ausente: ${p}`);
