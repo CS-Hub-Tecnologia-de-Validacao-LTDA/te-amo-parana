@@ -155,5 +155,13 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
     const html = readFileSync(`dist/cidade/${slugCidade}/index.html`, 'utf8');
     assert.ok(html.includes('data-imprimir-cidade'), `Botão de impressão ausente em /cidade/${slugCidade}/`);
     assert.ok(html.includes('data-qr-cidade') && html.includes('hub-qr-svg'), `QR SVG ausente em /cidade/${slugCidade}/`);
+    assert.ok(html.includes('data-mapa-turismo'), `Selo Mapa do Turismo 2026 ausente em /cidade/${slugCidade}/`);
   }
+
+  // Frente 02: linhas temáticas, bloco "Para levar a turma" e sequência de leitura do eixo
+  const maripa = readFileSync('dist/cidade/maripa/index.html', 'utf8');
+  assert.ok(maripa.includes('data-linhas-tematicas'), 'Linhas temáticas ausentes em /cidade/maripa/');
+  assert.ok(maripa.includes('data-para-levar-turma'), 'Bloco Para levar a turma ausente em /cidade/maripa/');
+  const eixo6 = readFileSync('dist/eixo/eixo-6-oeste-fronteira/index.html', 'utf8');
+  assert.ok(eixo6.includes('data-sequencia-leitura'), 'Sequência de leitura ausente em /eixo/eixo-6-oeste-fronteira/');
 });

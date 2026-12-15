@@ -63,3 +63,17 @@ Ser encontrado antes dos portais oficiais quando alguém procura uma cidade ou u
 
 - Nova medição com os limites atingidos.
 - Uma ficha mostra "Conferido em" e uma cidade mostra o território.
+
+## Resumo do comparativo — 15/12/2026
+
+Documento completo salvo no Drive como `comparativo-2026-12-15.md` (`1sg110cgIxr4wVC1uM9VHKbXp9Ju7wg-h`), incluindo os 5 portais que faltaram em 14/12/2026 (Curitiba, Patrimônio Cultural/CPC, Museu Paranaense, Destino Foz e Portal de Londrina) e a base oficial do **Mapa do Turismo Brasileiro 2026** (166 municípios do Paraná em `docs/planejamento/dados/mapa-turismo-2026.json`).
+
+| Dimensão | Te Amo Paraná (15/12/2026) | Referências estaduais e municipais | Quem está melhor |
+|---|---|---|---|
+| Pesquisas acadêmicas por cidade com crédito e link | 145 cidades, 1.328 referências (rumo a 399) | CPC só bens tombados; demais não têm | **Te Amo Paraná** |
+| Mapa interativo + páginas estáticas + PDF A4 + busca global | Sim (Frentes 08, 09, 10) | Busca parcial; sem PDF escolar A4 | **Te Amo Paraná** |
+| Acessibilidade web (WCAG AA, barra, VLibras, teclado) | Sim (VLibras sob demanda, 16px, alto contraste) | SETU, CPC, MUPA, Curitiba e Foz têm VLibras; Londrina sem VLibras | **Empate técnico** |
+| Idiomas | Em implantação (Frente 05) | Destino Foz (7 idiomas); Viaje PR (GTranslate + EN/ES) | **Destino Foz / Viaje PR** (até Frente 05) |
+| Calendário de festas por município | Em implantação (Frente 06) | SETU sem filtro por município; agendas locais | **SETU hoje → Te Amo Paraná após Frente 06** |
+| Dados abertos (CSV/GeoJSON CC BY 4.0) | Em implantação (Frente 07) | Nenhum portal estadual oferece | **Te Amo Paraná** |
+| Velocidade móvel 4G (LCP < 2,5 s / CLS < 0,1) | 8/8 páginas medidas (0,65 s a 2,49 s; CLS ≤ 0,0155) | Não medido | **Te Amo Paraná** |
