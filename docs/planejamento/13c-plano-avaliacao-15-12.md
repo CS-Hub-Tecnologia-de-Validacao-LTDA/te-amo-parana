@@ -17,7 +17,7 @@ Números medidos com `pnpm qualidade:check` e leitura direta de `src/data/`. A c
 | P3 | Pesquisa que só passa pela cidade | exemplos lidos: Mandaguaçu (sorologia de cisticercose; declividade de solos), Atalaia (geleia diet de pimenta), Japurá (leishmaniose), Iguaraçu (lima ácida) | página da cidade | parte (13, passo 3, sem critério de pertinência) |
 | P4 | Cidades com base fina | 98 principais com 1 trabalho próprio não-IBGE | listas da frente 13 | não (13, passos 3, 4 e 7) |
 | P5 | Recorte sem marca | **490** `pronto` não-IBGE sem `escopo` (+33 IBGE); **84** com `escopo` = `municipio` que não citam o nome da cidade no título nem no resumo | `eixos-escola.json`, `porCidade` | parte (13, passos 5 e 6; os 84 são novos) |
-| P6 | Linha temática em texto livre | **126** valores distintos no campo `l` dos 2.116 vínculos, para **6** linhas canônicas em `linhasTematicas`; só "Imigrações" tem mais de 30 variantes | "Linhas temáticas em destaque" da cidade e filtro do painel da escola | sim |
+| P6 | Linha temática em texto livre | **126** valores distintos no campo `l` dos 2.116 vínculos, para linhas canônicas em `linhasTematicas` (eram 6; ficaram **9** pela D15); só "Imigrações" tem mais de 30 variantes | "Linhas temáticas em destaque" da cidade e filtro do painel da escola | sim |
 | P7 | Aviso repetido no segundo nível | a definição fixa e o aviso da cidade dizem a mesma coisa, um embaixo do outro, em PT, EN e ES | página de cidade regional (ex.: Mandaguaçu) | sim |
 | P8 | Chave "Oeste do Paraná" | recorte regional com 4 vínculos, guardado em `porCidade` como se fosse cidade e somado aos 2.116 "vínculos obra×cidade" | `eixos-escola.json`, painel da escola, busca | sim |
 | P9 | Leituras que abrem pelo IBGE | **155 de 381** (40,7%) | primeira frase da cidade | não (13, passo 11) |
@@ -164,7 +164,7 @@ Os 490 (e os 33 do IBGE) já estão na frente 13, passos 5 e 6. Novo: os **84** 
 
 **Depende de.** Nada; pode correr junto com o P4.
 
-### P6. Linhas temáticas: de 126 textos livres para as 6 canônicas
+### P6. Linhas temáticas: de 126 textos livres para as 9 canônicas
 
 **Causa.** Cada onda escreveu `l` à mão. As 6 `linhasTematicas` de `eixos-escola.json` têm id, nome e pergunta, mas nenhum vínculo usa o id. A página da cidade conta `l` cru (`scripts/hubs.mjs`, linha 149) e o painel da escola filtra por `item.l` exato (`src/components/EscolaEixosModal.ts`, linhas 177 e 678), então "Imigrações" e "Imigrações (colonização)" viram duas linhas.
 
@@ -172,12 +172,22 @@ Os 490 (e os 33 do IBGE) já estão na frente 13, passos 5 e 6. Novo: os **84** 
 
 **Passos.**
 1. Tabela de-para em `docs/planejamento/dados/linhas-de-para.csv`: cada um dos 126 valores para um id canônico. O texto livre que dá informação (ex.: "colonização japonesa") vai para um campo `sublinha`, sem perder nada.
-2. Um agente propõe a tabela; outro confere 1 em cada 3 linhas (D10). Valor que não cabe em nenhuma das 6 fica marcado `revisar` e vai para o P3.
+2. Um agente propõe a tabela; outro confere 1 em cada 3 linhas (D10). Valor que não cabe em nenhuma das 9 fica marcado `revisar` e vai para o P3.
 3. PR de dados: grava `linha` (id) e `sublinha` em todos os vínculos; `l` sai.
 4. PR de código: página da cidade, painel da escola, busca, EN/ES e `referencias.csv` leem `linha`.
 5. O integrador recusa vínculo novo sem `linha` canônica.
 
-**Pronto quando.** Todo vínculo tem `linha` entre os 6 ids; o filtro do painel mostra 6 opções; "Linhas temáticas em destaque" usa os 6 nomes.
+**Por que 9 e não 6 (D15, decidida em 15/12/2026).** O de-para mostrou que 605 trabalhos prontos não cabem em nenhuma das 6 linhas antigas sem forçar o sentido: patrimônio, fé e história da cidade (426 prontos em 268 cidades), educação e escolas (109 em 92) e memória política, terra e conflitos (70 em 55). Critério para uma linha existir:
+1. Base no acervo: pelo menos 50 trabalhos `pronto` em pelo menos 30 cidades. Exceção: povos originários (41 em 27) e memória negra (22 em 15) ficam por serem conteúdo obrigatório e transversal (Leis 11.645/2008 e 10.639/2003), e a pouca base é meta de pesquisa, não motivo para sumir.
+2. Não repetir um dos 9 eixos. Eixo é território; linha é tema que atravessa territórios.
+3. Não repetir outra linha. Conflito de terra fica em conflitos, a origem das famílias fica em imigrações; o de-para usa `sublinha` para o detalhe.
+4. Caber no Norte: a cidade entra pelo que se pesquisou sobre ela, e a linha só organiza essas pesquisas.
+
+As 9 passam. Voltar a 6 jogaria 605 prontos numa linha errada ou em "sem linha", o que mexe no que a página diz da cidade. Medição de 15/12/2026 no ramo do #109.
+
+**A vigiar.** "Patrimônio, fé e história da cidade" tem 702 vínculos (um terço do acervo) e 583 sem `sublinha`. Para não virar gaveta de sobra: (a) `conferir-qualidade` passa a medir a parte de cada linha e quantos estão sem `sublinha`; (b) vínculo novo nessa linha entra com `sublinha`; (c) se uma `sublinha` passar de 50 prontos em 30 cidades, ela é candidata a linha própria, por nova decisão registrada. Nenhuma linha nova entra sem passar pelo critério acima.
+
+**Pronto quando.** Todo vínculo tem `linha` entre os 9 ids; o filtro do painel mostra 9 opções; "Linhas temáticas em destaque" usa os 9 nomes.
 
 **Teste.** `tests/integridade.test.mjs`: todo `linha` está em `linhasTematicas`; `l` não existe mais (guarda de campo legado, como as do M5).
 
@@ -281,6 +291,6 @@ Já planejado na frente 13, passos 17 a 19, depois que a base das cidades estive
 
 - Mandaguaçu, Astorga e Campina da Lagoa: o bloco "Para levar a turma" mostra uma pesquisa, ou o rótulo do tipo certo (P2).
 - Uma cidade regional: uma explicação só, nas 3 línguas (P7).
-- Painel da escola: 6 linhas no filtro (P6).
+- Painel da escola: 9 linhas no filtro (P6, D15).
 - Código da capa: descrição com "1.882" e números que batem com a página Sobre (P11).
 - Placar e `00-estado-atual.md` iguais ao `pnpm qualidade:check` (P1, P12).
