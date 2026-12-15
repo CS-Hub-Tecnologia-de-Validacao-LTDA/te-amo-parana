@@ -473,8 +473,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     ...Object.entries(eixosEscola.porCidade),
     ...Object.entries(eixosEscola.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
   ];
-  // 13c P3 (D13): todo vínculo pesquisa pronto tem pertinencia em {lugar, coleta}, com teto decrescente para dúvidas bloqueadas
-  const MAX_PESQUISA_PRONTO_SEM_PERTINENCIA = 37;
+  // 13c P3 + Plano 14 T3.1 (D13): 100% dos vínculos pesquisa pronto têm pertinencia em {lugar, coleta} (zerado em T3.1)
+  const MAX_PESQUISA_PRONTO_SEM_PERTINENCIA = 0;
   let pesquisaProntoSemPertinencia = 0;
   for (const [cid, lista] of todosComRecorte) {
     for (const item of lista) {

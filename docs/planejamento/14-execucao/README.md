@@ -63,7 +63,7 @@ Atualize a coluna "Estado" no mesmo PR que fechar a tarefa: `aberta`, `em PR #N`
 | T1.5 | Conferência 1 em 3 das 31 mudanças de nível da D12 | `trabalho/qualidade/` | — | feita (#131) |
 | T2.1 | Medir principais por número de pesquisas próprias e travar no teste | `scripts/conferir-qualidade.mjs`, `tests/numeros.test.mjs` | — | feita (#130) |
 | T2.2 a T2.10 | Lotes L1 a L9 da segunda pesquisa | `src/data/eixos-escola.json`, `acervo-academico.json` | T2.1, T3.1 | aberta |
-| T3.1 | 37 pesquisas sem pertinência | `src/data/eixos-escola.json` | — | aberta |
+| T3.1 | 37 pesquisas sem pertinência | `src/data/eixos-escola.json` | — | feita (#134) |
 | T3.2a–c | Lista 02b em 3 lotes (A–F, G–O, P–Z) | `src/data/eixos-escola.json` | T3.1 | aberta |
 | T3.3a–e | Sublinhas de `patrimonio-fe` em 5 lotes por eixo | `src/data/eixos-escola.json` | T3.1 | aberta |
 | T4.1 a T4.9 | Leituras das cidades de cada lote da F2 | `src/data/leituras-cidades.json` | lote da F2 | aberta |

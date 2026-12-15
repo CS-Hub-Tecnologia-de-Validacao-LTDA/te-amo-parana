@@ -1,16 +1,16 @@
 municipio,eixo,territorio,prontos_municipais_sem_ibge,mapa_turismo_2026
 Campina da Lagoa,3,"Ecoaventuras, Histórias e Sabores",0,sim
 Rancho Alegre D'Oeste,3,"Ecoaventuras, Histórias e Sabores",0,não
-Ângulo,5,Encantos dos Ipês,2,não
+Ângulo,5,Encantos dos Ipês,0,não
 Itaguajé,5,Encantos dos Ipês,0,não
 Mandaguaçu,5,Encantos dos Ipês,0,sim
 Ourizona,5,Encantos dos Ipês,1,não
-Campina do Simão,5,"Entre Matas, Morros e Rios",1,não
+Campina do Simão,5,"Entre Matas, Morros e Rios",0,não
 Mato Rico,5,"Entre Matas, Morros e Rios",0,não
 Centenário do Sul,5,Norte do Paraná,0,não
 Lupionópolis,5,Norte do Paraná,0,não
 Miraselva,5,Norte do Paraná,0,sim
-Nova Fátima,5,Norte do Paraná,1,não
+Nova Fátima,5,Norte do Paraná,0,não
 Nova Santa Bárbara,5,Norte do Paraná,0,não
 Pitangueiras,5,Norte do Paraná,0,não
 Sabáudia,5,Norte do Paraná,0,não
@@ -26,12 +26,12 @@ Boa Esperança do Iguaçu,6,Vales do Iguaçu,0,não
 Bom Jesus do Sul,6,Vales do Iguaçu,0,sim
 Bom Sucesso do Sul,6,Vales do Iguaçu,0,não
 Coronel Domingos Soares,6,Vales do Iguaçu,0,não
-Nova Esperança do Sudoeste,6,Vales do Iguaçu,2,não
+Nova Esperança do Sudoeste,6,Vales do Iguaçu,0,não
 Pinhal de São Bento,6,Vales do Iguaçu,1,não
 Campo do Tenente,7,Rotas do Pinhão,1,sim
 Inajá,8,Águas do Arenito Caiuá,0,não
 Mirador,8,Águas do Arenito Caiuá,0,não
-Nova Aliança do Ivaí,8,Águas do Arenito Caiuá,1,não
+Nova Aliança do Ivaí,8,Águas do Arenito Caiuá,0,não
 São Carlos do Ivaí,8,Águas do Arenito Caiuá,0,não
 São João do Caiuá,8,Águas do Arenito Caiuá,0,não
 Brasilândia do Sul,8,Caminho das Águas,0,sim
