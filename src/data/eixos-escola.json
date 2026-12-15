@@ -4,20 +4,20 @@
     "vinculos": 2191,
     "vinculosRecorte": 4,
     "obras": 1960,
-    "pronto": 1377,
+    "pronto": 1359,
     "restricao": 10,
     "complementar": 613,
-    "conferir": 191,
+    "conferir": 209,
     "priA": 999,
-    "nc": 220,
+    "nc": 224,
     "obrasPorSituacao": {
-      "pronto": 1302,
+      "pronto": 1285,
       "restricao": 10,
       "complementar": 483,
-      "conferir": 165
+      "conferir": 182
     },
     "obrasPriA": 937,
-    "obrasNc": 197,
+    "obrasNc": 201,
     "porTipo": {
       "pesquisa": 1567,
       "dado_oficial": 314,
@@ -5483,7 +5483,8 @@
         "nc": true,
         "tx": "Reconstitui a 1ª Exposição Regional, de 1 a 9 de abril de 1916, no prédio da Câmara, aberta pelo presidente do estado Affonso Alves de Camargo e organizada pelo prefeito Francisco Killian. Expositores vieram das colônias Affonso Penna, Cotia, Contenda, Costeira, Zacharias, Muricy, Roseira, Cachoeira e Campina, com milho, cevada, centeio, trigo, batata, mel, queijo, cerveja, vinho, compotas, minerais e animais. O livro de ouro tem 671 assinaturas e houve 26 prêmios. Zacharias Alves Pereira expôs uma aquarela do Salto do Rio da Várzea. Traz fotos do museu e fontes de jornal de 1916.",
         "tipo": "pesquisa",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 7",
@@ -17108,11 +17109,12 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Jamile Ruthes Bernardes; Maria del Carmen Matilde Huertas Calvente. Imigração japonesa e agricultura: ênfase na imigração de japoneses e descendentes no município de Assaí – PR (2012). Geografia (Londrina), v. 21, n. 2, p. 45-64.",
-        "u": "https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/9625/13483",
-        "nc": false,
+        "u": "https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/9625",
+        "nc": true,
         "tx": "O artigo usa entrevistas feitas em 2008 com 33 imigrantes japoneses e descendentes de Assaí. Os entrevistados contam que juntaram dinheiro trabalhando em fazendas de café em São Paulo antes de comprar lotes no norte do Paraná. Primeiro plantaram café e depois algodão; hoje predominam soja, milho, trigo e cana-de-açúcar. O texto cita a Fazenda Três Barras como origem do núcleo colonial de Assaí.",
         "tipo": "pesquisa",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -18632,11 +18634,10 @@
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Tatiana Aparecida da Silva França e Gilmar Aparecido Asalin (orientador). Nova Aliança do Ivaí: a agropecuária no contexto do século XXI (sem ano na página). Iniciação científica, Unespar, campus de Paranavaí.",
         "u": "https://iniciacaocientifica.unespar.edu.br/index.php/eaic/iieaic/paper/download/3940/1446",
         "nc": false,
-        "tx": "O estudo descreve a agropecuária do município com dados do IBGE, do IPARDES e do Ministério do Trabalho. Segundo o texto, ela responde por cerca de 29% dos empregos e por mais de 55% do valor adicionado. Entre 1970 e 2006, as pastagens deram lugar a lavouras como mandioca, cana-de-açúcar e laranja, e a área dos pequenos imóveis diminuiu.",
         "cu": "Trabalho de iniciação científica; a página aberta não mostra o ano.",
         "tipo": "pesquisa",
         "escopo": "municipio"
@@ -20162,12 +20163,13 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Anderson Prado. O assentamento Ernesto Che Guevara : trajetórias de vidas e luta pela trra no Paraná (2010). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
-        "u": "https://repositorio.upf.br/handle/123456789/3503",
+        "u": "https://bdtd.ibict.br/vufind/Record/UPF_8af143efcc1e9c4bade3424a7dc14540",
         "nc": false,
         "tx": "O estudo de Prado analisa o Projeto de Assentamento Ernesto Che Guevara, vinculado ao Movimento dos Trabalhadores Sem Terra no município de Teixeira Soares. A pesquisa relata a trajetória de vida de assentados para compreender como suas histórias deram forma à história do assentamento. Prado destaca que, apesar das privações e dificuldades enfrentadas pelos trabalhadores rurais, o movimento representou para essas pessoas uma busca por melhores condições de vida e esperança.",
         "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de ponto no mapa e sem visitação escolar livre.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 4",
@@ -20443,7 +20445,8 @@
         "tx": "O artigo examina mudanças espaciais da produção de cana-de-açúcar nas microrregiões do Paraná entre 1975 e 2018. Os autores apontam que, com a mecanização voltada a grãos como soja, trigo e milho em outras áreas, a cultura canavieira concentrou-se nas microrregiões de Astorga, Cianorte, Paranavaí e Umuarama.",
         "escopo": "regiao",
         "recorte": "Microrregiões do Paraná (incluindo a microrregião de Astorga)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Campina da Lagoa": [
@@ -20576,7 +20579,8 @@
         "tx": "O conjunto de dados apresenta o mapa de origem de populações de Phakopsora pachyrhizi coletadas em folhas de soja infectadas com ferrugem asiática na safra 2017/2018. As amostras abrangem municípios da Bahia e do Paraná, incluindo Campo Magro, Palmeira, Palotina e Ponta Grossa.",
         "escopo": "regiao",
         "recorte": "Estados da Bahia e do Paraná (municípios amostrados)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 7",
@@ -20793,7 +20797,8 @@
         "nc": false,
         "tx": "A dissertação investiga o reaproveitamento de resíduos de construção e demolição (RCD) do município de Juranda na fabricação de blocos intertravados de concreto para pavimentação. Amadei destaca a reciclagem desses resíduos como alternativa para reduzir a extração de recursos naturais, a poluição e a sobrecarga de aterros.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 3",
@@ -22341,7 +22346,8 @@
         "tx": "O trabalho avalia a eficiência de seleção de 38 famílias S3 de milho-pipoca derivadas do híbrido IAC-125 por meio de cruzamentos com três testadores. Os experimentos em campo ocorreram na safra 2012/2013 em Maringá e Sabáudia, no norte do Paraná, avaliando rendimento de grãos e capacidade de expansão.",
         "escopo": "regiao",
         "recorte": "Norte do Paraná (experimentos em Maringá e Sabáudia)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       }
     ],
     "Tamboara": [
@@ -24217,7 +24223,8 @@
         "nc": false,
         "tx": "A pesquisa discute os fatores que orientam a tomada de decisão dos pecuaristas de gado de corte do município de Floraí, questionando a ideia de que apenas a maximização do lucro explica suas escolhas. Os resultados mostram que os criadores locais levam em conta a racionalidade econômica, mas suas decisões mantêm forte correlação com aspectos institucionais. Entre esses elementos estão regras formais, como leis, regras informais ligadas à cultura, códigos de ética e tradições, além de fatores ambientais.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -24462,7 +24469,8 @@
         "nc": false,
         "tx": "A pesquisa de Kraiewski (2017) analisou a política pública de Segurança Alimentar e Nutricional (SAN) a partir da experiência do município de Nova Esperança entre 2013 e 2016. O estudo considerou a perspectiva das secretarias municipais de Assistência Social, Educação e Saúde para caracterizar como essas ações são executadas localmente. Foram observadas especificidades como o modelo de gestão, o grau de prioridade dado pelas secretarias, a atuação de movimentos sociais, os indicadores de pobreza e as características da produção de alimentos.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -27361,11 +27369,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Costa, Ana Carolina Ricardo da. Valorização energética dos resíduos sólidos urbanos via coprocessamento: estudo de caso: unidade de preparação de resíduos Itaperuçu - Paraná (2026). FGV.",
         "u": "https://repositorio.fgv.br/handle/10438/38722",
         "nc": false,
-        "tx": "O trabalho investiga os fatores que viabilizam a valorização energética de resíduos sólidos urbanos pelo coprocessamento em fornos de cimento, considerando as perspectivas dos geradores de resíduos e da indústria cimenteira. Diante da baixa taxa de reaproveitamento e da disposição inadequada de resíduos no Brasil, o estudo apresenta o coprocessamento como alternativa tecnológica para substituir combustíveis fósseis e reduzir impactos ambientais. A pesquisa utiliza abordagem qualitativa com estudo de caso único na unidade de preparação de resíduos da Verdera, vinculada à Votorantim Cimentos, conforme indicado no título para Itaperuçu.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -27947,11 +27954,12 @@
         "pt": "Seringais em Paranapoema-PR",
         "s": "pronto",
         "cr": "Maggiotto, Selma Regina. Potential carbon sequestration in rubber tree plantations in the northwestern region of the Paraná State, Brazil (2014). UNB.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UNB_91d44d608d2f61c02cde79f0577cc6e5",
+        "u": "https://doi.org/10.4025/actasciagron.v36i2.17404",
         "nc": false,
         "tx": "Conduzido em seringais localizados em Paranapoema, no noroeste do Paraná, o estudo mediu a biomassa e o conteúdo de carbono até 60 cm de profundidade no solo em plantios de diferentes idades. Os estoques de carbono atingiram 63,4 Mg C ha-1 em pastagem adjacente e 66,8 e 79,3 Mg C ha-1 em seringais de 4 e 15 anos, correspondendo a taxas anuais de acúmulo no solo de 0,85 e 1,06 Mg ha-1.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 8",
@@ -28369,11 +28377,10 @@
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "Propriedade Monte Belo (Perobal)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "MARTINEZ, Claudio Victor Ortiz. GESTÃO DA PROPRIEDADE COMO EMPRESA RURAL E VIABILIDADE REAL DAS ATIVIDADES AGRÍCOLAS – CASO PROPRIEDADE MONTE BELO (PEROBAL - PR) (2009). UniCesumar.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_bf213850e3bfe581d8d428dbc369dcbe",
         "nc": false,
-        "tx": "O trabalho realizou o levantamento econômico da propriedade Monte Belo, localizada em Perobal, na safra 2007/2008, a partir de dados coletados com o proprietário, revendas de insumos e cooperativas. Os resultados apontam queda de rentabilidade quando os custos fixos são contabilizados, especialmente na safra de verão de milho.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28609,11 +28616,10 @@
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8",
         "nc": false,
-        "tx": "O estudo analisa a situação ambiental da disposição final de resíduos em Altamira do Paraná, Campina da Lagoa e Nova Cantu por meio de visitas aos locais. Com base no Índice de Qualidade de Aterros de Resíduos (IQR), Morello conclui pela necessidade urgente de áreas adequadas para reduzir a degradação e a poluição urbana.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28665,11 +28671,10 @@
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Gotardo, Crislayne. Programa de autocontrole em um laticínio da cidade de Nova Cantu-PR (2014). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b88feff5facaf8a69c40221a1e42c321",
         "nc": false,
-        "tx": "O estudo avaliou exigências sanitárias em uma indústria de laticínios de Nova Cantu durante a produção de queijo mussarela, com base na Circular nº 175/2005 do Ministério da Agricultura. Após levantar falhas em aspectos como água, controle de pragas, higienização e temperatura, Gotardo propôs a implantação de um Programa de Autocontrole.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28678,11 +28683,10 @@
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8",
         "nc": false,
-        "tx": "O estudo avaliou em visitas de campo a disposição final de resíduos urbanos em Nova Cantu, Campina da Lagoa e Altamira do Paraná. Os resultados baseados no Índice de Qualidade de Aterros de Resíduos (IQR) apontaram necessidade urgente de adequação das áreas de descarte para reduzir impactos ambientais.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28751,11 +28755,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Pazini, Sara Machado de Morais. Análise da qualidade ambiental urbana de Ângulo-PR (2019). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_cf7a6ec6a580feb3dd13ebbaba9769b0",
         "nc": false,
-        "tx": "A pesquisa analisa a qualidade ambiental urbana de Ângulo-PR como ferramenta de gestão e planejamento da paisagem municipal. Para avaliar o acesso a direitos básicos e a conservação ambiental na cidade, o estudo aplica indicadores de cobertura do solo e saneamento básico fornecidos pelo Programa Cidades Sustentáveis.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28764,11 +28767,10 @@
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "BARBIERI, Barbara Losano. TECNOLOGIAS DE TRATAMENTO DE ESGOTO SANITÁRIO, UM ESTUDO DE CASO NO MUNICÍPIO DE ÂNGULO/PR (2019). UniCesumar.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_16f264c15b1852c9dc2e6d207cadefc7",
         "nc": false,
-        "tx": "O estudo apresenta dados de pesquisa sobre a situação do esgoto sanitário no município de Ângulo/PR. Barbieri levanta diferentes tecnologias de tratamento disponíveis no mercado e as avalia segundo critérios espaciais, econômicos e de capacidade para indicar a solução mais adequada à proteção dos corpos hídricos.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28810,22 +28812,22 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Duarte, Michelle Cristina. Avaliação do gerenciamento dos resíduos sólidos urbanos do município de Floresta/PR (2009). UEM.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-10_82a5513bea7bcc509c5b70d0801ca87c",
+        "u": "https://repositorio.uem.br/jspui/handle/1/3549",
         "nc": false,
         "tx": "O trabalho consiste em um estudo de caso sobre as condições de gerenciamento dos resíduos sólidos urbanos no município de Floresta/PR, com visitas técnicas e questionários aplicados aos responsáveis pelo serviço. A pesquisa aponta falhas na coleta, nas rotas de transporte e na destinação final, incluindo abertura de valas sem dimensionamento e falta de planejamento para resíduos de construção.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "NEUMAIER, N. Quebra das hastes em soja, nos municípios de Floresta-PR e Cambé-PR. (2025). EMBRAPA.",
         "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_550aec61f18c2ef139aae1cc2eda7843",
         "nc": false,
-        "tx": "O estudo avaliou a força necessária para quebrar as hastes de dez cultivares de soja em lavouras localizadas em Floresta-PR e Cambé-PR. Os resultados demonstraram influência da genética, do estádio de desenvolvimento, do ambiente e do manejo, registrando menor percentual de quebra em Floresta do que em Cambé.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -28950,11 +28952,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Amadeo, Raíssa Martins. Avaliação da área de disposição final de resíduos sólidos urbanos do município de Uniflor - PR com base no Índice de Qualidade de Aterro de Resíduos (IQR) (2015). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_00ae56602399f0ef9ed8e5127d461544",
         "nc": false,
-        "tx": "O trabalho realiza um diagnóstico da área de disposição final de resíduos sólidos urbanos de Uniflor-PR, combinando visita de campo, observação e análise documental. Amadeo aplica a proposta do Índice de Qualidade de Aterro de Resíduos (IQR) da CETESB para avaliar riscos à água, ao solo, à atmosfera e à saúde pública.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -29107,11 +29108,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "Estação Ecológica Municipal Capivara II",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Couto, Mônica Bonanato. Avaliação de qualidade de água de um afluente do rio Capivara presente numa Unidade de Conservação, Campina do Simão, PR / Water quality assessment of a tributary of the Capivara River in a Conservation Unit, Campina do Simão, PR (2021). VERACRUZ.",
         "u": "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/29076",
         "nc": false,
-        "tx": "A pesquisa avaliou a qualidade da água de um afluente do rio Capivara localizado na Estação Ecológica Municipal Capivara II, em Campina do Simão-PR. Foram realizadas coletas em dois pontos nos meses de agosto e dezembro de 2018 para análise da composição de macroinvertebrados bentônicos e de parâmetros como pH, oxigênio dissolvido, temperatura, amônia, nitrito, nitrato e fosfato.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -29282,11 +29282,12 @@
         "pt": "Área de despejo de resíduo de perfuração em Santa Maria do Oeste",
         "s": "pronto",
         "cr": "Andrade, André Fernão Martins de. Avaliação de estratégias para remediação de solo contaminado por chumbo e bário provenientes de resíduos de perfuração de poço de prospecção de petróleo (2010). UFRRJ.",
-        "u": "https://rima.ufrrj.br/jspui/handle/20.500.14407/9003",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_36a3f1b9dd9dc40ab109f17bac181866",
         "nc": false,
         "tx": "A pesquisa partiu de levantamento de campo em uma área aproximada de um hectare em Santa Maria do Oeste onde foram despejados cascalhos e fluidos de perfuração de poço de prospecção de petróleo. Após identificar teores de bário e chumbo na faixa de investigação legal, o estudo avaliou em laboratório e casa de vegetação a eficiência de estratégias de lavagem do solo e fitorremediação.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -29482,11 +29483,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "Áreas urbana e rural de Nova Fátima",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Souza, Mariana Cuani de. O entendimento sobre as questões inerentes aos resíduos sólidos no município de Nova Fátima - Paraná (2016). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_6251c67daaff7a9e2e2fb34ef015b3d5",
         "nc": false,
-        "tx": "A pesquisa investigou a percepção ambiental como instrumento de gestão pública em Nova Fátima, entrevistando 382 moradores divididos entre a zona urbana e a zona rural. O questionário semiestruturado buscou compreender como a população percebe problemas e danos ambientais, o descarte de resíduos comuns e perigosos e suas implicações socioambientais.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -29554,12 +29554,13 @@
         "pt": "Área agrícola de sucessão soja-milho em Santo Antônio do Paraíso",
         "s": "pronto",
         "cr": "Morais Filho, Luiz Fernando Favacho [UNESP]. xCO2 temporal variability above Brazilian agroecosystems: A remote sensing approach (2021). UNESP.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_01d05998b61d53285c419d52495d8698",
+        "u": "https://repositorio.unesp.br/handle/11449/208670",
         "nc": false,
         "tx": "O estudo investigou por sensoriamento remoto a relação entre o manejo agrícola e a variabilidade temporal de CO2 atmosférico (xCO2), fluorescência da clorofila (SIF) e índice de vegetação (NDVI) no centro-sul do Brasil. Entre os três agroecossistemas comparados, Santo Antônio do Paraíso representou a área agrícola com sucessão soja-milho.",
         "escopo": "regiao",
         "recorte": "Centro-Sul do Brasil (agroecossistema amostral em Santo Antônio do Paraíso - PR)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       }
     ],
     "Sertaneja": [
@@ -29759,12 +29760,13 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Neitzke-Abreu, Herintha Coeto. Sandfly fauna and behavior (Diptera: Psychodidae) in municipalities of the Mesoregion North Pioneer of Paraná, Brazil (2020). SBE.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/SBE-1_34023189f6b8d0f974f30f19c533d2f6",
+        "u": "https://doi.org/10.1590/1806-9665-rbent-2020-0074",
         "nc": false,
         "tx": "A pesquisa investigou a fauna de flebotomíneos, suas variações sazonais e seu comportamento no entorno de moradias nos municípios de Jaboti, Japira, Pinhalão e Tomazina, no Norte Pioneiro do Paraná. Em coletas mensais com armadilhas Falcão, foram reunidos 32.994 exemplares de 13 espécies, com predomínio de Nyssomyia neivai em Japira (46,9%), Pinhalão (53,1%) e Tomazina (38,9%).",
         "escopo": "regiao",
         "recorte": "Mesorregião Norte Pioneiro do Paraná",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -29980,12 +29982,13 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Miyakawa, Vanessa Issuzu. Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico (2009). EMBRAPA.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_00ed5709306c7527e180959b0c19d626",
-        "nc": false,
+        "u": "https://doi.org/10.1590/s0100-736x2009001100004",
+        "nc": true,
         "tx": "A pesquisa investigou aspectos epidemiológicos e clínicos da estefanofilariose, dermatite causada por nematódeo em bovinos, além de comparar os exames histopatológico e direto para diagnóstico. Entre janeiro de 2006 e agosto de 2008, o estudo acompanhou 58 vacas leiteiras de sete rebanhos nos municípios de Santana do Itararé (PR) e Itaberá (SP).",
         "escopo": "regiao",
         "recorte": "Divisa Paraná–São Paulo (Santana do Itararé/PR e Itaberá/SP)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -29994,12 +29997,13 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Gregory, Lilian. Ocorrência dos principais agentes bacterianos e parasitários em fezes diarreicas de bezerros búfalos nos estados de São Paulo e Paraná (2014). IBIO.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/IBIO-1_76e2985dd4eb8b7f7433cbd8b53f9ac5",
-        "nc": false,
+        "u": "https://doi.org/10.1590/1808-1657001122012",
+        "nc": true,
         "tx": "O trabalho avaliou agentes bacterianos e parasitários associados à diarreia em bezerros búfalos de explorações leiteiras semi-intensivas e intensivas entre março de 2010 e junho de 2011. As amostras foram coletadas em seis municípios de São Paulo e em uma propriedade localizada em Santana do Itararé, no Paraná.",
         "escopo": "regiao",
         "recorte": "Estados de São Paulo e Paraná (incluindo Santana do Itararé/PR)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -30080,11 +30084,10 @@
         "p": "A",
         "linha": "educacao-escola",
         "pt": "Escola pública e área de deposição de resíduos de Formosa do Oeste",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Senkowski, Sabrina Thais Vieira Santos. Um estudo sobre a deposição dos resíduos sólidos no município de Formosa do Oeste e a educação ambiental (2014). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e6ee0224b346d72adf43c5d576d8a855",
         "nc": false,
-        "tx": "A pesquisa analisou a geração e a disposição de resíduos sólidos em Formosa do Oeste entre agosto e setembro de 2014, incluindo visita ao local de depósito do lixo coletado no município. Também aplicou questionários a estudantes do 8º ano de uma escola pública e desenvolveu atividades de sensibilização ambiental voltadas à redução, reciclagem e reutilização de resíduos.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -30342,11 +30345,12 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "L-Medina,Israel. Ocorrência de Meloidogyne ethiopica no Paraná e reação de cultivares de batata ao nematoide das galhas (2014). ABH.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/ABH-1_0020824a0f3e01be9e04c136d521a1a0",
-        "nc": false,
+        "u": "https://doi.org/10.1590/s0102-053620140000400018",
+        "nc": true,
         "tx": "A pesquisa relata a detecção de plantas de batata das cultivares Agata e Caesar debilitadas, com sistema radicular repleto de galhas e empipocamento severo nos tubérculos causado pelo nematoide das galhas (Meloidogyne sp.), foram detectadas em Contenda, município produtor tradicional do Paraná. Por meio de eletroforese identificou-se o nematoide Meloidogyne ethiopica (Est E3) e conduziram-se ensaios em casa de vegetação para avaliar o fator de reprodução da praga em diferentes cultivares.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 7",
@@ -30446,7 +30450,8 @@
         "nc": false,
         "tx": "O estudo determinou a prevalência de sorovares de leptospirose no rebanho bovino da Fazenda Iracema, em Tijucas do Sul (PR), visando avaliar possíveis impactos na taxa de fertilidade da estação de monta de 2018 a 2019. Foram analisadas 50 amostras de sangue por soroaglutinação microscópica para oito sorovares, registrando-se 22% de animais reagentes.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 7",
@@ -30660,11 +30665,10 @@
         "p": "A",
         "linha": "patrimonio-fe",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Cruz, Danieli Silva. A VIABILIZAÇÃO DOS BENEFÍCIOS EVENTUAIS: em busca da garantia da segurança de acolhida (2017). UFSC.",
         "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204",
         "nc": false,
-        "tx": "O artigo investiga o processo de concessão dos benefícios eventuais na política de assistência social no município de Ariranha do Ivaí (PR), buscando avaliar a garantia das seguranças sociais e da proteção social. As conclusões apontam a necessidade de articulação com outras políticas públicas, respaldo de condições materiais e recursos humanos para assegurar atendimento qualificado na segurança de acolhida.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -31230,11 +31234,10 @@
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Hermann, Nícolas Eduardo Barbieri. Avaliação da influência da adubação foliar à base de água de xisto, através de técnicas de sensoriamento remoto, na cultura do milho (2020). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020",
         "nc": false,
-        "tx": "O trabalho avaliou a eficiência da adubação foliar com bioestimulante produzido a partir de água de xisto em lavoura de milho sob sistema de plantio direto em uma propriedade familiar de Foz do Jordão (PR). Em diferentes doses e estádios fenológicos, foram medidos altura, diâmetro do colmo, teor de clorofila e o índice de folha verde por sensoriamento remoto.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -31273,11 +31276,10 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Ekert, Jordana Samara. Atributos físicos e químicos do solo submetidos a diferentes sistemas de produção agrícola (2017). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_3366634134354aeb163c388e808cbdf4",
         "nc": false,
-        "tx": "O estudo investigou atributos físicos do solo em áreas de Latossolo, Neossolo e Litossolo no município de Honório Serpa (PR), comparando o sistema de plantio direto sem animais ao sistema de integração lavoura-pecuária no inverno. Avaliando escoamento superficial, densidade e matéria orgânica em baixa declividade, não houve diferenças significativas na infiltração, densidade e matéria orgânica entre os dois sistemas.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -31315,11 +31317,10 @@
         "p": "A",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Julio, Juliana. Habilidade competitiva de cultivares de feijão comum com soja guaxa (2021). UTFPR.",
         "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_8d6d14ac7eed6a1f7a4d6b68f2a928f0",
         "nc": false,
-        "tx": "O estudo avaliou em campo a habilidade competitiva relativa de cultivares de feijão comum (BRS Estilo e IPR Uirapuru) frente à soja guaxa (plantas voluntárias nascidas de grãos perdidos na colheita). O experimento foi conduzido em propriedade rural no município de Nova Esperança do Sudoeste (PR), em 2018, utilizando diferentes proporções populacionais entre feijão e soja.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -31343,11 +31344,10 @@
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "Bacia do Rio Lontras",
-        "s": "pronto",
+        "s": "conferir",
         "cr": "Mendes, Isaque de Souza. Geoprocessing applied to physiographic characterization of the Lontras River Basin - Paraná, Brazil | Geoprocessamento aplicado à caracterização fisiográfica da Bacia do Rio Lontras - Paraná, Brasil (2016). UFRPE.",
         "u": "https://www.journals.ufrpe.br/index.php/geama/article/view/872",
         "nc": false,
-        "tx": "A pesquisa realizou a caracterização morfométrica e pluviométrica da bacia hidrográfica abrangendo os municípios de Salto do Lontra e Nova Esperança do Sudoeste, no Paraná, utilizando o software QGIS 2.14. O levantamento geoprocessado oferece informações fisiográficas de apoio ao planejamento territorial e à gestão de bacias hidrográficas.",
         "escopo": "municipio",
         "tipo": "pesquisa"
       },
@@ -31390,7 +31390,8 @@
         "nc": false,
         "tx": "A pesquisa desenvolveu e implantou um software para monitoramento e rastreabilidade de produtos e processos industriais na cadeia produtiva do pescado. Os dados sobre a industrialização e suas demandas foram coletados entre março de 2013 e março de 2014 no frigorífico-escola da UNIOESTE em Nova Prata do Iguaçu, utilizando metodologia UML para apoiar a gestão administrativa e gerar relatórios.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
