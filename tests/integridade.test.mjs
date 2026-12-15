@@ -425,13 +425,13 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalObras, 1987);
-  assert.equal(acervoAcademico.totalVinculos, 2218);
+  assert.equal(acervoAcademico.totalObras, 1997);
+  assert.equal(acervoAcademico.totalVinculos, 2228);
   assert.equal(acervoAcademico.totalVinculosRecorte, 4);
-  assert.equal(acervoAcademico.totalCatalogado, 2218);
+  assert.equal(acervoAcademico.totalCatalogado, 2228);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
   assert.equal(acervoAcademico.obrasPorSituacao.restricao, 10);
-  assert.equal(acervoAcademico.totalPrioridadeA, 1000);
+  assert.equal(acervoAcademico.totalPrioridadeA, 1010);
   assert.equal(acervoAcademico.cidadesCatalogadas, 377);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
@@ -450,8 +450,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     [...LINHAS_TEMATICAS_IDS],
     'linhasTematicas de eixos-escola.json devem bater com src/lib/linhasTematicas.ts',
   );
-  assert.equal(eixosEscola.resumoContagens.obras, 1987, 'eixos-escola.json deve contabilizar 1987 obras distintas');
-  assert.equal(eixosEscola.resumoContagens.vinculos, 2218, 'eixos-escola.json deve indexar todos os 2218 vínculos obra×cidade');
+  assert.equal(eixosEscola.resumoContagens.obras, 1997, 'eixos-escola.json deve contabilizar 1997 obras distintas');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2228, 'eixos-escola.json deve indexar todos os 2228 vínculos obra×cidade');
   assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
   const nomesRedeSet = new Set(redeParana.cidades.map((c) => c.nome));
   const chavesPorCidade = Object.keys(eixosEscola.porCidade);

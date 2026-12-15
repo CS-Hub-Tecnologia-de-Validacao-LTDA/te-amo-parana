@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1987 obras (2218 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1997 obras (2228 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2218,
+    "vinculos": 2228,
     "vinculosRecorte": 4,
-    "obras": 1987,
-    "pronto": 1387,
+    "obras": 1997,
+    "pronto": 1397,
     "restricao": 10,
     "complementar": 612,
     "conferir": 209,
-    "priA": 1000,
+    "priA": 1010,
     "nc": 231,
     "obrasPorSituacao": {
-      "pronto": 1313,
+      "pronto": 1323,
       "restricao": 10,
       "complementar": 482,
       "conferir": 182
     },
-    "obrasPriA": 938,
+    "obrasPriA": 948,
     "obrasNc": 208,
     "porTipo": {
-      "pesquisa": 1594,
+      "pesquisa": 1604,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -18954,6 +18954,34 @@
     "São Jorge do Patrocínio": [
       {
         "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodakiewisk, Paula; Hulsmeyer, Alexander Fabbri. Análise quantitativa da cobertura florestal do município de São Jorge do Patrocínio – PR, com o uso de imagem de satélite. Akrópolis – Revista de Ciências Humanas da UNIPAR, v. 13, n. 4, 2005.",
+        "u": "https://www.revistas.unipar.br/index.php/akropolis/article/view/496",
+        "nc": false,
+        "tx": "Utilizando sensoriamento remoto e geoprocessamento, o artigo quantifica os remanescentes florestais de São Jorge do Patrocínio e de sua APA limítrofe ao Parque Nacional de Ilha Grande, indicando apenas 2% de cobertura florestal nativa restante.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — São Jorge do Patrocínio (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Dalto, Helena Alves. Educação infantil, pobreza e desigualdade social na perspectiva do CMEI do município de São Jorge do Patrocínio (2016). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/53888",
+        "nc": false,
+        "tx": "A pesquisa qualitativa e documental examina como a pobreza, a diversidade e a desigualdade aparecem no Plano Municipal de Educação, no Projeto Político Pedagógico do CMEI, no material didático e nos planejamentos da pré-escola em São Jorge do Patrocínio. Dalto observa abordagem superficial ou ausente do tema pobreza nos materiais e planejamentos, contrastada por ações práticas descritas no PPP para atender crianças e famílias.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
         "p": "B",
         "linha": "memoria-conflitos",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -18994,23 +19022,37 @@
         "tx": "O artigo revê a proteção ambiental no oeste do Paraná até a criação do Parque Nacional de Ilha Grande, em 1997. O texto cita Áreas de Proteção Ambiental municipais criadas em São Jorge do Patrocínio e Altônia no fim dos anos 1980 e início dos 1990. Os autores defendem políticas que incluam as comunidades locais.",
         "cu": "O município aparece só em parte do texto, que é regional. Licença CC BY 4.0 (sem cláusula não comercial).",
         "tipo": "pesquisa"
+      }
+    ],
+    "Rondon": [
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Grespan, Rosana Pimentel de Castro. Educar para a diversidade sexual e de gênero: limites e possibilidades da prática docente no ensino médio público no município de Rondon-PR. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2020.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/728",
+        "nc": false,
+        "tx": "A dissertação analisa a heteronormatividade e a educação para a diversidade sexual e de gênero por meio de intervenção pedagógica de vinte aulas de Sociologia com estudantes do ensino médio em uma escola estadual de Rondon.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 8",
         "p": "A",
-        "linha": "natureza-aguas",
-        "pt": "leitura de contexto (sem ponto no mapa)",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Rondon (sem ponto no mapa)",
         "s": "pronto",
-        "cr": "Rodakiewisk, Paula; Hulsmeyer, Alexander Fabbri. Análise quantitativa da cobertura florestal do município de São Jorge do Patrocínio – PR, com o uso de imagem de satélite. Akrópolis – Revista de Ciências Humanas da UNIPAR, v. 13, n. 4, 2005.",
-        "u": "https://www.revistas.unipar.br/index.php/akropolis/article/view/496",
+        "cr": "Grespan, Rosana Pimentel de Castro; Ramos, Antoneli da Silva; Stentzler, Márcia Marlene. História de vida de professora primária: a experiência de Antonia Linares Franchini no município de Rondon, Paraná (1964 – 2006) (2020). Revista Cocar (UEPA), v. 14, n. 30, p. 1-21.",
+        "u": "https://periodicos.uepa.br/index.php/cocar/article/view/3252",
         "nc": false,
-        "tx": "Utilizando sensoriamento remoto e geoprocessamento, o artigo quantifica os remanescentes florestais de São Jorge do Patrocínio e de sua APA limítrofe ao Parque Nacional de Ilha Grande, indicando apenas 2% de cobertura florestal nativa restante.",
-        "escopo": "municipio",
+        "tx": "O artigo reconstitui a trajetória de 42 anos de docência de Antonia Linares Franchini em Rondon (PR), entre 1964 e 2006, com base em entrevista de história oral, diplomas e fotografias de acervo particular. Grespan, Ramos e Stentzler registram os primeiros anos do Grupo Escolar de Rondon, a formação na Escola Normal Colegial de Rondon e a atuação na Escola Estadual Almirante Barroso.",
         "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
-      }
-    ],
-    "Rondon": [
+      },
       {
         "e": "Eixo 8",
         "p": "A",
@@ -19057,20 +19099,6 @@
         "cu": "O IBGE escreve o nome do marechal como \"Mariano da Silva Rondon\". Não confundir Rondon com Marechal Cândido Rondon, no oeste do estado.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
-      },
-      {
-        "e": "Eixo 8",
-        "p": "A",
-        "linha": "educacao-escola",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Grespan, Rosana Pimentel de Castro. Educar para a diversidade sexual e de gênero: limites e possibilidades da prática docente no ensino médio público no município de Rondon-PR. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2020.",
-        "u": "https://repositorio.unespar.edu.br/handle/123456789/728",
-        "nc": false,
-        "tx": "A dissertação analisa a heteronormatividade e a educação para a diversidade sexual e de gênero por meio de intervenção pedagógica de vinte aulas de Sociologia com estudantes do ensino médio em uma escola estadual de Rondon.",
-        "escopo": "municipio",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
       }
     ],
     "São Tomé": [
@@ -19086,6 +19114,20 @@
         "nc": false,
         "tx": "O artigo analisa os efeitos sociais e ambientais da expansão da cana-de-açúcar para etanol em São Tomé. Discute a pressão sobre a produção de alimentos e a vida dos trabalhadores que cortam cana, muitos vindos de fora. O texto apresenta a Usina Santa Terezinha como a principal geradora de empregos do município e acompanha o crescimento da área plantada entre 2000 e 2010.",
         "cu": "Texto crítico sobre o setor sucroalcooleiro; apresentar como interpretação de Ribeiro (2013) e ouvir outras visões.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto — São Tomé (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Otavio Henrique da; Locastro, João Karlos; Sanches, Suely da Penha; De Angelis Neto, Generoso; De Angelis, Bruno Luiz Domingos; Caxambu, Marcelo Galeazzi. Avaliação da arborização viária da cidade de São Tomé, Paraná (2019). Ciência Florestal (UFSM), v. 29, n. 1, p. 371-384.",
+        "u": "https://periodicos.ufsm.br/cienciaflorestal/article/view/24889",
+        "nc": false,
+        "tx": "O estudo realizou um censo completo das árvores acima de 1 metro nas vias públicas de São Tomé, registrando 3.085 exemplares de 63 espécies vegetais, com predomínio de oiti (Licania tomentosa, 1.120 indivíduos). A análise de origem, toxicidade, espinhos e interferência em equipamentos públicos levou à recomendação de substituir 635 exemplares de 41 espécies por nativas adequadas, como ipês.",
         "tipo": "pesquisa",
         "escopo": "municipio",
         "pertinencia": "lugar"
@@ -19867,6 +19909,35 @@
       {
         "e": "Eixo 8",
         "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Souza, Jeane de Oliveira. Morfologia urbana: um estudo sobre a pequena localidade de Jussara – (PR). Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá, 2022.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/6737",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "A dissertação analisa a morfologia urbana de Jussara, fundada em 1951 com traçado planejado pela Companhia Melhoramentos Norte do Paraná, discutindo os efeitos da lógica de mercado na forma urbana e o papel do Plano Diretor na gestão do solo.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Jussara (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Balassa, Dobleday Lima. Metodologia no ensino e aprendizagem da sociologia no 1º ano do ensino médio (2014). Universidade Tecnológica Federal do Paraná (UTFPR).",
+        "u": "https://repositorio.utfpr.edu.br/items/f7f09680-d01c-42b4-8a55-a2797dc6a59e",
+        "nc": false,
+        "tx": "A monografia analisa as metodologias de ensino e aprendizagem de Sociologia no 1º ano do Ensino Médio do Colégio Estadual Senador Moraes de Barros, no município de Jussara (PR). Com questionários aplicados a estudantes e docente, Balassa discute entraves como a falta de professores concursados e de materiais didáticos e mostra o papel da disciplina na formação do senso crítico.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -19918,21 +19989,6 @@
         "tx": "O estudo mapeou casos de leishmaniose tegumentar no Paraná entre 1993 e 1998 e utilizou imagens de sensoreamento remoto orbital para analisar 231 casos em Cianorte, Japurá, Jussara e São Tomé. Os resultados indicaram concentração no Norte e Oeste do estado e estreita relação da doença com áreas de mata nativa modificada e pequenas matas ciliares residuais.",
         "escopo": "regiao",
         "recorte": "Norte e Oeste do Paraná (municípios de Cianorte, Japurá, Jussara e São Tomé)",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
-      },
-      {
-        "e": "Eixo 8",
-        "p": "A",
-        "linha": "patrimonio-fe",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Souza, Jeane de Oliveira. Morfologia urbana: um estudo sobre a pequena localidade de Jussara – (PR). Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá, 2022.",
-        "u": "https://repositorio.uem.br/jspui/handle/1/6737",
-        "nc": false,
-        "sublinha": "História urbana, planejamento e gestão municipal",
-        "tx": "A dissertação analisa a morfologia urbana de Jussara, fundada em 1951 com traçado planejado pela Companhia Melhoramentos Norte do Paraná, discutindo os efeitos da lógica de mercado na forma urbana e o papel do Plano Diretor na gestão do solo.",
-        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -20431,6 +20487,20 @@
         "tx": "O estudo avaliou a soroprevalência de anticorpos anti-Trypanosoma cruzi e o perfil socioeconômico de 100 moradores do distrito de Porto Figueira, em Alto Paraíso, registrando 2% de positividade e discutindo a necessidade de descartar focos locais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto — Alto Paraíso (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cavichioli, Leticia. Diagnótico do plano de gerenciamento de resíduos sólidos urbano no município de Alto Paraíso (2015). Universidade Tecnológica Federal do Paraná (UTFPR).",
+        "u": "https://repositorio.utfpr.edu.br/items/fb13979b-c94e-4149-8687-839ff30c2184",
+        "nc": false,
+        "tx": "A monografia analisa o gerenciamento de resíduos sólidos urbanos implantado a partir de 2010 em Alto Paraíso (PR), levantando as técnicas adotadas e as dificuldades operacionais enfrentadas pelo município. Cavichioli discute o aumento da geração de resíduos e propõe caminhos de gestão ambiental municipal e sensibilização comunitária.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
       },
       {
@@ -23740,6 +23810,21 @@
       },
       {
         "e": "Eixo 8",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "leitura de contexto — Esperança Nova (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Penasso, Danielle da Silva. Ações educativas sobre puericultura : a importância do acompanhamento no crescimento e desenvolvimento infantil (2021). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/72895",
+        "nc": false,
+        "tx": "O projeto de intervenção relata uma pesquisa-ação conduzida no último trimestre de 2020 na Unidade Básica de Saúde de Esperança Nova, onde a puericultura se concentra no Posto de Saúde Central. Por meio de encontros educativos com mães, capacitação da equipe e visitas domiciliares semanais para crianças de zero a cinco anos, Penasso buscou ampliar a adesão ao acompanhamento infantil.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "Sede municipal de Esperança Nova",
@@ -24504,6 +24589,20 @@
       },
       {
         "e": "Eixo 8",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto — Guaporema (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Almeida, Valkiria Trindade; Rocha, Márcio Mendes. Um olhar sobre as potencialidades produtivas locais para o desenvolvimento: as artesãs do município de Guaporema (2010). Revista Latino-Americana de Geografia e Gênero (UEPG), v. 1, n. 2, p. 280-294.",
+        "u": "https://revistas.uepg.br/index.php/rlagg/article/view/1074",
+        "nc": false,
+        "tx": "O artigo adota Guaporema como estudo de caso para propor uma metodologia de diagnóstico de potencialidades produtivas voltada à pré-incubação de empreendimentos econômicos solidários. Diante das mudanças produtivas e do declínio demográfico do município na mesorregião de Cianorte, Almeida e Rocha destacam o trabalho de mulheres artesãs como prática de resistência, criatividade e geração de renda fora da economia formal.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "Sede municipal de Guaporema",
@@ -24917,6 +25016,49 @@
         "e": "Eixo 3",
         "p": "A",
         "linha": "patrimonio-fe",
+        "pt": "Patrimônio de Terra Boa e formação do município",
+        "s": "pronto",
+        "cr": "IBGE. Terra Boa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraboa.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa propício ao café e aos cereais. Sem passar pela etapa de distrito, a localidade foi elevada diretamente a município pela lei estadual nº 2411, de 13 de julho de 1955, desmembrada de Engenheiro Beltrão.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Paulo Sergio Gusmão. \"Centro e centralidade na produção do espaço urbano da pequena cidade de Terra Boa-PR\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/267",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "Dissertação que mapeia o uso do solo e a centralidade urbana de Terra Boa a partir da Avenida Brasil, destacando o papel regional dos serviços médico-hospitalares, das indústrias têxteis, alimentícias e de embalagens e da informática.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto — Terra Boa (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Santos, Liriani de Lima. Das escolas rurais às escolas do campo: um estudo de caso no município de Terra Boa-Paraná (2018). Revista de Ensino de Geografia (UFU), v. 9, n. 17, p. 145-154.",
+        "u": "https://seer.ufu.br/index.php/revistadeensinodegeografia/article/view/76788",
+        "nc": false,
+        "tx": "O artigo reconstitui a trajetória da educação rural em Terra Boa em três momentos: a abertura de escolas durante a colonização privada, o fechamento de unidades com o esvaziamento do campo e a adoção da política estadual de Educação do Campo. Com leitura dos Projetos Políticos Pedagógicos e entrevistas com docentes e equipe pedagógica, Santos aponta a necessidade de formação continuada próxima à realidade rural.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "patrimonio-fe",
         "pt": "Políticas de defesa civil em Terra Boa (2011–2014)",
         "s": "pronto",
         "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
@@ -24931,20 +25073,6 @@
       },
       {
         "e": "Eixo 3",
-        "p": "A",
-        "linha": "patrimonio-fe",
-        "pt": "Patrimônio de Terra Boa e formação do município",
-        "s": "pronto",
-        "cr": "IBGE. Terra Boa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
-        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraboa.pdf",
-        "nc": false,
-        "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa propício ao café e aos cereais. Sem passar pela etapa de distrito, a localidade foi elevada diretamente a município pela lei estadual nº 2411, de 13 de julho de 1955, desmembrada de Engenheiro Beltrão.",
-        "escopo": "municipio",
-        "tipo": "dado_oficial",
-        "sublinha": "História local e formação municipal"
-      },
-      {
-        "e": "Eixo 3",
         "p": "B",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -24955,21 +25083,6 @@
         "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O recorte regional da bacia abrange cinco municípios — Campo Mourão, Araruna, Peabiru, Terra Boa e Engenheiro Beltrão — apoiando-se em levantamento bibliográfico e cartográfico.",
         "escopo": "regiao",
         "recorte": "Bacia hidrográfica do Rio Claro (Mesorregião Centro Ocidental Paranaense)",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
-      },
-      {
-        "e": "Eixo 3",
-        "p": "A",
-        "linha": "patrimonio-fe",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Paulo Sergio Gusmão. \"Centro e centralidade na produção do espaço urbano da pequena cidade de Terra Boa-PR\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
-        "u": "https://repositorio.unespar.edu.br/handle/123456789/267",
-        "nc": false,
-        "sublinha": "História urbana, espaços públicos e planejamento",
-        "tx": "Dissertação que mapeia o uso do solo e a centralidade urbana de Terra Boa a partir da Avenida Brasil, destacando o papel regional dos serviços médico-hospitalares, das indústrias têxteis, alimentícias e de embalagens e da informática.",
-        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -28422,6 +28535,20 @@
       },
       {
         "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto — Cafezal do Sul (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Pãoeagua, Taimara Camilo; Moritz, Jaqueline. DESTINAÇÃO DOS RESÍDUOS SÓLIDOS NA COMUNIDADE RURAL DO DISTRITO DE JANGADA, CAFEZAL DO SUL/PR E A IMPORTÂNCIA DA EDUCAÇÃO AMBIENTAL (2021). Revista Mundi Meio Ambiente e Agrárias (IFPR), v. 6, n. 2, p. 1-1–1-19.",
+        "u": "https://revistas.ifpr.edu.br/index.php/mundimaa/article/view/652",
+        "nc": false,
+        "tx": "A pesquisa-ação investigou o descarte de resíduos sólidos em 45 domicílios da comunidade rural do Distrito de Jangada, em Cafezal do Sul (PR), apontando que 55% dos entrevistados queimam resíduos secos, 17% enterram e 5% jogam em valas, enquanto o plano municipal não previa coleta na zona rural. Pãoeagua e Moritz elaboraram ainda um folheto educativo sobre separação, reaproveitamento e logística reversa para a comunidade.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
         "p": "B",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -28432,6 +28559,20 @@
         "tx": "Diante da busca por alternativas agrícolas rentáveis para o arenito Caiuá, o estudo avaliou a viabilidade econômica do cultivo de abacaxi na região noroeste do Paraná visitando três produtores em Umuarama, Cafezal do Sul e Cruzeiro do Oeste. A análise dos coeficientes técnicos e indicadores de lucro mostrou que a fruticultura apresenta boa competitividade pela proximidade de mercados consumidores e constitui opção promissora para a agricultura familiar.",
         "escopo": "regiao",
         "recorte": "arenito Caiuá, região noroeste do Paraná (região de Umuarama)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "C",
+        "linha": "patrimonio-fe",
+        "pt": "Rodovia PR-323 (trecho Maringá – Cafezal do Sul)",
+        "s": "pronto",
+        "cr": "Garbin, Estevão Pastori. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb",
+        "nc": false,
+        "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul. Com entrevistas e visitas de campo, a pesquisa identificou os fatores de acesso e os serviços que tornam essas paradas mais adequadas ao público rodoviário.",
+        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -28449,20 +28590,6 @@
         "tipo": "pesquisa",
         "recorte": "Cafezal do Sul e Brasilândia do Sul (PR)",
         "pertinencia": "coleta"
-      },
-      {
-        "e": "Eixo 8",
-        "p": "C",
-        "linha": "patrimonio-fe",
-        "pt": "Rodovia PR-323 (trecho Maringá – Cafezal do Sul)",
-        "s": "pronto",
-        "cr": "Garbin, Estevão Pastori. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb",
-        "nc": false,
-        "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul. Com entrevistas e visitas de campo, a pesquisa identificou os fatores de acesso e os serviços que tornam essas paradas mais adequadas ao público rodoviário.",
-        "escopo": "municipio",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
       }
     ],
     "Douradina": [
@@ -28674,6 +28801,20 @@
       {
         "e": "Eixo 8",
         "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto — Perobal (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Barradas, Lana Karla de Alvarenga. Agricultura familiar : identidade e cultura no municipio de Perobal-PR (2014). Universidade Federal do Paraná (UFPR).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/50348",
+        "nc": false,
+        "tx": "O estudo de caso analisa as relações sociais, econômicas e culturais da agricultura familiar em Perobal, articulando dados da Feira Municipal e de uma turma do 4º ano da Escola Municipal Dimas Miranda. Barradas destaca o trabalho familiar na geração de renda e emprego local e o papel do cooperativismo no beneficiamento e na comercialização de produtos do município.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
         "linha": "rotas-historicas",
         "sublinha": "Trabalho e ferrovia",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -28703,18 +28844,6 @@
       },
       {
         "e": "Eixo 8",
-        "p": "B",
-        "linha": "sabores-saberes",
-        "pt": "Propriedade Monte Belo (Perobal)",
-        "s": "conferir",
-        "cr": "MARTINEZ, Claudio Victor Ortiz. GESTÃO DA PROPRIEDADE COMO EMPRESA RURAL E VIABILIDADE REAL DAS ATIVIDADES AGRÍCOLAS – CASO PROPRIEDADE MONTE BELO (PEROBAL - PR) (2009). UniCesumar.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_bf213850e3bfe581d8d428dbc369dcbe",
-        "nc": false,
-        "escopo": "municipio",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 8",
         "p": "C",
         "linha": "imigracoes-migracoes",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -28725,6 +28854,18 @@
         "tx": "Por volta de 1950, a área de Perobal era coberta por mata fechada com grande presença de peroba, origem do nome do município criado como distrito de Umuarama em 1961. A população local formou-se pela chegada de paranaenses, paulistas, nordestinos, mineiros, catarinenses, gaúchos e descendentes de italianos, japoneses e espanhóis.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "B",
+        "linha": "sabores-saberes",
+        "pt": "Propriedade Monte Belo (Perobal)",
+        "s": "conferir",
+        "cr": "MARTINEZ, Claudio Victor Ortiz. GESTÃO DA PROPRIEDADE COMO EMPRESA RURAL E VIABILIDADE REAL DAS ATIVIDADES AGRÍCOLAS – CASO PROPRIEDADE MONTE BELO (PEROBAL - PR) (2009). UniCesumar.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_bf213850e3bfe581d8d428dbc369dcbe",
+        "nc": false,
+        "escopo": "municipio",
+        "tipo": "pesquisa"
       }
     ],
     "Pérola": [
