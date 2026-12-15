@@ -1,6 +1,6 @@
 # Placar: como saber se estamos à frente
 
-Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01–12, série Higiene H1–H8 e Unificação Metodológica M1–M8 — PRs #53 a #101). Ponto de partida: 14/12/2026.
+Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01–13, série Higiene H1–H8, Unificação Metodológica M1–M8 e Plano 13c Lotes 1–7 — PRs #53 a #125). Ponto de partida: 14/12/2026.
 
 "Superar o que tem de melhor no estado em todos os aspectos" só vale se der para medir. Este placar traz o ponto de partida (14/12/2026), o valor real medido em 15/12/2026, a meta e como medir. Nenhum número entra aqui sem medição ou leitura direta na fonte.
 

@@ -1,6 +1,6 @@
 # 13c. Plano depois da avaliação de 15/12/2026
 
-Estado: **planejada (15/12/2026), D13 decidida no mesmo dia**. Nenhum passo desta página foi executado; ela só organiza o trabalho.
+Estado: **executada integralmente em 15/12/2026 (Lotes 1 a 7, PRs #104 a #125, D13/D15 aplicadas; rascunhos da D14 preparados em `trabalho/pedidos/` sem envios automáticos pela Regra 17; D14 e D11 aguardam decisão humana do Guilherme)**.
 
 Pedido do Guilherme, 15/12/2026: *"Construa um plano bastante sólido para todos os pontos e versione no repositório"*, sobre a avaliação a fundo do mesmo dia (main em `fd1d68f`, depois de M8, PR #101).
 
@@ -292,5 +292,17 @@ Já planejado na frente 13, passos 17 a 19, depois que a base das cidades estive
 - Mandaguaçu, Astorga e Campina da Lagoa: o bloco "Para levar a turma" mostra uma pesquisa, ou o rótulo do tipo certo (P2).
 - Uma cidade regional: uma explicação só, nas 3 línguas (P7).
 - Painel da escola: 9 linhas no filtro (P6, D15).
-- Código da capa: descrição com "1.882" e números que batem com a página Sobre (P11).
+- Código da capa: descrição dinâmica com separador de milhar e números que batem com a página Sobre (P11).
 - Placar e `00-estado-atual.md` iguais ao `pnpm qualidade:check` (P1, P12).
+
+## Registro de execução (15/12/2026 · PRs #104 a #125)
+
+| Lote | Pontos | PRs | Resultado conferido |
+|---|---|---|---|
+| 1 | P2, P7, P11, P1 (1–3), P12 | `#104`–`#107` | 0 cidades com rótulo "Pesquisa para preparar a aula" sobre não-pesquisa; aviso único PT/EN/ES no segundo nível; metas dinâmicas com separador de milhar na capa; `conferir-qualidade.mjs` e `placar.md` sincronizados com guarda em CI. |
+| 2 | P8, P6 (D15) | `#108`–`#109` | `Oeste do Paraná` movido para `porRecorte` (100% de `porCidade` na rede); 126 linhas livres unificadas nas 9 canônicas (`src/lib/linhasTematicas.ts`, `sublinha` preservada, campo legado `l` extinto). |
+| 3 | P10a, P10b, P5a–c | `#110`–`#114` | 0 links `pronto` ruins (Lista 03); 0 links quebrados `404`/`410` em 2.584 URLs únicas; 490+ `escopo` classificados com revisão independente 1-em-3 (D10). |
+| 4 | P3 (D13), P4a, P4b | `#115`–`#117` | Pertinência classificada com leitura ao vivo + D10 (`910 lugar`, `37 coleta`); revisão de 291 vínculos de cidades finas/02b + integração de `+87` estudos acadêmicos lidos ao vivo + IBGEs conferidos. |
+| 5 | P1 (4), P3 (4–5), D12 | `#118`–`#119` | Regra Opção A + D13 imposta no integrador e em `tests/integridade.test.mjs`; `semEscopo = 0 / 0`; `pertinencia` em `referencias.csv`; D12 aplicada (`329` principais com `Antônio Olinto` promovida, `48` regionais, `4` saídas honestas → `22` em `sem-pesquisa-suficiente.csv`). |
+| 6 | P9 (Lista 05), Lista 06 | `#120`–`#121` | `aberturasIbge`: **135 → 0 de 377 (0,0%)**; `resumosRepetidosLinhas`: **85 → 0**; ambos travados permanentemente em `tests/numeros.test.mjs`. |
+| 7 | P13 + D14 rascunhos + Docs | `#122`–`#125` | Acessibilidade estruturada com portais oficiais **8 → 17** (0 placeholders); **+12** fotos Wikimedia Commons conferidas visualmente (**159 → 171** em **134** fichas); **+13** museus municipais Mapa26 no mapa (**322 → 335** lugares em **121** cidades); lotes de rascunhos D14 prontos em `trabalho/pedidos/` (0 envios); documentação sincronizada; `110/110` testes verdes. |

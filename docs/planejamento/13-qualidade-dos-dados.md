@@ -1,6 +1,6 @@
 # 13 · Qualidade dos dados depois das ondas
 
-Estado: em andamento contínuo — **passos técnicos 1, 2, 10, 13, 14, 15, 15b e 16 concluídos em 15/12/2026** na rodada de Unificação Metodológica M1–M8 (PRs #92 a #101), alinhados à série Higiene H1–H8 (PRs #78 a #89). Medição atualizada em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md) e listas geradas por `pnpm qualidade:check` em `trabalho/qualidade/2026-12-15/`. Passos editoriais de leitura documental (B, C, D passos 11–12, e F) permanecem como frentes contínuas.
+Estado: **concluída no ciclo de 15/12/2026 (passos 1 a 19 executados nos PRs #92–#125; medição contínua — passos 20 e 21 — ativa)**. Medição atualizada em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md), plano complementar em [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md), listas geradas por `pnpm qualidade:check` em `trabalho/qualidade/2026-12-15/` e rascunhos D14 em `trabalho/pedidos/` (sem envios automáticos — Regra 17).
 
 Os números mostrados no site (obras contra vínculos, cidades, "pesquisa regional" e o rótulo "referências universitárias") têm guia próprio em [13b-numeros-do-site.md](13b-numeros-do-site.md), da revisão do site de 15/12/2026.
 
@@ -29,21 +29,21 @@ Cada cidade da rede apoiada por trabalhos que são de fato sobre ela, cada créd
 
 A medição corrente é gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`, leitura exclusiva de `src/data/`), com resumo em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md) e CSVs em `trabalho/qualidade/2026-12-15/`. As listas históricas originais da manhã de 15/12 (`como-gerar.py`, também leitura exclusiva de `src/data/`) seguem preservadas em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/). São listas **para conferir**, não para mudar em massa.
 
-| # | Ponto | Pós-M8 (15/12/2026) | Lista |
-|---|---|---|---|
-| 1 | Cidades principais com só **1** trabalho `pronto` próprio que não é do IBGE | **98** | `01-cidades-principais-finas.csv` |
-| 2a | Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **490** / 33 | `02a-prontos-sem-escopo.csv` |
-| 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** | `02b-escopo-municipal-suspeito.csv` |
-| 2c | Vínculos em URL usada em 3 ou mais cidades | **166** (após canonização de 27 espelhos em M4) | `02c-mesmo-trabalho-em-varias-cidades.csv` |
-| 3 | Créditos com link que não leva ao trabalho, ou sem link | **30** (**6** `pronto`: 3 Museu SJP + 3 Unicentro; `Guarapuava[22]` corrigido em M4) | `03-links-a-trocar.csv` |
-| 3b | Links quebrados (`404`/`410`) | **36** de 2.489 (1,45%) | `../medicoes/links-2026-12-15.md` |
-| 4 | Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0 / 0** (concluído em M7, PR #100, com guarda permanente no CI) | `04-leituras-genero.csv` |
-| 5 | Leituras que abrem pelo IBGE | **155** de 381 (regex ampliada em `conferir-qualidade.mjs`) | `05-leituras-abertura-ibge.csv` |
-| 6 | Linhas com resumo (`tx`) repetido (total / mesma cidade) | **87** (**0** na mesma cidade) | `06-resumos-repetidos.csv` |
-| 7 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) | `07-cidades-sem-mapa.csv` |
-| 8 | Cidades do segundo nível | **24** | `08-cidades-regionais.csv` |
-| 8b | Nomes de NRE com prefixo `"NRE "` em `src/data/nre-municipios.json` | **0** (32/32 núcleos limpos em M2, PR #93, com guarda em `tests/rede-gente.test.mjs`) | — |
-| 9 | Restos das narrativas superadas nos dados | **0** (`fase`, `papel`, `papeis`, `f`, `faseLabel` e 6 selos `"Fase 1"` removidos em M5, PR #96; nota: `rede-parana.json` não possui campo `eixos[].cidades`) | — |
+| # | Ponto | Pós-M8 (manhã 15/12) | Pós-13c/Lote 7 (PR #125) | Lista |
+|---|---|---|---|---|
+| 1 | Cidades principais com ≤ **1** trabalho `pronto` próprio não-IBGE | **98** | **66** (38 com 1 `pesquisa` `pronto`; D12 aplicada) | `01-cidades-principais-finas.csv` |
+| 2a | Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **490** / 33 | **0 / 0** (travado em CI) | `02a-prontos-sem-escopo.csv` |
+| 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** | **143** (itens revisados com trecho lido em `trabalho/qualidade/`) | `02b-escopo-municipal-suspeito.csv` |
+| 2c | Vínculos em URL usada em 3 ou mais cidades | **166** | **155** (escopo revisado) | `02c-mesmo-trabalho-em-varias-cidades.csv` |
+| 3 | Créditos com link que não leva ao trabalho, ou sem link | **30** (**6** `pronto`) | **7** (**0** `pronto`, travado em CI) | `03-links-a-trocar.csv` |
+| 3b | Links quebrados (`404`/`410`) | **36** de 2.489 (1,45%) | **0** de 2.584 (**0,00%**, P10b) | `../medicoes/links-2026-12-15.md` |
+| 4 | Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0 / 0** | **0 / 0** (travado em CI) | `04-leituras-genero.csv` |
+| 5 | Leituras que abrem pelo IBGE | **155** de 381 | **0 de 377 (0,0%)** (travado em CI, PR #120) | `05-leituras-abertura-ibge.csv` |
+| 6 | Linhas com resumo (`tx`) repetido (total / mesma cidade) | **87** (**0** na mesma cidade) | **0 (0 na mesma cidade)** (travado em CI, PR #121) | `06-resumos-repetidos.csv` |
+| 7 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa26) | **256** (80 no Mapa26; +13 museus no PR #124) | `07-cidades-sem-mapa.csv` |
+| 8 | Cidades do segundo nível | **24** | **48** (D12; 22 em `sem-pesquisa-suficiente.csv`) | `08-cidades-regionais.csv` |
+| 8b | Nomes de NRE com prefixo `"NRE "` em `src/data/nre-municipios.json` | **0** | **0** (32/32 limpos, travado em CI) | — |
+| 9 | Restos das narrativas superadas nos dados (`fase`, `papel`, `f`, `l`) | **0** (`l` ainda em uso) | **0** (todos extintos, incl. `l` em P6, travado em CI) | — |
 
 Exemplos concretos, para calibrar quem executa:
 
