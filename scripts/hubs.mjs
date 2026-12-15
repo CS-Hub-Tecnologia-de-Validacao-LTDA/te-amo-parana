@@ -142,6 +142,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const perguntaCidade = typeof leituraCidade === 'object' && leituraCidade?.pergunta ? leituraCidade.pergunta : '';
     const semLugar = locaisCidade.length === 0;
     const regional = ehCidadeRegional(cid);
+    const qtdPesquisasProprias = estudosPublicaveis.filter(
+      i => i.tipo === 'pesquisa' && i.escopo === 'municipio' && i.pertinencia !== 'coleta',
+    ).length;
     const noMapaTurismo = mapaTurismoSet.has(cid.nome);
     const nreInfo = nreMunicipios[cid.nome] || null;
     const nreNomeLimpo = nreInfo?.nre ? String(nreInfo.nre).replace(/^NRE\s+/i, '').trim() : '';
@@ -224,7 +227,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       ${blocoLondrina}
       ${leituraCidade || regional ? `<section aria-label="${h(tituloSecaoPesquisas(cid.nome, regional))}">
         <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
-        ${regional ? `<p class="hub-aviso" role="note">${h(avisoSegundoNivelTexto(cid.nome))} ${h(DEFINICAO_PESQUISA_REGIONAL)} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
+        ${regional ? `<p class="hub-aviso" role="note" data-aviso-regional>${h(avisoSegundoNivelTexto(cid.nome, qtdPesquisasProprias))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
         ${textoLeitura ? `<p>${h(textoLeitura)}</p>` : ''}
       </section>` : ''}
       ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
