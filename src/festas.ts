@@ -1,4 +1,5 @@
 // Filtros sincronizados por URL na página /festas/ (Frente 06, passo 6 — reaproveita padrão da Frente 08).
+import { safeReplaceState } from './lib/destino';
 
 function normalizar(s: string): string {
   return s
@@ -25,7 +26,21 @@ export function abrirFestas(raiz: HTMLElement): void {
   if (eixoEl && params.get('eixo')) eixoEl.value = params.get('eixo') || '';
   if (terrEl && params.get('territorio')) terrEl.value = params.get('territorio') || '';
 
-  const aplicar = (sincronizarUrl: boolean) => {
+  let urlTimer: number | null = null;
+  const sincronizarUrlAgora = () => {
+    const mes = mesEl?.value || '';
+    const eixo = eixoEl?.value || '';
+    const terr = terrEl?.value || '';
+    const p = new URLSearchParams();
+    if (buscaEl?.value.trim()) p.set('busca', buscaEl.value.trim());
+    if (mes) p.set('mes', mes);
+    if (eixo) p.set('eixo', eixo);
+    if (terr) p.set('territorio', terr);
+    const qs = p.toString();
+    safeReplaceState(null, qs ? `${location.pathname}?${qs}` : location.pathname);
+  };
+
+  const aplicar = (sincronizarUrl: boolean, debounceUrl = false) => {
     const q = normalizar(buscaEl?.value || '');
     const mes = mesEl?.value || '';
     const eixo = eixoEl?.value || '';
@@ -55,13 +70,18 @@ export function abrirFestas(raiz: HTMLElement): void {
     }
 
     if (sincronizarUrl) {
-      const p = new URLSearchParams();
-      if (buscaEl?.value.trim()) p.set('busca', buscaEl.value.trim());
-      if (mes) p.set('mes', mes);
-      if (eixo) p.set('eixo', eixo);
-      if (terr) p.set('territorio', terr);
-      const qs = p.toString();
-      history.replaceState(null, '', qs ? `${location.pathname}?${qs}` : location.pathname);
+      if (urlTimer !== null) {
+        window.clearTimeout(urlTimer);
+        urlTimer = null;
+      }
+      if (debounceUrl) {
+        urlTimer = window.setTimeout(() => {
+          urlTimer = null;
+          sincronizarUrlAgora();
+        }, 250);
+      } else {
+        sincronizarUrlAgora();
+      }
     }
   };
 
@@ -69,7 +89,7 @@ export function abrirFestas(raiz: HTMLElement): void {
     ev.preventDefault();
     aplicar(true);
   });
-  buscaEl?.addEventListener('input', () => aplicar(true));
+  buscaEl?.addEventListener('input', () => aplicar(true, true));
   mesEl?.addEventListener('change', () => aplicar(true));
   eixoEl?.addEventListener('change', () => aplicar(true));
   terrEl?.addEventListener('change', () => aplicar(true));

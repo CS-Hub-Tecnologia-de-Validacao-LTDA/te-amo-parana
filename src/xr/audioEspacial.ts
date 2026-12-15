@@ -17,6 +17,7 @@ export class AudioEspacialXR {
   private timers: number[] = [];
   private fadeTimer: number | null = null;
   private ativo = false;
+  private ativacaoSeq = 0;
   private yawAtual = 0;
   private pitchAtual = 0;
   private ultimoYawAplicado = Number.NaN;
@@ -27,6 +28,7 @@ export class AudioEspacialXR {
   }
 
   public async ativar(paisagem: PaisagemSonoraXR): Promise<boolean> {
+    const seq = ++this.ativacaoSeq;
     this.cancelarFadeTimer();
     const AudioCtx =
       window.AudioContext ||
@@ -41,6 +43,10 @@ export class AudioEspacialXR {
       }
       if (this.ctx.state === 'suspended') {
         await this.ctx.resume();
+      }
+      if (seq !== this.ativacaoSeq || !this.ctx || this.ctx.state !== 'running') {
+        this.ativo = false;
+        return false;
       }
       this.limparCenas();
       this.montarCena(paisagem);
@@ -65,6 +71,7 @@ export class AudioEspacialXR {
   }
 
   public desativar(): void {
+    this.ativacaoSeq++;
     this.ativo = false;
     this.cancelarFadeTimer();
     if (this.masterGain && this.ctx && this.ctx.state === 'running') {
@@ -130,6 +137,7 @@ export class AudioEspacialXR {
   }
 
   public destroy(): void {
+    this.ativacaoSeq++;
     this.ativo = false;
     this.cancelarFadeTimer();
     this.limparCenas();

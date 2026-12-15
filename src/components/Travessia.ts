@@ -1,5 +1,5 @@
 import { lembrar } from '../lib/viagem';
-import { lerEndereco, linkDoGuia } from '../lib/destino';
+import { lerEndereco, linkDoGuia, safeReplaceState } from '../lib/destino';
 import { memoriaDaFicha } from '../lib/memoria';
 import { BASE, IRMA_URL, SITE_URL } from '../lib/rotas';
 import { registrarUsoNcs } from '../lib/usoNcs';
@@ -159,7 +159,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
       url.searchParams.set('viagem',e.slug);
       if (outra) url.searchParams.set('verso','1');
       else url.searchParams.delete('verso');
-      history.replaceState(history.state,'',linkDoGuia(url));
+      safeReplaceState(history.state, linkDoGuia(url));
     }
   }
 
@@ -262,7 +262,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
     if (url.searchParams.has('viagem')) {
       url.searchParams.delete('viagem');
       url.searchParams.delete('verso');
-      history.replaceState(history.state,'',linkDoGuia(url));
+      safeReplaceState(history.state, linkDoGuia(url));
     }
   });
   return (slug?: string, verso = false) => {

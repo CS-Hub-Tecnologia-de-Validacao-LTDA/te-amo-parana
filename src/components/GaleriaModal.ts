@@ -1,4 +1,4 @@
-import { lerEndereco, linkDoGuia } from '../lib/destino';
+import { lerEndereco, linkDoGuia, safeReplaceState } from '../lib/destino';
 import { BASE, IRMA_URL, SITE_URL } from '../lib/rotas';
 import '../styles/modais.css';
 import '../styles/album.css';
@@ -82,7 +82,7 @@ export class GaleriaModal {
       const url = lerEndereco();
       if (['olhares','foto','galeria'].some(k=>url.searchParams.has(k))) {
         ['olhares','foto','galeria'].forEach(k=>url.searchParams.delete(k));
-        history.replaceState(history.state,'',linkDoGuia(url));
+        safeReplaceState(history.state, linkDoGuia(url));
       }
     });
     dialog.addEventListener('click', e => {
@@ -231,7 +231,7 @@ export class GaleriaModal {
       url.searchParams.delete('foto');
       if (this.par >= 0) url.searchParams.set('olhares',ensaios[this.par].slug);
       else if (this.foto) url.searchParams.set('foto',this.foto.id);
-      history.replaceState(history.state,'',linkDoGuia(url));
+      safeReplaceState(history.state, linkDoGuia(url));
     }
     this.grade.hidden=true;
     this.palco.hidden=false;

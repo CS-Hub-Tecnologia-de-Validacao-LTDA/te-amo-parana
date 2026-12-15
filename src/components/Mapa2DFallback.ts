@@ -58,7 +58,10 @@ interface TileEntry {
   tintedCanvas?: HTMLCanvasElement;
   loaded: boolean;
   failed: boolean;
+  failedAt?: number;
 }
+
+const TILE_RETRY_COOLDOWN_MS = 15_000;
 
 interface PolyPreProj {
   rings: Array<Array<[number, number]>>;
@@ -291,7 +294,21 @@ export class Mapa2DFallback {
     this.rootEl.addEventListener('wheel', this.onWheel, { passive: false });
     this.rootEl.addEventListener('dblclick', this.onDblClick);
     this.rootEl.addEventListener('keydown', this.onKeyDown);
+    window.addEventListener('online', this.onOnline);
   }
+
+  private onOnline = (): void => {
+    if (this.destruido) return;
+    let limpou = false;
+    for (const [k, v] of this.tiles) {
+      if (v.failed) {
+        this.limparTileEntry(v);
+        this.tiles.delete(k);
+        limpou = true;
+      }
+    }
+    if (limpou) this.agendarRender();
+  };
 
   private marcarGestoZoom(): void {
     this.emGestoZoom = true;
@@ -310,6 +327,7 @@ export class Mapa2DFallback {
     const passoPx = 96;
     if (ev.key === 'ArrowUp' || ev.key === 'ArrowDown' || ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') {
       ev.preventDefault();
+      ev.stopPropagation();
       this.cancelarAnimacao();
       const [cx, cy] = lngLatToWorld(this.center[0], this.center[1], this.zoom);
       const dx = ev.key === 'ArrowRight' ? passoPx : ev.key === 'ArrowLeft' ? -passoPx : 0;
@@ -318,9 +336,11 @@ export class Mapa2DFallback {
       this.agendarRender();
     } else if (ev.key === '+' || ev.key === '=') {
       ev.preventDefault();
+      ev.stopPropagation();
       this.animarCamera(this.center, clamp(this.zoom + 0.85, MIN_ZOOM, MAX_ZOOM), 200);
     } else if (ev.key === '-' || ev.key === '_') {
       ev.preventDefault();
+      ev.stopPropagation();
       this.animarCamera(this.center, clamp(this.zoom - 0.85, MIN_ZOOM, MAX_ZOOM), 200);
     }
   };
@@ -713,9 +733,19 @@ export class Mapa2DFallback {
     const key = `${camada}/${z}/${tx}/${ty}`;
     const cached = this.tiles.get(key);
     if (cached) {
-      this.tiles.delete(key);
-      this.tiles.set(key, cached);
-      return cached;
+      if (cached.failed) {
+        if (permitirFetch && (!cached.failedAt || Date.now() - cached.failedAt >= TILE_RETRY_COOLDOWN_MS)) {
+          this.limparTileEntry(cached);
+          this.tiles.delete(key);
+        } else {
+          // Não promove tiles falhos no LRU para não deslocar tiles bons nem travar retry futuro
+          return cached;
+        }
+      } else {
+        this.tiles.delete(key);
+        this.tiles.set(key, cached);
+        return cached;
+      }
     }
     if (!permitirFetch) return undefined;
 
@@ -751,6 +781,7 @@ export class Mapa2DFallback {
     img.onerror = () => {
       if (this.destruido) return;
       entry.failed = true;
+      entry.failedAt = Date.now();
       void this.carregarContorno();
       if (camada === 'esri' && this.modoSatelite && !this.erroSateliteNotificado) {
         this.erroSateliteNotificado = true;
@@ -1667,6 +1698,29 @@ export class Mapa2DFallback {
     this.agendarRender();
   }
 
+  public definirCameraInicial(center: [number, number], zoom: number): void {
+    this.cancelarAnimacao();
+    this.center = clampCentro(center);
+    this.zoom = clamp(zoom, MIN_ZOOM, MAX_ZOOM);
+    this.agendarRender();
+  }
+
+  public definirPosicaoUsuario(coords: [number, number], centralizar = false): void {
+    this.userCoords = coords;
+    if (!this.userDotEl) {
+      this.userDotEl = document.createElement('div');
+      this.userDotEl.className = 'mapa-user-dot mapa2d-user-dot';
+      this.userDotEl.title = 'Você está aqui';
+      this.markersLayer.appendChild(this.userDotEl);
+    }
+    if (centralizar) {
+      const centroAjustado = this.aplicarPaddingCentro(coords, 12.2, false);
+      this.animarCamera(centroAjustado, 12.2, 560);
+    } else {
+      this.agendarRender();
+    }
+  }
+
   public centralizarUsuario(): Promise<{ coords: [number, number] | null; mensagem: string }> {
     return new Promise((resolve) => {
       if (!('geolocation' in navigator)) {
@@ -1729,6 +1783,7 @@ export class Mapa2DFallback {
     this.rootEl.removeEventListener('wheel', this.onWheel);
     this.rootEl.removeEventListener('dblclick', this.onDblClick);
     this.rootEl.removeEventListener('keydown', this.onKeyDown);
+    window.removeEventListener('online', this.onOnline);
     for (const entry of this.tiles.values()) {
       this.limparTileEntry(entry);
     }

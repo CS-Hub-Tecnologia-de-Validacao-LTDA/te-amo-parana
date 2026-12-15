@@ -1,4 +1,5 @@
 import { escapeHtml as h, safeHttpsUrl } from './lib/html';
+import { safeReplaceState } from './lib/destino';
 import { memoriaDaFicha } from './lib/memoria';
 import { BASE } from './lib/rotas';
 import { Trilha } from './lib/trilha';
@@ -138,6 +139,14 @@ export function abrirAtlas(raiz: HTMLElement) {
       window.setTimeout(()=>anterior.remove(),540);
     }
   }
+  let hashTimer: number | null = null;
+  function agendarHash(novoHash: string) {
+    if (hashTimer !== null) window.clearTimeout(hashTimer);
+    hashTimer = window.setTimeout(() => {
+      hashTimer = null;
+      safeReplaceState(history.state, location.pathname + location.search + '#' + novoHash);
+    }, 250);
+  }
   async function mostrar(id:string) {
     const f=fotos.get(id)!;
     const a=fichas.get(f.espaco)!;
@@ -149,7 +158,7 @@ export function abrirAtlas(raiz: HTMLElement) {
     img.alt=f.legenda;
     img.src = BASE + '/' + f.arquivo;
     const fragmento=lista===estudo?'estudo/':emGrupo>=0?'grupo-'+emGrupo+'/':lista!==todas?'lugar-'+a.id+'/':'';
-    history.replaceState(history.state,'',location.pathname+location.search+'#'+fragmento+f.id);
+    agendarHash(fragmento+f.id);
     visor.setAttribute('aria-busy','true');
     let falhou=false;
     try { await img.decode(); } catch { falhou=true; }
@@ -239,7 +248,8 @@ export function abrirAtlas(raiz: HTMLElement) {
   document.addEventListener('visibilitychange',()=>{if (document.hidden) interromper();});
   window.addEventListener('hashchange',lerLink);
   document.addEventListener('keydown',e=>{
-    if (e.altKey||e.ctrlKey||e.metaKey||e.target===selecao) return;
+    const alvo = e.target as HTMLElement | null;
+    if (e.altKey||e.ctrlKey||e.metaKey||e.target===selecao||alvo?.closest('input, textarea, select, [contenteditable="true"]')) return;
     if (e.key==='Tab') controles(false);
     if (e.key==='ArrowLeft'||e.key==='ArrowRight') {
       e.preventDefault();

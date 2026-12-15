@@ -3,34 +3,62 @@ import { BASE } from '../lib/rotas';
 import { escapeHtml } from '../lib/html';
 import {
   buscarNoIndice,
+  hrefBuscaSeguro,
   sugerirMunicipiosProximos,
   type IndiceBuscaPayload,
   type ItemBusca,
 } from '../lib/buscaMotor';
 
+const FETCH_TIMEOUT_MS = 8_000;
+const DEBOUNCE_INPUT_MS = 130;
+
 let cacheIndice: IndiceBuscaPayload | null = null;
 let promessaIndice: Promise<IndiceBuscaPayload> | null = null;
+let promessaTrabalhos: Promise<boolean> | null = null;
+const ouvintesTrabalhos = new Set<() => void>();
+
+async function fetchJsonComTimeout<T>(url: string, timeoutMs = FETCH_TIMEOUT_MS): Promise<T> {
+  const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
+  try {
+    const r = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return (await r.json()) as T;
+  } finally {
+    if (timer !== null) clearTimeout(timer);
+  }
+}
+
+function carregarTrabalhosEmSegundoPlano(dados: IndiceBuscaPayload): void {
+  if (!dados.particionado || !dados.trabalhosUrl || promessaTrabalhos) return;
+  const urlSegura = hrefBuscaSeguro(dados.trabalhosUrl, BASE);
+  if (!urlSegura) return;
+  promessaTrabalhos = fetchJsonComTimeout<{ itens?: ItemBusca[] }>(urlSegura)
+    .then((extra) => {
+      if (Array.isArray(extra.itens) && extra.itens.length) {
+        dados.itens = [...dados.itens, ...extra.itens];
+        dados.particionado = false;
+        for (const cb of ouvintesTrabalhos) cb();
+        return true;
+      }
+      return false;
+    })
+    .catch(() => {
+      promessaTrabalhos = null;
+      return false;
+    });
+}
 
 async function carregarIndice(): Promise<IndiceBuscaPayload> {
-  if (cacheIndice) return cacheIndice;
+  if (cacheIndice) {
+    carregarTrabalhosEmSegundoPlano(cacheIndice);
+    return cacheIndice;
+  }
   if (!promessaIndice) {
-    promessaIndice = fetch(`${BASE}/busca.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json() as Promise<IndiceBuscaPayload>;
-      })
-      .then(async (dados) => {
-        if (dados.particionado && dados.trabalhosUrl) {
-          try {
-            const extra = (await (await fetch(dados.trabalhosUrl)).json()) as { itens?: ItemBusca[] };
-            if (Array.isArray(extra.itens)) {
-              dados.itens = [...dados.itens, ...extra.itens];
-            }
-          } catch {
-            // Mantém busca principal funcionando mesmo se o chunk de trabalhos falhar
-          }
-        }
+    promessaIndice = fetchJsonComTimeout<IndiceBuscaPayload>(`${BASE}/busca.json`)
+      .then((dados) => {
         cacheIndice = dados;
+        carregarTrabalhosEmSegundoPlano(dados);
         return dados;
       })
       .catch((err) => {
@@ -39,6 +67,11 @@ async function carregarIndice(): Promise<IndiceBuscaPayload> {
       });
   }
   return promessaIndice;
+}
+
+function estaNoMapa(): boolean {
+  const app = document.getElementById('app');
+  return Boolean(app && !app.hidden);
 }
 
 export function montarBuscaGlobal(): void {
@@ -69,11 +102,21 @@ export function montarBuscaGlobal(): void {
   const input = wrap.querySelector<HTMLInputElement>('#busca-global-input')!;
   const painel = wrap.querySelector<HTMLElement>('#busca-global-resultados')!;
   const status = wrap.querySelector<HTMLElement>('#busca-global-status')!;
-  const noMapa = Boolean(document.getElementById('app') && !document.getElementById('app')?.hidden);
 
   let ativoIdx = -1;
+  let renderSeq = 0;
+  let debounceTimer: number | null = null;
+
+  const cancelarDebounce = () => {
+    if (debounceTimer !== null) {
+      window.clearTimeout(debounceTimer);
+      debounceTimer = null;
+    }
+  };
 
   const fechar = () => {
+    renderSeq++;
+    cancelarDebounce();
     painel.hidden = true;
     input.setAttribute('aria-expanded', 'false');
     ativoIdx = -1;
@@ -92,6 +135,7 @@ export function montarBuscaGlobal(): void {
   };
 
   const renderizar = async () => {
+    const seq = ++renderSeq;
     const q = input.value.trim();
     if (q.length < 2) {
       fechar();
@@ -102,12 +146,16 @@ export function montarBuscaGlobal(): void {
     try {
       indice = await carregarIndice();
     } catch {
+      if (seq !== renderSeq || input.value.trim() !== q) return;
       painel.innerHTML = `<p class="busca-global-vazio">Busca indisponível no momento. <a href="${BASE}/lugares/">Abrir lista de lugares</a>.</p>`;
       painel.hidden = false;
       input.setAttribute('aria-expanded', 'true');
       return;
     }
 
+    if (seq !== renderSeq || input.value.trim() !== q) return;
+
+    const noMapa = estaNoMapa();
     const { total, grupos } = buscarNoIndice(indice.itens, q, 5);
     ativoIdx = -1;
 
@@ -139,7 +187,8 @@ export function montarBuscaGlobal(): void {
             <div class="busca-global-grupo-titulo">${escapeHtml(g.rotulo)}</div>
             ${g.itens
               .map((it) => {
-                const href = noMapa && it.tipo === 'lugar' && it.mapaUrl ? it.mapaUrl : it.url;
+                const candidato = noMapa && it.tipo === 'lugar' && it.mapaUrl ? it.mapaUrl : it.url;
+                const href = hrefBuscaSeguro(candidato, BASE) || `${BASE}/lugares/`;
                 return `<a role="option" aria-selected="false" class="busca-global-item" href="${escapeHtml(href)}">
                   <strong>${escapeHtml(it.titulo)}</strong>
                   ${it.cidade ? `<small>${escapeHtml(it.cidade)}</small>` : ''}
@@ -154,13 +203,28 @@ export function montarBuscaGlobal(): void {
     input.setAttribute('aria-expanded', 'true');
   };
 
+  ouvintesTrabalhos.add(() => {
+    if (!painel.hidden && input.value.trim().length >= 2) {
+      void renderizar();
+    }
+  });
+
   input.addEventListener('focus', () => {
     void carregarIndice();
     if (input.value.trim().length >= 2) void renderizar();
   });
 
   input.addEventListener('input', () => {
-    void renderizar();
+    cancelarDebounce();
+    if (input.value.trim().length < 2) {
+      fechar();
+      status.textContent = '';
+      return;
+    }
+    debounceTimer = window.setTimeout(() => {
+      debounceTimer = null;
+      void renderizar();
+    }, DEBOUNCE_INPUT_MS);
   });
 
   input.addEventListener('keydown', (ev) => {

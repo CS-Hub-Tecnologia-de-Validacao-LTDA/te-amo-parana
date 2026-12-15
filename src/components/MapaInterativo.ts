@@ -263,6 +263,8 @@ export class MapaInterativo {
   private resizeHandler: (() => void) | null = null;
   private keydownHandler: ((ev: KeyboardEvent) => void) | null = null;
   private indiceTeclado = -1;
+  private ultimaCameraWebGL: { center: [number, number]; zoom: number } | null = null;
+  private ultimasCoordsUsuario: [number, number] | null = null;
   private viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1280;
 
   // Memoização de dados para evitar setData() no frame 0 do flyTo quando só selecionadoId muda
@@ -292,6 +294,7 @@ export class MapaInterativo {
 
     // Navegação acessível por teclado nos marcadores visíveis (Frente 04, passo 4)
     this.keydownHandler = (ev: KeyboardEvent) => {
+      if (this.usandoFallback2D || ev.target !== this.container) return;
       const lista = this.ultimosAtrativos;
       if (!lista.length) return;
       if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') {
@@ -542,6 +545,15 @@ export class MapaInterativo {
     }
     this.hoverPontoPendente = null;
     if (this.map) {
+      try {
+        const c = this.map.getCenter();
+        const z = this.map.getZoom();
+        if (Number.isFinite(c.lng) && Number.isFinite(c.lat) && Number.isFinite(z)) {
+          this.ultimaCameraWebGL = { center: [c.lng, c.lat], zoom: z };
+        }
+      } catch {
+        // segue com câmera padrão do Paraná
+      }
       const canvas = this.map.getCanvas();
       if (this.canvasMouseLeaveHandler) {
         canvas.removeEventListener('mouseleave', this.canvasMouseLeaveHandler);
@@ -591,6 +603,15 @@ export class MapaInterativo {
       this.webglLostTimer = null;
     }
     if (this.map) {
+      try {
+        const c = this.map.getCenter();
+        const z = this.map.getZoom();
+        if (Number.isFinite(c.lng) && Number.isFinite(c.lat) && Number.isFinite(z)) {
+          this.ultimaCameraWebGL = { center: [c.lng, c.lat], zoom: z };
+        }
+      } catch {
+        // segue com câmera padrão do Paraná
+      }
       const canvas = this.map.getCanvas();
       if (this.canvasMouseLeaveHandler) {
         canvas.removeEventListener('mouseleave', this.canvasMouseLeaveHandler);
@@ -629,6 +650,7 @@ export class MapaInterativo {
 
   private ativarFallback2D(): void {
     this.usandoFallback2D = true;
+    this.container.removeAttribute('tabindex');
     // Preserva deep-link/ação de câmera pendente caso WebGL tenha falhado após o boot
     if (this.acaoPendenteBootWebGL && !this.acaoPendenteFallback) {
       this.acaoPendenteFallback = this.acaoPendenteBootWebGL;
@@ -648,6 +670,12 @@ export class MapaInterativo {
         mapa2d.alternarMesorregioes(this.mostrarMesorregioes);
         mapa2d.alternarRios(this.mostrarRios);
         mapa2d.alternarSatelite(this.modoSatelite);
+        if (this.ultimaCameraWebGL && !this.acaoPendenteFallback) {
+          mapa2d.definirCameraInicial(this.ultimaCameraWebGL.center, this.ultimaCameraWebGL.zoom);
+        }
+        if (this.ultimasCoordsUsuario) {
+          mapa2d.definirPosicaoUsuario(this.ultimasCoordsUsuario, false);
+        }
         if (this.ultimosAtrativos.length > 0) {
           mapa2d.atualizarMarcadores(
             this.ultimosAtrativos,
@@ -1598,6 +1626,7 @@ export class MapaInterativo {
 
     if (chaveDadosGeo !== this.ultimaChaveDadosGeo) {
       this.ultimaChaveDadosGeo = chaveDadosGeo;
+      this.indiceTeclado = -1;
       this.coordsAjustadas = separarCoordenadasQuaseCoincidentes(atrativosVisiveis);
       const offsetsTela = calcularOffsetsTelaRoteiro(roteiroAtivo);
 
@@ -2197,6 +2226,7 @@ export class MapaInterativo {
             });
             return;
           }
+          this.ultimasCoordsUsuario = coords;
           if (this.map && this.ml) {
             if (this.userMarker) this.userMarker.remove();
             const dot = document.createElement('div');
@@ -2209,6 +2239,8 @@ export class MapaInterativo {
               padding: this.obterPaddingCamera(false),
               duration: prefereMovimentoReduzido() ? 0 : 620,
             });
+          } else if (this.fallback2d) {
+            this.fallback2d.definirPosicaoUsuario(coords, true);
           }
           resolve({ coords, mensagem: 'Posição exibida no mapa · lista ordenada por proximidade.' });
         },

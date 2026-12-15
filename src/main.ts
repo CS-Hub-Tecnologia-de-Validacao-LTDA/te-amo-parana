@@ -1,5 +1,5 @@
 import { ligarFicha, lembrar, normalizar, relevancia } from './lib/viagem';
-import { lerEndereco, linkDoGuia } from './lib/destino';
+import { lerEndereco, linkDoGuia, safePushState, safeReplaceState } from './lib/destino';
 import { BASE, SITE_URL } from './lib/rotas';
 import { registrarUsoNcs } from './lib/usoNcs';
 import './maplibre-minimal.css';
@@ -39,7 +39,8 @@ import { escapeHtml } from './lib/html';
 import { ehModoLeitura } from './lib/modoLeitura';
 import { temInfoAcessibilidadeComFonte } from './lib/acessibilidadeLocal';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
-import { alternarCarimbo, carregarPassaporte, dataRegistro, IDS_LEITURA } from './lib/passaporte';
+import { alternarCarimbo, carregarPassaporte, CHAVE_PASSAPORTE, dataRegistro, IDS_LEITURA } from './lib/passaporte';
+import { carregarDetalhesAtrativos } from './data/detalhesLazy';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
 
 type AbaPainel = 'explorar' | 'roteiros';
@@ -196,7 +197,8 @@ function sincronizarEstadoSidebar(): void {
   elPainelLateral.setAttribute('aria-hidden', String(!visivel));
 }
 
-// Lazy loaders com proteção single-flight + try/catch offline
+// Lazy loaders com proteção single-flight + sequenciador compartilhado + try/catch offline
+let modalSeq = 0;
 let escolaModalPromise: Promise<import('./components/EscolaEixosModal').EscolaEixosModal> | null = null;
 let passaporteModalPromise: Promise<import('./components/PassaporteModal').PassaporteModal> | null = null;
 let comturModalPromise: Promise<import('./components/PortfolioComturModal').PortfolioComturModal> | null = null;
@@ -213,6 +215,7 @@ async function abrirEscola(opts?: {
   cidade?: string;
   eixoId?: RegiaoId;
 }): Promise<void> {
+  const seq = ++modalSeq;
   try {
     if (!escolaModalPromise) {
       escolaModalPromise = import('./components/EscolaEixosModal').then(
@@ -241,6 +244,7 @@ async function abrirEscola(opts?: {
       );
     }
     const inst = await escolaModalPromise;
+    if (seq !== modalSeq) return;
     registrarUsoNcs(opts?.aula ? 'aula' : 'escola', opts?.aula ? (opts.aula.id || 'modal-aula') : 'modal-escola');
     inst.abrir(opts);
   } catch (err) {
@@ -251,6 +255,7 @@ async function abrirEscola(opts?: {
 }
 
 async function abrirPassaporte(): Promise<void> {
+  const seq = ++modalSeq;
   try {
     if (!passaporteModalPromise) {
       passaporteModalPromise = import('./components/PassaporteModal').then(
@@ -264,6 +269,7 @@ async function abrirPassaporte(): Promise<void> {
       );
     }
     const inst = await passaporteModalPromise;
+    if (seq !== modalSeq) return;
     inst.abrir(estado.passaporte);
   } catch (err) {
     passaporteModalPromise = null;
@@ -273,6 +279,7 @@ async function abrirPassaporte(): Promise<void> {
 }
 
 async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<void> {
+  const seq = ++modalSeq;
   try {
     if (!comturModalPromise) {
       comturModalPromise = import('./components/PortfolioComturModal').then(
@@ -283,6 +290,7 @@ async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<voi
       );
     }
     const inst = await comturModalPromise;
+    if (seq !== modalSeq) return;
     inst.abrir(aba, assunto);
   } catch (err) {
     comturModalPromise = null;
@@ -292,6 +300,7 @@ async function abrirSobre(aba: AbaComtur = 'projeto', assunto = ''): Promise<voi
 }
 
 async function abrirGaleria(fotoInicial: FotoRegistro | null = null, ensaio?: string): Promise<void> {
+  const seq = ++modalSeq;
   try {
     if (!galeriaModalPromise) {
       galeriaModalPromise = import('./components/GaleriaModal').then(
@@ -305,6 +314,7 @@ async function abrirGaleria(fotoInicial: FotoRegistro | null = null, ensaio?: st
       );
     }
     const inst = await galeriaModalPromise;
+    if (seq !== modalSeq) return;
     inst.abrir(fotoInicial, ensaio);
   } catch (err) {
     galeriaModalPromise = null;
@@ -319,6 +329,7 @@ async function abrirXR(atrativo: Atrativo): Promise<void> {
     return;
   }
 
+  const seq = ++modalSeq;
   let inst: import('./xr/xrModal').XrModal;
   try {
     if (!xrModalPromise) {
@@ -341,6 +352,7 @@ async function abrirXR(atrativo: Atrativo): Promise<void> {
     return;
   }
 
+  if (seq !== modalSeq) return;
   try {
     await inst.abrir(atrativo);
   } catch {
@@ -495,13 +507,14 @@ function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
 }
 
 let idsComInfoAcessibilidade: Set<string> | null = null;
+let desejaInfoAcessibilidade = false;
+let acessFiltroSeq = 0;
 async function carregarIdsInfoAcessibilidade(): Promise<Set<string>> {
   if (idsComInfoAcessibilidade) return idsComInfoAcessibilidade;
-  const mod = await import('./data/atrativos-detalhes.json');
-  const det = (mod.default || mod) as Record<string, { acessibilidade?: unknown; acessibilidadeFonte?: string }>;
+  const det = await carregarDetalhesAtrativos();
   idsComInfoAcessibilidade = new Set(
     Object.entries(det)
-      .filter(([, d]) => temInfoAcessibilidadeComFonte(d as never))
+      .filter(([, d]) => temInfoAcessibilidadeComFonte(d))
       .map(([id]) => id),
   );
   return idsComInfoAcessibilidade;
@@ -588,7 +601,7 @@ function restaurarPainel(painel: ReturnType<typeof painelAtual>) {
 function selecionarAtrativo(atrativo: Atrativo, voar = true, empurrarHistorico = true): void {
   if (empurrarHistorico && !estado.atrativoSelecionadoId) {
     painelAnterior = painelAtual();
-    history.replaceState({ ...history.state, painel: painelAnterior }, '');
+    safeReplaceState({ ...history.state, painel: painelAnterior });
   }
   estado.atrativoSelecionadoId = atrativo.id;
   if (window.innerWidth < 960) {
@@ -953,14 +966,25 @@ function atualizarChipsExplorar(): void {
   });
 
   elMom.querySelector('[data-info-acessibilidade]')?.addEventListener('click', () => {
-    const proximo = !estado.comInfoAcessibilidade;
+    const proximo = !desejaInfoAcessibilidade;
+    desejaInfoAcessibilidade = proximo;
+    const seq = ++acessFiltroSeq;
     if (proximo && !idsComInfoAcessibilidade) {
-      void carregarIdsInfoAcessibilidade().then(() => {
-        estado.comInfoAcessibilidade = true;
-        atualizarChipsExplorar();
-        atualizarListaExplorarSeAtiva();
-        sincronizarMapa();
-      });
+      void carregarIdsInfoAcessibilidade()
+        .then(() => {
+          if (seq !== acessFiltroSeq || !desejaInfoAcessibilidade || estado.roteiroAtivoId) return;
+          estado.comInfoAcessibilidade = true;
+          atualizarChipsExplorar();
+          atualizarListaExplorarSeAtiva();
+          sincronizarMapa();
+        })
+        .catch((err) => {
+          if (seq !== acessFiltroSeq) return;
+          desejaInfoAcessibilidade = false;
+          estado.comInfoAcessibilidade = false;
+          if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
+          mostrarToast('Não foi possível carregar o filtro de acessibilidade offline.');
+        });
       return;
     }
     estado.comInfoAcessibilidade = proximo;
@@ -1289,8 +1313,8 @@ function atualizarUrl(empurrarHistorico: boolean): void {
     regiao: estado.regiaoAtiva,
   };
   const dados = { ...payload, painel: painelAnterior || painelAtual() };
-  if (empurrarHistorico) window.history.pushState(dados, '', destino);
-  else window.history.replaceState(dados, '', destino);
+  if (empurrarHistorico) safePushState(dados, destino);
+  else safeReplaceState(dados, destino);
 }
 
 function inicializarEventosGlobais(): void {
@@ -1360,14 +1384,17 @@ function inicializarEventosGlobais(): void {
         listaMobileRenderizada = true;
         atualizarListaExplorarSeAtiva();
       }
-      sincronizarEstadoSidebar();
       ficha.sincronizarViewport();
+      sincronizarEstadoSidebar();
     });
   });
 
   const procurar = document.getElementById('btn-buscar')!;
   procurar.addEventListener('click', () => {
-    if (ficha.estaAberta()) fecharFichaLimpa(false);
+    if (ficha.estaAberta()) {
+      fecharFichaLimpa(false);
+      atualizarUrl(false);
+    }
     estado.painelRecolhidoDesktop = false;
     sincronizarEstadoSidebar();
     ativarAbaPainel('explorar');
@@ -1417,6 +1444,10 @@ function inicializarEventosGlobais(): void {
     estado.regiaoAtiva = 'todas';
     estado.categoriaAtiva = 'todas';
     estado.momentoAtivo = 'todos';
+    estado.comInfoAcessibilidade = false;
+    estado.ordenarPorDistancia = false;
+    desejaInfoAcessibilidade = false;
+    acessFiltroSeq++;
     estado.busca = '';
     estado.roteiroAtivoId = null;
     fecharFichaLimpa(false, false);
@@ -1507,14 +1538,21 @@ function inicializarEventosGlobais(): void {
   const temDeepLink = abreAlbum ||
     params.has('lugar') || params.has('roteiro') || params.has('regiao') || params.has('aula') || params.get('escola') === '1';
   async function abrirMinhaCidade(id?: string) {
-    const abrir = await import('./components/MinhaCidade');
-    abrir.mostrarCidades(document.getElementById('minha-cidade') as HTMLDialogElement, (a) => {
-      travessia.close();
-      selecionarAtrativo(a, true);
-    }, (aula) => {
-      travessia.close();
-      void abrirEscola({ aba: 'aulas', aula });
-    }, id);
+    const seq = ++modalSeq;
+    try {
+      const abrir = await import('./components/MinhaCidade');
+      if (seq !== modalSeq) return;
+      abrir.mostrarCidades(document.getElementById('minha-cidade') as HTMLDialogElement, (a) => {
+        travessia.close();
+        selecionarAtrativo(a, true);
+      }, (aula) => {
+        travessia.close();
+        void abrirEscola({ aba: 'aulas', aula });
+      }, id);
+    } catch (err) {
+      if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
+      mostrarToast('Não foi possível abrir Minha cidade offline. Verifique sua conexão e tente novamente.');
+    }
   }
   elPainelConteudo.addEventListener('click', (ev) => {
     if ((ev.target as HTMLElement).closest('#btn-municipios')) void abrirMinhaCidade();
@@ -1679,8 +1717,7 @@ function aplicarDeepLinksIniciais(): void {
   }
 }
 
-// Boot
-registrarUsoNcs('explorou_mapa', 'sessao');
+// Boot (evento explorou_mapa já registrado por entrada.ts antes do import dinâmico)
 atualizarContadorPassaporte();
 renderizarBarraRegioes();
 montarAbaExplorar();
@@ -1702,4 +1739,6 @@ function atualizarRegistros() {
   sincronizarMapa();
 }
 window.addEventListener('pageshow', e => { if (e.persisted) atualizarRegistros(); });
-window.addEventListener('storage', atualizarRegistros);
+window.addEventListener('storage', (ev) => {
+  if (ev.key === null || ev.key === CHAVE_PASSAPORTE) atualizarRegistros();
+});

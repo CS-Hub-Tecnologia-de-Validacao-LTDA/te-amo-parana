@@ -1,5 +1,6 @@
 import { lembrar } from './lib/viagem';
-import { carregarPassaporte } from './lib/passaporte';
+import { carregarPassaporte, CHAVE_PASSAPORTE } from './lib/passaporte';
+import { safeReplaceState } from './lib/destino';
 import { BASE, semBase } from './lib/rotas';
 
 const normal = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -37,7 +38,7 @@ function abrirIndice(raiz: HTMLElement) {
       const url = new URL(location.href);
       if (tema === 'tudo') url.searchParams.delete('tema');
       else url.searchParams.set('tema', tema);
-      history.replaceState(history.state, '', url);
+      safeReplaceState(history.state, url);
     }
   }
   for (const {a, previa} of opcoes) {
@@ -132,7 +133,7 @@ export function abrirBussola(raiz: HTMLElement) {
     if (atualizar) {
       url.searchParams.set('tema', id);
       url.searchParams.set('ver', atual.dataset.alvo!);
-      history.replaceState(history.state, '', url);
+      safeReplaceState(history.state, url);
     }
   }
   for (const btn of botoes) btn.onclick = () => {
@@ -173,7 +174,9 @@ export function abrirBussola(raiz: HTMLElement) {
     }
   };
   window.addEventListener('pageshow', carimbos);
-  window.addEventListener('storage', carimbos);
+  window.addEventListener('storage', (ev) => {
+    if (ev.key === null || ev.key === CHAVE_PASSAPORTE) carimbos();
+  });
   mostrar(Math.max(0, grupo.cartoes.findIndex(c => c.dataset.alvo === url.searchParams.get('ver'))), false);
   temas.hidden = setas.hidden = false;
 }

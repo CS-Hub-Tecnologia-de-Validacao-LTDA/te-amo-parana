@@ -2,7 +2,8 @@ import leituras from '../data/leituras.json' with { type: 'json' };
 import type { EstadoPassaporte } from '../types.ts';
 import { safeStorageGet, safeStorageSet } from './html.ts';
 
-const CHAVE_STORAGE = 'te-amo-parana-passaporte-v1';
+export const CHAVE_PASSAPORTE = 'te-amo-parana-passaporte-v1';
+const CHAVE_STORAGE = CHAVE_PASSAPORTE;
 export const IDS_LEITURA = new Set(leituras);
 
 export function diaLocal(instante = new Date()): string {

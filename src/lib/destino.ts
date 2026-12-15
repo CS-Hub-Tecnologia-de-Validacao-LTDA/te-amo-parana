@@ -40,3 +40,23 @@ export function linkDoGuia(estado: URL) {
   if (!abreAtlas(params)) params.set('mapa','1');
   return url;
 }
+
+export function safeReplaceState(data: unknown, url?: string | URL | null): void {
+  try {
+    if (typeof history === 'undefined' || typeof history.replaceState !== 'function') return;
+    if (url === undefined) history.replaceState(data, '');
+    else history.replaceState(data, '', url);
+  } catch {
+    // Limite de cota WebKit/Safari (100 chamadas / 30 s) ou WebView restrita
+  }
+}
+
+export function safePushState(data: unknown, url?: string | URL | null): void {
+  try {
+    if (typeof history === 'undefined' || typeof history.pushState !== 'function') return;
+    if (url === undefined) history.pushState(data, '');
+    else history.pushState(data, '', url);
+  } catch {
+    // Limite de cota WebKit/Safari ou WebView restrita
+  }
+}

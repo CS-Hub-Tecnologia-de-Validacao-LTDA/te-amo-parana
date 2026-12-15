@@ -95,7 +95,8 @@ export class XrModal {
   private ultimoDegBussola = -1;
   private ultimoOffsetReticle = -1;
 
-  // Timers rastreados (zero timer órfão!)
+  // Timers e guarda de sessão (zero timer órfão ou leak pós-await!)
+  private sessaoSeq = 0;
   private statusTimer: number | null = null;
   private giroTimer: number | null = null;
 
@@ -128,6 +129,7 @@ export class XrModal {
     }
 
     this.encerrarRecursosAtivos();
+    const seq = ++this.sessaoSeq;
     this.atrativoInicialId = atrativo.id;
     this.atrativoAtual = atrativo;
     this.pontoAtual = resolverPontoXR(atrativo);
@@ -154,6 +156,7 @@ export class XrModal {
     this.vincularEventosGlobais();
 
     void RendererWebGLXR.suportaWebXR().then((ok) => {
+      if (seq !== this.sessaoSeq || !this.dialog.open) return;
       this.webxrDisponivel = ok;
       const btnVr = this.dialog.querySelector<HTMLButtonElement>('#btn-xr-webxr');
       if (btnVr) {
@@ -177,6 +180,14 @@ export class XrModal {
             btnVr.textContent = ativa ? 'Sair de VR' : 'Entrar em VR';
             btnVr.setAttribute('aria-pressed', String(ativa));
           }
+        },
+        onContextoPerdidoDefinitivo: () => {
+          if (seq !== this.sessaoSeq || !this.dialog.open || !this.vistaAtual) return;
+          if (this.renderer) {
+            this.renderer.destroy();
+            this.renderer = null;
+          }
+          this.montarFallbackSemWebGL(this.vistaAtual);
         },
       });
 
@@ -717,16 +728,22 @@ export class XrModal {
     const btnAudio = this.dialog.querySelector<HTMLButtonElement>('#btn-xr-audio');
     btnAudio?.addEventListener('click', async () => {
       if (!this.vistaAtual) return;
+      const seq = this.sessaoSeq;
+      const paisagem = this.vistaAtual.paisagemSonora;
       if (this.audio.estaAtivo()) {
         this.audio.desativar();
         btnAudio.setAttribute('aria-pressed', 'false');
         btnAudio.classList.remove('is-active');
       } else {
-        const ok = await this.audio.ativar(this.vistaAtual.paisagemSonora);
+        const ok = await this.audio.ativar(paisagem);
+        if (seq !== this.sessaoSeq || !this.dialog.open) {
+          if (ok) this.audio.desativar();
+          return;
+        }
         btnAudio.setAttribute('aria-pressed', String(ok));
         btnAudio.classList.toggle('is-active', ok);
         if (ok) {
-          this.onToast(`Áudio espacial 3D ativado (${ROTULO_PAISAGEM[this.vistaAtual.paisagemSonora]}). Use fones para efeito HRTF.`);
+          this.onToast(`Áudio espacial 3D ativado (${ROTULO_PAISAGEM[paisagem]}). Use fones para efeito HRTF.`);
         } else {
           this.onToast('Áudio espacial indisponível neste navegador.');
         }
@@ -880,21 +897,26 @@ export class XrModal {
       return;
     }
 
+    const seq = this.sessaoSeq;
     const DevOrient = window.DeviceOrientationEvent as unknown as {
       requestPermission?: () => Promise<'granted' | 'denied'>;
     };
     if (typeof DevOrient?.requestPermission === 'function') {
       try {
         const perm = await DevOrient.requestPermission();
+        if (seq !== this.sessaoSeq || !this.dialog.open) return;
         if (perm !== 'granted') {
           this.onToast('Permissão de giroscópio recusada. Continue explorando arrastando com o dedo.');
           return;
         }
       } catch {
+        if (seq !== this.sessaoSeq || !this.dialog.open) return;
         this.onToast('Não foi possível solicitar o giroscópio neste navegador.');
         return;
       }
     }
+
+    if (seq !== this.sessaoSeq || !this.dialog.open) return;
 
     this.giroYawBase = null;
     this.ultimoGiroYaw = Number.NaN;
@@ -960,11 +982,15 @@ export class XrModal {
     }
   }
 
-  private async solicitarWakeLock(): Promise<void> {
+  private async solicitarWakeLock(seqEsperado = this.sessaoSeq): Promise<void> {
     try {
       const wl = (navigator as unknown as { wakeLock?: { request(t: string): Promise<WakeLockSentinelLike> } }).wakeLock;
       if (wl && (!this.wakeLock || this.wakeLock.released)) {
         const sentinel = await wl.request('screen');
+        if (seqEsperado !== this.sessaoSeq || !this.dialog.open || !this.modoCardboard) {
+          void sentinel.release().catch(() => {});
+          return;
+        }
         this.wakeLock = sentinel;
         sentinel.addEventListener?.('release', () => {
           if (this.wakeLock === sentinel) this.wakeLock = null;
@@ -976,6 +1002,7 @@ export class XrModal {
   }
 
   private async alternarModoCardboard(btn: HTMLButtonElement): Promise<void> {
+    const seq = this.sessaoSeq;
     this.modoCardboard = !this.modoCardboard;
     this.ultimoOffsetReticle = -1;
     const shell = this.dialog.querySelector<HTMLElement>('#xr-shell');
@@ -997,7 +1024,12 @@ export class XrModal {
       } catch {
         // segue normalmente sem fullscreen
       }
-      await this.solicitarWakeLock();
+      if (seq !== this.sessaoSeq || !this.dialog.open || !this.modoCardboard) {
+        await this.liberarTelaCheiaEWakeLock();
+        return;
+      }
+      await this.solicitarWakeLock(seq);
+      if (seq !== this.sessaoSeq || !this.dialog.open || !this.modoCardboard) return;
       this.onToast('Modo Óculos (Cardboard) ativo: fixe o retículo central por 1,5 s sobre um ponto para abri-lo.');
     } else {
       await this.liberarTelaCheiaEWakeLock();
@@ -1133,6 +1165,7 @@ export class XrModal {
   }
 
   private encerrarRecursosAtivos(): void {
+    this.sessaoSeq++;
     this.cancelarStatusTimer();
     this.desativarGiroscopio();
     this.audio.destroy();

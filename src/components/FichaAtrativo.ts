@@ -16,6 +16,7 @@ import { ehModoLeitura } from '../lib/modoLeitura';
 import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
 import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../lib/conferidoEm';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
+import { carregarDetalhesAtrativos, obterDetalhesEmCache } from '../data/detalhesLazy';
 import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
 export interface CallbacksFicha {
@@ -57,27 +58,9 @@ interface EstudoFichaItem {
   cu?: string;
 }
 
-// Cache em memória dos chunks lazy (0 bytes no boot inicial; 0 ms nas fichas seguintes!)
-let cacheDetalhes: Record<string, AtrativoDetalhe> | null = null;
-let promessaDetalhes: Promise<Record<string, AtrativoDetalhe>> | null = null;
+// Cache em memória dos estudos lazy (0 bytes no boot inicial; 0 ms nas fichas seguintes!)
 let cacheEstudos: Record<string, EstudoFichaItem[]> | null = null;
 let promessaEstudos: Promise<Record<string, EstudoFichaItem[]>> | null = null;
-
-function carregarDetalhes(): Promise<Record<string, AtrativoDetalhe>> {
-  if (cacheDetalhes) return Promise.resolve(cacheDetalhes);
-  if (!promessaDetalhes) {
-    promessaDetalhes = import('../data/atrativos-detalhes.json')
-      .then((mod) => {
-        cacheDetalhes = (mod.default || mod) as unknown as Record<string, AtrativoDetalhe>;
-        return cacheDetalhes;
-      })
-      .catch((err) => {
-        promessaDetalhes = null;
-        throw err;
-      });
-  }
-  return promessaDetalhes;
-}
 
 function carregarEstudosFicha(): Promise<Record<string, EstudoFichaItem[]>> {
   if (cacheEstudos) return Promise.resolve(cacheEstudos);
@@ -191,7 +174,9 @@ export class FichaAtrativo {
   private aplicarFocusTrapMobile(ativo: boolean): void {
     const isMobile = window.innerWidth < 960;
     const travar = ativo && isMobile;
-    for (const sel of ['.topbar', '#mapa-palco', '#painel-lateral']) {
+    // Em desktop, #painel-lateral.inert é controlado exclusivamente por main.ts (sincronizarEstadoSidebar)
+    const seletores = isMobile ? ['.topbar', '#mapa-palco', '#painel-lateral'] : ['.topbar', '#mapa-palco'];
+    for (const sel of seletores) {
       const el = document.querySelector<HTMLElement>(sel);
       if (el) el.inert = travar;
     }
@@ -310,7 +295,8 @@ export class FichaAtrativo {
       this.estudosTimer = null;
     }
 
-    const detalheEmCache: AtrativoDetalhe | null = cacheDetalhes ? cacheDetalhes[a.id] || {} : null;
+    const cacheDet = obterDetalhesEmCache();
+    const detalheEmCache: AtrativoDetalhe | null = cacheDet ? cacheDet[a.id] || {} : null;
     const cat = CATEGORIAS_POR_ID.get(a.categoria);
     const regiao = REGIOES_POR_ID.get(a.regiao);
     const fotos = todasFotosDoAtrativo(a);
@@ -620,7 +606,7 @@ export class FichaAtrativo {
 
     // Hidrata detalhes lazy (101 KB raw -> ~35 KB gzip, cacheado em RAM após o 1º clique)
     if (!detalheEmCache) {
-      void carregarDetalhes()
+      void carregarDetalhesAtrativos()
         .then((mapa) => {
           if (this.renderSeq !== seq) return;
           const det = mapa[a.id] || {};
@@ -722,11 +708,19 @@ export class FichaAtrativo {
     }
 
     const img = this.container.querySelector<HTMLImageElement>('#ficha-img-ativa');
+    const painelFoto = this.container.querySelector<HTMLElement>('#ficha-foto-painel');
+    const zoomBtn = painelFoto?.querySelector<HTMLButtonElement>('.ficha-hero-zoom') || null;
     img?.addEventListener('error', () => {
-      const hero = this.container.querySelector('.ficha-hero');
-      if (hero) {
-        hero.className = 'ficha-hero ficha-hero-vinheta';
-        hero.innerHTML = montarVinhetaEditorialHtml();
+      if (!painelFoto) return;
+      if (zoomBtn) zoomBtn.hidden = true;
+      let fallback = painelFoto.querySelector<HTMLElement>('.ficha-hero-fallback');
+      if (!fallback) {
+        fallback = document.createElement('div');
+        fallback.className = 'ficha-hero-fallback ficha-hero-vinheta';
+        fallback.innerHTML = montarVinhetaEditorialHtml();
+        painelFoto.appendChild(fallback);
+      } else {
+        fallback.hidden = false;
       }
     });
 
@@ -790,7 +784,10 @@ export class FichaAtrativo {
     });
 
     if (fotoAtiva) {
-      this.container.querySelector('[data-aula-foto]')?.addEventListener('click', () => this.callbacks.onAulaFoto(fotoAtiva.id));
+      this.container.querySelector('[data-aula-foto]')?.addEventListener('click', () => {
+        const atual = fotos[this.fotoIndex] || fotoAtiva;
+        this.callbacks.onAulaFoto(atual.id);
+      });
     }
     this.container.querySelector('[data-abrir-escola]')?.addEventListener('click', () => {
       this.callbacks.onAbrirEscola(a.cidade, a.regiao);
@@ -803,7 +800,6 @@ export class FichaAtrativo {
     });
 
     const tabsFoto = Array.from(this.container.querySelectorAll<HTMLButtonElement>('[data-foto-idx]'));
-    const painelFoto = this.container.querySelector<HTMLElement>('#ficha-foto-painel');
     const trocarFoto = (novoIdx: number, moverFoco = false) => {
       const idx = (novoIdx + fotos.length) % fotos.length;
       const nova = fotos[idx];
@@ -812,6 +808,9 @@ export class FichaAtrativo {
       if (painelFoto && temMultiplasFotos) {
         painelFoto.setAttribute('aria-labelledby', `ficha-foto-tab-${idx}`);
       }
+      const fallback = painelFoto?.querySelector<HTMLElement>('.ficha-hero-fallback');
+      if (fallback) fallback.hidden = true;
+      if (zoomBtn) zoomBtn.hidden = false;
       if (img) {
         img.src = `${BASE}/${nova.arquivo}`;
         img.alt = nova.legenda;

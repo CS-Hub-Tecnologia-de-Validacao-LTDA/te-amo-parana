@@ -1,5 +1,6 @@
 import { ligarFicha, lembrar, normalizar, relevancia } from './lib/viagem';
-import { alternarCarimbo, carregarPassaporte, dataRegistro, IDS_LEITURA } from './lib/passaporte';
+import { alternarCarimbo, carregarPassaporte, CHAVE_PASSAPORTE, dataRegistro, IDS_LEITURA } from './lib/passaporte';
+import { safeReplaceState } from './lib/destino';
 import { BASE } from './lib/rotas';
 import { registrarUsoNcs } from './lib/usoNcs';
 
@@ -25,7 +26,9 @@ function carimbo(raiz: HTMLElement) {
     if (!salvo) aviso.textContent = 'Seu navegador não permitiu salvar a alteração.';
   });
   window.addEventListener('pageshow', atualizar);
-  window.addEventListener('storage', atualizar);
+  window.addEventListener('storage', (ev) => {
+    if (ev.key === null || ev.key === CHAVE_PASSAPORTE) atualizar();
+  });
 }
 
 function album(raiz: HTMLElement) {
@@ -228,28 +231,47 @@ export function abrirIndice(raiz: HTMLElement) {
       if (v) url.searchParams.set(k,v);
       else url.searchParams.delete(k);
     }
-    if (url.href !== location.href) history.replaceState(null,'',url.href);
+    return url.href;
   }
+  let urlTimer: number | null = null;
+  const aplicarEUrl = (debounceUrl = false) => {
+    const novoHref = aplicar();
+    if (urlTimer !== null) {
+      window.clearTimeout(urlTimer);
+      urlTimer = null;
+    }
+    const gravar = () => {
+      if (novoHref !== location.href) safeReplaceState(null, novoHref);
+    };
+    if (debounceUrl) {
+      urlTimer = window.setTimeout(() => {
+        urlTimer = null;
+        gravar();
+      }, 250);
+    } else {
+      gravar();
+    }
+  };
   btnGratuito?.addEventListener('click', () => {
     filtroGratuito = !filtroGratuito;
     sincronizarChips();
-    aplicar();
+    aplicarEUrl(false);
   });
   btnAcess?.addEventListener('click', () => {
     filtroAcess = !filtroAcess;
     sincronizarChips();
-    aplicar();
+    aplicarEUrl(false);
   });
   form.hidden = false;
-  form.addEventListener('input', aplicar);
-  form.addEventListener('change', aplicar);
+  form.addEventListener('input', () => aplicarEUrl(true));
+  form.addEventListener('change', () => aplicarEUrl(false));
   form.addEventListener('submit',e=>e.preventDefault());
   form.addEventListener('reset',()=> {
     filtroGratuito = false;
     filtroAcess = false;
     sincronizarChips();
-    requestAnimationFrame(aplicar);
+    requestAnimationFrame(() => aplicarEUrl(false));
   });
   sortear.addEventListener('click',()=>visiveis[Math.floor(Math.random()*visiveis.length)]?.click());
-  aplicar();
+  aplicarEUrl(false);
 }
