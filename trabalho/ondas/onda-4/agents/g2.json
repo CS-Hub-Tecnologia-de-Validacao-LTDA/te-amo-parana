@@ -1,0 +1,423 @@
+[
+  {
+    "cidade": "Pinhalão",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE (s.d.), Pinhalão originou-se de um patrimônio fundado em 1923 por Geraldo Vieira da Fonseca, ganhou a Estação Ferroviária em 1924 e recebeu esse nome devido à grande quantidade de pinheiros na localidade, sendo elevado a município em 1951. Já o estudo de Matsushita (2001) analisa o caso de Pinhalão por meio de um modelo de desenvolvimento municipal sustentável apoiado em Sistema de Informações Geográficas (SIG) para integrar dados técnicos, sociais, econômicos e ambientais. Essa combinação de registros permite compreender desde a formação ferroviária e administrativa até propostas contemporâneas de mediação entre governo e comunidade local.",
+    "pendencias": [
+      "A URL fornecida para Matsushita (2001) direciona para uma página de captcha no repositório Lume UFRGS; o texto foi elaborado exclusivamente com base no resumo fornecido."
+    ],
+    "pergunta_estudo": "Como a chegada da ferrovia em 1924 e a organização comunitária influenciaram o desenvolvimento e o planejamento ambiental de Pinhalão?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Matsushita, Milton Satoshi. Proposição de modelo de desenvolvimento municipal sustentável com apoio de sistema de informações geográficas : o caso Pinhalão - PR (2001). UFRGS.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Sistemas de produção rurais e núcleo de informações ambientais de Pinhalão",
+        "s": "pronto",
+        "tx": "O estudo define um modelo referencial para obtenção e tratamento de informações técnicas, sociais, econômicas e ambientais dos principais sistemas de produção municipais com apoio de Sistema de Informações Geográficas (SIG). Em Pinhalão, o desenvolvimento municipal sustentável foi potencializado pelo uso de SIG e pela instituição de um núcleo de informações voltado a mediar as forças do governo e da comunidade local. Segundo o resumo, essa abordagem busca melhorar as condições de vida das famílias de agricultores e favorecer o aproveitamento e a preservação dos recursos naturais.",
+        "u": "https://lume.ufrgs.br/error_pages/captcha.html?url=/handle/10183/1987"
+      },
+      {
+        "cr": "IBGE. Pinhalão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "Estação Ferroviária e patrimônio histórico de Pinhalão",
+        "s": "pronto",
+        "tx": "O município teve origem em um patrimônio fundado em 1923 por Geraldo Vieira da Fonseca, e em 24 de fevereiro de 1924 foi inaugurada a Estação Ferroviária de Pinhalão com a chegada dos trilhos da Estrada de Ferro. Seu nome surgiu da grande quantidade de pinheiros (Araucária brasiliensis) existentes na localidade. Antes pertencente a Tomazina como distrito criado em 1936, Pinhalão foi elevado à categoria de município pela lei estadual nº 790, de 14 de novembro de 1951, e instalado em 14 de dezembro de 1952.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhalao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Rio Bom",
+    "leitura_cidade": "O registro histórico e administrativo do IBGE (s.d.) detalha as sucessivas mudanças territoriais de Rio Bom, criado como distrito de Apucarana em 1947, elevado a município pela primeira vez em 1951, transferido posteriormente para Catugi e Araruva e emancipado novamente em 1964. Complementando a leitura territorial, segundo a pesquisa de Vargas (2017), a região do Centro-Norte Paranaense de que Rio Bom faz parte abriga a transição do Segundo para o Terceiro Planalto do Paraná, na Serra do Cadeado, cujo relevo foi moldado por deformações crustais e fatores paleoclimáticos. Como há apenas um estudo focado diretamente no município e outro de abrangência regional, o levantamento ainda demanda mais pesquisas municipais.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para Nível Principal nem para Segundo Nível completo (há 1 trabalho de escopo municipal do IBGE e 1 trabalho de escopo regional de Vargas, 2017).",
+      "Trecho regional (Vargas, 2017): \"The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.\""
+    ],
+    "pergunta_estudo": "De que maneira as mudanças de limites distritais e a transição entre o Segundo e o Terceiro Planalto ajudam a explicar a paisagem e a história de Rio Bom?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Rio Bom (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Rio Bom e distrito de Santo Antônio do Palmital",
+        "s": "pronto",
+        "tx": "Rio Bom foi criado como distrito subordinado a Apucarana pela lei estadual nº 2, de 10 de outubro de 1947, e elevado a município pela primeira vez em 14 de novembro de 1951, com os distritos de Rio Bom e Catugi. Em 1953 teve a sede transferida para Catugi e em 1954 passou a integrar o município de Araruva. Foi novamente elevado a município pela lei estadual nº 4859, de 28 de abril de 1964, instalado em 13 de dezembro de 1964 e constituído pelos distritos de Rio Bom e Santo Antônio do Palmital.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobom.pdf"
+      },
+      {
+        "cr": "Vargas, Karine Bueno. Superfícies geomorfológicas do centro norte paranaense e evolução do relevo regional (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Centro Norte Paranaense (cartas de Rio Bom, Mauá da Serra, Faxinal e Bairro dos França / Serra do Cadeado)",
+        "s": "pronto",
+        "tx": "A tese analisa uma área de 2.930 km² no Centro-Norte do Paraná, abrangida pelas cartas topográficas de Rio Bom, Mauá da Serra, Faxinal e Bairro dos França na escala 1:50.000. A região situa-se na transição entre o Segundo e o Terceiro Planalto Paranaense, em uma borda de planalto da Bacia Sedimentar do Paraná conhecida regionalmente como Serra do Cadeado. O estudo caracterizou a gênese das superfícies geomorfológicas e a influência de deformações crustais e aspectos paleoclimáticos e tectono-estruturais na evolução do relevo regional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f77fa770723c9571c5f93132cc847ae6"
+      }
+    ]
+  },
+  {
+    "cidade": "Abatiá",
+    "leitura_cidade": "De acordo com o levantamento histórico do IBGE (s.d.), Abatiá começou a se formar em 1925 às margens do Rio Laranjinhas, quando pioneiros fundaram o patrimônio inicialmente conhecido como Lageado e depois Carvalhópolis. A economia local esteve fortemente ligada à cafeicultura, passando de distrito administrativo de Santo Antônio da Platina em 1938 à condição de município autônomo em 1947, com nome de origem tupi-guarani associado ao cabelo da espiga de milho. Não foram fornecidas pesquisas acadêmicas adicionais para o município nesta rodada.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE, s.d.), faltando pelo menos um segundo estudo municipal ou regional para completar o levantamento (encaminhar para sem-pesquisa-suficiente.csv)."
+    ],
+    "pergunta_estudo": "Como a localização às margens do Rio Laranjinhas e a cultura do café marcaram a origem e os nomes recebidos por Abatiá?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Abatiá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Abatiá e margens do Rio Laranjinhas",
+        "s": "pronto",
+        "tx": "Em 1925, um grupo de pioneiros estabeleceu-se no lugar chamado Lageado, às margens do Rio Laranjinhas, criando um patrimônio que deu origem a Abatiá e que também foi chamado de Carvalhópolis. A cultura do café constituiu a principal fonte de riqueza do município, que se tornou distrito administrativo de Santo Antônio da Platina em 1938. Em 1943 o distrito passou a se chamar Abatiá — termo de origem tupi-guarani que significa cabelo da espiga de milho — e em 1947 alcançou a emancipação como município autônomo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Alvorada do Sul",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.) e a dissertação de Munhos (2007), Alvorada do Sul nasceu de um projeto imobiliário e cafeeiro na antiga Fazenda Alvorada (emancipando-se de Porecatu em 1951), enquanto comunidades rurais como o bairro Ribeirão Vermelho passaram por transformações profundas com a construção da Represa Capivara em 1975 e a chegada de chácaras de lazer. Além disso, conforme as pesquisas regionais de Lima (2024) e Tamekuni (2009), a região do Norte do Paraná e do Reservatório Capivara de que Alvorada do Sul faz parte é objeto de levantamentos sobre biodiversidade de anfíbios anuros e estudos epidemiológicos sobre rickettsias em assentamentos rurais. O conjunto também inclui o estudo de Peres (2024) sobre o assentamento Iraci Salete, cujo resumo fornecido não traz ainda os resultados locais.",
+    "pendencias": [
+      "Peres (2024) possui escopo municipal no título (Assentamento Iraci Salete), mas o resumo fornecido está truncado na introdução geral sobre reforma agrária, exigindo consulta ao texto completo para registro dos dados locais.",
+      "Trecho regional (Lima, 2024): \"Foram realizadas coletas mensais no período de dezembro de 29 a novembro de 21, em três ambientes distintos (reflorestamentos, remanescentes florestais e sítios reprodutivos de anfíbios anuros) em dois municípios, Alvorada do Sul e Rancho Alegre, onde 15 espécies pertencentes a seis famílias foram encontradas\"",
+      "Trecho regional (Tamekuni, 2009): \"Os soros foram obtidos a partir de amostras de sangue coletadas em dois assentamentos localizados no município de Alvorada do Sul e Arapongas Em Alvorada do sul foram colhidas 83 amostras de cães, 18 de eqüinos e 88 de humanos e em Arapongas foram colhidos 9 amostras de cães, 18 de eqüinos e 138 de humanos\""
+    ],
+    "pergunta_estudo": "Como a construção da Represa Capivara e as mudanças no campo transformaram a vida dos sitiantes e a natureza ao redor de Alvorada do Sul?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Munhos, Paula Daniela. Sitiantes e chacareiros do Ribeirão Vermelho, Alvorada do Sul - PR: sociabilidade, disputas e transformações de um bairro rural (2007). UFRRJ.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Bairro rural Ribeirão Vermelho em Alvorada do Sul",
+        "s": "pronto",
+        "tx": "A dissertação analisa as transformações do bairro rural Ribeirão Vermelho, em Alvorada do Sul, desde sua colonização, destacando a convivência entre a agricultura camponesa tradicional e a ocupação recente por moradores urbanos em busca de terras de lazer. O trabalho examina a relação entre organização familiar e estratégias de reprodução social diante das mudanças produtivas e espaciais. Ao longo de 70 anos, o bairro foi impactado por eventos como a construção da Represa Capivara em 1975 e dois processos de parcelamento da terra por divisão de herança.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_d68b68fd029ebdfab086674dad73a135"
+      },
+      {
+        "cr": "IBGE. Alvorada do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede urbana de Alvorada do Sul e antiga Fazenda Alvorada",
+        "s": "pronto",
+        "tx": "O surgimento de Alvorada do Sul seguiu o processo de colonização do Norte do Paraná conduzido por companhias imobiliárias que dividiam glebas em lotes urbanos e datas rurais voltadas principalmente ao café. A firma Lima, Nogueira, Comercial e Exportadora, de Santos (SP), adquiriu vasta área de terras onde ficava a Fazenda Alvorada e estruturou o plano urbanístico do povoado, ocupado inicialmente por moradores vindos de São Paulo. Criado como distrito de Porecatu em 1947, o município alcançou autonomia em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/alvoradadosul.pdf"
+      },
+      {
+        "cr": "Lima, Matheus Zaqueu de. Comparação da anurofauna em remanescentes florestais e em reflorestamentos no Reservatório Capivara, Rio Paranapanema, Paraná, Brasil (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Foram realizadas coletas mensais no período de dezembro de 29 a novembro de 21, em três ambientes distintos (reflorestamentos, remanescentes florestais e sítios reprodutivos de anfíbios anuros) em dois municípios, Alvorada do Sul e Rancho Alegre, onde 15 espécies pertencentes a seis famílias foram encontradas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Reservatório Capivara, Rio Paranapanema (Norte do Paraná)",
+        "s": "pronto",
+        "tx": "A dissertação contribui para o levantamento da anurofauna no Norte do Paraná por meio de estudo em seis áreas nas margens paranaenses do Reservatório Capivara, na divisa com São Paulo. As coletas mensais ocorreram em reflorestamentos, remanescentes florestais e sítios reprodutivos nos municípios de Alvorada do Sul e Rancho Alegre. Ao todo, foram registradas 15 espécies de anfíbios anuros pertencentes a seis famílias.",
+        "u": "https://repositorio.uel.br/items/0696b4a7-2e3e-4a3b-b52c-c8fe04dda885"
+      },
+      {
+        "cr": "Tamekuni, Katia. Prevalência de anticorpos contra rickettsias do grupo da febre maculosa em humanos, cães e equinos e identificação molecular de Rickettsia spp em carrapatos na região Norte do Paraná (2009). UEL.",
+        "cu": "Uso exclusivamente para leitura em sala de aula, sem visitação livre aos assentamentos citados.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Os soros foram obtidos a partir de amostras de sangue coletadas em dois assentamentos localizados no município de Alvorada do Sul e Arapongas Em Alvorada do sul foram colhidas 83 amostras de cães, 18 de eqüinos e 88 de humanos e em Arapongas foram colhidos 9 amostras de cães, 18 de eqüinos e 138 de humanos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Norte do Paraná (mesorregião de Londrina)",
+        "s": "pronto",
+        "tx": "O estudo investigou a epidemiologia de rickettsias do Grupo da Febre Maculosa na mesorregião de Londrina, no Norte do Paraná, analisando amostras em dois assentamentos rurais ligados ao MST (localizados em Alvorada do Sul e Arapongas) e em equinos de seis haras regionais. Em Alvorada do Sul foram coletadas amostras de sangue de 83 cães, 18 equinos e 88 humanos para pesquisa sorológica. A pesquisa também envolveu identificação molecular de Rickettsia spp. em carrapatos da região.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEL_bb5bb7735f05fb320b48791a0725982b"
+      },
+      {
+        "cr": "Peres, Marli Candalaft Alcantara Parra. Diagnóstico sócio ambiental e proposta de monitoramento do assentamento rural Iraci Salete, Alvorada do Sul, PR (2024). UEL.",
+        "cu": "Uso exclusivamente para leitura em sala de aula, sem visitação livre ao assentamento rural.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O resumo fornecido aborda o histórico geral da reforma agrária no Brasil e o fortalecimento da pesquisa sobre assentamentos rurais a partir dos movimentos sociais rurais, destacando o papel de entidades de assistência técnica junto às famílias assentadas. O trecho disponível é interrompido antes de apresentar o diagnóstico socioambiental específico do assentamento rural Iraci Salete em Alvorada do Sul.",
+        "u": "https://repositorio.uel.br/items/3c379a68-3979-451c-a403-d75b8af623fa"
+      }
+    ]
+  },
+  {
+    "cidade": "Cafeara",
+    "leitura_cidade": "Conforme o documento histórico do IBGE (s.d.), Cafeara exemplifica a formação de núcleos populacionais ligados ao ciclo do café no Norte do Paraná, originando-se em 1937 com a concessão da Colônia Zacarias de Goes ao engenheiro Manoel Firmino de Almeida. Demarcada como Patrimônio de Vila Guairacá, a localidade teve seu cruzeiro erguido diante da capela Santa Luzia em 1947 e recebeu o nome de Vila Cafeara em 1949, tornando-se distrito em 1951. Não foram fornecidas pesquisas acadêmicas adicionais para o município nesta seleção.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE, s.d.), faltando pelo menos um segundo estudo municipal ou regional para completar o levantamento (encaminhar para sem-pesquisa-suficiente.csv)."
+    ],
+    "pergunta_estudo": "Como a expansão do café e a criação da Colônia Zacarias de Goes deram origem à Vila Guairacá, hoje Cafeara?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Cafeara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Capela Santa Luzia e núcleo histórico de Cafeara (antiga Vila Guairacá)",
+        "s": "pronto",
+        "tx": "Associada ao ciclo do café no norte paranaense, Cafeara teve origem quando, pelo Decreto-Lei Estadual nº 58 de 1937, o engenheiro civil Manoel Firmino de Almeida tornou-se concessionário de 50.000 hectares em Sertanópolis, denominados Colônia Zacarias de Goes e demarcados como Patrimônio de Vila Guairacá. Em 2 de janeiro de 1947 foi plantado o cruzeiro diante da capela Santa Luzia, padroeira local, com a presença dos primeiros moradores e do padre Carlos Probst. Após integrar Jaguapitã em 1947, a localidade passou a chamar-se Vila Cafeara em 1949 e tornou-se distrito com a criação de Lupionópolis em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafeara.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Centenário do Sul",
+    "leitura_cidade": "De acordo com o histórico do IBGE (s.d.), Centenário do Sul surgiu por volta de 1943 a partir da organização de um patrimônio pela Companhia de Terras Norte do Paraná, recebeu o nome de um rio local e emancipou-se de Jaguapitã em 1951. Na pesquisa de Santana (2024), Centenário do Sul é analisada ao lado de Jaguapitã e Porecatu para compreender a presença do circuito superior da economia urbana em cidades pequenas, articulando registros históricos e dados econômicos. Também consta o estudo de Lopes (2024) sobre o Grupo Sol Nascente e o Programa Banco da Terra, cujo resumo fornecido não chega a detalhar o caso municipal.",
+    "pendencias": [
+      "Lopes (2024) possui escopo municipal no título (Grupo Sol Nascente - Centenário do Sul), mas o resumo fornecido está truncado na contextualização nacional do Programa Banco da Terra, exigindo consulta ao texto completo para registrar dados locais."
+    ],
+    "pergunta_estudo": "De que forma a colonização pela Companhia de Terras Norte do Paraná e os ciclos econômicos atuais moldaram a economia urbana de Centenário do Sul?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Santana, Thiago Henrique de Abreu. A presença do circuito superior da economia urbana nas cidades pequenas : uma análise das cidades de Centenário do Sul, Jaguapitã e Porecatu-Pr (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Área urbana e comércio de Centenário do Sul",
+        "s": "pronto",
+        "tx": "A pesquisa investiga os circuitos da economia urbana, com ênfase no circuito superior, nas pequenas cidades paranaenses de Centenário do Sul, Jaguapitã e Porecatu. Para explicar a realidade contemporânea dessas localidades na malha urbana brasileira, o autor recorre a registros históricos sobre suas origens, ciclos econômicos e marcos temporais. O estudo combina essa trajetória histórica com dados econômicos e a descrição do aparato urbano presente nesses municípios.",
+        "u": "https://repositorio.uel.br/items/0397dec9-d3af-4b2a-b5d8-42e088636bb3"
+      },
+      {
+        "cr": "IBGE. Centenário do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Centenário do Sul e Rio Centenário",
+        "s": "pronto",
+        "tx": "Centenário do Sul teve origem na organização de um patrimônio por volta de 1943, com terras distribuídas em fazendas e pequenas datas pela Companhia de Terras Norte do Paraná. O nome Centenário deriva de um rio homônimo existente no território municipal. Criado como distrito de Jaguapitã em outubro de 1947, o núcleo foi elevado a município pela lei estadual nº 790, de 14 de novembro de 1951, e instalado em 14 de dezembro de 1952.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/centenariodosul.pdf"
+      },
+      {
+        "cr": "Lopes, Sergio de Souza. Limites e viabilidades do Programa Banco da Terra : um estudo do Grupo Sol Nascente - Centenário do Sul (PR) (2024). UEL.",
+        "cu": "Uso exclusivamente para leitura em sala de aula, sem visitação livre às áreas rurais estudadas.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O resumo fornecido apresenta apenas o contexto nacional da política fundiária brasileira no segundo mandato do governo FHC, com a criação do Fundo de Terras e da Reforma Agrária Banco da Terra pela Lei Complementar nº 93/1998. O trecho disponível é interrompido antes de descrever os limites, viabilidades e experiências do Grupo Sol Nascente em Centenário do Sul.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEL_81c6d2752ee86d3978f95702b9ef0ae9"
+      }
+    ]
+  },
+  {
+    "cidade": "Congonhinhas",
+    "leitura_cidade": "Segundo o IBGE (s.d.), Congonhinhas iniciou seu povoamento em 1926 com a doação de terras à Mitra Diocesana para construir uma capela de madeira e recebeu esse nome pela abundância da planta congonha, usada como chimarrão pelos primeiros moradores. No município, Friedrich (2022) desenvolveu uma pesquisa escolar no Colégio Estadual do Campo Patrimônio Santa Maria sobre gestão de resíduos sólidos com estudantes do 6º ano, enquanto Neregato (2007) analisou 37 amostras palinológicas de furos de sondagem no sul do município. Complementarmente, segundo os estudos de Del Grossi (2011) e Gonçalves-Zuliani (2014), a região norte paranaense e áreas produtoras do estado de que Congonhinhas faz parte são referência em experimentos de resistência do café à ferrugem e da laranja doce ao cancro cítrico.",
+    "pendencias": [
+      "Trecho regional (Del Grossi, 2011): \"O objetivo deste trabalho foi avaliar a resistência à ferrugem em cultivares de cafés desenvolvidas pelos institutos de pesquisa do Brasil em dois locais do estado do Paraná As avaliações da resistência foram para a população local de raças de ferrugem presentes em Londrina e em Congonhinhas em condições de alta intensidade da doença em campo nos anos de 29 e 21\"",
+      "Trecho regional (Gonçalves-Zuliani, 2014): \"25 sweet orange genotypes of Pera variety were evaluated in three regions of Paraná State, Congonhinhas, Cornélio Procópio and Paranavaí, beyond the influence of rootstocks, Rangpur lime, sunki tangerine, cleopatra tangerine and caipira orange on them.\""
+    ],
+    "pergunta_estudo": "O que o nome ligado à planta congonha, as rochas antigas do subsolo e as práticas de educação ambiental no campo revelam sobre a história e o ambiente de Congonhinhas?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "FRIEDRICH, João Luis. Sequência didática sobre gestão de resíduos sólidos: percepções atitudinais na escola do campo. (2022). UENP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Colégio Estadual do Campo Patrimônio Santa Maria em Congonhinhas",
+        "s": "pronto",
+        "tx": "A pesquisa foi realizada no Colégio Estadual do Campo Patrimônio Santa Maria, em Congonhinhas, com estudantes do 6º ano do Ensino Fundamental entre 11 e 17 anos. O trabalho parte dos desafios ambientais do meio rural, como a ausência de coleta seletiva, de associações de reciclagem e de informações sobre descarte adequado em comunidades pequenas. Diante disso, analisa como uma Sequência Didática sobre gestão de resíduos sólidos pode transformar conhecimentos e atitudes dos alunos na escola do campo.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/614"
+      },
+      {
+        "cr": "Neregato, Rodrigo [UNESP]. Estudo palinológico das formações Serra Alta, Teresina e Rio do Rasto nos furos de sondagem SP-23-PR e SP-58-PR, centro-norte do Paraná (Permiano, Bacia do Paraná) (2007). UNESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo apresenta análises palinológicas de 37 amostras de testemunhos de furos de sondagem realizados no sul do município de Congonhinhas, cobrindo cerca de 600 metros verticais nas formações Serra Alta, Teresina e Rio do Rasto (Membro Serrinha). Enquanto a Formação Serra Alta mostrou-se estéril, foram descritas 32 espécies nas demais camadas, incluindo três provavelmente novas e outras previamente conhecidas apenas em outros países. As assembleias palinológicas confirmam uma idade aproximadamente mesopermiana para os depósitos e pertencem à Zona Lueckisporites virkkiae.",
+        "u": "https://repositorio.unesp.br/handle/11449/92907"
+      },
+      {
+        "cr": "IBGE. Congonhinhas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Congonhinhas e antiga capela Nossa Senhora Aparecida",
+        "s": "pronto",
+        "tx": "O povoamento de Congonhinhas iniciou-se em 1926, quando fundadores doaram nove alqueires à Mitra Diocesana no então município de São Jerônimo e ergueram uma capela de madeira dedicada a Nossa Senhora Aparecida. O nome do município deve-se à abundância da planta congonha, tradicionalmente usada pelos primeiros habitantes como substituta da erva-mate no chimarrão. Distrito criado em 1938, Congonhinhas recebeu a sede do município (então chamado Araiporanga) em 1945 e tornou-se município com esse nome enquanto Araiporanga passou a distrito.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/congonhinhas.pdf"
+      },
+      {
+        "cr": "Del Grossi, Leandro. Resistência à ferrugem de cultivares de café arábica no norte do Paranál (2011). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "O objetivo deste trabalho foi avaliar a resistência à ferrugem em cultivares de cafés desenvolvidas pelos institutos de pesquisa do Brasil em dois locais do estado do Paraná As avaliações da resistência foram para a população local de raças de ferrugem presentes em Londrina e em Congonhinhas em condições de alta intensidade da doença em campo nos anos de 29 e 21",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do Paraná (experimentos em Londrina e Congonhinhas)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a resistência à ferrugem (Hemileia vastatrix), uma das principais doenças do cafeeiro, em cultivares de café desenvolvidas por instituições brasileiras de pesquisa em dois pontos do Paraná. Os experimentos em campo ocorreram sob alta intensidade da doença frente às populações locais de raças de ferrugem em Londrina e em Congonhinhas. O trabalho compara o desempenho de materiais desenvolvidos pela EPAMIG/UFV, IAPAR, IAC e MAPA/PROCAFÉ, usando a cultivar IAPAR 59 como padrão resistente.",
+        "u": "https://repositorio.uel.br/items/cde28438-839b-4881-8c9c-73c55664b7ec"
+      },
+      {
+        "cr": "Gonçalves-Zuliani, Aline Maria Orbolato. Resistência de genótipos de laranja doce (Citrus sinensis) ao cancro cítrico e diversidade genética de Xanthomonas citri subsp. citri (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "25 sweet orange genotypes of Pera variety were evaluated in three regions of Paraná State, Congonhinhas, Cornélio Procópio and Paranavaí, beyond the influence of rootstocks, Rangpur lime, sunki tangerine, cleopatra tangerine and caipira orange on them.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (pomares de Congonhinhas, Cornélio Procópio e Paranavaí)",
+        "s": "pronto",
+        "tx": "O estudo avaliou a resistência de genótipos de laranja doce ao cancro cítrico (causado por Xanthomonas citri subsp. citri) e a diversidade genética da bactéria em pomares comerciais e experimentais do Paraná. Foram avaliados 25 genótipos da variedade Pera em três regiões paranaenses — Congonhinhas, Cornélio Procópio e Paranavaí — além da influência de diferentes porta-enxertos. A incidência e a severidade da doença em folhas e frutos foram medidas com escalas diagramáticas.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b37e8fd2457ee380ad99e01f5544f0f3"
+      }
+    ]
+  },
+  {
+    "cidade": "Cruzmaltina",
+    "leitura_cidade": "Segundo o levantamento do IBGE (s.d.), Cruzmaltina teve vários nomes antes do atual — Mamoré, de origem indígena, Pau Lascado, pelas casas de madeira lascada, e Jardim Florida, pela abundância de café, matas e flores — até homenagear os padres vindos da ilha de Malta. O registro também destaca a primeira capela de 1956, as primeiras professoras Julieta e Dona Maria em sala cedida por Dionísio Lopes e a emancipação de Faxinal em 1995. Não foram fornecidas pesquisas acadêmicas adicionais para o município nesta seleção.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE, s.d.), faltando pelo menos um segundo estudo municipal ou regional para completar o levantamento (encaminhar para sem-pesquisa-suficiente.csv)."
+    ],
+    "pergunta_estudo": "O que as mudanças de nome de Cruzmaltina e a criação da primeira capela e sala de aula contam sobre o cotidiano dos primeiros moradores?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Cruzmaltina (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Cruzmaltina e memória da primeira capela e escola",
+        "s": "pronto",
+        "tx": "Cruzmaltina chamou-se inicialmente Mamoré, depois Pau Lascado (pelas casas de madeira lascada) e Jardim Florida (pelo café, matas e flores), recebendo o nome atual em homenagem aos padres malteses vindos da ilha de Malta. A primeira capela foi construída em 1956 com madeira lascada e tabuinhas, e as primeiras aulas foram dadas pelas professoras Julieta e Dona Maria em um cômodo cedido por Dionísio Lopes. Criado como distrito de Faxinal em 1979, o município foi emancipado em 19 de dezembro de 1995 e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzmaltina.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Florestópolis",
+    "leitura_cidade": "Segundo o documento do IBGE (s.d.), Florestópolis surgiu no Vale do Paranapanema a partir do loteamento de terras realizado por João Dias dos Reis no interior de Porecatu, alcançando autonomia municipal em 1951 e recebendo seu nome em referência às florestas então existentes. Complementarmente, segundo a pesquisa de Fernandes (2012), a região do Norte do Paraná de que Florestópolis faz parte teve pequenas cidades consolidadas por ciclos econômicos específicos, sendo a consolidação de Florestópolis estimulada pela economia cafeeira. Os trabalhos de Broietti (1999) e Feronato (2023) tratam do município no título, mas os resumos fornecidos não apresentam os dados locais necessários para fechamento completo.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente com 2 trabalhos municipais prontos ou 2 regionais prontos (há 1 trabalho municipal do IBGE, 1 trabalho regional de Fernandes 2012 e 2 trabalhos municipais com resumo incompleto: Broietti 1999 e Feronato 2023).",
+      "Broietti (1999) possui apenas a linha institucional de dissertação no campo resumo; Feronato (2023) tem o resumo truncado na contextualização geral da dengue no Brasil e no Paraná antes de abordar Florestópolis.",
+      "Trecho regional (Fernandes, 2012): \"In the State of Paraná the presence of small cities is specially explained by the process of the sociospatial formation, it means, due to certain economic moments/cycles. In the case of Florestópolis and Nova Tebas, the county consolidation was stimulated by the coffee and cotton economy, respectively.\""
+    ],
+    "pergunta_estudo": "Como a ocupação do Vale do Paranapanema e o ciclo do café influenciaram a formação urbana e agrária de Florestópolis?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Florestópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Florestópolis no Vale do Paranapanema",
+        "s": "pronto",
+        "tx": "O povoamento da área começou na década de 1940 na bacia do Paranapanema, com lavouras de café, algodão, cana-de-açúcar e cereais ligadas à criação de Porecatu. No interior desse território, João Dias dos Reis loteou uma grande gleba e vendeu datas rurais, originando o patrimônio denominado Florestópolis (\"Cidade da floresta\"). Sem registro prévio de elevação a distrito, Florestópolis foi elevado diretamente a município pela lei estadual nº 790, de 14 de novembro de 1951, desmembrado de Porecatu.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florestopolis.pdf"
+      },
+      {
+        "cr": "Fernandes, Pedro Henrique Carnevalli. Sociabilidade e sentimento de insegurança urbana em pequenas cidades : o Norte do Paraná (2012). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "In the State of Paraná the presence of small cities is specially explained by the process of the sociospatial formation, it means, due to certain economic moments/cycles. In the case of Florestópolis and Nova Tebas, the county consolidation was stimulated by the coffee and cotton economy, respectively.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do Paraná (pequenas cidades de Florestópolis e Nova Tebas)",
+        "s": "pronto",
+        "tx": "A pesquisa examina a sociabilidade e o sentimento de insegurança urbana em pequenas cidades paranaenses, compreendendo o espaço urbano como resultado acumulado de processos históricos, políticos e culturais. No Paraná, o estudo relaciona a presença de pequenas cidades à formação socioespacial ligada a ciclos econômicos específicos. Nesse recorte, aponta que a consolidação de Florestópolis e Nova Tebas foi estimulada pelas economias do café e do algodão, respectivamente.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_268e532969bddd32fb08ee7110d02d33"
+      },
+      {
+        "cr": "Broietti, Marcos Henrique. O bóia-fria e a (de)formação do espaço agrário de Florestópolis-PR (1999). UFSC.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O registro fornecido apresenta apenas o título sobre o trabalhador bóia-fria e a formação do espaço agrário de Florestópolis-PR, sem resumo descritivo do conteúdo da dissertação (apenas indicação institucional da UFSC).",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/81009"
+      },
+      {
+        "cr": "Feronato, Leandro. Análise da ocorrência de duas mutações de resistência à piretróides em populações de Aedes (Stegomyia) aegypti (Linnaeus, 1762) em Florestópolis – PR (2023). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O trecho de resumo fornecido apresenta dados gerais sobre a dengue no Brasil e no Paraná em 2022 e o uso de inseticidas piretróides contra o mosquito Aedes aegypti. O texto é interrompido antes de detalhar as análises moleculares realizadas nas populações de Florestópolis.",
+        "u": "https://repositorio.uel.br/items/08f0c6fe-b163-4e9d-81c2-3e93acdbee68"
+      }
+    ]
+  },
+  {
+    "cidade": "Guapirama",
+    "leitura_cidade": "Segundo o registro histórico-administrativo do IBGE (s.d.), Guapirama foi criada como distrito de Joaquim Távora em 1947, elevada à categoria de município pela lei estadual nº 4842, de 2 de março de 1964, e instalada em 19 de dezembro do mesmo ano. Complementarmente, segundo a pesquisa de Silva (2004), a Bacia do Paraná — da qual Guapirama faz parte na Formação Irati — preserva icnofósseis de pegadas atribuídas a répteis mesossaurídeos em antigos ambientes de planície de maré sob ação de ondas de tempestade. Como há apenas um registro histórico municipal e um estudo geológico regional, o levantamento municipal ainda necessita de mais pesquisas locais.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para Nível Principal nem para Segundo Nível completo (há 1 registro municipal do IBGE e 1 trabalho de escopo regional de Silva, 2004).",
+      "Trecho regional (Silva, 2004): \"The material comprises six samples with ichnofossils from Rio do Rasto Formation (São Jerônimo da Serra, PR) and others 25 from lrati Formation (Guapirama, PR, Portelândia e Perolândia, GO), besides 21 photographies and two plastic maps drew on the footprints from Corumbataí Formation (Taguar, SP).\""
+    ],
+    "pergunta_estudo": "O que os icnofósseis da Formação Irati e a trajetória administrativa ligada a Joaquim Távora revelam sobre os tempos antigos e recentes de Guapirama?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Guapirama (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Guapirama",
+        "s": "pronto",
+        "tx": "O distrito de Guapirama foi criado pela lei estadual nº 2, de 10 de outubro de 1947, subordinado ao município de Joaquim Távora. Nessa condição permaneceu nas divisões territoriais de 1950 e 1960, sendo elevado à categoria de município pela lei estadual nº 4842, de 2 de março de 1964. Instalado em 19 de dezembro de 1964, o município manteve-se constituído pelo distrito sede segundo os registros de 1968 e 2007.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guapirama.pdf"
+      },
+      {
+        "cr": "Silva, Rafael Costa da. Análise das pegadas fósseis de tetrápodes do Permiano Superior da Bacia do Paraná (2004). UFRJ.",
+        "cu": "Uso exclusivo para leitura em sala de aula sobre patrimônio paleontológico, sem visitação livre ou coleta em áreas fossilíferas.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The material comprises six samples with ichnofossils from Rio do Rasto Formation (São Jerônimo da Serra, PR) and others 25 from lrati Formation (Guapirama, PR, Portelândia e Perolândia, GO), besides 21 photographies and two plastic maps drew on the footprints from Corumbataí Formation (Taguar, SP).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia do Paraná (Formações Irati, Rio do Rasto e Corumbataí)",
+        "s": "pronto",
+        "tx": "A dissertação identifica, descreve e interpreta pegadas fósseis de tetrápodes do Permiano nas formações Irati, Rio do Rasto e Corumbataí da Bacia do Paraná. Entre o material estudado, constam 25 amostras com icnofósseis da Formação Irati provenientes de Guapirama (PR), Portelândia e Perolândia (GO), atribuídas a répteis mesossaurídeos. De acordo com o resumo, esses vestígios se formaram sob ação de ondas de tempestade em um sistema deposicional de planície de maré, durante natação próxima ao fundo.",
+        "u": "https://pantheon.ufrj.br/handle/11422/3038"
+      }
+    ]
+  }
+]

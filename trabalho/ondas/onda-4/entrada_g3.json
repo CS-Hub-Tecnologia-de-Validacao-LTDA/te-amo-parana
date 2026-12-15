@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Guaraci",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Itambaracá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Jaguapitã",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Jardim Alegre",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ivaiporã"
+  },
+  {
+    "cidade": "Jundiaí do Sul",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Lupionópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Marilândia do Sul",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Mauá da Serra",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Nova América da Colina",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Nova Fátima",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  }
+]

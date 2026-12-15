@@ -1,8 +1,8 @@
 {
-  "versao": "Rede de 200 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 219 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 192,
-    "cidadesRegionais": 8,
+    "cidades": 209,
+    "cidadesRegionais": 10,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108
@@ -233,7 +233,20 @@
         "Rancho Alegre",
         "Jataizinho",
         "Primeiro de Maio",
-        "Sabáudia"
+        "Sabáudia",
+        "Miraselva",
+        "Alvorada do Sul",
+        "Centenário do Sul",
+        "Congonhinhas",
+        "Guaraci",
+        "Jaguapitã",
+        "Lupionópolis",
+        "Nova América da Colina",
+        "Nova Santa Bárbara",
+        "Pitangueiras",
+        "Santa Cecília do Pavão",
+        "São Sebastião da Amoreira",
+        "Uraí"
       ]
     },
     {
@@ -254,7 +267,11 @@
         "Siqueira Campos",
         "Jaboti",
         "Conselheiro Mairinck",
-        "Ribeirão do Pinhal"
+        "Ribeirão do Pinhal",
+        "Andirá",
+        "Pinhalão",
+        "Itambaracá",
+        "Salto do Itararé"
       ]
     },
     {
@@ -343,7 +360,9 @@
         "Rosário do Ivaí",
         "São Pedro do Ivaí",
         "Rio Branco do Ivaí",
-        "Cambira"
+        "Cambira",
+        "Mauá da Serra",
+        "Novo Itacolomi"
       ]
     },
     {
@@ -974,6 +993,24 @@
       "trabalhos": 16
     },
     {
+      "nome": "Alvorada do Sul",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Andirá",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Assaí",
       "eixo": 5,
       "papel": "parada",
@@ -1055,6 +1092,24 @@
       "trabalhos": 4
     },
     {
+      "nome": "Centenário do Sul",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Congonhinhas",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Conselheiro Mairinck",
       "eixo": 5,
       "papel": "parada",
@@ -1073,6 +1128,15 @@
       "trabalhos": 4
     },
     {
+      "nome": "Guaraci",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Itaguajé",
       "eixo": 5,
       "papel": "parada",
@@ -1083,11 +1147,29 @@
       "nivel": "regional"
     },
     {
+      "nome": "Itambaracá",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Jaboti",
       "eixo": 5,
       "papel": "parada",
       "fase": "Depois",
       "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Jaguapitã",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
@@ -1102,6 +1184,15 @@
     },
     {
       "nome": "Jataizinho",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Lupionópolis",
       "eixo": 5,
       "papel": "parada",
       "fase": "Depois",
@@ -1129,6 +1220,16 @@
       "trabalhos": 11
     },
     {
+      "nome": "Miraselva",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
       "nome": "Nossa Senhora das Graças",
       "eixo": 5,
       "papel": "parada",
@@ -1136,6 +1237,24 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
+    },
+    {
+      "nome": "Nova América da Colina",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Nova Santa Bárbara",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Nova Tebas",
@@ -1154,6 +1273,24 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 9
+    },
+    {
+      "nome": "Pinhalão",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Pitangueiras",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Porecatu",
@@ -1211,6 +1348,24 @@
       "nivel": "regional"
     },
     {
+      "nome": "Salto do Itararé",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Santa Cecília do Pavão",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Santa Mariana",
       "eixo": 5,
       "papel": "parada",
@@ -1265,6 +1420,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "São Sebastião da Amoreira",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Sapopema",
       "eixo": 5,
       "papel": "parada",
@@ -1315,6 +1479,15 @@
       "papel": "parada",
       "fase": "Depois",
       "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Uraí",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 4
     },
@@ -2149,6 +2322,25 @@
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
       "trabalhos": 10
+    },
+    {
+      "nome": "Mauá da Serra",
+      "eixo": 9,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 5,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Novo Itacolomi",
+      "eixo": 9,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Rio Branco do Ivaí",

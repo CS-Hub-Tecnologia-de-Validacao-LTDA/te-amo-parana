@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Pinhalão",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Ibaiti"
+  },
+  {
+    "cidade": "Rio Bom",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": true,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Abatiá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Alvorada do Sul",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Cafeara",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Centenário do Sul",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Congonhinhas",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "NRE Cornélio Procópio"
+  },
+  {
+    "cidade": "Cruzmaltina",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Florestópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Guapirama",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ibaiti"
+  }
+]
