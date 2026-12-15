@@ -48,6 +48,7 @@ const ACERVO_ACADEMICO = acervoAcademicoRaw as {
     complementar: number;
     conferir: number;
   };
+  obrasPorTipo?: Record<string, number>;
   totalProntoTextoBase?: number;
   totalComplementar?: number;
   totalProntoComRestricao: number;
@@ -226,7 +227,7 @@ export class PortfolioComturModal {
             <article class="parceiro-card">
               <span class="parceiro-tag">Parceria Metodológica</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
-              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o levantamento de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras catalogadas (${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos.</p>
+              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do IBGE, do INPI e de órgãos públicos.</p>
             </article>
           </div>
         </section>
@@ -245,7 +246,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Ativos práticos para Escolas, IGRs, COMTURs e Prefeituras</h3>
           <ul class="ativos-lista">
-            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras (${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) sem fins comerciais.</li>
+            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) sem fins comerciais.</li>
             <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
             <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>
@@ -427,17 +428,17 @@ export class PortfolioComturModal {
         </section>
 
         <section class="comtur-secao">
-          <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras · ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos)</h3>
+          <h3>Quem estudou este caminho — Acervo de Referências (${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras · ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras distintas (${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade)</strong> de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos (${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} vínculos texto-base, ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar, ${ACERVO_ACADEMICO.totalProntoComRestricao} com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} municípios (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um acervo de <strong>${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências distintas (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade)</strong> (${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} vínculos texto-base, ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar, ${ACERVO_ACADEMICO.totalProntoComRestricao} com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} municípios (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) e o recorte regional Oeste do Paraná). Obras com licença não comercial (CC BY-NC / uso educacional) são exibidas exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>
-              Explorar todas as ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras por cidade em Para a Escola ${uiIconSvg('arrowRight', 13)}
+              Explorar todas as ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências por cidade em Para a Escola ${uiIconSvg('arrowRight', 13)}
             </button>
           </p>
           <details class="acervo-academico-details">
-            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} referências de Prioridade A sem restrição comercial (Pronto / Pronto com ressalva)</summary>
+            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} pesquisas de Prioridade A sem restrição comercial (Pronto / Pronto com ressalva)</summary>
             <ul class="fontes-lista acervo-academico-lista">
               ${ACERVO_ACADEMICO.destaques
                 .filter((t) => !t.usoNaoComercial)

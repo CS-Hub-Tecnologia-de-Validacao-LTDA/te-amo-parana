@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
+import { TIPOS_OBRA } from '../scripts/onda/integrar.mjs';
 
 function parseCsvRows(conteudo) {
   const linhas = conteudo.trim().split(/\r?\n/);
@@ -85,14 +86,17 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   const { rows: rowsCidades } = parseCsvRows(readFileSync('dist/dados/cidades.csv', 'utf8'));
   assert.equal(rowsCidades.length, rede.cidades.length, `cidades.csv deve ter ${rede.cidades.length} linhas`);
 
-  // 4. referencias.csv === eixos-escola vínculos e preservação integral de nc: true
-  const { rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
+  // 4. referencias.csv === eixos-escola vínculos, coluna tipo válida em 100% e preservação integral de nc: true
+  const { header: headerRefs, rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
+  assert.ok(headerRefs.includes('tipo'), 'Coluna tipo ausente em referencias.csv');
   assert.equal(rowsRefs.length, eixos.resumoContagens.vinculos, `referencias.csv deve ter ${eixos.resumoContagens.vinculos} linhas`);
   const ncCsv = rowsRefs.filter((r) => r.uso_nao_comercial === 'sim').length;
   assert.equal(ncCsv, eixos.resumoContagens.nc, `Contagem nc:true em referencias.csv (${ncCsv}) diverge de eixos-escola (${eixos.resumoContagens.nc})`);
   const semEscopoEsperado = Object.values(eixos.porCidade).flat().filter((it) => !it.escopo).length;
   const semEscopoCsv = rowsRefs.filter((r) => r.escopo === '').length;
   assert.equal(semEscopoCsv, semEscopoEsperado, `referencias.csv não deve fabricar escopo="municipio" em linhas sem escopo (${semEscopoCsv} !== ${semEscopoEsperado})`);
+  const tipoInvalido = rowsRefs.find((r) => !TIPOS_OBRA.has(r.tipo));
+  assert.equal(tipoInvalido, undefined, `referencias.csv contém tipo inválido ou vazio: ${JSON.stringify(tipoInvalido)}`);
 
   // 5. Página /dados/ com licença CC BY 4.0, links de download e JSON-LD Dataset
   const html = readFileSync('dist/dados/index.html', 'utf8');

@@ -31,7 +31,7 @@ export const ROTULO_TIPO_BUSCA: Record<TipoItemBusca, string> = {
   lugar: 'Lugares',
   rota: 'Rotas e passeios',
   festa: 'Festas',
-  trabalho: 'Pesquisas',
+  trabalho: 'Referências',
 };
 
 const ORDEM_TIPOS: TipoItemBusca[] = ['cidade', 'lugar', 'rota', 'festa', 'trabalho'];

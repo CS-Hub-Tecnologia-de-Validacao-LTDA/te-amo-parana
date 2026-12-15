@@ -82,6 +82,35 @@ function carregarFestasLazy(): Promise<FestaRegistro[]> {
   return promessaFestas;
 }
 
+export type TipoObra =
+  | 'pesquisa'
+  | 'dado_oficial'
+  | 'poder_publico'
+  | 'registro_inpi'
+  | 'noticia'
+  | 'editorial_institucional'
+  | 'norma';
+
+const ORDEM_TIPOS_OBRA: TipoObra[] = [
+  'pesquisa',
+  'dado_oficial',
+  'poder_publico',
+  'registro_inpi',
+  'noticia',
+  'editorial_institucional',
+  'norma',
+];
+
+const ROTULO_TIPO_OBRA: Record<TipoObra, string> = {
+  pesquisa: 'Pesquisa acadêmica / científica',
+  dado_oficial: 'Dado oficial (IBGE / CNUC)',
+  poder_publico: 'Órgão público / tombamento',
+  registro_inpi: 'Registro INPI (IG)',
+  noticia: 'Notícia / imprensa',
+  editorial_institucional: 'Editorial institucional',
+  norma: 'Legislação / norma',
+};
+
 export interface TrabalhoCidadeEscola {
   e: string; // Eixo
   p: string; // Prioridade A/B/C
@@ -96,6 +125,7 @@ export interface TrabalhoCidadeEscola {
   cu?: string; // Cuidados de uso e ética (somente avisos públicos)
   escopo?: 'municipio' | 'regiao';
   recorte?: string;
+  tipo?: TipoObra;
 }
 
 export interface DadosEixosEscola {
@@ -115,6 +145,7 @@ export interface DadosEixosEscola {
       complementar: number;
       conferir: number;
     };
+    porTipo?: Record<string, number>;
   };
   regrasPublicacao: string[];
   linhasTematicas: LinhaTematica[];
@@ -132,15 +163,6 @@ const DADOS = eixosEscolaRaw as unknown as DadosEixosEscola;
 function extrairAnoCredito(cr: string): string {
   const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(cr);
   return m ? m[1] : '';
-}
-
-function detectarTipoCredito(cr: string): string {
-  const s = cr.toLowerCase();
-  if (/tese|doutorad/.test(s)) return 'tese';
-  if (/disserta[çc][ãa]o|mestrad/.test(s)) return 'dissertacao';
-  if (/tcc|gradua[çc][ãa]o|conclus[ãa]o de curso|monografia/.test(s)) return 'tcc';
-  if (/ibge|inpi|iphan|cpc|decreto|lei |secretaria/.test(s)) return 'oficial';
-  return 'artigo';
 }
 
 const TEM_POR_CIDADE_EMBUTIDO = Object.keys(DADOS.porCidade || {}).length > 0;
@@ -554,7 +576,7 @@ export class EscolaEixosModal {
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
             <p>
-              <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas, ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade):</strong>
+              <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas — ${(c.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade):</strong>
               ${c.pronto} vínculos prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
               Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
@@ -604,14 +626,10 @@ export class EscolaEixosModal {
               </select>
             </label>
             <label>
-              <span>Tipo</span>
+              <span>Tipo de fonte</span>
               <select id="escola-tipo-select">
-                <option value="todos" ${this.tipoFiltro === 'todos' ? 'selected' : ''}>Todos os tipos</option>
-                <option value="tese" ${this.tipoFiltro === 'tese' ? 'selected' : ''}>Tese</option>
-                <option value="dissertacao" ${this.tipoFiltro === 'dissertacao' ? 'selected' : ''}>Dissertação</option>
-                <option value="artigo" ${this.tipoFiltro === 'artigo' ? 'selected' : ''}>Artigo / livro</option>
-                <option value="tcc" ${this.tipoFiltro === 'tcc' ? 'selected' : ''}>TCC / graduação</option>
-                <option value="oficial" ${this.tipoFiltro === 'oficial' ? 'selected' : ''}>Documento oficial / IBGE</option>
+                <option value="todos" ${this.tipoFiltro === 'todos' ? 'selected' : ''}>Todos os tipos (${c.obras})</option>
+                ${ORDEM_TIPOS_OBRA.map((t) => `<option value="${t}" ${this.tipoFiltro === t ? 'selected' : ''}>${escapeHtml(ROTULO_TIPO_OBRA[t])}${c.porTipo?.[t] ? ` (${c.porTipo[t]})` : ''}</option>`).join('')}
               </select>
             </label>
             <label>
@@ -658,7 +676,7 @@ export class EscolaEixosModal {
                 if (this.situacaoFiltro === 'complementar' && item.s !== 'complementar') continue;
                 if (this.situacaoFiltro === 'conferir' && item.s !== 'conferir') continue;
                 if (this.linhaFiltro !== 'todas' && item.l !== this.linhaFiltro) continue;
-                if (this.tipoFiltro !== 'todos' && detectarTipoCredito(item.cr) !== this.tipoFiltro) continue;
+                if (this.tipoFiltro !== 'todos' && item.tipo !== this.tipoFiltro) continue;
                 if (this.anoFiltro !== 'todos' && extrairAnoCredito(item.cr) !== this.anoFiltro) continue;
                 if (!termos.every((t) => obterIndiceBuscaItem(cid, item).includes(t))) continue;
                 pares.push({ cidade: cid, item });
@@ -670,7 +688,7 @@ export class EscolaEixosModal {
             const visiveis = pares.slice(inicio, inicio + limite);
 
             if (visiveis.length === 0) {
-              container.innerHTML = `<p class="escola-vazio" role="status" aria-live="polite">Nenhum trabalho encontrado com esses filtros. Tente outra cidade ou limpe a busca.</p>`;
+              container.innerHTML = `<p class="escola-vazio" role="status" aria-live="polite">Nenhum registro encontrado com esses filtros. Tente outra cidade ou limpe a busca.</p>`;
               return;
             }
 
@@ -697,7 +715,7 @@ export class EscolaEixosModal {
                     <article class="escola-trabalho-card">
                       <div class="escola-trabalho-meta">
                         <span class="escola-cidade-pill">${escapeHtml(cidade)}</span>
-                        <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(item.l)}</span>
+                        <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(item.l)}${item.tipo ? ` · ${escapeHtml(ROTULO_TIPO_OBRA[item.tipo])}` : ''}</span>
                         ${badgeSit(item.s)}
                         ${item.nc ? '<span class="escola-badge is-nc">Uso não comercial</span>' : ''}
                       </div>
@@ -714,7 +732,7 @@ export class EscolaEixosModal {
                         <span><strong>Crédito:</strong> ${escapeHtml(item.cr)}</span>
                         ${
                           notaUso || linkSeguro
-                            ? `<span class="escola-uso-pe">${notaUso}${linkSeguro ? `<a href="${escapeHtml(linkSeguro)}" target="_blank" rel="noopener noreferrer">Abrir trabalho ${uiIconSvg('external', 12)}</a>` : ''}</span>`
+                            ? `<span class="escola-uso-pe">${notaUso}${linkSeguro ? `<a href="${escapeHtml(linkSeguro)}" target="_blank" rel="noopener noreferrer">Abrir fonte ${uiIconSvg('external', 12)}</a>` : ''}</span>`
                             : ''
                         }
                       </footer>
@@ -868,8 +886,8 @@ export class EscolaEixosModal {
       <li>
         <strong>${escapeHtml(c.nome)}${ehCidadeRegional(c) ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</strong>
         <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
-        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : ehCidadeRegional(c) ? 'acervo regional com citação no texto' : 'acervo de pesquisas; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
-        ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver pesquisas</button>` : ''}
+        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : ehCidadeRegional(c) ? 'acervo regional com citação no texto' : 'acervo de referências; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} referências` : ''}</small>
+        ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver referências</button>` : ''}
       </li>`;
 
     body.innerHTML = `

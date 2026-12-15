@@ -37,8 +37,8 @@ const TEXTOS_BUSCA: Record<
   }
 > = {
   pt: {
-    label: 'Buscar cidade, lugar, rota ou pesquisa no Paraná',
-    placeholder: 'Buscar cidade, lugar, rota ou pesquisa…',
+    label: 'Buscar cidade, lugar, rota ou referência no Paraná',
+    placeholder: 'Buscar cidade, lugar, rota ou referência…',
     resultadosLabel: 'Resultados da busca',
     indisponivel: 'Busca indisponível no momento.',
     abrirLista: 'Abrir lista de lugares',
@@ -47,11 +47,11 @@ const TEXTOS_BUSCA: Record<
     abrirMinhaCidade: 'Abrir Minha cidade (todos os 399 municípios) →',
     voceQuisDizer: 'Você quis dizer:',
     encontrados: (n) => `${n} ${n === 1 ? 'resultado encontrado' : 'resultados encontrados'}. Use as setas para navegar.`,
-    grupos: { cidade: 'Cidades', lugar: 'Lugares', rota: 'Rotas e passeios', festa: 'Festas', trabalho: 'Pesquisas' },
+    grupos: { cidade: 'Cidades', lugar: 'Lugares', rota: 'Rotas e passeios', festa: 'Festas', trabalho: 'Referências' },
   },
   en: {
-    label: 'Search city, place, route or study in Paraná',
-    placeholder: 'Search city, place, route or study…',
+    label: 'Search city, place, route or reference in Paraná',
+    placeholder: 'Search city, place, route or reference…',
     resultadosLabel: 'Search results',
     indisponivel: 'Search is unavailable right now.',
     abrirLista: 'Open list of places',
@@ -60,11 +60,11 @@ const TEXTOS_BUSCA: Record<
     abrirMinhaCidade: 'Open My City (all 399 municipalities, PT) →',
     voceQuisDizer: 'Did you mean:',
     encontrados: (n) => `${n} ${n === 1 ? 'result found' : 'results found'}. Use arrow keys to navigate.`,
-    grupos: { cidade: 'Cities', lugar: 'Places', rota: 'Routes', festa: 'Festivals', trabalho: 'Studies' },
+    grupos: { cidade: 'Cities', lugar: 'Places', rota: 'Routes', festa: 'Festivals', trabalho: 'References' },
   },
   es: {
-    label: 'Buscar ciudad, lugar, ruta o estudio en Paraná',
-    placeholder: 'Buscar ciudad, lugar, ruta o estudio…',
+    label: 'Buscar ciudad, lugar, ruta o referencia en Paraná',
+    placeholder: 'Buscar ciudad, lugar, ruta o referencia…',
     resultadosLabel: 'Resultados de búsqueda',
     indisponivel: 'Búsqueda no disponible en este momento.',
     abrirLista: 'Abrir lista de lugares',
@@ -73,7 +73,7 @@ const TEXTOS_BUSCA: Record<
     abrirMinhaCidade: 'Abrir Mi ciudad (los 399 municipios, PT) →',
     voceQuisDizer: 'Quizás quiso decir:',
     encontrados: (n) => `${n} ${n === 1 ? 'resultado encontrado' : 'resultados encontrados'}. Use las flechas para navegar.`,
-    grupos: { cidade: 'Ciudades', lugar: 'Lugares', rota: 'Rutas', festa: 'Fiestas', trabalho: 'Estudios' },
+    grupos: { cidade: 'Ciudades', lugar: 'Lugares', rota: 'Rutas', festa: 'Fiestas', trabalho: 'Referencias' },
   },
 };
 

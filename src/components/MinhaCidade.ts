@@ -55,7 +55,7 @@ export function mostrarCidades(
     const ehRegional = ehCidadeRegional(cidRede);
     painel.innerHTML = `
       <h3>${h(m.nome)}${ehRegional ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</h3>
-      <p>${ficha?.modoLeitura ? 'Acervo local para leitura e pesquisa, sem indicação de visita.' : locais.length ? `${locais.length} ${locais.length === 1 ? 'lugar no atlas' : 'lugares no atlas'}.` : (cidRede ? (ehRegional ? h(DEFINICAO_PESQUISA_REGIONAL) : 'Ainda sem lugar no mapa, mas a cidade já tem pesquisas catalogadas no atlas.') : 'Ainda sem ficha local. Compare sua cidade com as imagens da rede.')}
+      <p>${ficha?.modoLeitura ? 'Acervo local para leitura e pesquisa, sem indicação de visita.' : locais.length ? `${locais.length} ${locais.length === 1 ? 'lugar no atlas' : 'lugares no atlas'}.` : (cidRede ? (ehRegional ? h(DEFINICAO_PESQUISA_REGIONAL) : 'Ainda sem lugar no mapa, mas a cidade já tem referências catalogadas no atlas.') : 'Ainda sem ficha local. Compare sua cidade com as imagens da rede.')}
       Região imediata de ${h(m.imediata)}.</p>
       ${m.id === 4113700 ? `<p>Foi em Londrina que nasceu a proposta de ler a cidade com a professora Eliane Candoti. <a href="${IRMA_URL}/?viagem=estacao">Conheça o Te Amo Londrina</a>.</p>` : ''}
       <div class="mun-par">${dupla.map((a,i) => `<button type="button" data-local="${i}">
@@ -64,7 +64,7 @@ export function mostrarCidades(
       <div class="mun-botoes"><button type="button" class="btn-primario" data-estudar>Investigar ${h(m.nome)} em aula</button>
       ${ficha ? '<button type="button" data-mapa-local class="btn-secundario">' + (ficha.modoLeitura ? 'Ler sobre o município' : 'Abrir ficha local') + '</button>' : ''}
       <a href="${BASE}/bussola/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">Passeios a partir de ${h(m.nome)} →</a>
-      ${cidRede && !locais.length ? `<a href="${BASE}/cidade/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">${ehRegional ? `Pesquisas sobre a região de ${h(m.nome)}` : `Pesquisas sobre ${h(m.nome)}`} →</a>` : ''}
+      ${cidRede && !locais.length ? `<a href="${BASE}/cidade/${normal(m.nome).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}/">${ehRegional ? `Referências sobre a região de ${h(m.nome)}` : `Referências sobre ${h(m.nome)}`} →</a>` : ''}
       <a href="?cidade=${m.id}" target="_blank" rel="noopener">Link desta seleção</a></div>`;
     painel.querySelectorAll<HTMLButtonElement>('[data-local]').forEach((btn,i) => {
       btn.onclick = () => { d.close(); abrir(dupla[i]); };

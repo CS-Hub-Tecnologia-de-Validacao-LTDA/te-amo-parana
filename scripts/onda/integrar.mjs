@@ -199,7 +199,7 @@ export function normalizarTrabalho(raw, eixoNumero) {
 
   if (!ESTADOS_VALIDOS.has(s)) erros.push(`estado inválido: ${s}`);
   if (!PRIORIDADES_VALIDAS.has(p)) erros.push(`prioridade inválida: ${p}`);
-  if (tipo && !TIPOS_OBRA.has(tipo)) erros.push(`tipo inválido: ${tipo}`);
+  if (!tipo || !TIPOS_OBRA.has(tipo)) erros.push(`tipo inválido ou ausente: ${tipo || '(vazio)'}`);
   if (!l) erros.push('linha temática (l) obrigatória');
   if (!cr) erros.push('crédito (cr) obrigatório');
 

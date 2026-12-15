@@ -242,7 +242,7 @@ test('H7: montarBuscaGlobal usa estaNoMapa dinâmico, barra corrida assíncrona,
     };
 
     montarBuscaGlobal();
-    assert.ok(barraEl.buscaMontada.innerHTML.includes('Search city, place, route or study'), 'Placeholder EN ausente');
+    assert.ok(barraEl.buscaMontada.innerHTML.includes('Search city, place, route or reference'), 'Placeholder EN ausente');
 
     // 1. Na capa (#app.hidden=true), lugar visitável usa url editorial
     inputEl.value = 'cataratas';
@@ -300,7 +300,7 @@ test('H7: montarBuscaGlobal usa estaNoMapa dinâmico, barra corrida assíncrona,
       });
     docEl.lang = 'es';
     montarBuscaGlobal();
-    assert.ok(barraEl.buscaMontada.innerHTML.includes('Buscar ciudad, lugar, ruta'), 'Placeholder ES ausente');
+    assert.ok(barraEl.buscaMontada.innerHTML.includes('Buscar ciudad, lugar, ruta o referencia'), 'Placeholder ES ausente');
     inputEl.value = 'curitiba';
     inputEl.dispatch('input');
     // Usuário limpa consulta (Escape / apagar) antes do fetch responder

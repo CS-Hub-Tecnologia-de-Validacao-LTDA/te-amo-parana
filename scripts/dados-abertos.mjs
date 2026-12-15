@@ -181,7 +181,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   });
   const bytesCidadesCsv = escreverCsv(`${dadosDir}/cidades.csv`, cabCidades, linhasCidades);
 
-  // 4. referencias.csv (100% do acervo porCidade, preservando nc: true explicitamente)
+  // 4. referencias.csv (100% do acervo porCidade, preservando tipo e nc: true explicitamente)
   const cabRefs = [
     'cidade',
     'eixo',
@@ -189,6 +189,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
     'prioridade',
     'linha_tematica',
     'escopo',
+    'tipo',
     'recorte',
     'credito',
     'url_fonte',
@@ -217,6 +218,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
         it.p || '',
         it.l || '',
         it.escopo || '',
+        it.tipo || '',
         it.recorte || '',
         it.cr || '',
         linkSeguro(it.u) ? it.u : '',
@@ -265,7 +267,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
       formato: 'text/csv',
       bytes: bytesRefsCsv,
       linhas: linhasRefs.length,
-      descricao: `Catálogo completo de ${linhasRefs.length} vínculos (${eixosEscola.resumoContagens.obras} obras distintas) em referências acadêmicas por cidade com autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
+      descricao: `Catálogo completo de ${linhasRefs.length} vínculos (${eixosEscola.resumoContagens.obras} obras distintas, sendo ${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas) por cidade com tipo de fonte, autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
       licenca: 'CC BY 4.0 (metadados; obras nc: true preservam restrição não comercial)',
     },
   ];
@@ -274,7 +276,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   const historico = [
     {
       versao,
-      nota: `Pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede (${resumoCidadesRedeTexto(redeParana.resumo)}) e ${eixosEscola.resumoContagens.obras} obras (${linhasRefs.length} vínculos em referencias.csv) em referências acadêmicas.`,
+      nota: `Pacote aberto: ${linhasLugares.length} lugares (${featuresGeo.length} no GeoJSON), ${linhasCidades.length} cidades na rede (${resumoCidadesRedeTexto(redeParana.resumo)}) e ${eixosEscola.resumoContagens.obras} obras (${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas; ${linhasRefs.length} vínculos em referencias.csv).`,
     },
   ].slice(0, 3);
 
