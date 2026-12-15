@@ -31,7 +31,8 @@ O "conte para a gente" liga ao canal de correção da [frente 03](03-rede-de-gen
 3. **O IBGE Cidades pode ser um dos dois**, como no nível principal, mas não os dois.
 4. **Lugar no mapa** segue as mesmas regras do nível principal (regras 6 e 7). Um lugar com fonte não muda o nível; só pesquisa muda.
 5. **Subir de nível.** Quando a cidade ganhar 2 trabalhos `pronto` sobre ela mesma (onda seguinte, segunda passada ou frente 03), passa ao nível principal: o aviso sai, o texto é reescrito a partir das pesquisas próprias e os trabalhos regionais continuam listados abaixo, como contexto.
-6. **Mesmo cuidado com temas sensíveis.** Pesquisas regionais tratam muito de terras indígenas, faxinais e conflitos agrários; a regra 7 vale igual.
+6. **Pesquisa técnica (D13, 15/12/2026).** Nos dois níveis, um trabalho de saúde, agrárias ou engenharia só conta se falar da cidade (território, população ou ambiente). Se a cidade for só o lugar de coleta ou de experimento, o trabalho fica no acervo com crédito, mas não conta. Critério em [13c](13c-plano-avaliacao-15-12.md), P3.
+7. **Mesmo cuidado com temas sensíveis.** Pesquisas regionais tratam muito de terras indígenas, faxinais e conflitos agrários; a regra 7 vale igual.
 
 ## O que muda nos dados
 
