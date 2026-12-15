@@ -27,8 +27,8 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 10 | Velocidade, SEO e comparativo contínuo | [10-velocidade-seo-comparativo.md](10-velocidade-seo-comparativo.md) | **concluída (8/8 LCP < 2,5 s, sitemapindex, Mapa Turismo 2026)** | #60–#62 |
 | 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados)** | #55 |
 | 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
-| 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **planejada (15/12/2026)** | este PR |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53 |
+| 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **planejada (15/12/2026), alinhada à série Higiene** | #81, #83, #88 |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53, #83 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos** | #73, #75 |
@@ -47,7 +47,7 @@ Para saber o que pode rodar junto, veja a tabela "Quem mexe em quê" na frente 1
 
 ### Daqui em diante (15/12/2026)
 
-7. Frente 13, na ordem do próprio arquivo: primeiro revisão e pesquisa (só leitura), depois os PRs de dados um por vez, depois o código, quando a higiene terminar. O passo que muda o nível das cidades segue a D12, decidida em 15/12/2026.
+7. Frente 13, na ordem do próprio arquivo: primeiro revisão e pesquisa (só leitura), depois os PRs de dados um por vez, depois o código (a série Higiene H1 a H8 terminou com o PR #87). O passo que muda o nível das cidades segue a D12, decidida em 15/12/2026.
 
 ## Decisões que são do Guilherme
 
@@ -103,4 +103,13 @@ Leitura dos dados depois das ondas 2 a 8, a pedido do Guilherme (*"na perspectiv
 - **Listas para conferir** em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/).
 - **D12**: o que fazer com cidade principal que perder a base na revisão. Decidida às 9h04: *"Segundo nível ou sai"*.
 - **Norte**: os números do dia saíram do glossário e ficam só em `00-estado-atual.md`.
+
+## O que mudou em 15/12/2026, 9h45
+
+Pedido do Guilherme: *"Reavalia o que tem entrado no te amo Paraná e unificar as suas considerações para o novo Norte de higiene"*.
+
+- **Norte**: a série Higiene H1 a H8 (PRs #78 a #87) passa a ser a referência para código, testes, CI e saneamento estrutural dos dados; onde um plano e ela tratarem do mesmo ponto, vale a higiene.
+- **Frente 13** alinhada: seção nova com o que a higiene já resolveu (Mandirituba, links da UEPG, "Oeste do Paraná", territórios, festas, fases nos textos, bases oficiais em `src/data/`, novas guardas no CI). Os passos de código não esperam mais nada.
+- **Listas** geradas de novo na `main` `eba1fc9`: lista 2c caiu de 146 para 142, lista 6 de 40 para 39 resumos, lista 3 subiu para 24 (a regra passou a pegar link para a raiz de um site, o mesmo tipo que a H6 corrigiu na UEPG).
+- **Números**: placar com 2.116 referências (629 `complementar`); frente 06 com as 21 ligações entre festas e pesquisas que ficaram depois da H6.
 
