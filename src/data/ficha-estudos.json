@@ -3224,18 +3224,13 @@
   "Querência do Norte": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Emília Bandeira Perissatto. Projetos de reforma agrária no noroeste do Paraná: disparidades estruturais e impactos locais (2009). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
-      "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2009-pdfs/Dissertacao_Emilia_Bandeira_Perissatto.pdf/at_download/file",
-      "nc": false,
-      "tx": "A dissertação analisa os impactos da reforma agrária no noroeste do Paraná, com foco nos assentamentos rurais e nas cooperativas ligadas ao MST. Perissatto escolheu Querência do Norte como…",
-      "cu": "Assentamentos são tema de leitura, sem ponto no mapa nem endereço. Reforma agrária é tema com visões diferentes; trabalhar com mais de uma fonte."
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Fábio da Silva Rodrigues, Eline G. de Oliveira Zioli, Evandro Luiz Gaffuri e Elisa Yoshie Ichikawa. \"Querência da morte\": o cotidiano de assentados e pré-assentados em Querência do Norte, Paraná (2021). Perspectivas em Diálogo: Revista de Educação e Sociedade (UFMS), v. 8, n. 18, p. 159-182.",
       "u": "https://periodicos.ufms.br/index.php/persdia/article/download/12742/9957",
       "nc": false,
       "tx": "O artigo usa nove entrevistas de história oral com moradores, ex-moradores e integrantes de assentamentos e pré-assentamentos de Querência do Norte. Os autores relatam que posseiros já eram…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível: violência e mortes em conflitos agrários. O título usa a expressão \"Querência da morte\"; explicar o contexto antes de usar com a turma. Sem ponto no mapa para assentamentos."
     },
     {
@@ -3243,7 +3238,30 @@
       "cr": "Marcelo Luiz Chicati, Marcos Rafael Nanni, Roney Berti Oliveira e Everson Cezar. Levantamento e caracterização dos solos em uma região de várzeas da APA das Ilhas e Várzeas do Rio Paraná (2009). Agropecuária Técnica (UFPB), v. 30, n. 2, p. 69-75.",
       "u": "https://periodicos.ufpb.br/index.php/at/article/view/3180",
       "nc": false,
-      "tx": "O estudo mapeou os solos das várzeas do município de Querência do Norte e as mudanças causadas pelas cheias. Os autores coletaram amostras da paisagem para análises físicas e químicas e…"
+      "tx": "O estudo mapeou os solos das várzeas do município de Querência do Norte e as mudanças causadas pelas cheias. Os autores coletaram amostras da paisagem para análises físicas e químicas e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Emília Bandeira Perissatto. Projetos de reforma agrária no noroeste do Paraná: disparidades estruturais e impactos locais (2009). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
+      "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2009-pdfs/Dissertacao_Emilia_Bandeira_Perissatto.pdf/at_download/file",
+      "nc": false,
+      "tx": "A dissertação analisa os impactos da reforma agrária no noroeste do Paraná, com foco nos assentamentos rurais e nas cooperativas ligadas ao MST. Perissatto escolheu Querência do Norte como…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
+      "cu": "Assentamentos são tema de leitura, sem ponto no mapa nem endereço. Reforma agrária é tema com visões diferentes; trabalhar com mais de uma fonte."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "IBGE. Querência do Norte, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/querenciadonorte.pdf",
+      "nc": false,
+      "tx": "O documento conta que, em meados de 1950, a Companhia Colonizadora Brasil-Paraná Loteamentos começou a vender lotes e formou o povoado. Os primeiros moradores vieram sobretudo do Rio Grande do…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Santa Cruz de Monte Castelo": [
