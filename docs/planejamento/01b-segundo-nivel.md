@@ -1,6 +1,6 @@
 # 01b · Segundo nível: a cidade pelas pesquisas da região
 
-Estado: código implementado em 14/12/2026 (PR #56 — campos `nivel`, `escopo`, `recorte`, `cidadesRegionais`, aviso fixo na página, contagens separadas e testes). Pronto para receber as levas regionais nas ondas da frente 01.
+Estado: **concluída em 15/12/2026** (código no PR #56; **24 municípios regionais** integrados nas Ondas 2 a 8 via PRs #67–#72 e #74, todos com aviso fixo, título específico, prova textual gravada e contagem separada em `resumo.cidadesRegionais`).
 
 ## Por que existe
 
