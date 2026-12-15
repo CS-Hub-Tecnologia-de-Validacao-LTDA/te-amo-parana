@@ -164,9 +164,24 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
     );
   }
 
-  for (const [cidade, val] of Object.entries(leituras)) {
-    assert.ok(val && typeof val === 'object' && typeof val.texto === 'string' && val.texto.trim().length >= 80, `Entrada inválida em leituras-cidades.json: ${cidade}`);
-    assert.ok(typeof val.pergunta === 'string' && val.pergunta.trim().length >= 20 && val.pergunta.trim().endsWith('?'), `Pergunta inválida em leituras-cidades.json: ${cidade}`);
+  for (const cid of rede.cidades) {
+    const val = leituras[cid.nome];
+    assert.ok(val && typeof val === 'object' && typeof val.texto === 'string' && val.texto.trim().length >= 80, `Cidade da rede sem texto em leituras-cidades.json: ${cid.nome}`);
+    assert.ok(typeof val.pergunta === 'string' && val.pergunta.trim().length >= 20 && val.pergunta.trim().endsWith('?'), `Cidade da rede sem pergunta em leituras-cidades.json: ${cid.nome}`);
+  }
+});
+
+test('Frente 01 (passo 2) e Frente 03 (passo 2): territorios-oficiais.json e nre-municipios.json cobrem 399/399 municípios', () => {
+  const municipios = new Set(lerJson('src/data/municipios.json').map((m) => m.nome));
+  const terr = lerJson('docs/planejamento/dados/territorios-oficiais.json');
+  const nres = lerJson('docs/planejamento/dados/nre-municipios.json');
+  const rede = lerJson('src/data/rede-parana.json');
+  const terrValidos = new Set(rede.territorios.map((t) => t.nome));
+  assert.equal(Object.keys(terr.municipios).length, 399);
+  assert.equal(Object.keys(nres.municipios).length, 399);
+  for (const m of municipios) {
+    assert.ok(terrValidos.has(terr.municipios[m]), `Território inválido para ${m}: ${terr.municipios[m]}`);
+    assert.ok(nres.municipios[m]?.nre && nres.municipios[m]?.url?.startsWith('https://'), `NRE inválido para ${m}`);
   }
 });
 
