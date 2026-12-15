@@ -4,19 +4,14 @@ Iretama,principal,3,"Ecoaventuras, Histórias e Sabores",5,sim,não
 General Carneiro,principal,4,Sul do Paraná,5,sim,não
 Astorga,principal,5,Encantos dos Ipês,5,sim,não
 Mandaguaçu,regional,5,Encantos dos Ipês,5,sim,não
-Santo Inácio,principal,5,Encantos dos Ipês,5,sim,não
 Tamarana,principal,5,Norte do Paraná,5,sim,não
 Matelândia,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,sim,não
-Serranópolis do Iguaçu,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,sim,não
 Capitão Leônidas Marques,principal,6,Riquezas do Oeste,5,sim,não
 Corbélia,principal,6,Riquezas do Oeste,5,sim,não
-Guaraniaçu,principal,6,Riquezas do Oeste,5,sim,não
 Nova Santa Rosa,principal,6,Riquezas do Oeste,5,sim,não
 Ampére,principal,6,Vales do Iguaçu,5,sim,não
-Chopinzinho,principal,6,Vales do Iguaçu,5,sim,não
 Realeza,principal,6,Vales do Iguaçu,5,sim,não
 Salto do Lontra,principal,6,Vales do Iguaçu,5,sim,não
-Santo Antônio do Sudoeste,principal,6,Vales do Iguaçu,5,sim,não
 Altônia,principal,8,Caminho das Águas,5,sim,não
 Douradina,principal,8,Caminho das Águas,5,sim,não
 Mariluz,principal,8,Caminho das Águas,5,sim,não
@@ -25,14 +20,11 @@ Altamira do Paraná,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Barbosa Ferraz,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Juranda,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Fernandes Pinheiro,principal,4,Terra dos Pinheirais,4,sim,não
-Jardim Olinda,principal,5,Encantos dos Ipês,4,sim,não
-Boa Ventura de São Roque,principal,5,"Entre Matas, Morros e Rios",4,sim,não
 Turvo,principal,5,"Entre Matas, Morros e Rios",4,sim,não
 São Jerônimo da Serra,principal,5,Norte do Paraná,4,sim,não
 Andirá,principal,5,Norte Pioneiro,4,sim,não
 Japira,regional,5,Norte Pioneiro,4,sim,não
 São Pedro do Ivaí,principal,5,Vale do Ivaí,4,sim,não
-Céu Azul,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,sim,não
 Santa Tereza do Oeste,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,sim,não
 Santa Terezinha de Itaipu,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,sim,não
 Boa Vista da Aparecida,principal,6,Riquezas do Oeste,4,sim,não
@@ -44,8 +36,6 @@ Nova Prata do Iguaçu,principal,6,Vales do Iguaçu,4,sim,não
 Santa Izabel do Oeste,principal,6,Vales do Iguaçu,4,sim,não
 Verê,principal,6,Vales do Iguaçu,4,sim,não
 Campina Grande do Sul,principal,7,Rotas do Pinhão,4,sim,não
-Campo Magro,principal,7,Rotas do Pinhão,4,sim,não
-Tijucas do Sul,principal,7,Rotas do Pinhão,4,sim,não
 Brasilândia do Sul,regional,8,Caminho das Águas,4,sim,não
 Cafezal do Sul,principal,8,Caminho das Águas,4,sim,não
 São Jorge do Patrocínio,principal,8,Caminho das Águas,4,sim,não
@@ -58,16 +48,13 @@ Ortigueira,principal,2,Campos Gerais,3,sim,não
 Araruna,principal,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Campina da Lagoa,regional,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Iguaraçu,principal,5,Encantos dos Ipês,3,sim,não
-Ivatuba,principal,5,Encantos dos Ipês,3,sim,não
 Nova Tebas,principal,5,"Entre Matas, Morros e Rios",3,sim,não
-Virmond,principal,5,"Entre Matas, Morros e Rios",3,sim,não
 Leópolis,principal,5,Norte do Paraná,3,sim,não
 Miraselva,regional,5,Norte do Paraná,3,sim,não
 Barra do Jacaré,regional,5,Norte Pioneiro,3,sim,não
 Jaboti,principal,5,Norte Pioneiro,3,sim,não
 Nova Aurora,principal,6,Riquezas do Oeste,3,sim,não
 Renascença,principal,6,Vales do Iguaçu,3,sim,não
-Reserva do Iguaçu,principal,6,Vales do Iguaçu,3,sim,não
 Salgado Filho,principal,6,Vales do Iguaçu,3,sim,não
 São João,principal,6,Vales do Iguaçu,3,sim,não
 Saudade do Iguaçu,principal,6,Vales do Iguaçu,3,sim,não

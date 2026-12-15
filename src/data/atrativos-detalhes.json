@@ -5658,5 +5658,279 @@
     ],
     "conferidoEm": "2026-12-14",
     "conferidoRef": "PR #45"
+  },
+  "bvs-museu-farinheira": {
+    "porQueVisitar": "O espaço dialoga com a memória comunitária estudada por Éder Dias do Nascimento (UNESP, 2019) sobre a história pública em Boa Ventura de São Roque e com a trajetória da agricultura familiar local analisada por Daniel Fritsch (UFSM, 2025).",
+    "voceSabia": "O município originou-se de famílias saídas da Colônia Tereza, fundada por volta de 1847 no vale do rio Ivaí, segundo o histórico do IBGE.",
+    "dicaPratica": "Confirme a abertura e o agendamento de turmas com a Secretaria de Cultura do município antes do deslocamento.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694879, oriundo do Cadastro Nacional de Museus / Ibram). Horários, gratuidade e condições de acessibilidade aguardam confirmação da prefeitura.",
+    "fontes": [
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Municipal Parque da Farinheira (Q56694879)",
+        "url": "https://www.wikidata.org/wiki/Q56694879"
+      },
+      {
+        "label": "Éder Dias do Nascimento. “Boa Ventura de São Roque is like this” virtual community: a history made by the public (2019). UNESP.",
+        "url": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/view/1349"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "cmg-museu-do-lixo": {
+    "porQueVisitar": "O tema do museu conversa diretamente com a dissertação de Francielle da Silva de Lima (UTFPR, 2013), que desenvolveu estratégias de educação ambiental sobre resíduos sólidos com turmas do ensino fundamental de Campo Magro.",
+    "voceSabia": "O espaço fica às margens da Estrada do Cerne, antiga ligação histórica entre Curitiba e o Norte do Paraná.",
+    "dicaPratica": "Antes da visita com a escola, consulte a prefeitura de Campo Magro para confirmar horários atuais e disponibilidade de mediação.",
+    "situacaoConferencia": "Nome, endereço, ano de fundação (1994) e coordenadas conferidos no registro Wikidata (Q56694329) e verbete da Wikipédia em português com referência ao cadastro do Ibram. Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Campo Magro",
+        "url": "https://www.campomagro.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu do Lixo que não é lixo (Q56694329)",
+        "url": "https://www.wikidata.org/wiki/Q56694329"
+      },
+      {
+        "label": "Francielle da Silva de Lima. Estratégias de educação ambiental em duas escolas municipais de Campo Magro - PR (2013). UTFPR.",
+        "url": "https://repositorio.utfpr.edu.br/handle/1/995"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "chp-museu-historico": {
+    "porQueVisitar": "Ajuda a situar a formação territorial de Chopinzinho, tema abordado na pesquisa de Roseli Teresinha Lorenzett Faria (UNIOESTE, 2022) sobre o histórico litígio de limites entre São João e Chopinzinho.",
+    "voceSabia": "Segundo o histórico do IBGE, Chopinzinho teve origem na antiga Colônia Militar Coronel Santiago Dantas, no Sudoeste paranaense.",
+    "dicaPratica": "Consulte a Prefeitura de Chopinzinho antes da visita para confirmar o horário de atendimento e agendamento escolar.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694512, oriundo do Cadastro Nacional de Museus / Ibram). Horários, gratuidade e acessibilidade aguardam confirmação da prefeitura.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Chopinzinho",
+        "url": "https://www.chopinzinho.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Histórico de Chopinzinho (Q56694512)",
+        "url": "https://www.wikidata.org/wiki/Q56694512"
+      },
+      {
+        "label": "Roseli Teresinha Lorenzett Faria. Litígio territorial entre os municípios de São João e Chopinzinho, sudoeste do Paraná (2022). UNIOESTE.",
+        "url": "https://tede.unioeste.br/handle/tede/5855"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "caz-museu-manuel-gomez": {
+    "porQueVisitar": "Permite aproximar estudantes da memória da colonização de Céu Azul iniciada em 1952 e das políticas públicas municipais analisadas nas dissertações da UNIOESTE sobre o município.",
+    "voceSabia": "Céu Azul integra o entorno do Parque Nacional do Iguaçu e tem formação ligada a migrantes do Rio Grande do Sul e de Santa Catarina, conforme o histórico do IBGE.",
+    "dicaPratica": "Antes de visitar com a turma, confirme o horário de funcionamento e o acesso junto à Prefeitura de Céu Azul.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694869, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Céu Azul",
+        "url": "https://ceuazul.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Municipal Manuel Gomez Filho (Q56694869)",
+        "url": "https://www.wikidata.org/wiki/Q56694869"
+      },
+      {
+        "label": "Daiana Cristina Luhm. Política de valorização dos profissionais da educação: dimensões do financiamento da educação básica no município de Céu Azul no Paraná (2009-2016) (2017). UNIOESTE.",
+        "url": "https://tede.unioeste.br/handle/tede/3885"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "gua-museu-historico": {
+    "porQueVisitar": "A visita ajuda a conectar a memória urbana de Guaraniaçu com a agricultura familiar e as agroindústrias rurais do município estudadas por Sergio Luiz Salvadori (UNIOESTE, 2019).",
+    "voceSabia": "Guaraniaçu situa-se no corredor da BR-277 entre o Centro-Sul e o Oeste do Paraná, reunindo forte presença da agricultura familiar.",
+    "dicaPratica": "Confirme dias e horários de visitação no portal oficial do município antes de sair.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694635, oriundo do Cadastro Nacional de Museus / Ibram). Horários, gratuidade e acessibilidade aguardam confirmação da prefeitura.",
+    "fontes": [
+      {
+        "label": "Portal do Município de Guaraniaçu",
+        "url": "https://guaraniacu.atende.net/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Histórico Municipal de Guaraniaçu (Q56694635)",
+        "url": "https://www.wikidata.org/wiki/Q56694635"
+      },
+      {
+        "label": "Sergio Luiz Salvadori. Potencial turístico de agroindústrias familiares como opção de desenvolvimento rural sustentável no município de Guaraniaçu/PR (2019). UNIOESTE.",
+        "url": "https://tede.unioeste.br/handle/tede/4568"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "ivt-casa-da-memoria": {
+    "porQueVisitar": "Relaciona-se diretamente com os estudos de Sandra de Cássia Araújo Pelegrini (2014) sobre a memória visual no espaço público de Ivatuba e de João Paulo Pacheco Rodrigues (2020) sobre o discurso do pioneirismo no município.",
+    "voceSabia": "As pesquisas sobre Ivatuba mostram como fotografias, placas comemorativas e murais urbanos ajudam a ler a história da cidade para além das versões oficiais.",
+    "dicaPratica": "Consulte a Prefeitura de Ivatuba antes de visitar para confirmar horários de abertura e agendamento para escolas.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56693229, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação da prefeitura.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Ivatuba",
+        "url": "https://www.ivatuba.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Casa da Memória de Ivatuba (Q56693229)",
+        "url": "https://www.wikidata.org/wiki/Q56693229"
+      },
+      {
+        "label": "Sandra de Cássia Araújo Pelegrini. Imagens de Ivatuba/Paraná: arte pública como cúmplice (2014). Revista de História Regional.",
+        "url": "https://doi.org/10.5212/rev.hist.reg.v.19i1.0005"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "jol-casa-da-cultura": {
+    "porQueVisitar": "Oferece ponto de encontro público para trabalhar em sala a organização urbana de municípios de pequeno porte, tema da dissertação de Osmani Jurandyr Vicente Junior (UEL, 2024) sobre Jardim Olinda.",
+    "voceSabia": "Jardim Olinda fica na divisa norte do Paraná junto ao rio Paranapanema e figura entre os municípios de menor população do estado.",
+    "dicaPratica": "Antes da visita, confirme o horário de atendimento na Prefeitura Municipal de Jardim Olinda.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56693212, oriundo do Cadastro Nacional de Museus / Ibram). Horários, gratuidade e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Jardim Olinda",
+        "url": "https://www.jardimolinda.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Casa da Cultura José Gonçalves de Queiroz (Q56693212)",
+        "url": "https://www.wikidata.org/wiki/Q56693212"
+      },
+      {
+        "label": "Osmani Jurandyr Vicente Junior. Análise do impacto do plano diretor em municípios com pouca população: Jardim Olinda e Novo Itacolomi - PR (2024). UEL.",
+        "url": "https://repositorio.uel.br/items/ae1ed2a9-50ed-4f41-82b5-ee4a22b0a5e6"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "rig-museu-regional-iguacu": {
+    "porQueVisitar": "Permite estudar a história do médio rio Iguaçu, das grandes obras hidrelétricas na bacia e das transformações territoriais em Reserva do Iguaçu.",
+    "voceSabia": "O museu está instalado na Vila Residencial construída junto à Usina Hidrelétrica Governador Ney Aminthas de Barros Braga (Usina Segredo), no médio rio Iguaçu.",
+    "dicaPratica": "Confirme previamente horários, regras de acesso à Vila Copel e agendamento de grupos junto ao município ou à gestão do museu.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694965, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Reserva do Iguaçu",
+        "url": "https://www.reservadoiguacu.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Regional do Iguaçu (Q56694965)",
+        "url": "https://www.wikidata.org/wiki/Q56694965"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "sas-museu-municipal": {
+    "porQueVisitar": "A visita ajuda a contextualizar o cotidiano e as identidades da fronteira entre Santo Antônio do Sudoeste (Brasil) e San Antonio (Argentina), estudados por Marilce Auxiliadora Mari (UNIOESTE, 2016).",
+    "voceSabia": "Santo Antônio do Sudoeste faz fronteira direta com San Antonio, na província argentina de Misiones, tema recorrente nas pesquisas da UNIOESTE sobre a região.",
+    "dicaPratica": "Antes da visita com a turma, confirme o horário de abertura junto ao setor de cultura do município.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694886, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Municipal de Santo Antônio do Sudoeste (Q56694886)",
+        "url": "https://www.wikidata.org/wiki/Q56694886"
+      },
+      {
+        "label": "Marilce Auxiliadora Mari. Santo Antonio do Sudoeste no Brasil e San Antonio na Argentina: identidade e identificações (2016). UNIOESTE.",
+        "url": "https://tede.unioeste.br/handle/tede/3017"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "sin-museu-historico": {
+    "porQueVisitar": "Permite conhecer no centro urbano de Santo Inácio a trajetória estudada por Paulo Henrique Martinez (2011) sobre os povos Guarani e a Redução Jesuítica de Santo Inácio, sem expor sítios arqueológicos sensíveis à visitação descontrolada.",
+    "voceSabia": "Santo Inácio fica na margem sul do rio Paranapanema e tem relevância histórica no estudo das reduções jesuíticas e da ocupação indígena na antiga Província do Guairá.",
+    "dicaPratica": "Confirme horários e regras de mediação com a Prefeitura de Santo Inácio antes de organizar a visita escolar.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694546, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Santo Inácio",
+        "url": "https://www.santoinacio.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Histórico de Santo Inácio (Q56694546)",
+        "url": "https://www.wikidata.org/wiki/Q56694546"
+      },
+      {
+        "label": "Paulo Henrique Martinez. Redução Jesuítica de Santo Inácio (2011). Patrimônio e Memória (UNESP).",
+        "url": "https://seer.assis.unesp.br/index.php/pem/pt_BR/article/view/3785"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "ser-museu-edson-bloemer": {
+    "porQueVisitar": "O próprio museu é tema da dissertação de Rosângela Daiana dos Santos (UFRRJ, 2022), que propõe ações de educação patrimonial para aproximar a comunidade e as escolas da trajetória histórica de Serranópolis do Iguaçu.",
+    "voceSabia": "Serranópolis do Iguaçu emancipou-se de Medianeira em 1995 a partir da união das localidades de Flor da Serra e Jardinópolis, onde fica o museu.",
+    "dicaPratica": "Consulte a Prefeitura de Serranópolis do Iguaçu antes da visita para confirmar horários de funcionamento e visitas escolares.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56694849, oriundo do Cadastro Nacional de Museus / Ibram) e citados na dissertação de Santos (UFRRJ, 2022). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Município de Serranópolis do Iguaçu",
+        "url": "https://www.serranopolis.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Museu Municipal Edson Bloemer (Q56694849)",
+        "url": "https://www.wikidata.org/wiki/Q56694849"
+      },
+      {
+        "label": "Rosângela Daiana dos Santos. Educação Patrimonial: buscando a ressignificação do Museu Municipal de Serranópolis do Iguaçu (PR) (2022). UFRRJ.",
+        "url": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_29385b1e83f7218e18f8bf0074900758"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "tjs-museu-sergius-erdely": {
+    "porQueVisitar": "Integra a paisagem rural de Tijucas do Sul — estudada por Talita Matucheski (2022) e pelos inventários de avifauna da Serra do Cabral — a um equipamento público de artes visuais.",
+    "voceSabia": "O município de Tijucas do Sul combina áreas de Mata Atlântica e Floresta com Araucária, onde levantamentos ornitológicos registraram mais de duzentas espécies de aves.",
+    "dicaPratica": "Confirme dias, horários de abertura e condições da estrada rural junto à Prefeitura de Tijucas do Sul antes da visita.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q111923513). Horários, entrada e condições de acessibilidade aguardam confirmação da prefeitura.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Tijucas do Sul",
+        "url": "https://www.tijucasdosul.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata — Museu de Arte Sergius Erdely (Q111923513)",
+        "url": "https://www.wikidata.org/wiki/Q111923513"
+      },
+      {
+        "label": "Talita Matucheski. Cabanas de refúgio: acomodações sustentáveis em Tijucas do Sul/PR (2022). Ânima.",
+        "url": "https://repositorio.animaeducacao.com.br/handle/ANIMA/29530"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
+  },
+  "vir-casa-da-memoria": {
+    "porQueVisitar": "Dialoga com as pesquisas de Adriana de Jesus Scholtz (UFFS, 2014; UNIOESTE, 2022) sobre identidade, bilinguismo português-polonês e memória comunitária em Virmond.",
+    "voceSabia": "Os estudos linguísticos sobre Virmond mostram como a língua polonesa atravessou gerações e passou de estigma a marca de orgulho comunitário.",
+    "dicaPratica": "Antes de visitar com estudantes, confirme o funcionamento da Casa da Memória junto à Prefeitura de Virmond.",
+    "situacaoConferencia": "Nome, endereço e coordenadas conferidos no registro Wikidata (Q56695320, oriundo do Cadastro Nacional de Museus / Ibram). Horários, entrada e acessibilidade aguardam confirmação oficial.",
+    "fontes": [
+      {
+        "label": "Prefeitura Municipal de Virmond",
+        "url": "https://www.virmond.pr.gov.br/"
+      },
+      {
+        "label": "Wikidata / Cadastro Museológico — Casa da Memória de Virmond (Q56695320)",
+        "url": "https://www.wikidata.org/wiki/Q56695320"
+      },
+      {
+        "label": "Adriana de Jesus Scholtz. De polacos a poloneses, de problema a orgulho: trajetória das atitudes e crenças linguísticas em Virmond/PR (2022). UNIOESTE.",
+        "url": "https://tede.unioeste.br/handle/tede/6293"
+      }
+    ],
+    "conferidoEm": "2026-12-15",
+    "conferidoRef": "PR #124"
   }
 }

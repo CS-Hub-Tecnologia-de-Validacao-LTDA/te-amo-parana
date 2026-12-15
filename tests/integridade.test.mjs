@@ -74,9 +74,9 @@ const LICENCAS_PERMITIDAS = new Set([
   'CC BY-SA 4.0',
 ]);
 
-test('catálogo do Paraná v2.2 possui 322 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 108 cidades e detalhes lazy 1:1', () => {
-  assert.equal(atrativos.length, 322);
-  assert.equal(Object.keys(atrativosDetalhes).length, 322, 'atrativos-detalhes.json deve ter entrada 1:1 para os 322 lugares');
+test('catálogo do Paraná v2.2 possui 335 atrativos nos 9 eixos territoriais (cores distintas), 7 categorias, 121 cidades e detalhes lazy 1:1', () => {
+  assert.equal(atrativos.length, 335);
+  assert.equal(Object.keys(atrativosDetalhes).length, 335, 'atrativos-detalhes.json deve ter entrada 1:1 para os 335 lugares');
   assert.equal(regioes.length, 9);
   assert.equal(categorias.length, 7);
   assert.equal(ods.length, 7, 'Devem existir 7 ODS unificados (incluindo ODS 4 e ODS 17)');
@@ -127,7 +127,7 @@ test('catálogo do Paraná v2.2 possui 322 atrativos nos 9 eixos territoriais (c
     assert.ok(det.voceSabia && det.voceSabia.length >= 25, `voceSabia ausente nos detalhes de ${a.id}`);
   }
 
-  assert.equal(cidades.size, 108, `Esperadas 108 cidades, encontradas ${cidades.size}`);
+  assert.equal(cidades.size, 121, `Esperadas 121 cidades, encontradas ${cidades.size}`);
   for (const cid of [
     'Curitiba', 'Londrina', 'Maringá', 'Ponta Grossa', 'Cascavel', 'São José dos Pinhais', 'Foz do Iguaçu', 'Colombo', 'Guarapuava', 'Fazenda Rio Grande',
     'Paranaguá', 'Antonina', 'Morretes', 'Guaraqueçaba', 'Lapa', 'Palmeira', 'Carambeí', 'Castro', 'Tibagi',

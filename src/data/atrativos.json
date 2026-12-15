@@ -9203,5 +9203,355 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "bvs-museu-farinheira",
+    "nome": "Museu Municipal Parque da Farinheira",
+    "nomeCurto": "Museu da Farinheira",
+    "cidade": "Boa Ventura de São Roque",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.62811,
+      -24.86928
+    ],
+    "endereco": "Avenida Dalzotto, 1000, Centro — Boa Ventura de São Roque (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu municipal situado no Parque da Farinheira, no centro de Boa Ventura de São Roque, registrado no cadastro museológico (Wikidata Q56694879) como espaço público de guarda da memória local.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "cmg-museu-do-lixo",
+    "nome": "Museu do Lixo que não é lixo",
+    "nomeCurto": "Museu do Lixo",
+    "cidade": "Campo Magro",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "cultura",
+    "coords": [
+      -49.45058,
+      -25.36917
+    ],
+    "endereco": "Estrada do Cerne, km 21,5, Centro — Campo Magro (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "1994",
+    "resumo": "Museu dedicado à educação ambiental e ao reaproveitamento de materiais na Estrada do Cerne, em Campo Magro, registrado no cadastro museológico (Wikidata Q56694329) com fundação indicada em 1994.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11",
+      "ODS12"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.campomagro.pr.gov.br/"
+  },
+  {
+    "id": "chp-museu-historico",
+    "nome": "Museu Histórico de Chopinzinho",
+    "nomeCurto": "Museu de Chopinzinho",
+    "cidade": "Chopinzinho",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.5178,
+      -25.85203
+    ],
+    "endereco": "Avenida XV de Novembro, s/n, Centro — Chopinzinho (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu público localizado na Avenida XV de Novembro, no centro de Chopinzinho, registrado no cadastro museológico (Wikidata Q56694512) como equipamento de memória histórica do Sudoeste do Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.chopinzinho.pr.gov.br/"
+  },
+  {
+    "id": "caz-museu-manuel-gomez",
+    "nome": "Museu Municipal Manuel Gomez Filho",
+    "nomeCurto": "Museu Manuel Gomez Filho",
+    "cidade": "Céu Azul",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -53.84199,
+      -25.14935
+    ],
+    "endereco": "Rua Daniel Muraro, 854, Centro — Céu Azul (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu municipal situado na Rua Daniel Muraro, no centro de Céu Azul, registrado no cadastro museológico (Wikidata Q56694869) como espaço público de preservação da memória da cidade no Oeste paranaense.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://ceuazul.pr.gov.br/"
+  },
+  {
+    "id": "gua-museu-historico",
+    "nome": "Museu Histórico Municipal de Guaraniaçu",
+    "nomeCurto": "Museu de Guaraniaçu",
+    "cidade": "Guaraniaçu",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.87604,
+      -25.0973
+    ],
+    "endereco": "Avenida Ivan Ferreira do Amaral, 419, Centro — Guaraniaçu (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu público instalado na Avenida Ivan Ferreira do Amaral, no centro de Guaraniaçu, registrado no cadastro museológico (Wikidata Q56694635) como referência de história municipal no Oeste do Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://guaraniacu.atende.net/"
+  },
+  {
+    "id": "ivt-casa-da-memoria",
+    "nome": "Casa da Memória de Ivatuba",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "Ivatuba",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -52.22077,
+      -23.6192
+    ],
+    "endereco": "Rua Edivaldo Labatut, s/n, Centro — Ivatuba (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Espaço museológico municipal na Rua Edivaldo Labatut, em Ivatuba, registrado no cadastro museológico (Wikidata Q56693229) para preservação da história e da memória visual da cidade.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.ivatuba.pr.gov.br/"
+  },
+  {
+    "id": "jol-casa-da-cultura",
+    "nome": "Casa da Cultura José Gonçalves de Queiroz",
+    "nomeCurto": "Casa da Cultura",
+    "cidade": "Jardim Olinda",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -52.03438,
+      -22.54962
+    ],
+    "endereco": "Avenida Tiradentes, 206, Centro — Jardim Olinda (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Casa da Cultura e espaço museológico municipal na Avenida Tiradentes, no centro de Jardim Olinda, registrado no cadastro museológico (Wikidata Q56693212) junto ao extremo norte paranaense.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.jardimolinda.pr.gov.br/"
+  },
+  {
+    "id": "rig-museu-regional-iguacu",
+    "nome": "Museu Regional do Iguaçu",
+    "nomeCurto": "Museu Regional do Iguaçu",
+    "cidade": "Reserva do Iguaçu",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -52.02825,
+      -25.83592
+    ],
+    "endereco": "Vila Residencial da UHE Gov. Ney Aminthas de Barros Braga (Vila Copel), s/n — Reserva do Iguaçu (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu regional instalado na Vila Residencial da Usina Governador Ney Aminthas de Barros Braga (Vila Copel), em Reserva do Iguaçu, registrado no cadastro museológico (Wikidata Q56694965).",
+    "horarios": "Confirmar horários com a prefeitura ou gestão do museu antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.reservadoiguacu.pr.gov.br/"
+  },
+  {
+    "id": "sas-museu-municipal",
+    "nome": "Museu Municipal de Santo Antônio do Sudoeste",
+    "nomeCurto": "Museu Municipal",
+    "cidade": "Santo Antônio do Sudoeste",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -53.72562,
+      -26.07418
+    ],
+    "endereco": "Praça Percy Schreiner, 487, Centro — Santo Antônio do Sudoeste (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu municipal na Praça Percy Schreiner, no centro de Santo Antônio do Sudoeste, registrado no cadastro museológico (Wikidata Q56694886) na faixa de fronteira seca entre o Brasil e a Argentina.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico"
+  },
+  {
+    "id": "sin-museu-historico",
+    "nome": "Museu Histórico de Santo Inácio",
+    "nomeCurto": "Museu de Santo Inácio",
+    "cidade": "Santo Inácio",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -51.78996,
+      -22.69729
+    ],
+    "endereco": "Rua Marcelino Alves Alcântara, 337, Centro — Santo Inácio (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu municipal no centro urbano de Santo Inácio, registrado no cadastro museológico (Wikidata Q56694546), que serve de porta pública para o estudo da história local e da antiga Redução Jesuítica de Santo Inácio.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.santoinacio.pr.gov.br/"
+  },
+  {
+    "id": "ser-museu-edson-bloemer",
+    "nome": "Museu Municipal Edson Bloemer",
+    "nomeCurto": "Museu Edson Bloemer",
+    "cidade": "Serranópolis do Iguaçu",
+    "regiao": "eixo-6-oeste-fronteira",
+    "categoria": "cultura",
+    "coords": [
+      -54.05234,
+      -25.38039
+    ],
+    "endereco": "Avenida Independência, s/n, Jardinópolis — Serranópolis do Iguaçu (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Museu municipal situado em Jardinópolis, em Serranópolis do Iguaçu, registrado no cadastro museológico (Wikidata Q56694849) e objeto de pesquisa de mestrado em educação patrimonial sobre seu uso público com a comunidade.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.serranopolis.pr.gov.br/"
+  },
+  {
+    "id": "tjs-museu-sergius-erdely",
+    "nome": "Museu de Arte Sergius Erdely",
+    "nomeCurto": "Museu Sergius Erdely",
+    "cidade": "Tijucas do Sul",
+    "regiao": "eixo-7-grande-curitiba",
+    "categoria": "cultura",
+    "coords": [
+      -49.22383,
+      -25.95454
+    ],
+    "endereco": "Espaço Municipal Sergius Erdelyi — Estrada São Marcelino Champagnat, s/n, Lagoa — Tijucas do Sul (endereço e coordenadas via Wikidata)",
+    "anoMarco": "",
+    "resumo": "Espaço municipal de arte na localidade da Lagoa, em Tijucas do Sul, registrado no Wikidata (Q111923513) como museu dedicado à obra e à memória artística ligada ao município na Região Metropolitana de Curitiba.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "1h",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.tijucasdosul.pr.gov.br/"
+  },
+  {
+    "id": "vir-casa-da-memoria",
+    "nome": "Casa da Memória de Virmond",
+    "nomeCurto": "Casa da Memória",
+    "cidade": "Virmond",
+    "regiao": "eixo-5-norte-cafe",
+    "categoria": "cultura",
+    "coords": [
+      -52.19922,
+      -25.38339
+    ],
+    "endereco": "Avenida XV de Novembro, s/n, Praça Central — Virmond (endereço e coordenadas via Wikidata / Ibram)",
+    "anoMarco": "",
+    "resumo": "Espaço municipal de memória localizado na Praça Central de Virmond, registrado no cadastro museológico (Wikidata Q56695320) em município marcado pela herança cultural e linguística polonesa no Paraná.",
+    "horarios": "Confirmar horários com a prefeitura antes de ir.",
+    "tempoVisita": "45 min",
+    "acesso": "Confirmar com a prefeitura",
+    "momentos": [
+      "chuva"
+    ],
+    "ods": [
+      "ODS4",
+      "ODS11"
+    ],
+    "curadoria": "patrimonio-publico",
+    "linkOficial": "https://www.virmond.pr.gov.br/"
   }
 ]

@@ -5,7 +5,7 @@
     "cidadesRegionais": 48,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 108,
+    "cidadesNoMapa": 121,
     "trabalhos": 1959,
     "vinculos": 2190,
     "pronto": 1376,
@@ -1142,14 +1142,14 @@
       "nome": "Ivatuba",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 3
     },
     {
       "nome": "Jardim Olinda",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 4
     },
     {
@@ -1235,7 +1235,7 @@
       "nome": "Santo Inácio",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 5
     },
     {
@@ -1263,7 +1263,7 @@
       "nome": "Boa Ventura de São Roque",
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 4
     },
     {
@@ -1342,7 +1342,7 @@
       "nome": "Virmond",
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 3
     },
     {
@@ -1814,7 +1814,7 @@
       "nome": "Céu Azul",
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 4
     },
     {
@@ -1940,7 +1940,7 @@
       "nome": "Serranópolis do Iguaçu",
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 5
     },
     {
@@ -2061,7 +2061,7 @@
       "nome": "Guaraniaçu",
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 5
     },
     {
@@ -2249,7 +2249,7 @@
       "nome": "Chopinzinho",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 5
     },
     {
@@ -2427,7 +2427,7 @@
       "nome": "Reserva do Iguaçu",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 3
     },
     {
@@ -2462,7 +2462,7 @@
       "nome": "Santo Antônio do Sudoeste",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 5
     },
     {
@@ -2568,7 +2568,7 @@
       "nome": "Campo Magro",
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 4
     },
     {
@@ -2680,7 +2680,7 @@
       "nome": "Tijucas do Sul",
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
-      "noMapa": false,
+      "noMapa": true,
       "trabalhos": 4
     },
     {
