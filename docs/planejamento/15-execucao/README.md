@@ -29,7 +29,7 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 | T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | aberta |
 | T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | aberta |
 | T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | aberta |
-| T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | aberta |
+| T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | rascunho em `docs/artigo/metodologia-rascunho.md` (números de 15/12; pendências listadas no fim) |
 | T15.13 | Pacote da leitura humana | amostra de cerca de 60 fichas e roteiro em `docs/leitura-humana/` | espera P3 e P4 |
 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | aberta |
 | T15.15 | Piloto modo B | parecer de ética e termos | bloqueada D20 |
