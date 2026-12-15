@@ -24,18 +24,20 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 ## O que ainda é do Guilherme
 
-As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
+As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11), o que fazer com cidade principal que perder a base na revisão da frente 13 (D12) e qualquer envio externo de e-mail (regra 17).
 
 ## Palavras com um sentido só
 
+Os números de cada palavra mudam a cada onda e ficam só em [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md) e no [placar](planejamento/placar.md).
+
 | Palavra | Sentido |
 |---|---|
-| `pronto` | Trabalho com `s: "pronto"` em `eixos-escola.json`: lido, e o objeto é o município (ou a região, no segundo nível). É o que conta para uma cidade entrar e o que sustenta o texto. Hoje são 511. |
-| `complementar` | Leitura a mais, com crédito. Não conta para a entrada. Hoje são 619. |
-| `conferir` | Ainda não lido o bastante. Não aparece como base de texto. Hoje são 185. |
-| `restricao` | Dados divergentes entre fontes; aparece com ressalva. Hoje são 13. |
-| Cidade da rede | Município com página própria (`rede-parana.json`). Hoje são 145. |
-| Cidade no mapa | Cidade da rede com pelo menos um lugar com ponto (`noMapa: true`). Hoje são 108. |
+| `pronto` | Trabalho com `s: "pronto"` em `eixos-escola.json`: lido, e o objeto é o município (ou a região, no segundo nível). É o que conta para uma cidade entrar e o que sustenta o texto. |
+| `complementar` | Leitura a mais, com crédito. Não conta para a entrada. |
+| `conferir` | Ainda não lido o bastante. Não aparece como base de texto. |
+| `restricao` | Dados divergentes entre fontes; aparece com ressalva. |
+| Cidade da rede | Município com página própria (`rede-parana.json`). |
+| Cidade no mapa | Cidade da rede com pelo menos um lugar com ponto (`noMapa: true`). |
 | Nível principal / segundo nível | Ver item 3 acima. |
 | Onda | Um lote de municípios pesquisados, revisados e integrados num PR (frente 01). Substitui a antiga ideia de "fases" por eixo. |
 | Conferido | Palavra a usar no site para o que foi checado na fonte. As palavras proibidas estão na regra 8. |
@@ -48,7 +50,7 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 
 | Dizia | Onde aparecia | Vale agora |
 |---|---|---|
-| "Implantação por fases": Fase 1 nos Eixos 5 e 2, Fases 2 a 4 nos outros | README antigo; no site, painel "Para a escola", portfólio para COMTURs, selo das páginas de eixo e campo `fase` nos dados | A rede cresce por ondas de pesquisa em todos os eixos (frente 01). Os textos do site estão na [frente 11](planejamento/11-pendencias-herdadas.md), item 18, para um PR de site |
+| "Implantação por fases": Fase 1 nos Eixos 5 e 2, Fases 2 a 4 nos outros | README antigo; no site, painel "Para a escola", portfólio para COMTURs, selo das páginas de eixo e campo `fase` nos dados | A rede cresce por ondas de pesquisa em todos os eixos (frente 01). Os textos do site foram tratados na [frente 11](planejamento/11-pendencias-herdadas.md), item 18. Em 15/12/2026 ainda restavam os campos `fase` e `papel` em `rede-parana.json` e o campo `f` ("Fase 1" a "Depois") nos trabalhos, exibido no painel da escola; a retirada está na [frente 13](planejamento/13-qualidade-dos-dados.md), passos 13 e 14 |
 | "As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas" | No site, painel "Para a escola" | Cada município entra pelas próprias pesquisas ou pelas da região |
 | Cidade nova entra "com um lugar de leitura por cidade" | README antigo ("Rede ampliada") | Lugar no mapa é extra; a cidade entra pela pesquisa |
 | "Domínio oficial: teamoparana.com.br" | README antigo | `https://ncs.org.br/te-amo-parana/` |

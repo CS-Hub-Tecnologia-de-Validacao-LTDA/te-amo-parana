@@ -23,6 +23,11 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01, 
 | Velocidade no celular (LCP 4G) | não medida | **8/8 páginas < 2,5 s** (652 ms a 2.496 ms; CLS ≤ 0,0155 — `medicoes/velocidade-2026-12-15.md`) | abaixo de 2,5 s nas 8 páginas | comparativo no Drive (`comparativo-2026-12-15.md`) | Chrome headless mobile 4G, 3 rodadas | 10 |
 | Links de fonte quebrados (`404`/`410`) | não medido | **1,45%** (36 de 2.489 URLs únicas — `medicoes/links-2026-12-15.md`) | menos de 2% | não se aplica | frente 12, passo 7 | 12 |
 | Correções recebidas e aplicadas com crédito | 5 respostas em 14/12/2026 | **6 fichas com `confirmadoPor`** + `/quem-ajuda/` + canal `mailto:contato@ncs.org.br` + listas internas de prefeituras (313 portais / 182 e-mails) e autores (1.029 trabalhos) no Drive | crescer (envios mediante aprovação do Guilherme — Regra 17) | não têm | registro da frente 03 | 03 |
+| Cidades principais com só 1 pesquisa própria (fora o IBGE) | não medido | **98** (`dados/qualidade-2026-12-15/01-…`) | diminuir a cada onda | não se aplica | frente 13, passo 20 | 13 |
+| Trabalhos `pronto` sem `escopo` | não medido | **493** | 0 | não se aplica | frente 13, passo 20 | 13 |
+| Créditos com link que não leva ao trabalho, ou sem link | não medido | **23** | 0 | não se aplica | frente 13, passo 20 | 13 |
+| Frases de leitura com gênero adivinhado | não medido | **24** | 0 | não se aplica | frente 13, passo 20 | 13 |
+| Leituras que abrem com o IBGE | não medido | **115 de 381 (30%)** | no máximo 10% | os portais do estado abrem pelo histórico oficial | frente 13, passo 20 | 13 |
 | Uso do site | não medido | **Contador agregado sem cookies/PII** (`src/lib/usoNcs.ts` → Relato de Impacto NCS, D8) | acompanhamento contínuo | não se aplica | Relato de Impacto NCS | — |
 
 ## Regras do placar
