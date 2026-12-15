@@ -24,7 +24,7 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 ## O que ainda é do Guilherme
 
-As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11), o que fazer com cidade principal que perder a base na revisão da frente 13 (D12) e qualquer envio externo de e-mail (regra 17).
+As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
 
 ## Palavras com um sentido só
 
