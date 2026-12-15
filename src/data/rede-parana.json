@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1979,
-    "vinculos": 2210,
-    "pronto": 1379,
-    "pesquisas": 1586,
-    "obrasPronto": 1305
+    "trabalhos": 1987,
+    "vinculos": 2218,
+    "pronto": 1387,
+    "pesquisas": 1594,
+    "obrasPronto": 1313
   },
   "eixos": [
     {
@@ -1300,7 +1300,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Marquinho",
@@ -3079,14 +3079,14 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Ariranha do Ivaí",
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Borrazópolis",
@@ -3123,7 +3123,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Godoy Moreira",
@@ -3137,7 +3137,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Ivaiporã",
@@ -3186,7 +3186,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Mauá da Serra",
@@ -3217,14 +3217,14 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Rosário do Ivaí",
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "São João do Ivaí",

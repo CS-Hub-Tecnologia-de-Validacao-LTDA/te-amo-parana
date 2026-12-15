@@ -1,15 +1,15 @@
 {
-  "totalObras": 1979,
-  "totalVinculos": 2210,
-  "totalCatalogado": 2210,
+  "totalObras": 1987,
+  "totalVinculos": 2218,
+  "totalCatalogado": 2218,
   "obrasPorSituacao": {
-    "pronto": 1305,
+    "pronto": 1313,
     "restricao": 10,
     "complementar": 482,
     "conferir": 182
   },
   "obrasPorTipo": {
-    "pesquisa": 1586,
+    "pesquisa": 1594,
     "dado_oficial": 314,
     "poder_publico": 42,
     "norma": 2,
@@ -19,7 +19,7 @@
   },
   "obrasPrioridadeA": 938,
   "obrasUsoNaoComercial": 208,
-  "totalProntoTextoBase": 1379,
+  "totalProntoTextoBase": 1387,
   "totalComplementar": 612,
   "totalProntoComRestricao": 10,
   "totalConferirAntes": 209,
