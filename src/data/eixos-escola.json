@@ -4,17 +4,17 @@
     "vinculos": 2229,
     "vinculosRecorte": 4,
     "obras": 1998,
-    "pronto": 1398,
+    "pronto": 1399,
     "restricao": 10,
     "complementar": 612,
-    "conferir": 209,
+    "conferir": 208,
     "priA": 1011,
     "nc": 231,
     "obrasPorSituacao": {
-      "pronto": 1324,
+      "pronto": 1325,
       "restricao": 10,
       "complementar": 482,
-      "conferir": 182
+      "conferir": 181
     },
     "obrasPriA": 949,
     "obrasNc": 208,
@@ -29990,12 +29990,13 @@
         "p": "A",
         "linha": "natureza-aguas",
         "pt": "Áreas urbana e rural de Nova Fátima",
-        "s": "conferir",
+        "s": "pronto",
         "cr": "Souza, Mariana Cuani de. O entendimento sobre as questões inerentes aos resíduos sólidos no município de Nova Fátima - Paraná (2016). UTFPR.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_6251c67daaff7a9e2e2fb34ef015b3d5",
+        "u": "https://portaldeinformacao.utfpr.edu.br/Record/riut-1-11989/Description",
         "nc": false,
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",

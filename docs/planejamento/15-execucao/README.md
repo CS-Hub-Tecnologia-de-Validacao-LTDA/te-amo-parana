@@ -28,7 +28,7 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 | T15.8 | Teste de licença: obra `nc` nunca sai no pacote sem a marca | teste no CI | **já coberta** pelo teste da frente 07 (`nc: true` preservado em `referencias.csv`) |
 | T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | aberta |
 | T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | aberta |
-| T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | aberta |
+| T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | Nova Fátima lida e conferida (Souza 2016, `lugar`); a promoção espera a trava do T2.1 (máx. 50 principais com 1 pesquisa `lugar`) descer abaixo de 50 com o próximo lote da F2, para não afrouxar o teste. Ângulo: fontes sem acesso, segue regional |
 | T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | aberta |
 | T15.13 | Pacote da leitura humana | amostra de cerca de 60 fichas e roteiro em `docs/leitura-humana/` | espera P3 e P4 |
 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | aberta |

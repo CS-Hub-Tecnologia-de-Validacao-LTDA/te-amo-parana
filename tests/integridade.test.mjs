@@ -733,8 +733,8 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1
 test('rede de 377 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
   const { cidades, territorios, resumo, fonteTerritorios } = redeParana;
   assert.equal(cidades.length, 377);
-  assert.equal(resumo.cidades, 329);
-  assert.equal(resumo.cidadesRegionais, 48);
+  assert.equal(resumo.cidades, 330);
+  assert.equal(resumo.cidadesRegionais, 47);
   assert.equal(resumo.eixos, 9);
   assert.equal(territorios.length, 18);
   assert.equal(new Set(cidades.map((c) => c.nome)).size, 377, 'cidades sem repetição');

@@ -1,16 +1,16 @@
 {
   "versao": "Rede de 377 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 329,
-    "cidadesRegionais": 48,
+    "cidades": 330,
+    "cidadesRegionais": 47,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
     "trabalhos": 1998,
     "vinculos": 2229,
-    "pronto": 1398,
+    "pronto": 1399,
     "pesquisas": 1605,
-    "obrasPronto": 1324
+    "obrasPronto": 1325
   },
   "eixos": [
     {
@@ -1486,8 +1486,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
+      "trabalhos": 3
     },
     {
       "nome": "Nova Santa Bárbara",
