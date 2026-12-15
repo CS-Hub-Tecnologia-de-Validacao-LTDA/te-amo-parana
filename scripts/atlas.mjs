@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { agrupar, posicao, prancha } from './cartografia.mjs';
@@ -32,7 +33,7 @@ export function colecao({ ler, fotos, lugares, ld }) {
     const { espaco, arquivo, legenda, autor, dataTexto, origem, licenca, licencaUrl, alterada } = f;
     if (!fichas.has(espaco)) {
       const a = lugares.get(espaco);
-      const estudo = !!a.modoLeitura || espaco === 'salto-apucaraninha' || /restrito/i.test(a.acesso);
+      const estudo = ehModoLeitura(a);
       const outra = irma.find(par => par[ld ? 1 : 0] === espaco)?.[ld ? 0 : 1];
       const passeio = estudo ? undefined : percursos.find(r => !r.somenteLeitura && r.paradas.includes(espaco))?.id;
       const xy = estudo ? null : posicao(a.coords, ld).map(Math.round);

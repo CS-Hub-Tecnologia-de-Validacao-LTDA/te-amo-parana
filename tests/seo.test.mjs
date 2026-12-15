@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
@@ -205,4 +205,20 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(ptFoz.includes(`hreflang="es" href="${SITE}/es/lugar/foz-cataratas-iguacu/"`));
   assert.ok(ptFoz.includes('data-seletor-idioma'), 'Seletor de idioma ausente em ficha traduzida PT');
   assert.ok(!escolaHub.includes('data-seletor-idioma'), 'Seletor de idioma não deve aparecer em página sem tradução (/escola/)');
+
+  // H1: zero handlers inline on*= em /festas/ e zero coords/mapaUrl de modoLeitura no bundle cliente e busca.json
+  const festasCspHtml = readFileSync('dist/festas/index.html', 'utf8');
+  assert.ok(!/\son[a-z]+\s*=/i.test(festasCspHtml), 'dist/festas/index.html não pode conter handler inline on*= (CSP)');
+  const buscaJson = JSON.parse(readFileSync('dist/busca.json', 'utf8'));
+  const idsLeitura = new Set(atrativos.filter((a) => Boolean(a.modoLeitura) || /restrito/i.test(a.acesso || '')).map((a) => a.id));
+  for (const it of buscaJson.itens || []) {
+    if (it.tipo === 'lugar' && it.mapaUrl) {
+      const m = /\?lugar=([^&]+)/.exec(it.mapaUrl);
+      if (m) assert.ok(!idsLeitura.has(m[1]), `Regra 7: busca.json expôs mapaUrl para modoLeitura ${m[1]}`);
+    }
+  }
+  const chunkCatalogo = readdirSync('dist/assets').find((f) => /^catalogo-atrativos-.*\.js$/.test(f));
+  assert.ok(chunkCatalogo, 'Chunk catalogo-atrativos não encontrado em dist/assets');
+  const txtCatalogo = readFileSync(`dist/assets/${chunkCatalogo}`, 'utf8');
+  assert.ok(!txtCatalogo.includes('Rua Rio Palmital, s/n'), 'Regra 7: endereço restrito vazou em catalogo-atrativos');
 });

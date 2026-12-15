@@ -65,6 +65,10 @@ export function abrirFestas(raiz: HTMLElement): void {
     }
   };
 
+  raiz.querySelector<HTMLFormElement>('.hub-filtros')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    aplicar(true);
+  });
   buscaEl?.addEventListener('input', () => aplicar(true));
   mesEl?.addEventListener('change', () => aplicar(true));
   eixoEl?.addEventListener('change', () => aplicar(true));

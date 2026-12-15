@@ -14,6 +14,8 @@ import {
   suavizarRota,
 } from '../src/lib/geo.ts';
 import { escapeHtml, safeHttpsUrl, safeStorageGet, safeStorageSet } from '../src/lib/html.ts';
+import { vinhetaCartograficaSvg } from '../src/lib/icones.ts';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { alternarCarimbo, carregarPassaporte, nivelViajante } from '../src/lib/passaporte.ts';
 import {
   angularDistanceDeg,
@@ -107,6 +109,31 @@ test('Passaporte Paraná: filtra IDs inválidos, datas malformadas e calcula pro
   } finally {
     globalThis.window = prev;
   }
+});
+
+test('Regra 7: vinhetaCartograficaSvg nunca exibe coordenadas DMS em registros modoLeitura', () => {
+  const ficticioLeitura = {
+    id: 'teste-leitura',
+    nome: 'Território Tradicional Exemplo',
+    nomeCurto: 'Território Exemplo',
+    cidade: 'Guaraqueçaba',
+    regiao: 'eixo-1-porto-serra',
+    categoria: 'patrimonio',
+    coords: [-48.32, -25.3],
+    endereco: 'Endereço sensível',
+    anoMarco: '1985',
+    modoLeitura: true,
+    resumo: 'Registro educativo',
+    horarios: 'Somente leitura',
+    tempoVisita: 'Leitura',
+    acesso: 'Gratuito',
+    momentos: [],
+    ods: ['ODS11'],
+  };
+  assert.equal(ehModoLeitura(ficticioLeitura), true);
+  const svg = vinhetaCartograficaSvg(ficticioLeitura, '#1B5E42', 'Patrimônio');
+  assert.ok(svg.includes('MODO LEITURA · SEM COORDENADAS'), 'Vinheta modoLeitura deve exibir aviso neutro');
+  assert.ok(!/\d+°\d+'/.test(svg), 'Vinheta modoLeitura não pode conter padrão DMS');
 });
 
 test('geometria do Paraná: Haversine, limites estaduais, suavização Catmull-Rom, centróides IBGE e spotlight', () => {

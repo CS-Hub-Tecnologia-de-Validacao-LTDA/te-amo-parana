@@ -1,6 +1,7 @@
 import type { Atrativo, CategoriaId } from '../types';
-import { formatarCoordsDms } from './geo';
-import { escapeHtml } from './html';
+import { formatarCoordsDms } from './geo.ts';
+import { escapeHtml } from './html.ts';
+import { ehModoLeitura } from './modoLeitura.ts';
 
 /**
  * Identidade gráfica autoral do Te Amo Paraná:
@@ -152,7 +153,9 @@ export function vinhetaCartograficaSvg(atrativo: Atrativo, cor: string, categori
   const h = hashSimples(atrativo.id);
   const anoMatch = /\d{4}/.exec(atrativo.anoMarco);
   const anoDestaque = anoMatch ? anoMatch[0] : 'PARANÁ';
-  const dms = escapeHtml(formatarCoordsDms(atrativo.coords));
+  const dms = ehModoLeitura(atrativo) || !Array.isArray(atrativo.coords)
+    ? 'MODO LEITURA · SEM COORDENADAS'
+    : escapeHtml(formatarCoordsDms(atrativo.coords));
   const catLabel = escapeHtml(`${atrativo.cidade.toUpperCase()} · ${categoriaNome.toUpperCase()}`);
 
   const [t1Raw, t2Raw] = quebrarDuasLinhas(atrativo.nomeCurto, 21);

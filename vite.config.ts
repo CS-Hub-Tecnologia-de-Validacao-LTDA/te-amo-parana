@@ -1,7 +1,32 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
+
+// Plugin Node puro (zero dependências novas — Regra 14):
+// No empacotamento cliente, omite coords e mascara endereço de registros modoLeitura (Regra 7)
+// sem alterar src/data/atrativos.json nem enfraquecer testes de integridade do JSON-fonte.
+function sanitizarModoLeituraCliente(): Plugin {
+  return {
+    name: 'sanitizar-modo-leitura-cliente',
+    enforce: 'pre',
+    transform(code, id) {
+      if (!/[\\/]src[\\/]data[\\/]atrativos\.json$/.test(id)) return null;
+      const lista = JSON.parse(code) as Array<Record<string, unknown>>;
+      const limpa = lista.map((item) => {
+        const restrito = Boolean(item.modoLeitura) || /restrito/i.test(String(item.acesso || ''));
+        if (!restrito) return item;
+        const { coords: _omit, ...resto } = item;
+        return {
+          ...resto,
+          endereco: `${String(item.cidade || 'Paraná')}, PR · referência documental (modo leitura)`,
+        };
+      });
+      return { code: JSON.stringify(limpa), map: null };
+    },
+  };
+}
 
 export default defineConfig({
   base: '/te-amo-parana/',
+  plugins: [sanitizarModoLeituraCliente()],
   build: {
     outDir: 'dist',
     sourcemap: false,

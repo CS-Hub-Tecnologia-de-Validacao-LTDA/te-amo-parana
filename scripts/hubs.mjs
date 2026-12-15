@@ -12,6 +12,7 @@ import {
   urlSugerirPesquisaCidade,
 } from '../src/lib/segundoNivel.ts';
 import { formatarDataBr, urlSugerirCorrecaoCidade } from '../src/lib/conferidoEm.ts';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import {
   BASE,
   IRMA_URL,
@@ -51,7 +52,7 @@ function topoHub() {
 }
 
 function cardLugar(a, foto, h) {
-  const leitura = !!a.modoLeitura || /restrito/i.test(a.acesso);
+  const leitura = ehModoLeitura(a);
   return `<article class="hub-card">
     ${foto ? `<img loading="lazy" decoding="async" src="${BASE}/${h(foto.arquivo)}" alt="${h(altFoto(foto, a))}" width="${foto.largura}" height="${foto.altura}" />` : ''}
     <small>${h(a.cidade)} · ${h(leitura ? 'Somente leitura' : (a.subtipo || a.acesso))}</small>
@@ -100,7 +101,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const reg = regiaoPorNumero.get(cid.eixo);
     const terrSlug = cidadeSlug(cid.territorio);
     const locaisCidade = atrativos.filter(a => a.cidade === cid.nome);
-    const temVisita = locaisCidade.some(a => !a.modoLeitura && !/restrito/i.test(a.acesso));
+    const locaisVisitaveis = locaisCidade.filter(a => !ehModoLeitura(a));
+    const temVisita = locaisVisitaveis.length > 0;
     const rotasCidade = roteiros.filter(r => r.cidades.includes(cid.nome));
     const estudos = eixosEscola.porCidade[cid.nome] || [];
     const estudosPublicaveis = estudos.filter(i => i.s === 'pronto' || i.s === 'restricao');
@@ -140,9 +142,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
 
     const papelLabel = regional
       ? 'Pesquisa regional (2º nível)'
-      : cid.noMapa
+      : temVisita
         ? 'Mapa e pesquisas'
-        : 'Entrada pelas pesquisas';
+        : locaisCidade.length > 0
+          ? 'Leitura e pesquisas'
+          : 'Entrada pelas pesquisas';
 
     const blocoLondrina = cid.nome === 'Londrina'
       ? `<section aria-label="Guias dedicados a Londrina">
@@ -178,10 +182,10 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
-        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
+        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'registro em modo leitura' : 'registros em modo leitura'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar registrado' : 'lugares registrados'} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
         <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
-          ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${semLugar ? 'no atlas' : 'no mapa'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
+          ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
           <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
           <button type="button" class="hub-btn-sec" data-imprimir-cidade>Imprimir ou salvar PDF</button>
@@ -240,7 +244,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>` : ''}
       <section class="hub-impressao-rodape" data-qr-cidade aria-label="Versão para impressão e código QR">
         ${perguntaCidade ? `<p class="hub-aviso"><strong>Pergunta de estudo para a turma:</strong> ${h(perguntaCidade)}</p>` : ''}
-        ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false })}</div>` : ''}
+        ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false, desenharLinha: false })}</div>` : ''}
         <div class="hub-qr-bloco">
           <div>
             <strong>Te Amo Paraná · ${h(cid.nome)}</strong><br />
@@ -507,7 +511,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <p class="hub-lead">Registro de celebrações anuais com fonte oficial para apoiar o planejamento escolar e cultural. O Te Amo Paraná não é agenda comercial de eventos: confirme sempre datas exatas de cada edição no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener">calendário da Secretaria de Turismo do Paraná ↗</a>.</p>
       </header>
       <section aria-label="Filtrar festas por busca, mês, eixo e território">
-        <form class="hub-filtros" onsubmit="return false">
+        <form class="hub-filtros">
           <label>Buscar festa ou cidade
             <input type="search" data-festas-busca placeholder="Ex.: tainha, carneiro, Lapa, Colombo..." />
           </label>
