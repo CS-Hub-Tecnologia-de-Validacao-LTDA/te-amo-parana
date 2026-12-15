@@ -1,6 +1,6 @@
 # 01b · Segundo nível: a cidade pelas pesquisas da região
 
-Estado: decidido pelo Guilherme em 14/12/2026 ("Segundo nível"). Planejado, não implementado.
+Estado: código implementado em 14/12/2026 (PR #56 — campos `nivel`, `escopo`, `recorte`, `cidadesRegionais`, aviso fixo na página, contagens separadas e testes). Pronto para receber as levas regionais nas ondas da frente 01.
 
 ## Por que existe
 

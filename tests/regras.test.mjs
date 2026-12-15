@@ -4,6 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import {
+  avisoSegundoNivelTexto,
+  resumoCidadesRedeTexto,
+  tituloSecaoPesquisas,
+  tituloSeoCidade,
+} from '../src/lib/segundoNivel.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -171,4 +177,33 @@ test('Norte único (Frente 11, item 18): site e geradores sem narrativa superada
     }
   }
 });
+
+test('Frente 01b (Segundo nível): contagens separadas, aviso fixo, título e coerência regional', () => {
+  const rede = lerJson('src/data/rede-parana.json');
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const principais = rede.cidades.filter((c) => c.nivel !== 'regional');
+  const regionais = rede.cidades.filter((c) => c.nivel === 'regional');
+
+  assert.equal(rede.resumo.cidades, principais.length, 'resumo.cidades conta somente nível principal');
+  assert.equal(rede.resumo.cidadesRegionais, regionais.length, 'resumo.cidadesRegionais conta somente segundo nível');
+
+  for (const cid of regionais) {
+    const trabalhos = eixos.porCidade[cid.nome] || [];
+    const prontosReg = trabalhos.filter((t) => t.s === 'pronto' && t.escopo === 'regiao' && t.recorte);
+    assert.ok(prontosReg.length >= 2, `Cidade regional ${cid.nome} exige >= 2 pronto com escopo=regiao e recorte`);
+  }
+
+  // Contrato dos textos e contagens do segundo nível
+  assert.equal(
+    tituloSeoCidade('Abatiá', true, true),
+    'Abatiá (PR): a região nas pesquisas',
+  );
+  assert.match(avisoSegundoNivelTexto('Abatiá'), /Ainda não encontramos uma pesquisa feita só sobre Abatiá/);
+  assert.match(tituloSecaoPesquisas('Abatiá', true), /pesquisas sobre a região/);
+  assert.equal(
+    resumoCidadesRedeTexto({ cidades: 145, cidadesRegionais: 12 }),
+    '145 cidades com pesquisa própria e 12 pela pesquisa regional',
+  );
+});
+
 

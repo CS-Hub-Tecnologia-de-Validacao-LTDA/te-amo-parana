@@ -2,6 +2,7 @@
   "versao": "Rede de 145 cidades · atualização de 14/12/2026",
   "resumo": {
     "cidades": 145,
+    "cidadesRegionais": 0,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108
