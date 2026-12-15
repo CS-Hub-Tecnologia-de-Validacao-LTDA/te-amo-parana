@@ -10,6 +10,12 @@ import { jsonLdCidade } from '../scripts/seo-jsonld.mjs';
 import { dividirEixosSeGrande } from '../scripts/dividir-eixos.mjs';
 import { coletarUrlsSitemap } from '../scripts/indexnow.mjs';
 import { carregarFalhasAnteriores, coletarLinks, csvCell, parseCsvLine, testarUrl } from '../scripts/conferir-links.mjs';
+import {
+  analisarQualidade,
+  classificarLinkRuim,
+  detectarGeneroAdivinhado,
+  executarConferenciaQualidade,
+} from '../scripts/conferir-qualidade.mjs';
 
 test('Frente 10 (passo 10): textoConferidoEm formata data real e nunca inventa data quando ausente', () => {
   assert.equal(formatarDataBr('2026-12-14'), '14/12/2026');
@@ -147,4 +153,32 @@ test('H7: conferir-links.mjs exporta helpers testáveis offline (CSV com vírgul
   assert.equal(chamadas[0].method, 'HEAD');
   assert.equal(chamadas[1].range, 'bytes=0-0');
   assert.equal(chamadas[2].range, '');
+});
+
+test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline sem falsos positivos em /Busca/Download e VuFind', () => {
+  assert.equal(classificarLinkRuim('https://biblioteca.sophia.com.br/terminalri/9566/Busca/Download?codigoArquivo=1505&tipoMidia=0'), null);
+  assert.equal(classificarLinkRuim('https://sidalc.net/search/Record/cat-unco-ar-30536/Holdings'), null);
+  assert.equal(classificarLinkRuim('https://dostracos.wordpress.com/'), null);
+  assert.match(classificarLinkRuim('https://www3.unicentro.br/ppgh/dissertacoes/') || '', /lista/);
+  assert.match(classificarLinkRuim('https://museu.sjp.pr.gov.br/publicacoes/') || '', /lista/);
+  assert.match(classificarLinkRuim('https://exemplo.org/') || '', /raiz/);
+  assert.equal(classificarLinkRuim(''), 'sem link');
+  assert.deepEqual(detectarGeneroAdivinhado('Como a autora aponta e as autoras reforçam'), ['a autora', 'as autoras']);
+
+  const { resumo } = analisarQualidade({ dataDir: 'src/data' });
+  assert.equal(resumo.cidadesRede, 381);
+  assert.equal(resumo.nresDistintosLimpos, 32);
+
+  const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-qual-'));
+  try {
+    const outCsvDir = path.join(dir, 'csvs');
+    const outMed = path.join(dir, 'qualidade.md');
+    executarConferenciaQualidade({ dataDir: 'src/data', dataIso: '2026-12-15', outCsvDir, outMedicaoPath: outMed });
+    assert.ok(existsSync(path.join(outCsvDir, '01-cidades-principais-finas.csv')));
+    assert.ok(existsSync(path.join(outCsvDir, '08-cidades-regionais.csv')));
+    const md = readFileSync(outMed, 'utf8');
+    assert.ok(md.includes('Medição de Qualidade dos Dados · 2026-12-15'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

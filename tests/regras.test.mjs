@@ -10,6 +10,7 @@ import {
   tituloSecaoPesquisas,
   tituloSeoCidade,
 } from '../src/lib/segundoNivel.ts';
+import { classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -370,6 +371,61 @@ test('H7: Regra 8 trilíngue em scripts/, sem URLs duplicadas na mesma cidade, l
       scriptsTeste.includes(`tests/${arq}`),
       `Arquivo de teste não registrado em package.json (test ou test:seo): tests/${arq}`,
     );
+  }
+});
+
+test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regra 11), pronto sem escopo e links ruins em pronto', () => {
+  // 1. Gênero adivinhado em leituras-cidades.json (ratchet datado em 2026-12-15; zerado no PR M7)
+  const leituras = lerJson('src/data/leituras-cidades.json');
+  const EXCECOES_GENERO_LEITURAS = {
+    'Apucarana': 1, 'Arapuã': 1, 'Assis Chateaubriand': 1, 'Bandeirantes': 1, 'Cambará': 1,
+    'Capanema': 1, 'Carlópolis': 1, 'Cerro Azul': 1, 'Godoy Moreira': 1, 'Loanda': 1,
+    'Manoel Ribas': 1, 'Marialva': 1, 'Marilena': 1, 'Medianeira': 2, 'Nova Londrina': 1,
+    'Pato Bragado': 1, 'Piraí do Sul': 2, 'Porecatu': 1, 'Ribeirão Claro': 2, 'Rosário do Ivaí': 1,
+    'Santo Antônio da Platina': 1, 'São João do Ivaí': 1, 'São Miguel do Iguaçu': 1, 'Sapopema': 1,
+    'Siqueira Campos': 1, 'Telêmaco Borba': 1, 'Toledo': 1, 'Wenceslau Braz': 1,
+  };
+  let somaGeneroLeituras = 0;
+  for (const [cid, v] of Object.entries(leituras)) {
+    const qtd = detectarGeneroAdivinhado(v?.texto || '').length;
+    somaGeneroLeituras += qtd;
+    const teto = EXCECOES_GENERO_LEITURAS[cid] || 0;
+    assert.ok(
+      qtd <= teto,
+      `Regra 11: gênero adivinhado em leituras-cidades.json (${cid}: ${qtd} > teto ${teto})`,
+    );
+  }
+  assert.equal(somaGeneroLeituras, Object.values(EXCECOES_GENERO_LEITURAS).reduce((a, b) => a + b, 0), 'Atualize EXCECOES_GENERO_LEITURAS ao corrigir cidades');
+
+  // 2. Trabalhos pronto sem escopo: 0 em cidades novas (fora da base legada de 145 + Oeste do Paraná) e teto global <= 526
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const cidadesLegadasSemEscopo = new Set([...eixos.eixos.flatMap((e) => e.cidades || []), 'Oeste do Paraná']);
+  let totalSemEscopo = 0;
+  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+    const nSem = lista.filter((t) => t.s === 'pronto' && !t.escopo).length;
+    totalSemEscopo += nSem;
+    if (!cidadesLegadasSemEscopo.has(cid)) {
+      assert.equal(nSem, 0, `Cidade nova ${cid} não pode ter trabalho pronto sem campo escopo`);
+    }
+  }
+  assert.ok(totalSemEscopo <= 526, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 526)`);
+
+  // 3. Links ruins em trabalhos pronto (ratchet datado 2026-12-15: 3 Museu SJP + 3 Unicentro Guarapuava)
+  const EXCECOES_LINKS_RUINS_PRONTO = {
+    'São José dos Pinhais': 3,
+    'Guarapuava': 3,
+  };
+  const ruinsPorCidade = {};
+  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+    const ruins = lista.filter((t) => t.s === 'pronto' && classificarLinkRuim(t.u));
+    if (ruins.length) ruinsPorCidade[cid] = ruins.length;
+  }
+  for (const [cid, qtd] of Object.entries(ruinsPorCidade)) {
+    const teto = EXCECOES_LINKS_RUINS_PRONTO[cid] || 0;
+    assert.ok(qtd <= teto, `Trabalho pronto com link inválido/lista em ${cid} (${qtd} > teto ${teto})`);
+  }
+  for (const [cid, teto] of Object.entries(EXCECOES_LINKS_RUINS_PRONTO)) {
+    assert.equal(ruinsPorCidade[cid] || 0, teto, `Atualize EXCECOES_LINKS_RUINS_PRONTO para ${cid}`);
   }
 });
 
