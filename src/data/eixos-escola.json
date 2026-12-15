@@ -3784,7 +3784,7 @@
       {
         "e": "Eixo 1",
         "p": "A",
-        "linha": "natureza-aguas",
+        "linha": "rotas-historicas",
         "pt": "Caminho do Arraial (saída em Morretes)",
         "s": "pronto",
         "cr": "Cristiano Cit. Caminhos antigos da Serra do Mar paranaense: potencial histórico e arqueológico e os sentidos do patrimônio no Caminho do Arraial (2023). UFPR, Programa de Pós-Graduação em Antropologia e Arqueologia.",
@@ -4663,7 +4663,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Aspectos hidrológicos e hidrogeológicos da bacia do Rio Fervida, Aquífero Carste, Colombo…",
         "s": "pronto",
         "cr": "Luiz Eduardo Mantovani; Elenice Fritzsons; Marcos Silveira Wrege. Aspectos hidrológicos e hidrogeológicos da bacia do Rio Fervida, Aquífero Carste, Colombo, Paraná (2016). Ra'e Ga (UFPR), v. 37.",
@@ -4677,7 +4677,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Educação ambiental no Aquífero Carste: a elaboração de um material didático para escolas…",
         "s": "pronto",
         "cr": "Rafael Egino Lauriano. Educação ambiental no Aquífero Carste: a elaboração de um material didático para escolas públicas do município de Colombo-PR (2013). UFPR, Curso de Geografia (Lageo).",
@@ -4691,7 +4691,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Contribuição metodológica para a análise da fragilidade emergente: estudo de caso do município…",
         "s": "complementar",
         "cr": "Luciano de Almeida; Leonardo José Cordeiro Santos; Guilherme Gandara Martins. Contribuição metodológica para a análise da fragilidade emergente: estudo de caso do município de Colombo/PR (2009). Ra'e Ga (UFPR), v. 17.",
@@ -4703,7 +4703,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "A educação católica da infância ítalo-brasileira em Colombo-Paraná (1915-1965)",
         "s": "complementar",
         "cr": "Mara Francieli Motin; Gizele de Souza. A educação católica da infância ítalo-brasileira em Colombo-Paraná (1915-1965) (2021). Inter-Ação (UFG), v. 46, n. 2.",
@@ -4714,7 +4714,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Educação ambiental: a contribuição dos projetos escolares nas discussões ambientais nas escolas…",
         "s": "complementar",
         "cr": "Maria Alice de Oliveira Collere. Educação ambiental: a contribuição dos projetos escolares nas discussões ambientais nas escolas públicas municipais de Colombo/PR (2005). Ra'e Ga (UFPR), v. 10.",
@@ -4725,7 +4725,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Parque Municipal da Gruta do Bacaetava: revisão do Plano de Manejo",
         "s": "complementar",
         "cr": "Optimiza Consultoria. Parque Municipal da Gruta do Bacaetava: revisão do Plano de Manejo (2010). Registrado no repositório do CECAV/ICMBio.",
@@ -4743,7 +4743,8 @@
         "u": "https://revistas.ufpr.br/geografar/article/view/59105",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -4755,12 +4756,13 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/colombo.pdf",
         "nc": false,
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Considerações sobre gestão ambiental em áreas cársticas",
         "s": "complementar",
         "cr": "Leandro Redin Vestena; Masato Kobiyama; Leonardo José Cordeiro Santos. Considerações sobre gestão ambiental em áreas cársticas (2002). Ra'e Ga (UFPR), v. 6.",
@@ -4771,7 +4773,7 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Interações entre a carstologia e a geografia cultural",
         "s": "complementar",
         "cr": "Luiz Eduardo Panisset Travassos. Interações entre a carstologia e a geografia cultural (2011). Ra'e Ga (UFPR), v. 22.",
@@ -4782,7 +4784,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "A constituição do processo de escolarização primária no Município de Colombo – Paraná…",
         "s": "conferir",
         "cr": "Elaine Cátia Falcade Maschio. A constituição do processo de escolarização primária no Município de Colombo – Paraná (1882-1912) (2005). UFPR, Programa de Pós-Graduação em Educação.",
@@ -4794,7 +4796,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Educação, mutualismo e nacionalização: aspectos de uma escola étnica italiana no Paraná…",
         "s": "pronto",
         "cr": "Elaine Cátia Falcade Maschio. Educação, mutualismo e nacionalização: aspectos de uma escola étnica italiana no Paraná (1905-1918) (2007). Roteiro (Unoesc, Joaçaba), v. 32, n. 2.",
@@ -4814,7 +4816,8 @@
         "cr": "Eliza Mara Arruda Dias. Políticas públicas para o desenvolvimento municipal sustentável: um estudo de caso no Circuito Italiano de Turismo Rural (CITUR) – Colombo/PR (2016). PUCPR, Programa de Pós-Graduação em Gestão Urbana.",
         "u": "https://archivum.grupomarista.org.br/pergamumweb/vinculos/tede/elizamara.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 7",
@@ -4825,7 +4828,8 @@
         "cr": "Mara Francieli Motin. Educação e religião: a Congregação Passionista e sua relação com os imigrantes italianos (vênetos) do município de Colombo/PR (s.d.). ANPUH (arquivo publicado no site da associação).",
         "u": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548945020_1c766e924bdcb3f31c4289dcd81a7feb.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 7",
@@ -4837,12 +4841,13 @@
         "u": "https://prefeitura.colombo.pr.gov.br/downloads/3a.Edicao-do-Guia-Historico-Cultural-de-Colombo-v3.pdf",
         "nc": false,
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Língua, patrimônio e etnicidade simbólica: etnografia dos processos sociais em torno do…",
         "s": "conferir",
         "cr": "Autoria em conferência. Língua, patrimônio e etnicidade simbólica: etnografia dos processos sociais em torno do (i)talian(o) de Colombo-Paraná (a confirmar). UFPR.",
@@ -4856,7 +4861,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Os Ferreira dos Santos: uma família negra na Curitiba pós-abolição",
         "s": "pronto",
         "cr": "Celso Fernando Claro de Oliveira; Ana Crhistina Vanali. Os Ferreira dos Santos: uma família negra na Curitiba pós-abolição (2023). Revista Vernáculo (UFPR), n. 51, p. 60-78.",
@@ -4870,7 +4875,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Vozes indígenas, acervos e arquitetura: notas sobre um projeto colaborativo",
         "s": "pronto",
         "cr": "Florêncio Rekayg Fernandes; Josiéli Spenassatto. Vozes indígenas, acervos e arquitetura: notas sobre um projeto colaborativo (2024). MODOS: Revista de História da Arte (Unicamp), v. 8, n. 2, p. 519-559.",
@@ -4887,7 +4892,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Escravidão, africanos e afrodescendentes na \"cidade mais europeia do Brasil\": identidade…",
         "s": "pronto",
         "cr": "Joseli Maria Nunes Mendonça. Escravidão, africanos e afrodescendentes na \"cidade mais europeia do Brasil\": identidade, memória e história pública (2016). Tempos Históricos (Unioeste), v. 20, n. 1, p. 218-240.",
@@ -4901,7 +4906,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A Irmandade do Rosário em Curitiba: a obliteração dos negros na história da cidade",
         "s": "pronto",
         "cr": "Maurício Mihockiy Fernandez Martinez; Douglas Figueira Scirea; Luccas Abraão de Paiva Vidal. A Irmandade do Rosário em Curitiba: a obliteração dos negros na história da cidade (2016 (fascículo; publicado em 04/04/2017)). Revista Cadernos de Clio (UFPR), v. 7, n. 2.",
@@ -4925,7 +4930,8 @@
         "tx": "Planos de 1965 (Serete/Wilheim), Plano Diretor de 1966 e 'Plano de Revitalização do Setor Histórico' do IPPUC (1970); atores: Jorge Wilheim, Jaime Lerner, Cyro Corrêa Lyra; conflitos de preservação e renovação.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -4945,7 +4951,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A contribuição das imigrações germânica e polonesa para a formação da cidade de Curitiba (PR)…",
         "s": "pronto",
         "cr": "Rafaela Mascarenhas Rocha. A contribuição das imigrações germânica e polonesa para a formação da cidade de Curitiba (PR): bairros e endereços que trazem marcas da imigração (2023). Idéias (Unicamp), v. 14, e023007.",
@@ -4959,7 +4965,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A presença negra em Curitiba",
         "s": "pronto",
         "cr": "Maria Luiza Gonçalves Baracho; Marcelo Saldanha Sutil. A presença negra em Curitiba (2020 (versão digital; impressa lançada em 20/11/2022)). Fundação Cultural de Curitiba.",
@@ -4972,7 +4978,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Territórios afro-brasileiros em Curitiba: considerações sobre arquiteturas, territorialidades e…",
         "s": "pronto",
         "cr": "Murad Jorge Mussi Vaz; Ana Sophia Daufenbach Pryplotsky. Territórios afro-brasileiros em Curitiba: considerações sobre arquiteturas, territorialidades e cidades (2024). urbe. Revista Brasileira de Gestão Urbana (PUCPR), v. 16, e20230263.",
@@ -4988,7 +4994,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Dos traços aos trajetos: a Curitiba negra entre os séculos XIX e XX",
         "s": "pronto",
         "cr": "Thiago Hoshino; Pamela Beltramin Fabris; Carolina Marchesin Moises; Fernanda Lucas Santiago; Brenda Santos; Geslline Braga; Larissa Brum. Dos traços aos trajetos: a Curitiba negra entre os séculos XIX e XX (2020). Projeto independente (dostracos.wordpress.com); Vaz e Pryplotsky (2024) o citam como boletim da Casa Romário Martins, 2019.",
@@ -5001,7 +5007,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Histórias, memórias e lutas de Jovina Renh-ga, indígena Kaingang",
         "s": "complementar",
         "cr": "Bruna Marschall Berti; Carolina Cruz Castanho; Henry Vallejo Infante. Histórias, memórias e lutas de Jovina Renh-ga, indígena Kaingang (2025). Revista Memória em Rede (UFPel), v. 17, n. 32, p. 148-167.",
@@ -5014,7 +5020,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Entre la aldea y los rascacielos: identidad, inmigración y territorialidad indígena urbana en…",
         "s": "complementar",
         "cr": "Flavio Henrique Silva e Sousa. Entre la aldea y los rascacielos: identidad, inmigración y territorialidad indígena urbana en Curitiba, Brasil (2011). Revista Española de Antropología Americana, v. 41, n. 2, p. 391-416.",
@@ -5028,7 +5034,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A racialização do espaço urbano da cidade de Curitiba - PR",
         "s": "complementar",
         "cr": "Glaucia Pereira do Nascimento. A racialização do espaço urbano da cidade de Curitiba - PR (2021). Geografia Ensino & Pesquisa (UFSM), v. 25, e24.",
@@ -5048,12 +5054,13 @@
         "nc": true,
         "tx": "Casas de tábua e mata-junta desde as duas últimas décadas do século XIX, ligadas a imigrantes, moradores locais e serrarias; normas do século XX empurraram essas casas para longe do centro; proteção municipal, estadual e federal; cita os estudos do IPPUC 'Casas de madeira em Curitiba' (2016) e 'Vila da Madeira' (1999).",
         "cu": "Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Resenha de: MARANHÃO, M. F. C. Santa Felicidade, o bairro italiano de Curitiba (2014)",
         "s": "complementar",
         "cr": "Bruno Ercole. Resenha de: MARANHÃO, M. F. C. Santa Felicidade, o bairro italiano de Curitiba (2014) (2016 (fascículo; publicado em 04/04/2017)). Revista Cadernos de Clio (UFPR), v. 7, n. 2, p. 145-153.",
@@ -5065,7 +5072,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Vidas que falam: ancestralidade africana na diáspora paranaense",
         "s": "complementar",
         "cr": "Ivo Pereira de Queiroz; Ana Crhistina Vanali; Andrea Maila Voss Kominek. Vidas que falam: ancestralidade africana na diáspora paranaense (2018). EDUTFPR, 250 p., ISBN 9788570142078.",
@@ -5083,7 +5090,8 @@
         "cr": "Moisés Julierme Stival Soares. O espaço do patrimônio na \"cidade-modelo\": instrumentos, práticas e conflitos no Centro Antigo de Curitiba (2017 (disponibilizada em 22/02/2019)). FAU-USP.",
         "u": "https://teses.usp.br/teses/disponiveis/16/16133/tde-12062017-092906/en.php",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5095,12 +5103,13 @@
         "u": "https://revistas.ufpr.br/rsp/article/view/3588",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Histórico da imigração polonesa na Região Metropolitana de Curitiba",
         "s": "complementar",
         "cr": "Rafaela Mascarenhas Rocha. Histórico da imigração polonesa na Região Metropolitana de Curitiba (2015 (n. 19; publicado em 15/05/2016)). CSOnline - Revista Eletrônica de Ciências Sociais (UFJF), n. 19.",
@@ -5112,7 +5121,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "O Memorial de Imigração Polonesa em Curitiba: dinâmicas culturais e interesses políticos no…",
         "s": "complementar",
         "cr": "Sandra Paschoal Leite de Camargo Guedes; Gina Esther Issberner. O Memorial de Imigração Polonesa em Curitiba: dinâmicas culturais e interesses políticos no âmbito memoralista (2017). Anais do Museu Paulista (USP), v. 25, n. 1, p. 427-455.",
@@ -5124,7 +5133,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Narrativas afro-curitibanas: histórias de luta, de dor e do orgulho negro em Curitiba",
         "s": "complementar",
         "cr": "Secretaria Municipal de Educação de Curitiba. Narrativas afro-curitibanas: histórias de luta, de dor e do orgulho negro em Curitiba (2020). Prefeitura Municipal de Curitiba, Secretaria Municipal de Educação.",
@@ -5135,7 +5144,7 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Inserção laboral de imigrantes venezuelanos em Curitiba: desafios e possibilidades",
         "s": "complementar",
         "cr": "Elisandra Rodrigues Araújo Ailán. Inserção laboral de imigrantes venezuelanos em Curitiba: desafios e possibilidades (2020). UTFPR.",
@@ -5152,7 +5161,8 @@
         "cr": "Laisa Eleonora Maróstica Stroher. A metrópole e o planejamento urbano: revisitando o mito da Curitiba-modelo (2014 (disponibilizada em 06/10/2015)). FAU-USP.",
         "u": "https://teses.usp.br/teses/disponiveis/16/16139/tde-18092015-154553/en.php",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5163,12 +5173,13 @@
         "cr": "Marcel Malê Szymanski. Apagamentos e vestígios em Curitiba (2025). RELACult, v. 11, n. 1.",
         "u": "https://periodicos.claec.org/relacult/pt_BR/article/view/2754",
         "nc": true,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A mão esquerda do Estado: abandono e acolhimento dos imigrantes haitianos em Curitiba",
         "s": "complementar",
         "cr": "Pedro Francisco Marchioro. A mão esquerda do Estado: abandono e acolhimento dos imigrantes haitianos em Curitiba (2025 (fascículo; publicado em 25/02/2026)). Novos Rumos Sociológicos (UFPel), v. 13, n. 24, p. 152-174.",
@@ -5180,7 +5191,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Para além da placa: outras histórias da negritude em Curitiba",
         "s": "conferir",
         "cr": "Ana Crhistina Vanali; Andrea Maila Voss Kominek; Celso Fernando Claro de Oliveira. Para além da placa: outras histórias da negritude em Curitiba (2022). Editora Fi, 174 p., ISBN 978-85-5696-796-1.",
@@ -5192,7 +5203,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Os nomes da placa: a história e as histórias do monumento à Colônia Afro-brasileira de Curitiba",
         "s": "conferir",
         "cr": "Andrea Maila Voss Kominek; Ana Crhistina Vanali; Celso Fernando Claro de Oliveira. Os nomes da placa: a história e as histórias do monumento à Colônia Afro-brasileira de Curitiba (a confirmar). Publicação gratuita divulgada pela UTFPR (editora e ano não confirmados).",
@@ -5204,7 +5215,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Santa Felicidade, o bairro italiano de Curitiba: um estudo sobre restaurantes, rituais e…",
         "s": "conferir",
         "cr": "Maria Fernanda Campelo Maranhão. Santa Felicidade, o bairro italiano de Curitiba: um estudo sobre restaurantes, rituais e (re)construção de identidade étnica (2014). SAMP, Coleção de Teses do Museu Paranaense, v. 6, 230 p..",
@@ -5216,7 +5227,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Legado japonês e turismo em Curitiba (Paraná, Brasil)",
         "s": "pronto",
         "cr": "Miguel Bahl; Ivana Gaio Murad. Legado japonês e turismo em Curitiba (Paraná, Brasil) (2011). RITUR - Revista Iberoamericana de Turismo (UFAL), v. 1, n. 1, p. 47-62.",
@@ -5232,7 +5243,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Invisibilidade, preconceito e violência racial em Curitiba",
         "s": "pronto",
         "cr": "Pedro Rodolfo Bodê de Moraes; Marcilene Garcia de Souza. Invisibilidade, preconceito e violência racial em Curitiba (1999). Revista de Sociologia e Política (UFPR), n. 13, p. 7-16.",
@@ -5247,7 +5258,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Espasmo e estagnação: um século de escravidão em Curitiba (1765-1862)",
         "s": "conferir",
         "cr": "Carlos Alberto Medeiros Lima. Espasmo e estagnação: um século de escravidão em Curitiba (1765-1862) (2021). Revista Mundos do Trabalho, v. 13, e76398, p. 1-21.",
@@ -5259,7 +5270,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Linha preta: análise sobre o roteiro negro e a invisibilidade curitibana",
         "s": "complementar",
         "cr": "Larisse Oliveira. Linha preta: análise sobre o roteiro negro e a invisibilidade curitibana (2021 (ano conforme levantamento bibliográfico)). UFPR, Acervo Digital, coleção Turismo.",
@@ -5295,7 +5306,8 @@
         "tx": "Os autores monitoraram o uso do solo rural e urbano em Fazenda Rio Grande com fotos aéreas de 1952 a 1996 e imagens Landsat de 2001, mostrando a passagem de uma ocupação urbana inexistente em 1952 para forte expansão entre 1980 e 2001.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5310,12 +5322,13 @@
         "tx": "Ribeiro e Bega analisam os limites e avanços do Programa Minha Casa Minha Vida a partir do Conjunto Habitacional Jardim Europa em Fazenda Rio Grande, discutindo acesso à moradia, qualidade construtiva e localização urbana.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço…",
         "s": "pronto",
         "cr": "João Batista Alves; Francisco de Assis Mendonça; Rafaela Pacheco Dalbem. Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço urbano na cidade periférica (2018). Ra'e Ga (UFPR), v. 44.",
@@ -5335,7 +5348,8 @@
         "cr": "Corina Alessandra Bezerra Carril Ribeiro. O conjunto habitacional como solução parcial para relocação de moradias para população de baixa renda: estudo de caso no município de Fazenda Rio Grande (2020). Editora UFPR.",
         "u": "https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/A-cidade-e-os-problemas-socioambientais_digital.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5346,7 +5360,8 @@
         "cr": "IBGE. Fazenda Rio Grande: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fazendariogrande.pdf",
         "nc": false,
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -5357,7 +5372,8 @@
         "cr": "Roberta Giraldi Romano. Avaliação da qualidade do transporte público em Fazenda Rio Grande no contexto do movimento pendular (2020). Editora UFPR.",
         "u": "https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/A-cidade-e-os-problemas-socioambientais_digital.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5368,12 +5384,13 @@
         "cr": "Viviane Vidal Pereira dos Santos. Programa Minha Casa Minha Vida: uma análise comparada entre condomínios horizontais e verticais em Curitiba e Fazenda Rio Grande (2016). Revista NEP (UFPR), v. 2, n. 1.",
         "u": "https://revistas.ufpr.br/nep/article/view/45427",
         "nc": true,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos…",
         "s": "complementar",
         "cr": "Ana Paula Donicht Fernandes; Vitor Afonso Hoeflich; Anadalvo Juazeiro dos Santos; Randolf Zachow; Evaldo Munoz Braz; Mara Freire Rodrigues de Souza. Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos faxinais do município de Mandirituba, PR (2017). Floresta (UFPR), v. 47, n. 4.",
@@ -5392,12 +5409,13 @@
         "u": "https://revistas.ufpr.br/geografar/article/view/58624",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Discursos e práticas dos atores sociais envolvidos na problemática dos materiais recicláveis em…",
         "s": "complementar",
         "cr": "Claudia Cristina Lopes Machado. Discursos e práticas dos atores sociais envolvidos na problemática dos materiais recicláveis em Fazenda Rio Grande (PR) (2020). Editora UFPR.",
@@ -5414,12 +5432,13 @@
         "cr": "Eduardo de Souza Ransolim; Madianita Nunes da Silva. Novas morfologias do espaço metropolitano de Curitiba a partir do Município de Mandirituba - PR (2023). XX ENANPUR, Belém.",
         "u": "https://www.researchgate.net/publication/375369563_Novas_morfologias_do_espaco_metropolitano_de_Curitiba_a_partir_do_Municipio_de_Mandirituba_-PR",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Indicadores de sustentabilidade ambiental sistematizados pelo modelo Pressão-Estado-Resposta…",
         "s": "complementar",
         "cr": "Luciene da Costa Rodrigues; Sandra Mara Alves da Silva Neves; Valter Roberto Schaffrath; Jesã Pereira Kreitlow. Indicadores de sustentabilidade ambiental sistematizados pelo modelo Pressão-Estado-Resposta (PER) na Bacia Hidrográfica do Alto Iguaçu, PR (2021). Ra'e Ga (UFPR), v. 50.",
@@ -5436,7 +5455,8 @@
         "cr": "Olga Lúcia Castreghini de Freitas Firkowski; Rosa Moura. Regiões metropolitanas e metrópoles: reflexões acerca das espacialidades e institucionalidades no Sul do Brasil (2001). Ra'e Ga (UFPR), v. 5.",
         "u": "https://revistas.ufpr.br/raega/article/view/18314",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5448,7 +5468,8 @@
         "u": "https://revistas.ufpr.br/geografar/article/view/14354",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5459,7 +5480,8 @@
         "cr": "Francisco Mendonça; Myrian Del Vecchio de Lima; Arnildo Korb; Claudia Cristina Lopes Machado; Corina Alessandra B. C. Ribeiro; João Batista Alves; Marli R. von B. Roesler; Miguel L. Contani; Pedro Junior da Silva; Rafaela A. Fortunato. Metropolização e periferização do aglomerado urbano de Curitiba: riscos e vulnerabilidades socioambientais em Fazenda Rio Grande (PR) (2020). Editora UFPR.",
         "u": "https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/A-cidade-e-os-problemas-socioambientais_digital.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5471,7 +5493,8 @@
         "u": "https://revistas.ufpr.br/geografar/article/view/52732",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -5482,12 +5505,13 @@
         "cr": "Gislene Pereira; Madianita Nunes da Silva. Mercado imobiliário e estruturação do espaço na Região Metropolitana de Curitiba (2007). Cadernos Metrópole, n. 18.",
         "u": "https://www.redalyc.org/pdf/4028/402837797004.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Conservação das florestas na Bacia do Alto Iguaçu, Paraná – avaliação da comunidade de epífitas…",
         "s": "conferir",
         "cr": "Rodrigo de Andrade Kersten; Yoshiko Saito Kuniyoshi. Conservação das florestas na Bacia do Alto Iguaçu, Paraná – avaliação da comunidade de epífitas vasculares em diferentes estágios serais (2009). Floresta (UFPR), v. 39, n. 1.",
@@ -5509,12 +5533,13 @@
         "tx": "Reconstitui a 1ª Exposição Regional, de 1 a 9 de abril de 1916, no prédio da Câmara, aberta pelo presidente do estado Affonso Alves de Camargo e organizada pelo prefeito Francisco Killian. Expositores vieram das colônias Affonso Penna, Cotia, Contenda, Costeira, Zacharias, Muricy, Roseira, Cachoeira e Campina, com milho, cevada, centeio, trigo, batata, mel, queijo, cerveja, vinho, compotas, minerais e animais. O livro de ouro tem 671 assinaturas e houve 26 prêmios. Zacharias Alves Pereira expôs uma aquarela do Salto do Rio da Várzea. Traz fotos do museu e fontes de jornal de 1916.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Caminhos antigos da Serra do Mar paranaense: potencial histórico e arqueológico e os sentidos…",
         "s": "pronto",
         "cr": "Cristiano Cit. Caminhos antigos da Serra do Mar paranaense: potencial histórico e arqueológico e os sentidos do patrimônio no Caminho do Arraial (2023). UFPR, Programa de Pós-Graduação em Antropologia e Arqueologia.",
@@ -5530,7 +5555,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação",
         "s": "pronto",
         "cr": "Daniel Fernando Queiroz Martins; Adriana da Igreja; Ana Paula Bistaffa de Monlevade; Angela Maria Carrion Carracedo Ozelame; Marcos Aurélio Tarlombani da Silveira. O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação (2017). Applied Tourism (Univali), v. 2, n. 1.",
@@ -5544,7 +5569,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo…",
         "s": "pronto",
         "cr": "Gilberto Martins Gondro. Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo Wawel, grupo folclórico polonês de Colônia Murici (2025). Museu Municipal Atílio Rocco (seção Artigos).",
@@ -5557,7 +5582,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Presença negra em São José dos Pinhais: percurso para ensinar e aprender História",
         "s": "pronto",
         "cr": "Letícia Cristina Pires. Presença negra em São José dos Pinhais: percurso para ensinar e aprender História (2022). UFPR, ProfHistória.",
@@ -5579,12 +5604,13 @@
         "nc": false,
         "tx": "Pedro Chiuratto abriu a Casa Garibaldi por volta de 1890 na Rua XV, ao lado da Matriz. A família saiu de Gênova em 22/11/1888 no navio Birmânia; Pedro casou com Carolina Elisa Villatore em 8/4/1891. A loja vendia de tecidos a combustível, foi o primeiro posto de gasolina (representante da Standard Oil), agência informal de banco e aceitava vales do governo dos colonos da Colônia Affonso Pena (1907). Pedro lutou na Revolução Federalista (1894), foi vereador de 1912 a 1916 e morreu em 28/7/1943.",
         "tipo": "poder_publico",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Tradição alimentar polonesa e suas interfaces com o turismo no Distrito de Colônia Murici, São…",
         "s": "pronto",
         "cr": "Marcos Roberto Pisarski Junior. Tradição alimentar polonesa e suas interfaces com o turismo no Distrito de Colônia Murici, São José dos Pinhais/PR (2019). UFPR, Programa de Pós-Graduação em Turismo.",
@@ -5608,12 +5634,13 @@
         "tx": "Reúne 20 fotos do centro entre 1910 e 1992, com foco na Rua XV de Novembro, Praça Oito de Janeiro, Praça Getúlio Vargas (antiga Craveiro de Sá), entorno da Catedral, Avenida Rui Barbosa, Palacete Ordine e o complexo da Indústria Senegaglia.",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "poder_publico",
-        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Personalidades Negras: raça, história e cultura em São José dos Pinhais: Serafim Machado",
         "s": "complementar",
         "cr": "Luciano Chinda Doarte; Nathália Selau; Vinícius Velozo de Araújo. Personalidades Negras: raça, história e cultura em São José dos Pinhais: Serafim Machado (2023). Museu Municipal Atílio Rocco; Prefeitura de São José dos Pinhais.",
@@ -5627,7 +5654,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Personalidades Negras: raça, história e cultura em São José dos Pinhais: Zacarias Alves Pereira",
         "s": "restricao",
         "cr": "Luciano Chinda Doarte; Nathália Selau; Vinícius Velozo de Araújo. Personalidades Negras: raça, história e cultura em São José dos Pinhais: Zacarias Alves Pereira (2023). Museu Municipal Atílio Rocco; Prefeitura de São José dos Pinhais.",
@@ -5650,12 +5677,13 @@
         "tx": "Conta a construção da caixa d'água da Praça Getúlio Vargas nos anos 1960, projetada por Gerhard Leo Linzmeyer, seu papel na identidade da cidade e o tombamento municipal de 2018. Traz 20 fotos de 1972 a 1988, com o antigo terminal de ônibus, a antiga Câmara, a Praça Oito de Janeiro e a antiga Matriz.",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "poder_publico",
-        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A técnica do retoque de imagem: manipulação e branqueamento na fotografia dos séculos XIX e…",
         "s": "complementar",
         "cr": "Iohana Emanuely da Silva Nardi. A técnica do retoque de imagem: manipulação e branqueamento na fotografia dos séculos XIX e início do XX (2026). Museu Municipal Atílio Rocco.",
@@ -5674,12 +5702,13 @@
         "u": "https://revistas.ufpr.br/floresta/article/view/17835",
         "nc": true,
         "tx": "Usa a casa Grochocki, na Colônia Murici, feita de toras de araucária (Araucaria angustifolia), como caso da arquitetura polonesa de madeira do Paraná, e propõe um método de diagnóstico do estado de conservação.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Imigrantes 1870-1950: os europeus em São José dos Pinhais",
         "s": "complementar",
         "cr": "Maria Angélica Marochi. Imigrantes 1870-1950: os europeus em São José dos Pinhais (2006). Travessa dos Editores, Curitiba.",
@@ -5700,12 +5729,13 @@
         "nc": false,
         "tx": "É a obra geral de história do município citada pelos textos do museu.",
         "tipo": "pesquisa",
-        "us": "Livro impresso, sem versão aberta"
+        "us": "Livro impresso, sem versão aberta",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Turismo e transformações do espaço rural: Caminho do Vinho, São José dos Pinhais - PR",
         "s": "complementar",
         "cr": "Adriana Igreja. Turismo e transformações do espaço rural: Caminho do Vinho, São José dos Pinhais - PR (2015). Seminário Internacional sobre Desenvolvimento Regional, UNISC, Santa Cruz do Sul.",
@@ -5716,7 +5746,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Colônia Mergulhão: o turismo rural sob a ótica de uma sociologia rural",
         "s": "complementar",
         "cr": "Edson Rodolfo Garrido Motta. Colônia Mergulhão: o turismo rural sob a ótica de uma sociologia rural (2014). Sociologias Plurais (UFPR), v. 2, n. 1.",
@@ -5727,7 +5757,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Tem Estudante no Museu Municipal Atílio Rocco (MUMAR): experiências de ensino e aprendizagem em…",
         "s": "complementar",
         "cr": "Franciele Sabchuk; Luciano Chinda Doarte. Tem Estudante no Museu Municipal Atílio Rocco (MUMAR): experiências de ensino e aprendizagem em espaços de memória em São José dos Pinhais (2025). Museu Municipal Atílio Rocco.",
@@ -5746,7 +5776,8 @@
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "poder_publico",
-        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -5759,7 +5790,8 @@
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "poder_publico",
-        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -5772,12 +5804,13 @@
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "poder_publico",
-        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Caracterização do meio físico e formas de uso e ocupação do solo da bacia do Rio Pequeno…",
         "s": "complementar",
         "cr": "Marcia Regina Gomes de Jesus Soares; Jorge Luiz Moretti de Souza; Daniela Jerszurki. Caracterização do meio físico e formas de uso e ocupação do solo da bacia do Rio Pequeno – Paraná (2011). Ra'e Ga (UFPR), v. 21.",
@@ -5788,7 +5821,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Turismo em espaços periurbanos: o caminho do vinho em São José dos Pinhais/PR",
         "s": "complementar",
         "cr": "Rubens Rondon Kassar. Turismo em espaços periurbanos: o caminho do vinho em São José dos Pinhais/PR (2011). UFPR, Programa de Pós-Graduação em Geografia.",
@@ -5799,7 +5832,7 @@
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Murici: terra nossa (1978 (v. I) e 2005 (v. II)). Vicentina (v. I) e Amaro (v. II), Curitiba.",
         "s": "complementar",
         "cr": "Stanislaw Turbanski. Murici: terra nossa (1978 (v. I) e 2005 (v. II)). Vicentina (v. I) e Amaro (v. II), Curitiba.",
@@ -5811,7 +5844,7 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Análise do potencial de degradação ambiental na bacia hidrográfica do Rio Pequeno em São José…",
         "s": "complementar",
         "cr": "Anderson Mendes Chueh; Leonardo José Cordeiro Santos. Análise do potencial de degradação ambiental na bacia hidrográfica do Rio Pequeno em São José dos Pinhais/PR, por meio do DFC - Diagnóstico Físico Conservacionista (2005). Ra'e Ga (UFPR), v. 10.",
@@ -5828,12 +5861,13 @@
         "cr": "IBGE. São José dos Pinhais: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedospinhais.pdf",
         "nc": false,
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Arquivo da Prefeitura Municipal de São José dos Pinhais",
         "s": "complementar",
         "cr": "Jayme Antonio Cardoso; Helena Isabel Mueller. Arquivo da Prefeitura Municipal de São José dos Pinhais (1969). Anais do V Simpósio Nacional dos Professores Universitários de História (ANPUH), Campinas.",
@@ -5844,7 +5878,7 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "O vaqueano Serafim Machado (capítulo 32 de Toiro Passante IV: Tempo de República Getuliana)",
         "s": "complementar",
         "cr": "Luiz Carlos Tourinho. O vaqueano Serafim Machado (capítulo 32 de Toiro Passante IV: Tempo de República Getuliana) (1991). Estante Paranista, Curitiba.",
@@ -5856,7 +5890,7 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Avaliação da capacidade potencial de armazenamento de água na bacia hidrográfica do Rio…",
         "s": "complementar",
         "cr": "Richardson Guenther Schechi; Rita de Cássia Bianchi; Rafael Zoboli Guimarães; Nivaldo Eduardo Rizzi. Avaliação da capacidade potencial de armazenamento de água na bacia hidrográfica do Rio Pequeno, São José dos Pinhais, PR (2013). Floresta (UFPR), v. 43, n. 2.",
@@ -5874,12 +5908,13 @@
         "u": "https://revistas.ufpr.br/geografar/article/view/14359",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "O camponês polonês no Brasil",
         "s": "complementar",
         "cr": "Ruy Christovam Wachowicz. O camponês polonês no Brasil (1981). Fundação Cultural, Curitiba.",
@@ -5891,7 +5926,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Museus e patrimônio cultural: ações educativas da Casa da Cultura Padre Karol Dworaczek para…",
         "s": "conferir",
         "cr": "Cecília Szenkowicz Holtman. Museus e patrimônio cultural: ações educativas da Casa da Cultura Padre Karol Dworaczek para preservação do legado cultural polonês em São José dos Pinhais (2014). Ateliê de História (UEPG).",
@@ -5903,7 +5938,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Turismo no espaço rural: as transformações socioambientais no Caminho do Vinho em São José dos…",
         "s": "conferir",
         "cr": "Edson Rodolfo Garrido Motta. Turismo no espaço rural: as transformações socioambientais no Caminho do Vinho em São José dos Pinhais/PR (2013). UFPR, Programa de Pós-Graduação em Sociologia.",
@@ -5914,7 +5949,7 @@
       {
         "e": "Eixo 7",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A identidade cultural afro-brasileira no Museu Municipal Atílio Rocco: um estudo sobre mudanças…",
         "s": "pronto",
         "cr": "Luciano Chinda Doarte. A identidade cultural afro-brasileira no Museu Municipal Atílio Rocco: um estudo sobre mudanças narrativas e propostas curatoriais (2010-2020) (2022). UFPR, Programa de Pós-Graduação em História.",
@@ -5935,12 +5970,13 @@
         "u": "https://revistas.ufpr.br/geociencias/article/view/4251",
         "nc": true,
         "tx": "Mostra que os primeiros sinais de ouro de aluvião no Brasil apareceram nos anos 1570 em Paranaguá, Guaraqueçaba e Cananéia, que a produção ficou concentrada no atual Paraná até a descoberta em Minas (por volta de 1680) e que vilas como Morretes, São José dos Pinhais e Curitiba cresceram em torno da mineração.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Disputas de poder: a formação da Guarda Nacional na província do Paraná (1853-1854)",
         "s": "conferir",
         "cr": "Paulo Cesar Drosda. Disputas de poder: a formação da Guarda Nacional na província do Paraná (1853-1854) (2026). Museu Municipal Atílio Rocco.",
@@ -5957,7 +5993,8 @@
         "cr": "Myriam Sbravati. São José dos Pinhais, 1776-1852: uma paróquia paranaense em estudo (1980). UFPR.",
         "u": "https://hdl.handle.net/1884/27110",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       }
     ],
     "Cascavel": [
@@ -11351,7 +11388,8 @@
         "cr": "Madianita Nunes da Silva. Indústria e produção do espaço urbano em Araucária (2006). Ra'e Ga: O Espaço Geográfico em Análise (UFPR), v. 12.",
         "u": "https://revistas.ufpr.br/raega/article/view/5142",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -11377,7 +11415,8 @@
         "nc": false,
         "tx": "Propõe roteiros de visita a indústrias como complemento ao turismo rural (Caminhos de Guajuvira) e de negócios. Dados: cerca de 3.000 unidades empresariais e 40.100 empregados (IBGE, 2008); população de 17.177 em 1970 e 94.258 em 2000; seis hotéis com 656 leitos, segundo a prefeitura.",
         "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 7",
@@ -11543,7 +11582,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhais.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -14018,7 +14058,8 @@
         "cr": "IBGE. Fazenda Rio Grande: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fazendariogrande.pdf",
         "nc": false,
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -14053,7 +14094,8 @@
         "cr": "Eduardo de Souza Ransolim; Madianita Nunes da Silva. Novas morfologias do espaço metropolitano de Curitiba a partir do Município de Mandirituba - PR (2023). XX ENANPUR, Belém.",
         "u": "https://www.researchgate.net/publication/375369563_Novas_morfologias_do_espaco_metropolitano_de_Curitiba_a_partir_do_Municipio_de_Mandirituba_-PR",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -14064,7 +14106,8 @@
         "cr": "IBGE. São José dos Pinhais: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedospinhais.pdf",
         "nc": false,
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -18062,7 +18105,8 @@
         "cu": "O artigo diz que as Ruínas de São Carlos ficam em propriedade particular e que a Ponte dos Arcos está em estado que inviabiliza a visitação. O artigo fala em registro de tombamento da Capela do Tamanduá, mas não nomeia o órgão; não use como dado de tombamento sem documento do CPC ou do IPHAN.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé, patrimônio e natureza"
       },
       {
         "e": "Eixo 7",
@@ -18076,7 +18120,8 @@
         "tx": "O trabalho mostra como Balsa Nova, na Região Metropolitana de Curitiba, ampliou o perímetro urbano nas revisões do Plano Diretor (2019 e 2021), sobretudo no distrito do Bugre. Segundo Schulz e Rasoto, a mudança buscou regularizar moradias em terras antes rurais. O texto lembra que o município mantém traços rurais, com cerca de 39% da população rural em 2010. Serve para discutir com a turma o que separa o urbano do rural.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -18135,7 +18180,8 @@
         "tx": "O documento conta que a primeira povoação, o Arraial Queimado, foi destruída por um incêndio e abandonada, e depois repovoada por famílias como a de Manoel José Cardoso. O nome Bocaiúva veio em 1890, em homenagem a Quintino Bocaiúva. A lista de datas mostra que o município foi extinto e recriado, passou a se chamar Imbuial em 1943 e voltou a Bocaiúva do Sul em 1947. Dele saíram os territórios de Adrianópolis e de Tunas do Paraná.",
         "cu": "O próprio texto do IBGE tem pequenas divergências de datas (decreto de 1934) e na ordem de uma mudança de nome; confira antes de usar datas em prova.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -18177,7 +18223,8 @@
         "tx": "O documento conta que Campina Grande foi um dos primeiros povoados de mineradores do planalto de Curitiba, ligado aos bandeirantes. Em 1883, os fundadores doaram o terreno para a igreja de São João Batista, padroeiro da cidade. O município mudou de nome várias vezes (Glicério, Timbu) e foi anexado a Piraquara antes de voltar a ser município em 1951. O nome Campina Grande vem da paisagem de campos vista pelos primeiros moradores.",
         "cu": "O próprio texto traz datas diferentes para a elevação a vila (1883) e a instalação (1884).",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -20836,7 +20883,8 @@
         "tx": "O histórico do IBGE registra que a região de Campo do Tenente era habitada por povos indígenas tupi-guarani e jê, como kaingangues e xoclengs, e esteve incluída na doação da Capitania de Sant'Ana a Pero Lopes de Souza em 1534. Administrativamente, Campo do Tenente figurou como distrito do município de Rio Negro até ser elevado à categoria de município.",
         "cu": "Material de leitura e contextualização histórica sobre a ocupação do território, sem indicação de visitação livre a áreas ou comunidades indígenas.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -20880,7 +20928,8 @@
         "nc": false,
         "tx": "O registro do IBGE mostra que o distrito de Campo Magro pertenceu a Curitiba a partir de 1920, foi transferido para Colombo em 1943 e depois para Timoneira em 1947, município renomeado Almirante Tamandaré em 1956. Pela lei estadual nº 11.221, de 11 de dezembro de 1995, foi elevado à categoria de município e instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -21443,7 +21492,8 @@
         "nc": false,
         "tx": "A origem de Rio Branco do Sul remonta a arraiais de mineração de ouro formados durante o povoamento dos Campos Gerais de Curitiba por bandeirantes, vicentistas e portugueses por volta de 1660. O povoado surgiu efetivamente cerca de 1790 como Nossa Senhora do Amparo de Vutuverava, tornando-se freguesia em Curitiba após 1853 e tendo sua sede transferida em 1861.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -22818,7 +22868,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que o atual município chamava-se anteriormente Pedra Preta, devido ao afloramento da rocha conhecida comercialmente como granito tunas (identificada pela geologia como cianito), e que o nome Tunas vem de uma planta cactácea abundante na região. Também aponta que a sede abrigou o acantonamento do antigo 5º Batalhão de Sapadores do Exército. Administrativamente, o distrito de Tunas foi criado em 1943 em Imbuial, transferido para Bocaiúva do Sul em 1947 e elevado a município pela lei estadual nº 9236, de 30 de abril de 1990.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Tuneiras do Oeste": [
@@ -27873,7 +27924,8 @@
         "nc": false,
         "tx": "O histórico do IBGE registra que os relatos locais apontam a família Pretos, incluindo Carolina Preto, subindo o Rio da Várzea em canoas para se fixar até o Arroio da Campina, seguida pela família Branco até o Arroio do Turvo. Posteriormente, Bento Dias de Morais adquiriu uma área desocupada entre os dois arroios, onde hoje fica a sede municipal, totalizando 560 alqueires entre o Rio Várzea e o Rio Caí, na divisa com Mandirituba. A localidade era originalmente conhecida como Areia Branca.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Candói": [
@@ -28062,7 +28114,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Itaperuçu foi elevado à categoria de município pela lei estadual nº 9437, de 9 de novembro de 1990, desmembrado do município de Rio Branco do Sul. Constituído pelo distrito sede, o município foi instalado oficialmente em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
@@ -28304,7 +28357,8 @@
         "nc": false,
         "tx": "O histórico relata a abertura de caminhos por mutirão ligando Piên a povoados vizinhos como Gramado, Lageado, Agudos do Sul e São Bento do Sul, além da instalação da segunda casa de comércio em 1913 pela família Mendes. Em fevereiro de 1917 surgiu a primeira escola pública do povoado, que em 1943 passou a funcionar no local da atual prefeitura, e em 1937 foi construída nova igreja em louvor a Nossa Senhora das Graças. O texto registra duas versões para a origem do nome Piên — o piar do gavião ou termo tupi-guarani para coração — e informa que o distrito integrou Rio Negro antes da elevação a município.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Rio Azul": [
@@ -31166,7 +31220,8 @@
         "tx": "Tese de doutorado defendida no Programa de Pós-Graduação em Engenharia Civil da Universidade Federal de Santa Catarina (UFSC), registrada em 2012. A pesquisa analisa a aplicação do Índice de Desenvolvimento Humano (IDH) como instrumento de subsídio ao planejamento urbano em municípios de pequeno porte, tomando como estudo de caso Agudos do Sul (PR).",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -31268,7 +31323,8 @@
         "tx": "A pesquisa analisa como a mobilidade cotidiana entre o campo e a cidade estrutura a conectividade espacial de Doutor Ulysses (PR). Com apoio de Sistemas de Informações Geográficas (SIG) e leituras comunitárias em convênio entre a UEPG e a Prefeitura Municipal, o estudo levantou características de estradas e caminhos rurais e o papel do transporte individual frente às dificuldades das localidades rurais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
@@ -31283,12 +31339,13 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Municípios de Cerro Azul e Doutor Ulysses (Vale do Ribeira, PR)"
+        "recorte": "Municípios de Cerro Azul e Doutor Ulysses (Vale do Ribeira, PR)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 7",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Gmach, Andriéli. ALGUMAS CONSIDERAÇÕES SOBRE O PAPEL DOS SISTEMAS DE ENGENHARIA NO VALE DO RIBEIRA PARANAENSE (2025). UNITAU.",
@@ -31311,7 +31368,8 @@
         "nc": false,
         "tx": "Entre 1936 e 1988, a localidade figurou como o distrito de Varzeão no município de Cerro Azul, tendo cedido parte de seu território em 1943 para a criação de Sengés. Em novembro de 1990 foi emancipado como Vila Branca, sendo instalado em janeiro de 1993 já após a alteração legislativa de dezembro de 1992.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 7",
