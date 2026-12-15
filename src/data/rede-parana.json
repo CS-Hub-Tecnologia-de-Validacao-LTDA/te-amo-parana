@@ -1007,7 +1007,7 @@
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": true,
-      "trabalhos": 23
+      "trabalhos": 22
     },
     {
       "nome": "Imbituva",
@@ -2031,7 +2031,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": true,
-      "trabalhos": 27
+      "trabalhos": 25
     },
     {
       "nome": "Catanduvas",
@@ -2540,7 +2540,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 15
+      "trabalhos": 14
     },
     {
       "nome": "Balsa Nova",

@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1882 obras (2112 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1878 obras (2108 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2112,
+    "vinculos": 2108,
     "vinculosRecorte": 4,
-    "obras": 1882,
-    "pronto": 1275,
+    "obras": 1878,
+    "pronto": 1272,
     "restricao": 13,
     "complementar": 626,
-    "conferir": 198,
+    "conferir": 197,
     "priA": 917,
     "nc": 214,
     "obrasPorSituacao": {
-      "pronto": 1189,
+      "pronto": 1186,
       "restricao": 13,
       "complementar": 507,
-      "conferir": 173
+      "conferir": 172
     },
     "obrasPriA": 856,
     "obrasNc": 191,
     "porTipo": {
-      "pesquisa": 1490,
+      "pesquisa": 1486,
       "dado_oficial": 313,
       "poder_publico": 42,
       "norma": 2,
@@ -1388,7 +1388,7 @@
         "pt": "Casa de Cultura Emília Erichsen (arquivo)",
         "s": "complementar",
         "cr": "Ana Paula Galvão de Meira. Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885) (2015). Unicentro, Programa de Pós-Graduação em História.",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/tede/260",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -1617,7 +1617,7 @@
         "pt": "Parque Estadual do Monge e Gruta do Monge",
         "s": "conferir",
         "cr": "Instituto Água e Terra. Plano de Manejo do Parque Estadual do Monge (revisão), Anexo 1 (c. 2025). Instituto Água e Terra, Governo do Paraná.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2026-08/anexo_1_planodemanejodoparqueestadualdomonge.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-08/anexo_1_planodemanejodoparqueestadualdomonge.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tipo": "poder_publico"
@@ -1945,8 +1945,8 @@
         "linha": "memoria-negra",
         "pt": "Grupo que reúne professores da UEPG descobre registro rupestre inédito de araucárias",
         "s": "complementar",
-        "cr": "Agência Estadual de Notícias. Grupo que reúne professores da UEPG descobre registro rupestre inédito de araucárias (2023). Agência Estadual de Notícias do Paraná (AEN).",
-        "u": "",
+        "cr": "Universidade Estadual de Ponta Grossa (UEPG). MCN recebe réplica de pintura rupestre de araucárias descoberta pelo Gupe (2023). Portal UEPG.",
+        "u": "https://www.uepg.br/painel-araucarias-gupe/",
         "nc": false,
         "tx": "Painel de cerca de 0,36 m² com 13 araucárias e 20 figuras humanas, região de Piraí do Sul, achado em 04/09/2021; primeira arte rupestre conhecida com araucárias; possível autoria de povos Macro-Jê, ancestrais de Kaingang e Xokleng; idade incerta (de cerca de 4.000 anos a bem menos); artigo científico 'Primeiro registro de arte rupestre com representações de Araucaria angustifolia, Sul do Brasil' (2023).",
         "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI. Notícia da Agência Estadual de Notícias (AEN/PR); procure pelo título no portal aen.pr.gov.br.",
@@ -2068,7 +2068,7 @@
         "pt": "Gruta da Pedra-Ume: aspectos gerais de um patrimônio histórico/cultural do Parque Estadual do…",
         "s": "complementar",
         "cr": "Henrique Simão Pontes; Gilson Burigo Guimarães; Laís Luana Massuqueto; João Carlos Flügel Filho; Rafael Köene; Heder Leandro Rocha; Nair Fernanda Mochiutti; Karin Linete Hornes. Gruta da Pedra-Ume: aspectos gerais de um patrimônio histórico/cultural do Parque Estadual do Guartelá (c. 2011). GUPE/UEPG, publicado no portal do IAT.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/218_10_henrique_simao_pontes_2.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/218_10_henrique_simao_pontes_2.pdf",
         "nc": false,
         "tipo": "pesquisa"
       },
@@ -2216,7 +2216,7 @@
         "pt": "Geoturismo no Parque Estadual de Vila Velha: nas trilhas da dissolução",
         "s": "conferir",
         "cr": "Ricardo Letenski; Mário Sérgio de Melo; Gilson Burigo Guimarães; Gil Francisco Piekarz. Geoturismo no Parque Estadual de Vila Velha: nas trilhas da dissolução (c. 2009). Publicado no portal do IAT (Instituto Água e Terra).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/210_10_gilson_burigo_guimaraes.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/210_10_gilson_burigo_guimaraes.pdf",
         "nc": false,
         "tipo": "pesquisa"
       },
@@ -2377,7 +2377,7 @@
         "pt": "Bacia do rio Tibagi (texto de contexto)",
         "s": "complementar",
         "cr": "Ana Paula Galvão de Meira. Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885) (2015). Unicentro, Programa de Pós-Graduação em História.",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/tede/260",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -2428,7 +2428,7 @@
         "pt": "Parque Estadual do Guartelá e Cânion do Iapó",
         "s": "conferir",
         "cr": "Instituto Ambiental do Paraná. Plano de Manejo do Parque Estadual do Guartelá: Capítulo III – Informações gerais da unidade de conservação (c. 2002). IAP, hoje Instituto Água e Terra (IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_guartela_cap_iii_infosgerais.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_guartela_cap_iii_infosgerais.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas.",
@@ -3808,7 +3808,7 @@
         "pt": "Parque Estadual Pico do Marumbi, Estação Marumbi e centro de visitantes de Porto de Cima",
         "s": "conferir",
         "cr": "Maicon Canton; Patrícia Betti. O conhecimento geológico transmitido aos visitantes do Parque Estadual Pico do Marumbi no estado do Paraná, Brasil: desafios para as práticas de interpretação ambiental (2012). UFPR, Programa de Pós-Graduação em Meio Ambiente e Desenvolvimento; arquivo no portal do IAT.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf",
         "nc": false,
         "tipo": "pesquisa"
       },
@@ -4030,7 +4030,7 @@
         "pt": "Parque Estadual e Estação Ecológica da Ilha do Mel",
         "s": "conferir",
         "cr": "Instituto Ambiental do Paraná. Plano de Manejo do Parque Estadual da Ilha do Mel – Encarte 1: Contextualização da Unidade de Conservação (2011). Governo do Paraná (SEMA/IAP), hoje no portal do IAT.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_ilha_mel_item1_encarte1.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_ilha_mel_item1_encarte1.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas.",
@@ -4235,7 +4235,7 @@
         "pt": "Rota da Fé; Concurso Pinóquio de Causos e Mentiras",
         "s": "complementar",
         "cr": "Fabio Vedovato. (Com)partilhando memórias de experiências de professores na interface com os Patrimônios Culturais (2021). Unespar, Campus de Campo Mourão, PPGHP (orientação: Cyntia Simioni França).",
-        "u": "https://ppghp.unespar.edu.br/editais/trabalhos-de-conclusao/dissertacoes/dissertacao-ppghp-fabio-vedovato.pdf",
+        "u": "https://repositorio.unespar.edu.br/items/b16a8e69-e8f9-49b3-9001-2d82a8c1e9cd",
         "nc": false,
         "tx": "Campo Mourão no Terceiro Planalto, entre os rios Ivaí e Piquiri, a cerca de 456 km de Curitiba; colonização por volta de 1903 com a família Pereira, em território antes ocupado por Kaingang, Guarani e Xetá; patrimônios citados: Festa Nacional do Carneiro no Buraco, Concurso Pinóquio de Causos e Mentiras e Rota da Fé; nove professores em quatro \"percursos dialógicos\" com cartões-postais, fotos e objetos.",
         "tipo": "pesquisa"
@@ -4247,7 +4247,7 @@
         "pt": "Parque Estadual de Vila Rica do Espírito Santo (Fênix)",
         "s": "complementar",
         "cr": "Instituto Água e Terra. Plano de manejo do Parque Estadual Vila Rica do Espírito Santo (sumário) (s.d. (dados até 2003)). Instituto Água e Terra (arquivo público).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_vila_rica_sumario.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_vila_rica_sumario.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Estrutura do plano com mapa de patrimônio arqueológico, projeto arqueológico de Villa Rica del Espiritu Santo e proposta de réplica da praça central numa área vizinha ao parque; contexto da Província del Guairá, com cidades espanholas e reduções jesuíticas.",
@@ -4409,7 +4409,7 @@
         "pt": "Página do eixo (\"quem estudou este caminho\")",
         "s": "conferir",
         "cr": "Gabriel Biz Tonin. Limites e possibilidades do turismo no caminho de Peabiru na região de Botucatu (2021). USP, Escola de Comunicações e Artes (orientação: Clarissa Maria Rosa Gagliardi).",
-        "u": "",
+        "u": "https://doi.org/10.11606/003063709",
         "nc": false,
         "cu": "Link completo em conferência; procure pelo título no repositório da instituição.",
         "tipo": "pesquisa"
@@ -5346,26 +5346,28 @@
         "p": "A",
         "linha": "patrimonio-fe",
         "pt": "Coleção Fontes Históricas, v. 2: Paisagem Urbana (1910-1992)",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Luciano Chinda Doarte; Ana Iracema Callegarin. Coleção Fontes Históricas, v. 2: Paisagem Urbana (1910-1992) (2022). Museu Municipal Atílio Rocco.",
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "tx": "Reúne 20 fotos do centro entre 1910 e 1992, com foco na Rua XV de Novembro, Praça Oito de Janeiro, Praça Getúlio Vargas (antiga Craveiro de Sá), entorno da Catedral, Avenida Rui Barbosa, Palacete Ordine e o complexo da Indústria Senegaglia.",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
         "p": "A",
         "linha": "patrimonio-fe",
         "pt": "Personalidades Negras: raça, história e cultura em São José dos Pinhais: Serafim Machado",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Luciano Chinda Doarte; Nathália Selau; Vinícius Velozo de Araújo. Personalidades Negras: raça, história e cultura em São José dos Pinhais: Serafim Machado (2023). Museu Municipal Atílio Rocco; Prefeitura de São José dos Pinhais.",
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "tx": "Serafim Machado nasceu nos anos 1850, viveu em Campo Largo da Roseira e foi tropeiro entre São José dos Pinhais e Joinville. Nos anos 1930 foi vaqueano (guia) de técnicos norte-americanos na construção da Usina Chaminé, na Serra dos Castelhanos, e ganhou um retrato de corpo inteiro no escritório do diretor da empresa em Curitiba. Fotos dele feitas por Vladimir Kozák nos anos 1940 estão no Museu Paranaense. Nenhuma rua da região leva seu nome. A bibliografia aponta também Tourinho (1991) e Benetti (2015).",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
@@ -5378,20 +5380,22 @@
         "nc": false,
         "tx": "A ficha reconstrói a vida de Zacarias Alves Pereira: batizado em 30/10/1861, escravizado até depois dos dez anos, casado em 5/9/1906 com Maria Cristina Alves e morto em 28/6/1942. Ele desenhou o brasão municipal, oficializado em 1909, pintou o quadro Thémis (1925) para o fórum, tocou na Banda Santa Cecília, foi marceneiro e fazedor de caixões e tocava o sino da Matriz. Morava no Casarão do Nhô Zaca, que depois abrigou a Biblioteca Scharffenberg de Quadros e, em 1945, a primeira agência da Caixa na cidade; um incêndio atingiu a casa em 1938. A ficha mostra como sua identidade negra foi apagada.",
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar. O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
         "p": "A",
         "linha": "patrimonio-fe",
         "pt": "Coleção Fontes Históricas, v. 3: Reservatório de Água de São José dos Pinhais (1976-1988)",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Luciano Chinda Doarte; Stefani Gonçalves Harmatiuk. Coleção Fontes Históricas, v. 3: Reservatório de Água de São José dos Pinhais (1976-1988) (2022). Museu Municipal Atílio Rocco.",
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "tx": "Conta a construção da caixa d'água da Praça Getúlio Vargas nos anos 1960, projetada por Gerhard Leo Linzmeyer, seu papel na identidade da cidade e o tombamento municipal de 2018. Traz 20 fotos de 1972 a 1988, com o antigo terminal de ônibus, a antiga Câmara, a Praça Oito de Janeiro e a antiga Matriz.",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
@@ -5424,10 +5428,10 @@
         "pt": "Imigrantes 1870-1950: os europeus em São José dos Pinhais",
         "s": "complementar",
         "cr": "Maria Angélica Marochi. Imigrantes 1870-1950: os europeus em São José dos Pinhais (2006). Travessa dos Editores, Curitiba.",
-        "u": "https://books.google.com/books/about/Imigrantes_1870_1950.html?id=9RMrAQAAMAAJ",
+        "u": "",
         "nc": false,
         "tx": "Obra de referência sobre as famílias imigrantes do município, usada pelo museu nos textos da Casa Garibaldi e do Wawel. Marochi também publicou Câmara Municipal de São José dos Pinhais: 150 anos (Proline, 2003), fonte dos votos da eleição de 1852, e História e Memória: a busca pela construção de uma identidade de São José dos Pinhais (2014).",
-        "us": "Ficha bibliográfica",
+        "us": "Livro impresso, sem versão aberta",
         "tipo": "editorial_institucional"
       },
       {
@@ -5440,7 +5444,8 @@
         "u": "",
         "nc": false,
         "tx": "É a obra geral de história do município citada pelos textos do museu.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "us": "Livro impresso, sem versão aberta"
       },
       {
         "e": "Eixo 7",
@@ -5485,7 +5490,8 @@
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
@@ -5497,7 +5503,8 @@
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
@@ -5509,7 +5516,8 @@
         "u": "https://museu.sjp.pr.gov.br/publicacoes/",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "us": "Publicação do Museu Municipal Atílio Rocco (catálogo municipal; acesso automatizado restrito)"
       },
       {
         "e": "Eixo 7",
@@ -5542,7 +5550,8 @@
         "cr": "Stanislaw Turbanski. Murici: terra nossa (1978 (v. I) e 2005 (v. II)). Vicentina (v. I) e Amaro (v. II), Curitiba.",
         "u": "",
         "nc": false,
-        "tipo": "editorial_institucional"
+        "tipo": "editorial_institucional",
+        "us": "Livro impresso, sem versão aberta"
       },
       {
         "e": "Eixo 7",
@@ -5586,7 +5595,8 @@
         "cr": "Luiz Carlos Tourinho. O vaqueano Serafim Machado (capítulo 32 de Toiro Passante IV: Tempo de República Getuliana) (1991). Estante Paranista, Curitiba.",
         "u": "",
         "nc": false,
-        "tipo": "editorial_institucional"
+        "tipo": "editorial_institucional",
+        "us": "Livro impresso, sem versão aberta"
       },
       {
         "e": "Eixo 7",
@@ -5618,9 +5628,9 @@
         "pt": "O camponês polonês no Brasil",
         "s": "complementar",
         "cr": "Ruy Christovam Wachowicz. O camponês polonês no Brasil (1981). Fundação Cultural, Curitiba.",
-        "u": "https://books.google.com/books/about/O_campon%C3%AAs_polon%C3%AAs_no_Brasil.html?id=4onpHAAACAAJ",
+        "u": "",
         "nc": false,
-        "us": "Ficha bibliográfica",
+        "us": "Livro impresso, sem versão aberta",
         "tipo": "poder_publico"
       },
       {
@@ -5936,18 +5946,6 @@
         "e": "Eixo 6",
         "p": "C",
         "linha": "patrimonio-fe",
-        "pt": "O lazer e o urbanismo em Cascavel-PR: Praça do Mosaico",
-        "s": "complementar",
-        "cr": "Bruna Scanagatta Basso. O lazer e o urbanismo em Cascavel-PR: Praça do Mosaico (2017). Centro Universitário FAG (anais).",
-        "u": "",
-        "nc": false,
-        "cu": "Link direto omitido para proteção de dados pessoais (LGPD); consulte a obra no repositório institucional.",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "C",
-        "linha": "patrimonio-fe",
         "pt": "Das grafias rascunhadas da ditadura à construção de um espaço do saber: a importância da…",
         "s": "complementar",
         "cr": "Gean Carlos Royer. Das grafias rascunhadas da ditadura à construção de um espaço do saber: a importância da UNIOESTE nas transformações sociais da cidade de Cascavel - PR (2021). Universidade Estadual do Oeste do Paraná (Unioeste), campus Cascavel.",
@@ -5978,17 +5976,6 @@
         "u": "https://tede.unioeste.br/handle/tede/1721",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "C",
-        "linha": "patrimonio-fe",
-        "pt": "A ocupação do Oeste paranaense e a formação de Cascavel: as singularidades de uma cidade comum",
-        "s": "complementar",
-        "cr": "Vander Piaia. A ocupação do Oeste paranaense e a formação de Cascavel: as singularidades de uma cidade comum (2004). Universidade Federal Fluminense (UFF), segundo Koling (2009).",
-        "u": "",
-        "nc": false,
         "tipo": "pesquisa"
       },
       {
@@ -7382,7 +7369,7 @@
         "pt": "Vinícolas; Festa do Vinho",
         "s": "conferir",
         "cr": "Agência Estadual de Notícias do Paraná. Qualidade e tradição: vinho de Bituruna é orgulho para a cidade e referência no País (2023). AEN, Governo do Paraná, 20/11/2023.",
-        "u": "",
+        "u": "https://www.aen.pr.gov.br/Noticia/Qualidade-e-tradicao-vinho-de-Bituruna-e-orgulho-para-cidade-e-referencia-no-Pais",
         "nc": false,
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar. Notícia da Agência Estadual de Notícias (AEN/PR); procure pelo título no portal aen.pr.gov.br.",
         "tipo": "noticia"
@@ -7432,7 +7419,7 @@
         "pt": "Análise histórica do processo de territorialização da área de terras da Comunidade Quilombola…",
         "s": "pronto",
         "cr": "Elizabete Nizer Sell. Análise histórica do processo de territorialização da área de terras da Comunidade Quilombola Invernada Paiol de Telha (2020). Unicentro, PPGH (orientação: José Miguel Arias Neto).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1934",
         "nc": false,
         "tx": "Fundão era um campo da antiga Fazenda Capão Grande, entre Guarapuava, Reserva do Iguaçu e Pinhão (p. 13, 44); explicação do nome (casas de tábua de famílias que desejavam telhado de telha; invernada de tropeiros, p. 45); testamento de 1860 e partilha aberta em 27/01/1866 (p. 46-47); marcos de 1981, 1986, 1991, 2003 e 2005 (primeiro quilombo reconhecido no Paraná, p. 14 e 47); censo de 1835-1840 com 95 escravizados em Guarapuava (p. 46); Paraná com cerca de 10.500 escravizados em 1872 (p. 32); Mapa 1 das comunidades quilombolas (GTCM, p. 36).",
         "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio. O link leva à página de lista do repositório — procure pelo título na relação.",
@@ -7445,7 +7432,7 @@
         "pt": "Da invernada ao paiol: disputas pela terra de todos dita terra de ninguém",
         "s": "pronto",
         "cr": "Guilherme Traiano. Da invernada ao paiol: disputas pela terra de todos dita terra de ninguém (2023). Unicentro, PPGH (orientação: Odinei Fabiano Ramos).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/2248",
         "nc": false,
         "tx": "Balbina Francisca de Siqueira (n. 1806) e Manoel Ferreira dos Santos (n. 1800), de Palmeira, deixaram a terra a quem escravizavam (testamentos de 1851 e 1860), p. 11, 25 e 39; Heleodoro e Feliciana, casados em 1858, origem da principal família e do nome da associação; acampamentos de dezembro de 1996 e julho de 1997 (cerca de 150 famílias por 16 meses, depois Colônia Socorro), p. 30-31; Dossiê Paiol de Telha (1997) e Relatório Antropológico de 2008 (UFSC, Miriam Furtado Hartung).",
         "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio. O link leva à página de lista do repositório — procure pelo título na relação.",
@@ -7458,7 +7445,7 @@
         "pt": "Alguns elementos para a construção de uma história ambiental do processo de \"europeização\" da…",
         "s": "pronto",
         "cr": "Monique Gärtner. Alguns elementos para a construção de uma história ambiental do processo de \"europeização\" da paisagem do Distrito de Entre Rios, Guarapuava, Paraná (2014). Unicentro, PPGH (orientação: Jó Klanovicz).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/tede/255",
         "nc": false,
         "tx": "Paisagem antes da colônia: campos limpos com gado e matas ciliares com araucária entre os rios Jordão e Pinhão, a cerca de 1.160 m (p. 42); compra de cerca de 10 mil ha de campo e 12 mil ha de mata de araucária e imbuia (p. 40); decreto de utilidade pública n. 1.229, de 18/05/1951 (p. 43-44); cerca de 40 famílias descendentes de ex-escravizados perderam abrigo nas fazendas (p. 44); sete contingentes de 6/6/1951 a 3/3/1952, com seis semanas na Escola Aplicação em Guarapuava (p. 40-41); lista de fotos históricas do Museu Histórico de Entre Rios (p. 7).",
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
@@ -7497,7 +7484,7 @@
         "pt": "Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885)",
         "s": "complementar",
         "cr": "Ana Paula Galvão de Meira. Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885) (2015). Unicentro, PPGH (orientação: Jaisson Teixeira Lino).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/tede/260",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -7521,7 +7508,7 @@
         "pt": "Concepção de história local presente no ensino de história do município de Guarapuava-PR: uma…",
         "s": "complementar",
         "cr": "Helen Karine Czarnieski. Concepção de história local presente no ensino de história do município de Guarapuava-PR: uma análise na perspectiva da educação histórica (2019). Unicentro, PPGH (orientação: Geyso Dongley Germinari).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1287",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -7533,7 +7520,7 @@
         "pt": "Escravos e libertos: ações de liberdade em Guarapuava entre (1860-1888)",
         "s": "complementar",
         "cr": "Marcelo Alberto Pinto. Escravos e libertos: ações de liberdade em Guarapuava entre (1860-1888) (2018). Unicentro, PPGH (orientação: Ana Maria Rufino Gillies).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1294",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -7556,21 +7543,9 @@
         "pt": "Escravidão e tensões sociais na região de Guarapuava, Paraná (século XIX)",
         "s": "complementar",
         "cr": "Neide dos Santos Rodrigues. Escravidão e tensões sociais na região de Guarapuava, Paraná (século XIX) (2015). Unicentro, PPGH (orientação: Oséias de Oliveira).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/tede/263",
         "nc": false,
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar. O link leva à página de lista do repositório — procure pelo título na relação.",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 4",
-        "p": "B",
-        "linha": "patrimonio-fe",
-        "pt": "Turismo e sustentabilidade em comunidade quilombola",
-        "s": "conferir",
-        "cr": "Oséias de Oliveira; A. R. Andrade; R. F. Maganhoto. Turismo e sustentabilidade em comunidade quilombola (2011 (não confirmado)). Editora Unicentro (segundo o currículo).",
-        "u": "https://www.escavador.com/sobre/2382598/oseias-de-oliveira",
-        "nc": false,
-        "cu": "O link leva a um perfil de pesquisador, não à obra; em conferência.",
         "tipo": "pesquisa"
       },
       {
@@ -7580,7 +7555,7 @@
         "pt": "Da Lei de Terras aos percursos da posse: análise do livro de registros paroquiais da Vila de…",
         "s": "complementar",
         "cr": "Robson Luiz de Bastos Silvestri. Da Lei de Terras aos percursos da posse: análise do livro de registros paroquiais da Vila de Guarapuava - PR (2016). Unicentro, PPGH (orientação: Márcia Maria Menendes Motta).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/999",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -7592,7 +7567,7 @@
         "pt": "Discursos sobre imigração no jornal Folha do Oeste - Guarapuava, Paraná (1946-1960)",
         "s": "complementar",
         "cr": "Rodrigo dos Santos. Discursos sobre imigração no jornal Folha do Oeste - Guarapuava, Paraná (1946-1960) (2015). Unicentro, PPGH (orientação: Fernando Franco Netto).",
-        "u": "https://www3.unicentro.br/ppgh/dissertacoes/",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1298",
         "nc": false,
         "cu": "O link leva à página de lista do repositório — procure pelo título na relação.",
         "tipo": "pesquisa"
@@ -7876,7 +7851,7 @@
         "pt": "Monumento Natural Estadual Salto São João",
         "s": "conferir",
         "cr": "Instituto Água e Terra. Estudo técnico para ampliação do Monumento Natural Estadual Salto São João, Prudentópolis, Paraná (2022). Instituto Água e Terra (governo do Paraná).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-03/estudo_tecnico_para_a_ampliacao_do_monumento_natural_salto_sao_joao.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2022-03/estudo_tecnico_para_a_ampliacao_do_monumento_natural_salto_sao_joao.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tipo": "poder_publico"
@@ -9003,7 +8978,7 @@
         "pt": "Parque Estadual Mata São Francisco",
         "s": "pronto",
         "cr": "Instituto Ambiental do Paraná. Plano de Manejo do Parque Estadual Mata São Francisco. Volume III: Plano Básico e Planos Temáticos (2015). Instituto Ambiental do Paraná (hoje Instituto Água e Terra, IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/Plano_Manejo_Vol_3_MSF.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/Plano_Manejo_Vol_3_MSF.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Parque em Cornélio Procópio e Santa Mariana, com 814,174 ha no zoneamento (o próprio plano avisa que pode diferir da área do decreto). Objetivo: preservar e recuperar a Floresta Estacional Semidecidual e servir de lazer e educação ambiental. Zona de uso intensivo com estacionamento, centro de visitantes e trilha; visita de terça a domingo. Espécies citadas: periquito-rico (Brotogeris tirica), papagaio-de-peito-roxo (Amazona vinacea, ameaçado), macuco, seriema, araçari-banana, gato-maracajá, macaco-prego e bugio. Oficinas participativas em 2013.",
@@ -9146,7 +9121,7 @@
         "pt": "Praça Júlio Farah, Praça Santos Dumont, Pista da Saúde",
         "s": "pronto",
         "cr": "Viviane Chueiri. Plano Municipal de Arborização Urbana de Ibaiti – Paraná (2016). Prefeitura Municipal de Ibaiti; arquivo publicado no portal do Instituto Água e Terra (IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2021-04/plano_de_arborizacao_urbana_de_ibaiti.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2021-04/plano_de_arborizacao_urbana_de_ibaiti.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Inventário com 4.216 árvores de 111 espécies (93 nativas e 18 exóticas). A primeira rua arborizada foi a Rua Joaquim da Silva Reis, ao lado da Igreja Matriz. Em 1986 o Colégio Antônio Martins de Melo plantou sibipirunas na Rua Rui Barbosa. A Lei Municipal 559, de 2009, foi a primeira lei sobre arborização urbana. Por praça: Praça Júlio Farah com 83 palmeiras; Praça Santos Dumont com ipês e palmeiras; Pista da Saúde com 169 árvores, das quais 61 cerejeiras-do-japão. Ibaiti fica a cerca de 760 m de altitude. O plano cita que o Norte Pioneiro tem a menor taxa de cobertura vegetal do Estado.",
@@ -9232,7 +9207,7 @@
         "pt": "Norte Pioneiro",
         "s": "complementar",
         "cr": "Mateus Torelli Fidelis. A construção do 'Norte Pioneiro' do Paraná sob diferentes olhares: uma historiografia da ocupação à reocupação territorial (séculos XX e XXI) (2026). HiSTOReLo: Revista de Historia Regional y Local, v. 18, n. 41, p. 201-231.",
-        "u": "https://revistas.unal.edu.co/index.php/historelo/article/download/119078/96898/766830",
+        "u": "https://revistas.unal.edu.co/index.php/historelo/article/view/119078",
         "nc": false,
         "tx": "Revisa como a historiografia construiu a ideia de 'Norte Pioneiro'. Cita Ibaiti como uma das antigas microrregiões e uma das atuais Regiões Geográficas Imediatas do Norte Pioneiro, ao lado de Cornélio Procópio e Wenceslau Braz (esta só como antiga microrregião).",
         "tipo": "pesquisa"
@@ -9339,7 +9314,7 @@
         "pt": "Parque Estadual de Ibiporã (trilhas da Figueira e dos Quiosques)",
         "s": "conferir",
         "cr": "Instituto Água e Terra. Plano de Contingência: Incêndio Florestal - Parque Estadual de Ibiporã (atualização 2022) (2022). Instituto Água e Terra (IAT), governo do Paraná.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2022-08/PREVINA%20PE%20Ibipor%C3%A3.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2022-08/PREVINA%20PE%20Ibipor%C3%A3.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tipo": "poder_publico"
@@ -10074,7 +10049,7 @@
         "pt": "Ilha Mutum e Vila Rural Três Ranchos (leitura)",
         "s": "pronto",
         "cr": "Vitória Ribeiro Sabino; Maurílio Rompatto. Pescadores, ilhéus e ribeirinhos do Rio Paraná na imprensa e na historiografia (1983 a 2005): resistência ao rigor da lei ambiental na narrativa das moradoras da Ilha Mutum de Porto Rico-PR (2024). Anais do V Seminário sobre Gênero, Unespar, campus de Paranavaí (ISSN 2525-3611).",
-        "u": "https://paranavai.unespar.edu.br/menu-principal/pesquisa/seminario-sobre-genero/anais-2024/resolveuid/1cfd79a4041f470fbd6fc3f224e622be",
+        "u": "https://paranavai.unespar.edu.br/divisoes/extensao/seminario-sobre-genero/anais-2024",
         "nc": false,
         "tx": "Até os anos 1990 muitas ilhas eram habitadas, com cerca de 490 famílias de pequenos lavradores e pescadores artesanais. As barragens de Itaipu e Porto Primavera mudaram o ciclo das cheias e a reprodução dos peixes. Moradoras contam que uma ordem judicial de 2002 deu três anos para deixar as ilhas, com multa de R$ 5 mil; famílias foram para a periferia da cidade e para a Vila Rural Três Ranchos, e uma moradora ficou na ilha sem poder plantar. Os moradores criaram uma associação de lavradores e pescadores e, em 2004, recorreram ao Ministério Público Federal. Os autores citam uma resolução de 2006 (nº 369) que passou a permitir, em certas condições, a permanência de populações tradicionais em ilhas e margens.",
         "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio.",
@@ -10742,17 +10717,6 @@
       {
         "e": "Eixo 7",
         "p": "C",
-        "linha": "educacao-escola",
-        "pt": "Colônia Thomaz Coelho",
-        "s": "complementar",
-        "cr": "Teresa Jussara Luporini. Educação polonesa: os fundamentos da educação escolar étnica revisitados (2012). IX Seminário Nacional de Estudos e Pesquisas História, Sociedade e Educação no Brasil (HISTEDBR), UFPB.",
-        "u": "https://www.histedbr.fe.unicamp.br/acer_histedbr/seminario/seminario9/PDFs/2.64.pdf",
-        "nc": false,
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 7",
-        "p": "C",
         "linha": "imigracoes-migracoes",
         "pt": "Ficha da cidade",
         "s": "conferir",
@@ -10969,7 +10933,7 @@
         "pt": "Parque Estadual da Serra da Baitaca e Morro do Anhangava (ligação com o Eixo 1 pelo Caminho do Itupava)",
         "s": "pronto",
         "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual da Serra da Baitaca: encarte I (contextualização) (s.d. (figuras de 2015 e 2016)). Instituto Ambiental do Paraná, hoje Instituto Água e Terra (IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O Parque Estadual da Serra da Baitaca foi criado pelo Decreto 5.765/2002, tem 3.053,21 ha em Piraquara e Quatro Barras e protege 495,2 ha de floresta em Piraquara. Inclui os morros do Anhangava, do Pão de Ló e da Samambaia; no Anhangava vive o sapinho-dourado Brachycephalus pernix, endêmico e criticamente em perigo, e há registro de ninho de gavião-tesoura. Parte do Caminho do Itupava fica no parque, dentro da área tombada da Serra do Mar (Lei Estadual 1.211/1953). Nascentes dos rios Capivari-Mirim, Ipiranga, Capitanduva e Iraí abastecem as represas Iraí, Piraquara I e Piraquara II, da Sanepar. Até novembro de 2015 o parque recebeu 30.652 visitantes, e o plano aponta danos da visita sem controle (lixo, fogo, erosão).",
@@ -12903,7 +12867,7 @@
         "pt": "Parque Estadual das Lauráceas (leitura; sem visitação aberta)",
         "s": "pronto",
         "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual das Lauráceas (encartes I a III) (2002). Instituto Ambiental do Paraná (hoje IAT), programa Pró-Atlântica.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_lauraceas_4_lauraceas_i_iii.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_lauraceas_4_lauraceas_i_iii.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Parque criado pelo Decreto Estadual nº 729, de 27/06/1979, com 9.700 ha iniciais; ampliado em 1989 e em 1994 até cerca de 27.524 ha (perímetro de 159 km); o plano o descreve como o maior parque estadual do Paraná. Tem cavernas e formações calcárias, cachoeiras, lagoas e nascentes; sede no Caratuval construída em 1997. Famílias que viviam dentro foram removidas de 1981 a 1987, parte para a comunidade de São João. Cita as comunidades vizinhas Caratuval, João Surá, Córrego do Franco, Pacas e Colônia João XXIII.",
@@ -12943,7 +12907,7 @@
         "pt": "Comunidades quilombolas de Adrianópolis (só leitura)",
         "s": "complementar",
         "cr": "Grupo de Trabalho Clóvis Moura; Instituto de Terras, Cartografia e Geociências. Quilombos [texto de apresentação das comunidades quilombolas do Paraná, iniciado por '1. O que é quilombo'] (s.d.). Governo do Paraná, GT Clóvis Moura e ITCG (arquivo hoje no site do IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-03/quilombos.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-03/quilombos.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Nomeia oito comunidades de Adrianópolis que se autodeclaram remanescentes de quilombos: João Surá, Porto Velho, São João, Córrego das Moças, Córrego do Franco, Três Canais, Praia do Peixe e Sete Barras. Não cita nenhuma comunidade em Cerro Azul.",
@@ -12957,7 +12921,7 @@
         "pt": "Comunidades do entorno do PE das Lauráceas (só leitura)",
         "s": "complementar",
         "cr": "Jandaira dos Santos Moscal. Territórios tradicionalmente ocupados: um retrato do entorno quilombola do Parque Estadual das Lauraceas no Vale do Ribeira-PR (2015). Geoingá: Revista do PPG em Geografia (UEM, Maringá).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-05/territorios_tradicionalmente_ocupados_um_retrato_do_entorno_quilombola_do_pe_das_lauraceas_no_vale_do_ribeira.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-05/territorios_tradicionalmente_ocupados_um_retrato_do_entorno_quilombola_do_pe_das_lauraceas_no_vale_do_ribeira.pdf",
         "nc": false,
         "cu": "Comunidades quilombolas e terreiros: o endereço não é publicado; visita só com acordo prévio.",
         "tx": "O GT Clóvis Moura mapeou 87 comunidades negras rurais no Paraná de 2005 a 2010, e 36 foram certificadas pela Fundação Cultural Palmares. As seis comunidades do entorno do Parque têm associações há quase dez anos e se organizam na COAQUIVALE. Parque com 27.524 ha, criado em 1979.",
@@ -13300,7 +13264,7 @@
         "pt": "Parque Estadual da Serra da Baitaca: base do Morro do Anhangava",
         "s": "complementar",
         "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual da Serra da Baitaca: encarte I (contextualização) (s.d. (figuras de 2015 e 2016)). Instituto Ambiental do Paraná, hoje Instituto Água e Terra (IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O Parque Estadual da Serra da Baitaca foi criado pelo Decreto 5.765/2002, tem 3.053,21 ha em Piraquara e Quatro Barras e protege 495,2 ha de floresta em Piraquara. Inclui os morros do Anhangava, do Pão de Ló e da Samambaia; no Anhangava vive o sapinho-dourado Brachycephalus pernix, endêmico e criticamente em perigo, e há registro de ninho de gavião-tesoura. Parte do Caminho do Itupava fica no parque, dentro da área tombada da Serra do Mar (Lei Estadual 1.211/1953). Nascentes dos rios Capivari-Mirim, Ipiranga, Capitanduva e Iraí abastecem as represas Iraí, Piraquara I e Piraquara II, da Sanepar. Até novembro de 2015 o parque recebeu 30.652 visitantes, e o plano aponta danos da visita sem controle (lixo, fogo, erosão).",
@@ -13351,7 +13315,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "conferir",
         "cr": "Maicon Canton; Patrícia Betti. O conhecimento geológico transmitido aos visitantes do Parque Estadual Pico do Marumbi no estado do Paraná, Brasil: desafios para as práticas de interpretação ambiental (2012). UFPR, Programa de Pós-Graduação em Meio Ambiente e Desenvolvimento; arquivo no portal do IAT.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf",
         "nc": false,
         "tipo": "pesquisa"
       }
@@ -13428,7 +13392,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Instituto Ambiental do Paraná. Área de Proteção Ambiental (APA) da Escarpa Devoniana: resumo do plano de manejo (s.d. (cita atos até 2014)). Instituto Água e Terra (IAT), Paraná.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/apa_escarpa_devoniana_resumopllanomanejoescarpa09set2014.pdf",
+        "u": "https://www.iat.pr.gov.br/Pagina/Plano-de-Manejo-Area-de-Protecao-Ambiental-da-Escarpa-Devoniana",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "A APA abrange doze municípios, entre eles Porto Amazonas, com 10,3% do território municipal dentro da unidade. O texto diz que a fruticultura, sobretudo maçã e ameixa, responde por cerca de 19,5% da renda do município.",
@@ -13494,7 +13458,7 @@
         "pt": "Parque Estadual do Cerrado",
         "s": "pronto",
         "cr": "Instituto Ambiental do Paraná. Plano de Manejo do Parque Estadual do Cerrado: capítulo III, informações gerais da unidade de conservação (s.d. (fontes de 2002)). Instituto Água e Terra (IAT), Paraná.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_cerrado_cap_iii_infgerais.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_cerrado_cap_iii_infgerais.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O parque foi criado pelo Decreto Estadual 1.232, de 27/03/1992, com 420,40 ha, no Bairro Pesqueiro, a cerca de 12 km da sede. Limites: rio Jaguariaíva a leste e ribeirão Santo Antônio ao norte. Cita a gralha-do-cerrado e o lobo-guará e registra visita em fins de semana e feriados, com agendamento para escolas.",
@@ -13562,7 +13526,7 @@
         "pt": "Parque Estadual do Cerrado",
         "s": "complementar",
         "cr": "Instituto Ambiental do Paraná. Área de Proteção Ambiental (APA) da Escarpa Devoniana: resumo do plano de manejo (s.d. (cita atos até 2014)). Instituto Água e Terra (IAT), Paraná.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/apa_escarpa_devoniana_resumopllanomanejoescarpa09set2014.pdf",
+        "u": "https://www.iat.pr.gov.br/Pagina/Plano-de-Manejo-Area-de-Protecao-Ambiental-da-Escarpa-Devoniana",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Jaguariaíva é o município com a maior parcela do território dentro da APA (49,9%). O texto cita o Parque Estadual do Cerrado e relictos de cerrado em áreas aplainadas de arenito no município.",
@@ -13878,7 +13842,7 @@
         "pt": "Parque Estadual de Vila Rica do Espírito Santo",
         "s": "complementar",
         "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual Vila Rica do Espírito Santo (introdução) (s.d.). Instituto Água e Terra (arquivo público).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_vila_rica_introducao.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_vila_rica_introducao.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O parque foi criado em 17/06/1955 pelo Decreto nº 17.790, alterado pelo Decreto nº 6.127, de 16/02/1983. Tem 353,86 ha (mais 7,20 ha contíguos da Paranatur) e ocupa 1,74% da área de Fênix; a sede fica na Estrada Porto Velho. Atividades de uso público: caminhada, contemplação da natureza, visita ao museu e audiovisual educativo, além de educação ambiental e pesquisa.",
@@ -13891,7 +13855,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Instituto Água e Terra. Plano de manejo do Parque Estadual Vila Rica do Espírito Santo (sumário) (s.d. (dados até 2003)). Instituto Água e Terra (arquivo público).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_vila_rica_sumario.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/pe_vila_rica_sumario.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Estrutura do plano com mapa de patrimônio arqueológico, projeto arqueológico de Villa Rica del Espiritu Santo e proposta de réplica da praça central numa área vizinha ao parque; contexto da Província del Guairá, com cidades espanholas e reduções jesuíticas.",
@@ -14501,7 +14465,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "complementar",
         "cr": "Instituto Nacional da Propriedade Industrial. Lista com as Indicações de Procedência reconhecidas (atualizada até 21 jul. 2026) (2026). INPI.",
-        "u": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/status-pedidos/LISTADASINDICAESDEPROCEDNCIARECONHECIDAS.At21Julho2026.pdf",
+        "u": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/pedidos-de-indicacao-geografica-no-brasil",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "A lista registra a Indicação de Procedência 'Marialva' para uvas finas de mesa, registro BR402015000003-7, concedida em 27/06/2017. O titular é a ANFRUT (Associação Norte Noroeste Paranaense dos Fruticultores). A área é restrita às regiões produtoras de uva de Marialva e Sarandi.",
@@ -14603,7 +14567,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Instituto Ambiental do Paraná. Plano de Manejo do Parque Estadual Mata São Francisco. Volume III: Plano Básico e Planos Temáticos (2015). Instituto Ambiental do Paraná (hoje Instituto Água e Terra, IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/Plano_Manejo_Vol_3_MSF.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/Plano_Manejo_Vol_3_MSF.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "Parque em Cornélio Procópio e Santa Mariana, com 814,174 ha no zoneamento (o próprio plano avisa que pode diferir da área do decreto). Objetivo: preservar e recuperar a Floresta Estacional Semidecidual e servir de lazer e educação ambiental. Zona de uso intensivo com estacionamento, centro de visitantes e trilha; visita de terça a domingo. Espécies citadas: periquito-rico (Brotogeris tirica), papagaio-de-peito-roxo (Amazona vinacea, ameaçado), macuco, seriema, araçari-banana, gato-maracajá, macaco-prego e bugio. Oficinas participativas em 2013.",
@@ -15323,7 +15287,7 @@
         "pt": "Parque Estadual do Rio da Onça",
         "s": "pronto",
         "cr": "Andressa Alves Watanabe. Análise da satisfação dos visitantes do Parque Estadual do Rio da Onça/PR, no contexto do turismo em unidades de conservação (2007). Dissertação de mestrado, Universidade do Vale do Itajaí, Programa de Mestrado Acadêmico em Turismo e Hotelaria.",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/andressa_alves_watanabe.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/andressa_alves_watanabe.pdf",
         "nc": false,
         "tx": "A pesquisa estuda o uso público do Parque Estadual do Rio da Onça, em Matinhos, a partir da satisfação dos visitantes. O parque protege restos de floresta de restinga e de Mata Atlântica. Watanabe concluiu que a maioria dos visitantes ficou só em parte satisfeita e que faltava plano de manejo.",
         "cu": "Pesquisa de 2007: a situação do parque pode ter mudado.",
@@ -16176,7 +16140,7 @@
         "pt": "Estação Ecológica do Caiuá (Ribeirão Scherer)",
         "s": "pronto",
         "cr": "Giovana Faneco Pereira. Estrutura de uma floresta ripária na Estação Ecológica do Caiuá, Diamante do Norte, PR, Brasil: Ribeirão Scherer (2012). Universidade Estadual de Maringá (UEM), Programa de Pós-Graduação em Ecologia de Ambientes Aquáticos Continentais, tese de doutorado (orientação de Maria Conceição de Souza).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-05/estrutura_de_uma_floresta_riparia_na_estacao_ecologica_do_caiua_diamante_do_norte_pr_brasil.pdf",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-05/estrutura_de_uma_floresta_riparia_na_estacao_ecologica_do_caiua_diamante_do_norte_pr_brasil.pdf",
         "nc": false,
         "tx": "A tese levantou as árvores da mata ciliar do Ribeirão Scherer, dentro da Estação Ecológica do Caiuá, em 72 parcelas: foram 1.356 árvores de 110 espécies. A flora se parece mais com a do Parque Estadual do Morro do Diabo, e a maioria das espécies tem sementes espalhadas por animais. Pereira conclui que a floresta precisa de medidas urgentes de conservação, como proteção contra fogo e erosão nas bordas.",
         "cu": "A estação ecológica é unidade de proteção integral: a visita só acontece com fins educativos e com regras do órgão ambiental.",
@@ -16535,7 +16499,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Jóice Bernarski. Aldeamento São Jerônimo da Serra: uma estratégia para a transformação do espaço social do Kaingang (2017). Universidade Estadual do Centro-Oeste (UNICENTRO), Programa de Pós-Graduação em História (dissertação de mestrado).",
-        "u": "https://bdtd.ibict.br/vufind/Record/UCEN_9b00504441a46de36e090df92a584bc5",
+        "u": "https://tede.unicentro.br/jspui/handle/jspui/1290",
         "nc": false,
         "tx": "A dissertação analisa o aldeamento de São Jerônimo da Serra, mantido no norte do Paraná entre 1859 e 1882. Os aldeamentos do Império reuniam indígenas para 'civilizá-los' e torná-los trabalhadores. Com documentos do Arquivo Público do Paraná, Bernarski conclui que os Kaingang perderam boa parte do território, mas resistiram e mantiveram sua identidade.",
         "cu": "Tema indígena: só como leitura. As datas do aldeamento variam entre as fontes (1854 no IBGE; 1859 a 1882 na dissertação).",
@@ -17040,7 +17004,7 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "conferir",
         "cr": "Aline Albuquerque Jorge. A luta pela terra: o caso do pré-assentamento Irmã Dorothy em Barbosa Ferraz PR (2019). Dissertação de mestrado, Programa de Pós-Graduação em Geografia, Universidade Estadual de Maringá.",
-        "u": "https://pge.uem.br/dissertacoes/2019-1",
+        "u": "https://repositorio.uem.br/jspui/handle/1/5367",
         "nc": false,
         "cu": "Só o título e a autoria foram lidos na lista do programa; o texto completo não foi aberto. Assentamento é tema de leitura, sem ponto no mapa.",
         "tipo": "pesquisa"

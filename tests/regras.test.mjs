@@ -315,7 +315,6 @@ test('H7: Regra 8 trilíngue em scripts/, sem URLs duplicadas na mesma cidade, l
     'https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/a-cidade-e-os-problemas-socioambientais_digital.pdf':
       'Fazenda Rio Grande: capítulos distintos do mesmo livro coletivo em PDF da Editora UFPR',
     'https://museu.sjp.pr.gov.br/publicacoes': 'São José dos Pinhais: página índice do catálogo de publicações do Museu Municipal',
-    'https://www3.unicentro.br/ppgh/dissertacoes': 'Guarapuava: página índice de dissertações do PPGH/UNICENTRO',
     'https://www.prudentopolis.pr.gov.br/uploads/pagina/arquivos/04prudentopolis-(1).pdf':
       'Prudentópolis: capítulos distintos da mesma coletânea municipal em PDF',
   };
@@ -458,16 +457,13 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
       assert.equal(nSem, 0, `Cidade nova ${cid} não pode ter trabalho pronto sem campo escopo`);
     }
   }
-  assert.ok(totalSemEscopo <= 523, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 523)`);
+  assert.ok(totalSemEscopo <= 520, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 520)`);
 
-  // 3. Links ruins em trabalhos pronto (ratchet datado 2026-12-15: 3 Museu SJP + 3 Unicentro Guarapuava)
-  const EXCECOES_LINKS_RUINS_PRONTO = {
-    'São José dos Pinhais': 3,
-    'Guarapuava': 3,
-  };
+  // 3. Links ruins em trabalhos pronto: ZERADO no PR P10a (15/12/2026) — zero exceções permitidas
+  const EXCECOES_LINKS_RUINS_PRONTO = {};
   const ruinsPorCidade = {};
   for (const [cid, lista] of Object.entries(eixos.porCidade)) {
-    const ruins = lista.filter((t) => t.s === 'pronto' && classificarLinkRuim(t.u));
+    const ruins = lista.filter((t) => t.s === 'pronto' && classificarLinkRuim(t.u, t.us));
     if (ruins.length) ruinsPorCidade[cid] = ruins.length;
   }
   for (const [cid, qtd] of Object.entries(ruinsPorCidade)) {

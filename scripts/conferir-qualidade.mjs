@@ -32,9 +32,12 @@ export function normalizarUrlBasica(u) {
   return s.replace(/#.*$/, '').replace(/\/+$/, '').toLowerCase();
 }
 
-export function classificarLinkRuim(u) {
+export function classificarLinkRuim(u, us = '') {
   const raw = String(u || '').trim();
-  if (!raw) return 'sem link';
+  if (!raw) {
+    if (/livro impresso,\s*sem vers[ãa]o aberta/i.test(String(us || ''))) return null;
+    return 'sem link';
+  }
   const semHash = raw.replace(/#.*$/, '');
   const semBarra = semHash.replace(/\/+$/, '');
   if (/unicentro\.br\/ppgh\/dissertacoes(?:\/|$)/i.test(semHash)) {
@@ -240,7 +243,7 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   const lista03 = [];
   for (const [cid, ws] of Object.entries(porCidade)) {
     ws.forEach((w, i) => {
-      const motivo = classificarLinkRuim(w.u);
+      const motivo = classificarLinkRuim(w.u, w.us);
       if (motivo) {
         lista03.push([cid, i, w.s, motivo, String(w.cr || '').slice(0, 180), w.u || '']);
       }
@@ -248,7 +251,7 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   }
   for (const [rec, dadosRec] of Object.entries(porRecorte)) {
     (dadosRec?.itens || []).forEach((w, i) => {
-      const motivo = classificarLinkRuim(w.u);
+      const motivo = classificarLinkRuim(w.u, w.us);
       if (motivo) {
         lista03.push([rec, i, w.s, motivo, String(w.cr || '').slice(0, 180), w.u || '']);
       }

@@ -1,0 +1,68 @@
+[
+  {
+    "cidade": "Cascavel",
+    "motivo": "Sem página digital aberta do trabalho localizada após buscas (Frente 13, passo 8 / Regra 4)",
+    "data": "2026-12-15",
+    "registro": {
+      "e": "Eixo 6",
+      "p": "C",
+      "linha": "patrimonio-fe",
+      "pt": "O lazer e o urbanismo em Cascavel-PR: Praça do Mosaico",
+      "s": "complementar",
+      "cr": "Bruna Scanagatta Basso. O lazer e o urbanismo em Cascavel-PR: Praça do Mosaico (2017). Centro Universitário FAG (anais).",
+      "u": "",
+      "nc": false,
+      "cu": "Link direto omitido para proteção de dados pessoais (LGPD); consulte a obra no repositório institucional.",
+      "tipo": "pesquisa"
+    }
+  },
+  {
+    "cidade": "Cascavel",
+    "motivo": "Sem página digital aberta do trabalho localizada após buscas (Frente 13, passo 8 / Regra 4)",
+    "data": "2026-12-15",
+    "registro": {
+      "e": "Eixo 6",
+      "p": "C",
+      "linha": "patrimonio-fe",
+      "pt": "A ocupação do Oeste paranaense e a formação de Cascavel: as singularidades de uma cidade comum",
+      "s": "complementar",
+      "cr": "Vander Piaia. A ocupação do Oeste paranaense e a formação de Cascavel: as singularidades de uma cidade comum (2004). Universidade Federal Fluminense (UFF), segundo Koling (2009).",
+      "u": "",
+      "nc": false,
+      "tipo": "pesquisa"
+    }
+  },
+  {
+    "cidade": "Guarapuava",
+    "motivo": "Sem página digital aberta do trabalho localizada após buscas (Frente 13, passo 8 / Regra 4)",
+    "data": "2026-12-15",
+    "registro": {
+      "e": "Eixo 4",
+      "p": "B",
+      "linha": "patrimonio-fe",
+      "pt": "Turismo e sustentabilidade em comunidade quilombola",
+      "s": "conferir",
+      "cr": "Oséias de Oliveira; A. R. Andrade; R. F. Maganhoto. Turismo e sustentabilidade em comunidade quilombola (2011 (não confirmado)). Editora Unicentro (segundo o currículo).",
+      "u": "https://www.escavador.com/sobre/2382598/oseias-de-oliveira",
+      "nc": false,
+      "cu": "O link leva a um perfil de pesquisador, não à obra; em conferência.",
+      "tipo": "pesquisa"
+    }
+  },
+  {
+    "cidade": "Araucária",
+    "motivo": "Sem página digital aberta do trabalho localizada após buscas (Frente 13, passo 8 / Regra 4)",
+    "data": "2026-12-15",
+    "registro": {
+      "e": "Eixo 7",
+      "p": "C",
+      "linha": "educacao-escola",
+      "pt": "Colônia Thomaz Coelho",
+      "s": "complementar",
+      "cr": "Teresa Jussara Luporini. Educação polonesa: os fundamentos da educação escolar étnica revisitados (2012). IX Seminário Nacional de Estudos e Pesquisas História, Sociedade e Educação no Brasil (HISTEDBR), UFPB.",
+      "u": "https://www.histedbr.fe.unicamp.br/acer_histedbr/seminario/seminario9/PDFs/2.64.pdf",
+      "nc": false,
+      "tipo": "pesquisa"
+    }
+  }
+]
