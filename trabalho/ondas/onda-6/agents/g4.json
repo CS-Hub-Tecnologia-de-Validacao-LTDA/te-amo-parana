@@ -1,0 +1,451 @@
+[
+  {
+    "cidade": "Diamante do Sul",
+    "leitura_cidade": "As pesquisas de Aline Silva de Lima (2018) e Vanessa Bueno Arruda (2023) mostram como a sericicultura — criação do bicho-da-seda e cultivo da amoreira em pequenas propriedades familiares — estrutura relações contratuais e estratégias de permanência no campo em Diamante do Sul. De modo complementar, o estudo estadual de Nanci Ferreira Pinto (2015) incluiu trabalhadores da sericicultura do município ao investigar o processo saúde-doença na atividade paranaense. Já o levantamento do IBGE registra que o antigo distrito de Diamante, criado em 1967 em Guaraniaçu, foi emancipado como Diamante do Sul em 1990 e instalado em 1993.",
+    "pendencias": [
+      "Trabalho regional (Pinto, 2015 - Estado do Paraná): \"Nine sericulture workers were interviewed in the cities of Arapongas and Diamante do Sul, in Paraná.\""
+    ],
+    "pergunta_estudo": "Como os contratos da sericicultura e a diversificação de cultivos influenciam a permanência das famílias agricultoras no campo em Diamante do Sul?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Lima, Aline Silva de. Análise das relações contratuais entre sericicultores e indústria de seda no município de Diamante do Sul, Estado do Paraná (2018). UFRGS.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a cadeia produtiva da seda com foco nas relações contratuais entre sericicultores e a indústria de transformação e comercialização em Diamante do Sul, no Paraná. Destaca que o estado responde por cerca de 84% da produção nacional de fio de seda e que a criação do bicho-da-seda aliada ao cultivo da amoreira gera renda mensal durante grande parte do ano para agricultores familiares em pequenas áreas de terra.",
+        "u": "https://lume.ufrgs.br/error_pages/captcha.html?url=/handle/10183/197790"
+      },
+      {
+        "cr": "Arruda, Vanessa Bueno. Resistências contraditórias do campesinato em Diamante do Sul/PR: uma abordagem da subordinação da renda da terra no sistema integrado da sericicultura (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a relação do campesinato de Diamante do Sul com o sistema integrado e contratual da sericicultura, discutindo a subordinação da renda da terra ao capital industrial. Mostra que os camponeses vivem em pequenas propriedades e recorrem à diversidade de cultivos e outras estratégias de sobrevivência para manter o modo de vida familiar e a permanência no campo.",
+        "u": "https://tede.unioeste.br/handle/tede/6770"
+      },
+      {
+        "cr": "Pinto, Nanci Ferreira. O processo saúde-doença dos/as trabalhadores/as da sericicultura no Paraná (2015). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Nine sericulture workers were interviewed in the cities of Arapongas and Diamante do Sul, in Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná",
+        "s": "pronto",
+        "tx": "A dissertação investiga o processo saúde-doença de trabalhadores e trabalhadoras da sericicultura no Paraná, atividade realizada por pequenos agricultores familiares dentro de um complexo agroindustrial monopolizado por uma empresa no Brasil. Por meio de observações, entrevistas e grupo focal, a pesquisa entrevistou nove trabalhadores em Arapongas e Diamante do Sul.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f2b74e783891ce36b0b79437a57acff6"
+      },
+      {
+        "cr": "IBGE. Diamante do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico territorial do IBGE documenta que o distrito de Diamante foi criado pela lei estadual nº 5494, de 31 de janeiro de 1967, subordinado a Guaraniaçu. Pela lei estadual nº 9316, de 11 de julho de 1990, foi elevado à categoria de município com o nome de Diamante do Sul e instalado em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/diamantedosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Entre Rios do Oeste",
+    "leitura_cidade": "As pesquisas de Bianca Giordani Baú (2020) e Luís Thiago Lucio (2015) analisam o aproveitamento energético do biogás gerado a partir de dejetos da suinocultura em Entre Rios do Oeste, avaliando os impactos ambientais e socioeconômicos positivos da Usina Termelétrica de Biogás e os desafios econômicos da biodigestão. Na relação com as águas, Maristela Pietrobom (2023) monitorou durante um ano as características físicas, químicas, microbiológicas e toxicológicas do balneário local no Lago de Itaipu. O IBGE registra ainda que o distrito de Entre Rios, criado em 1962 em Marechal Cândido Rondon, tornou-se município em 1990 e foi instalado em 1993.",
+    "pendencias": [
+      "Lucio (2015) traz no catálogo apenas o início do resumo sobre contexto geral da suinocultura e biodigestão anaeróbia, sem detalhar os resultados locais de Entre Rios do Oeste no trecho disponível."
+    ],
+    "pergunta_estudo": "De que maneira o biogás da suinocultura e o monitoramento das águas do Lago de Itaipu se relacionam com a sustentabilidade em Entre Rios do Oeste?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Baú, Bianca Giordani. Desenvolvimento sustentável: análise dos impactos da Usina Termelétrica de Biogás em Entre Rios do Oeste (2020). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Usina Termelétrica de Biogás em Entre Rios do Oeste",
+        "s": "pronto",
+        "tx": "O estudo avalia os impactos ambientais e socioeconômicos da implantação da Usina Termelétrica de Biogás em Entre Rios do Oeste, que utiliza biogás gerado a partir de dejetos suínos. Com entrevistas a 17 produtores rurais fornecedores segundo a metodologia Ambitec Bioenergia, identifica redução de emissões de gases e odores e uma atuação orientada a maximizar impactos sociais e ambientais positivos.",
+        "u": "https://tede.unioeste.br/handle/tede/5224"
+      },
+      {
+        "cr": "Pietrobom, Maristela. Monitoramento das propriedades físicas, químicas, microbiológicas e toxicológicas dos balneários de Porto Mendes, Entre Rios do Oeste e Águas e Terras (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Balneário de Entre Rios do Oeste no Lago de Itaipu",
+        "s": "pronto",
+        "tx": "A pesquisa monitorou por 12 meses, entre março de 2022 e fevereiro de 2023, as propriedades físicas, químicas, microbiológicas e toxicológicas de três balneários no Lago de Itaipu, no Rio Paraná, entre eles o de Entre Rios do Oeste. Foram avaliados possíveis poluentes, coliformes fecais e totais e toxicidade aquática por meio de testes com o microcrustáceo Ceriodaphnia dubia ao longo das quatro estações do ano.",
+        "u": "https://tede.unioeste.br/handle/tede/7988"
+      },
+      {
+        "cr": "Lucio, Luís Thiago. Estudo de viabilidade técnica e econômica para o aproveitamento energético do biogás no município de entre rios do oeste Pr: produção centralizada versus produção descentralizada de biogás. (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O estudo aborda a viabilidade técnica e econômica do aproveitamento energético do biogás em Entre Rios do Oeste, discutindo no trecho disponível como a intensificação da suinocultura amplia a contaminação orgânica no ambiente. Aponta que o tratamento da biomassa residual em sistemas de digestão anaeróbia transforma esse passivo ambiental em biogás e biofertilizantes, embora custos ainda possam limitar a viabilidade econômica.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_1a30901fadbfe41fb74872b6dd8cae84"
+      },
+      {
+        "cr": "IBGE. Entre Rios do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo a documentação territorial do IBGE, o distrito de Entre Rios foi criado pela lei municipal nº 31, de 31 de julho de 1962, subordinado a Marechal Cândido Rondon. Pela lei estadual nº 9301, de 18 de junho de 1990, foi elevado a município com o nome de Entre Rios do Oeste e instalado em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/entreriosdooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Espigão Alto do Iguaçu",
+    "leitura_cidade": "Segundo a pesquisa de Luis Claudio Krajevski (2018), a região de que Espigão Alto do Iguaçu faz parte — o Território Cantuquiriguaçu, formado por vinte municípios — é considerada uma das menos desenvolvidas do Paraná e integrou o Programa Territórios da Cidadania em 2009, contexto em que se analisa a atuação da UFFS/campus Laranjeiras do Sul. Segundo o estudo de André de Moura Victório (2019), a região geopolítica de Laranjeiras do Sul, que também abarca Espigão Alto do Iguaçu, foi diagnosticada quanto ao estado atual e às perspectivas da aquicultura como forma de diversificação das propriedades rurais. No âmbito municipal, o histórico do IBGE registra que o distrito de Espigão Alto surgiu em 1953 ligado a Laranjeiras do Sul, passou a Quedas do Iguaçu (antiga Campo Mourão) em 1967 e foi emancipado como município em 1994, com instalação em 1997.",
+    "pendencias": [
+      "Trabalho regional (Krajevski, 2018 - Território Cantuquiriguaçu): \"O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.\"",
+      "Trabalho regional (Victório, 2019 - região geopolítica de Laranjeiras do Sul – Paraná): \"O objetivo do presente trabalho foi desenvolver diagnóstico da situação atual da aquicultura na região geopolítica de Laranjeiras do Sul – Paraná. A região abarca os municípios de Diamante do Sul, Espigão Alto do Iguaçu, Guaraniaçu, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Porto Barreiro, Quedas do Iguaçu, Rio Bonito do Iguaçu e Virmond.\""
+    ],
+    "pergunta_estudo": "Como a inserção no Território Cantuquiriguaçu e as iniciativas regionais de educação superior e aquicultura dialogam com o desenvolvimento de Espigão Alto do Iguaçu?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Krajevski, Luis Claudio. A importância da UFFS/campus Laranjeiras do Sul (PR) e o desenvolvimento do território Cantuquiriguaçu (2018). UFFS.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Território Cantuquiriguaçu",
+        "s": "pronto",
+        "tx": "A pesquisa examina a importância do campus Laranjeiras do Sul da UFFS para o desenvolvimento do Território Cantuquiriguaçu, conjunto de vinte municípios paranaenses que inclui Espigão Alto do Iguaçu. Aponta que a região, incluída no Programa Territórios da Cidadania em 2009, ainda enfrenta desigualdades e segmentos populacionais à margem das políticas adotadas.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3722"
+      },
+      {
+        "cr": "Victório, André de Moura. Diagnóstico da aquicultura na região de Laranjeiras do Sul-PR: estado atual e perspectivas (2019). UFFS.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "O objetivo do presente trabalho foi desenvolver diagnóstico da situação atual da aquicultura na região geopolítica de Laranjeiras do Sul – Paraná. A região abarca os municípios de Diamante do Sul, Espigão Alto do Iguaçu, Guaraniaçu, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Porto Barreiro, Quedas do Iguaçu, Rio Bonito do Iguaçu e Virmond.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região geopolítica de Laranjeiras do Sul – Paraná",
+        "s": "pronto",
+        "tx": "O trabalho realiza um diagnóstico quali-quantitativo da cadeia aquícola na região geopolítica de Laranjeiras do Sul, que abrange dez municípios, incluindo Espigão Alto do Iguaçu. Analisa a aquicultura como alternativa de diversificação da propriedade rural por meio de entrevistas com entidades públicas e privadas da região.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/2939"
+      },
+      {
+        "cr": "IBGE. Espigão Alto do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, o distrito de Espigão Alto foi criado em 31 de dezembro de 1953 em Laranjeiras do Sul e transferido em 1967 para formar Campo Mourão, rebatizado de Quedas do Iguaçu em 1970. A emancipação como município de Espigão Alto do Iguaçu ocorreu pela lei estadual nº 10737, de 18 de abril de 1994, com instalação em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/espigaoaltodoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Flor da Serra do Sul",
+    "leitura_cidade": "As pesquisas de Francieli Regina Caus (2025), Fernando Rodrigo Farias (2010) e Francisqueli Cristina Caus (2026) revelam diferentes dimensões de Flor da Serra do Sul: das políticas ambientais ligadas ao ICMS Ecológico e à Educação Ambiental ao papel do PRONAF na agricultura familiar e à integração urbana contínua na divisa com o distrito de Rene Damo, em Palma Sola (SC). Em escala regional, Constantino Eleuthério da Luz (2011) analisou sedimentos de fundo da bacia do Rio Marrecas, que engloba o município no Sudoeste do Paraná. O IBGE acrescenta que a ocupação local começou na década de 1950 com migrantes descendentes de alemães e italianos vindos do Rio Grande do Sul e de Santa Catarina, sendo o município criado em 1990.",
+    "pendencias": [
+      "Trabalho regional (Luz, 2011 - bacia do Rio Marrecas, região Sudoeste do Paraná): \"The dissertation examines the downstream finning phenomenon as it operates in the bottom sediments in the Marrecas river, located in South West region of Parana state, Brazil. The area of basin has 865,43 km2 and encompasses he municipalities of Francisco Beltrão, Marmeleiro, Flor da Serra do Sul, Verê and Itapejara D Oeste.\""
+    ],
+    "pergunta_estudo": "Como a agricultura familiar, as políticas ambientais e a integração urbana na divisa com Santa Catarina marcam o território de Flor da Serra do Sul?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Caus, Francieli Regina. Políticas públicas ambientais do município de Flor da Serra do Sul/PR de 1993 a 2020 (2025). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga as políticas públicas ambientais de Flor da Serra do Sul entre 1993 e 2020, com foco em ações de preservação e conservação apoiadas pela Educação Ambiental. Situa o debate no contexto do ICMS Ecológico paranaense, analisando arranjos institucionais, programas implementados e a percepção da população local.",
+        "u": "https://tede.unioeste.br/handle/tede/7878"
+      },
+      {
+        "cr": "Farias, Fernando Rodrigo. O PRONAF e o desenvolvimento da agricultura familiar do município de Flor da Serra do Sul/Pr (2010). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa o papel do PRONAF no desenvolvimento da agricultura familiar em Flor da Serra do Sul entre 2000 e 2009. Avalia as novas dinâmicas econômicas, as possibilidades de mudança no sistema produtivo e na qualidade de vida dos agricultores beneficiados, além das contradições presentes na política de crédito.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a9bf50ab43f6b5a88337e0319c80b973"
+      },
+      {
+        "cr": "Caus, Francisqueli Cristina. Uma cidade, dois municípios: a dinâmica urbana entre flor da Serra do Sul/PR e o distrito Rene Damo – Palma Sola/SC (2026). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo urbano de Flor da Serra do Sul na divisa com o distrito Rene Damo (Palma Sola/SC)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a formação territorial, a expansão urbana e a dinâmica espacial entre a sede de Flor da Serra do Sul (PR) e o distrito de Rene Damo, em Palma Sola (SC). Mostra que os dois núcleos mantêm continuidade física de ocupação, intensa integração funcional e relações cotidianas que ultrapassam limites administrativos estaduais, trazendo desafios ao planejamento urbano.",
+        "u": "https://tede.unioeste.br/handle/tede/8649"
+      },
+      {
+        "cr": "Luz, Constantino Eleuthério da. Tendências granulométricas dos sedimentos de fundo no Rio Marrecas, região Sudoeste do Paraná (2011). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The dissertation examines the downstream finning phenomenon as it operates in the bottom sediments in the Marrecas river, located in South West region of Parana state, Brazil. The area of basin has 865,43 km2 and encompasses he municipalities of Francisco Beltrão, Marmeleiro, Flor da Serra do Sul, Verê and Itapejara D Oeste.",
+        "pt": "Bacia do Rio Marrecas no Sudoeste do Paraná",
+        "recorte": "bacia do Rio Marrecas, região Sudoeste do Paraná",
+        "s": "pronto",
+        "tx": "O trabalho analisa a granulometria dos sedimentos de fundo ao longo do Rio Marrecas, localizado no Sudoeste do Paraná. A bacia estudada cobre 865,43 km² sobre rochas basálticas da Formação Serra Geral e abrange os municípios de Francisco Beltrão, Marmeleiro, Flor da Serra do Sul, Verê e Itapejara d'Oeste.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_dba34689d93e2b7a55886e566a76e8ee"
+      },
+      {
+        "cr": "IBGE. Flor da Serra do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE relata que a ocupação da região de Flor da Serra do Sul iniciou-se nos anos 1950 com colonos descendentes de alemães e italianos vindos do Rio Grande do Sul e de Santa Catarina, que ergueram casas em madeira lascada e viveram da agricultura. Distrito de Salgado Filho desde 1965, foi emancipado pela lei estadual nº 9300, de 18 de junho de 1990, desmembrado de Salgado Filho, Marmeleiro e Barracão.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/flordaserradosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Formosa do Oeste",
+    "leitura_cidade": "Para Formosa do Oeste, o levantamento histórico do IBGE registra a fundação pela colonizadora SINOP em 26 de março de 1960, com loteamento, traçado de ruas e avenidas arborizadas, economia ligada à agricultura e à pecuária e emancipação de Cascavel em 1961. No âmbito acadêmico, apenas a dissertação regional de Jéssica Caroline Coppo (2017) sobre adubação potássica em soja e milho no Oeste do Paraná menciona a instalação do experimento no município, sem fechar pesquisa suficiente de estudos voltados diretamente à cidade.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 registro municipal aproveitável (IBGE) e 1 trabalho regional agronômico com experimento instalado no município (Coppo, 2017), sendo necessários mais estudos municipais ou regionais para completar o conjunto.",
+      "Trabalho regional (Coppo, 2017 - Oeste do Paraná): \"The experiment was installed in the municipality of Formosa do Oeste-PR.\""
+    ],
+    "pergunta_estudo": "Como o planejamento urbano inicial pela colonizadora SINOP e a base agrícola moldaram a formação histórica de Formosa do Oeste?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Formosa do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, Formosa do Oeste foi fundada pela colonizadora SINOP em 26 de março de 1960, com planos de loteamento que abriram avenidas e ruas principais arborizadas e ajardinadas, tendo a agricultura e a pecuária como principais atividades econômicas. Criado distrito de Cascavel em janeiro de 1961, o município de Formosa foi emancipado pela lei estadual nº 4382, de 10 de junho de 1961, e instalado em 8 de dezembro do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/formosadooeste.pdf"
+      },
+      {
+        "cr": "Coppo, Jéssica Caroline. Manejo da adubação potássica na cultura da soja e efeito residual na cultura do milho em sistema plantio direto no Oeste do Paraná (2017). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The experiment was installed in the municipality of Formosa do Oeste-PR.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Oeste do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa agronômica avalia a resposta da adubação potássica na cultura da soja e seu efeito residual no cultivo de milho em sistema de plantio direto no Oeste do Paraná. O experimento de campo em solo eutroférrico foi instalado no município de Formosa do Oeste, testando fontes e épocas de aplicação de potássio.",
+        "u": "https://tede.unioeste.br/handle/tede/3889"
+      }
+    ]
+  },
+  {
+    "cidade": "Ibema",
+    "leitura_cidade": "A pesquisa de Adelar Aparecido Sampaio (2008) realizou um estudo de caso com quinze professores dos ensinos Fundamental e Médio de Ibema, analisando oficinas voltadas à construção profissional, ao cuidado de si e à superação do mal-estar docente. Complementando esse retrato educacional, o registro territorial do IBGE documenta que o distrito de Ibema foi criado em 1966 em Catanduvas e emancipado como município em 1989, com instalação em 1990.",
+    "pendencias": [
+      "Candidato Castilho Filho (2014) descartado por tratar de relações de marketing e sustentabilidade da organização empresarial IBEMA (homônimo), e não do município de Ibema."
+    ],
+    "pergunta_estudo": "De que maneira o bem-estar e as condições de trabalho dos professores se articulam com a história recente de Ibema?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Sampaio, Adelar Aparecido. Programa de apoio ao bem-estar docente : construção profissional e cuidar de si (2008). PUC_RS.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas de Ensino Fundamental e Médio de Ibema",
+        "s": "pronto",
+        "tx": "A pesquisa desenvolveu um estudo de caso quanti-qualitativo com quinze professores do Ensino Fundamental e Médio do município de Ibema por meio de oficinas teóricas e práticas. O objetivo foi analisar repercussões na vida pessoal e profissional dos docentes, promovendo reflexões para a passagem de situações de mal-estar para o bem-estar docente.",
+        "u": "https://tede2.pucrs.br/handle/tede/3566"
+      },
+      {
+        "cr": "IBGE. Ibema (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o histórico do IBGE, o distrito de Ibema foi criado pela lei estadual nº 5358, de 24 de junho de 1966, subordinado ao município de Catanduvas. Elevado à categoria de município pela lei estadual nº 9007, de 12 de junho de 1989, foi desmembrado de Catanduvas e instalado em 1º de janeiro de 1990.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ibema.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Iracema do Oeste",
+    "leitura_cidade": "A dissertação de Dóris Mariani Junges (2009) investiga o perfil dos jovens rurais de Iracema do Oeste e os fatores que motivam sua permanência no campo, relacionando-a ao acesso a serviços antes encontrados apenas nas cidades e às transformações da modernização rural. Já a documentação territorial do IBGE registra que o antigo distrito de Iracema, criado em 1978 em Formosa do Oeste, alcançou a emancipação municipal em 1990 e foi instalado em 1993.",
+    "pendencias": [],
+    "pergunta_estudo": "Quais transformações no acesso a serviços e no modo de vida rural explicam a permanência dos jovens no campo em Iracema do Oeste?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Junges, Dóris Mariani. Jovens rurais de Iracema do Oeste (2009). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa o perfil dos jovens rurais de Iracema do Oeste e investiga os motivos de permanência no campo em contraste com a tendência migratória rumo às cidades. Testa a hipótese de que a modernização rural recente e a ampliação do acesso a serviços e possibilidades de consumo reduzem o isolamento e favorecem a continuidade da juventude no meio rural.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a5624ef57328ace843e4e4da66927a5"
+      },
+      {
+        "cr": "IBGE. Iracema do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, o distrito de Iracema foi criado pela lei estadual nº 7067, de 11 de dezembro de 1978, pertencente ao município de Formosa do Oeste. Pela lei estadual nº 9310, de 4 de julho de 1990, foi elevado a município com o nome de Iracema do Oeste e instalado em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iracemadooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itapejara d'Oeste",
+    "leitura_cidade": "As pesquisas de Silvia Christina Copatti Bussolaro (2023), Rogério Michael Musatto (2016) e Ana Paula Schervinski Villwock (2015) aprofundam dois eixos centrais de Itapejara d'Oeste: a formação continuada coletiva nas escolas do campo (em parceria entre Unioeste e Assesoar) e as estratégias de renda e pluriatividade da agricultura familiar, com destaque para a Comunidade de Palmeirinha. O catálogo registra ainda a dissertação de Luiz Antonio Miotti (2012) sobre o Frigorífico Anhambi (sem resumo detalhado disponível) e o histórico do IBGE sobre a colonização por famílias sul-rio-grandenses e catarinenses a partir de 1937 e a emancipação de Pato Branco em 1964.",
+    "pendencias": [
+      "Miotti (2012) possui apenas nota bibliográfica da dissertação no registro disponível, sem resumo analítico do estudo de caso sobre o Frigorífico Anhambi."
+    ],
+    "pergunta_estudo": "Como as escolas do campo e a diversificação de atividades agrícolas e não agrícolas fortalecem a vida das famílias rurais em Itapejara d'Oeste?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Bussolaro, Silvia Christina Copatti. Formação continuada de professores e professoras: uma construção coletiva das escolas do campo de Itapejara D’Oeste, PR- 2017-2022 (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas do campo de Itapejara d'Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa analisa o processo de formação continuada de professores e professoras das escolas do campo de Itapejara d'Oeste entre 2017 e 2022, desenvolvido por meio de projeto de extensão da Unioeste em parceria com a Assesoar. Adota abordagem qualitativa com entrevistas semiestruturadas junto aos participantes, além de estudo bibliográfico e documental.",
+        "u": "https://tede.unioeste.br/handle/tede/6773"
+      },
+      {
+        "cr": "Musatto, Rogério Michael. Pluriatividade na agricultura familiar na Comunidade de Palmeirinha no município de Itapejara D' Oeste - PR (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade de Palmeirinha em Itapejara d'Oeste",
+        "s": "pronto",
+        "tx": "O estudo examina a importância econômica da pluriatividade para famílias agricultoras da Comunidade de Palmeirinha, em Itapejara d'Oeste, no Sudoeste paranaense. Analisa como o desenvolvimento de atividades não agrícolas, internas e externas às propriedades, gera mudanças no meio rural diante das transformações do campo e da relação com a cidade.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e029f42ad1dc2ad0f872f058b9790e40"
+      },
+      {
+        "cr": "Villwock, Ana Paula Schervinski. As estratégias de renda dos agricultores familiares de Itapejara d’Oeste nos anos 2005 e 2010 (2015). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga quais combinações de fontes de renda agrícola e não agrícola permitiram a agricultores familiares de Itapejara d'Oeste superar a pobreza nos anos de 2005 e 2010. Diante da crescente mercantilização da agricultura familiar, identifica entre as famílias de maior renda o aprofundamento da comercialização de suas atividades.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/1219"
+      },
+      {
+        "cr": "Miotti, Luiz Antonio. Grande empreendimento em município de pequeno porte: estudo de caso do Frigorífico Anhambi em Itapejara D'Oeste - Paraná (2012). UFSC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Frigorífico Anhambi em Itapejara d'Oeste",
+        "s": "complementar",
+        "tx": "O registro disponível apresenta apenas a referência bibliográfica da dissertação de mestrado defendida na UFSC em 2009 sobre o estudo de caso do Frigorífico Anhambi em Itapejara d'Oeste, sem detalhamento de objetivos ou resultados no campo de resumo.",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/92812"
+      },
+      {
+        "cr": "IBGE. Itapejara d'Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata a chegada de famílias do Rio Grande do Sul por volta de 1937 e de Santa Catarina em 1947 ao povoado chamado inicialmente de Chá de Gralha (1950) e Tapejara (1951). Passou a chamar-se Itapejara — termo tupi-guarani para \"caminho de pedra no alto\" —, tornando-se distrito de Pato Branco em 1961 e município autônomo em 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itapejaradoeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jesuítas",
+    "leitura_cidade": "Para o município de Jesuítas, apenas a ficha histórica do IBGE traz dados locais aproveitáveis neste conjunto: o território era originalmente habitado por indígenas Kaingang, teve Amaro Martins Felício como colonizador pioneiro, desenvolveu-se com base na agricultura (café, soja, milho, arroz, feijão, algodão e trigo), pecuária e suinocultura, e foi criado distrito de Formosa em 1962. Como não houve teses ou dissertações sobre o município no lote consultado, a pesquisa acadêmica local permanece aberta para futuras buscas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE). O candidato Santos (2024) foi descartado por tratar das Reduções Jesuíticas nos estados do Paraná e de São Paulo, com foco em sítios arqueológicos paulistas, sem citar ou estudar o município de Jesuítas-PR."
+    ],
+    "pergunta_estudo": "De que forma a presença histórica indígena, a origem do nome e a transição agrícola do café para os grãos marcam a história de Jesuítas?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Jesuítas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Uso apenas de leitura em sala de aula para contextualizar a presença indígena histórica na região, sem indicação de visitação.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que a povoação de Jesuítas teve como colonizador pioneiro Amaro Martins Felício e situava-se em área habitada pelos indígenas Kaingang, cuja catequese pelos jesuítas deu origem ao topônimo. Destaca a agricultura — com café, soja, milho, arroz, feijão, algodão e trigo —, a pecuária e a suinocultura na economia local, além da criação do distrito em 1962 subordinado a Formosa.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jesuitas.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Lindoeste",
+    "leitura_cidade": "A pesquisa de Terezinha Maciel da Rosa Pedro (2022) aborda práticas de educação ambiental voltadas à coleta seletiva, reciclagem e participação cidadã no Colégio Estadual Cívico-Militar de Lindoeste, articulando ações escolares e domésticas para mitigar impactos de resíduos sólidos. Em complemento, o registro do IBGE informa que Lindoeste foi criado como distrito de Cascavel em 1976, elevado a município em 1989 e instalado em 1990.",
+    "pendencias": [],
+    "pergunta_estudo": "Como ações escolares de coleta seletiva e reciclagem podem fortalecer a cultura ambiental e a participação cidadã em Lindoeste?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Pedro, Terezinha Maciel da Rosa. A Educação Ambiental e Participação Cidadã Como Cultura Ambiental no Contexto Escolar do Município de Lindoeste-PR (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Colégio Estadual Cívico-Militar de Lindoeste",
+        "s": "pronto",
+        "tx": "A dissertação desenvolve práticas de educação ambiental no Colégio Estadual Cívico-Militar de Lindoeste voltadas ao manejo de resíduos sólidos, coleta seletiva, reciclagem e participação cidadã. Busca envolver estudantes, professores e funcionários em atividades práticas no cotidiano escolar e familiar para mitigar impactos ambientais locais.",
+        "u": "https://tede.unioeste.br/handle/tede/6135"
+      },
+      {
+        "cr": "IBGE. Lindoeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme a documentação territorial do IBGE, o distrito de Lindoeste foi criado pela lei estadual nº 6851, de 13 de dezembro de 1976, no município de Cascavel. Foi elevado à categoria de município pela lei estadual nº 9006, de 12 de junho de 1989, desmembrado de Cascavel e instalado em 1º de janeiro de 1990.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lindoeste.pdf"
+      }
+    ]
+  }
+]

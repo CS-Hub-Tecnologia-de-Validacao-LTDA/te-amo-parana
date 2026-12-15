@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Sulina",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Vera Cruz do Oeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Verê",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Virmond",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Anahy",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Bela Vista da Caroba",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "NRE Francisco Beltrão"
+  },
+  {
+    "cidade": "Braganey",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Cafelândia",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Campo Bonito",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Catanduvas",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  }
+]

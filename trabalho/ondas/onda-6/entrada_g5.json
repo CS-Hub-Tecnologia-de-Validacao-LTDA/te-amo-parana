@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Manfrinópolis",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Mangueirinha",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Mariópolis",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Marmeleiro",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Marquinho",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Mercedes",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "Nova Esperança do Sudoeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Dois Vizinhos"
+  },
+  {
+    "cidade": "Ouro Verde do Oeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "Pérola d'Oeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "NRE Francisco Beltrão"
+  },
+  {
+    "cidade": "Pinhal de São Bento",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "cidade": "Realeza",
+    "leitura_cidade": "As pesquisas de Karine da Rosa Arena, Andréa Carla Guimarães de Meira, Kleitson Telmo Grisa, Mayara Pryscila Borsa e os registros do IBGE apresentam Realeza desde sua formação a partir do extrativismo de madeira, da instalação da indústria Cazaca Ltda. e da emancipação de Ampére em 1963. Os estudos abrangem a geologia local com ocorrências de cobre, ouro e prata, práticas de educação não formal no Centro Juvenil Padre Ludovico Redin, sustentabilidade ambiental em propriedades rurais agroecológicas e a alimentação escolar durante o fechamento das escolas em 2020. Assim, o município se destaca tanto pelas características naturais e produtivas quanto pelas iniciativas educativas e comunitárias no Sudoeste do Paraná.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a trajetória de ocupação de Realeza e suas práticas educativas e agroecológicas se relacionam com as características naturais do território?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Arena, Karine da Rosa. Controles geológicos do Cobre, Ouro e Prata no Grupo Serra Geral na Região de Realeza, Paraná, Brasil (2014). UFRGS.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa ocorrências de mineralização de cobre, ouro e prata em Realeza, associadas a brechas hidrotermais cimentadas por crisocola e malaquita e a arenitos silicificados nos topos dos derrames do Grupo Serra Geral. As análises indicaram que as brechas apresentam cintilometria média de 63 cps e teor médio de cobre de 3788 ppm, valores superiores aos dos basaltos da região, além da presença de ouro livre, prata nativa e cobre nativo observados por microscopia eletrônica de varredura.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_509313114291ebcf7ee32203a48156c9"
+      },
+      {
+        "cr": "Meira, Andréa Carla Guimarães de. A educação não formal e a prática educativa do Centro Juvenil Padre Ludovico Redin - Realeza/PR (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Centro Juvenil Padre Ludovico Redin",
+        "s": "pronto",
+        "tx": "A pesquisa investiga como acontecem a educação não formal e as práticas educativas no Centro Juvenil Padre Ludovico Redin, em Realeza (PR). Caracterizada como estudo de caso, a investigação distingue os princípios da educação formal, informal e não formal, apoiada em autores que tratam a educação como possibilidade de transformação social e em entrevistas semiestruturadas.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7a58b96f99a71f4ac0a538f846b60071"
+      },
+      {
+        "cr": "Grisa , Kleitson Telmo. Classes de risco ambiental em propriedades rurais agroecológicas no município de Realeza–PR (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a sustentabilidade ambiental de propriedades de produção agroecológica vinculadas a produtores orgânicos parceiros da Empresa Biorgânica em Realeza (PR). Para isso, caracteriza a região segundo classes de risco ambiental e aptidão agrícola para a agricultura familiar, avaliando como o uso e a ocupação do solo impactam a produtividade nessas propriedades.",
+        "u": "https://tede.unioeste.br/handle/tede/6413"
+      },
+      {
+        "cr": "Borsa, Mayara Pryscila. Implicações da pandemia de COVID-19 na segurança alimentar e nutricional dos escolares de 6 a 10 anos de idade do município de Realeza - Paraná (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo aborda a segurança alimentar e nutricional de escolares de 6 a 10 anos no município de Realeza (PR) no contexto da pandemia de COVID-19, considerando o papel do PNAE e das ações de educação alimentar e nutricional. Diante do fechamento das escolas no início de 2020 e da adoção do ensino remoto, os estudantes deixaram de ter acesso às refeições escolares presenciais, motivando a investigação descritiva, analítica e documental com coleta de dados primários.",
+        "u": "https://tede.unioeste.br/handle/tede/6525"
+      },
+      {
+        "cr": "IBGE. Realeza (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico relata que a ocupação inicial de Realeza ocorreu com o extrativismo da madeira e ganhou impulso com a instalação da indústria Cazaca Ltda., favorecida pelos latossolos férteis, estradas, uma pequena usina hidrelétrica, o plano piloto da cidade e facilidades para adquirir terrenos e madeira. Desmembrado de Ampére e instalado em 1963, o município passou a reunir, além da sede, os distritos de Marmelândia, São Roque e Maravilha.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/realeza.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Renascença",
+    "leitura_cidade": "A trajetória de Renascença é documentada por Gustavo Navarini Valandro, Silvia Letícia Capelin e pelo levantamento histórico do IBGE. Enquanto o histórico do IBGE destaca a formação do povoado de Vargem Bonita na rota da Colônia Agrícola General Osório (CANGO) e sua destruição na Revolução de 1924, evento que inspirou o nome do município, as pesquisas acadêmicas recentes analisam a evolução das Áreas Industriais I e II e a formação continuada das professoras da Educação Infantil após a BNCC.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira Renascença transformou sua história ligada à colonização da CANGO e à Revolução de 1924 em dinâmicas atuais de industrialização e formação docente?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Valandro, Gustavo Navarini. Dinâmica geoeconômica do setor industrial em Renascença – PR (2026). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Áreas Industriais I e II de Renascença",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a dinâmica geoeconômica do setor industrial no município de Renascença (PR), com ênfase na gênese e na evolução das Áreas Industriais I e II e em seus impactos na economia local. De caráter qualitativo, descritivo e exploratório, o estudo contextualiza a formação do município na ocupação e colonização do Sudoeste do Paraná e identifica fatores históricos, geográficos e institucionais ligados à industrialização.",
+        "u": "https://tede.unioeste.br/handle/tede/8606"
+      },
+      {
+        "cr": "Capelin, Silvia Letícia. A formação continuada das professoras de Educação Infantil do município de Renascença/PR pós BNCC (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga a proposta de formação continuada oferecida às professoras de Educação Infantil no município de Renascença (PR) após a implantação da BNCC. O estudo analisa as concepções de formação, a legislação municipal e escolar e o processo de elaboração, planejamento e execução conduzido pelos gestores da secretaria municipal e pela coordenação escolar.",
+        "u": "https://tede.unioeste.br/handle/tede/7645"
+      },
+      {
+        "cr": "IBGE. Renascença (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento associa a origem de Renascença à Marcha para o Oeste, à criação da Colônia Agrícola General Osório (CANGO) e à abertura da estrada de Clevelândia a Francisco Beltrão, ao longo da qual surgiu o povoado de Vargem Bonita. Totalmente destruído durante combates da Revolução de 1924, o núcleo urbano deu origem ao nome Renascença após a expressão atribuída ao prefeito de Clevelândia de que havia renascido uma vila.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/renascenca.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Salto do Lontra",
+    "leitura_cidade": "Os trabalhos de Raquel Pasinato, Diane Aparecida Ostroski, Leila Maria Panho, Elizangela Wessling e o histórico do IBGE revelam múltiplas dimensões da história e do cotidiano rural de Salto do Lontra. Desde a fundação por volta de 1951 e os conflitos de terra envolvendo a CANGO e a CITLA, as pesquisas examinam a cultura da erva-mate, o uso da irrigação na agricultura familiar, a organização em redes da produção leiteira na comunidade de Nosso Senhor do Bonfim e as transformações da educação rural e do campo entre 1998 e 2022.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a agricultura familiar, os saberes da erva-mate e a educação do campo sustentam a vida rural em Salto do Lontra desde sua colonização?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Pasinato, Raquel. Aspectos etnoentomológicos, socioeconômicos e ecológicos relacionados à cultura da erva-mate (Ilex paraguariensis) no município de salto do lontra, Paraná, Brasil. (2004). USP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa realiza um estudo etnoentomológico com produtores de erva-mate de Salto do Lontra para diagnosticar parâmetros voltados a um plano de manejo diante de problemas fitossanitários, socioeconômicos e ambientais. Por meio de entrevistas e coletas de insetos, o trabalho valoriza o etnoconhecimento dos agricultores sobre os invertebrados presentes nas plantações de erva-mate.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_e521e7e943fa29e87654d6123928cfcc"
+      },
+      {
+        "cr": "Ostroski, Diane Aparecida. Irrigação como fortalecimento da agricultura familiar do município de Salto do Lontra-PR (2019). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a irrigação como instrumento de desenvolvimento rural para agricultores familiares em Salto do Lontra (PR), abordando aspectos organizacionais, institucionais, sociais e econômicos. A investigação reuniu entrevistas com representantes de organizações e do poder público local, além de questionários aplicados a 35 pequenos agricultores irrigantes.",
+        "u": "https://tede.unioeste.br/handle/tede/4747"
+      },
+      {
+        "cr": "Panho, Leila Maria. As redes geográficas e a produção de leiteira na comunidade de Nosso Senhor do Bonfim, município de Salto do Lontra-PR (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade Nosso Senhor do Bonfim",
+        "s": "pronto",
+        "tx": "A dissertação investiga as redes geográficas presentes nas unidades de produção de leite da comunidade rural de Nosso Senhor do Bonfim, em Salto do Lontra (PR), e sua influência na modernização da atividade. O trabalho situa a comunidade e o município no contexto da agricultura familiar do Sudoeste paranaense, baseada em milho, soja, avicultura e pecuária leiteira.",
+        "u": "https://tede.unioeste.br/handle/tede/3836"
+      },
+      {
+        "cr": "Wessling, Elizangela. Permanências e mudanças da educação rural e da educação campo no município de Salto do Lontra: 1998 a 2022 (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga as permanências e mudanças entre a Educação Rural e a Educação do Campo no município de Salto do Lontra no período de 1998 a 2022. A análise discute a educação do campo como garantia de direitos e apropriação de conhecimentos científicos, filosóficos e artísticos aos sujeitos que vivem no meio rural.",
+        "u": "https://tede.unioeste.br/handle/tede/6772"
+      },
+      {
+        "cr": "IBGE. Salto do Lontra (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que Salto do Lontra começou por volta de 1951 com a família de Nicolau Inácio, recebendo o nome pela presença de lontras e de um salto em rio próximo, além da construção da capela Nossa Senhora Aparecida em 1952, que também servia como escola. O texto destaca ainda a chegada de descendentes de alemães, italianos e poloneses vindos do Rio Grande do Sul e de Santa Catarina e os conflitos de terra entre a CANGO e a CITLA.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saltodolontra.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Izabel do Oeste",
+    "leitura_cidade": "As pesquisas de Dhiandra Leicy Raiher, Leslié Defante, Kelli Damer Pogorzelski e o registro histórico do IBGE oferecem um panorama sobre trabalho, educação e economia rural em Santa Izabel do Oeste. Enquanto o histórico do IBGE remonta ao início da localidade de Sarandi em 1948 e à expansão madeireira com mais de quarenta e duas serrarias na década de 1960, as dissertações investigam a trajetória da Educação Rural e do Campo de 1963 a 2025, a inserção profissional de jovens pelo Programa Jovem Aprendiz via APMI e a tipologia dos sistemas produtivos leiteiros locais.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição da economia madeireira para a produção leiteira e as políticas de educação do campo e formação profissional moldaram Santa Izabel do Oeste?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Raiher, Dhiandra Leicy. A construção histórica da Educação Rural/do Campo no município de Santa Izabel do Oeste: 1963-2025 (2025). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a construção histórica da Educação Rural e do Campo no município de Santa Izabel do Oeste entre 1963 e 2025. O trabalho relaciona os antecedentes brasileiros, estaduais e do Sudoeste do Paraná às transformações locais e examina as políticas públicas voltadas à Educação do Campo no município entre 1998 e 2025.",
+        "u": "https://tede.unioeste.br/handle/tede/8338"
+      },
+      {
+        "cr": "Defante, Leslié. A qualidade do leite cru e a tipologia de sistemas produtivos leiteiros no município de Santa Izabel do Oeste - PR (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo define a tipologia dos Sistemas Produtivos Leiteiros (SPL) no município de Santa Izabel do Oeste (PR), considerando variáveis produtivas, técnicas, estruturais e sociais. A pesquisa compara diferentes grupos de sistemas, identifica os que atendem às exigências da Instrução Normativa nº 62/MAPA/2011 e avalia diferenças estruturais e fundiárias entre eles.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_4f3e9f4ac5b6b4c5c43dcde9db96b693"
+      },
+      {
+        "cr": "Pogorzelski, Kelli Damer. Trabalho, juventude e educação profissional: o Programa Jovem Aprendiz no município de Santa Izabel do Oeste/PR (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Associação de Proteção à Maternidade e à Infância (APMI) - Santa Izabel do Oeste",
+        "s": "pronto",
+        "tx": "A dissertação analisa a efetividade do Programa Jovem Aprendiz (Lei 10.097/2000) em Santa Izabel do Oeste (PR) e sua contribuição para a vida profissional dos jovens de 14 a 24 anos. No município, o programa é executado pela Associação de Proteção à Maternidade e à Infância (APMI), sendo avaliado sob a perspectiva das contradições entre a proposta legal e sua concretização local.",
+        "u": "https://tede.unioeste.br/handle/tede/3924"
+      },
+      {
+        "cr": "IBGE. Santa Izabel do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico relata que famílias vindas do sul do país instalaram-se em 1948 no lugar chamado Sarandi, atraídas pela mata de araucária e pela exploração da madeira, que levou a mais de quarenta e duas serrarias nos anos sessenta. Posteriormente denominado Santa Isabel em homenagem à mãe de um dos desbravadores, o território foi elevado a município como Santa Izabel do Oeste em 1963, desmembrado de Ampére e instalado em 1964 com os distritos sede e Sarandi.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaizabeldooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Lúcia",
+    "leitura_cidade": "Para Santa Lúcia (PR), apenas o documento histórico do IBGE mostrou-se aproveitável nesta rodada, narrando o início do povoamento em 1960 com a chegada de Dinarte Tibes e outras famílias pioneiras, a primeira missa em 1963, a abertura da estrada até Capitão Leônidas Marques e a origem do nome a partir de um rio local. Como o outro candidato disponível tratava de um homônimo no Paraguai e foi descartado, o município permanece pendente de novas pesquisas acadêmicas locais.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para atingir o mínimo de 2 trabalhos aproveitáveis (encaminhar para sem-pesquisa-suficiente.csv). O candidato de Pereira (2016), 'Mais do que a terra, queremos soberania: Liga Nacional dos Carperos e as soberanias no Assentamento de Santa Lucía no Paraguai', foi descartado por se tratar de homônimo fora do Paraná e do Brasil, restando apenas o documento histórico do IBGE."
+    ],
+    "pergunta_estudo": "Quais memórias das famílias pioneiras e dos rios da região ajudam a contar a origem de Santa Lúcia no Oeste do Paraná?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santa Lúcia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE narra que o povoamento de Santa Lúcia iniciou em 26 de dezembro de 1960, quando o catarinense Dinarte Tibes trocou seu caminhão por uma área de 150 alqueires, seguido por famílias como Dalavalle, Soares, Bastiani, Laichter, Moraes, Pares, Parolin, Rios, Zampronio, Scharnoski e Frishe. Em 1963 foi celebrada a primeira missa e os moradores dividiram despesas para abrir a estrada até Capitão Leônidas Marques, sendo a localidade batizada por Orlando Luiz Zampronio em referência a um rio homônimo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santalucia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Tereza do Oeste",
+    "leitura_cidade": "As pesquisas de Kelly Chapla, Jakelynye de Miranda, Julio Cesar Cargnelutti Junior e o registro do IBGE permitem compreender diferentes aspectos de Santa Tereza do Oeste. O histórico do IBGE recorda a chegada de moradores em busca de terras menos acidentadas a partir de 1924 e a instalação de serrarias como a Balorotti e a Lupião, enquanto os estudos científicos municipais analisam a saúde da população diante do uso de agrotóxicos e a condução microclimática de uvas Isabel Precoce no polo local do IAPAR; já a pesquisa regional de Cargnelutti Junior investiga riachos da bacia do Baixo Iguaçu abrangendo o município.",
+    "pendencias": [
+      "No trabalho regional de Cargnelutti Junior (2019), o município de Santa Tereza do Oeste consta no título junto a Céu Azul e Cascavel, enquanto o resumo delimita o recorte na bacia do Baixo Iguaçu: \"Sampling was conducted in eight microbasins within the Baixo Iguaçu basin in the western region of Paraná, areas that present a gradient of vegetation.\""
+    ],
+    "pergunta_estudo": "Como o território rural de Santa Tereza do Oeste articula sua história madeireira e agrícola com os desafios ambientais e de saúde atuais?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Chapla, Kelly. Identificação de possíveis relações entre o uso de agrotóxicos e os problemas de saúde reportados por munícipes de Santa Tereza do Oeste - PR (2023). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo de caso investiga o cenário ambiental e de saúde pública em Santa Tereza do Oeste (PR) relacionado ao uso de agrotóxicos. Os dados foram obtidos por meio de questionários aplicados às populações rural e urbana com base em protocolo da Secretaria de Saúde do Paraná e por análises de amostras de solo voltadas à avaliação de níveis de toxicidade.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/31525"
+      },
+      {
+        "cr": "Miranda, Jakelynye de. Microclima, desenvolvimento e qualidade de uvas ‘Isabel precoce’ em diferentes sistemas de condução em Santa Tereza do Oeste – PR (2018). UFFS.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Polo do Instituto Agronômico do Paraná (IAPAR) em Santa Tereza do Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa avalia a influência de variáveis microclimáticas, como radiação solar, temperatura e umidade relativa, sobre o comportamento agronômico e as características físico-químicas e fitoquímicas de uvas Isabel Precoce. Os experimentos foram conduzidos no Instituto Agronômico do Paraná, no polo de Santa Tereza do Oeste, sob porta-enxerto IAC 766 Campinas.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/2400"
+      },
+      {
+        "cr": "Cargnelutti Junior, Julio Cesar. Efeito de variáveis de paisagem sobre a comunidade de macroinvertebrados em riachos do Baixo Iguaçu, nos municípios de Céu Azul, Santa Tereza do Oeste e Cascavel, no estado do Paraná (2019). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Sampling was conducted in eight microbasins within the Baixo Iguaçu basin in the western region of Paraná, areas that present a gradient of vegetation.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia do Baixo Iguaçu (municípios de Céu Azul, Santa Tereza do Oeste e Cascavel)",
+        "s": "pronto",
+        "tx": "O estudo avalia a conectividade lateral em ecossistemas lóticos de oito microbacias da bacia do Baixo Iguaçu, no Oeste do Paraná, abrangendo os municípios de Céu Azul, Santa Tereza do Oeste e Cascavel. A partir de métricas físico-químicas da água, variáveis de paisagem e dados bioclimáticos, a pesquisa analisa as relações com os atributos ecológicos das comunidades de macroinvertebrados.",
+        "u": "https://tede.unioeste.br/handle/tede/7388"
+      },
+      {
+        "cr": "IBGE. Santa Tereza do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico informa que os primeiros moradores chegaram a partir de 1924, como Eduardo Agostini, na extinta Serraria Balorotti, seguidos pelos irmãos Weiber vindos de Ipiranga e Laranjeiras do Sul em busca de solos menos acidentados. O texto menciona o transporte por tração animal, o início da linha de ônibus em 1944 a cada quinze dias e a formação de uma vila ao redor da Serraria Lupião, instalada por volta de 1946.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaterezadooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Terezinha de Itaipu",
+    "leitura_cidade": "As pesquisas de André Renato Rinaldi, Rejane Aparecida Bianchini e Jackson Vitorassi revelam dinâmicas sociais, econômicas e juvenis de Santa Terezinha de Itaipu. Os estudos examinam a diversificação da agricultura familiar em cadeias curtas de abastecimento alimentar, a conciliação entre escolarização e trabalho formal de mulheres jovens no comércio e nos serviços e o uso do tempo livre por adolescentes como subsídio para políticas públicas de lazer, esporte e cultura. Há ainda um registro de Maria das Graças Neiro de Roch sobre saúde bucal de escolares que traz apenas nota bibliográfica sem resumo detalhado.",
+    "pendencias": [
+      "O trabalho de Maria das Graças Neiro de Roch (2007) consta na BDTD apenas com nota de dissertação em Ortodontia pela SLMANDIC, sem resumo dos objetivos ou resultados, ficando marcado como complementar."
+    ],
+    "pergunta_estudo": "Como os jovens, as mulheres trabalhadoras e os agricultores familiares vivenciam o trabalho, a escola, o lazer e o abastecimento local em Santa Terezinha de Itaipu?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Rinaldi, André Renato. Análise de eficiência nas cadeias curtas de abastecimento alimentar em Santa Terezinha de Itaipu (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa as cadeias curtas de abastecimento alimentar em Santa Terezinha de Itaipu, onde parte dos agricultores familiares busca diversificar a produção para além das commodities, cultivando hortaliças e acessando mercados próximos. O estudo identifica desafios enfrentados por esses produtores, como falta de organização financeira, pouca diversificação de estratégias de venda, problemas estruturais nas propriedades, questões fitossanitárias e impactos ambientais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d764f3ffdcb5b83ee51dafbef80823f2"
+      },
+      {
+        "cr": "Bianchini, Rejane Aparecida. A relação entre o trabalho e a formação educacional das mulheres jovens na esfera da reprodução social em Santa Terezinha de Itaipu PR (2012). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga mulheres jovens de 18 a 29 anos que atuam no setor formal de comércio e serviços em Santa Terezinha de Itaipu (PR), área que concentra o maior número de trabalhadoras com esse perfil no município. Por meio de questionários com questões abertas e fechadas, a pesquisa busca compreender em que medida essas jovens vivenciam a frequência escolar paralelamente ao desenvolvimento de suas atividades laborais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0c4ff7fcfdfbc03e11b101326ca64784"
+      },
+      {
+        "cr": "Vitorassi, Jackson. Adolescência e tempo livre (2012). UFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo identifica como os adolescentes de Santa Terezinha de Itaipu utilizam o tempo diário disponível. A partir da coleta e análise desses dados, a pesquisa procura fornecer subsídios para que órgãos públicos ofertem atividades e espaços adequados às práticas de lazer, esporte e cultura voltadas à formação pessoal e ao convívio social dos jovens.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_b797b03981baeba4830b66e1c6abb850"
+      },
+      {
+        "cr": "Roch, Maria das Graças Neiro de. Prevalência das maloclusões em escolares de seis a doze anos na cidade de Santa Terezinha de Itaipu - Paraná (2007). SLMANDIC.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O registro informa tratar-se de dissertação de mestrado em Ortodontia apresentada ao Centro de Pesquisas Odontológicas São Leopoldo Mandic sobre a prevalência de maloclusões em escolares de seis a doze anos em Santa Terezinha de Itaipu (PR), sem disponibilizar resumo detalhado na base.",
+        "u": "https://bdtd.ibict.br/vufind/Record/SLMC-1_e4ea950fce5606fff332f5ebbdc6032b"
+      }
+    ]
+  },
+  {
+    "cidade": "Santo Antônio do Sudoeste",
+    "leitura_cidade": "As pesquisas de Eduarda Nicola, Marilce Auxiliadora Mari, Elisandra Aparecida de Campos, Solange Goretti Moreira Pizzatto e o histórico do IBGE evidenciam a condição singular de Santo Antônio do Sudoeste como cidade de fronteira com San Antonio, na Argentina. Desde os primeiros registros de extração de erva-mate em 1902 e a consolidação do povoado em 1912, os estudos municipais analisam as trocas econômicas e culturais cotidianas na divisa internacional e os caminhos da Educação do Campo na Escola Rural Estadual Marques do Herval, enquanto o estudo regional de Pizzatto examina o contato linguístico entre português e espanhol em falantes mulheres na região fronteiriça do Sudoeste do Paraná de que Santo Antônio do Sudoeste faz parte.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a convivência diária na fronteira entre Santo Antônio do Sudoeste e San Antonio (Argentina) influencia as línguas, a economia e as escolas do município?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Nicola, Eduarda. Educação do campo ou apenas uma mudança de nomenclatura? Um estudo de caso em Santo Antônio do Sudoeste – PR (2017). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola Rural Estadual Marques do Herval",
+        "s": "pronto",
+        "tx": "A pesquisa investiga os caminhos para a efetivação da educação do campo na escola pública paranaense, tendo como estudo de caso a Escola Rural Estadual Marques do Herval, em Santo Antônio do Sudoeste (PR). O trabalho contextualiza a trajetória das políticas públicas brasileiras e das diretrizes curriculares estaduais de Educação do Campo e examina as particularidades do Projeto Político-Pedagógico da unidade escolar.",
+        "u": "https://tede.unioeste.br/handle/tede/3328"
+      },
+      {
+        "cr": "Pizzatto, Solange Goretti Moreira. ATITUDES LINGUÍSTICAS EM DEPOIMENTOS DE FALANTES MULHERES DAS LOCALIDADES DE CAPANEMA E SANTO ANTÔNIO DO SUDOESTE –PR (2026). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "prova": "Se presenta una investigación sobre actitudes lingüísticas de mujeres residentes en las localidades de Capanema y Santo Antônio do Sudoeste, situadas en la región fronteriza del Suroeste de Paraná, entre Brasil y Argentina",
+        "pt": "Fronteira Brasil-Argentina em Santo Antônio do Sudoeste",
+        "recorte": "Região fronteiriça do Sudoeste do Paraná (localidades de Capanema e Santo Antônio do Sudoeste)",
+        "s": "pronto",
+        "tx": "A investigação analisa as atitudes linguísticas de mulheres residentes em Capanema e Santo Antônio do Sudoeste, na faixa de fronteira do Sudoeste do Paraná entre Brasil e Argentina. Marcadas por história de imigração e presença de descendentes de diferentes grupos étnicos, essas localidades favorecem contatos linguísticos intensos e práticas híbridas, examinando-se como as falantes avaliam línguas em circulação como o português e o espanhol.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_2173477dadf171bb30cc84c8902320c1"
+      },
+      {
+        "cr": "Mari, Marilce Auxiliadora. Santo Antonio do Sudoeste no Brasil e San Antonio na Argentina: identidade e identificações (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Fronteira entre Santo Antônio do Sudoeste (BR) e San Antonio (AR)",
+        "s": "pronto",
+        "tx": "A dissertação investiga os processos de identidade e identificação entre moradores fronteiriços de Santo Antônio do Sudoeste, no Brasil, e San Antonio, na Argentina. Por meio de entrevistas com habitantes que relataram experiências cotidianas e locais de encontro no ir e vir pela fronteira geográfica, o estudo analisa as vivências construídas entre as duas localidades.",
+        "u": "https://tede.unioeste.br/handle/tede/3017"
+      },
+      {
+        "cr": "Campos, Elisandra Aparecida de. As transformações econômicas e culturais nas cidades de fronteira Santo Antônio do Sudoeste - Brasil e San Antonio - Argentina (2014). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Fronteira entre Santo Antônio do Sudoeste (BR) e San Antonio (AR)",
+        "s": "pronto",
+        "tx": "A pesquisa estuda as transformações econômicas e culturais ocorridas ao longo do processo histórico das cidades gêmeas de fronteira Santo Antônio do Sudoeste (Brasil) e San Antonio (Argentina). O trabalho analisa como essas mudanças influenciaram os costumes locais, os negócios, os investimentos financeiros e a percepção e organização desse território fronteiriço por quem nele vive ou circula.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c85158a492c77cea5c5c6eea9b7bb2a8"
+      },
+      {
+        "cr": "IBGE. Santo Antônio do Sudoeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico registra a chegada dos primeiros moradores vindos do Paraguai em 1902, Dom Lucca Ferrera e João Romero, que iniciaram a extração e exportação de erva-mate nativa para a Argentina em uma região de sertão habitada por grupos indígenas e ligada por picadas na floresta. O povoado consolidou-se em 1912 com colonos liderados por Afonso Arrachea, mantendo o comércio ervateiro com atuação posterior da empresa argentina Pastoriza até cerca de 1920, antes da abertura de estradas como distrito de Clevelândia.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodosudoeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Saudade do Iguaçu",
+    "leitura_cidade": "As informações sobre Saudade do Iguaçu apoiam-se no estudo experimental de Camila Maria Bazzanella e no histórico territorial do IBGE. Enquanto o levantamento do IBGE descreve a ocupação iniciada em 1954 pela BRAVIACO S.A., a chegada de colonos do Rio Grande do Sul e de Santa Catarina, a emancipação de Chopinzinho em 1992 e a presença da usina hidrelétrica de Salto Santiago junto ao rio Iguaçu, a pesquisa da UTFPR avalia o cultivo protegido de cinco cultivares de morangueiro em sistema semi-hidropônico no município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a presença do rio Iguaçu e da usina de Salto Santiago convive com as transformações agrícolas recentes de Saudade do Iguaçu, como o cultivo de morangos?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Bazzanella, Camila Maria. Densidade de plantio nos aspectos produtivos de cultivares de morangueiro em sistema semi-hidropônico (2026). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avalia o efeito da densidade de plantio sobre aspectos produtivos e de qualidade de cinco cultivares de morangueiro em sistema semi-hidropônico. O experimento foi conduzido em Saudade do Iguaçu, no Sudoeste do Paraná, em ambiente protegido, testando as cultivares BRS DC25 Fênix, Fronteras, San Andreas, Monterey e Portola.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/40600"
+      },
+      {
+        "cr": "IBGE. Saudade do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que a ocupação de Saudade do Iguaçu começou em 1954 com a abertura de uma picada pela BRAVIACO S.A. até um pequeno planalto, atraindo colonos do Rio Grande do Sul e de Santa Catarina que plantavam feijão e milho e criavam suínos. Criado em 1992 por desmembramento de Chopinzinho, o município abriga a usina hidrelétrica de Salto Santiago e relaciona seu nome ao rio Iguaçu, descrito no texto quanto à sua formação e curso.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saudadedoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Serranópolis do Iguaçu",
+    "leitura_cidade": "Os trabalhos de Rosângela Daiana dos Santos, Lidinalva Rufino dos Santos, Eduardo Obadowsky Ledur e o histórico do IBGE iluminam a trajetória de Serranópolis do Iguaçu desde sua emancipação de Medianeira em 1995 a partir dos antigos distritos de Flor da Serra e Jardinópolis. As pesquisas destacam ações de educação patrimonial e memória comunitária em torno do Museu Municipal, além de estudos aplicados à propriedade rural com modelagem matemática agropecuária e ensaios de adubação do crambe como alternativa agrícola e para biodiesel. O trabalho de Leonardo João Marsaro sobre êxodo rural juvenil consta apenas com nota de apresentação, sem resumo.",
+    "pendencias": [
+      "O trabalho de Leonardo João Marsaro (2023) apresenta na base apenas a nota institucional da dissertação na UNILA, sem resumo dos dados ou conclusões, ficando marcado como complementar."
+    ],
+    "pergunta_estudo": "Como o acervo do Museu Municipal de Serranópolis do Iguaçu e as experiências de inovação agropecuária ajudam a contar a história recente do município?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Santos, Rosângela Daiana dos. Educação Patrimonial: buscando a ressignificação do Museu Municipal de Serranópolis do Iguaçu (PR) com a comunidade e a trajetória histórica do município (2022). UFRRJ.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Museu Municipal de Serranópolis do Iguaçu",
+        "s": "pronto",
+        "tx": "A pesquisa busca resgatar e valorizar o patrimônio histórico e propor estratégias para o uso público do Museu Municipal de Serranópolis do Iguaçu (PR), examinando os objetos de seu acervo e suas relações simbólicas com a comunidade. Além de um apanhado histórico do município e da criação do museu, o estudo coletou depoimentos comunitários via formulário on-line sobre episódios históricos e discutiu políticas públicas de preservação cultural.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_29385b1e83f7218e18f8bf0074900758"
+      },
+      {
+        "cr": "Santos, Lidinalva Rufino dos. Modelagem matemática para otimização da produção agropecuária em uma unidade agropecuária no município de Serranópolis do Iguaçu - Pr (2023). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho desenvolve e analisa a aplicação da programação linear como ferramenta de apoio à tomada de decisão no setor produtivo de uma pequena propriedade rural em Serranópolis do Iguaçu (PR). Por meio de entrevistas e coleta de dados da unidade agropecuária, o modelo matemático propõe alternativas de desenvolvimento voltadas a resultados técnicos, econômicos e financeiros para a realidade local.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/33882"
+      },
+      {
+        "cr": "LEDUR, Eduardo Obadowsky.. Adubação com nitrogênio e fósforo em crambe na região oeste do Paraná. (2013). UCB.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avalia a influência de doses de fertilizantes com nitrogênio e fósforo e de épocas de semeadura no desenvolvimento do crambe (Crambe abyssinica), espécie estudada para produção de biodiesel e rotação de culturas no Oeste do Paraná. O estudo foi conduzido por meio de experimentos de campo em uma propriedade rural localizada no município de Serranópolis do Iguaçu (PR), em delineamento de blocos casualizados.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UCB-2_7e43aae31b0e531a984fa99d27be0459"
+      },
+      {
+        "cr": "IBGE. Serranópolis do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE informa que Serranópolis do Iguaçu foi elevado à categoria de município pela Lei Estadual nº 11.218, de 7 de dezembro de 1995, desmembrado de Medianeira. Constituído pela área dos extintos distritos de Flor da Serra e Jardinópolis e formado apenas pelo distrito sede, o município foi instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/serranopolisdoiguacu.pdf"
+      },
+      {
+        "cr": "Marsaro, Leonardo João. Êxodo rural de jovens no município de Serranópolis do Iguaçu (Paraná): causas da evasão (2023). UNILA.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O registro apresenta apenas a nota institucional da dissertação defendida no Programa de Pós-Graduação em Políticas Públicas e Desenvolvimento da UNILA sobre o êxodo rural de jovens em Serranópolis do Iguaçu (PR), sem disponibilizar resumo dos achados na base.",
+        "u": "https://dspace.unila.edu.br/items/2a7f99c7-50da-4bd1-8d98-0c07b09bf3d2"
+      }
+    ]
+  }
+]

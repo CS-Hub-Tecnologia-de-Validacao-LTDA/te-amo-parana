@@ -1,0 +1,349 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Ampére",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Bom Jesus do Sul",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Capitão Leônidas Marques",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Chopinzinho",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Corbélia",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Nova Santa Rosa",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Realeza",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Renascença",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Salto do Lontra",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Santa Izabel do Oeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Santa Tereza do Oeste",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Santa Terezinha de Itaipu",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Santo Antônio do Sudoeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Saudade do Iguaçu",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Serranópolis do Iguaçu",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Vera Cruz do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Verê",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Virmond",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Anahy",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Braganey",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Cafelândia",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Campo Bonito",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Catanduvas",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Diamante do Sul",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Entre Rios do Oeste",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Flor da Serra do Sul",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Ibema",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Iracema do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Itapejara d'Oeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Lindoeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Manfrinópolis",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Mangueirinha",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Mariópolis",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Marmeleiro",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Mercedes",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Ouro Verde do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Porto Barreiro",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Pranchita",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Ramilândia",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "São Jorge d'Oeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "São José das Palmeiras",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Três Barras do Paraná",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Vitorino",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "Espigão Alto do Iguaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Boa Vista da Aparecida",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Honório Serpa",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Iguatu",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Nova Prata do Iguaçu",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Santa Lúcia",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Sulina",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Bela Vista da Caroba",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Formosa do Oeste",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Jesuítas",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Marquinho",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Nova Esperança do Sudoeste",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Pérola d'Oeste",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Pinhal de São Bento",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Planalto",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "São Pedro do Iguaçu",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 277,
+    "cidadesRegionais": 14,
+    "cidadesNoMapa": 108,
+    "totalRede": 291,
+    "total": 1835,
+    "pronto": 1004,
+    "restricao": 13,
+    "complementar": 627,
+    "conferir": 191,
+    "priA": 773,
+    "nc": 212
+  }
+}

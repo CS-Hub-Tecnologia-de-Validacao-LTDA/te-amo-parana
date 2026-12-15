@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Ampére",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Boa Vista da Aparecida",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Bom Jesus do Sul",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Capitão Leônidas Marques",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Chopinzinho",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Corbélia",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Honório Serpa",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Iguatu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Nova Prata do Iguaçu",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Dois Vizinhos"
+  },
+  {
+    "cidade": "Nova Santa Rosa",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Toledo"
+  }
+]

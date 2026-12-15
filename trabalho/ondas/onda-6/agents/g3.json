@@ -1,0 +1,453 @@
+[
+  {
+    "cidade": "Sulina",
+    "leitura_cidade": "Segundo o registro histórico do IBGE (s.d.), a colonização de Sulina ganhou impulso em 1956 com a chegada de caravanas vindas do Rio Grande do Sul, após transferências de terras do imóvel Chopinzinho que envolveram a Estrada de Ferro São Paulo–Rio Grande, a BRAVIACO e a Colonizadora Dona Leopoldina Ltda. O texto descreve a abertura das primeiras roças e picadas às margens do rio Capivara até Serra do Mel, além da origem do nome ligada a uma localidade de Santa Rosa (RS). Como há apenas esse documento disponível no levantamento, a pesquisa sobre o município permanece incompleta e pede novos estudos acadêmicos.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (IBGE), abaixo do mínimo de 2 pesquisas municipais para o município."
+    ],
+    "pergunta_estudo": "De que maneira as picadas abertas perto do rio Capivara e a vinda de famílias do Rio Grande do Sul em 1956 moldaram a organização inicial de Sulina?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Sulina (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que, em 1918, o domínio do imóvel Chopinzinho foi transferido à Estrada de Ferro São Paulo–Rio Grande, cedido à BRAVIACO em 1939 e parcialmente vendido em 1957 à Colonizadora Dona Leopoldina Ltda. Em julho e agosto de 1956, pioneiros vindos do Rio Grande do Sul iniciaram a derrubada do mato, o cultivo de roças e a abertura de picadas ao longo do rio Capivara até a atual Serra do Mel. O documento também registra que o nome Sede Sulina provavelmente remete a uma localidade homônima em Santa Rosa, no Rio Grande do Sul.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sulina.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Vera Cruz do Oeste",
+    "leitura_cidade": "As pesquisas de Elenice Parizotto Stremel (2016), Jéssica Cristina Ruths (2018) e do IBGE (s.d.) permitem compreender Vera Cruz do Oeste a partir de sua ocupação recente, da organização rural e de desafios ligados à saúde ambiental. O levantamento histórico do IBGE registra a chegada de migrantes a partir de 1960 na gleba Rio Quarto, o loteamento iniciado em 1964 por Antônio Villas Boas e a primeira missa em 1965. No campo contemporâneo, Stremel analisa a produção de plantas medicinais por agricultores familiares da Cooperativa Gran Lago com apoio de programa da Itaipu Binacional, enquanto Ruths investiga a relação entre exposição a agrotóxicos e ocorrência de câncer em Anahy e Vera Cruz do Oeste.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição entre a colonização da década de 1960 e iniciativas atuais da agricultura familiar, como a Cooperativa Gran Lago, se relaciona aos cuidados com a saúde e o ambiente em Vera Cruz do Oeste?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Stremel, Elenice Parizotto. Produção de plantas medicinais pela cooperativa Gran Lago em Vera Cruz do Oeste-PR: um estudo de caso (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Cooperativa Gran Lago",
+        "s": "pronto",
+        "tx": "A dissertação apresenta um estudo de caso sobre os produtores familiares da Cooperativa Gran Lago, em Vera Cruz do Oeste, e sobre a atuação do programa de plantas medicinais vinculado ao programa Cultivando Água Boa da Itaipu Binacional. A partir de questionários baseados no manual de boas práticas agrícolas do MAPA, o estudo aponta que projetos tecnológicos apoiados por instituições públicas e privadas fortaleceram a agricultura familiar local. Ao mesmo tempo, o diagnóstico identificou limitações em tecnologia preventiva, processamento, capacitação, cultivo e garantia de comercialização.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_682b78405305f65072ccbace222cbcbb"
+      },
+      {
+        "cr": "Ruths, Jéssica Cristina. Ocorrência de câncer na região oeste do Paraná: análise a partir da ocupação e exposição a agrotóxicos (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a associação entre a exposição a agrotóxicos e a ocorrência de câncer nas populações dos municípios de Anahy e Vera Cruz do Oeste, no Paraná. Um dos estudos desenvolvidos utilizou abordagem documental, transversal e quantitativa com dados do Registro Hospitalar de Câncer referentes ao período de 2012 a 2014. Foram consideradas variáveis como ocupação, localização primária da neoplasia e município de residência dos pacientes.",
+        "u": "https://tede.unioeste.br/handle/tede/3680"
+      },
+      {
+        "cr": "IBGE. Vera Cruz do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE descreve o fluxo migratório ocorrido a partir de 1960 na antiga gleba litigiosa Rio Quarto, ao norte de Céu Azul, e o loteamento traçado em 1964 por Antônio Villas Boas. Também menciona o portão de madeira montado na atual BR-488 para conter a entrada de outros pioneiros, que acabavam contornando a barreira pela mata, além da colonização conduzida pela empresa Bentem e pelo Banco do Estado do Paraná. Em 22 de setembro de 1965 foi celebrada a primeira missa, inspirando o fundador a homenagear o Brasil no nome do povoado e de suas ruas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/veracruzdooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Verê",
+    "leitura_cidade": "Os estudos de Isadora Bischoff Nunes (2018), Luis Gustavo Rios (2023) e o histórico do IBGE (s.d.) mostram Verê entre a sociobiodiversidade nativa, a força da agricultura agroecológica e a memória escolar dos primeiros povoadores. Nunes caracterizou frutos de araçazeiro vermelho coletados em Verê e Dois Vizinhos, enquanto Rios analisou como agricultores de Verê constroem suas identidades culturais e práticas de sustentabilidade ligadas à agroecologia. Já o IBGE relembra a derrubada do pinheiro para as primeiras construções, as tropas de porcos levadas a pé e a instalação da primeira escola do povoado entre 1947 e 1949; complementarmente, Elaine Fabiane Gaiovicz (2011) cita Verê ao analisar a agroecologia no Sudoeste do Paraná.",
+    "pendencias": [
+      "\"Among the movements of resistance to the standardization of production, it emerged the agroecology, which in some municipalities of the Southwest of Paraná, such as Verê, progressively generated considerable results.\""
+    ],
+    "pergunta_estudo": "De que maneira a presença da agroecologia e o estudo de espécies nativas como o araçazeiro vermelho dialogam com a história rural e escolar de Verê?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Rios, Luis Gustavo. Agroecologia em Verê Pr: sustentabilidade e (re)existência (2023). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga como se constituem as identidades culturais dos agricultores agroecológicos do município de Verê, no sudoeste do Paraná, em processos descritos como de (re)existência. O trabalho destaca que Verê ocupa papel de referência regional em temas agroecológicos e reúne instituições voltadas a esse propósito. Por meio de metodologia qualitativa antropológica e visitas a propriedades agroecológicas, o autor observa a relação entre cuidado com a natureza, busca por alimentos saudáveis e identidade local.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/31751"
+      },
+      {
+        "cr": "Nunes, Isadora Bischoff. Caracterização da qualidade de frutos de araçazeiro vermelho (Psidium cattleianum Sabine) em Verê e Dois Vizinhos - Paraná (2018). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho avaliou a qualidade dos frutos de 40 genótipos de araçazeiro vermelho (Psidium cattleianum) em Dois Vizinhos e de 21 genótipos em Verê, no sudoeste do Paraná, entre 2017 e 2018. Para cada genótipo foram coletados 60 frutos, divididos em três lotes para análises físicas e químicas, incluindo massa fresca, polpa, espessura da casca, pH, acidez e sólidos solúveis. O objetivo foi ampliar o conhecimento sobre a diversidade dessa espécie nativa da família Myrtaceae e identificar genótipos superiores.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/4359"
+      },
+      {
+        "cr": "IBGE. Verê (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE cita os primeiros desbravadores de Verê, cujas primeiras casas, igreja e escola foram erguidas com madeira de pinheiro lascado em meio a uma mata densa de araucária, madeira de lei e erva-mate. O transporte era feito em lombo de burro e carroças, e os colonos costumavam engordar porcos e conduzi-los a pé em tropas até Pato Branco e Vila Baixeiro (atual Ipiranga). Em 1947 foi criada a primeira escola por autoridades de Clevelândia, construída em 1949, tendo como primeira professora estadual Natália Vicente Pereira e, posteriormente, a longa atuação de Inês Morais Guandalin até 1985.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/vere.pdf"
+      },
+      {
+        "cr": "Gaiovicz, Elaine Fabiane. Território e Poder: a produção agroecológica como estratégia de desenvolvimento territorial (2011). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "\"Among the movements of resistance to the standardization of production, it emerged the agroecology, which in some municipalities of the Southwest of Paraná, such as Verê, progressively generated considerable results.\"",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Sudoeste do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa examina a agroecologia no Sudoeste do Paraná como movimento de resistência à padronização agrícola associada à modernização da agricultura e à degradação ambiental. Segundo o resumo, essa estratégia organiza o espaço geográfico em novas redes e fluxos coletivos voltados à produção de alimentos saudáveis, à preservação ambiental e ao respeito à cultura e à economia locais, gerando resultados expressivos em municípios como Verê.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f5d9e260deb5869acc3359ca2419f32c"
+      }
+    ]
+  },
+  {
+    "cidade": "Virmond",
+    "leitura_cidade": "As pesquisas de Adriana de Jesus Scholtz (2014; 2022) e o documento histórico do IBGE (s.d.) evidenciam a forte marca da imigração eslava na formação social e linguística de Virmond. O IBGE registra a origem do povoado na Fazenda Amola Faca, adquirida em 1920 pelo cônsul polonês Casemiro Gotuchowski para reunir famílias polonesas, além de imigrantes ucranianos e alemães, com a primeira escola em 1924 e a primeira igreja em 1928. Os estudos de Scholtz investigam o bilinguismo português-polonês em Virmond e acompanham como crenças e atitudes linguísticas dos descendentes passaram do estigma à valorização identitária.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história da Fazenda Amola Faca e o contato entre as línguas portuguesa e polonesa explicam as mudanças de identidade e orgulho linguístico em Virmond?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Scholtz, Adriana de Jesus. DE POLACOS A POLONESES, DE PROBLEMA A ORGULHO: TRAJETÓRIA DAS ATITUDES E CRENÇAS LINGUÍSTICAS EM VIRMOND/PR (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese investiga as crenças e atitudes linguísticas de descendentes de poloneses moradores de Virmond, município cuja população é formada essencialmente por descendentes desse grupo étnico. O objetivo principal é identificar como o contato entre o polonês e o português moldou essas atitudes ao longo do tempo. A pesquisa relaciona os processos de estigmatização e de valorização da língua às transformações de papel social, de status linguístico e de práticas políticas locais.",
+        "u": "https://tede.unioeste.br/handle/tede/6293"
+      },
+      {
+        "cr": "Scholtz, Adriana de Jesus. Identidade e comportamento linguístico nas comunidades de Virmond e Candói, no Paraná (2014). UFFS.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo descreve e analisa a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Fundamentada na Dialetologia Pluridimensional e Relacional e aplicada por meio de questionário metalinguístico, a pesquisa examina por que grupos que se autodenominam bilíngues usam pouco a língua minoritária no cotidiano. A partir do grau de bilinguismo observado, o trabalho traça o perfil identitário dos informantes dessas localidades.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8"
+      },
+      {
+        "cr": "IBGE. Virmond (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "Fazenda Amola Faca",
+        "s": "pronto",
+        "tx": "O histórico do IBGE aponta que o coronel Frederico Guilherme Virmond fundou a Fazenda Amola Faca, base histórica do atual município, após chegar a Guarapuava em 1852. Em 1920, o cônsul polonês Casemiro Gotuchowski adquiriu a fazenda para reunir famílias de imigrantes poloneses, fixando também imigrantes ucranianos e alemães na região. A primeira escola foi criada em 1924 e a primeira igreja em 1928, e mais tarde a Associação de Moradores de Virmond (AMOVIR) participou do processo de emancipação política.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/virmond.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Anahy",
+    "leitura_cidade": "As pesquisas de Meiriane Bürger Machado (2018), Jéssica Cristina Ruths (2018) e o registro histórico do IBGE (s.d.) conectam a trajetória de Anahy desde a colonização cafeeira até questões atuais de saúde pública no meio rural. Segundo o IBGE, a localidade começou com o nome de Pingo de Ouro na década de 1950, sob atuação da colonizadora Cobrinco e de frentes migratórias sulista e nortista atraídas pelo plantio de café. Já os estudos de Machado e Ruths analisam respectivamente a relação entre exposição a agrotóxicos, depressão e desesperança na população atendida pelo serviço público de saúde de Anahy e a ocorrência de câncer em Anahy e Vera Cruz do Oeste.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma a passagem da colonização cafeeira da década de 1950 para o modelo agrícola recente coloca desafios de saúde para os trabalhadores e moradores de Anahy?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Machado, Meiriane Bürger. Associação entre exposição a agrotóxicos, depressão e desesperança na população do município de Anahy/PR (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo transversal, descritivo e quantitativo buscou identificar a associação entre exposição a agrotóxicos, depressão e risco futuro de suicídio entre pessoas em tratamento para depressão no serviço público de saúde de Anahy. A coleta de dados ocorreu entre março e julho de 2018 com aplicação das escalas de depressão e desesperança de Beck, ficha de exposição ocupacional familiar a agrotóxicos e instrumento socioeconômico e de saúde. A pesquisa discute o impacto do uso em larga escala de agrotóxicos sobre a saúde mental como questão relevante de saúde pública.",
+        "u": "https://tede.unioeste.br/handle/tede/4177"
+      },
+      {
+        "cr": "Ruths, Jéssica Cristina. Ocorrência de câncer na região oeste do Paraná: análise a partir da ocupação e exposição a agrotóxicos (2018). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho analisou a associação entre exposição a agrotóxicos e ocorrência de câncer nas populações dos municípios de Anahy e Vera Cruz do Oeste, no Paraná. Em um estudo documental, transversal e quantitativo, foram levantados dados do Registro Hospitalar de Câncer referentes aos anos de 2012 a 2014. A análise comparativa considerou variáveis como ocupação, localização primária da neoplasia e município de residência.",
+        "u": "https://tede.unioeste.br/handle/tede/3680"
+      },
+      {
+        "cr": "IBGE. Anahy (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE associa a origem de Anahy à cultura cafeeira e à colonização conduzida pela Cobrinco, registrando que o povoado recebeu primeiro o nome de Pingo de Ouro em 1959, depois alterado em homenagem à filha de um gerente da companhia. A ocupação reuniu frentes sulista e nortista, com destaque para a chegada de Ricardo Pfeffer e Matilde Hake Pfeffer em 1950 e, em 1955, de famílias vindas de Minas Gerais e São Paulo. Em 1959 surgiram as primeiras casas de comércio, em um ano marcado por forte seca que prejudicou a agricultura local.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/anahy.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Bela Vista da Caroba",
+    "leitura_cidade": "O documento do IBGE (s.d.) apresenta a formação administrativa de Bela Vista da Caroba, criada como distrito de Pérola d'Oeste em 1964, elevada a município em 1995 com área desmembrada de Pérola do Oeste e Pranchita e instalada em 1997. Segundo a pesquisa de Raquel Biz Biral (2011), a microrregião de Capanema, da qual Bela Vista da Caroba faz parte junto a outros sete municípios do Núcleo Regional de Educação de Francisco Beltrão, teve diagnosticada a prática docente de educação ambiental no ensino médio à luz da Política Nacional de Educação Ambiental. Como há apenas um estudo estritamente municipal e um regional, o conjunto ainda demanda novas pesquisas específicas sobre o município.",
+    "pendencias": [
+      "Não fechou pesquisa municipal suficiente: há apenas 1 trabalho com escopo municipal (IBGE) e 1 trabalho regional (Biral, 2011). Trecho da prova regional em Biral (2011): \"This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.\""
+    ],
+    "pergunta_estudo": "Como a emancipação administrativa de Bela Vista da Caroba na década de 1990 se reflete hoje nas práticas de educação ambiental desenvolvidas em suas escolas?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Bela Vista da Caroba (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro administrativo do IBGE informa que o distrito de Bela Vista foi criado pela lei estadual n.º 4901, de 11 de agosto de 1964, subordinado ao município de Pérola d'Oeste. Pela lei estadual n.º 11254, de 21 de dezembro de 1995, alterada pela lei n.º 11493 de 22 de julho de 1996, foi elevado à categoria de município como Bela Vista da Caroba, com áreas desmembradas de Pérola do Oeste e Pranchita. A instalação oficial do município ocorreu em 1º de janeiro de 1997, mantendo apenas o distrito sede.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/belavistadacaroba.pdf"
+      },
+      {
+        "cr": "Biral, Raquel Biz. Diagnóstico da educação Ambiental nas escolas da microrregião de Capanema - PR: que práxis é esta? (2011). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "prova": "\"This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.\"",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião de Capanema (NRE de Francisco Beltrão)",
+        "s": "pronto",
+        "tx": "A dissertação elabora um diagnóstico da prática de educação ambiental em escolas da microrregião de Capanema, vinculadas ao Núcleo Regional de Educação de Francisco Beltrão, envolvendo oito municípios, entre os quais Bela Vista da Caroba. Com base em referenciais gramscianos e participação de 186 estudantes do 3º ano do ensino médio e 42 professores, o estudo analisa o apoio governamental ao trabalho docente e o cumprimento da Política Nacional de Educação Ambiental.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a16b82c1690bb634d02ef2ac4563849"
+      }
+    ]
+  },
+  {
+    "cidade": "Braganey",
+    "leitura_cidade": "Os estudos de Jucé Marcos Dessanti (2023), André Silas Lima Silva (2022), Bruno Cavenaghi (2024) e o documento do IBGE (s.d.) abordam Braganey desde sua emancipação política até experiências agrícolas e alternativas de renda no campo. O IBGE relata a origem como povoado de Rio Tigre em Corbélia, a criação do distrito em 1977 e o município criado em 1982, batizado em homenagem ao ex-governador Ney Braga. Enquanto Dessanti avalia o potencial do agroturismo para complementar a renda da agricultura familiar em Cascavel e Braganey, Silva e Cavenaghi investigam o manejo agronômico de milho e trigo em experimentos conduzidos em Braganey.",
+    "pendencias": [],
+    "pergunta_estudo": "Como propriedades rurais de agricultura familiar em Braganey podem articular a produção de grãos com novas atividades, como o agroturismo, para diversificar a renda local?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Dessanti, Jucé Marcos. Avaliação da potencialidade para implantação de um empreendimento com foco no agroturismo em propriedades rurais nos municípios de Cascavel e Braganey no Paraná (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa realiza um levantamento e avalia a potencialidade de propriedades rurais de agricultura familiar para empreender no agroturismo nos municípios de Cascavel e Braganey. O estudo entende o agroturismo como alternativa complementar de renda que combina atividades agrícolas e não agrícolas, incluindo hospedagem, alimentação, entretenimento e lazer no meio rural. Utilizando abordagem qualitativa e descritiva adaptada de Pedreira (2006), o trabalho apresenta um diagnóstico da situação atual e aponta possíveis melhorias.",
+        "u": "https://tede.unioeste.br/handle/tede/6725"
+      },
+      {
+        "cr": "IBGE. Braganey (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Braganey surgiu como um pequeno povoado no interior de Corbélia chamado Rio Tigre, devido à proximidade com o rio homônimo. Em 1977 tornou-se distrito com o nome de Braganey e, após plebiscito autorizado em dezembro de 1981 no qual a população opinou pela autonomia, passou a município desmembrado de Corbélia em 1982. O nome homenageia o ex-governador paranaense Ney Aminthas de Barros Braga pela junção do sobrenome Braga com o prenome Ney.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/braganey.pdf"
+      },
+      {
+        "cr": "Silva, André Silas Lima. Promoção de crescimento em milho pela inoculação e coinoculação de Azospirillum, Bacillus E Pseudomonas (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho avaliou respostas de crescimento, desenvolvimento e produtividade da cultura do milho submetida à inoculação e coinoculação de bactérias promotoras de crescimento vegetal (Azospirillum brasilense, Bacillus megaterium, B. subtilis, B. licheniformis e Pseudomonas fluorescens). Para isso, foram conduzidos dois experimentos de campo nos municípios de Braganey e Entre Rios do Oeste, no Paraná. O ensaio adotou delineamento em blocos casualizados com doze tratamentos e quatro repetições, incluindo testemunha sem inoculação.",
+        "u": "https://tede.unioeste.br/handle/tede/6370"
+      },
+      {
+        "cr": "Cavenaghi, Bruno. Interação de herbicidas e a adubação nitrogenada sobre a produtividade e qualidade de sementes de trigo (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a interação entre o manejo de plantas daninhas com herbicidas e doses de adubação nitrogenada de cobertura sobre o desempenho produtivo e a qualidade fisiológica de sementes de trigo. O experimento utilizou a cultivar Gralha Azul em delineamento de blocos casualizados com quatro repetições. Os ensaios de campo foram conduzidos em três localidades do Paraná: Braganey, Tamarana e Londrina.",
+        "u": "https://repositorio.uel.br/items/643a388e-1ff4-4c50-a3fd-a2a09032541c"
+      }
+    ]
+  },
+  {
+    "cidade": "Cafelândia",
+    "leitura_cidade": "As pesquisas de Alícia Leal Frehner (2024), Debora Vanessa Felipe da Silva (2023), Carolina Amaral Tavares da Silva (2015) e o histórico do IBGE (s.d.) traçam um retrato amplo de Cafelândia entre história, economia cooperativa, manejo do solo e educação infantil. O IBGE conta que a localidade teve os nomes de Caixão e Consolata antes de receber em 1951 o nome de Cafelândia, em referência às lavouras de café, enquanto Frehner analisa a guinada econômica após 1975 com a agroindústria avícola iniciada pela cooperativa local em 1982. Além disso, Debora Silva examina a Meta 1 do Plano Nacional de Educação no município e Carolina Silva avalia cobertura de solo e soja em Cafelândia; em escala regional, Lineu Alberto Domit (2024) estuda a transferência de tecnologia na COPACOL no oeste paranaense.",
+    "pendencias": [
+      "\"Este projeto foi desenvolvido na Cooperativa Agroindustrial Consolata – COPACOL, localizada na região oeste do Paraná, numa parceria da EMBRAPA Soja com o Instituto Paranaense de Assistência Técnica e Extensão Rural - EMATER, Instituto Agronômico do Paraná - IAPAR e Organização da Cooperativas do Paraná - OCEPAR, e analisou o papel de um sistema integrado de transfe\" (título menciona \"região de Cafelândia, PR\")."
+    ],
+    "pergunta_estudo": "De que maneira a passagem da economia cafeeira da década de 1950 para o cooperativismo agroindustrial transformou o trabalho, o solo e o acesso à educação infantil em Cafelândia?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Frehner, Alícia Leal. O crescimento econômico do município de Cafelândia, Paraná: uma análise de 1987 a 2022 (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa o crescimento econômico de Cafelândia entre 1987 e 2022 com foco no desempenho de seu setor produtivo. Depois da interrupção da cafeicultura em 1975 por fatores climáticos, econômicos e políticos, a cooperativa local iniciou atividades agroindustriais em 1982 ao instalar um sistema de integração avícola. A partir do indicador de Quociente Locacional e de teorias do desenvolvimento regional, o trabalho mostra a especialização sustentada do município no segmento agroindustrial.",
+        "u": "https://tede.unioeste.br/handle/tede/7539"
+      },
+      {
+        "cr": "Silva, Debora Vanessa Felipe da. O Plano Nacional de Educação e o Cumprimento da Meta 1 da Educação Infantil - Estudo dos Planos Municipais Paranaenses: Ubiratã, Cafelândia e Goioerê (2023). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa os planos municipais de educação de Ubiratã, Cafelândia e Goioerê diante da Meta 1 do Plano Nacional de Educação (2014-2024), voltada ao atendimento em creche (0 a 3 anos) e pré-escola (4 e 5 anos). O trabalho discute aspectos históricos da educação infantil e a influência de orientações neoliberais sobre as políticas dessa etapa de ensino. Também examina o financiamento educacional nas esferas municipal, estadual e federal, com foco nos mecanismos de manutenção e valorização da educação básica.",
+        "u": "https://tede.unioeste.br/handle/tede/7128"
+      },
+      {
+        "cr": "IBGE. Cafelândia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Córrego Cafelândia",
+        "s": "pronto",
+        "tx": "Segundo o relato histórico do IBGE, a localidade teve o nome inicial de Caixão, ligado a um achado na beira do atual Córrego Cafelândia, e depois foi chamada de Consolata antes de receber em 1951 o nome de Cafelândia por causa das grandes plantações de café. Antes da chegada dos colonizadores da década de 1950, a área era habitada por safristas dedicados ao extrativismo de erva-mate e mantinha comércio com paraguaios e argentinos. A partir de 1951, imigrantes gaúchos, catarinenses e paulistas chegaram atraídos pelo café, em meio a matas densas de madeiras de lei e pinheirais ao sul.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafelandia.pdf"
+      },
+      {
+        "cr": "Silva, Carolina Amaral Tavares da. Influência da cobertura do solo nos atributos químicos do solo e produtividade da soja. (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investigou a variabilidade espacial de atributos químicos do solo — como fósforo, potássio, cálcio, magnésio, matéria orgânica, pH, capacidade de troca de cátions e alumínio trocável — e a produtividade da soja em sistema de plantio direto com diferentes plantas de cobertura de inverno. O experimento foi conduzido no município de Cafelândia em um Latossolo, entre junho de 2008 e março de 2009, utilizando mapas temáticos para análise dos dados. A pesquisa destaca o papel da decomposição dos resíduos vegetais na elevação gradual da fertilidade do solo.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f8683e27ba0b0a5a734a19fc3f007575"
+      },
+      {
+        "cr": "Domit, Lineu Alberto. O papel da transferência de tecnologia no incremento da renda dos produtores rurais da região de Cafelândia, PR (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "\"Este projeto foi desenvolvido na Cooperativa Agroindustrial Consolata – COPACOL, localizada na região oeste do Paraná, numa parceria da EMBRAPA Soja com o Instituto Paranaense de Assistência Técnica e Extensão Rural - EMATER, Instituto Agronômico do Paraná - IAPAR e Organização da Cooperativas do Paraná - OCEPAR, e analisou o papel de um sistema integrado de transfe\"",
+        "pt": "Cooperativa Agroindustrial Consolata – COPACOL",
+        "recorte": "região de Cafelândia / região oeste do Paraná",
+        "s": "pronto",
+        "tx": "O trabalho analisa a necessidade de assistência técnica e extensão rural eficiente para pequenos e médios produtores de soja, milho e trigo no Paraná acessarem tecnologias capazes de elevar a renda e a qualidade de vida. Desenvolvido na Cooperativa Agroindustrial Consolata (COPACOL), no oeste paranaense, em parceria entre EMBRAPA Soja, EMATER, IAPAR e OCEPAR, o projeto avalia um sistema integrado de transferência de tecnologia na região de Cafelândia.",
+        "u": "https://repositorio.uel.br/items/167f4094-8b4a-4620-aacb-384f0b0388dc"
+      }
+    ]
+  },
+  {
+    "cidade": "Campo Bonito",
+    "leitura_cidade": "Os trabalhos de Marcelo Roger Meneghatti (2014), Dinéia Tessaro (2013) e o histórico do IBGE (s.d.) abordam Campo Bonito sob os ângulos da agricultura familiar, do manejo ambiental do solo e da ocupação histórica do território. Meneghatti analisa ações para implantar uma agroindústria de leite voltada à agregação de valor para agricultores familiares, enquanto Tessaro avalia em Campo Bonito os efeitos de doses de água residuária da suinocultura sobre a fauna do solo em área de plantio direto. Já o IBGE contextualiza a presença indígena Kaingang, Guarani e Dorin entre os rios Ivaí e Paraná antes das expedições coloniais, e Luis Claudio Krajevski (2018) situa o município entre os vinte integrantes do Território Cantuquiriguaçu.",
+    "pendencias": [
+      "\"O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.\""
+    ],
+    "pergunta_estudo": "Como iniciativas de agroindústria familiar e o cuidado com a vida do solo se articulam ao desenvolvimento regional do Território Cantuquiriguaçu em Campo Bonito?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Meneghatti, Marcelo Roger. Agroindústria de leite como estratégia de desenvolvimento rural sustentável para a agricultura familiar de Campo Bonito e Guaraniaçu, Paraná - Brasil (2014). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho identifica as principais ações necessárias para a implantação de uma agroindústria de leite em Campo Bonito, cuja estrutura física já se encontrava parcialmente implantada. Diante da redução contínua da renda na agricultura familiar e do êxodo rural, o autor destaca a demanda crescente por produtos coloniais, orgânicos ou de origem familiar vistos como mais naturais. A agregação de valor aos derivados tradicionais é apresentada como estratégia para ampliar a geração de renda dos produtores locais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_50053cdf9c4ddf5be26f871ed02b0ec7"
+      },
+      {
+        "cr": "Tessaro, Dinéia. Doses de água residuária da suinocultura nas culturas de milho, aveia e soja e suas influencias sobre a meso e macrofauna. (2013). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou os níveis de tolerância, abundância e diversidade da meso e macrofauna do solo após a aplicação de diferentes doses de água residuária da suinocultura. O experimento foi conduzido em Campo Bonito em uma área agrícola sob sistema de plantio direto há treze anos, dividida em 21 parcelas cultivadas com milho, aveia preta e soja. A pesquisa discute como resíduos suinícolas usados como fertilizante podem provocar desequilíbrios na fauna edáfica quando manejados de forma inadequada.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_24c9b759f6518d2495ad81eb78ce5fb3"
+      },
+      {
+        "cr": "IBGE. Campo Bonito (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Leitura histórica de contexto sobre ocupação regional e presença indígena anterior à colonização, sem indicação de ponto para visitação livre.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O texto histórico do IBGE descreve a extensa região entre os rios Ivaí e Paraná, no terceiro planalto paranaense, que integrou por muitos anos o território de Guarapuava e era inteiramente habitada por povos indígenas Kaingang (Caigangues), Guarani e Dorins. Relata também as expedições partidas de Curitiba e Paranaguá, como a de Antônio da Silveira Peixoto em 1769 e a de Diogo Pinto de Azevedo Portugal em 1809. Menciona ainda a fundação posterior da Colônia Militar do Iguaçu, em 1886, na região onde já havia colonos de diversas origens.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campobonito.pdf"
+      },
+      {
+        "cr": "Krajevski, Luis Claudio. A importância da UFFS/campus Laranjeiras do Sul (PR) e o desenvolvimento do território Cantuquiriguaçu (2018). UFFS.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "prova": "\"O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.\"",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Território Cantuquiriguaçu",
+        "s": "pronto",
+        "tx": "A pesquisa discute o desenvolvimento do Território Cantuquiriguaçu, formado por vinte municípios — entre eles Campo Bonito — e incluído no Programa Territórios da Cidadania em 2009 por figurar entre as regiões menos desenvolvidas do Paraná. O autor analisa como as estratégias e políticas adotadas até então pouco reduziram as desigualdades em comparação a outras regiões estaduais, mantendo segmentos populacionais à margem dessas iniciativas, e examina o papel do campus da UFFS em Laranjeiras do Sul nesse contexto.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3722"
+      }
+    ]
+  },
+  {
+    "cidade": "Catanduvas",
+    "leitura_cidade": "Os registros de Marcelo Paiva Rotta (2026) e do IBGE (s.d.) conectam o passado histórico do território de Catanduvas a soluções tecnológicas atuais voltadas ao meio rural. O histórico do IBGE descreve a região entre os rios Ivaí e Paraná antes da colonização, habitada por povos indígenas Kaingang, Guarani e Dorin, além das expedições dos séculos XVIII e XIX que antecederam a Colônia Militar do Iguaçu. Em perspectiva contemporânea, Rotta desenvolveu e testou no rio Tormenta, em Catanduvas, uma roda d'água flutuante movida por energia hidrocinética para bombear água em áreas rurais sem acesso à rede elétrica.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a força da correnteza de cursos d'água locais, como o rio Tormenta, pode ajudar comunidades rurais de Catanduvas a enfrentar a falta de energia elétrica para irrigação?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Rotta, Marcelo Paiva. Desenvolvimento, avaliação técnica e econômica de uma roda d’água flutuante para bombeamento de água. (2026). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Rio Tormenta",
+        "s": "pronto",
+        "tx": "O estudo desenvolveu e avaliou experimentalmente um sistema de bombeamento acionado por uma roda d'água flutuante que utiliza exclusivamente a energia hidrocinética de um curso d'água natural, pensado para áreas rurais sem rede elétrica. O protótipo foi construído, instalado e testado em um trecho do rio Tormenta, em Catanduvas, onde operou continuamente enquanto eram medidas vazão bombeada, altura manométrica, torque, rotação e velocidade da corrente. Com os dados experimentais, foram determinadas as potências hidráulica, mecânica e de bombeamento, bem como as eficiências do sistema.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_0acb95dc020a05b25b171d334bf64930"
+      },
+      {
+        "cr": "IBGE. Catanduvas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Leitura histórica de contexto sobre ocupação regional e presença indígena anterior à colonização, sem indicação de ponto para visitação livre.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE situa a história regional na extensa faixa entre os rios Ivaí e Paraná, no terceiro planalto paranaense, antigo território de Guarapuava ocupado por povos indígenas Kaingang (Caigangues), Guarani e Dorins. Descreve as expedições partidas de Curitiba e Paranaguá em direção aos Campos de Guarapuava, incluindo a bandeira de 1769 e a expedição de Diogo Pinto de Azevedo Portugal em 1809. O relato registra ainda a criação da Colônia Militar do Iguaçu, em 1886, e a presença inicial de colonos de distintas nacionalidades.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/catanduvas.pdf"
+      }
+    ]
+  }
+]

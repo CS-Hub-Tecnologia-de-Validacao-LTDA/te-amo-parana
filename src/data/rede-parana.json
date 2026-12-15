@@ -1,8 +1,8 @@
 {
-  "versao": "Rede de 247 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 291 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 234,
-    "cidadesRegionais": 13,
+    "cidades": 277,
+    "cidadesRegionais": 14,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108
@@ -125,7 +125,14 @@
         "Matelândia",
         "Terra Roxa",
         "Céu Azul",
-        "Diamante D'Oeste"
+        "Diamante D'Oeste",
+        "Santa Tereza do Oeste",
+        "Santa Terezinha de Itaipu",
+        "Serranópolis do Iguaçu",
+        "Entre Rios do Oeste",
+        "Mercedes",
+        "Ramilândia",
+        "São José das Palmeiras"
       ]
     },
     {
@@ -226,7 +233,8 @@
         "Nova Tebas",
         "Turvo",
         "Cândido de Abreu",
-        "Cantagalo"
+        "Cantagalo",
+        "Virmond"
       ]
     },
     {
@@ -315,7 +323,23 @@
         "Guaraniaçu",
         "Nova Aurora",
         "Quedas do Iguaçu",
-        "Quatro Pontes"
+        "Quatro Pontes",
+        "Capitão Leônidas Marques",
+        "Corbélia",
+        "Nova Santa Rosa",
+        "Vera Cruz do Oeste",
+        "Anahy",
+        "Braganey",
+        "Cafelândia",
+        "Campo Bonito",
+        "Catanduvas",
+        "Diamante do Sul",
+        "Espigão Alto do Iguaçu",
+        "Ibema",
+        "Iracema do Oeste",
+        "Lindoeste",
+        "Ouro Verde do Oeste",
+        "Três Barras do Paraná"
       ]
     },
     {
@@ -411,7 +435,27 @@
         "São João",
         "Bom Sucesso do Sul",
         "Enéas Marques",
-        "Rio Bonito do Iguaçu"
+        "Rio Bonito do Iguaçu",
+        "Ampére",
+        "Bom Jesus do Sul",
+        "Chopinzinho",
+        "Realeza",
+        "Renascença",
+        "Salto do Lontra",
+        "Santa Izabel do Oeste",
+        "Santo Antônio do Sudoeste",
+        "Saudade do Iguaçu",
+        "Verê",
+        "Flor da Serra do Sul",
+        "Itapejara d'Oeste",
+        "Manfrinópolis",
+        "Mangueirinha",
+        "Mariópolis",
+        "Marmeleiro",
+        "Porto Barreiro",
+        "Pranchita",
+        "São Jorge d'Oeste",
+        "Vitorino"
       ]
     }
   ],
@@ -1673,6 +1717,15 @@
       "trabalhos": 4
     },
     {
+      "nome": "Virmond",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Cascavel",
       "eixo": 6,
       "papel": "porta",
@@ -1754,6 +1807,24 @@
       "trabalhos": 19
     },
     {
+      "nome": "Ampére",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Anahy",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Boa Esperança do Iguaçu",
       "eixo": 6,
       "papel": "parada",
@@ -1762,6 +1833,15 @@
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
+    },
+    {
+      "nome": "Bom Jesus do Sul",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Bom Sucesso do Sul",
@@ -1774,6 +1854,33 @@
       "nivel": "regional"
     },
     {
+      "nome": "Braganey",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Cafelândia",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Campo Bonito",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Capanema",
       "eixo": 6,
       "papel": "parada",
@@ -1781,6 +1888,24 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 3
+    },
+    {
+      "nome": "Capitão Leônidas Marques",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Catanduvas",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Céu Azul",
@@ -1792,6 +1917,15 @@
       "trabalhos": 4
     },
     {
+      "nome": "Chopinzinho",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Clevelândia",
       "eixo": 6,
       "papel": "parada",
@@ -1799,6 +1933,15 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 10
+    },
+    {
+      "nome": "Corbélia",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
     },
     {
       "nome": "Coronel Domingos Soares",
@@ -1838,6 +1981,15 @@
       "trabalhos": 5
     },
     {
+      "nome": "Diamante do Sul",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Dois Vizinhos",
       "eixo": 6,
       "papel": "parada",
@@ -1856,6 +2008,34 @@
       "trabalhos": 5
     },
     {
+      "nome": "Entre Rios do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Espigão Alto do Iguaçu",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Flor da Serra do Sul",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Guaraniaçu",
       "eixo": 6,
       "papel": "parada",
@@ -1863,6 +2043,24 @@
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 5
+    },
+    {
+      "nome": "Ibema",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Iracema do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Itaipulândia",
@@ -1874,6 +2072,51 @@
       "trabalhos": 3
     },
     {
+      "nome": "Itapejara d'Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Lindoeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Manfrinópolis",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Mangueirinha",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Mariópolis",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Maripá",
       "eixo": 6,
       "papel": "parada",
@@ -1881,6 +2124,15 @@
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 4
+    },
+    {
+      "nome": "Marmeleiro",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Matelândia",
@@ -1899,6 +2151,15 @@
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
       "trabalhos": 2
+    },
+    {
+      "nome": "Mercedes",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Missal",
@@ -1928,6 +2189,24 @@
       "trabalhos": 5
     },
     {
+      "nome": "Nova Santa Rosa",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Ouro Verde do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Palotina",
       "eixo": 6,
       "papel": "parada",
@@ -1946,6 +2225,24 @@
       "trabalhos": 2
     },
     {
+      "nome": "Porto Barreiro",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Pranchita",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Quatro Pontes",
       "eixo": 6,
       "papel": "parada",
@@ -1960,6 +2257,33 @@
       "papel": "parada",
       "fase": "Depois",
       "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Ramilândia",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Realeza",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Renascença",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
     },
@@ -1982,6 +2306,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Salto do Lontra",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Santa Helena",
       "eixo": 6,
       "papel": "parada",
@@ -1989,6 +2322,42 @@
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
       "trabalhos": 4
+    },
+    {
+      "nome": "Santa Izabel do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santa Tereza do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santa Terezinha de Itaipu",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santo Antônio do Sudoeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
     },
     {
       "nome": "São João",
@@ -2000,6 +2369,24 @@
       "trabalhos": 3
     },
     {
+      "nome": "São Jorge d'Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "São José das Palmeiras",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "São Miguel do Iguaçu",
       "eixo": 6,
       "papel": "parada",
@@ -2007,6 +2394,24 @@
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
       "trabalhos": 2
+    },
+    {
+      "nome": "Saudade do Iguaçu",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Serranópolis do Iguaçu",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
     },
     {
       "nome": "Terra Roxa",
@@ -2018,6 +2423,15 @@
       "trabalhos": 5
     },
     {
+      "nome": "Três Barras do Paraná",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Tupãssi",
       "eixo": 6,
       "papel": "parada",
@@ -2025,6 +2439,33 @@
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 4
+    },
+    {
+      "nome": "Vera Cruz do Oeste",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Verê",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Vitorino",
+      "eixo": 6,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Colombo",

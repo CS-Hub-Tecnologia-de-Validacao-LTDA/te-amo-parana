@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Realeza",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Renascença",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Salto do Lontra",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Dois Vizinhos"
+  },
+  {
+    "cidade": "Santa Izabel do Oeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Santa Lúcia",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Santa Tereza do Oeste",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Santa Terezinha de Itaipu",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "NRE Foz do Iguaçu"
+  },
+  {
+    "cidade": "Santo Antônio do Sudoeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Saudade do Iguaçu",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "NRE Pato Branco"
+  },
+  {
+    "cidade": "Serranópolis do Iguaçu",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Foz do Iguaçu"
+  }
+]
