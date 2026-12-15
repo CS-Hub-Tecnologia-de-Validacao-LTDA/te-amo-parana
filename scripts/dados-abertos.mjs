@@ -31,10 +31,8 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   const municipios = ler('municipios');
   const eixosEscola = ler('eixos-escola');
 
-  const nreMunicipios = JSON.parse(readFileSync('docs/planejamento/dados/nre-municipios.json', 'utf8')).municipios || {};
-  const mapaTurismoSet = new Set(
-    JSON.parse(readFileSync('docs/planejamento/dados/mapa-turismo-2026.json', 'utf8')).municipios || [],
-  );
+  const nreMunicipios = ler('nre-municipios').municipios || {};
+  const mapaTurismoSet = new Set(ler('mapa-turismo-2026').municipios || []);
 
   const regPorId = new Map(regioes.map((r) => [r.id, r]));
   const terrPorCidade = new Map(redeParana.cidades.map((c) => [c.nome, c.territorio]));

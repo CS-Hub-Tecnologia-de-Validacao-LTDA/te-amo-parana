@@ -15,13 +15,13 @@
 | Fichas com data real de conferência (`conferidoEm`) | **126** | `atrativos-detalhes.json` (PRs #21–#45) |
 | Fichas com confirmação institucional (`confirmadoPor`) | **6** | `atrativos-detalhes.json` + `/quem-ajuda/` |
 | Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
-| Referências acadêmicas | **2.117** (`1.276 pronto`, `13 restricao`, `630 complementar`, `198 conferir`, `918` pri A, `212` nc) | `src/data/eixos-escola.json` |
+| Referências acadêmicas | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`, `918` pri A, `212` nc) | `src/data/eixos-escola.json` |
 | Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
 | Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
 | Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
 | Conjuntos de dados abertos (CC BY 4.0) | **4 arquivos** (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv`) | `/dados/` + `scripts/dados-abertos.mjs` |
-| Eixos / territórios turísticos / NREs mapeados | **9 / 18 (399/399) / 32 (399/399)** | `territorios-oficiais.json` + `nre-municipios.json` |
-| Mapa do Turismo Brasileiro 2026 (PR) | **166 municípios** | `docs/planejamento/dados/mapa-turismo-2026.json` |
+| Eixos / territórios turísticos / NREs mapeados | **9 / 18 (399/399) / 32 (399/399)** | `src/data/territorios-oficiais.json` + `src/data/nre-municipios.json` |
+| Mapa do Turismo Brasileiro 2026 (PR) | **166 municípios** | `src/data/mapa-turismo-2026.json` |
 | "Minha cidade" | **399 municípios** | `src/components/MinhaCidade.ts` |
 
 ## Qualidade dos dados (15/12/2026)
@@ -45,14 +45,16 @@ Leitura feita na `main` `99622f8`. Plano em [13-qualidade-dos-dados.md](13-quali
 - Hubs estaduais: `/`, `/lugares/`, `/passeios/`, `/bussola/`, `/atlas/`, `/escola/`, `/festas/`, `/dados/`, `/quem-ajuda/`, `/acessibilidade/`, `/agenda-2030/`, `/sobre/`, `/en/`, `/es/`.
 - 381 páginas `/cidade/<slug>/` (com território oficial SETU, NRE oficial SEED-PR, selo Mapa do Turismo 2026 quando aplicável, linhas temáticas, bloco *"Para levar a turma"*, festas da cidade, folhas A4 imprimíveis com mapa SVG + QR e link *"Sugerir correção"*).
 - 322 fichas `/lugar/<id>/`, 26 rotas imprimíveis `/passeios/<id>/`, 9 eixos `/eixo/<id>/` (com sequência geográfica leste → oeste), 18 territórios `/territorio/<slug>/`, 10 aulas `/aula/<id>/`, 5 cadernos `/quarto-ano/<slug>/`, 112 páginas `/en/` e `/es/`.
-- Índice de busca global `dist/busca.json` (`2.336 itens`, `184,1 KB gz`).
+- Índice de busca global `dist/busca.json` (`2.336 itens`, `183,8 KB gz`).
 
 ## Como testar
 
-- `pnpm typecheck` (`tsc --noEmit`)
-- `pnpm test` (`75/75` testes unitários em `tests/`)
-- `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca e sitemaps)
-- `pnpm test:seo` (`9/9` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
+- `pnpm check` — executa toda a cadeia abaixo em sequência:
+  - `pnpm typecheck` (`tsc --noEmit`)
+  - `pnpm test` (`86/86` testes unitários em `tests/`)
+  - `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca, eixos sob demanda e sitemaps)
+  - `pnpm test:seo` (`10/10` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
+- `pnpm links:check` — checagem manual de links externos (`scripts/conferir-links.mjs`, fora do CI).
 - O CI `verificar` executa toda a cadeia acima em cada PR. Publicação automática pela Cloudflare Pages ao mesclar na `main`.
 - No ar: `https://ncs.org.br/te-amo-parana/`.
 

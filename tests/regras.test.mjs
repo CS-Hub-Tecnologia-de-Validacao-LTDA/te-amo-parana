@@ -188,8 +188,8 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
 
 test('Frente 01 (passo 2) e Frente 03 (passo 2): territorios-oficiais.json e nre-municipios.json cobrem 399/399 municípios', () => {
   const municipios = new Set(lerJson('src/data/municipios.json').map((m) => m.nome));
-  const terr = lerJson('docs/planejamento/dados/territorios-oficiais.json');
-  const nres = lerJson('docs/planejamento/dados/nre-municipios.json');
+  const terr = lerJson('src/data/territorios-oficiais.json');
+  const nres = lerJson('src/data/nre-municipios.json');
   const rede = lerJson('src/data/rede-parana.json');
   const terrValidos = new Set(rede.territorios.map((t) => t.nome));
   assert.equal(Object.keys(terr.municipios).length, 399);
@@ -210,7 +210,7 @@ test('Frente 02 (passo 4): nenhuma cidade do nível principal tem menos de 2 tra
 });
 
 test('Frente 10 (passo 11): lista oficial do Mapa do Turismo Brasileiro 2026 tem 166 municípios válidos do Paraná', () => {
-  const mapa = lerJson('docs/planejamento/dados/mapa-turismo-2026.json');
+  const mapa = lerJson('src/data/mapa-turismo-2026.json');
   const municipios = new Set(lerJson('src/data/municipios.json').map((m) => m.nome));
   assert.equal(mapa.municipios.length, 166);
   for (const nome of mapa.municipios) {
@@ -337,7 +337,7 @@ test('H7: Regra 8 trilíngue em scripts/, sem URLs duplicadas na mesma cidade, l
 
   // 3. Coerência territorial em rede-parana.json (cidadesDaRede <= municipiosNaPagina e soma estadual = 399)
   const rede = lerJson('src/data/rede-parana.json');
-  const terrOficiais = lerJson('docs/planejamento/dados/territorios-oficiais.json');
+  const terrOficiais = lerJson('src/data/territorios-oficiais.json');
   const contagemOficial = new Map();
   for (const nomeTerr of Object.values(terrOficiais.municipios)) {
     contagemOficial.set(nomeTerr, (contagemOficial.get(nomeTerr) || 0) + 1);

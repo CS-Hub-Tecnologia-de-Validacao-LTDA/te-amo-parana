@@ -1,6 +1,6 @@
 # Norte do Te Amo Paraná
 
-Versão de 14/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
+Versão de 15/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
 
 ## Em uma frase
 

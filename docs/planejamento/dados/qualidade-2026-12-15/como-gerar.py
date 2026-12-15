@@ -6,8 +6,8 @@ os.makedirs(OUT,exist_ok=True)
 e=json.load(open(R+'src/data/eixos-escola.json'))['porCidade']
 rede=json.load(open(R+'src/data/rede-parana.json'))['cidades']
 lei=json.load(open(R+'src/data/leituras-cidades.json'))
-mt=set(json.load(open(R+'docs/planejamento/dados/mapa-turismo-2026.json'))['municipios'])
-nre=json.load(open(R+'docs/planejamento/dados/nre-municipios.json'))['municipios']
+mt=set(json.load(open(R+'src/data/mapa-turismo-2026.json'))['municipios'])
+nre=json.load(open(R+'src/data/nre-municipios.json'))['municipios']
 sedes=set(re.sub(r'^NRE ','',v['nre']) for v in nre.values())
 def norm(s): return unicodedata.normalize('NFKD',s or '').encode('ascii','ignore').decode().lower()
 ibge=lambda w:'ibge.gov.br' in (w.get('u') or '')

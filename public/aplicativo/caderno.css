@@ -1,4 +1,4 @@
-@font-face{font-family:Caveat;src:url(/fontes/caveat.woff) format('woff');font-display:swap}
+@font-face{font-family:Caveat;src:url(/te-amo-parana/fontes/caveat.woff) format('woff');font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;background:#fff2db;color:#0b3d34;font:1.16rem/1.55 Georgia,serif;overflow-wrap:anywhere}
 header{background:#0b3d34;color:#fff2db}

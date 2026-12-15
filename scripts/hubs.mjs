@@ -79,10 +79,10 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   const eixosEscola = ler('eixos-escola');
   const municipios = ler('municipios');
   const festas = ler('festas');
-  const mapaTurismoRaw = JSON.parse(readFileSync('docs/planejamento/dados/mapa-turismo-2026.json', 'utf8'));
+  const mapaTurismoRaw = ler('mapa-turismo-2026');
   const mapaTurismoSet = new Set(mapaTurismoRaw.municipios || []);
-  const terrOficiais = JSON.parse(readFileSync('docs/planejamento/dados/territorios-oficiais.json', 'utf8')).municipios;
-  const nreMunicipios = JSON.parse(readFileSync('docs/planejamento/dados/nre-municipios.json', 'utf8')).municipios || {};
+  const terrOficiais = ler('territorios-oficiais').municipios;
+  const nreMunicipios = ler('nre-municipios').municipios || {};
   const festasPorCidade = new Map();
   for (const f of festas) {
     if (!festasPorCidade.has(f.cidade)) festasPorCidade.set(f.cidade, []);
