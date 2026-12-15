@@ -6,6 +6,7 @@ import { lugaresDaEdicao } from './lugares.mjs';
 import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
 import { gerarHubs } from './hubs.mjs';
+import { gerarIndiceBusca } from './indice-busca.mjs';
 import { imprimir } from './gravura.mjs';
 import {
   BASE,
@@ -251,4 +252,5 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 `,
 );
 
-console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais) e ${fotos.size} fotos em sitemap-imagens.xml em ${local}`);
+const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais), ${fotos.size} fotos e índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''}) em ${local}`);

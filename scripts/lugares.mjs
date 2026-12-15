@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { memoriaDaFicha } from '../src/lib/memoria.ts';
-import { formatarAcessibilidadeTexto } from '../src/lib/acessibilidadeLocal.ts';
+import { formatarAcessibilidadeTexto, temInfoAcessibilidadeComFonte } from '../src/lib/acessibilidadeLocal.ts';
 import { bussola, cidadeSlug } from './bussola.mjs';
 import { paisagem } from './paisagem.mjs';
 import { posicao, prancha } from './cartografia.mjs';
@@ -205,31 +205,58 @@ export async function lugaresDaEdicao(ctx) {
     });
     await publicar('lugar', id, 'Lugares  /  ' + (a.cidade || local), a.nome, a.resumo, a.cidade || 'Paraná', f, { html, estilo, chamada: titulo, jsonLd });
   }
-  await indice({ lista, local, outra, h, estilo, publicar });
+  await indice({ lista, ler, local, outra, h, estilo, publicar });
   await bussola(ctx, lista, gravuras);
 }
 
-async function indice({ lista, local, outra, h, estilo, publicar }) {
+async function indice({ lista, ler, local, outra, h, estilo, publicar }) {
   const grupos = [...new Set(lista.map(t => t.regiao))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  const regioes = ler('regioes');
+  const regPorId = new Map(regioes.map(r => [r.id, r]));
+  const rede = ler('rede-parana');
+  const terrPorCidade = new Map(rede.cidades.map(c => [c.nome, c.territorio]));
+  const territorios = [...new Set(lista.map(t => terrPorCidade.get(t.a.cidade)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  const categorias = [...new Set(lista.map(t => t.categoria))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  const momentos = [
+    ['gratuito', 'Gratuito'],
+    ['domingo', 'Domingo'],
+    ['criancas', 'Com crianças'],
+    ['chuva', 'Dia de chuva'],
+    ['por-do-sol', 'Pôr do sol'],
+    ['noite', 'À noite'],
+  ];
   const tema = local === 'Londrina' ? 'aterro-igapo' : 'pg-buraco-do-padre';
   const titulo = 'Lugares de ' + (local === 'Londrina' ? local : 'todo o Paraná');
-  const descricao = `${lista.length} lugares em 108 cidades e 9 eixos do Paraná para ler e visitar. Atlas gratuito da Simprax cedido à NCS.`;
+  const descricao = `${lista.length} lugares em ${new Set(lista.map(t => t.a.cidade)).size} cidades e ${regioes.length} eixos do Paraná para ler e visitar. Atlas gratuito da Simprax cedido à NCS.`;
   const html = `<main id="edicao" class="retrato rt-indice" data-lugares>
     <nav class="rt-topo" aria-label="Navegação dos lugares"><a href="${BASE}/">← Te Amo ${local}</a>${outra}</nav>
     <header><span class="rt-num">${lista.length} histórias <i></i> Índice</span>
       <h1>${titulo}</h1>
       <a class="ir-bussola" href="${BASE}/bussola/">Escolher pelo ponto de partida →</a>
-      <form hidden role="search">
-        <label>O que você procura?<input type="search" placeholder="Nome, região ou tema" maxlength="90"></label>
-        <label>Região<select><option value="">Todas</option>${grupos.map(g => `<option>${h(g)}</option>`).join('')}</select></label>
+      <form hidden role="search" aria-label="Filtrar lugares do Paraná">
+        <label>O que você procura?<input type="search" name="busca" placeholder="Nome, cidade, eixo ou tema" maxlength="90"></label>
+        <label>Eixo<select name="eixo"><option value="">Todos os eixos</option>${regioes.map(r => `<option value="${r.eixoNumero || ''}">${h(r.nomeCurto)}</option>`).join('')}</select></label>
+        <label>Território<select name="territorio"><option value="">Todos os territórios</option>${territorios.map(t => `<option value="${h(t)}">${h(t)}</option>`).join('')}</select></label>
+        <label>Categoria<select name="categoria"><option value="">Todas</option>${categorias.map(c => `<option value="${h(c)}">${h(c)}</option>`).join('')}</select></label>
+        <label>Momento<select name="momento"><option value="">Qualquer momento</option>${momentos.map(([id, rot]) => `<option value="${id}">${rot}</option>`).join('')}</select></label>
+        <div class="rt-chips-filtro" role="group" aria-label="Filtros rápidos">
+          <button type="button" data-filtro-gratuito aria-pressed="false">Acesso gratuito</button>
+          <button type="button" data-filtro-acessibilidade aria-pressed="false">Com informação de acessibilidade</button>
+        </div>
         <button type="reset">Limpar</button>
       </form>
-      <div><span role="status"></span><button data-sortear hidden>Abrir ao acaso →</button></div>
+      <div><span role="status" aria-live="polite"></span><button data-sortear hidden>Abrir ao acaso →</button></div>
     </header>
     ${grupos.map(g => `<section data-grupo="${h(g)}"><h2>${h(g)}</h2>
-      ${lista.filter(t => t.regiao === g).sort((a, b) => ((a.a.cidade || '') + a.titulo).localeCompare((b.a.cidade || '') + b.titulo, 'pt-BR')).map(t => `<a href="${endereco(t.id)}" data-nome="${h(t.a.nome + ' ' + t.categoria + ' ' + (t.a.cidade || local))}">
+      ${lista.filter(t => t.regiao === g).sort((a, b) => ((a.a.cidade || '') + a.titulo).localeCompare((b.a.cidade || '') + b.titulo, 'pt-BR')).map(t => {
+        const eixoNum = regPorId.get(t.a.regiao)?.eixoNumero || '';
+        const terr = terrPorCidade.get(t.a.cidade) || '';
+        const gratuito = t.a.acesso === 'Gratuito' ? '1' : '0';
+        const temAcess = temInfoAcessibilidadeComFonte(t.d) ? '1' : '0';
+        return `<a href="${endereco(t.id)}" data-nome="${h(t.a.nome + ' ' + t.categoria + ' ' + (t.a.cidade || local) + ' ' + terr)}" data-eixo="${eixoNum}" data-territorio="${h(terr)}" data-categoria="${h(t.categoria)}" data-gratuito="${gratuito}" data-momentos="${h((t.a.momentos || []).join(','))}" data-acessibilidade="${temAcess}">
         <span>${h(t.a.cidade || t.categoria)}</span><strong>${h(t.titulo)}</strong>
-        <small>${t.estudo ? 'Só leitura' : t.fotosAqui.length ? num(t.fotosAqui.length) + ' ' + (t.fotosAqui.length === 1 ? 'imagem' : 'imagens') : h(t.categoria)}</small>${seta}</a>`).join('')}
+        <small>${t.estudo ? 'Só leitura' : t.fotosAqui.length ? num(t.fotosAqui.length) + ' ' + (t.fotosAqui.length === 1 ? 'imagem' : 'imagens') : h(t.categoria)}</small>${seta}</a>`;
+      }).join('')}
     </section>`).join('')}
     <footer><a href="${BASE}/atlas/">Atlas de fotos</a><a href="${BASE}/passeios/">Passeios</a><a href="${BASE}/escola/">Para a escola</a><a href="${BASE}/sobre/">Sobre &amp; NCS</a>${outra}</footer>
     ${rodapeInstitucionalHtml(false)}

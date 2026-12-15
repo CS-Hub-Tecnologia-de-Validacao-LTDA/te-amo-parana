@@ -109,6 +109,9 @@
 .rt-indice input,.rt-indice select{border:1px solid;border-radius:0;color:inherit;background:#fffaea;font:inherit;padding:.8rem;min-width:0;width:100%}
 .rt-indice label:first-child{flex:2}
 #edicao.rt-indice button{min-height:48px;padding:0 .75rem;text-decoration:underline}
+.rt-chips-filtro{display:flex;flex-wrap:wrap;gap:.5rem;width:100%}
+#edicao.rt-indice .rt-chips-filtro button{min-height:40px;padding:.35rem .85rem;border:1px solid var(--capa);border-radius:999px;text-decoration:none;font:600 .85rem/1.2 system-ui,sans-serif}
+#edicao.rt-indice .rt-chips-filtro button[aria-pressed=true]{background:var(--capa);color:var(--linho)}
 #edicao.rt-indice [data-sortear]{font:600 1.7rem var(--mao);color:var(--acento);text-decoration:none}
 .rt-indice section{margin:3em 0}
 #edicao.rt-indice section h2{margin-bottom:1em;color:var(--acento)}

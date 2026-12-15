@@ -1,6 +1,6 @@
 # 08 · Busca e filtros
 
-Estado: planejada.
+Estado: concluída em 14/12/2026 (PR #58 — índice `dist/busca.json` no build com particionamento automático acima de 400 KB gz, busca global única no topo com carregamento sob demanda, teclado e sugestões para "Minha cidade", filtros compartilháveis por URL em `/lugares/`, chip "Com informação de acessibilidade" no mapa e em `/lugares/`, filtros de linha/tipo/ano no acervo escolar e `tests/busca.test.mjs`).
 
 ## Objetivo
 

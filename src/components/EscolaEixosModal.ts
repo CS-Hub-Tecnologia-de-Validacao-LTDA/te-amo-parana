@@ -143,6 +143,9 @@ export class EscolaEixosModal {
   private nivelAtivo: 'fundamental' | 'medio' = 'fundamental';
   private cidadeFiltro = 'todas';
   private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'todos';
+  private linhaFiltro = 'todas';
+  private tipoFiltro = 'todos';
+  private anoFiltro = 'todos';
   private buscaAcervo = '';
 
   constructor(
@@ -427,6 +430,21 @@ export class EscolaEixosModal {
       const temRecorteOeste = Boolean(DADOS.porCidade['Oeste do Paraná']);
       const c = DADOS.resumoContagens;
 
+      const todasLinhas = [...new Set(Object.values(DADOS.porCidade).flat().map((i) => i.l).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+      const extrairAno = (cr: string): string => {
+        const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(cr);
+        return m ? m[1] : '';
+      };
+      const detectarTipo = (cr: string): string => {
+        const s = cr.toLowerCase();
+        if (/tese|doutorad/.test(s)) return 'tese';
+        if (/disserta[çc][ãa]o|mestrad/.test(s)) return 'dissertacao';
+        if (/tcc|gradua[çc][ãa]o|conclus[ãa]o de curso|monografia/.test(s)) return 'tcc';
+        if (/ibge|inpi|iphan|cpc|decreto|lei |secretaria/.test(s)) return 'oficial';
+        return 'artigo';
+      };
+      const todosAnos = [...new Set(Object.values(DADOS.porCidade).flat().map((i) => extrairAno(i.cr)).filter(Boolean))].sort((a, b) => b.localeCompare(a));
+
       body.innerHTML = `
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
@@ -473,6 +491,31 @@ export class EscolaEixosModal {
                 <option value="todos" ${this.situacaoFiltro === 'todos' ? 'selected' : ''}>Todos (${c.total})</option>
               </select>
             </label>
+            <label>
+              <span>Linha temática</span>
+              <select id="escola-linha-select">
+                <option value="todas" ${this.linhaFiltro === 'todas' ? 'selected' : ''}>Todas as linhas</option>
+                ${todasLinhas.map((l) => `<option value="${escapeHtml(l)}" ${this.linhaFiltro === l ? 'selected' : ''}>${escapeHtml(l)}</option>`).join('')}
+              </select>
+            </label>
+            <label>
+              <span>Tipo</span>
+              <select id="escola-tipo-select">
+                <option value="todos" ${this.tipoFiltro === 'todos' ? 'selected' : ''}>Todos os tipos</option>
+                <option value="tese" ${this.tipoFiltro === 'tese' ? 'selected' : ''}>Tese</option>
+                <option value="dissertacao" ${this.tipoFiltro === 'dissertacao' ? 'selected' : ''}>Dissertação</option>
+                <option value="artigo" ${this.tipoFiltro === 'artigo' ? 'selected' : ''}>Artigo / livro</option>
+                <option value="tcc" ${this.tipoFiltro === 'tcc' ? 'selected' : ''}>TCC / graduação</option>
+                <option value="oficial" ${this.tipoFiltro === 'oficial' ? 'selected' : ''}>Documento oficial / IBGE</option>
+              </select>
+            </label>
+            <label>
+              <span>Ano</span>
+              <select id="escola-ano-select">
+                <option value="todos" ${this.anoFiltro === 'todos' ? 'selected' : ''}>Todos os anos</option>
+                ${todosAnos.map((a) => `<option value="${a}" ${this.anoFiltro === a ? 'selected' : ''}>${a}</option>`).join('')}
+              </select>
+            </label>
             <label class="escola-busca-wrap">
               <span>Buscar tema, autor ou ponto</span>
               <input type="search" id="escola-busca-input" placeholder="Ex.: Congada, café, Kaingang..." value="${escapeHtml(this.buscaAcervo)}" />
@@ -499,6 +542,9 @@ export class EscolaEixosModal {
             if (this.situacaoFiltro === 'prontos' && item.s !== 'pronto' && item.s !== 'restricao') continue;
             if (this.situacaoFiltro === 'complementar' && item.s !== 'complementar') continue;
             if (this.situacaoFiltro === 'conferir' && item.s !== 'conferir') continue;
+            if (this.linhaFiltro !== 'todas' && item.l !== this.linhaFiltro) continue;
+            if (this.tipoFiltro !== 'todos' && detectarTipo(item.cr) !== this.tipoFiltro) continue;
+            if (this.anoFiltro !== 'todos' && extrairAno(item.cr) !== this.anoFiltro) continue;
             if (!termos.every((t) => obterIndiceBuscaItem(cid, item).includes(t))) continue;
             pares.push({ cidade: cid, item });
           }
@@ -578,6 +624,18 @@ export class EscolaEixosModal {
       });
       body.querySelector<HTMLSelectElement>('#escola-sit-select')?.addEventListener('change', (ev) => {
         this.situacaoFiltro = (ev.currentTarget as HTMLSelectElement).value as typeof this.situacaoFiltro;
+        renderLista();
+      });
+      body.querySelector<HTMLSelectElement>('#escola-linha-select')?.addEventListener('change', (ev) => {
+        this.linhaFiltro = (ev.currentTarget as HTMLSelectElement).value;
+        renderLista();
+      });
+      body.querySelector<HTMLSelectElement>('#escola-tipo-select')?.addEventListener('change', (ev) => {
+        this.tipoFiltro = (ev.currentTarget as HTMLSelectElement).value;
+        renderLista();
+      });
+      body.querySelector<HTMLSelectElement>('#escola-ano-select')?.addEventListener('change', (ev) => {
+        this.anoFiltro = (ev.currentTarget as HTMLSelectElement).value;
         renderLista();
       });
       let buscaTimer: number | undefined;

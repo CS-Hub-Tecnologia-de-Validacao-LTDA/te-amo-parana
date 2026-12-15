@@ -44,6 +44,7 @@ import {
 } from './data/catalogo';
 import { distanciaKm, formatarDistancia } from './lib/geo';
 import { escapeHtml } from './lib/html';
+import { temInfoAcessibilidadeComFonte } from './lib/acessibilidadeLocal';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
 import { alternarCarimbo, carregarPassaporte, dataRegistro, IDS_LEITURA } from './lib/passaporte';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
@@ -58,6 +59,7 @@ interface EstadoApp {
   categoriaAtiva: CategoriaId | 'todas';
   regiaoAtiva: RegiaoId | 'todas';
   momentoAtivo: MomentoTag | 'todos';
+  comInfoAcessibilidade: boolean;
   ordenarPorDistancia: boolean;
   coordsUsuario: [number, number] | null;
   roteiroAtivoId: string | null;
@@ -86,6 +88,7 @@ const estado: EstadoApp = {
   categoriaAtiva: 'todas',
   regiaoAtiva: 'todas',
   momentoAtivo: 'todos',
+  comInfoAcessibilidade: false,
   ordenarPorDistancia: false,
   coordsUsuario: null,
   roteiroAtivoId: null,
@@ -498,6 +501,19 @@ function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
   return saida;
 }
 
+let idsComInfoAcessibilidade: Set<string> | null = null;
+async function carregarIdsInfoAcessibilidade(): Promise<Set<string>> {
+  if (idsComInfoAcessibilidade) return idsComInfoAcessibilidade;
+  const mod = await import('./data/atrativos-detalhes.json');
+  const det = (mod.default || mod) as Record<string, { acessibilidade?: unknown; acessibilidadeFonte?: string }>;
+  idsComInfoAcessibilidade = new Set(
+    Object.entries(det)
+      .filter(([, d]) => temInfoAcessibilidadeComFonte(d as never))
+      .map(([id]) => id),
+  );
+  return idsComInfoAcessibilidade;
+}
+
 function filtrarAtrativos(): Atrativo[] {
   const termo = normalizarTexto(estado.busca.trim());
   const notas = new Map<string, number>();
@@ -506,6 +522,7 @@ function filtrarAtrativos(): Atrativo[] {
     if (estado.categoriaAtiva !== 'todas' && a.categoria !== estado.categoriaAtiva) return false;
     if (estado.regiaoAtiva !== 'todas' && a.regiao !== estado.regiaoAtiva) return false;
     if (estado.momentoAtivo !== 'todos' && !a.momentos.includes(estado.momentoAtivo)) return false;
+    if (estado.comInfoAcessibilidade && idsComInfoAcessibilidade && !idsComInfoAcessibilidade.has(a.id)) return false;
     if (termo) {
       const alvo = INDICE_BUSCA.get(a.id) || '';
       const nota = relevancia([normalizar(a.nome), normalizar(a.nomeCurto)], alvo, termo);
@@ -896,6 +913,9 @@ function atualizarChipsExplorar(): void {
           ${uiIconSvg(m.icone, 13)} ${escapeHtml(m.label)}
         </button>`;
     }).join('')}
+    <button type="button" class="chip-momento ${estado.comInfoAcessibilidade ? 'is-active' : ''}" aria-pressed="${estado.comInfoAcessibilidade}" data-info-acessibilidade>
+      Com informação de acessibilidade
+    </button>
   `;
 
   const regiaoObj = estado.regiaoAtiva !== 'todas' ? REGIOES_POR_ID.get(estado.regiaoAtiva) : null;
@@ -935,6 +955,23 @@ function atualizarChipsExplorar(): void {
       sincronizarMapa();
       atualizarUrl(false);
     });
+  });
+
+  elMom.querySelector('[data-info-acessibilidade]')?.addEventListener('click', () => {
+    const proximo = !estado.comInfoAcessibilidade;
+    if (proximo && !idsComInfoAcessibilidade) {
+      void carregarIdsInfoAcessibilidade().then(() => {
+        estado.comInfoAcessibilidade = true;
+        atualizarChipsExplorar();
+        atualizarListaExplorarSeAtiva();
+        sincronizarMapa();
+      });
+      return;
+    }
+    estado.comInfoAcessibilidade = proximo;
+    atualizarChipsExplorar();
+    atualizarListaExplorarSeAtiva();
+    sincronizarMapa();
   });
 
   elMom.querySelector('[data-ordenar-dist]')?.addEventListener('click', () => {
@@ -978,7 +1015,8 @@ function atualizarListaExplorarSeAtiva(): void {
     estado.ordenarPorDistancia || Boolean(estado.busca.trim()) ||
     estado.categoriaAtiva !== 'todas' ||
     estado.regiaoAtiva !== 'todas' ||
-    estado.momentoAtivo !== 'todos';
+    estado.momentoAtivo !== 'todos' ||
+    estado.comInfoAcessibilidade;
 
   elMeta.innerHTML = `
     <span><strong>${filtrados.length}</strong> ${filtrados.length === 1 ? 'lugar' : 'lugares'}${estado.ordenarPorDistancia ? ' · por proximidade' : ''}</span>
@@ -1048,6 +1086,7 @@ function atualizarListaExplorarSeAtiva(): void {
     estado.categoriaAtiva = 'todas';
     estado.regiaoAtiva = 'todas';
     estado.momentoAtivo = 'todos';
+    estado.comInfoAcessibilidade = false;
     estado.roteiroAtivoId = null;
     renderizarBarraRegioes();
     montarAbaExplorar();
