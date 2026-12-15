@@ -170,6 +170,15 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
   }
 });
 
+test('Frente 02 (passo 4): nenhuma cidade do nível principal tem menos de 2 trabalhos pronto', () => {
+  const rede = lerJson('src/data/rede-parana.json');
+  const eixos = lerJson('src/data/eixos-escola.json');
+  for (const cid of rede.cidades.filter((c) => c.nivel !== 'regional')) {
+    const prontos = (eixos.porCidade[cid.nome] || []).filter((t) => t.s === 'pronto' && t.escopo !== 'regiao');
+    assert.ok(prontos.length >= 2, `Cidade principal ${cid.nome} tem apenas ${prontos.length} trabalhos pronto`);
+  }
+});
+
 test('Frente 10 (passo 11): lista oficial do Mapa do Turismo Brasileiro 2026 tem 166 municípios válidos do Paraná', () => {
   const mapa = lerJson('docs/planejamento/dados/mapa-turismo-2026.json');
   const municipios = new Set(lerJson('src/data/municipios.json').map((m) => m.nome));

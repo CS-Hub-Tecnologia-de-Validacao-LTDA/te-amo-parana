@@ -627,7 +627,7 @@
       "fase": "Fase 4",
       "territorio": "Sul do Paraná",
       "noMapa": true,
-      "trabalhos": 7
+      "trabalhos": 9
     },
     {
       "nome": "Irati",
@@ -717,7 +717,7 @@
       "fase": "Fase 1",
       "territorio": "Norte do Paraná",
       "noMapa": true,
-      "trabalhos": 0
+      "trabalhos": 3
     },
     {
       "nome": "Maringá",
@@ -1338,7 +1338,7 @@
       "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 10
     },
     {
       "nome": "Pinhais",
@@ -1446,7 +1446,7 @@
       "fase": "Depois",
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": true,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Nova Aliança do Ivaí",
