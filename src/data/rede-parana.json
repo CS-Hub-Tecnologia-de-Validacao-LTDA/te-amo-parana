@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1960,
-    "vinculos": 2191,
-    "pronto": 1359,
-    "pesquisas": 1567,
-    "obrasPronto": 1285
+    "trabalhos": 1969,
+    "vinculos": 2200,
+    "pronto": 1368,
+    "pesquisas": 1576,
+    "obrasPronto": 1294
   },
   "eixos": [
     {
@@ -1072,21 +1072,21 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Atalaia",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Colorado",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Doutor Camargo",
@@ -1114,14 +1114,14 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Iguaraçu",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Itaguajé",
@@ -1186,14 +1186,14 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Nossa Senhora das Graças",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Nova Esperança",
@@ -1229,14 +1229,14 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Santo Inácio",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "São Jorge do Ivaí",

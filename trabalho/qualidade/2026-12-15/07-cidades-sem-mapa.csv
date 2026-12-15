@@ -1,8 +1,8 @@
 municipio,nivel,eixo,territorio,trabalhos,mapa_turismo_2026,sede_nre
 Cruzeiro do Iguaçu,principal,6,Vales do Iguaçu,7,sim,não
+Astorga,principal,5,Encantos dos Ipês,6,sim,não
 Iretama,principal,3,"Ecoaventuras, Histórias e Sabores",5,sim,não
 General Carneiro,principal,4,Sul do Paraná,5,sim,não
-Astorga,principal,5,Encantos dos Ipês,5,sim,não
 Mandaguaçu,regional,5,Encantos dos Ipês,5,sim,não
 Tamarana,principal,5,Norte do Paraná,5,sim,não
 Matelândia,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,sim,não
@@ -20,6 +20,7 @@ Altamira do Paraná,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Barbosa Ferraz,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Juranda,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Fernandes Pinheiro,principal,4,Terra dos Pinheirais,4,sim,não
+Iguaraçu,principal,5,Encantos dos Ipês,4,sim,não
 Turvo,principal,5,"Entre Matas, Morros e Rios",4,sim,não
 São Jerônimo da Serra,principal,5,Norte do Paraná,4,sim,não
 Andirá,principal,5,Norte Pioneiro,4,sim,não
@@ -47,7 +48,7 @@ Godoy Moreira,principal,9,Vale do Ivaí,4,sim,não
 Ortigueira,principal,2,Campos Gerais,3,sim,não
 Araruna,principal,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Campina da Lagoa,regional,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
-Iguaraçu,principal,5,Encantos dos Ipês,3,sim,não
+Santa Fé,principal,5,Encantos dos Ipês,3,sim,não
 Nova Tebas,principal,5,"Entre Matas, Morros e Rios",3,sim,não
 Leópolis,principal,5,Norte do Paraná,3,sim,não
 Miraselva,regional,5,Norte do Paraná,3,sim,não
@@ -70,7 +71,6 @@ Califórnia,regional,9,Vale do Ivaí,3,sim,não
 Grandes Rios,principal,9,Vale do Ivaí,3,sim,não
 Kaloré,principal,9,Vale do Ivaí,3,sim,não
 Rio Bom,regional,9,Vale do Ivaí,3,sim,não
-Santa Fé,principal,5,Encantos dos Ipês,2,sim,não
 Pinhalão,principal,5,Norte Pioneiro,2,sim,não
 Iguatu,principal,6,Riquezas do Oeste,2,sim,não
 Bom Jesus do Sul,regional,6,Vales do Iguaçu,2,sim,não
@@ -121,9 +121,13 @@ Cruz Machado,principal,4,Sul do Paraná,4,não,não
 Paula Freitas,principal,4,Sul do Paraná,4,não,não
 Imbituva,principal,4,Terra dos Pinheirais,4,não,não
 Ângulo,regional,5,Encantos dos Ipês,4,não,não
+Atalaia,principal,5,Encantos dos Ipês,4,não,não
+Colorado,principal,5,Encantos dos Ipês,4,não,não
 Doutor Camargo,principal,5,Encantos dos Ipês,4,não,não
 Floraí,principal,5,Encantos dos Ipês,4,não,não
 Floresta,principal,5,Encantos dos Ipês,4,não,não
+Munhoz de Melo,principal,5,Encantos dos Ipês,4,não,não
+Nossa Senhora das Graças,principal,5,Encantos dos Ipês,4,não,não
 Uniflor,principal,5,Encantos dos Ipês,4,não,não
 Cândido de Abreu,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Cantagalo,principal,5,"Entre Matas, Morros e Rios",4,não,não
@@ -176,12 +180,9 @@ Quinta do Sol,principal,3,"Ecoaventuras, Histórias e Sabores",3,não,não
 Rancho Alegre D'Oeste,regional,3,"Ecoaventuras, Histórias e Sabores",3,não,não
 Ubiratã,principal,3,"Ecoaventuras, Histórias e Sabores",3,não,não
 Paulo Frontin,principal,4,Sul do Paraná,3,não,não
-Atalaia,principal,5,Encantos dos Ipês,3,não,não
-Colorado,principal,5,Encantos dos Ipês,3,não,não
+Flórida,principal,5,Encantos dos Ipês,3,não,não
 Itaguajé,regional,5,Encantos dos Ipês,3,não,não
 Itambé,principal,5,Encantos dos Ipês,3,não,não
-Munhoz de Melo,principal,5,Encantos dos Ipês,3,não,não
-Nossa Senhora das Graças,principal,5,Encantos dos Ipês,3,não,não
 Ourizona,regional,5,Encantos dos Ipês,3,não,não
 Paranacity,principal,5,Encantos dos Ipês,3,não,não
 São Jorge do Ivaí,principal,5,Encantos dos Ipês,3,não,não
@@ -237,7 +238,6 @@ Novo Itacolomi,regional,9,Vale do Ivaí,3,não,não
 Curiúva,principal,2,Campos Gerais,2,não,não
 Boa Esperança,principal,3,"Ecoaventuras, Histórias e Sabores",2,não,não
 Guamiranga,principal,4,Terra dos Pinheirais,2,não,não
-Flórida,principal,5,Encantos dos Ipês,2,não,não
 Nova Santa Bárbara,regional,5,Norte do Paraná,2,não,não
 Pitangueiras,regional,5,Norte do Paraná,2,não,não
 Sertaneja,principal,5,Norte do Paraná,2,não,não

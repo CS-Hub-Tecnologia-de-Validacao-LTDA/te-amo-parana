@@ -5,14 +5,14 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Indicador | Valor |
 |---|---:|
 | Cidades na rede (principais + regionais) | **377** (329 + 48) |
-| Referências distintas (obras) / `tipo=pesquisa` | **1960** (**1567** pesquisas) |
-| Vínculos obra×cidade em `eixos-escola.json` | **2191** (4 em recortes regionais) |
+| Referências distintas (obras) / `tipo=pesquisa` | **1969** (**1576** pesquisas) |
+| Vínculos obra×cidade em `eixos-escola.json` | **2200** (4 em recortes regionais) |
 | Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
-| Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **43** (**30** sem reserva) |
-| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **71** (**86** por `tipo=pesquisa`) |
-| Principais com só 1 `pesquisa` própria `pertinencia: lugar` (`09-principais-uma-pesquisa-lugar.csv`; 1/2/3/4/5+) | **86** (86 / 148 / 65 / 20 / 10) |
-| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **238** vínculos (**19** cidades finas; 0 sem `pertinencia`) |
-| Valores distintos de linha temática no acervo (`patrimonio-fe` total / sem `sublinha`) | **9** (727 / 577) |
+| Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **38** (**28** sem reserva) |
+| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **65** (**77** por `tipo=pesquisa`) |
+| Principais com só 1 `pesquisa` própria `pertinencia: lugar` (`09-principais-uma-pesquisa-lugar.csv`; 1/2/3/4/5+) | **77** (77 / 157 / 65 / 20 / 10) |
+| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **242** vínculos (**17** cidades finas; 0 sem `pertinencia`) |
+| Valores distintos de linha temática no acervo (`patrimonio-fe` total / sem `sublinha`) | **9** (730 / 575) |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **0** / 0 |
 | `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **116** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **155** |
