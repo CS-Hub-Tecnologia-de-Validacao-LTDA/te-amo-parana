@@ -89,7 +89,7 @@ async function publicar(
   foto,
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null, ogCompartilhada = false } = {},
 ) {
-  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados'].includes(tipo) && slug === '';
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados', 'como-citar', 'errata'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
   const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');

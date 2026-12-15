@@ -463,7 +463,7 @@ export function jsonLdPaginaSimples({ titulo, descricao, url, tipo = 'WebPage', 
   };
 }
 
-export function jsonLdDataset({ titulo, descricao, url, versao, licencaUrl, arquivos }) {
+export function jsonLdDataset({ titulo, descricao, url, versao, edicao = null, licencaUrl, arquivos }) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -474,8 +474,9 @@ export function jsonLdDataset({ titulo, descricao, url, versao, licencaUrl, arqu
         name: titulo,
         description: normalizarDescricao(descricao),
         url,
-        version: versao,
+        version: edicao ? `${edicao} (${versao})` : versao,
         dateModified: versao,
+        citation: `${SITE_URL}/como-citar/`,
         inLanguage: 'pt-BR',
         license: licencaUrl,
         isAccessibleForFree: true,
@@ -510,6 +511,8 @@ export function rodapeInstitucionalHtml(escuro = false) {
     <div class="hub-rodape-links">
       <a href="${BASE}/sobre/">Sobre o Atlas</a>
       <a href="${BASE}/dados/">Dados abertos</a>
+      <a href="${BASE}/como-citar/">Como citar</a>
+      <a href="${BASE}/errata/">Erratas</a>
       <a href="${BASE}/quem-ajuda/">Quem ajuda</a>
       <a href="${BASE}/acessibilidade/">Acessibilidade</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030 (ODS)</a>

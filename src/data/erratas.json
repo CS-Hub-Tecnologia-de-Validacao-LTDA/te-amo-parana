@@ -1,0 +1,40 @@
+{
+  "politica": "Entra aqui toda correção de crédito, autoria, escopo, licença ou linha temática feita depois que a informação já estava publicada. Correções feitas antes de o lote entrar no ar ficam no registro de conferência do repositório.",
+  "itens": [
+    {
+      "data": "2026-12-15",
+      "pr": 133,
+      "tipo": "credito",
+      "cidades": ["Boa Vista da Aparecida", "Douradina", "Quedas do Iguaçu", "Santa Isabel do Ivaí", "São Pedro do Ivaí", "Tomazina"],
+      "texto": "Crédito completo, com título, em 20 obras que estavam sem o título. Autoria completa em Boa Vista da Aparecida, Douradina, Quedas do Iguaçu, Santa Isabel do Ivaí e São Pedro do Ivaí, e título literal em Tomazina."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 133,
+      "tipo": "escopo",
+      "cidades": ["Janiópolis"],
+      "texto": "A pesquisa de Pericinoto e Colavite sobre a bacia do rio Riozinho passou de municipal para regional, porque estuda a bacia em Janiópolis, Farol, Boa Esperança e Mamborê."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 133,
+      "tipo": "licenca",
+      "cidades": ["Catanduvas", "Conselheiro Mairinck", "Engenheiro Beltrão", "Itaúna do Sul", "Juranda", "Quedas do Iguaçu"],
+      "texto": "Seis obras passaram a ter a marca de uso não comercial, como declaram as fontes."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 133,
+      "tipo": "linha",
+      "cidades": ["Catanduvas"],
+      "texto": "O trabalho sobre a guerra de trincheiras de 1924 e 1925 passou da linha de patrimônio e fé para a de memória política e conflitos."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 145,
+      "tipo": "escopo",
+      "cidades": ["Marquinho"],
+      "texto": "Duas pesquisas de Henkemeier (2015 e 2018) passaram de municipais para regionais, porque os ensaios foram feitos também em Marechal Cândido Rondon e, na de 2018, em Mundo Novo (MS)."
+    }
+  ]
+}

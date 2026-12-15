@@ -1,0 +1,28 @@
+# Metadados de citação do Te Amo Paraná. Autoria e editora em aberto (decisão D19):
+# até o Guilherme decidir, valem as duas organizações que o site já usa ao citar os dados.
+cff-version: 1.2.0
+message: "Se usar estes dados ou este código, cite como abaixo. Cite também a obra original de cada pesquisa pelos seus autores."
+type: dataset
+title: "Te Amo Paraná: atlas cultural e turístico do Paraná"
+version: "2026.12"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+url: "https://ncs.org.br/te-amo-parana/"
+repository-code: "https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana"
+abstract: >-
+  Atlas escolar e turístico que liga os municípios do Paraná às pesquisas
+  acadêmicas e fontes públicas sobre cada um, com crédito aos autores,
+  pertinência declarada e conjunto de dados aberto em CSV e GeoJSON.
+keywords:
+  - Paraná
+  - educação
+  - patrimônio cultural
+  - turismo pedagógico
+  - dados abertos
+  - estudo do meio
+authors:
+  - name: "Nossa Comunidade Sustentável (NCS)"
+    city: Londrina
+    region: PR
+    country: BR
+  - name: "Simprax"

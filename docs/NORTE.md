@@ -16,7 +16,7 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
    - **nível principal**: a cidade entra pelas pesquisas feitas sobre ela (2 ou mais trabalhos `pronto`, pelo menos um que não seja o IBGE);
    - **segundo nível**: a cidade que ainda não tem isso entra pelas pesquisas da sua região, com aviso claro na página. "Segundo nível". Regras em [planejamento/01b-segundo-nivel.md](planejamento/01b-segundo-nivel.md).
 4. **Como uma cidade entra.** Pela pesquisa, nunca pelo mapa. "Entrar pelas pesquisas". Lugar no mapa é um extra que vem depois, em PR separado, só com fonte e ponto confiável.
-5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 24 regras estão em [planejamento/regras.md](planejamento/regras.md).
+5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 25 regras estão em [planejamento/regras.md](planejamento/regras.md).
 6. **Ambição.** "Vamos superar o que tem de melhor no estado hoje. Em todos os aspectos." Cada aspecto tem número de hoje, meta e forma de medir no [placar](planejamento/placar.md), incluindo onde ainda estamos atrás.
 7. **Como o trabalho anda.** O plano fica versionado neste repositório, e a execução em escala fica com o Guilherme: "em vez de você implementar, faz os planejamentos e deixa isso versionado no repositório". A ordem das frentes está em [planejamento/README.md](planejamento/README.md).
 8. **Quem é quem.** "Simprax dona da tecnologia. NCS recebe a tecnologia para uso gratuito. Prof. Eliane parceira fundamental." O termo escrito entre Simprax e NCS ainda está em formalização (decisão D11). Nenhuma prefeitura, universidade ou órgão público apoiou ou validou o projeto; o site não afirma parceria com ninguém.
@@ -25,6 +25,8 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 ## Fase atual: profundidade e prova
 
 Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias lidas, a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md). A execução, com escopo, ordem, quadro de tarefas e o pronto de cada PR, começa em [planejamento/14-execucao/README.md](planejamento/14-execucao/README.md). A regra de entrada do item 3 não muda; subir a régua é decisão do Guilherme.
+
+Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): leitura do Claude em 5 fichas antes de mesclar cada lote (regra 25), página de como citar, versão datada dos dados, metadados de DOI prontos para o Guilherme publicar, erratas, rascunho do artigo de metodologia e, no fim, a leitura humana.
 
 ## O que ainda é do Guilherme
 

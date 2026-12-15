@@ -2,7 +2,7 @@
 
 Versão de 15/12/2026. Este é o ponto de entrada para quem executa o plano 14 (o Gemini, a partir de agora). O porquê está em [../14-profundidade-e-prova.md](../14-profundidade-e-prova.md); aqui está o que fazer, em que ordem e como saber que ficou pronto.
 
-Antes da primeira tarefa, leia nesta ordem: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (24 regras), [../decisoes.md](../decisoes.md) e este arquivo inteiro.
+Antes da primeira tarefa, leia nesta ordem: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 regras; a 25 vale para os lotes L5 a L9 e T4.5 a T4.9, ver plano [15](../15-prova-publica.md)), [../decisoes.md](../decisoes.md) e este arquivo inteiro.
 
 ## O Norte em uma linha
 

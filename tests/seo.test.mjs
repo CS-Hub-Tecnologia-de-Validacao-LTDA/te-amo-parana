@@ -147,7 +147,7 @@ test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /rotei
 test('hubs estaduais (377 cidades, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
   assert.equal(redeParana.cidades.length, 377);
   assert.equal(redeParana.territorios.length, 18);
-  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/aula/passeio/']) {
+  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/como-citar/', '/errata/', '/aula/passeio/']) {
     assert.ok(existsSync(`dist${p}index.html`), `Hub ausente: ${p}`);
   }
   const festasHtml = readFileSync('dist/festas/index.html', 'utf8');

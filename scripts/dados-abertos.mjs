@@ -31,6 +31,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   const redeParana = ler('rede-parana');
   const municipios = ler('municipios');
   const eixosEscola = ler('eixos-escola');
+  const edicao = ler('edicao');
 
   const nreMunicipios = ler('nre-municipios').municipios || {};
   const mapaTurismoSet = new Set(ler('mapa-turismo-2026').municipios || []);
@@ -287,12 +288,15 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
 
   writeFileSync(
     `${dadosDir}/versoes.json`,
-    JSON.stringify({ versao, licenca: LICENCA_DADOS_NOME, licencaUrl: LICENCA_DADOS_URL, arquivos, historico }, null, 2) + '\n',
+    JSON.stringify({ versao, edicao: edicao.edicao, edicaoInicio: edicao.inicio, doi: edicao.doi, licenca: LICENCA_DADOS_NOME, licencaUrl: LICENCA_DADOS_URL, arquivos, historico }, null, 2) + '\n',
     'utf8',
   );
 
   return {
     versao,
+    edicao: edicao.edicao,
+    edicaoInicio: edicao.inicio,
+    doi: edicao.doi,
     licenca: LICENCA_DADOS_NOME,
     licencaUrl: LICENCA_DADOS_URL,
     arquivos,
