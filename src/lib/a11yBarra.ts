@@ -1,15 +1,26 @@
 // Barra persistente de acessibilidade (Frente 04, passos 3 e 6 — decisão D3: VLibras sob demanda).
-import { BASE } from './rotas';
-import { safeStorageGet, safeStorageSet } from './html';
+import { BASE } from './rotas.ts';
+import { safeStorageGet, safeStorageSet } from './html.ts';
 
 const CHAVE_STORAGE = 'te-amo-parana-a11y';
+const VLIBRAS_TIMEOUT_MS = 10_000;
 
 export interface PrefsA11y {
   contraste: boolean;
   fonte: 0 | 1 | 2;
 }
 
-let vlibrasCarregado = false;
+type EstadoVLibras = 'idle' | 'loading' | 'ready';
+
+let vlibrasEstado: EstadoVLibras = 'idle';
+
+export function resetarEstadoVLibras(): void {
+  vlibrasEstado = 'idle';
+}
+
+export function obterEstadoVLibras(): EstadoVLibras {
+  return vlibrasEstado;
+}
 
 export function carregarPrefsA11y(): PrefsA11y {
   try {
@@ -36,12 +47,20 @@ export function aplicarPrefsNoDocumento(prefs: PrefsA11y): void {
 }
 
 function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButtonElement): void {
-  if (vlibrasCarregado) {
+  if (vlibrasEstado === 'ready') {
     const acesso = document.querySelector<HTMLElement>('[vw-access-button]');
     acesso?.click();
     return;
   }
-  vlibrasCarregado = true;
+  if (vlibrasEstado === 'loading') return;
+
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    btn.setAttribute('aria-pressed', 'false');
+    if (statusEl) statusEl.textContent = 'Sem conexão no momento para carregar o VLibras.';
+    return;
+  }
+
+  vlibrasEstado = 'loading';
   btn.setAttribute('aria-pressed', 'true');
   if (statusEl) statusEl.textContent = 'Carregando tradutor VLibras sob demanda...';
 
@@ -54,25 +73,61 @@ function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButton
     document.body.appendChild(wrap);
   }
 
+  for (const antigo of document.querySelectorAll('script[data-vlibras-script]')) {
+    antigo.remove();
+  }
+
   const script = document.createElement('script');
+  script.dataset.vlibrasScript = '1';
   script.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
   script.async = true;
+  script.referrerPolicy = 'no-referrer';
+
+  let encerrado = false;
+  const falhar = (mensagem: string) => {
+    if (encerrado) return;
+    encerrado = true;
+    clearTimeout(timer);
+    if (vlibrasEstado !== 'ready') {
+      vlibrasEstado = 'idle';
+      btn.setAttribute('aria-pressed', 'false');
+    }
+    script.remove();
+    if (statusEl) statusEl.textContent = mensagem;
+  };
+
+  const timer = setTimeout(() => {
+    falhar('Tempo esgotado ao carregar o VLibras. Tente novamente.');
+  }, VLIBRAS_TIMEOUT_MS);
+
   script.onload = () => {
+    if (encerrado) return;
+    encerrado = true;
+    clearTimeout(timer);
     try {
       const w = window as unknown as { VLibras?: { Widget: new (url: string) => unknown } };
       if (w.VLibras?.Widget) {
         new w.VLibras.Widget('https://vlibras.gov.br/app');
+        vlibrasEstado = 'ready';
         if (statusEl) statusEl.textContent = 'VLibras carregado. Use o botão azul na lateral direita.';
+      } else {
+        vlibrasEstado = 'idle';
+        btn.setAttribute('aria-pressed', 'false');
+        script.remove();
+        if (statusEl) statusEl.textContent = 'Não foi possível iniciar o VLibras neste navegador.';
       }
     } catch {
+      vlibrasEstado = 'idle';
+      btn.setAttribute('aria-pressed', 'false');
+      script.remove();
       if (statusEl) statusEl.textContent = 'Não foi possível iniciar o VLibras neste navegador.';
     }
   };
+
   script.onerror = () => {
-    vlibrasCarregado = false;
-    btn.setAttribute('aria-pressed', 'false');
-    if (statusEl) statusEl.textContent = 'VLibras indisponível no momento.';
+    falhar('VLibras indisponível no momento.');
   };
+
   document.head.appendChild(script);
 }
 
@@ -116,6 +171,9 @@ export function montarBarraAcessibilidade(): void {
   };
 
   sincronizar();
+
+  if (barra.dataset.a11yLigada === '1') return;
+  barra.dataset.a11yLigada = '1';
 
   btnContraste?.addEventListener('click', () => {
     prefs = { ...prefs, contraste: !prefs.contraste };

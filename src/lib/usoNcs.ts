@@ -36,17 +36,21 @@ export function registrarUsoNcs(evento: EventoUsoNcs, deduplicarChave?: string):
 
   const corpo = JSON.stringify({ evento });
   try {
+    if (typeof fetch === 'function') {
+      void fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain' },
+        body: corpo,
+        keepalive: true,
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+      }).catch(() => {});
+      return;
+    }
     if (typeof navigator.sendBeacon === 'function') {
       const blob = new Blob([corpo], { type: 'text/plain' });
-      if (navigator.sendBeacon(ENDPOINT, blob)) return;
+      navigator.sendBeacon(ENDPOINT, blob);
     }
-    void fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'text/plain' },
-      body: corpo,
-      keepalive: true,
-      credentials: 'omit',
-    }).catch(() => {});
   } catch {
     // Telemetria nunca interrompe a experiência do visitante.
   }

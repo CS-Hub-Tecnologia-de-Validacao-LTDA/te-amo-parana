@@ -43,7 +43,7 @@
 
 ## Material interno fora do repositório (Google Drive)
 
-Pasta *"Team Olondrina — Expansão Paraná"* (somente arquivos novos adicionados — Regra 19):
-- `comparativo-2026-12-15.md` (`1sg110cgIxr4wVC1uM9VHKbXp9Ju7wg-h`): comparativo trimestral com portais do estado + Mapa do Turismo 2026.
-- `contatos-institucionais-2026-12-15.csv` (`1q10RtjAzPYDLCDYJQ1kgdWTAE-5nf1yj`): 399 municípios conferidos nos portais `.pr.gov.br` (313 portais lidos, 182 com e-mail institucional direto, zero e-mails pessoais — Regra 4).
-- `autores-por-cidade-2026-12-15.csv` (`1_JT6iZ9TJMei0991qONrrL2DubMmecP5`): 1.029 trabalhos acadêmicos não-IBGE em 381 cidades para apoio aos convites da Frente 03 (Regra 17).
+Pasta *"Team Olondrina — Expansão Paraná"* (somente arquivos novos adicionados — Regra 19; IDs internos mantidos fora do repositório público pela Regra 4):
+- `comparativo-2026-12-15.md`: comparativo trimestral com portais do estado + Mapa do Turismo 2026.
+- `contatos-institucionais-2026-12-15.csv`: 399 municípios conferidos nos portais `.pr.gov.br` (313 portais lidos, 182 com e-mail institucional direto, zero e-mails pessoais — Regra 4).
+- `autores-por-cidade-2026-12-15.csv`: 1.029 trabalhos acadêmicos não-IBGE em 381 cidades para apoio aos convites da Frente 03 (Regra 17).

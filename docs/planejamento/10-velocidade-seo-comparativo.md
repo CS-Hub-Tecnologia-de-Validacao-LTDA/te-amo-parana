@@ -66,7 +66,7 @@ Ser encontrado antes dos portais oficiais quando alguém procura uma cidade ou u
 
 ## Resumo do comparativo — 15/12/2026
 
-Documento completo salvo no Drive como `comparativo-2026-12-15.md` (`1sg110cgIxr4wVC1uM9VHKbXp9Ju7wg-h`), incluindo os 5 portais que faltaram em 14/12/2026 (Curitiba, Patrimônio Cultural/CPC, Museu Paranaense, Destino Foz e Portal de Londrina) e a base oficial do **Mapa do Turismo Brasileiro 2026** (166 municípios do Paraná em `docs/planejamento/dados/mapa-turismo-2026.json`).
+Documento completo salvo no Drive como `comparativo-2026-12-15.md` (pasta interna do projeto), incluindo os 5 portais que faltaram em 14/12/2026 (Curitiba, Patrimônio Cultural/CPC, Museu Paranaense, Destino Foz e Portal de Londrina) e a base oficial do **Mapa do Turismo Brasileiro 2026** (166 municípios do Paraná em `docs/planejamento/dados/mapa-turismo-2026.json`).
 
 | Dimensão | Te Amo Paraná (15/12/2026) | Referências estaduais e municipais | Quem está melhor |
 |---|---|---|---|

@@ -224,3 +224,33 @@ test('matemática 3D do motor XR: projeção esférica centrada, paralaxe estér
   assert.ok(uvVert.scale[1] > 0.65 && uvVert.scale[1] < 0.7);
   assert.ok(uvVert.offset[1] >= 0 && uvVert.offset[1] < 0.1);
 });
+
+test('segurança de borda, CSP, privacidade e VLibras (H2): sem origem jsDelivr aberta, sem Google Fonts e telemetria sem cookies', () => {
+  const headers = fs.readFileSync(path.join(root, 'public/_headers'), 'utf8');
+  const cspMatch = headers.match(/Content-Security-Policy:\s*(.+)/);
+  assert.ok(cspMatch, 'CSP deve estar presente em public/_headers');
+  const csp = cspMatch[1];
+
+  // Nenhuma diretiva pode liberar a origem genérica cdn.jsdelivr.net sem prefixo exato do VLibras
+  assert.doesNotMatch(csp, /https:\/\/cdn\.jsdelivr\.net(?=[\s;]|$)/, 'CSP não pode liberar origem genérica https://cdn.jsdelivr.net');
+  assert.ok(csp.includes('https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/'), 'CSP deve restringir jsDelivr ao prefixo oficial do VLibras');
+  assert.ok(csp.includes("frame-src 'self' https://vlibras.gov.br"), 'CSP deve declarar frame-src explícito para VLibras');
+  assert.ok(!csp.includes('fonts.googleapis.com') && !csp.includes('fonts.gstatic.com'), 'CSP não deve conceder permissão a Google Fonts');
+  assert.ok(!csp.includes('cloudflareinsights.com'), 'CSP não deve incluir Cloudflare Insights (Decisão D8)');
+  assert.ok(headers.includes('Cross-Origin-Opener-Policy: same-origin'), 'COOP same-origin ausente');
+  assert.ok(headers.includes('/fontes/*') && headers.includes('/busca.json') && headers.includes('/cidade/*'), 'Cache-Control explícito para fontes, busca e rotas SSG ausente');
+
+  const middleware = fs.readFileSync(path.join(root, 'functions/_middleware.js'), 'utf8');
+  assert.ok(middleware.includes('Strict-Transport-Security'), 'Redirect 301 em _middleware.js deve enviar HSTS');
+
+  const mainTs = fs.readFileSync(path.join(root, 'src/main.ts'), 'utf8');
+  assert.ok(!mainTs.includes('fonts.googleapis.com'), 'src/main.ts não deve requisitar Google Fonts');
+
+  const usoNcs = fs.readFileSync(path.join(root, 'src/lib/usoNcs.ts'), 'utf8');
+  assert.ok(usoNcs.includes("credentials: 'omit'") && usoNcs.includes("referrerPolicy: 'no-referrer'"), 'usoNcs.ts deve enviar fetch sem cookies e sem Referer');
+  assert.ok(usoNcs.indexOf('fetch(ENDPOINT') < usoNcs.indexOf('navigator.sendBeacon'), 'usoNcs.ts deve priorizar fetch keepalive antes de sendBeacon');
+
+  const a11yBarra = fs.readFileSync(path.join(root, 'src/lib/a11yBarra.ts'), 'utf8');
+  assert.ok(a11yBarra.includes("script.referrerPolicy = 'no-referrer'"), 'VLibras deve usar referrerPolicy no-referrer');
+  assert.ok(a11yBarra.includes('a11yLigada') && a11yBarra.includes('VLIBRAS_TIMEOUT_MS'), 'a11yBarra.ts deve ter guarda de idempotência e timeout de carga do VLibras');
+});

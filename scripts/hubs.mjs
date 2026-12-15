@@ -666,9 +666,15 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         </div>
       </section>
       <section aria-label="Ética territorial, neutralidade e LGPD">
-        <h2>Ética territorial, neutralidade e LGPD</h2>
+        <h2>Ética territorial, neutralidade e privacidade (LGPD/ECA)</h2>
         <p>O Te Amo Paraná é gratuito, sem anúncios, sem ranking pago e sem coleta de dados pessoais. Terras indígenas, comunidades quilombolas, comunidades faxinalenses, sítios arqueológicos vulneráveis e áreas particulares operam em <strong>modo leitura</strong>, sem publicação de coordenadas de acesso.</p>
-        <p>Para prestação de contas no <a href="${NCS_URL}relato-de-impacto">Relato de Impacto da NCS</a>, o atlas registra apenas contagens agregadas de eventos de uso no próprio domínio <code>ncs.org.br</code>, sem cookies, sem contas e sem armazenamento de endereço IP.</p>
+        <p>Para prestação de contas no <a href="${NCS_URL}relato-de-impacto">Relato de Impacto da NCS</a>, a edição web registra apenas contagens agregadas de eventos de uso no próprio domínio <code>ncs.org.br</code>, enviadas sem cookies e sem <code>Referer</code>, sem contas e sem armazenamento de endereço IP.</p>
+        <ul class="hub-lista">
+          <li><strong>Preferências no seu navegador</strong><span>Alto contraste, tamanho de fonte, carimbos do Passaporte e estado do caderno escolar ficam salvos localmente em <code>localStorage</code>/<code>sessionStorage</code> do próprio aparelho e nunca são enviados a servidores.</span></li>
+          <li><strong>Localização sob clique</strong><span>A função <em>Perto de mim</em> usa a API de geolocalização do navegador apenas quando você clica e calcula distâncias localmente no aparelho.</span></li>
+          <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap/OpenStreetMap) e as mídias abertas 360° (Wikimedia) só são requisitados quando você abre o recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
+          <li><strong>Proteção a crianças e adolescentes (ECA)</strong><span>Produções escolares, cartões-postais e sugestões de correção dispensam cadastro; orientamos nunca inserir nomes completos, contatos particulares ou imagens de menores.</span></li>
+        </ul>
       </section>
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
