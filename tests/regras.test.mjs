@@ -11,6 +11,7 @@ import {
   tituloSeoCidade,
 } from '../src/lib/segundoNivel.ts';
 import { classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
+import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -465,6 +466,27 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
   for (const [cid, teto] of Object.entries(EXCECOES_LINKS_RUINS_PRONTO)) {
     assert.equal(ruinsPorCidade[cid] || 0, teto, `Atualize EXCECOES_LINKS_RUINS_PRONTO para ${cid}`);
   }
+});
+
+test('13c P2: selecionarPesquisaParaAula escolhe pesquisa pertinente ou usa rótulo do tipo real', () => {
+  // 1. Prefere pesquisa municipal pertinente mesmo quando IBGE vem primeiro
+  const sel1 = selecionarPesquisaParaAula([
+    { tipo: 'dado_oficial', escopo: 'municipio', cr: 'IBGE' },
+    { tipo: 'pesquisa', escopo: 'regiao', cr: 'Regional' },
+    { tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Municipal' },
+  ]);
+  assert.equal(sel1?.item.cr, 'Municipal');
+  assert.equal(sel1?.rotulo, 'Pesquisa para preparar a aula');
+  assert.equal(sel1?.ehPesquisa, true);
+
+  // 2. Nunca rotula pesquisa marcada como coleta ou dado_oficial como "Pesquisa para preparar a aula"
+  const sel2 = selecionarPesquisaParaAula([
+    { tipo: 'dado_oficial', escopo: 'municipio', cr: 'IBGE' },
+    { tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'coleta', cr: 'Coleta técnica' },
+  ]);
+  assert.equal(sel2?.ehPesquisa, false);
+  assert.equal(sel2?.rotulo, rotuloTipoObra('dado_oficial', 'pt'));
+  assert.ok(!/Pesquisa para preparar a aula/i.test(sel2?.rotulo || ''));
 });
 
 

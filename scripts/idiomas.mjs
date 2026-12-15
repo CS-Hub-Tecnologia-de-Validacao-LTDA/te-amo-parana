@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { DEFINICAO_PESQUISA_REGIONAL_EN, DEFINICAO_PESQUISA_REGIONAL_ES } from '../src/lib/segundoNivel.ts';
+import { ehPesquisaParaAula, rotuloTipoObra } from '../src/lib/tipoObra.ts';
 import {
   BASE,
   NCS_ID,
@@ -550,7 +551,16 @@ export async function gerarPaginasIdiomas({
       const urlGps = !estudo && Array.isArray(a.coords)
         ? `https://www.google.com/maps/dir/?api=1&destination=${a.coords[1]},${a.coords[0]}`
         : '';
-      const estudos = (fichaEstudos[a.cidade] || []).slice(0, 4);
+      const acervoCidade = eixosEscola.porCidade?.[a.cidade] || [];
+      const tipoPorUrl = new Map(acervoCidade.filter((x) => x.u).map((x) => [x.u, x]));
+      const tipoPorCr = new Map(acervoCidade.filter((x) => x.cr).map((x) => [x.cr, x]));
+      const estudos = (fichaEstudos[a.cidade] || [])
+        .map((st) => {
+          const ref = (st.u && tipoPorUrl.get(st.u)) || tipoPorCr.get(st.cr);
+          return { ...st, tipo: ref?.tipo || st.tipo, pertinencia: ref?.pertinencia || st.pertinencia };
+        })
+        .sort((x, y) => Number(ehPesquisaParaAula(y)) - Number(ehPesquisaParaAula(x)))
+        .slice(0, 4);
       const acessoTrad = ui.acessoMap[a.acesso] || a.acesso;
       const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`${ui.assuntoCorrecao}: ${a.nome} (${id}) — Te Amo Paraná`)}`;
 
@@ -594,7 +604,7 @@ export async function gerarPaginasIdiomas({
           <h2>${h(ui.lugarEstudosTitulo)}</h2>
           <p>${h(ui.lugarEstudosNota)}</p>
           <ul class="hub-lista">
-            ${estudos.map((st) => `<li lang="pt-BR"><strong>${h(st.cr)}</strong>${st.u ? `<span><a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a></span>` : ''}</li>`).join('')}
+            ${estudos.map((st) => `<li lang="pt-BR"><strong>${h(st.cr)}</strong><span>${st.tipo ? `${h(rotuloTipoObra(st.tipo, lang))}${st.u ? ' · ' : ''}` : ''}${st.u ? `<a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a>` : ''}</span></li>`).join('')}
           </ul>
         </section>` : ''}
         ${rodapeIdioma(lang)}

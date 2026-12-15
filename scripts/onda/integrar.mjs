@@ -3,6 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { TIPOS_OBRA } from '../../src/lib/tipoObra.ts';
+
+export { TIPOS_OBRA };
 
 export const PALAVRAS_PROIBIDAS = [
   /\bauditori[ao]s?\b/i,
@@ -15,15 +18,6 @@ export const PALAVRAS_PROIBIDAS = [
 
 const ESTADOS_VALIDOS = new Set(['pronto', 'complementar', 'restricao', 'conferir']);
 const PRIORIDADES_VALIDAS = new Set(['A', 'B', 'C']);
-export const TIPOS_OBRA = new Set([
-  'pesquisa',
-  'dado_oficial',
-  'poder_publico',
-  'norma',
-  'registro_inpi',
-  'noticia',
-  'editorial_institucional',
-]);
 const ORDEM_ESTADO = { pronto: 0, restricao: 1, complementar: 2, conferir: 3 };
 const ORDEM_PRIO = { A: 0, B: 1, C: 2 };
 

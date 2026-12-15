@@ -360,3 +360,65 @@ test('H7: 100% de dist/**/*.html sem handlers inline on*=, sem <script> inline (
     }
   }
 });
+
+test('P2: bloco "Pesquisa para preparar a aula" e "Pesquisa relacionada" só apontam para pesquisa pertinente', () => {
+  const redeParana = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
+  const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
+  const roteiros = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
+
+  const porUrl = new Map();
+  for (const lista of Object.values(eixos.porCidade || {})) {
+    for (const it of lista) {
+      if (it.u) {
+        if (!porUrl.has(it.u)) porUrl.set(it.u, []);
+        porUrl.get(it.u).push(it);
+      }
+    }
+  }
+
+  let totalCidadesComBloco = 0;
+  for (const cid of redeParana.cidades) {
+    const slug = cid.nome
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+    const html = readFileSync(`dist/cidade/${slug}/index.html`, 'utf8');
+    const m = /<li data-estudo-turma data-estudo-turma-tipo="([^"]*)"(?:\s+data-estudo-turma-url="([^"]*)")?><strong>([^<]+)<\/strong>/.exec(html);
+    if (!m) continue;
+    totalCidadesComBloco++;
+    const [, tipo, urlEsc, rotulo] = m;
+    const url = (urlEsc || '').replace(/&amp;/g, '&');
+    if (rotulo === 'Pesquisa para preparar a aula') {
+      assert.equal(tipo, 'pesquisa', `${cid.nome}: rótulo "Pesquisa para preparar a aula" sobre tipo="${tipo}"`);
+      if (url) {
+        const itens = (eixos.porCidade[cid.nome] || []).filter((it) => it.u === url);
+        assert.ok(
+          itens.some((it) => it.tipo === 'pesquisa' && it.pertinencia !== 'coleta'),
+          `${cid.nome}: URL ${url} no bloco de aula não é pesquisa pertinente`,
+        );
+      }
+    }
+  }
+  assert.equal(totalCidadesComBloco, redeParana.cidades.length, 'Todas as cidades da rede devem ter bloco de referência para aula');
+
+  // Conferir também as 26 rotas imprimíveis (/passeios/*/)
+  let paradasConferidas = 0;
+  for (const r of roteiros) {
+    const html = readFileSync(`dist/passeios/${r.id}/index.html`, 'utf8');
+    for (const m of html.matchAll(/<p data-pesquisa-parada data-pesquisa-parada-tipo="([^"]*)"(?:\s+data-pesquisa-parada-url="([^"]*)")?><strong>Pesquisa relacionada:<\/strong>/g)) {
+      paradasConferidas++;
+      const [, tipo, urlEsc] = m;
+      const url = (urlEsc || '').replace(/&amp;/g, '&');
+      assert.equal(tipo, 'pesquisa', `Rota ${r.id}: "Pesquisa relacionada" sobre tipo="${tipo}"`);
+      if (url && porUrl.has(url)) {
+        assert.ok(
+          porUrl.get(url).some((it) => it.tipo === 'pesquisa' && it.pertinencia !== 'coleta'),
+          `Rota ${r.id}: URL ${url} não é pesquisa pertinente`,
+        );
+      }
+    }
+  }
+  assert.ok(paradasConferidas >= 100, `Esperadas >=100 paradas com pesquisa relacionada, obtidas ${paradasConferidas}`);
+});
