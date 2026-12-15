@@ -8680,7 +8680,8 @@
         "us": "Documento público (citar órgão)",
         "tx": "Os primeiros moradores, por volta de 1935, foram os franceses René Cellot e a filha Jeanine; Floriano Freire abriu o primeiro lote agrícola. O idealizador foi o inglês William Brabason Davids, diretor da CTNP. Outros fundadores: Pedro Vicentin (italiano), João Chmereha (ucraniano), Ângelo Navarro Saes (espanhol) e João Caldeira Alves (português); o povoado reunia sete nacionalidades. Nos anos seguintes vieram as colônias 'Esperança' (japoneses) e 'Orle' (eslavos). Distrito pelo Decreto-Lei estadual 199, de 30/12/1943, no município de Caviúna; município pela Lei estadual 2, de 11/10/1947, instalado em 01/11/1947. Astorga (1951) e Sabáudia (1954) saíram dele. Gentílico: araponguense.",
         "cu": "Data da Lei nº 2 conferida na legislação estadual do Paraná.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -16185,7 +16186,8 @@
         "nc": false,
         "tx": "O documento registra que o distrito de Arapuã foi criado pela lei estadual nº 5528, de 20 de fevereiro de 1967, dentro de Ivaiporã. Pela lei estadual nº 11219, de 8 de dezembro de 1995, virou município, instalado em 1º de janeiro de 1997. O gentílico é arapuense.",
         "cu": "O documento não conta a origem do povoado. Grafa a sede antiga como 'Arapuá', diferente do nome do município.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 9",
@@ -16237,7 +16239,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/belavistadoparaiso.pdf",
         "nc": false,
         "tx": "O histórico conta que a ocupação começou em 1939, com os proprietários Brasílio de Araújo e Maria Paliere Galdioli, e que o lugar cresceu com o café. 'Bela Vista' era o nome do povoado, e 'Paraíso' homenageia Brasílio de Araújo, dono da Fazenda Paraíso, que loteou a fazenda e doou terras para a cidade. O município foi criado em 1947, sem ter sido distrito antes.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -16303,7 +16306,8 @@
         "nc": false,
         "tx": "O histórico explica que o nome vem de uma grande figueira encontrada pelos pioneiros, que acampavam debaixo dela. A família Fajardo e outros pioneiros vindos de São Paulo ajudaram a abrir as minas de carvão, e garimpeiros já viviam no lugar antes dos mineiros. O distrito foi criado em 1980, dentro de Curiúva, e o município em 1982.",
         "cu": "O documento tem erros de digitação no gentílico e na data de instalação; não use esses dois dados.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -16356,7 +16360,8 @@
         "nc": false,
         "tx": "O documento registra que Godoy Moreira foi criado como distrito pela lei estadual nº 6915, de 1977. Em 1989 foi desmembrado de São João do Ivaí e elevado a município, instalado em 1º de janeiro de 1990. O gentílico é godoense.",
         "cu": "O documento não conta a origem do povoado nem do nome. Também grafa o município de origem de dois jeitos ('São João do Avaí' e 'São João do Ivaí').",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 9",
@@ -16407,7 +16412,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jandaiadosul.pdf",
         "nc": false,
         "tx": "O histórico explica que o nome vem da jandaia, ave nativa da região. A história da cidade está ligada à Companhia de Terras Norte do Paraná, chamada de 'semeadora de cidades'. Jandaia do Sul foi criada como distrito de Apucarana em 1947, virou município em 1951 e foi instalada em 1952.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Lidianópolis": [
@@ -16447,7 +16453,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lidianopolis.pdf",
         "nc": false,
         "tx": "O histórico conta que os irmãos Barbosa Ferraz compraram a Fazenda Ubá em 1929, entre os rios Ivaí e Corumbataí. Em 1950, José Caetano Marques comprou terras da sociedade Ubá e fundou o povoado, com o nome de sua mãe, Lídia Marques. O distrito foi criado como Ubá do Sul em 1962, recebeu o nome Lidianópolis em 1979 e virou município em 1990, com instalação em 1993.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Rosário do Ivaí": [
@@ -16475,7 +16482,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rosariodoivai.pdf",
         "nc": false,
         "tx": "O histórico conta que famílias de Reserva e Cândido de Abreu ocuparam a área entre as décadas de 1920 e 1940, vivendo de roça, caça e pesca. A principal renda vinha dos porcos criados em mangueirões e levados por tropeiros até Ponta Grossa. Nos anos 1960 surgiu um pequeno povoado e chegaram descendentes de poloneses e ucranianos. O município foi criado em 1986 com o nome Rosário e passou a se chamar Rosário do Ivaí em 1987.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "São Jerônimo da Serra": [
@@ -16529,7 +16537,8 @@
         "nc": false,
         "tx": "O histórico conta que o Barão de Antonina mandou abrir um caminho para Mato Grosso, aberto pelo sertanista Joaquim Francisco Lopes com freis capuchinhos. Em 1854 foi fundado um aldeamento, e em 1870 Frei Luiz de Cemitille construiu a capela de São Jerônimo, que deu nome ao lugar. O município mudou de nome várias vezes (Jataí, Araiporanga) até receber o nome São Jerônimo da Serra em 1951.",
         "cu": "O documento traz informações conflitantes sobre o município de origem em 1920 (Tibagi ou Tomazina).",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "São Pedro do Ivaí": [
@@ -16556,7 +16565,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoivai.pdf",
         "nc": false,
         "tx": "O histórico conta que diretores da empresa A Junqueira & Cia. instalaram uma serraria no rio Ivaí para explorar madeira. Em 1950 abriram o loteamento Patrimônio do Ivaí, que atraiu colonos e posseiros. O nome junta o padroeiro São Pedro e o rio Ivaí. O município foi criado em 1954, separado de Jandaia do Sul, e instalado em 1955; tem também o distrito de Mariza, criado em 1978.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -16621,7 +16631,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tamarana.pdf",
         "nc": false,
         "tx": "O histórico conta que trabalhadores chegaram à área de Três Bocas entre 1915 e 1925 e abriram trilhas na mata. Evaristo Camargo construiu uma capela a São Roque, e o distrito foi criado em 1930 com esse nome, ligado a Tibagi. Em 1943 passou a se chamar Tamarana; virou município em 1995, separado de Londrina, e foi instalado em 1997.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -16674,7 +16685,8 @@
         "nc": false,
         "tx": "O documento conta que o povoado começou no Tamanduá, à beira do rio Iguaçu, e serviu de parada para tropeiros que levavam gado a São Paulo. A região se chamava Rodeio, e a travessia do rio era feita de canoa e depois por balsas. Em 1891, por causa da ferrovia, foi feita uma balsa movida a cabo, e o nome Balsa Nova substituiu Rodeio. O município se separou de Campo Largo em 1960 e tem os distritos de Balsa Nova, Bugre e São Luiz do Purunã.",
         "cu": "O texto do IBGE fala da presença carijó no Tamanduá; trate como tema de leitura.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Bocaiúva do Sul": [
@@ -16713,7 +16725,8 @@
         "nc": false,
         "tx": "O documento conta que a primeira povoação, o Arraial Queimado, foi destruída por um incêndio e abandonada, e depois repovoada por famílias como a de Manoel José Cardoso. O nome Bocaiúva veio em 1890, em homenagem a Quintino Bocaiúva. A lista de datas mostra que o município foi extinto e recriado, passou a se chamar Imbuial em 1943 e voltou a Bocaiúva do Sul em 1947. Dele saíram os territórios de Adrianópolis e de Tunas do Paraná.",
         "cu": "O próprio texto do IBGE tem pequenas divergências de datas (decreto de 1934) e na ordem de uma mudança de nome; confira antes de usar datas em prova.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 7",
@@ -16752,7 +16765,8 @@
         "nc": false,
         "tx": "O documento conta que Campina Grande foi um dos primeiros povoados de mineradores do planalto de Curitiba, ligado aos bandeirantes. Em 1883, os fundadores doaram o terreno para a igreja de São João Batista, padroeiro da cidade. O município mudou de nome várias vezes (Glicério, Timbu) e foi anexado a Piraquara antes de voltar a ser município em 1951. O nome Campina Grande vem da paisagem de campos vista pelos primeiros moradores.",
         "cu": "O próprio texto traz datas diferentes para a elevação a vila (1883) e a instalação (1884).",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 7",
@@ -16805,7 +16819,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/generalcarneiro.pdf",
         "nc": false,
         "tx": "O documento conta que o município surgiu com as expedições de tropeiros entre os Campos Gerais e os Campos de Palmas. A ocupação começou na vila de Passo da Galinha, antigo pouso de tropeiros, e atraiu famílias pela riqueza da floresta. O distrito de São José de Palmas foi criado em 1958 e virou o município de General Carneiro em 1961, separado de Palmas. Hoje tem os distritos de General Carneiro e Jangada do Sul.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Porto Vitória": [
@@ -16833,7 +16848,8 @@
         "nc": false,
         "tx": "O documento liga a história da região às expedições do século XVIII pelos rios Ivaí, Piquiri e Iguaçu, chamadas expedições do Tibagi. A primeira partiu em 1768 do porto de Nossa Senhora de Caiacanga, atual Porto Amazonas, e seguiu rio abaixo. Porto Vitória foi criado como distrito de União da Vitória em 1951 e virou município em 1963, instalado em 1964.",
         "cu": "O histórico do IBGE fala mais das expedições pelo rio do que da cidade em si.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 4",
@@ -16872,7 +16888,8 @@
         "nc": false,
         "tx": "O documento conta que Antonio Cunha e Fortunato Rodrigues Jardim fundaram o povoado de Caetê, que virou distrito policial de Tibagi em 1912. O distrito passou por São Jerônimo e Congonhinhas, mudou de nome para Curiúva em 1943 e virou município em 1947. O texto explica que o nome é de origem indígena e quer dizer árvore da pinha, ou pinheiro. Do território de Curiúva saíram os municípios de Sapopema (1960) e Figueira (1982).",
         "cu": "O próprio texto do IBGE traz duas datas para o decreto de 1938.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Imbituva": [
@@ -16927,7 +16944,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/imbituva.pdf",
         "nc": false,
         "tx": "O documento conta que Cupim era um pouso de tropeiros entre Viamão (RS) e São Paulo, e que em 1871 Antonio Lourenço começou ali a construção da vila. A freguesia de Santo Antônio de Imbituva foi criada em 1876 e virou vila em 1881, separada de Ponta Grossa. O texto cita imigrantes alemães, poloneses, russos e italianos, e diz que o nome Imbituva vem do rio que passa junto à cidade.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Ivaí": [
@@ -16955,7 +16973,8 @@
         "nc": false,
         "tx": "O documento cita imigrantes poloneses, ucranianos e alemães e também a população negra, sobretudo em Rio do Meio, na formação dos núcleos de Bom Jardim do Sul e Ivaí (antes núcleo Miguel Calmon). Conta que a primeira capela foi a do Sagrado Coração de Jesus. Explica que o nome vem do rio Ivaí, que na língua indígena significa Rio das Frutas. O município se separou de Ipiranga em 1961.",
         "cu": "O texto do IBGE traz um ano de chegada dos imigrantes (1829) que não bate com a pesquisa de Lucimara Koss (colônia de 1907), e um erro aparente na lista de distritos de 1968. Não use essas datas sem conferir.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 2",
@@ -16995,7 +17014,8 @@
         "nc": false,
         "tx": "O documento oficial diz que o engenheiro Joaquim Vicente de Castro, primeiro prefeito de Londrina, adquiriu do Estado a área do município, e que a Imobiliária Paraná Ltda., de Londrina, vendeu os lotes da cidade a partir de 1948. O nome homenagearia o major Antônio Barbosa Ferraz Júnior, colonizador do norte do Paraná; o próprio texto apresenta isso como hipótese. Barbosa Ferraz virou município em 1960 (Lei estadual nº 4245), e Corumbataí do Sul, antes seu distrito, se emancipou em 1987.",
         "cu": "O histórico tem datas fora de ordem e cita povos indígenas de forma genérica; use com cuidado e compare com outras fontes.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 3",
@@ -17035,7 +17055,8 @@
         "nc": false,
         "tx": "O documento oficial conta que o lugar se chamava Barreiro do Oeste e era uma vila do município de Campo Mourão nos anos 1950. Os moradores achavam a localização ruim e as estradas fracas para levar a colheita, mas a terra era fértil; organizaram-se pela emancipação e, no início de 1964, trocaram o nome para Boa Esperança. O município foi criado pela Lei estadual nº 4844, de 1964, e instalado em 14 de dezembro de 1964.",
         "cu": "O próprio histórico se contradiz: diz que o lugar virou município sem ter sido distrito, mas a parte administrativa fala em município e distrito criados juntos em 1964.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Engenheiro Beltrão": [
@@ -17076,7 +17097,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/engenheirobeltrao.pdf",
         "nc": false,
         "tx": "O documento oficial conta que a Sociedade Técnica e Colonizadora Engenheiro Beltrão comprou terras entre os rios Mourão e Ivaí e fundou um povoado na estrada Campo Mourão–Maringá, com o nome do diretor Duílio Trevisan Beltrão. O lugar virou distrito em 1951 (Lei estadual nº 790) e município em 1954 (Lei estadual nº 253). Na divisão territorial de 2007, o município tinha seis distritos: Engenheiro Beltrão, Figueira do Oeste, Ivailândia, Sertãozinho, Sussuí e Triângulo.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Quarto Centenário": [
@@ -17104,7 +17126,8 @@
         "nc": false,
         "tx": "O documento oficial conta que o lugar se chamou Barro Branco, pelo tipo de solo, e depois Gato Preto, nome do dono do primeiro botequim, antes de virar IV Centenário. Casemiro Gonçalves Moleiro loteou, vendeu e doou terrenos que deram origem ao distrito; a colonização começou por volta de 1953, com a derrubada da mata junto a rios como Água Bela, Piquiri e Jacutinga. O distrito foi criado em 1964, dentro de Goioerê, e o município em 1992 (Lei estadual nº 9959), instalado em 1º de janeiro de 1997.",
         "cu": "O histórico grafa o nome de formas diferentes (Quarto, Quatro e IV Centenário) e explica a homenagem como ligada ao centenário do Estado de São Paulo; confira antes de usar essa explicação em aula.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "São Jorge do Ivaí": [
@@ -17131,7 +17154,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedoivai.pdf",
         "nc": false,
         "tx": "O documento oficial conta que, em meados de 1946, Oswaldo Barbosa e Ibrahim Rodrigues compraram terras loteadas pela Companhia de Terras Norte do Paraná e começaram a vender lotes, com compradores vindos da Alta Sorocabana e da Paulista Velha, em São Paulo. O nome homenageia o padroeiro São Jorge; 'do Ivaí' foi acrescentado em 1971 (Lei estadual nº 6228) por causa do rio. O município foi criado em 1954, separado de Mandaguaçu, e tem também o distrito de Copacabana do Norte, criado em 1965.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Ubiratã": [
@@ -17173,7 +17197,8 @@
         "nc": false,
         "tx": "O documento oficial diz que o município se originou da Sociedade Imobiliária Noroeste do Paraná Ltda. (Sinop Terras Ltda.). O nome vem do tupi-guarani e se refere às matas densas da região. Ubiratã virou distrito de Campo Mourão em 1957 (Lei estadual nº 3344) e município em 1960 (Lei estadual nº 4245), instalado em 1961; o distrito de Yolanda foi criado em 1963.",
         "cu": "O histórico cita povos indígenas, entre eles um grupo Kaingang junto ao rio Carajá, que viviam na região antes da colonização. Trate o tema com cuidado e sem ponto no mapa.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Nova Aliança do Ivaí": [
@@ -17212,7 +17237,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaaliancadoivai.pdf",
         "nc": false,
         "tx": "O documento conta que as primeiras famílias chegaram em 1947. O povoado se chamou Suruquá, por ficar às margens do rio de mesmo nome, e depois Guaritã, pela madeira abundante com esse nome. Foi distrito de Paraíso do Norte em 1956, virou município em 1960 e foi instalado em 1961.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Querência do Norte": [
@@ -17264,7 +17290,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/querenciadonorte.pdf",
         "nc": false,
         "tx": "O documento conta que, em meados de 1950, a Companhia Colonizadora Brasil-Paraná Loteamentos começou a vender lotes e formou o povoado. Os primeiros moradores vieram sobretudo do Rio Grande do Sul, e \"querência\" é gíria gaúcha para lugar querido. Querência do Norte virou distrito de Paranavaí em 1953 e município em 1954. Hoje tem os distritos de Icatu e Porto Brasílio.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Santa Cruz de Monte Castelo": [
@@ -17292,7 +17319,8 @@
         "nc": false,
         "tx": "O documento conta que, até 1950, as terras eram do Governo do Estado e faziam parte de Paranavaí. Em 1951, foi criada a Companhia Comercial e Colonizadora Santa Cruz, que dividiu e vendeu os lotes. As primeiras famílias chegaram em dezembro de 1951 e construíram casas de madeira. O núcleo virou município em 1954 e tem também o distrito de Santa Esmeralda, criado em 1980.",
         "cu": "O IBGE grafa o nome como \"Santa Cruz do Monte Castelo\"; o nome oficial usado em outras fontes é \"Santa Cruz de Monte Castelo\".",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 8",
@@ -17333,7 +17361,8 @@
         "nc": false,
         "tx": "O documento conta que, em 1944, o engenheiro Silas Pioli recebeu do Estado 2.000 hectares às margens do rio Ivaí para a Fazenda São Carlos do Ivaí, que depois loteou. Por volta de 1950 chegaram os compradores de lotes, junto com antigos posseiros, e em 1951 foram abertas a primeira rua e cerca de seis casas de madeira. São Carlos do Ivaí virou município em 1956 e ganhou o distrito de Porto São Carlos em 1964.",
         "cu": "O próprio texto do IBGE traz duas datas diferentes para a criação do distrito (1953, ligado a Paranavaí, e 1954, ligado a Tamboara).",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Altônia": [
@@ -17399,7 +17428,8 @@
         "nc": false,
         "tx": "O documento conta que o povoado surgiu em 1953, por iniciativa da Companhia Byington de Colonização, com moradores vindos de Minas Gerais e do Nordeste. A venda de lotes rurais de até 10 alqueires por família ajudou o empreendimento. Altônia foi criada como distrito de Xambrê em 1964 e elevada a município em 1966. Em 1981, o distrito de São Jorge se separou e virou o município de São Jorge do Patrocínio.",
         "cu": "O IBGE informa que o texto se baseia no site da prefeitura, consultado em 2013.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "São Jorge do Patrocínio": [
@@ -17427,7 +17457,8 @@
         "nc": false,
         "tx": "O documento conta que os primeiros moradores chegaram no início dos anos 1960, vindos de regiões cafeeiras do Paraná e de outros estados. A área foi loteada pela companhia Byington em pequenos lotes rurais às margens do rio Paraná. Os pioneiros eram cafeicultores, e hoje muitos diversificam com a sericicultura. Um trabalho comunitário ligado à paróquia Imaculada Conceição levou à emancipação de Altônia em 1981.",
         "cu": "O IBGE escreve \"Byngton\"; outras fontes usam \"Byington\".",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 8",
@@ -17482,7 +17513,8 @@
         "nc": false,
         "tx": "O documento conta que Rondon foi fundada por Leôncio de Oliveira Cunha, proprietário de uma gleba, com os primeiros alicerces em 1945. O nome homenageia o marechal Rondon, de quem o fundador foi soldado e amigo. O povoado virou município em 1954, desmembrado de Peabiru, sem passar antes por distrito. Cidade Gaúcha, Guaporema e Indianópolis nasceram de distritos de Rondon.",
         "cu": "O IBGE escreve o nome do marechal como \"Mariano da Silva Rondon\". Não confundir Rondon com Marechal Cândido Rondon, no oeste do estado.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "São Tomé": [
@@ -17551,7 +17583,8 @@
         "nc": false,
         "tx": "O documento conta que São Tomé surgiu como um dos núcleos da companhia de terras do norte do Paraná, a mesma de Londrina, Maringá e Cianorte. As florestas de peroba e jacarandá deram lugar a cafezais. O nome vem do Caminho de São Tomé, uma trilha que ligava o litoral às outras regiões do estado. São Tomé se separou de Cianorte e virou município em 1960.",
         "cu": "O IBGE tem duas fichas para São Tomé; a outra (saotome.pdf) traz só a formação administrativa. O texto não explica a história do Caminho de São Tomé; buscar outra fonte antes de aprofundar.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       }
     ],
     "Maripá": [

@@ -12,7 +12,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **98** (**98** por `tipo=pesquisa`) |
 | Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **239** vínculos (**38** cidades finas; 988 sem `pertinencia`) |
 | Valores distintos de linha temática no acervo | **9** |
-| Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **487** / 33 |
+| Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **487** / 0 |
 | `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **84** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **155** |
 | Links a trocar ou ausentes — total / `pronto` (Lista 03) | **7** (0 `pronto`) |

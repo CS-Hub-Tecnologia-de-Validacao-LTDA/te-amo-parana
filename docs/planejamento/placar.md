@@ -26,7 +26,7 @@ Estado: **atualizado em 15/12/2026** (após execução integral das Frentes 01�
 | Links de fonte quebrados (`404`/`410`) | não medido | **0,00%** (0 de 2.584 URLs únicas — `medicoes/links-2026-12-15.md`, zerado em P10a/P10b) | menos de 2% | não se aplica | frente 12, passo 7 | 12, 13c |
 | Correções recebidas e aplicadas com crédito | 5 respostas em 14/12/2026 | **6 fichas com `confirmadoPor`** + `/quem-ajuda/` + canal `mailto:contato@ncs.org.br` + listas internas de prefeituras (313 portais / 182 e-mails) e autores (1.029 trabalhos) no Drive | crescer (envios mediante aprovação do Guilherme — Regra 17) | não têm | registro da frente 03 | 03 |
 | Cidades principais com só 1 pesquisa própria (fora o IBGE) | não medido | **98** (`medicoes/qualidade-2026-12-15.md`) | diminuir a cada onda | não se aplica | `pnpm qualidade:check` | 13 |
-| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | não medido | **487** / 33 | 0 | não se aplica | `pnpm qualidade:check` | 13 |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | não medido | **487** / 0 | 0 | não se aplica | `pnpm qualidade:check` | 13 |
 | Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | não medido | **7** (**0** `pronto` — 7 publicações Museu SJP com 403) | 0 | não se aplica | `pnpm qualidade:check` | 13, 13c |
 | Ocorrências de gênero adivinhado (`leituras-cidades` / `eixos-escola`) | não medido | **0 / 0** (zerado em M7, PR #100) | 0 | não se aplica | `pnpm qualidade:check` + CI | 13, M7 |
 | Leituras que abrem com o IBGE | não medido | **155 de 381 (40,7%)** | no máximo 10% | os portais do estado abrem pelo histórico oficial | `pnpm qualidade:check` | 13 |
