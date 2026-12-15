@@ -28,7 +28,7 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados)** | #55 |
 | 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
 | 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **planejada (15/12/2026), alinhada à série Higiene** | #81, #83, #88 |
-| 13b | Números do site: um número para cada coisa (obras, vínculos, cidades, rótulos), a partir da revisão do site, rodada 10 | [13b-numeros-do-site.md](13b-numeros-do-site.md) | **sinalizada (15/12/2026), nada executado** | este PR |
+| 13b | Números do site: um número para cada coisa (obras, vínculos, cidades, rótulos), a partir da revisão do site, rodada 10 | [13b-numeros-do-site.md](13b-numeros-do-site.md) | **sinalizada (15/12/2026), nada executado** | #91 |
 | — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53, #83 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
