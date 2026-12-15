@@ -1,12 +1,12 @@
 {
-  "versao": "Atualização editorial · 14/12/2026 · rede de 145 cidades, com as sequências dos 9 eixos",
+  "versao": "Acervo de 1335 referências em 145 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "total": 1328,
-    "pronto": 511,
+    "total": 1335,
+    "pronto": 526,
     "restricao": 13,
-    "complementar": 619,
-    "conferir": 185,
-    "priA": 545,
+    "complementar": 613,
+    "conferir": 183,
+    "priA": 552,
     "nc": 197
   },
   "regrasPublicacao": [
@@ -4694,23 +4694,36 @@
         "p": "B",
         "l": "Patrimônio e cidade",
         "pt": "Monitoramento do uso e ocupação do solo em área de influência do município de Fazenda Rio…",
-        "s": "complementar",
+        "s": "pronto",
         "cr": "Valter Antonio Becegato; Francisco José Fonseca Ferreira; João Batista Pereira Cabral; Olívia Aparecida Rodolfo Figueiredo; Sílvio Luís Rafaeli Neto. Monitoramento do uso e ocupação do solo em área de influência do município de Fazenda Rio Grande – Região Metropolitana de Curitiba-PR (2007). Ra'e Ga (UFPR), v. 14.",
         "u": "https://revistas.ufpr.br/raega/article/view/3463",
         "nc": false,
-        "tx": "Compara fotos aéreas de 1952, 1962, 1980 e 1996, uma ortofotocarta de 1980 e imagem de satélite de 2001. Em 1952 não havia área urbana, em 1962 quase nada, e a mancha urbana cresceu muito de 1980 a 2001. Mapeia classes como floresta, mata de várzea, campo, mineração na várzea e agricultura na várzea."
+        "tx": "Os autores monitoraram o uso do solo rural e urbano em Fazenda Rio Grande com fotos aéreas de 1952 a 1996 e imagens Landsat de 2001, mostrando a passagem de uma ocupação urbana inexistente em 1952 para forte expansão entre 1980 e 2001."
+      },
+      {
+        "f": "Fase 2",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Limites e avanços do Programa Minha Casa Minha Vida (PMCMV): o caso do Conjunto Habitacional…",
+        "s": "pronto",
+        "cr": "Corina Alessandra Bezerra Carril Ribeiro; Maria Tarcisa Silva Bega. Limites e avanços do Programa Minha Casa Minha Vida (PMCMV): o caso do Conjunto Habitacional Jardim Europa em Fazenda Rio Grande (2019). Sociologias Plurais (UFPR), v. 4, n. 3.",
+        "u": "https://revistas.ufpr.br/sclplr/article/view/62859",
+        "nc": true,
+        "cu": "Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio.",
+        "tx": "As autoras analisam os limites e avanços do Programa Minha Casa Minha Vida a partir do Conjunto Habitacional Jardim Europa em Fazenda Rio Grande, discutindo acesso à moradia, qualidade construtiva e localização urbana."
       },
       {
         "f": "Fase 2",
         "e": "Eixo 7",
         "p": "C",
         "l": "Patrimônio e cidade",
-        "pt": "Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos…",
-        "s": "complementar",
-        "cr": "Ana Paula Donicht Fernandes; Vitor Afonso Hoeflich; Anadalvo Juazeiro dos Santos; Randolf Zachow; Evaldo Munoz Braz; Mara Freire Rodrigues de Souza. Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos faxinais do município de Mandirituba, PR (2017). Floresta (UFPR), v. 47, n. 4.",
-        "u": "https://revistas.ufpr.br/floresta/article/view/51217",
-        "nc": true,
-        "tx": "Estuda 137 famílias dos faxinais de Mandirituba e conclui que a categoria de Reserva de Desenvolvimento Sustentável é a que mais combina com o sistema faxinal."
+        "pt": "Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço…",
+        "s": "pronto",
+        "cr": "João Batista Alves; Francisco de Assis Mendonça; Rafaela Pacheco Dalbem. Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço urbano na cidade periférica (2018). Ra'e Ga (UFPR), v. 44.",
+        "u": "https://revistas.ufpr.br/raega/article/view/48206",
+        "nc": false,
+        "tx": "O estudo mapeou a disposição irregular de resíduos sólidos em toda a área urbana de Fazenda Rio Grande, relacionando maior acúmulo em áreas adensadas e discutindo desafios de gestão pública e educação socioambiental."
       },
       {
         "f": "Fase 2",
@@ -4722,18 +4735,6 @@
         "cr": "Corina Alessandra Bezerra Carril Ribeiro. O conjunto habitacional como solução parcial para relocação de moradias para população de baixa renda: estudo de caso no município de Fazenda Rio Grande (2020). Editora UFPR.",
         "u": "https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/A-cidade-e-os-problemas-socioambientais_digital.pdf",
         "nc": false
-      },
-      {
-        "f": "Fase 2",
-        "e": "Eixo 7",
-        "p": "B",
-        "l": "Patrimônio e cidade",
-        "pt": "Limites e avanços do Programa Minha Casa Minha Vida (PMCMV): o caso do Conjunto Habitacional…",
-        "s": "complementar",
-        "cr": "Corina Alessandra Bezerra Carril Ribeiro; Maria Tarcisa Silva Bega. Limites e avanços do Programa Minha Casa Minha Vida (PMCMV): o caso do Conjunto Habitacional Jardim Europa em Fazenda Rio Grande (2019). Sociologias Plurais (UFPR), v. 4, n. 3.",
-        "u": "https://revistas.ufpr.br/sclplr/article/view/62859",
-        "nc": true,
-        "cu": "Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."
       },
       {
         "f": "Fase 2",
@@ -4773,6 +4774,18 @@
         "e": "Eixo 7",
         "p": "C",
         "l": "Patrimônio e cidade",
+        "pt": "Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos…",
+        "s": "complementar",
+        "cr": "Ana Paula Donicht Fernandes; Vitor Afonso Hoeflich; Anadalvo Juazeiro dos Santos; Randolf Zachow; Evaldo Munoz Braz; Mara Freire Rodrigues de Souza. Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos faxinais do município de Mandirituba, PR (2017). Floresta (UFPR), v. 47, n. 4.",
+        "u": "https://revistas.ufpr.br/floresta/article/view/51217",
+        "nc": true,
+        "tx": "Estuda 137 famílias dos faxinais de Mandirituba e conclui que a categoria de Reserva de Desenvolvimento Sustentável é a que mais combina com o sistema faxinal."
+      },
+      {
+        "f": "Fase 2",
+        "e": "Eixo 7",
+        "p": "C",
+        "l": "Patrimônio e cidade",
         "pt": "Invernada como paisagem-tipo vernacular",
         "s": "complementar",
         "cr": "Bruno José Rodrigues Frank; Humberto Tetsuya Yamaki. Invernada como paisagem-tipo vernacular (2018). Revista Geografar (UFPR), v. 13, n. 2.",
@@ -4800,17 +4813,6 @@
         "s": "complementar",
         "cr": "Eduardo de Souza Ransolim; Madianita Nunes da Silva. Novas morfologias do espaço metropolitano de Curitiba a partir do Município de Mandirituba - PR (2023). XX ENANPUR, Belém.",
         "u": "https://www.researchgate.net/publication/375369563_Novas_morfologias_do_espaco_metropolitano_de_Curitiba_a_partir_do_Municipio_de_Mandirituba_-PR",
-        "nc": false
-      },
-      {
-        "f": "Fase 2",
-        "e": "Eixo 7",
-        "p": "C",
-        "l": "Patrimônio e cidade",
-        "pt": "Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço…",
-        "s": "complementar",
-        "cr": "João Batista Alves; Francisco de Assis Mendonça; Rafaela Pacheco Dalbem. Resíduos sólidos na área urbana de Fazenda Rio Grande/PR: a produção socioambiental do espaço urbano na cidade periférica (2018). Ra'e Ga (UFPR), v. 44.",
-        "u": "https://revistas.ufpr.br/raega/article/view/48206",
         "nc": false
       },
       {
@@ -6950,6 +6952,30 @@
       }
     ],
     "Bituruna": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Vitivinicultura e enoturismo em Bituruna",
+        "s": "pronto",
+        "cr": "Letícia Bartoszeck Nitsche; Luciane de Fátima Neri; Zulméia Ferreira Pinheiro. O potencial de Bituruna para o enoturismo, no Estado do Paraná, Brasil (2014). Turismo e Sociedade (UFPR), v. 7, n. 3.",
+        "u": "https://revistas.ufpr.br/turismo/article/view/38862",
+        "nc": false,
+        "tx": "O artigo da UFPR investiga o potencial de Bituruna para o enoturismo a partir de pesquisa documental e entrevistas com produtores de vinho locais, discutindo como a tradição vitivinícola estrutura o turismo rural do município."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Vitivinicultura em Bituruna",
+        "s": "pronto",
+        "cr": "Leidh Jeane Sampietro. A vitivinicultura e o desenvolvimento do enoturismo de Bituruna, Paraná (2016). Dissertação de mestrado, Universidade de Caxias do Sul (UCS).",
+        "u": "https://repositorio.ucs.br/items/0513a4e5-3c53-4cb3-a115-3fc1ac64cf04",
+        "nc": false,
+        "tx": "A dissertação aprofunda a relação entre o cultivo de uvas, a produção de vinhos e derivados e a organização do enoturismo no município de Bituruna, examinando os desafios para estruturar serviços ao visitante."
+      },
       {
         "f": "Fase 4",
         "e": "Eixo 4",
@@ -12062,22 +12088,25 @@
         "p": "A",
         "l": "Sabores e saberes (algodão e cooperativa)",
         "pt": "Antigas instalações da COAGEL em Goioerê",
-        "s": "conferir",
+        "s": "pronto",
         "cr": "Dean Gomes de Oliveira. COAMO e COAGEL: expansão e formação do cooperativismo agroindustrial na mesorregião centro ocidental paranaense (2016). Universidade Estadual do Oeste do Paraná (Unioeste), campus de Francisco Beltrão, Programa de Pós-Graduação em Geografia.",
         "u": "https://tede.unioeste.br/handle/tede/1159",
         "nc": true,
-        "us": "Sem adaptações do original (ND)"
+        "us": "Sem adaptações do original (ND)",
+        "tx": "A dissertação da Unioeste analisa a expansão e a formação do cooperativismo agroindustrial na Mesorregião Centro-Ocidental do Paraná a partir da COAMO e da COAGEL (com sede em Goioerê), destacando o impacto da modernização agrícola e das mudanças dos anos 1990."
       },
       {
         "f": "Depois",
         "e": "Eixo 3",
-        "p": "B",
-        "l": "Sabores e saberes",
-        "pt": "Algodão, fiação e campus da UEM (ponte com o Eixo 8)",
-        "s": "conferir",
-        "cr": "Ely Mitite Massuda. Produção e consumo de algodão e as indústrias de fiações de algodão no Paraná (2005). Acta Scientiarum. Human and Social Sciences (UEM), v. 27, n. 1, p. 61-68.",
-        "u": "https://www.redalyc.org/pdf/3073/307324843008.pdf",
-        "nc": false
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "restricao",
+        "cr": "Aparecida Alves dos Santos Lustosa; Marli Schmitt Zanella. Arborização urbana em praças como instrumento para educação ambiental: um estudo em Goioerê, Paraná (2019). Arquivos do MUDI (UEM), v. 23, p. 33-50.",
+        "u": "https://periodicos.uem.br/ojs/index.php/ArqMudi/article/download/50139/751375148474",
+        "nc": false,
+        "tx": "Estudo documental sobre praças arborizadas como recurso de educação ambiental. Goioerê tem 28.962 habitantes (IBGE 2018), mais de 85% na cidade, e 564,163 km² (p. 40). A cidade tem seis praças, duas no centro e quatro nos bairros mais populosos; espécies citadas: ipê, ligustro, oiti, sibipiruna e flamboyant (p. 41). O Plano Diretor é de 2007, mas o Plano de Arborização Urbana só foi feito em 2016-2017 (p. 35, 41). O foco é uma praça em obras no Jardim Morumbi, com conclusão prevista para 2019, com quadra, pista de skate, academia ao ar livre e caminhada arborizada (p. 46).",
+        "cu": "Dados divergentes entre fontes: o artigo chama 10/08/1955 de fundação, mas é a data da lei que criou o município (o IBGE fala em colonização desde 1943); o número da lei do Plano Diretor muda entre as páginas 37 e 41. Confira se a praça do Jardim Morumbi foi concluída antes de indicar visita."
       },
       {
         "f": "Depois",
@@ -12153,17 +12182,6 @@
         "f": "Depois",
         "e": "Eixo 3",
         "p": "C",
-        "l": "Imigrações",
-        "pt": "Colônia Goioerê (ponte com o Eixo 8)",
-        "s": "conferir",
-        "cr": "José Marco Barbizan. Tuneiras do Oeste - Paraná: a formação de um município entre dois projetos de colonização - período de 1950 - 1970 (2020). Universidade Estadual de Maringá (UEM), PPG em História.",
-        "u": "https://pph.uem.br/dissertacoes-e-teses/dissertacoes/jose-marco-barbizan.pdf",
-        "nc": false
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 3",
-        "p": "C",
         "l": "Natureza e águas",
         "pt": "Arborização urbana (atividade escolar)",
         "s": "complementar",
@@ -12186,6 +12204,28 @@
       {
         "f": "Depois",
         "e": "Eixo 3",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "Algodão, fiação e campus da UEM (ponte com o Eixo 8)",
+        "s": "conferir",
+        "cr": "Ely Mitite Massuda. Produção e consumo de algodão e as indústrias de fiações de algodão no Paraná (2005). Acta Scientiarum. Human and Social Sciences (UEM), v. 27, n. 1, p. 61-68.",
+        "u": "https://www.redalyc.org/pdf/3073/307324843008.pdf",
+        "nc": false
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "C",
+        "l": "Imigrações",
+        "pt": "Colônia Goioerê (ponte com o Eixo 8)",
+        "s": "conferir",
+        "cr": "José Marco Barbizan. Tuneiras do Oeste - Paraná: a formação de um município entre dois projetos de colonização - período de 1950 - 1970 (2020). Universidade Estadual de Maringá (UEM), PPG em História.",
+        "u": "https://pph.uem.br/dissertacoes-e-teses/dissertacoes/jose-marco-barbizan.pdf",
+        "nc": false
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
         "p": "C",
         "l": "Povos indígenas",
         "pt": "Contexto: campos de Paiquerê entre o Ivaí e o Piquiri (ligação com Campo Mourão)",
@@ -12194,19 +12234,6 @@
         "u": "https://www.ifch.unicamp.br/ihb/Textos/LTMota.pdf",
         "nc": false,
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 3",
-        "p": "A",
-        "l": "Natureza e águas",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "restricao",
-        "cr": "Aparecida Alves dos Santos Lustosa; Marli Schmitt Zanella. Arborização urbana em praças como instrumento para educação ambiental: um estudo em Goioerê, Paraná (2019). Arquivos do MUDI (UEM), v. 23, p. 33-50.",
-        "u": "https://periodicos.uem.br/ojs/index.php/ArqMudi/article/download/50139/751375148474",
-        "nc": false,
-        "tx": "Estudo documental sobre praças arborizadas como recurso de educação ambiental. Goioerê tem 28.962 habitantes (IBGE 2018), mais de 85% na cidade, e 564,163 km² (p. 40). A cidade tem seis praças, duas no centro e quatro nos bairros mais populosos; espécies citadas: ipê, ligustro, oiti, sibipiruna e flamboyant (p. 41). O Plano Diretor é de 2007, mas o Plano de Arborização Urbana só foi feito em 2016-2017 (p. 35, 41). O foco é uma praça em obras no Jardim Morumbi, com conclusão prevista para 2019, com quadra, pista de skate, academia ao ar livre e caminhada arborizada (p. 46).",
-        "cu": "Dados divergentes entre fontes: o artigo chama 10/08/1955 de fundação, mas é a data da lei que criou o município (o IBGE fala em colonização desde 1943); o número da lei do Plano Diretor muda entre as páginas 37 e 41. Confira se a praça do Jardim Morumbi foi concluída antes de indicar visita."
       }
     ],
     "Dois Vizinhos": [
@@ -12622,6 +12649,19 @@
         "f": "Depois",
         "e": "Eixo 7",
         "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ana Paula Donicht Fernandes; Vitor Afonso Hoeflich; Anadalvo Juazeiro dos Santos; Randolf Zachow; Evaldo Munoz Braz; Mara Freire Rodrigues de Souza. Modalidades de gestão do Sistema Nacional de Unidades de Conservação: estudo de caso nos faxinais do município de Mandirituba, PR (2017). Floresta (UFPR), v. 47, n. 4.",
+        "u": "https://revistas.ufpr.br/floresta/article/view/51217",
+        "nc": false,
+        "tx": "O estudo analisa o uso sustentável de recursos florestais por 137 famílias residentes nos faxinais de Mandirituba e avalia a adequação desse modo de vida tradicional às categorias do Sistema Nacional de Unidades de Conservação (SNUC).",
+        "cu": "Comunidades tradicionais de faxinais: tema somente de leitura e pesquisa, sem endereço ou ponto no mapa."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
         "l": "Sabores e saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -12731,6 +12771,57 @@
         "f": "Depois",
         "e": "Eixo 7",
         "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Parque Estadual da Serra da Baitaca: base do Morro do Anhangava",
+        "s": "pronto",
+        "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual da Serra da Baitaca: encarte I (contextualização) (s.d. (figuras de 2015 e 2016)). Instituto Ambiental do Paraná, hoje Instituto Água e Terra (IAT).",
+        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
+        "nc": false,
+        "us": "Documento público (citar órgão)",
+        "tx": "O Parque Estadual da Serra da Baitaca foi criado pelo Decreto 5.765/2002, tem 3.053,21 ha em Piraquara e Quatro Barras e protege 495,2 ha de floresta em Piraquara. Inclui os morros do Anhangava, do Pão de Ló e da Samambaia; no Anhangava vive o sapinho-dourado Brachycephalus pernix, endêmico e criticamente em perigo, e há registro de ninho de gavião-tesoura. Parte do Caminho do Itupava fica no parque, dentro da área tombada da Serra do Mar (Lei Estadual 1.211/1953). Nascentes dos rios Capivari-Mirim, Ipiranga, Capitanduva e Iraí abastecem as represas Iraí, Piraquara I e Piraquara II, da Sanepar. Até novembro de 2015 o parque recebeu 30.652 visitantes, e o plano aponta danos da visita sem controle (lixo, fogo, erosão)."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Glória Estevinho; Luciana Podlasek; Vanderléia Canha. As famílias do poder executivo em Quatro Barras – PR (2024). Revista NEP – Núcleo de Estudos Paranaenses (UFPR), v. 10, n. 1, p. 61-81.",
+        "u": "https://revistas.ufpr.br/nep/article/view/95760",
+        "nc": false,
+        "tx": "O artigo do Núcleo de Estudos Paranaenses (UFPR) analisa a formação política e as famílias ligadas ao poder executivo de Quatro Barras desde sua emancipação pela Lei nº 4.338/1961, contextualizando a composição populacional do município na RMC."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Imigrações",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "cr": "IBGE. Quatro Barras: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatrobarras.pdf",
+        "nc": false,
+        "us": "Documento público (citar órgão)",
+        "tx": "Cita os caminhos do Itupava e da Graciosa; a Estrada da Graciosa foi aberta definitivamente em 1873. Em 1887 foi criada a Colônia Maria José, de imigrantes italianos, perto da Graciosa; vieram também austríacos, poloneses e alemães. Município pela Lei estadual 4.338, de 25/01/1961, instalado em 09/11/1961; distrito de Borda do Campo pela Lei 5.828, de 22/08/1968. Gentílico: quatrobarrense.",
+        "cu": "Sítios arqueológicos não têm localização divulgada."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Trabalho e território",
+        "pt": "Cantaria na Borda do Campo",
+        "s": "complementar",
+        "cr": "Juliana Rodrigues de Araujo. Saberes matemáticos presentes nas práticas socioculturais da cantaria do distrito de Borda do Campo (2022). Dissertação de mestrado em Educação em Ciências e em Matemática, UFPR.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/80432?show=full",
+        "nc": false,
+        "tx": "A pesquisa investiga a matemática praticada por quem trabalha a pedra. Examine como medidas, formas e decisões sobre o corte se relacionam com o ofício de canteiro."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
         "l": "Trabalho e ferrovia",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "conferir",
@@ -12760,57 +12851,6 @@
         "cr": "Maicon Canton; Patrícia Betti. O conhecimento geológico transmitido aos visitantes do Parque Estadual Pico do Marumbi no estado do Paraná, Brasil: desafios para as práticas de interpretação ambiental (2012). UFPR, Programa de Pós-Graduação em Meio Ambiente e Desenvolvimento; arquivo no portal do IAT.",
         "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-06/o_conhecimento_geologico_transmitido_aos_visitantes_do_parque_estadual_pico_do_marumbi_no_pr_desafios_para_as_praticas_de_interpretacao_ambiental.pdf",
         "nc": false
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 7",
-        "p": "A",
-        "l": "Natureza e águas",
-        "pt": "Parque Estadual da Serra da Baitaca: base do Morro do Anhangava",
-        "s": "pronto",
-        "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual da Serra da Baitaca: encarte I (contextualização) (s.d. (figuras de 2015 e 2016)). Instituto Ambiental do Paraná, hoje Instituto Água e Terra (IAT).",
-        "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
-        "nc": false,
-        "us": "Documento público (citar órgão)",
-        "tx": "O Parque Estadual da Serra da Baitaca foi criado pelo Decreto 5.765/2002, tem 3.053,21 ha em Piraquara e Quatro Barras e protege 495,2 ha de floresta em Piraquara. Inclui os morros do Anhangava, do Pão de Ló e da Samambaia; no Anhangava vive o sapinho-dourado Brachycephalus pernix, endêmico e criticamente em perigo, e há registro de ninho de gavião-tesoura. Parte do Caminho do Itupava fica no parque, dentro da área tombada da Serra do Mar (Lei Estadual 1.211/1953). Nascentes dos rios Capivari-Mirim, Ipiranga, Capitanduva e Iraí abastecem as represas Iraí, Piraquara I e Piraquara II, da Sanepar. Até novembro de 2015 o parque recebeu 30.652 visitantes, e o plano aponta danos da visita sem controle (lixo, fogo, erosão)."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 7",
-        "p": "B",
-        "l": "Imigrações",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
-        "cr": "IBGE. Quatro Barras: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
-        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatrobarras.pdf",
-        "nc": false,
-        "us": "Documento público (citar órgão)",
-        "tx": "Cita os caminhos do Itupava e da Graciosa; a Estrada da Graciosa foi aberta definitivamente em 1873. Em 1887 foi criada a Colônia Maria José, de imigrantes italianos, perto da Graciosa; vieram também austríacos, poloneses e alemães. Município pela Lei estadual 4.338, de 25/01/1961, instalado em 09/11/1961; distrito de Borda do Campo pela Lei 5.828, de 22/08/1968. Gentílico: quatrobarrense.",
-        "cu": "Sítios arqueológicos não têm localização divulgada."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 7",
-        "p": "B",
-        "l": "Memória e conflitos",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
-        "cr": "Glória Estevinho; Luciana Podlasek; Vanderléia Canha. As famílias do poder executivo em Quatro Barras – PR (2024). Revista NEP – Núcleo de Estudos Paranaenses (UFPR), v. 10, n. 1, p. 61-81.",
-        "u": "https://revistas.ufpr.br/nep/article/view/95760",
-        "nc": false,
-        "tx": "Lembra a criação do município em 1961, a área de cerca de 180 km² e os 24.191 habitantes do Censo de 2022, de maioria de origem italiana, portuguesa, polonesa e alemã, segundo a prefeitura. Desde 1961 houve quinze gestões, mas só oito pessoas governaram, por causa de reeleições."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 7",
-        "p": "B",
-        "l": "Trabalho e território",
-        "pt": "Cantaria na Borda do Campo",
-        "s": "complementar",
-        "cr": "Juliana Rodrigues de Araujo. Saberes matemáticos presentes nas práticas socioculturais da cantaria do distrito de Borda do Campo (2022). Dissertação de mestrado em Educação em Ciências e em Matemática, UFPR.",
-        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/80432?show=full",
-        "nc": false,
-        "tx": "A pesquisa investiga a matemática praticada por quem trabalha a pedra. Examine como medidas, formas e decisões sobre o corte se relacionam com o ofício de canteiro."
       }
     ],
     "Porto Amazonas": [
@@ -13605,6 +13645,30 @@
       {
         "f": "Depois",
         "e": "Eixo 8",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Canal do Alto Rio Paraná (Guaíra–Marilena)",
+        "s": "pronto",
+        "cr": "Daniel Nery dos Santos. Análise da extração de areia no trecho livre do canal do alto curso do Rio Paraná, entre os municípios de Guaíra e Marilena (PR): impactos ambientais e aplicabilidade (2013). Dissertação de mestrado, UNESP.",
+        "u": "https://repositorio.unesp.br/entities/publication/c0aac4ba-8ed3-4a0b-b5d6-7b0c32323356",
+        "nc": false,
+        "tx": "A dissertação analisa a extração de areia no trecho livre do canal do alto curso do Rio Paraná entre Guaíra e Marilena, avaliando os equipamentos usados, o volume retirado e as consequências dessa atividade para a dinâmica fluvial."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Imigrações (conflito de terra)",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Maurílio Rompatto. História e memória da luta pela terra em Marilena e São Pedro do Paraná, extremo noroeste do Paraná (1949-1966) (2023). Revista Territórios & Fronteiras (UFMT), v. 16, n. 1.",
+        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/view/1138",
+        "nc": false,
+        "tx": "O artigo analisa a colonização iniciada em 1949 na gleba Areia Branca do Tucum, na antiga Colônia Paranavaí, mostrando como a atuação de companhias colonizadoras e a disputa pela terra marcaram a origem de Marilena e São Pedro do Paraná até 1966."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
         "p": "B",
         "l": "Memória e conflitos",
         "pt": "Porto Maringá",
@@ -13615,17 +13679,6 @@
         "us": "Documento público (citar órgão)",
         "tx": "A colonização ficou a cargo das empresas Paranapanema e Colonizadora Marilena; o nome homenageia Maria Helena Volpato, esposa de um dos sócios. Por volta de 1939 foi aberto um picadão do porto São José até Paranavaí, para boiadas vindas do Mato Grosso; por volta de 1948 começou o loteamento. Distrito em 1953, passou a Nova Londrina em 1954 e virou município pela Lei Estadual nº 5678, de 19/10/1967, instalado em 16/01/1969.",
         "cu": "Assentamentos e acampamentos: só leitura, sem localização nem identificação de pessoas."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 8",
-        "p": "B",
-        "l": "Imigrações (conflito de terra)",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
-        "cr": "Maurílio Rompatto. História e memória da luta pela terra em Marilena e São Pedro do Paraná, extremo noroeste do Paraná (1949-1966) (2023). Revista Territórios & Fronteiras (UFMT), v. 16, n. 1.",
-        "u": "https://periodicoscientificos.ufmt.br/territoriosefronteiras/index.php/v03n02/article/download/1138/352352621/352354424",
-        "nc": false
       },
       {
         "f": "Depois",
@@ -13657,13 +13710,14 @@
         "f": "Depois",
         "e": "Eixo 8",
         "p": "B",
-        "l": "Memória e conflitos",
-        "pt": "Igreja Matriz de Nova Londrina (Praça Matriz)",
-        "s": "conferir",
-        "cr": "Cássio Augusto Samogin Almeida Guilherme. Onde o público e o privado se confundem: a atuação da imobiliária e a fase de implantação do município de Nova Londrina – PR (1950-1968) (2011). Veredas da História, v. 4, n. 1.",
-        "u": "https://www.sumarios.org/node/95142",
+        "l": "Imigrações (memória)",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cássio Augusto Samogin Almeida Guilherme. A memória sobre o 'pioneiro': como os nomes das ruas e prédios públicos legitimam o discurso do 'pioneirismo' (2013). História & Ensino (UEL), v. 19, n. 2.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/histensino/article/view/16941",
         "nc": false,
-        "cu": "Propriedade particular: visita e fotos só com autorização."
+        "us": "Permite resumo e trecho curto com crédito",
+        "tx": "O artigo publicado na revista História & Ensino (UEL) analisa os nomes de ruas e prédios públicos de Nova Londrina, mostrando como essas escolhas constroem a memória local em torno do discurso do \"pioneirismo\" e da história política do município."
       },
       {
         "f": "Depois",
@@ -13693,13 +13747,13 @@
         "f": "Depois",
         "e": "Eixo 8",
         "p": "B",
-        "l": "Imigrações (memória)",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
-        "cr": "Cássio Augusto Samogin Almeida Guilherme. A memória sobre o 'pioneiro': como os nomes das ruas e prédios públicos legitimam o discurso do 'pioneirismo' (2013). História & Ensino (UEL), v. 19, n. 2.",
-        "u": "https://ojs.uel.br/revistas/uel/index.php/histensino/article/view/16941",
+        "l": "Memória e conflitos",
+        "pt": "Igreja Matriz de Nova Londrina (Praça Matriz)",
+        "s": "conferir",
+        "cr": "Cássio Augusto Samogin Almeida Guilherme. Onde o público e o privado se confundem: a atuação da imobiliária e a fase de implantação do município de Nova Londrina – PR (1950-1968) (2011). Veredas da História, v. 4, n. 1.",
+        "u": "https://www.sumarios.org/node/95142",
         "nc": false,
-        "us": "Permite resumo e trecho curto com crédito"
+        "cu": "Propriedade particular: visita e fotos só com autorização."
       },
       {
         "f": "Depois",
@@ -13733,11 +13787,12 @@
         "p": "B",
         "l": "Trabalho e ferrovia",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "conferir",
+        "s": "pronto",
         "cr": "Laudelina Alves Ribeiro; Jandir Ferrera de Lima. Crescimento econômico municipal: o caso de Paiçandu, no Paraná (2026). Revista Geografar (UFPR), v. 21, n. 1, p. 11-25.",
         "u": "https://revistas.ufpr.br/geografar/article/view/100920",
         "nc": false,
-        "us": "Permite resumo e trecho curto com crédito"
+        "us": "Permite resumo e trecho curto com crédito",
+        "tx": "O artigo analisa o nível e o ritmo de crescimento econômico de Paiçandu entre 2002 e 2019 com base em PIB e população do IBGE e IPEA, mostrando expansão resiliente sustentada pelo setor terciário em comparação ao Paraná e ao Brasil."
       },
       {
         "f": "Depois",
@@ -13752,17 +13807,6 @@
         "us": "Documento público (citar órgão)",
         "tx": "Traz duas versões para o nome: uma tupi-guarani ligada a um curandeiro chamado Çandu e outra que lembra a rendição da cidade uruguaia de Paysandú em 2 de janeiro de 1865. Entre 1942 e 1944 chegaram desbravadores de Minas Gerais e São Paulo; por volta de 1948 a Companhia Melhoramentos Norte do Paraná iniciou a colonização. Município pela Lei Estadual nº 4245, de 25/07/1960, desmembrado de Maringá e instalado em 19/11/1961; o distrito de Água Boa foi criado em 1965.",
         "cu": "Povos indígenas: a localização de aldeias e terras indígenas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
-      },
-      {
-        "f": "Depois",
-        "e": "Eixo 5",
-        "p": "B",
-        "l": "Patrimônio e cidade",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "conferir",
-        "cr": "Ana Lúcia Rodrigues. Características do processo de urbanização de Maringá, PR: uma cidade de 'porte médio' (2004). Cadernos Metrópole (PUC-SP), n. 12.",
-        "u": "https://revistas.pucsp.br/index.php/metropole/article/view/8811",
-        "nc": false
       },
       {
         "f": "Depois",
@@ -13824,6 +13868,17 @@
         "s": "complementar",
         "cr": "Bruno Lucas Gonçalves. Da produção da cidade sob a égide liberal à reprodução das desigualdades socioespaciais: o caso da Aglomeração Urbana de Maringá em foco (2022). Universidade Estadual Paulista (Unesp), Faculdade de Ciências e Tecnologia, Presidente Prudente.",
         "u": "https://repositorio.unesp.br/bitstreams/1e2802b1-9d7b-47d5-896b-58d48e25d3f4/download",
+        "nc": false
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "Ana Lúcia Rodrigues. Características do processo de urbanização de Maringá, PR: uma cidade de 'porte médio' (2004). Cadernos Metrópole (PUC-SP), n. 12.",
+        "u": "https://revistas.pucsp.br/index.php/metropole/article/view/8811",
         "nc": false
       }
     ],
@@ -17282,6 +17337,44 @@
         "cr": "IBGE. Cruzeiro do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística, Biblioteca IBGE.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzeirodoiguacu.pdf",
         "nc": false
+      }
+    ],
+    "Londrina": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Lago Igapó II",
+        "s": "pronto",
+        "cr": "Camila Silva de Oliveira. Lago Igapó II, Londrina (PR): natureza, história e afeto no campo do patrimônio cultural (2018). Dissertação de mestrado, FAU-USP.",
+        "u": "https://teses.usp.br/teses/disponiveis/16/16133/tde-23102018-173158/",
+        "nc": false,
+        "tx": "A dissertação investiga a constituição física e simbólica do Lago Igapó II em Londrina, reconhecendo-o como patrimônio afetivo local e analisando como elementos naturais e urbanos se articularam ao longo da história da cidade."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Bens tombados e memória urbana de Londrina",
+        "s": "pronto",
+        "cr": "Tatiana Colasante; Maria del Carmen Matilde Huertas Calvente. Patrimônio, espaço e memória em cidades novas: o norte do estado do Paraná (2012). Revista Geoaraguaia, v. 2, n. 2.",
+        "u": "https://periodicoscientificos.ufmt.br/ojs/index.php/geo/article/view/4813",
+        "nc": false,
+        "tx": "O artigo analisa o processo de patrimonialização em cidades novas do norte do Paraná e aponta que apenas sete municípios da região possuem bens tombados — entre eles Londrina —, discutindo os critérios de escolha e a memória urbana."
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Marcos Alexandre Sales. Vivências LGBTI+ no interior do Paraná: entre o fervo e a luta em Londrina (2024). Dissertação de mestrado, Universidade Estadual de Londrina (UEL).",
+        "u": "https://repositorio.uel.br/items/c1405fd1-5d12-4726-b26f-00962f14523f",
+        "nc": false,
+        "tx": "A dissertação da UEL analisa as vivências, relações socioculturais e ações políticas da população LGBTI+ em Londrina, discutindo disputas de espaço e cidadania no interior do Paraná."
       }
     ]
   }

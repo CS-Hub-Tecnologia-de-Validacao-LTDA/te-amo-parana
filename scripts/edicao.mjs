@@ -216,7 +216,7 @@ writeFileSync(
 - ${roteiros.length} passeios e roteiros imprimíveis: ${dominio}/passeios/
 - Bússola de viagem (399 municípios do Paraná): ${dominio}/bussola/
 - Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
-- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, 1.328 estudos): ${dominio}/escola/
+- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} estudos): ${dominio}/escola/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
 

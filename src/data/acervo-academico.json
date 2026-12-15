@@ -1,11 +1,11 @@
 {
-  "totalCatalogado": 1328,
-  "totalPronto": 1130,
-  "totalProntoTextoBase": 511,
-  "totalComplementar": 619,
+  "totalCatalogado": 1335,
+  "totalPronto": 1139,
+  "totalProntoTextoBase": 526,
+  "totalComplementar": 613,
   "totalProntoComRestricao": 13,
-  "totalConferirAntes": 185,
-  "totalPrioridadeA": 545,
+  "totalConferirAntes": 183,
+  "totalPrioridadeA": 552,
   "totalUsoNaoComercial": 197,
   "cidadesCatalogadas": 145,
   "destaques": [

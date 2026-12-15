@@ -371,18 +371,20 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     });
   }
 
-  // 4. Hub /escola/ (9 sequências BNCC, 10 aulas com fotos, 5 cadernos 4º ano, 1328 estudos, PDFs)
+  // 4. Hub /escola/ (9 sequências BNCC, 10 aulas com fotos, 5 cadernos 4º ano, acervo de estudos, PDFs)
   {
     const url = `${SITE_URL}/escola/`;
     const capa = fotos.get('cwb-passeio-1900') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e 1328 trabalhos acadêmicos.';
+    const totalEstudos = eixosEscola.resumoContagens.total;
+    const totalEstudosBr = totalEstudos.toLocaleString('pt-BR');
+    const desc = `Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e ${totalEstudos} trabalhos acadêmicos.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Educação Pública · ODS 4 · Uso Não Comercial</span>
         <h1>Para a escola: o Paraná em aula</h1>
-        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e 1.328 referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
+        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalEstudosBr} referências universitárias organizadas por cidade — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
           <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
@@ -428,7 +430,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${eixosEscola.regrasPublicacao.map(regra => `<li><span>${h(regra)}</span></li>`).join('')}
         </ul>
       </section>
-      <section aria-label="1328 trabalhos acadêmicos por cidade">
+      <section aria-label="${totalEstudos} trabalhos acadêmicos por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <div class="hub-rodape-links">
           ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${ehCidadeRegional(c) ? ' (pesquisa regional)' : ''}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
@@ -443,7 +445,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       url,
       tipo: 'LearningResource',
     });
-    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, 'ODS 4 · 9 eixos · 1328 estudos', capa, {
+    await publicar('escola', '', 'Educação  /  ODS 4', 'Para a escola: o Paraná em aula', desc, `ODS 4 · 9 eixos · ${totalEstudos} estudos`, capa, {
       html,
       estilo,
       jsonLd,
@@ -455,7 +457,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   {
     const url = `${SITE_URL}/agenda-2030/`;
     const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
-    const desc = 'Como o atlas Te Amo Paraná conecta 322 lugares, 145 cidades e 1328 estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.';
+    const desc = `Como o atlas Te Amo Paraná conecta ${atrativos.length} lugares, ${redeParana.cidades.length} cidades e ${eixosEscola.resumoContagens.total} estudos aos ODS 4, 8, 10, 11, 12, 15 e 17 da Agenda 2030 da ONU com a NCS.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
