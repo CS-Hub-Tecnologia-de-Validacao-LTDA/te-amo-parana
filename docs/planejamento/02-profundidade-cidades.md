@@ -1,6 +1,6 @@
 # 02 · Profundidade por cidade: texto, eixos e roteiros
 
-Estado: planejada.
+Estado: executada em sua camada editorial e de rotas (PRs #62, #63, #64 e #65 — 15/12/2026): **145/145 cidades da rede** com texto escolar conferido por revisor independente e pergunta de estudo (`{ texto, pergunta }`), **0 cidades principais com menos de 2 `pronto`**, linhas temáticas e bloco `"Para levar a turma"` em toda página de cidade, sequência geográfica de leitura em todos os 9 eixos, e **26 rotas** (5 novas rotas regionais de 1 dia cobrindo Norte Pioneiro, Vales do Iguaçu, Lago de Itaipu, Norte do Paraná e Rotas do Pinhão). A ampliação de acessibilidade local (passo 11, rumo a 150 fichas) e novas fotografias cedidas (passo 12) seguem vinculadas às respostas institucionais da Frente 03 (Regra 1 e Regra 17).
 
 ## Objetivo
 

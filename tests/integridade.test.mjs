@@ -141,12 +141,12 @@ test('catálogo do Paraná v2.2 possui 322 atrativos nos 9 eixos territoriais (c
   }
 });
 
-test('21 roteiros (14 estaduais + 7 regionais) cobrem os Eixos 1 a 9, têm cidades 100% coerentes com paradas e rigor ético', () => {
-  assert.equal(roteiros.length, 21);
+test('26 roteiros (14 estaduais + 12 regionais) cobrem os Eixos 1 a 9, têm cidades 100% coerentes com paradas e rigor ético', () => {
+  assert.equal(roteiros.length, 26);
   const estaduais = roteiros.filter((r) => r.escala === 'estadual');
   const regionais = roteiros.filter((r) => r.escala === 'regional');
   assert.equal(estaduais.length, 14);
-  assert.equal(regionais.length, 7);
+  assert.equal(regionais.length, 12);
 
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   const idsRot = new Set();

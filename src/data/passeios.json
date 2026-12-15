@@ -229,5 +229,60 @@
     "irma": "centro-historico-a-pe",
     "outra": "A cidade a pé",
     "pergunta": "Escolha uma janela. O que se via dela quando a viagem começava?"
+  },
+  {
+    "id": "norte-pioneiro-ferrovia-fe",
+    "grupo": "Um dia",
+    "tempo": "1 dia",
+    "capa": "cp-estacao-trilhos",
+    "titulo": "Trilhos e fé no Norte Pioneiro",
+    "convite": "Da antiga plataforma de Cornélio Procópio à mata de Santa Mariana, siga até as pinturas de Jacarezinho e o vale de Tomazina.",
+    "irma": "norte-colonial",
+    "outra": "Uma manhã ao norte",
+    "pergunta": "Que vestígios dos trilhos e da mata ainda desenham as cidades do Norte Pioneiro?"
+  },
+  {
+    "id": "vales-do-iguacu-sudoeste",
+    "grupo": "Um dia",
+    "tempo": "1 dia",
+    "capa": "fbl-torre-concatedral-foto",
+    "titulo": "Memórias dos Vales do Iguaçu",
+    "convite": "Suba o olhar pela torre de Francisco Beltrão, atravesse o Museu da Colonização e siga pelos lagos e praças do Sudoeste até Clevelândia.",
+    "irma": "orla-dos-lagos-bike",
+    "outra": "Uma volta no Igapó",
+    "pergunta": "O que os museus e praças do Sudoeste guardam sobre a disputa e o trabalho na terra?"
+  },
+  {
+    "id": "lago-de-itaipu-fronteira-aguas",
+    "grupo": "Um dia",
+    "tempo": "1 dia",
+    "capa": "foz-itaipu-noite",
+    "titulo": "Pelas margens do Lago de Itaipu",
+    "convite": "Comece na barragem de Foz do Iguaçu e suba pela margem paranaense até Marechal Cândido Rondon observando como a água redesenhou a fronteira.",
+    "irma": "parques-mata-atlantica",
+    "outra": "O barulho das folhas",
+    "pergunta": "Como a formação do Lago de Itaipu mudou as cidades e as margens do Oeste?"
+  },
+  {
+    "id": "norte-parana-cafe-parques",
+    "grupo": "Um dia",
+    "tempo": "1 dia",
+    "capa": "ibp-parque-ibipora",
+    "titulo": "Entre a mata, o café e os trilhos",
+    "convite": "Da mata preservada de Ibiporã ao Parque Ikeda em Assaí, compare os rastros do café, da ferrovia e das imigrações no Norte do Paraná.",
+    "irma": "norte-colonial",
+    "outra": "Uma manhã ao norte",
+    "pergunta": "Que marcas do café e das diferentes imigrações convivem hoje no Norte do Paraná?"
+  },
+  {
+    "id": "rotas-do-pinhao-serra-mate",
+    "grupo": "Um dia",
+    "tempo": "1 dia",
+    "capa": "qbr-anhangava",
+    "titulo": "Da Serra da Baitaca ao ciclo do mate",
+    "convite": "Comece aos pés do Morro do Anhangava, passe pela ciência em Pinhais e Piraquara e feche o dia entre a erva-mate e a memória polonesa na RMC.",
+    "irma": "centro-historico-a-pe",
+    "outra": "A cidade a pé",
+    "pergunta": "O que a serra, a água e o ciclo do mate revelam sobre as cidades ao redor de Curitiba?"
   }
 ]
