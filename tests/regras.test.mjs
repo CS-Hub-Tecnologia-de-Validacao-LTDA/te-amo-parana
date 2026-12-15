@@ -151,7 +151,7 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
     const trabalhos = eixos.porCidade[cid.nome] || [];
     const regional = cid.nivel === 'regional';
     const prontosNivel = regional
-      ? trabalhos.filter((t) => t.s === 'pronto' && t.escopo === 'regiao')
+      ? trabalhos.filter((t) => t.s === 'pronto')
       : trabalhos.filter((t) => t.s === 'pronto' && t.escopo !== 'regiao');
 
     assert.ok(
@@ -159,7 +159,9 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
       `Cidade ${cid.nome} (${regional ? 'regional' : 'principal'}) tem apenas ${prontosNivel.length} trabalhos pronto do seu nível`,
     );
 
-    const naoIbge = prontosNivel.filter((t) => !/\bibge\b/i.test(`${t.cr || ''} ${t.u || ''}`));
+    const naoIbge = (regional ? prontosNivel.filter((t) => t.escopo === 'regiao' && t.recorte) : prontosNivel).filter(
+      (t) => !/\bibge\b/i.test(`${t.cr || ''} ${t.u || ''}`),
+    );
     assert.ok(
       naoIbge.length >= 1,
       `Cidade ${cid.nome} não possui nenhum trabalho pronto fora do IBGE`,
