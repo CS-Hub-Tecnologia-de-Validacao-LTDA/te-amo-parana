@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 2008,
-    "vinculos": 2239,
-    "pronto": 1408,
-    "pesquisas": 1615,
-    "obrasPronto": 1334
+    "trabalhos": 2019,
+    "vinculos": 2250,
+    "pronto": 1419,
+    "pesquisas": 1626,
+    "obrasPronto": 1345
   },
   "eixos": [
     {
@@ -1286,7 +1286,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Goioxim",
@@ -1307,7 +1307,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Mato Rico",
@@ -1343,7 +1343,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Alvorada do Sul",
@@ -2307,7 +2307,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Francisco Beltrão",
@@ -2385,7 +2385,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Pinhal de São Bento",
@@ -2400,7 +2400,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Pranchita",
@@ -2428,7 +2428,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Rio Bonito do Iguaçu",
@@ -2442,7 +2442,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Salto do Lontra",
@@ -2470,7 +2470,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "São Jorge d'Oeste",
@@ -2484,14 +2484,14 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Sulina",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Verê",
