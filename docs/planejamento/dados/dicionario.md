@@ -1,7 +1,7 @@
 # Dicionário de dados abertos — Te Amo Paraná (Frente 07, passo 2)
 
-> **Licença dos conjuntos de dados:** [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt_BR) — Decisão D5.  
-> **Geração automatizada:** todos os arquivos em `/dados/` são gerados automaticamente no build por `scripts/dados-abertos.mjs` diretamente dos JSON do atlas, nunca editados à mão.
+> **Licença dos conjuntos de dados:** [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) — Decisão D5.  
+> **Geração automatizada:** todos os arquivos em `/dados/` (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv` e o manifesto `versoes.json`) são gerados automaticamente no build por `scripts/dados-abertos.mjs` diretamente dos JSON do atlas, nunca editados à mão.
 
 ## Exceções e regras éticas (Regra 7 e licenças de terceiros)
 
@@ -49,7 +49,7 @@
 | `nre` | string | Núcleo Regional de Educação oficial (SEED-PR). |
 | `mapa_turismo_2026` | `sim` \| `nao` | Integra o Mapa do Turismo Brasileiro 2026 (Ministério do Turismo). |
 | `no_mapa` | `sim` \| `nao` | Possui ao menos um lugar mapeado em `atrativos.json`. |
-| `trabalhos` | inteiro | Total de referências acadêmicas catalogadas para a cidade. |
+| `trabalhos` | inteiro | Total de vínculos de referências catalogados para a cidade (pode incluir pesquisas e outras fontes públicas). |
 | `url_cidade` | URL HTTPS | Endereço canônico da página municipal `/cidade/<slug>/`. |
 | `fonte_territorio` | URL HTTPS | Página oficial da SETU usada na conferência territorial. |
 | `licenca_dados` | string | `CC BY 4.0`. |
@@ -59,16 +59,20 @@
 
 | Coluna | Tipo | Descrição |
 |---|---|---|
-| `cidade` | string | Município associado à referência. |
+| `cidade` | string | Município associado à referência (ou o recorte regional `Oeste do Paraná` para registros de escopo supramunicipal sem cidade única). |
 | `eixo` | string | Eixo escolar (`Eixo 1` a `Eixo 9`). |
 | `estado` | string | Estágio de leitura (`pronto`, `restricao`, `complementar`, `conferir`). |
 | `prioridade` | `A` \| `B` \| `C` | Prioridade escolar. |
 | `linha_tematica` | string | Linha temática transversal. |
-| `escopo` | `municipio` \| `regiao` | Escopo do estudo. |
+| `escopo` | `municipio` \| `regiao` \| vazio | Escopo do estudo quando classificado (`municipio` ou `regiao`); vazio quando o escopo ainda não foi revisado (nunca assumido como `municipio`). |
 | `recorte` | string ou vazio | Nome da região estudada quando `escopo = regiao`. |
 | `credito` | string | Referência bibliográfica completa (autoria, título, ano, instituição). |
 | `url_fonte` | URL HTTPS ou vazio | Link direto do repositório acadêmico/fonte oficial. |
 | `uso_nao_comercial` | `sim` \| `nao` | Indica obra sob licença não comercial (`nc: true`). |
 | `licenca_nota` | string | Nota explícita de licença dos metadados e restrição NC quando aplicável. |
-| `url_cidade` | URL HTTPS | Página da cidade no Te Amo Paraná. |
+| `url_cidade` | URL HTTPS | Página da cidade no Te Amo Paraná (ou página do eixo correspondente para o recorte regional `Oeste do Paraná`). |
 | `versao_dados` | data `AAAA-MM-DD` | Data da versão gerada no build. |
+
+## 5. `versoes.json` (Manifesto do pacote)
+
+Metadados da geração corrente do pacote (`/dados/versoes.json`): `versao`, `licenca`, `licencaUrl`, `fonte`, `avisoEtico` e a lista `arquivos` (com `nome`, `caminho`, `formato`, `bytes`, `linhas`, `descricao` e `licenca`).

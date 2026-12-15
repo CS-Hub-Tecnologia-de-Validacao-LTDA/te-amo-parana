@@ -734,7 +734,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
-        <span class="hub-selo">Acessibilidade · WCAG 2.1 AA · Leitura e Teclado</span>
+        <span class="hub-selo">Acessibilidade · Critérios WCAG 2.1 AA · Leitura e Teclado</span>
         <h1>Acessibilidade no Te Amo Paraná</h1>
         <p class="hub-lead">Este guia foi construído para ser lido com teclado, leitor de tela, alto contraste, fonte ampliada e tradutor VLibras sob demanda — em celular ou computador, sem exigir cadastro.</p>
         <div class="hub-acoes">
@@ -768,7 +768,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       url,
       tipo: 'WebPage',
     });
-    await publicar('acessibilidade', '', 'Acessibilidade  /  NCS', 'Acessibilidade no Te Amo Paraná', desc, 'WCAG 2.1 AA · Teclado · Libras', capa, {
+    await publicar('acessibilidade', '', 'Acessibilidade  /  NCS', 'Acessibilidade no Te Amo Paraná', desc, 'Critérios WCAG 2.1 AA · Teclado · Libras', capa, {
       html,
       estilo,
       jsonLd,

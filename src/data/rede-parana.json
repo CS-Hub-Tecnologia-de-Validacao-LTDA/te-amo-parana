@@ -54,8 +54,8 @@
     "titulo": "Territórios do Turismo do Paraná (SETU)",
     "url": "https://www.turismo.pr.gov.br/Pagina/Territorios-do-Turismo-do-Parana",
     "norma": "Decreto Estadual nº 10.256/2025",
-    "consultadoEm": "11/12/2026",
-    "nota": "A página oficial estabelece 18 territórios turísticos e lista os municípios de cada um. O Sul do Paraná aparece como território a ser implementado em 2025, e a página não diz se já foi implantado. A lista completa de municípios está na página oficial."
+    "consultadoEm": "15/12/2026",
+    "nota": "A página oficial da SETU-PR (consultada em 15/12/2026) lista 18 territórios turísticos (Decreto Estadual nº 10.256/2025) e os municípios de cada um, incluindo o Sul do Paraná, sem registro público posterior sobre o status de implantação deste território."
   },
   "territorios": [
     {
@@ -446,7 +446,7 @@
         "Cruz Machado",
         "Paulo Frontin"
       ],
-      "situacao": "a implantar, segundo a página oficial"
+      "situacao": "listado na página oficial da SETU-PR sem atualização pública posterior sobre implantação (consultada em 15/12/2026)"
     },
     {
       "nome": "Terra dos Pinheirais",

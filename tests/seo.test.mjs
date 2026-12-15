@@ -56,8 +56,12 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
     assert.ok(!html.includes('teamoparana.com.br'), `Domínio antigo vazando em ${loc}`);
     assert.ok(!html.includes('teamolondrina.com.br'), `Domínio antigo de Londrina vazando em ${loc}`);
 
-    // /aplicativo/ e /aplicativo/privacidade/ são páginas institucionais estáticas já validadas
-    if (rel.startsWith('/aplicativo/')) continue;
+    // /aplicativo/ e /aplicativo/privacidade/ são páginas institucionais estáticas: validar skip link e x-default
+    if (rel.startsWith('/aplicativo/')) {
+      assert.ok(html.includes('pular-conteudo'), `Link pular para o conteúdo ausente em ${loc}`);
+      assert.ok(html.includes('hreflang="x-default"'), `hreflang="x-default" ausente em ${loc}`);
+      continue;
+    }
 
     const title = unesc(html.match(/<title>([^<]+)<\/title>/)?.[1] || '');
     assert.ok(title.length >= 10 && title.length <= 60, `Title fora de 10..60 chars (${title.length}) em ${loc}: "${title}"`);
@@ -325,4 +329,18 @@ test('H7: 100% de dist/**/*.html sem handlers inline on*=, sem <script> inline (
   assert.ok(blocoGlobal && !blocoGlobal.headers.has('cache-control'), '/* não pode definir Cache-Control (causaria cabeçalho duplicado no Cloudflare Pages)');
   const padroesCache = blocos.filter((b) => b.headers.has('cache-control')).map((b) => b.padrao);
   assert.equal(new Set(padroesCache).size, padroesCache.length, 'Blocos duplicados de Cache-Control em _headers');
+
+  // PDFs públicos (ex.: public/quarto-ano.pdf e public/aulas-com-fotos.pdf) sem domínio antigo nem localhost
+  const decodificarPdfOctal = (s) => s.replace(/\\([0-7]{3})/g, (_, oct) => String.fromCharCode(parseInt(oct, 8)));
+  for (const dirPdf of ['public', 'dist']) {
+    for (const nome of readdirSync(dirPdf).filter((n) => n.endsWith('.pdf'))) {
+      const latin = decodificarPdfOctal(readFileSync(`${dirPdf}/${nome}`).toString('latin1'));
+      assert.ok(!/teamoparana\.com\.br/i.test(latin), `Domínio antigo teamoparana.com.br encontrado em ${dirPdf}/${nome}`);
+      assert.ok(!/teamolondrina\.com\.br/i.test(latin), `Domínio antigo teamolondrina.com.br encontrado em ${dirPdf}/${nome}`);
+      assert.ok(!/127\.0\.0\.1|localhost:\d+/i.test(latin), `URL local vazando em ${dirPdf}/${nome}`);
+      if (nome === 'quarto-ano.pdf') {
+        assert.ok(latin.includes('ncs.org.br/te-amo-parana/'), `URL canônica ncs.org.br/te-amo-parana/ ausente em ${dirPdf}/${nome}`);
+      }
+    }
+  }
 });

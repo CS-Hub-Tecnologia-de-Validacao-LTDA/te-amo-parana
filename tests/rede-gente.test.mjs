@@ -31,10 +31,14 @@ test('Frente 03: nre-municipios.json cobre 399/399 municípios do Paraná e atra
   const municipios = JSON.parse(readFileSync('src/data/municipios.json', 'utf8'));
   const nres = JSON.parse(readFileSync('src/data/nre-municipios.json', 'utf8'));
   assert.equal(nres.totalNres, 32);
+  const nomesNre = new Set();
   for (const m of municipios) {
     const info = nres.municipios[m.nome];
     assert.ok(info && info.nre && /^https:\/\//.test(info.url), `NRE ausente ou inválido para ${m.nome}`);
+    assert.ok(!/^NRE\s+/i.test(info.nre), `Prefixo redundante "NRE " em ${m.nome}: "${info.nre}"`);
+    nomesNre.add(info.nre);
   }
+  assert.equal(nomesNre.size, 32, `Esperados 32 NREs distintos sem prefixo redundante, encontrados ${nomesNre.size}`);
 
   const detalhes = JSON.parse(readFileSync('src/data/atrativos-detalhes.json', 'utf8'));
   const confirmados = Object.entries(detalhes).filter(([, d]) => d?.confirmadoPor?.quem);

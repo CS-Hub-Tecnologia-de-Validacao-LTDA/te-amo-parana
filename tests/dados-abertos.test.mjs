@@ -90,6 +90,9 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   assert.equal(rowsRefs.length, eixos.resumoContagens.total, `referencias.csv deve ter ${eixos.resumoContagens.total} linhas`);
   const ncCsv = rowsRefs.filter((r) => r.uso_nao_comercial === 'sim').length;
   assert.equal(ncCsv, eixos.resumoContagens.nc, `Contagem nc:true em referencias.csv (${ncCsv}) diverge de eixos-escola (${eixos.resumoContagens.nc})`);
+  const semEscopoEsperado = Object.values(eixos.porCidade).flat().filter((it) => !it.escopo).length;
+  const semEscopoCsv = rowsRefs.filter((r) => r.escopo === '').length;
+  assert.equal(semEscopoCsv, semEscopoEsperado, `referencias.csv não deve fabricar escopo="municipio" em linhas sem escopo (${semEscopoCsv} !== ${semEscopoEsperado})`);
 
   // 5. Página /dados/ com licença CC BY 4.0, links de download e JSON-LD Dataset
   const html = readFileSync('dist/dados/index.html', 'utf8');
