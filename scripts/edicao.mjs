@@ -7,6 +7,8 @@ import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
 import { gerarHubs } from './hubs.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
+import { gerarSitemaps } from './sitemap.mjs';
+import { dividirEixosSeGrande } from './dividir-eixos.mjs';
 import { imprimir } from './gravura.mjs';
 import {
   BASE,
@@ -50,6 +52,7 @@ const lugares = new Map(ler('atrativos').map(a => [a.id, a]));
 const links = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
 const indexaveis = new Set(['/', '/aplicativo/', '/aplicativo/privacidade/']);
 const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/, '')
+  .replace(/\s*<link rel="preload" as="image" href="\/te-amo-parana\/fotos\/pg-buraco-padre-cach-960\.webp"[^>]*\/>/, '')
   .replace('<head>', `<head>\n    <base href="${BASE}/" />`);
 const raiz = 'dist/previas';
 mkdirSync(raiz, { recursive: true });
@@ -155,14 +158,16 @@ for (const m of pagina.matchAll(regexCapa)) {
 }
 
 const lastmod = new Date().toISOString().slice(0, 10);
+const redeParana = ler('rede-parana');
 
-// 1. sitemap.xml — somente páginas ricas e indexáveis (zero stubs SPA e zero cidades vazias na bússola)
-writeFileSync(
-  'dist/sitemap.xml',
-  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    [...indexaveis].map(k => `  <url><loc>${dominio}${k}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n') +
-    '\n</urlset>\n',
-);
+// 1. sitemap.xml — simples até 300 cidades; sitemapindex por tipo acima de 300 cidades (Frente 10, passo 9)
+const sitemapInfo = gerarSitemaps({
+  dominio,
+  indexaveis,
+  lastmod,
+  totalCidades: redeParana.cidades.length,
+  outDir: 'dist',
+});
 
 // 2. sitemap-imagens.xml — todas as 159 fotografias sob licença aberta ligadas às fichas canônicas /lugar/<id>/
 const fotosPorLugar = new Map();
@@ -198,7 +203,6 @@ const atrativos = ler('atrativos');
 const roteiros = ler('roteiros');
 const regioes = ler('regioes');
 const ods = ler('ods');
-const redeParana = ler('rede-parana');
 
 writeFileSync(
   'dist/llms.txt',
@@ -253,4 +257,5 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 );
 
 const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
-console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais), ${fotos.size} fotos e índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''}) em ${local}`);
+const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist' });
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);

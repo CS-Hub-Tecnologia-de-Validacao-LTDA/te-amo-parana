@@ -304,6 +304,70 @@ export function jsonLdColecao({ titulo, descricao, url, itens, secaoPai, tipoPag
   };
 }
 
+export function jsonLdCidade({ cid, reg, desc, url, locaisCidade }) {
+  const place = {
+    '@type': ['City', 'Place'],
+    '@id': url + '#place',
+    name: cid.nome,
+    url,
+    containedInPlace: {
+      '@type': 'State',
+      name: 'Paraná',
+      containedInPlace: { '@type': 'Country', name: 'Brasil' },
+    },
+    additionalProperty: [
+      {
+        '@type': 'PropertyValue',
+        name: 'Território turístico oficial (SETU-PR)',
+        value: cid.territorio,
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Eixo territorial',
+        value: reg.nome,
+      },
+    ],
+  };
+
+  const page = {
+    '@type': 'CollectionPage',
+    '@id': url + '#webpage',
+    url,
+    name: normalizarTitulo(`${cid.nome}, Paraná`),
+    description: normalizarDescricao(desc),
+    inLanguage: 'pt-BR',
+    isPartOf: { '@id': WEBSITE_ID },
+    publisher: { '@id': NCS_ID },
+    about: { '@id': url + '#place' },
+  };
+  if (locaisCidade?.length) {
+    page.mainEntity = {
+      '@type': 'ItemList',
+      numberOfItems: locaisCidade.length,
+      itemListElement: locaisCidade.slice(0, 80).map((a, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: a.nome,
+        url: `${SITE_URL}/lugar/${a.id}/`,
+      })),
+    };
+  }
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      ...entidadesBase(),
+      place,
+      page,
+      breadcrumb([
+        ['NCS', NCS_URL],
+        ['Te Amo Paraná', SITE_URL + '/'],
+        [reg.nomeCurto, `${SITE_URL}/eixo/${reg.id}/`],
+        [`${cid.nome}, Paraná`, url],
+      ]),
+    ],
+  };
+}
+
 export function jsonLdPaginaSimples({ titulo, descricao, url, tipo = 'WebPage', secaoPai }) {
   const crumbs = [
     ['NCS', NCS_URL],

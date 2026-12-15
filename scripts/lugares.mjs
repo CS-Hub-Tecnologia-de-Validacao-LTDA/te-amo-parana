@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { memoriaDaFicha } from '../src/lib/memoria.ts';
 import { formatarAcessibilidadeTexto, temInfoAcessibilidadeComFonte } from '../src/lib/acessibilidadeLocal.ts';
+import { textoConferidoEm } from '../src/lib/conferidoEm.ts';
 import { bussola, cidadeSlug } from './bussola.mjs';
 import { paisagem } from './paisagem.mjs';
 import { posicao, prancha } from './cartografia.mjs';
@@ -117,7 +118,7 @@ export async function lugaresDaEdicao(ctx) {
     const urlGps = !estudo && Array.isArray(a.coords) ? `https://www.google.com/maps/dir/?api=1&destination=${a.coords[1]},${a.coords[0]}` : '';
     const html = `<main id="edicao" class="retrato" data-retrato="${id}">
       <header class="rt-capa${f ? '' : ' rt-gravura'}">
-        <img class="rt-fundo" data-gravura="${gravuras.get(a.categoria)}" fetchpriority="high" src="${f ? BASE + '/' + h(f.arquivo) : gravuras.get(a.categoria)}" alt="${f ? h(altFoto(f, a)) : ''}">
+        <img class="rt-fundo" data-gravura="${gravuras.get(a.categoria)}" fetchpriority="high" src="${f ? BASE + '/' + h(f.arquivo) : gravuras.get(a.categoria)}" width="${f ? f.largura : 1200}" height="${f ? f.altura : 800}" alt="${f ? h(altFoto(f, a)) : ''}">
         <nav class="rt-topo" aria-label="Navegação da ficha"><a href="${BASE}/">← Te Amo ${local}</a>${top}<button hidden id="enviar" aria-label="Compartilhar este lugar">${enviar}</button><span id="aviso-envio" role="status"></span></nav>
         <div class="rt-titulo">
           <div class="rt-num"><span>${sigla} · ${numero}</span> <i></i> ${h(localidade(t))}${estudo ? ' · Só leitura' : ''}</div>
@@ -152,7 +153,7 @@ export async function lugaresDaEdicao(ctx) {
           ${f ? `<section class="rt-album" aria-label="Imagens do acervo">
             ${galeria ? `<div class="rt-comandos" hidden><button data-delta="-1" aria-label="Imagem anterior">←</button><span role="status"></span><button data-delta="1" aria-label="Próxima imagem">→</button></div>` : ''}
             ${fotosAqui.map((item, idx) => quadro(item, idx, a)).join('')}
-          </section>` : mapaLocal || `<img class="rt-selo" src="${BASE}/carimbo.svg" alt="Te Amo ${local}">`}
+          </section>` : mapaLocal || `<img class="rt-selo" src="${BASE}/carimbo.svg" width="180" height="180" alt="Te Amo ${local}">`}
         </aside>
         <div class="rt-texto rt-conta">
           <h2>Da memória do lugar</h2><p>${h(d.voceSabia)}</p>
@@ -175,6 +176,8 @@ export async function lugaresDaEdicao(ctx) {
             ${apoio(a.linkOficial, 'Site oficial')} ${servico}
           </details>`}
           ${fontes.length ? `<details><summary>Fontes e referências</summary>${fontes.map(s => apoio(s.url, s.label)).join('')}</details>` : ''}
+          <p class="rt-acess" data-conferido-em><strong>Conferência da ficha:</strong> ${h(textoConferidoEm(d))}</p>
+          ${rotasAqui.length ? `<p class="rt-acess" data-rotas-lugar><strong>Roteiros que passam por aqui:</strong> ${rotasAqui.map(r => `<a href="${BASE}/passeios/${h(r.id)}/">${h(r.titulo)}</a>`).join(' · ')}</p>` : ''}
         </div>
         <div class="rt-passaporte">${f ? mapaLocal : ''}
           ${urlGps ? `<a class="rt-gps-cta" data-gps-cta href="${h(urlGps)}" target="_blank" rel="noopener">Como chegar (Google Maps) ↗</a>` : ''}

@@ -17,8 +17,8 @@ export function ehCidadeRegional(cidade: { nivel?: string } | null | undefined):
 
 export function tituloSeoCidade(nome: string, regional: boolean, semLugar: boolean): string {
   if (regional) return `${nome} (PR): a região nas pesquisas`;
-  if (semLugar) return `${nome}: pesquisas e leitura escolar no PR`;
-  return `${nome}: lugares e roteiros no PR`;
+  if (semLugar) return `${nome} (PR): o que as pesquisas contam`;
+  return `${nome} (PR): pesquisas, lugares e rotas`;
 }
 
 export function tituloSecaoPesquisas(nome: string, regional: boolean): string {
