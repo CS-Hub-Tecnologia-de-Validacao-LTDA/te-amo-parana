@@ -4,7 +4,12 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { integrarOnda } from '../scripts/onda/integrar.mjs';
+import {
+  TIPOS_OBRA,
+  contarAcervo,
+  integrarOnda,
+  normalizarTrabalho,
+} from '../scripts/onda/integrar.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -261,6 +266,101 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
     const eixos2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
     assert.equal(eixos2.porCidade['Abatiá'].length, 5, 'trabalhos regionais preservados como contexto');
     assert.equal(eixos2.porCidade['Abatiá'][0].escopo, 'municipio', 'trabalhos do município ordenados antes dos regionais');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTipo e aceita regra 01b (1 IBGE municipal + 1 regional)', () => {
+  assert.equal(TIPOS_OBRA.size, 7);
+  const okTipo = normalizarTrabalho(
+    {
+      p: 'A',
+      l: 'Patrimônio e cidade',
+      s: 'pronto',
+      escopo: 'municipio',
+      tipo: 'pesquisa',
+      cr: 'Autor X. Estudo sobre o município (2024). UFPR.',
+      u: 'https://hdl.handle.net/1884/999999',
+      nc: false,
+      tx: 'Resumo conferido.',
+    },
+    1,
+  );
+  assert.equal(okTipo.ok, true);
+  assert.equal(okTipo.item.tipo, 'pesquisa');
+
+  const badTipo = normalizarTrabalho(
+    {
+      p: 'A',
+      l: 'Patrimônio e cidade',
+      s: 'pronto',
+      tipo: 'blog_aleatorio',
+      cr: 'Autor Y (2024).',
+      u: 'https://example.org/y',
+      nc: false,
+      tx: 'Resumo.',
+    },
+    1,
+  );
+  assert.equal(badTipo.ok, false);
+  assert.ok(badTipo.erros.some((e) => e.includes('tipo inválido')));
+
+  const cont = contarAcervo({
+    CidadeA: [
+      { s: 'pronto', p: 'A', u: 'https://hdl.handle.net/1884/1', cr: 'Obra 1', nc: false, tipo: 'pesquisa' },
+      { s: 'pronto', p: 'C', u: 'https://biblioteca.ibge.gov.br/a.pdf', cr: 'IBGE A', nc: false, tipo: 'dado_oficial' },
+    ],
+    CidadeB: [
+      { s: 'complementar', p: 'A', u: 'https://hdl.handle.net/1884/1', cr: 'Obra 1', nc: false, tipo: 'pesquisa' },
+    ],
+  });
+  assert.equal(cont.obras, 2);
+  assert.equal(cont.vinculos, 3);
+  assert.equal(cont.porTipo.pesquisa, 1);
+  assert.equal(cont.porTipo.dado_oficial, 1);
+
+  // Regra 01b: 1 ficha municipal do IBGE (escopo=municipio) + 1 pesquisa regional não-IBGE com recorte e prova
+  const { tmpDir } = clonarDadosSemCidades(['Abatiá']);
+  try {
+    const rel = integrarOnda({
+      dataDir: tmpDir,
+      entradas: [{ cidade: 'Abatiá', eixo: 5, territorio: 'Norte Pioneiro' }],
+      saidasAgentes: [
+        {
+          cidade: 'Abatiá',
+          leitura_cidade: 'Segundo o IBGE e o estudo regional de Souza (2022), Abatiá integra o Norte Pioneiro.',
+          trabalhos: [
+            {
+              p: 'C',
+              l: 'Patrimônio e cidade',
+              s: 'pronto',
+              escopo: 'municipio',
+              tipo: 'dado_oficial',
+              cr: 'IBGE. Abatiá (PR): histórico (s.d.). Biblioteca do IBGE.',
+              u: 'https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf',
+              nc: false,
+              tx: 'Histórico administrativo municipal.',
+            },
+            {
+              p: 'B',
+              l: 'Patrimônio e cidade',
+              s: 'pronto',
+              escopo: 'regiao',
+              recorte: 'Norte Pioneiro do Paraná',
+              tipo: 'pesquisa',
+              cr: 'Souza. Rede urbana do Norte Pioneiro (2022). UEL.',
+              u: 'https://repositorio.uel.br/items/exemplo-norte-pioneiro',
+              nc: false,
+              tx: 'Estudo regional que cita Abatiá.',
+              prova: 'Abatiá aparece na tabela de municípios cafeeiros da página 33.',
+            },
+          ],
+        },
+      ],
+    });
+    assert.equal(rel.entradasRegionais.length, 1);
+    assert.equal(rel.recusadas.length, 0);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
