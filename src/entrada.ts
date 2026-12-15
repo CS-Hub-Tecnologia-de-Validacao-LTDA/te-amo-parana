@@ -117,6 +117,9 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
     if (retrato) m.abrirRetrato(retrato);
     if (indice) m.abrirIndice(indice);
   }).catch(() => tentarRecarregarPorNovaVersao());
+  const festasEl = document.querySelector<HTMLElement>('[data-festas]');
+  if (festasEl) void import('./festas').then(m => m.abrirFestas(festasEl))
+    .catch(() => tentarRecarregarPorNovaVersao());
   const bussola = document.querySelector<HTMLElement>('[data-bussola]');
   if (bussola) {
     if (bussola.dataset.bussola === 'partida') registrarUsoNcs('bussola', semBase(location.pathname));

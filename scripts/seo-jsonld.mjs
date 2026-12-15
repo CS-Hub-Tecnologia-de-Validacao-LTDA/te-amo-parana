@@ -420,6 +420,7 @@ export function rodapeInstitucionalHtml(escuro = false) {
       <a href="${BASE}/acessibilidade/">Acessibilidade</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030 (ODS)</a>
       <a href="${BASE}/escola/">Para a Escola</a>
+      <a href="${BASE}/festas/">Festas</a>
       <a href="${BASE}/quarto-ano/rotulo/">4º Ano</a>
       <a href="${IRMA_URL}/">Te Amo Londrina ↗</a>
       <a href="${L2D_URL}">Londrina 2D ↗</a>

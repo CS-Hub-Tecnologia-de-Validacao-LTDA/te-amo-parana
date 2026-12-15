@@ -1,7 +1,9 @@
 import '../styles/modais.css';
 import eixosEscolaRaw from '../data/eixos-escola.json';
 import redeParanaRaw from '../data/rede-parana.json';
+import festasRaw from '../data/festas.json';
 import { ROTEIROS_POR_ID } from '../data/catalogo';
+import { BASE } from '../lib/rotas';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { ehCidadeRegional, resumoCidadesRedeTexto } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
@@ -44,13 +46,20 @@ interface LinhaTematica {
   nota: string;
 }
 
-interface FestaCalendario {
-  mes: string;
-  festa: string;
+interface FestaRegistro {
+  id: string;
   cidade: string;
-  eixo: string;
-  nota: string;
+  nome: string;
+  mes: number | null;
+  periodo: string;
+  oQueCelebra: string;
+  linha: string;
+  fonte: { label: string; url: string; lidoEm: string };
+  aviso?: string;
 }
+
+const FESTAS_LISTA = festasRaw as unknown as FestaRegistro[];
+const MESES_CURTOS = ['', 'Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
 
 export interface TrabalhoCidadeEscola {
   f: string; // Fase
@@ -83,7 +92,7 @@ export interface DadosEixosEscola {
   regrasPublicacao: string[];
   linhasTematicas: LinhaTematica[];
   eixos: EixoPedagogico[];
-  calendarioFestas: FestaCalendario[];
+  calendarioFestas?: FestaRegistro[];
   porCidade: Record<string, TrabalhoCidadeEscola[]>;
 }
 
@@ -672,26 +681,27 @@ export class EscolaEixosModal {
     } else {
       body.innerHTML = `
         <section class="comtur-secao">
-          <h3>Calendário Cultural de Referência (confirme datas anuais com cada município/entidade)</h3>
+          <h3>Calendário de Festas Fixas (${FESTAS_LISTA.length} registros · confirme datas anuais com cada município)</h3>
+          <p><a class="hub-btn-sec" href="${BASE}/festas/">Abrir calendário completo por mês, eixo e território →</a></p>
           <div class="creditos-tabela-wrap">
             <table class="creditos-tabela">
               <thead>
                 <tr>
                   <th>Mês</th>
-                  <th>Manifestação / Evento</th>
-                  <th>Cidade · Eixo</th>
-                  <th>Nota e conferência</th>
+                  <th>Festa / Manifestação</th>
+                  <th>Cidade · Linha</th>
+                  <th>O que celebra e fonte</th>
                 </tr>
               </thead>
               <tbody>
-                ${DADOS.calendarioFestas
+                ${FESTAS_LISTA.slice(0, 60)
                   .map(
                     (f) => `
                   <tr>
-                    <td class="mono-inline"><strong>${escapeHtml(f.mes)}</strong></td>
-                    <td><strong>${escapeHtml(f.festa)}</strong></td>
-                    <td>${escapeHtml(f.cidade)} <small>(${escapeHtml(f.eixo)})</small></td>
-                    <td>${escapeHtml(f.nota)}</td>
+                    <td class="mono-inline"><strong>${escapeHtml(f.mes ? MESES_CURTOS[f.mes] : 'A confirmar')}</strong></td>
+                    <td><strong>${escapeHtml(f.nome)}</strong></td>
+                    <td>${escapeHtml(f.cidade)} <small>(${escapeHtml(f.linha)})</small></td>
+                    <td>${escapeHtml(f.oQueCelebra)}${f.aviso ? ` <strong>${escapeHtml(f.aviso)}</strong>` : ''}</td>
                   </tr>`,
                   )
                   .join('')}

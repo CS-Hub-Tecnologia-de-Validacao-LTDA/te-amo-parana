@@ -38,6 +38,7 @@ function topoHub() {
     <div class="hub-topo-links">
       <a href="${BASE}/lugares/">Lugares</a>
       <a href="${BASE}/passeios/">Passeios</a>
+      <a href="${BASE}/festas/">Festas</a>
       <a href="${BASE}/bussola/">Bússola</a>
       <a href="${BASE}/escola/">Escola</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030</a>
@@ -72,8 +73,16 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   const leiturasCidades = ler('leituras-cidades');
   const eixosEscola = ler('eixos-escola');
   const municipios = ler('municipios');
+  const festas = ler('festas');
   const mapaTurismoRaw = JSON.parse(readFileSync('docs/planejamento/dados/mapa-turismo-2026.json', 'utf8'));
   const mapaTurismoSet = new Set(mapaTurismoRaw.municipios || []);
+  const terrOficiais = JSON.parse(readFileSync('docs/planejamento/dados/territorios-oficiais.json', 'utf8')).municipios;
+  const festasPorCidade = new Map();
+  for (const f of festas) {
+    if (!festasPorCidade.has(f.cidade)) festasPorCidade.set(f.cidade, []);
+    festasPorCidade.get(f.cidade).push(f);
+  }
+  const MESES_NOMES = ['', 'Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
 
   const fotoPrincipal = a => (a.fotoPrincipal ? fotos.get(a.fotoPrincipal) : undefined);
   const regiaoPorNumero = new Map(regioes.map(r => [r.eixoNumero, r]));
@@ -202,6 +211,18 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${rotasCidade.map(r => `<li><a href="${BASE}/passeios/${h(r.id)}/">${h(r.nome)}</a><span>${h(r.subtitulo)} · ${r.paradas.length} ${r.somenteLeitura ? 'leituras' : 'paradas'} · ${h(r.duracao)}</span></li>`).join('')}
         </ul>
       </section>` : ''}
+      ${(() => {
+        const fc = festasPorCidade.get(cid.nome) || [];
+        if (!fc.length) return '';
+        return `<section data-festas-cidade aria-label="Festas da cidade em ${h(cid.nome)}">
+        <h2>Festas da cidade (${fc.length})</h2>
+        <p>Festas fixas anuais com fonte oficial. Confira a data deste ano no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener">calendário oficial da Secretaria de Turismo do Paraná ↗</a>.</p>
+        <ul class="hub-lista">
+          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)} <a href="${h(f.fonte.url)}" target="_blank" rel="noopener">${h(f.fonte.label)} ↗</a>${f.pesquisa?.u ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<div class="hub-festa-aviso">${h(f.aviso)}</div>` : ''}</span></li>`).join('')}
+        </ul>
+        <p><a class="hub-btn-sec" href="${BASE}/festas/">Ver calendário estadual completo de festas →</a></p>
+      </section>`;
+      })()}
       ${blocoEstudos}
       ${vizinhasTerritorio.length ? `<section aria-label="Outras cidades no território ${h(cid.territorio)}">
         <h2>Outras cidades em ${h(cid.territorio)}</h2>
@@ -450,6 +471,90 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       estilo,
       jsonLd,
       chamada: 'O Paraná em aula',
+    });
+  }
+
+  // 4b. Hub /festas/ — Calendário anual de festas fixas por mês, filtrável por eixo e território (Frente 06)
+  {
+    const url = `${SITE_URL}/festas/`;
+    const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
+    const redePorNome = new Map(redeParana.cidades.map(c => [c.nome, c]));
+    const cidadesComFesta = new Set(festas.map(f => f.cidade)).size;
+    const desc = `Calendário anual de ${festas.length} festas fixas em ${cidadesComFesta} cidades do Paraná, com fonte oficial e filtros por mês, eixo e território turístico.`;
+    const normBusca = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+    const gruposMes = [
+      ...Array.from({ length: 12 }, (_, i) => ({ chave: String(i + 1), titulo: MESES_NOMES[i + 1], itens: festas.filter(f => f.mes === i + 1) })),
+      { chave: '0', titulo: 'Anuais — confirmar mês na fonte oficial', itens: festas.filter(f => !f.mes) },
+    ].filter(g => g.itens.length > 0);
+
+    const html = `<main id="edicao" class="hub-ncs" data-festas>
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Calendário Anual · ${festas.length} festas fixas · ${cidadesComFesta} cidades</span>
+        <h1>Festas fixas do Paraná por mês e cidade</h1>
+        <p class="hub-lead">Registro de celebrações anuais com fonte oficial para apoiar o planejamento escolar e cultural. O Te Amo Paraná não é agenda comercial de eventos: confirme sempre datas exatas de cada edição no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener">calendário da Secretaria de Turismo do Paraná ↗</a>.</p>
+      </header>
+      <section aria-label="Filtrar festas por busca, mês, eixo e território">
+        <form class="hub-filtros" onsubmit="return false">
+          <label>Buscar festa ou cidade
+            <input type="search" data-festas-busca placeholder="Ex.: tainha, carneiro, Lapa, Colombo..." />
+          </label>
+          <label>Mês habitual
+            <select data-festas-mes>
+              <option value="">Todos os meses</option>
+              ${Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}">${MESES_NOMES[i + 1]}</option>`).join('')}
+              <option value="0">Mês a confirmar na fonte</option>
+            </select>
+          </label>
+          <label>Eixo territorial
+            <select data-festas-eixo>
+              <option value="">Todos os eixos</option>
+              ${regioes.map(r => `<option value="${r.eixoNumero}">${h(r.nomeCurto)}</option>`).join('')}
+            </select>
+          </label>
+          <label>Território turístico (SETU)
+            <select data-festas-territorio>
+              <option value="">Todos os territórios</option>
+              ${redeParana.territorios.map(t => `<option value="${h(t.nome)}">${h(t.nome)}</option>`).join('')}
+            </select>
+          </label>
+          <div class="hub-filtros-rodape">
+            <span data-festas-status role="status" aria-live="polite">${festas.length} festas fixas registradas no Paraná.</span>
+            <button type="button" class="hub-btn-sec" data-festas-limpar>Limpar filtros</button>
+          </div>
+        </form>
+      </section>
+      ${gruposMes.map(g => `<section data-festa-grupo aria-label="Festas em ${h(g.titulo)}">
+        <h2>${h(g.titulo)} (${g.itens.length})</h2>
+        <ul class="hub-lista">
+          ${g.itens.map(f => {
+            const cidRede = redePorNome.get(f.cidade);
+            const terr = cidRede?.territorio || terrOficiais[f.cidade] || '';
+            const eixoNum = cidRede?.eixo || f.eixo || '';
+            const cidLink = cidRede ? `<a href="${BASE}/cidade/${h(cidadeSlug(f.cidade))}/">${h(f.cidade)}</a>` : h(f.cidade);
+            const buscaTxt = normBusca(`${f.nome} ${f.cidade} ${terr} ${f.linha} ${f.oQueCelebra}`);
+            return `<li id="${h(f.id)}" data-festa-card data-mes="${f.mes || 0}" data-eixo="${eixoNum}" data-territorio="${h(terr)}" data-busca="${h(buscaTxt)}">
+              <strong>${h(f.nome)} — ${cidLink}${terr ? ` · ${h(terr)}` : ''}</strong>
+              <span>${h(f.periodo)} · <em>${h(f.linha)}</em>. ${h(f.oQueCelebra)} Confira a data deste ano na fonte oficial: <a href="${h(f.fonte.url)}" target="_blank" rel="noopener">${h(f.fonte.label)} ↗</a>.${f.pesquisa?.u ? ` <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<div class="hub-festa-aviso">${h(f.aviso)}</div>` : ''}</span>
+            </li>`;
+          }).join('')}
+        </ul>
+      </section>`).join('')}
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdColecao({
+      titulo: 'Festas fixas do Paraná',
+      descricao: desc,
+      url,
+      itens: festas.slice(0, 80).map(f => ({ nome: `${f.nome} (${f.cidade})`, url: `${url}#${f.id}` })),
+    });
+    await publicar('festas', '', 'Calendário Cultural  /  Paraná', 'Festas fixas do Paraná por cidade e mês', desc, `${festas.length} festas · ${cidadesComFesta} cidades`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Festas do Paraná',
     });
   }
 
