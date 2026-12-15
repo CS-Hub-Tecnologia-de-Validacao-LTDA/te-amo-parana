@@ -5,8 +5,13 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Indicador | Valor |
 |---|---:|
 | Cidades na rede (principais + regionais) | **381** (357 + 24) |
+| Referências distintas (obras) / `tipo=pesquisa` | **1882** (**1490** pesquisas) |
 | Vínculos obra×cidade em `eixos-escola.json` | **2116** |
-| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01) | **98** |
+| Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
+| Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **67** (**67** sem reserva) |
+| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **98** (**98** por `tipo=pesquisa`) |
+| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **239** vínculos (**38** cidades finas; 988 sem `pertinencia`) |
+| Valores distintos de linha temática no acervo | **126** |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **490** / 33 |
 | `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **84** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **166** |
