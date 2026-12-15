@@ -1,0 +1,26 @@
+[
+  {
+    "cidade": "Sengés",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Wenceslau Braz"
+  },
+  {
+    "cidade": "Teixeira Soares",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Tupãssi",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Assis Chateaubriand"
+  }
+]

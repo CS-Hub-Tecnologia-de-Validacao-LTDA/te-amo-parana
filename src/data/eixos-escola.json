@@ -1,13 +1,13 @@
 {
-  "versao": "Acervo de 1335 referências em 145 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1384 referências em 158 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "total": 1335,
-    "pronto": 526,
+    "total": 1384,
+    "pronto": 571,
     "restricao": 13,
-    "complementar": 613,
-    "conferir": 183,
-    "priA": 552,
-    "nc": 197
+    "complementar": 615,
+    "conferir": 185,
+    "priA": 570,
+    "nc": 202
   },
   "regrasPublicacao": [
     "Cada registro indica seu estágio de revisão. Consulte as ressalvas de dados divergentes. Para os itens em conferência, aguarde a verificação antes de usar um resumo.",
@@ -145,7 +145,12 @@
         ]
       },
       "leisTransversais": "Memória negra e povos indígenas entram nos passos 2 e 3 das duas versões (Lei 10.639/2003, alterada pela Lei 11.645/2008). O conteúdo indígena e o dos movimentos negros é de leitura. Visita a terra indígena ou a sede de entidade só com acordo prévio.",
-      "cidadesRede": []
+      "cidadesRede": [
+        "Santo Inácio",
+        "Atalaia",
+        "Nossa Senhora das Graças",
+        "Rancho Alegre"
+      ]
     },
     {
       "numero": 2,
@@ -221,7 +226,9 @@
         ]
       },
       "leisTransversais": "Além de Gomes (2018) e Rodrigues (2021), a pesquisa arqueológica de Arnt (2002, Unisinos/IAP) documenta testemunhos de ocupação pré-contato na região de Tibagi. Pinturas rupestres e garimpo entram só como leitura, nunca com localização.",
-      "cidadesRede": []
+      "cidadesRede": [
+        "Sengés"
+      ]
     },
     {
       "numero": 8,
@@ -252,7 +259,9 @@
         "São Jorge do Patrocínio",
         "São Tomé"
       ],
-      "cidadesRede": [],
+      "cidadesRede": [
+        "Jussara"
+      ],
       "rotasIds": [
         "noroeste-mata-e-rio"
       ],
@@ -592,7 +601,12 @@
         ]
       },
       "leisTransversais": "Terras indígenas e tekohas Avá-Guarani entram exclusivamente como leitura acadêmica respeitosa (Zimmermann; Kühl; Porto), nunca com localização no mapa nem convite à visitação.",
-      "cidadesRede": []
+      "cidadesRede": [
+        "Céu Azul",
+        "Boa Esperança do Iguaçu",
+        "Coronel Domingos Soares",
+        "Tupãssi"
+      ]
     },
     {
       "numero": 4,
@@ -662,7 +676,10 @@
         ]
       },
       "leisTransversais": "Comunidade Quilombola Invernada Paiol de Telha, Terra Indígena Marrecas (Kaingang) e comunidades faxinalenses/caboclas entram exclusivamente como leitura com fontes acadêmicas — sem endereços, mapas de casas ou fotos sem consentimento.",
-      "cidadesRede": []
+      "cidadesRede": [
+        "Rebouças",
+        "Teixeira Soares"
+      ]
     },
     {
       "numero": 9,
@@ -682,7 +699,9 @@
         "Lidianópolis",
         "Rosário do Ivaí"
       ],
-      "cidadesRede": [],
+      "cidadesRede": [
+        "Rio Branco do Ivaí"
+      ],
       "rotasIds": [
         "vale-ivai-terra-trabalho"
       ],
@@ -17375,6 +17394,687 @@
         "u": "https://repositorio.uel.br/items/c1405fd1-5d12-4726-b26f-00962f14523f",
         "nc": false,
         "tx": "A dissertação da UEL analisa as vivências, relações socioculturais e ações políticas da população LGBTI+ em Londrina, discutindo disputas de espaço e cidadania no interior do Paraná."
+      }
+    ],
+    "Céu Azul": [
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Educação e escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Luhm, Daiana Cristina. Política de valorização dos profissionais da educação: dimensões do financiamento da educação básica no município de Céu Azul no Paraná (2009 -2016) (2017). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/3885",
+        "nc": false,
+        "tx": "A dissertação relaciona a política de financiamento da educação com a valorização dos profissionais da educação no município de Céu Azul (PR), no recorte de 2009 a 2016. O estudo analisa se os recursos transferidos para a educação básica por meio do FUNDEB foram efetivamente destinados à valorização docente, considerando formação, carreira e condições de trabalho.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Floriano, Tânia. A proteção social nos serviços de saúde voltados à pessoa idosa em Céu Azul - PR (2021). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/5454",
+        "nc": false,
+        "tx": "A pesquisa analisa a efetividade da proteção social nos serviços de saúde destinados às pessoas idosas em Céu Azul (PR), inserindo o debate no contexto das políticas sociais brasileiras. O trabalho observa as dificuldades de acesso, qualidade e atendimento integral enfrentadas por idosos acamados ou domiciliados classificados como de risco frágil.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Entorno do Parque Nacional do Iguaçu em Céu Azul",
+        "s": "pronto",
+        "cr": "ANHOLETO, Adair. Turismo sustentável como vetor de desenvolvimento local: um estudo no município de Céu Azul – PR (2025). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/8340",
+        "nc": false,
+        "tx": "A dissertação investiga o potencial e os desafios do turismo sustentável em Céu Azul (PR), considerando as diretrizes do Plano Nacional de Turismo 2024–2027. Localizado no entorno do Parque Nacional do Iguaçu, o município reúne recursos naturais e culturais ainda pouco explorados, mapeados pela pesquisa por meio de entrevistas com gestores e empreendedores, levantamentos comunitários e diagnósticos participativos.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Imigrações",
+        "pt": "Casa do Imigrante e núcleo inicial de Céu Azul",
+        "s": "pronto",
+        "cr": "IBGE. Céu Azul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ceuazul.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE registra que a colonização de Céu Azul começou em 1952, em gleba da Cia. Pinho e Terras Ltda., com pioneiros vindos do Rio Grande do Sul e de Santa Catarina. Entre as primeiras edificações destaca-se a Casa do Imigrante, erguida em 1953, tendo o núcleo passado a distrito em 1959 e a município em 1966, com o nome escolhido devido à nitidez do céu azul avistado pelos pioneiros no morro da cidade.",
+        "escopo": "municipio"
+      }
+    ],
+    "Santo Inácio": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Povos indígenas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Paulo Henrique Martinez. Redução Jesuítica de Santo Inácio (2011). Patrimônio e memória.",
+        "u": "https://seer.assis.unesp.br/index.php/pem/pt_BR/article/view/3785",
+        "nc": false,
+        "tx": "O trabalho reúne estudos multidisciplinares voltados à compreensão e divulgação do sítio arqueológico da Redução Jesuítica de Santo Inácio, situado no município norte-paranaense à margem sul do rio Paranapanema. O volume aborda os sucessivos contingentes populacionais da área, incluindo caçadores e coletores pré-ceramistas produtores de artefatos líticos e grupos indígenas Guarani.",
+        "cu": "Conteúdo sobre sítio arqueológico e grupos indígenas Guarani: usar exclusivamente como leitura de contexto em sala de aula, sem indicar visitação livre ao sítio arqueológico.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Piotto, Vanessa Cristina. Perfilhamento e anatomia foliar do capim-mombaça adubado com nitrogênio e irrigado sob pastejo (2012). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_bb42a8f9d53dbc45425ea21d193e4a35",
+        "nc": false,
+        "tx": "A dissertação relata um experimento conduzido no município de Santo Inácio, no noroeste do Paraná, em área de pastagem de aproximadamente dois hectares dividida em piquetes sob pastejo com lotação rotacionada. O estudo avaliou a densidade de perfilhos, a dinâmica de aparecimento e morte de perfilhos e a anatomia foliar do capim-mombaça irrigado e adubado com diferentes níveis de nitrogênio ao longo das quatro estações do ano.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Santo Inácio (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoinacio.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE relata que, em 1924, o engenheiro civil Manoel Firmino de Almeida obteve do governo estadual a concessão de 50.000 hectares de terras devolutas onde se encontravam as ruínas da Redução de Santo Inácio Mini. Com pioneiros vindos da Alta Sorocabana (SP), fundou-se a Colônia Zacarias de Goes e o povoado de Santo Inácio, elevado a distrito em 1947 sob o nome de Redução de Santo Inácio, então pertencente a Jaguapitã.",
+        "cu": "Menciona as ruínas da antiga Redução de Santo Inácio Mini: manter uso exclusivamente como leitura de contexto histórica e preservação patrimonial, sem estimular visitação livre sem mediação.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Almeida, André Martins de. O turismo como alternativa de desenvolvimento regional endógeno na região da AMUSEP (2007). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_efc0ad7846d15b2dacf092c7ddc23408",
+        "nc": false,
+        "tx": "Estudo exploratório que analisa o turismo como alternativa de desenvolvimento endógeno na região da AMUSEP, a partir de três estudos de situação em Santo Inácio, Itaguajé e Munhoz de Mello. O trabalho identifica potencial para turismo rural, agroturismo e turismo de aventura nessas localidades, apontando entraves como a baixa articulação local e o conhecimento limitado sobre a atividade turística.",
+        "escopo": "regiao",
+        "recorte": "Região da AMUSEP (estudos de situação em Santo Inácio, Itaguajé e Munhoz de Mello)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "Bacia hidrográfica do ribeirão Santo Inácio",
+        "s": "pronto",
+        "cr": "Edison Fortes; Michael Vinícius de Sordi. MAPA DE NIVELAMENTO DE TOPOS NA ANÁLISE DA EVOLUÇÃO GEOMORFOLÓGICA DA BACIA HIDROGRÁFICA DO RIBEIRÃO SANTO INÁCIO, ESTADO DO PARANÁ (2014). Raega - O Espaço Geográfico em Análise.",
+        "u": "https://revistas.ufpr.br/raega/article/view/30319",
+        "nc": false,
+        "tx": "O artigo aplica mapas de nivelamento de topos em escala 1:50.000 para analisar a evolução geomorfológica da bacia hidrográfica do ribeirão Santo Inácio, tributário do rio Paranapanema no extremo norte central do Paraná. Os autores mostram como altos e baixos estruturais condicionaram processos geoquímicos, a cobertura pedológica e a formação dos fundos de vale atuais.",
+        "escopo": "regiao",
+        "recorte": "Bacia hidrográfica do ribeirão Santo Inácio (extremo norte central paranaense)"
+      }
+    ],
+    "Atalaia": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Agroindústria local em Atalaia",
+        "s": "pronto",
+        "cr": "Sora, Gisele Teixeira de Souza. Aproveitamento de resíduos agroindistriais de pimenta para elaboração de geleia diet (2011). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_41a4f1534e17eb9c70d28969d3c298bb",
+        "nc": false,
+        "tx": "A dissertação desenvolveu e caracterizou uma geleia diet a partir de resíduos e sobras de pimenta dedo-de-moça fornecidos pela agroindústria Taste of Village, localizada em Atalaia (PR). Os testes físico-químicos, microbiológicos, reológicos e sensoriais apontaram conformidade com a legislação da ANVISA, ausência de contaminação microbiológica e boa aceitação pelos provadores e consumidores.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Atalaia (ponto alto de observação)",
+        "s": "pronto",
+        "cr": "IBGE. Atalaia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/atalaia.pdf",
+        "nc": false,
+        "tx": "O registro do IBGE informa que Atalaia foi projetada por Geraldo Brook, da Companhia de Terras Norte do Paraná, com início da colonização em janeiro de 1950 por famílias pioneiras, pertencendo inicialmente a Mandaguari e depois a Nova Esperança. O nome Atalaia foi atribuído pelo Departamento Topográfico dirigido por Wladimir Babkav em referência à posição geográfica elevada da sede, semelhante a um ponto de sentinela.",
+        "escopo": "municipio"
+      }
+    ],
+    "Boa Esperança do Iguaçu": [
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Imigrações",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Boa Esperança do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaesperancadoiguacu.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE aponta que, antes da fixação dos colonizadores, a região próxima ao rio Iguaçu era habitada por povos indígenas em meio a florestas e faxinas. A partir da criação do Território Federal do Iguaçu em 1943 e da Marcha para o Oeste, famílias vindas de Caxias do Sul e de outras regiões chegaram em 1949 e 1950, formando o núcleo urbano próximo ao Ribeirão dos Micos.",
+        "cu": "O histórico cita a presença anterior de povos indígenas na região: abordar o tema como leitura de contexto histórica, com respeito às populações originárias.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Débora Borsato. 11529 - Espectro polínico de amostras de mel de meliponíneos provenientes do Estado do Paraná (2011). Cadernos de Agroecologia [Volumes 1 (2006) a 12 (2017)].",
+        "u": "https://aba-agroecologia.org.br/revista/cad/article/view/11529",
+        "nc": false,
+        "tx": "O estudo analisa os tipos polínicos presentes em amostras de mel produzidas por cinco espécies de abelhas sem ferrão (meliponíneos) coletadas em Curitiba, Guaraqueçaba e Boa Esperança do Iguaçu, no Paraná. A análise permite identificar os recursos florais utilizados pelas abelhas nessas localidades paranaenses.",
+        "escopo": "regiao",
+        "recorte": "Municípios de Curitiba, Guaraqueçaba e Boa Esperança do Iguaçu (Estado do Paraná)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Juliana Dias de Castro; Patrícia Fernandes; Elisabete Vuaden; Flávia Gizele König Brun. CADEIA PRODUTIVA DA ERVA-MATE: PRODUÇÃO, PROCESSAMENTO, COMERCIALIZAÇÃO E CONSUMO EM UMA MICRORREGIÃO DO PARANÁ (2026). Revista Ibero-Americana de Humanidades, Ciências e Educação.",
+        "u": "https://periodicorease.pro.br/rease/pt_BR/article/view/29588",
+        "nc": false,
+        "tx": "A pesquisa investiga os segmentos de produção, processamento, comercialização e consumo da cadeia produtiva da erva-mate em sete municípios das microrregiões de Dois Vizinhos e Francisco Beltrão, incluindo Boa Esperança do Iguaçu. Por meio de levantamento de campo e análise SWOT, o trabalho aponta desorganização entre elos da cadeia na microrregião.",
+        "escopo": "regiao",
+        "recorte": "Microrregiões de Dois Vizinhos e Francisco Beltrão (sete municípios do Paraná)"
+      }
+    ],
+    "Coronel Domingos Soares": [
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Coronel Domingos Soares",
+        "s": "pronto",
+        "cr": "IBGE. Coronel Domingos Soares (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/coroneldomingossoares.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE registra que Coronel Domingos Soares foi criado como distrito de Palmas pela lei municipal nº 129, de 16 de setembro de 1963. Elevou-se à categoria de município pela lei estadual nº 11.265, de 21 de dezembro de 1995, sendo instalado em 1º de janeiro de 1997 e constituído pelo distrito sede.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Soares, Marcelo Junior Ferreira. A expansão da estrutura de hidrelétricas no Sudoeste do Paraná a partir da década de 1970 (2022). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/6241",
+        "nc": false,
+        "tx": "A dissertação analisa a expansão das usinas hidrelétricas na Região Geográfica Sudoeste do Paraná a partir da década de 1970, utilizando o recorte estadual de 42 municípios definido pelo IPARDES, no qual Coronel Domingos Soares é citado. O estudo aborda a formação institucional do setor elétrico brasileiro e os impactos socioeconômicos gerados pela implantação dessas infraestruturas de energia na região.",
+        "escopo": "regiao",
+        "recorte": "Região Geográfica Sudoeste do Paraná (42 municípios, critério IPARDES)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Educação e escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Stanqueviski, Eydie Luciana Miglioranza. O discurso da professora pedagoga sobre sua atuação na implementação da formação continuada em colégios do núcleo regional de educação de Pato Branco - PR (2022). UTFPR.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/27889",
+        "nc": false,
+        "tx": "A pesquisa investiga as condições de trabalho e os objetivos enfrentados por professoras pedagogas na condução da formação continuada em escolas públicas da rede estadual ligadas ao Núcleo Regional de Educação de Pato Branco, conjunto que inclui Coronel Domingos Soares. Os dados foram coletados por questionário online durante a pandemia junto às profissionais do núcleo.",
+        "escopo": "regiao",
+        "recorte": "Núcleo Regional de Educação de Pato Branco (PR)"
+      }
+    ],
+    "Jussara": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ueslei Teodoro; Eunice Aparecida Bianchi Galati; João Balduíno Kühl; Ana Leuch Lozovei. Controle de flebotomíneos com DDT, em àrea endêmica de leishmaniose tegumentar no estado do Paraná, sul do Brasil (1998). Brazilian Archives of Biology and Technology.",
+        "u": "https://doi.org/10.1590/s1516-89131998000300014",
+        "nc": true,
+        "tx": "O artigo avaliou o uso do inseticida DDT no controle de flebotomíneos em residências, um chiqueiro e uma árvore na Fazenda Jussara, no município de Jussara (PR), entre 1992 e 1993. Antes da aplicação, foram coletados 12.960 flebotomíneos em armadilhas de Falcão, com predomínio (61,8%) da espécie Lutzomyia (Nyssomyia) whitmani.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Jussara",
+        "s": "pronto",
+        "cr": "IBGE. Jussara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jussara.pdf",
+        "nc": false,
+        "tx": "O registro do IBGE destaca que Jussara foi um dos patrimônios fundados pela Companhia de Terras Norte do Paraná, passando de distrito criado em abril de 1955 a município autônomo já em julho do mesmo ano, desmembrado de Engenheiro Beltrão. O topônimo surgiu em 1952 como homenagem dos fundadores à miss Brasil Jussara Marques.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Thaís Gomes Verzignassi Silveira; Ueslei Teodoro; Maria Valdrinez Campana Lonardoni; Max Jean Ornelas Toledo. Investigação sorológica em cães de área endêmica de leishmaniose tegumentar, no Estado do Paraná, Sul do Brasil (1996). Cadernos de Saúde Pública.",
+        "u": "https://doi.org/10.1590/s0102-311x1996000100020",
+        "nc": true,
+        "tx": "O artigo investigou 132 cães em seis propriedades agrícolas da Companhia Melhoramentos Norte do Paraná localizadas nos municípios de Jussara e Terra Boa, no Noroeste paranaense. Pela técnica de imunofluorescência indireta, 24 animais (18,2%) apresentaram títulos significativos de anticorpos, embora lâminas de lesões de seis cães tenham dado resultado negativo na microscopia direta.",
+        "escopo": "regiao",
+        "recorte": "Noroeste do Estado do Paraná (municípios de Jussara e Terra Boa)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Airton Pereira de Lima; Lorivaldo Minelli; Ueslei Teodoro; Éder Comunello. Distribuição da leishmaniose tegumentar por imagens de sensoreamento remoto orbital, no Estado do Paraná, Brasil (2002). Anais Brasileiros de Dermatologia.",
+        "u": "https://doi.org/10.1590/s0365-05962002000600005",
+        "nc": true,
+        "tx": "O estudo mapeou casos de leishmaniose tegumentar no Paraná entre 1993 e 1998 e utilizou imagens de sensoreamento remoto orbital para analisar 231 casos em Cianorte, Japurá, Jussara e São Tomé. Os resultados indicaram concentração no Norte e Oeste do estado e estreita relação da doença com áreas de mata nativa modificada e pequenas matas ciliares residuais.",
+        "escopo": "regiao",
+        "recorte": "Norte e Oeste do Paraná (municípios de Cianorte, Japurá, Jussara e São Tomé)"
+      }
+    ],
+    "Nossa Senhora das Graças": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rafael Dezotti de Almeida; Generoso De Angelis Neto; Viviane Cristhyne Bini Conte; Daiane Maria De Genaro Chiroli. Análise de área degradada, utilizada como vazadouro do Município de Nossa Senhora das Graças - PR (2023). Periódico Eletrônico Fórum Ambiental da Alta Paulista.",
+        "u": "https://publicacoes.amigosdanatureza.org.br/index.php/forum_ambiental/pt_BR/article/view/4724",
+        "nc": true,
+        "tx": "O artigo avalia os impactos ambientais provocados pelo antigo vazadouro (lixão) do município de Nossa Senhora das Graças (PR), utilizado para disposição de resíduos sólidos urbanos por quase vinte anos. A coleta de amostras de solo, água subterrânea e água superficial nas proximidades evidenciou danos ambientais e reforçou a necessidade de monitoramento técnico e recuperação de áreas degradadas.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Fé e patrimônio",
+        "pt": "Patrimônio inicial de Nossa Senhora das Graças",
+        "s": "pronto",
+        "cr": "IBGE. Nossa Senhora das Graças (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/nossasenhoradasgracas.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o patrimônio de Nossa Senhora das Graças foi fundado em 1948, recebendo o nome em homenagem à padroeira, com povoamento ampliado em 1954 por moradores vindos de Guaraci e Jaguapitã. Criado como distrito de Guaraci em 1954, o núcleo alcançou a condição de município em 25 de julho de 1960 pela lei estadual nº 4.245.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ramos, Carlos Eduardo Crispim de Oliveira. Análise de estratégias de gestão zootécnica em sistemas de produção de bovinos leiteiros. (2008). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_43f6d21a25df235d31b3c9cc9e176fab",
+        "nc": false,
+        "tx": "A tese investigou 19 propriedades leiteiras no Noroeste do Paraná, nos municípios de Colorado, Itaguagé, Nossa Senhora das Graças e Santo Inácio, entre 2006 e 2007. Com base em entrevistas semiestruturadas e análise estatística multivariada, propôs uma abordagem metodológica funcional para o manejo alimentar, de pastagens, rebanho e reprodução.",
+        "escopo": "regiao",
+        "recorte": "Noroeste do Paraná (municípios de Colorado, Itaguagé, Nossa Senhora das Graças e Santo Inácio)"
+      }
+    ],
+    "Rancho Alegre": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Fragmentos florestais da Fazenda Congonhas em Rancho Alegre",
+        "s": "pronto",
+        "cr": "Gallo, Patricia Helena. Morcegos (Mammalia: Chiroptera) em um fragmento de mata nativa e reflorestamento no município de Rancho Alegre, Paraná, Brasil (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/bb647420-a627-4a3d-ba88-52fae078afe3",
+        "nc": false,
+        "tx": "O estudo investigou a riqueza, abundância e diversidade de morcegos em dois fragmentos florestais da Fazenda Congonhas, em Rancho Alegre (PR): uma reserva legal de mata nativa (17,8 ha) e uma área de reflorestamento (11,8 ha). As coletas mensais avaliaram quais espécies da mata nativa também utilizam o reflorestamento e as variações sazonais ao longo do ano.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Educação e escola",
+        "pt": "Projeto de futsal da Prefeitura Municipal de Rancho Alegre",
+        "s": "pronto",
+        "cr": "Victor Gabriel Goulart; Marçal Guerreiro do Amaral Campos Filho. APTIDÃO FÍSICA EM CRIANÇAS PRATICANTES DE FUTSAL NA CIDADE DE RANCHO ALEGRE – PR (2023). RECIMA21 - Revista Científica Multidisciplinar.",
+        "u": "https://recima21.com.br/recima21/pt_BR/article/view/4391",
+        "nc": false,
+        "tx": "A pesquisa de campo avaliou a aptidão física de 13 crianças do sexo masculino participantes do projeto de futsal da Prefeitura Municipal de Rancho Alegre (PR), por meio de testes de IMC, Leger, flexibilidade e abdominal de 1 minuto. Os autores observaram resultados majoritariamente satisfatórios e destacaram o papel da prática esportiva regular na infância.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Caminho das Tropas",
+        "pt": "Margem da antiga estrada boiadeira em Rancho Alegre",
+        "s": "pronto",
+        "cr": "IBGE. Rancho Alegre (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ranchoalegre.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, Rancho Alegre surgiu em 1944 como uma parada à margem da estrada boiadeira, na antiga divisa entre Jataizinho e Uraí, sendo organizada pela companhia de terras Barbosa. Com o avanço do café e dos primeiros estabelecimentos comerciais, tornou-se distrito de Uraí em 1951 e município autônomo em 1960, com nome ligado ao primeiro rancho de festas dos colonos.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Diorio, Carlos Alberto. DRIS para a cultura da bananeira na região norte do Paraná (2012). UNOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UOES_144f6566e22b91a13f96dd032bdb7aaa",
+        "nc": false,
+        "tx": "A dissertação estabeleceu normas do sistema DRIS para o cultivo da banana na região Norte do Paraná a partir de 107 amostras foliares coletadas em propriedades de Andirá e Rancho Alegre. Os resultados indicaram necessidade de ajuste nas doses de adubação para nutrientes abaixo das faixas-padrão em lavouras com produtividade inferior a 75 t/ha.",
+        "escopo": "regiao",
+        "recorte": "Região Norte do Paraná (municípios de Andirá e Rancho Alegre)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Domingues, Allan Ricardo. Porta-enxertos híbridos de Trifoliata para laranja Valência nas regiões Norte e Noroeste do Paraná (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/cabe2230-905f-473b-82df-aa347cbdef50",
+        "nc": false,
+        "tx": "A pesquisa avaliou o crescimento, a produção e a qualidade de frutos da laranja Valência sobre porta-enxertos híbridos de Trifoliata nas regiões Norte e Noroeste do Paraná. Os experimentos foram instalados em duas condições de solo distintas: em Rancho Alegre, de solo predominantemente argiloso, e em Guairaçá, no Noroeste paranaense.",
+        "escopo": "regiao",
+        "recorte": "Regiões Norte e Noroeste do Paraná (Rancho Alegre e Guairaçá)"
+      }
+    ],
+    "Rebouças": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Franco, Renata Brasileiro. O trabalho das mulheres camponesas e a desigualdade de gênero nos faxinais Marmeleiro de Baixo e Linha Paraná Anta Gorda, nos municípios de Rebouças e Prudentópolis/PR (2018). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/4840",
+        "nc": false,
+        "tx": "A pesquisa analisa o trabalho produtivo e reprodutivo e as desigualdades de gênero vividas por mulheres camponesas faxinalenses, bem como sua organização de resistência no campo. Por meio de estudo de caso bibliográfico, documental e de campo, investiga os faxinais Marmeleiro de Baixo, em Rebouças (PR), e Linha Paraná Anta Gorda, em Prudentópolis (PR).",
+        "cu": "Trata de comunidade faxinalense (Faxinal Marmeleiro de Baixo): usar exclusivamente como leitura de contexto em sala de aula, sem indicar visitação livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "B",
+        "l": "Trabalho e ferrovia",
+        "pt": "Traçado da Estrada de Ferro São Paulo - Rio Grande em Rebouças",
+        "s": "pronto",
+        "cr": "IBGE. Rebouças (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reboucas.pdf",
+        "nc": false,
+        "tx": "A monografia do IBGE lembra as antigas expedições paulistas rumo aos Campos de Palmas e o início da povoação em Butiazal, transferida por volta de 1902 para Rio Azul. Com a chegada dos trilhos da Estrada de Ferro São Paulo - Rio Grande entre 1902 e 1904, o distrito passou a se chamar Antônio Rebouças, tornando-se município em 1930 e adotando o nome simplificado de Rebouças em 1943.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "cr": "ALBUQUERQUE, Jey Marinho de. Florística, estrutura e aspectos físicos de floresta ombrófila mista em sistema faxinal no município de Rebouças, Paraná (2009). UNICENTRO.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155401",
+        "nc": false,
+        "cu": "Trata de sistema faxinal: manter apenas como leitura de contexto após leitura do resumo completo, sem visitação livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "cr": "Érica Karina Silva. Os saberes e as resistências das mulheres benzedeiras em Rebouças/PR (1980 – 2022) (2023). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/Busca/Download?codigoArquivo=1505&tipoMidia=0",
+        "nc": false,
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "BARBOSA, Eduardo Mady. O incesto e as fronteiras entre o legal e o ilegal : processos - crimes em Rebouças, Paraná (1932-1948) (2014). UNICENTRO.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155713",
+        "nc": false,
+        "escopo": "municipio"
+      }
+    ],
+    "Rio Branco do Ivaí": [
+      {
+        "f": "Depois",
+        "e": "Eixo 9",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Nunes, Emanuele Helmann. Relação entre carbono orgânico, atividade microbiana e agregação de um solo arenoso, submetido a diferentes usos (2025). UEL.",
+        "u": "https://repositorio.uel.br/items/7f680d90-61ef-4b9c-adb0-9f584d2680d1",
+        "nc": false,
+        "tx": "A pesquisa conduziu coletas em uma área de solo arenoso no município de Rio Branco do Ivaí (PR) abrangendo três usos distintos: lavoura, pastagem e floresta. Foram analisadas amostras nas profundidades de 0 a 10 cm e 10 a 20 cm para investigar como o carbono orgânico total e o manejo influenciam a qualidade física, química e biológica do solo.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 9",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Rio Branco do Ivaí",
+        "s": "pronto",
+        "cr": "IBGE. Rio Branco do Ivaí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobrancodoivai.pdf",
+        "nc": false,
+        "tx": "O registro do IBGE informa que Rio Branco do Ivaí foi elevado à categoria de município pela lei estadual nº 11.258, de 21 de dezembro de 1995, desmembrado de Grandes Rios e Rosário do Ivaí. O município foi instalado em 1º de janeiro de 1997 e permanece constituído apenas pelo distrito sede.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 9",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ricardo Gobat; Marcia Regina Risso Gobato; Alireza Heidari. Storm Vortex in the Center of Paraná State on June 6, 2017: A Case Study (2019). viXra.",
+        "u": "https://vixra.org/pdf/1909.0111v1.pdf",
+        "nc": false,
+        "tx": "O estudo de caso descreve a ocorrência de um suposto tornado em 6 de junho de 2017 que atingiu os municípios de Rio Branco do Ivaí e Rosário do Ivaí, no Paraná. Com base em relatos oficiais e registros da imprensa, os autores relatam danos materiais, destruição de casas, moradores desabrigados e morte de animais silvestres e de criação.",
+        "escopo": "regiao",
+        "recorte": "Centro do Estado do Paraná (municípios de Rio Branco do Ivaí e Rosário do Ivaí)"
+      }
+    ],
+    "Sengés": [
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Educação e escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Camargo, Carla Roseane de Sales. Os professores aposentados da rede estadual de educação do Paraná, do município de Sengés – PR: analogias entre aposentadoria, trabalho e envelhecimento (2023). UEPG.",
+        "u": "https://ri.uepg.br/",
+        "nc": false,
+        "tx": "A tese de Camargo investiga as relações entre aposentadoria, trabalho e envelhecimento para professores aposentados da rede estadual de educação do Paraná no município de Sengés. A pesquisa defende que a aposentadoria não representa o marco inicial da velhice, pois permite a criação de novos projetos de vida após a ruptura com o mundo do trabalho. Trata-se de uma pesquisa qualitativa que utilizou procedimentos metodológicos da história oral.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Trabalho e ferrovia",
+        "pt": "Estação Ferroviária de Sengés e rio Jaguaricatu",
+        "s": "pronto",
+        "cr": "IBGE. Sengés (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/senges.pdf",
+        "nc": false,
+        "tx": "Segundo o histórico do IBGE, os primeiros moradores do território do atual município de Sengés estabeleceram-se por volta de 1893 às margens do rio Jaguaricatu, dedicando-se inicialmente ao plantio de milho e à criação de suínos. Em 1908, a inauguração da Estação de Ferro São Paulo-Rio Grande, denominada Sengés, atraiu novos moradores voltados à exploração das reservas de pinheiros da região. O povoado também se desenvolveu com o trânsito intenso de tropeiros entre o Rio Grande do Sul e São Paulo, sendo elevado a Distrito Policial em 1915 e a Distrito Judiciário em 1917.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fiates, Alzir Rozak. Funçoes de volume para povoamentos de Pinus elliottii var. elliottii e Pinus taeda L. para regiao de Itararé (SP)e Sengés (PR) (2013). UFPR.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_f576ffc0206881c889d0fdfe60a89107",
+        "nc": false,
+        "tx": "A pesquisa de Fiates analisa e seleciona modelos matemáticos para estimar o volume total com casca de povoamentos de Pinus elliottii e Pinus taeda em uma área regional do distrito florestal de Pouso Alto. Esse recorte abrange municípios paulistas e os distritos de Capivari, Ouro Verde e Jaguariaíva nos municípios paranaenses de Sengés e Jaguariaíva. Pelo método dos mínimos quadrados, o estudo testou quatorze modelos de equações de volume por distrito e espécie, selecionando oito deles para continuidade dos testes.",
+        "escopo": "regiao",
+        "recorte": "região de Itararé (SP) e Sengés (PR) — distrito florestal de Pouso Alto"
+      }
+    ],
+    "Teixeira Soares": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Luiz Gustavo de Oliveira; Claudia Monteiro. Práticas coronelísticas e Integralismo no município de Teixeira Soares - PR (1930-1937) (2012). Revista Tempo Espaço Linguagem (TEL).",
+        "u": "https://revistas.uepg.br/index.php/tel/pt_BR/article/view/3087",
+        "nc": false,
+        "tx": "O artigo de Oliveira e Monteiro analisa os projetos políticos em Teixeira Soares entre 1935 e 1937, período em que a estrutura coronelística presente desde a emancipação municipal de 1917 perdeu parte de seu prestígio. No cenário pós-revolução, o estudo mostra a abertura para novas ideias políticas, com destaque para o Integralismo. Segundo os autores, Teixeira Soares foi a única cidade da região dos Campos Gerais a eleger um prefeito integralista, sendo este o primeiro prefeito integralista do Brasil.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Anderson Prado. O assentamento Ernesto Che Guevara : trajetórias de vidas e luta pela trra no Paraná (2010). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+        "u": "https://repositorio.upf.br/handle/123456789/3503",
+        "nc": false,
+        "tx": "O estudo de Prado analisa o Projeto de Assentamento Ernesto Che Guevara, vinculado ao Movimento dos Trabalhadores Sem Terra no município de Teixeira Soares. A pesquisa relata a trajetória de vida de assentados para compreender como suas histórias deram forma à história do assentamento. O autor destaca que, apesar das privações e dificuldades enfrentadas pelos trabalhadores rurais, o movimento representou para essas pessoas uma busca por melhores condições de vida e esperança.",
+        "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de ponto no mapa e sem visitação escolar livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "B",
+        "l": "Trabalho e ferrovia",
+        "pt": "Estação Ferroviária de Teixeira Soares (antiga Boa Vista)",
+        "s": "pronto",
+        "cr": "IBGE. Teixeira Soares (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/teixeirasoares.pdf",
+        "nc": false,
+        "tx": "Conforme o histórico do IBGE, o território do atual município de Teixeira Soares foi inicialmente percorrido por tropeiros rumo a Ponta Grossa, recebendo os primeiros moradores paulistas a partir de 1890 na localidade então chamada Boa Vista. Em 1896, durante a construção da Estrada de Ferro São Paulo-Rio Grande, os moradores locais ofereceram terrenos para a instalação da estação ferroviária no povoado, com colaboração do engenheiro Doutor Andrade Pinto. Inaugurada em 1º de janeiro de 1900, a estação recebeu o nome de Teixeira Soares em homenagem ao engenheiro paranaense Dr. Teixeira Soares.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Vinalto Graf; Márcia Marzagão Ribeiro. Ocorrência do parasitóide Labena fiorii sp.n. (Hymenoptera, Ichneumonidae) em larvas de Hedypathes betulinus (Klug), broca da erva-mate e em Chydarteres striatus (Fabricius), broca da aroeira, (Coleoptera, Cerambycidae) (1999). Revista Brasileira de Zoologia.",
+        "u": "https://doi.org/10.1590/s0101-81751999000100013",
+        "nc": true,
+        "tx": "O artigo de Graf e Ribeiro descreve a espécie Labena fiorii sp.n., registrada em localidades do Paraná e de Santa Catarina, com foco no controle biológico da broca da erva-mate e da broca da aroeira. No recorte que inclui Teixeira Soares, o parasitóide foi encontrado em ramos de erva-mate parasitando larvas de Hedypathes betulinus, além de ocorrer em Curitiba sobre aroeira e em cidades catarinenses.",
+        "escopo": "regiao",
+        "recorte": "Paraná (Curitiba e Teixeira Soares) e Santa Catarina (Seara e Nova Teutônia)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "OLIVEIRA, Luiz Gustavo de. Devotos do Sigma : integralistas de Teixeira Soares, 1935-1938 (2015). UNICENTRO.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155693",
+        "nc": false,
+        "escopo": "municipio"
+      }
+    ],
+    "Tupãssi": [
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Primieri, Bianca Fiori. Monitoramento da geração elétrica e viabilidade econômica de um sistema fotovoltaico instalado em dois aviários em Tupãssi – PR (2019). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/4317",
+        "nc": false,
+        "tx": "A pesquisa de Primieri monitora a geração de energia elétrica e a viabilidade econômica de geradores fotovoltaicos conectados à rede em dois aviários do tipo Dark House localizados em Tupãssi, no Oeste do Paraná. O estudo analisou a geração efetiva dos sistemas sob a irradiação solar local e comparou os dados com o consumo faturado pela concessionária de energia para cálculos econômicos.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede urbana de Tupãssi (histórico de colonização e emancipação)",
+        "s": "pronto",
+        "cr": "IBGE. Tupãssi (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tupassi.pdf",
+        "nc": false,
+        "tx": "Segundo o histórico do IBGE, o patrimônio de Tupãssi iniciou-se em 1966 por meio de colonização planificada, impulsionada pela fixação de lavradores vindos do Norte do Paraná e do Rio Grande do Sul em solos férteis de terra roxa. O topônimo Tupãssi tem origem tupi e significa mãe do deus raio. Criado como distrito de Assis Chateaubriand em 1967, Tupãssi foi elevado à categoria de município em 1979 e instalado em 1º de fevereiro de 1983.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Schaedler, Adelaide Marina. Prevalência ectoparasitária em tilápias do Nilo cultivadas em viveiros escavados na Região Oeste do Paraná (2010). UNIOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7ebd5ca7d71b787166393d5f15dafe82",
+        "nc": false,
+        "tx": "O estudo de Schaedler avaliou a prevalência de ectoparasitos em 245 tilápias-do-Nilo cultivadas em viveiros escavados na Região Oeste do Paraná ao longo de nove meses. A amostra abrangeu 20 pisciculturas de terminação em Assis Chateaubriand, Maripá, Marechal Cândido Rondon e Toledo, além de um viveiro de alevinos em Tupãssi, identificando oito espécies de parasitos com maior prevalência de tricodinídeos.",
+        "escopo": "regiao",
+        "recorte": "Região Oeste do Paraná"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ribeiro, Rita de Cássia. Desenvolvimento rural sustentável e agricultura familiar: diagnóstico participativo de indicadores econômicos, sociais e ambientais na região Oeste do Paraná (2015). UNIOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_ca71c56c60f19b089197f663aff7a5db",
+        "nc": false,
+        "tx": "A pesquisa de Ribeiro investiga a percepção de agricultores familiares sobre os desafios para o desenvolvimento rural sustentável na região Oeste do Paraná, no recorte da Chamada Pública Lote 36 entre o Instituto Emater e o Ministério do Desenvolvimento Agrário. O levantamento abrangeu nove municípios da região, incluindo Tupãssi, analisando as dimensões econômica, social e ambiental da sustentabilidade.",
+        "escopo": "regiao",
+        "recorte": "região Oeste do Paraná (Lote 36 da Chamada Pública)"
       }
     ]
   }

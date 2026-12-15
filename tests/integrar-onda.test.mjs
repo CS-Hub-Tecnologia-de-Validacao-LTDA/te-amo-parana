@@ -31,12 +31,14 @@ function clonarDadosSemCidades(cidadesRemover) {
   };
 
   for (const cid of cidadesRemover) {
+    const existing = redeParana.cidades.find((c) => c.nome === cid);
+    if (!existing) continue;
     snapshot.porCidade[cid] = eixosEscola.porCidade[cid];
-    snapshot.rede[cid] = redeParana.cidades.find((c) => c.nome === cid);
+    snapshot.rede[cid] = existing;
     snapshot.leituras[cid] = leituras[cid];
     snapshot.ficha[cid] = fichaEstudos[cid];
-    snapshot.territorios[cid] = snapshot.rede[cid].territorio;
-    snapshot.eixo[cid] = snapshot.rede[cid].eixo;
+    snapshot.territorios[cid] = existing.territorio;
+    snapshot.eixo[cid] = existing.eixo;
 
     delete eixosEscola.porCidade[cid];
     delete leituras[cid];
@@ -120,7 +122,9 @@ test('integrar.mjs reproduz fielmente 3 cidades reais da onda 1 (Arapuã, Balsa 
 });
 
 test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e suporta segundo nível + promoção', () => {
-  const { tmpDir } = clonarDadosSemCidades([]);
+  const { tmpDir } = clonarDadosSemCidades(['Abatiá', 'Agudos do Sul', 'Ampére']);
+  const redeInicial = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
+  const regionaisBase = redeInicial.cidades.filter((c) => c.nivel === 'regional').length;
   try {
     // 1. Recusa só-IBGE, URL com parana.pr.gov.br e palavra proibida
     const relRecusas = integrarOnda({
@@ -210,7 +214,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
     const rede1 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
     const abatia1 = rede1.cidades.find((c) => c.nome === 'Abatiá');
     assert.equal(abatia1.nivel, 'regional');
-    assert.equal(rede1.resumo.cidadesRegionais, 1);
+    assert.equal(rede1.resumo.cidadesRegionais, regionaisBase + 1);
     const eixos1 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
     const itemConferir = eixos1.porCidade['Abatiá'].find((t) => t.s === 'conferir');
     assert.equal(itemConferir.tx, undefined, 'trabalho conferir perde tx automaticamente');
@@ -251,7 +255,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
     assert.equal(relPromo.promovidas.length, 1);
     const rede2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'rede-parana.json'), 'utf8'));
     assert.equal(rede2.cidades.find((c) => c.nome === 'Abatiá').nivel, 'principal');
-    assert.equal(rede2.resumo.cidadesRegionais, 0);
+    assert.equal(rede2.resumo.cidadesRegionais, regionaisBase);
     const eixos2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
     assert.equal(eixos2.porCidade['Abatiá'].length, 5, 'trabalhos regionais preservados como contexto');
     assert.equal(eixos2.porCidade['Abatiá'][0].escopo, 'municipio', 'trabalhos do município ordenados antes dos regionais');
