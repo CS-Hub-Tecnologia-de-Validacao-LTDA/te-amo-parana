@@ -5974,7 +5974,8 @@
         "tx": "Formação da Igreja Presbiteriana Central de Cascavel (IPCC) entre 1952 e 1966, a chegada do presbiterianismo ao Paraná e as estratégias dos pastores missionários.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 6",
@@ -5989,12 +5990,13 @@
         "tx": "Mostra como livros didáticos, imprensa, literatura memorialista e lugares de memória constroem a imagem de uma Cascavel homogênea, mítica e harmoniosa. Usa entrevistas de história oral com professoras dos anos iniciais. Traz a leitura do calçadão da Av. Brasil de 1987 (projeto de Nélson Nastás) e dos monumentos do centro.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Memórias sobre a ação de madereiras: o processo de extração da floresta no município de…",
         "s": "pronto",
         "cr": "Daniele Brocardo. Memórias sobre a ação de madereiras: o processo de extração da floresta no município de Cascavel/PR (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6009,7 +6011,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A presença cultural dos imigrantes haitianos, a partir de 2010, na cidade de Cascavel - PR",
         "s": "pronto",
         "cr": "Mirtes Teresinha Werlang. A presença cultural dos imigrantes haitianos, a partir de 2010, na cidade de Cascavel - PR (2021). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6024,7 +6026,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Áreas verdes urbanas: uso e estrutura do Parque Paulo Gorski na cidade de Cascavel - PR",
         "s": "pronto",
         "cr": "Rodrigo José de Campos. Áreas verdes urbanas: uso e estrutura do Parque Paulo Gorski na cidade de Cascavel - PR (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6050,7 +6052,8 @@
         "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 6",
@@ -6064,12 +6067,13 @@
         "tx": "Datas e fatos para o centro: plano diretor de 1968 (consultor Gustavo Gama Monteiro) e plano de 1978 (Jaime Lerner); asfaltamento e alargamento de avenidas, verticalização, criação de parques, praças e zoológico; a Av. Brasil como eixo; o obelisco do marco zero na Praça Getúlio Vargas; o Edifício Copal, de Gama Monteiro; o lema 'Capital do Otimismo'; o código de 1969 que proibiu criar porcos no perímetro urbano. Analisa os jornais Diário d'Oeste (1968-1969) e O Paraná (1977).",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "'Quando entrei aqui era tudo mato [...] e agora se enxerga tudo vermelho de soja': percepções…",
         "s": "pronto",
         "cr": "Daniele Brocardo. 'Quando entrei aqui era tudo mato [...] e agora se enxerga tudo vermelho de soja': percepções acerca das transformações na paisagem em Cascavel/PR (2020). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6093,12 +6097,13 @@
         "tx": "Descreve o projeto Unioeste-Prefeitura (desde 2009) de limpar, catalogar e digitalizar o acervo do MIS, feito no CEPEDAL; cerca de 40 mil fotos; parte publicada no site do MIS. Mostra como as fotos servem para contar a colonização do Oeste.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Análise do potencial turístico agroindustrial familiar rural: implantação de rotas",
         "s": "pronto",
         "cr": "Jéssica Becker da Luz. Análise do potencial turístico agroindustrial familiar rural: implantação de rotas (2020). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6113,7 +6118,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Terra e memória: os territórios Guarani no oeste do Paraná",
         "s": "pronto",
         "cr": "Paulo Humberto Porto Borges. Terra e memória: os territórios Guarani no oeste do Paraná (2011). Perspectiva Geográfica (Unioeste), v. 6, n. 7.",
@@ -6139,12 +6144,13 @@
         "tx": "Entrevistas em vídeo com pioneiros sobre costumes e histórias do dia a dia de Cascavel; produto final é o documentário 'Reminiscências: vozes e imagens de Cascavel-PR' (2020), que junta os depoimentos com fotos históricas do MIS.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Os trabalhadores sem terra no processo de formação do assentamento Valmir Mota: Cascavel…",
         "s": "complementar",
         "cr": "Cintia Valéria de Mello. Os trabalhadores sem terra no processo de formação do assentamento Valmir Mota: Cascavel, Paraná (1999-2017) (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6165,7 +6171,8 @@
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Mutirão Laice (anos 1970) e Assentamento Wilson Gonçalves (2016, famílias removidas do Jardim Gramado), no Cascavel Velho; entrevistas com moradores e dados do IBGE; regularização fundiária em curso na data do estudo (2021).",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -6176,12 +6183,13 @@
         "cr": "Carlos Alberto Schulze. O turismo de negócios e eventos em Cascavel (Paraná, Brasil): oportunidade para expansão e consolidação do segmento na cidade (2013). Turismo & Sociedade (UFPR), v. 6, n. 2.",
         "u": "https://revistas.ufpr.br/turismo/article/download/30254/20353",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Luta de classes, trabalhadores e frigoríficos em Cascavel-PR (1980-2015)",
         "s": "complementar",
         "cr": "Guilherme Dotti Grando. Luta de classes, trabalhadores e frigoríficos em Cascavel-PR (1980-2015) (2017). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6199,12 +6207,13 @@
         "cr": "Jael dos Santos. Aportes sobre a virtualização de acervos mnemônicos a partir do Projeto MIS (2009-2011) (2011). Espaço Plural (Unioeste), ano XII, n. 25.",
         "u": "https://e-revista.unioeste.br/index.php/espacoplural/article/download/7293/5346",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Experiências de trabalhadores e culturas em tensão: relações de desigualdade no final do século…",
         "s": "complementar",
         "cr": "Leonardo David Oliveira Gomes. Experiências de trabalhadores e culturas em tensão: relações de desigualdade no final do século XX e início do XXI, Cascavel-PR (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6216,7 +6225,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Terra e poder: possibilidades e perspectivas",
         "s": "complementar",
         "cr": "Paulo José Koling. Terra e poder: possibilidades e perspectivas (2009). Tempos Históricos (Unioeste), v. 13.",
@@ -6227,7 +6236,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Das grafias rascunhadas da ditadura à construção de um espaço do saber: a importância da…",
         "s": "complementar",
         "cr": "Gean Carlos Royer. Das grafias rascunhadas da ditadura à construção de um espaço do saber: a importância da UNIOESTE nas transformações sociais da cidade de Cascavel - PR (2021). Universidade Estadual do Oeste do Paraná (Unioeste), campus Cascavel.",
@@ -6239,7 +6248,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Experiências dos trabalhadores comerciários no contexto da mundialização do capital: fusão…",
         "s": "complementar",
         "cr": "Karen Renata Capelesso. Experiências dos trabalhadores comerciários no contexto da mundialização do capital: fusão Casas Bahia e Ponto Frio em Cascavel - PR (1992 - 2011) (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6251,7 +6260,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Combatendo a 'corrupção' em Cascavel: análise de processos da Comissão Geral de Investigações…",
         "s": "complementar",
         "cr": "Paulo Roberto Krüger. Combatendo a 'corrupção' em Cascavel: análise de processos da Comissão Geral de Investigações em 1969 e 1970 (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -6263,7 +6272,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Terra, sangue e ambição: a gênese de Cascavel",
         "s": "complementar",
         "cr": "Vander Piaia. Terra, sangue e ambição: a gênese de Cascavel (2013).",
@@ -6282,7 +6291,8 @@
         "u": "https://tede.unioeste.br/handle/tede/8008",
         "nc": false,
         "tx": "Versão ampliada do artigo de 2023: os dois planos diretores, a imprensa (Diário d'Oeste, Fronteira do Iguaçu, O Paraná) e a Praça do Migrante e seu monumento lidos como símbolos da modernização durante a ditadura.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -6294,14 +6304,15 @@
         "u": "https://tede.unioeste.br/handle/tede/7050",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       }
     ],
     "Foz do Iguaçu": [
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Mapeamento demolinguístico de estudantes internacionais na rede municipal de educação de Foz do…",
         "s": "pronto",
         "cr": "Ariel Matías Blanco; Brenda de Oliveira Alvarez. Mapeamento demolinguístico de estudantes internacionais na rede municipal de educação de Foz do Iguaçu: relatório 2025/2026 (2026). UNILA (projeto de extensão Español para fines específicos) e SMED Foz do Iguaçu.",
@@ -6324,7 +6335,8 @@
         "tx": "Paisagem urbana de 1970 a 2013; início da obra de Itaipu em 1974; cerca de 40 mil trabalhadores; Vilas A, B e C para categorias diferentes de empregados; bairros que nasceram em volta. Fontes: fotos, história oral, planos diretores.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -6340,12 +6352,13 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Fronteira Brasil-Paraguai (Foz do Iguaçu e Hernandárias)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Memórias da gastronomia a partir das cozinhas hoteleiras em Foz do Iguaçu",
         "s": "pronto",
         "cr": "Lavínia Raquel Martins de Martins. Memórias da gastronomia a partir das cozinhas hoteleiras em Foz do Iguaçu (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6360,7 +6373,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Do couvert ao café: pescadores, memórias e comidas",
         "s": "pronto",
         "cr": "Paola Stefanutti. Do couvert ao café: pescadores, memórias e comidas (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6385,7 +6398,8 @@
         "tx": "Lazer e convivência na Vila A nos anos 1970 e 1980; 13 entrevistas, 12 com ex-moradores e uma com o arquiteto que planejou as vilas; boletins da UNICON, fotos e documentos.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -6401,12 +6415,13 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Tríplice Fronteira (Foz do Iguaçu, Ciudad del Este e Puerto Iguazú)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Migração, memória e literatura: lembranças de um barrageiro de Itaipu",
         "s": "pronto",
         "cr": "Josiane Nava. Migração, memória e literatura: lembranças de um barrageiro de Itaipu (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6421,7 +6436,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Memória dos desapropriados do Parque Nacional do Iguaçu: as fronteiras do cotidiano em terras…",
         "s": "pronto",
         "cr": "Lara Luciana Leal Seixas. Memória dos desapropriados do Parque Nacional do Iguaçu: as fronteiras do cotidiano em terras (i) legais? (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6447,12 +6462,13 @@
         "tx": "História da paróquia de 1924 a 2015: fases de construção, padres que a dirigiram, a reforma, demolição e reconstrução de 2015 com 'conceito histórico'. Fontes: painéis, documentos, fotos, o próprio prédio e depoimentos orais.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Memórias da ponte internacional da amizade: representações de um espaço binacional",
         "s": "pronto",
         "cr": "Milena Costa Mascarenhas. Memórias da ponte internacional da amizade: representações de um espaço binacional (2020). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6468,7 +6484,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Das feiras às culturas (no plural) da tríplice fronteira",
         "s": "pronto",
         "cr": "Paola Stefanutti. Das feiras às culturas (no plural) da tríplice fronteira (2020). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6484,7 +6500,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A resiliência da comunidade quilombola Apepu em zona fronteiriça",
         "s": "complementar",
         "cr": "Ana Caroline Alves da Cunha Dozzo; Marcia Dahmer de Morais. A resiliência da comunidade quilombola Apepu em zona fronteiriça (2024). Tempo da Ciência (Unioeste, Toledo), v. 31, n. 62.",
@@ -6497,7 +6513,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Céus sobre as fronteiras: um estudo sobre astronomia Avá-Guarani, multiculturalidade e suas…",
         "s": "complementar",
         "cr": "Aroldo da Silva Tavares. Céus sobre as fronteiras: um estudo sobre astronomia Avá-Guarani, multiculturalidade e suas representações (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6510,7 +6526,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Fronteiras de um quilombo em construção: um estudo sobre o processo de demarcação das terras da…",
         "s": "complementar",
         "cr": "Claudia Cristina Hoffmann. Fronteiras de um quilombo em construção: um estudo sobre o processo de demarcação das terras da Comunidade Negra Manoel Ciríaco dos Santos Guaíra/PR (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6524,7 +6540,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "O chão da aldeia Arapy: a retomada do território pelo povo Guarani no Município de Foz do…",
         "s": "complementar",
         "cr": "Escarlet Luiza de Lemos. O chão da aldeia Arapy: a retomada do território pelo povo Guarani no Município de Foz do Iguaçu- PR (2025). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6538,7 +6554,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Etno-história Guarani e a construção do espaço a partir da arquitetura: um estudo de caso na…",
         "s": "complementar",
         "cr": "Gracieli Erna Schubert Kühl. Etno-história Guarani e a construção do espaço a partir da arquitetura: um estudo de caso na Aldeia Tekoha Añetete (2013). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6552,7 +6568,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A presença da cultura afro-brasileira na fronteira da cidade de Foz do Iguaçu - Paraná - Brasil",
         "s": "complementar",
         "cr": "Jarbas da Silva Guimarães. A presença da cultura afro-brasileira na fronteira da cidade de Foz do Iguaçu - Paraná - Brasil (2021). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6574,12 +6590,13 @@
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Retirada de cemitérios na formação do lago, com foco no cemitério da antiga vila de Alvorada do Iguaçu, distrito de Foz; memórias de ex-moradores.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "A árvore da vida: reflexões sobre o artesanato de referência cultural do território trinacional…",
         "s": "complementar",
         "cr": "Mac Donald Fernandes Bernal. A árvore da vida: reflexões sobre o artesanato de referência cultural do território trinacional do Iguaçu (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6600,7 +6617,8 @@
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Origem e organização do Maracatu Alvorada Nova, primeiro grupo de maracatu de Foz, como Ponto de Cultura e empreendimento solidário.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -6611,12 +6629,13 @@
         "cr": "Andressa Szekut; Samuel Klauck. Diversidade populacional: discursos de fixação do patrimônio cultural de Foz do Iguaçu/PR (2012). Ideação (Unioeste), v. 14, n. 2.",
         "u": "https://e-revista.unioeste.br/index.php/ideacao/article/view/7175",
         "nc": true,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A alimentação como processo de integração da comunidade Árabe em Foz do Iguaçu",
         "s": "complementar",
         "cr": "Clenise Maria Reis Capellani dos Santos. A alimentação como processo de integração da comunidade Árabe em Foz do Iguaçu (2013). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6628,7 +6647,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Territorialidades e resistências históricas: panorama continental e atualidades do povo Guarani…",
         "s": "complementar",
         "cr": "Clovis Brighenti. Territorialidades e resistências históricas: panorama continental e atualidades do povo Guarani (capítulo) (2019). Atena Editora (livro org. por Wagner Roberto do Amaral e Elisa Yoshie Ichikawa).",
@@ -6646,12 +6665,13 @@
         "u": "https://fozdoiguacu.osbrasil.org.br/wp-content/uploads/sites/43/2022/02/Caderno-Foz-do-Iguacu-UNILA-e-OSB-FI.pdf",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Avá-Guarani: a construção de Itaipu e os direitos territoriais",
         "s": "conferir",
         "cr": "Gustavo Kenner Alcântara; João Akira Omoto; Julio José Araujo Junior; Luciana Maria de Moura Ramos. Avá-Guarani: a construção de Itaipu e os direitos territoriais (2019). Escola Superior do Ministério Público da União (ESMPU).",
@@ -6670,7 +6690,8 @@
         "u": "https://tede.unioeste.br/handle/tede/2540",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 6",
@@ -6682,12 +6703,13 @@
         "u": "https://tede.unioeste.br/handle/tede/2538",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Presença das línguas chinesas e integração de chineses em diversos espaços sociais de Foz do…",
         "s": "complementar",
         "cr": "Michele Siu Mui Yu. Presença das línguas chinesas e integração de chineses em diversos espaços sociais de Foz do Iguaçu – PR: um estudo interdisciplinar (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6699,7 +6721,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Memórias que narram a cidade: a trajetória de dois imigrantes portugueses em Foz do Iguaçu",
         "s": "complementar",
         "cr": "Samuel Cabanha. Memórias que narram a cidade: a trajetória de dois imigrantes portugueses em Foz do Iguaçu (2017). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6711,7 +6733,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A (re)construção de identidades de imigrantes na região de fronteira: um estudo a partir da…",
         "s": "complementar",
         "cr": "Valéria de Oliveira Fernandes. A (re)construção de identidades de imigrantes na região de fronteira: um estudo a partir da Escola Árabe de Foz do Iguaçu (2014). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6730,7 +6752,8 @@
         "u": "https://tede.unioeste.br/handle/tede/3649",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -6742,7 +6765,8 @@
         "u": "https://tede.unioeste.br/handle/tede/5882",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -6754,7 +6778,8 @@
         "u": "https://tede.unioeste.br/handle/tede/2544",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -6766,12 +6791,13 @@
         "u": "https://tede.unioeste.br/handle/tede/2558",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Vivências nas territorialidades transfronteiriças do Iguassu (TTI)",
         "s": "complementar",
         "cr": "Giuliano Silveira Derrosso. Vivências nas territorialidades transfronteiriças do Iguassu (TTI) (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6790,12 +6816,13 @@
         "u": "https://tede.unioeste.br/handle/tede/4966",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Foz do Iguaçu intercultural: cotidiano e narrativas da alteridade",
         "s": "complementar",
         "cr": "Nara Regina Olmedo de Oliveira. Foz do Iguaçu intercultural: cotidiano e narrativas da alteridade (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6807,7 +6834,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Parque Nacional do Iguaçu: desafios do turismo de massa em uma região de fronteira",
         "s": "complementar",
         "cr": "Paulo Rogério de Moraes. Parque Nacional do Iguaçu: desafios do turismo de massa em uma região de fronteira (2026). Universidade Federal da Integração Latino-Americana (UNILA).",
@@ -6825,12 +6852,13 @@
         "u": "https://tede.unioeste.br/handle/tede/7169",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Parque Nacional do Iguaçu e a nova Ferroeste: potenciais consequências do megaprojeto de…",
         "s": "complementar",
         "cr": "Thaís de Oliveira. Parque Nacional do Iguaçu e a nova Ferroeste: potenciais consequências do megaprojeto de infraestrutura ferroviária (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
@@ -6842,7 +6870,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "A integração do Parque Nacional do Iguaçu e Parque Nacional Iguazú e as contribuições das duas…",
         "s": "complementar",
         "cr": "Wemerson Augusto da Silva Pinheiro. A integração do Parque Nacional do Iguaçu e Parque Nacional Iguazú e as contribuições das duas unidades de conservação para a divulgação científica e a educação ambiental (2026). Universidade Federal da Integração Latino-Americana (UNILA).",
@@ -6859,7 +6887,8 @@
         "cr": "Andressa Szekut; Samuel Klauck. Ativação patrimonial e turismo: reflexões, aproximações e diálogos a partir da possibilidade de exploração das memórias da construção de Itaipu Binacional (2021). Ateliê do Turismo (UFMS), v. 5, n. 2.",
         "u": "https://periodicos.ufms.br/index.php/adturismo/article/download/12270/9083",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
@@ -6871,12 +6900,13 @@
         "u": "https://tede.unioeste.br/handle/tede/7780",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Em busca de uma práxis descolonizadora no turismo: perspectivas para a integração regional…",
         "s": "conferir",
         "cr": "Therbio Felipe Moraes Cezar. Em busca de uma práxis descolonizadora no turismo: perspectivas para a integração regional (AR-BR-PY) por meio do cicloturismo e da interculturalidade em caminhos guaranis (2026). Universidade Federal da Integração Latino-Americana (UNILA).",
@@ -6972,7 +7002,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Eixo 6 / linha Colonização e terra (Revolta dos Posseiros)",
         "s": "conferir",
         "cr": "Roberto Pocai Filho. Entre anônimos, armados e rebeldes: os elementos da História Social na Revolta dos Posseiros de 1957 (2013). Revista Mundos do Trabalho (UFSC), v. 5, n. 10, p. 107-124.",
@@ -7010,7 +7040,7 @@
       {
         "e": "Eixo 6",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Eixo 6 / linha Colonização e terra (Revolta dos Posseiros)",
         "s": "conferir",
         "cr": "Giann Paulo Canova. A Revolta dos Posseiros de 1957 no Sudoeste do Paraná: o levante no município de Pato Branco e o papel das relações sociais (2025). Revista NEP (UFPR), v. 11, n. 1, p. 199-222.",
@@ -7021,7 +7051,7 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Eixo 6 / linha Colonização e terra (Revolta dos Posseiros)",
         "s": "conferir",
         "cr": "Everly Pegoraro. Através das ondas do rádio: a mediação de um levante agrário em 1957 (2009). Revista Estudos de Comunicação (PUCPR), v. 10, n. 22, p. 201-210.",
@@ -7128,13 +7158,14 @@
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "natureza-aguas",
+        "linha": "patrimonio-fe",
         "pt": "Lago de Itaipu (contexto)",
         "s": "complementar",
         "cr": "Kleber Dreicy Melchior. A migração dos mortos: remanejamento de cemitérios na região do Lago de Itaipu (2012). Universidade Estadual do Oeste do Paraná (Unioeste), campus Foz do Iguaçu.",
         "u": "https://tede.unioeste.br/handle/tede/2592",
         "nc": true,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -7260,7 +7291,8 @@
         "u": "https://tede.unioeste.br/handle/tede/8626",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
@@ -7403,7 +7435,8 @@
         "nc": true,
         "us": "Sem adaptações do original (ND)",
         "tx": "Fotos dos anos 1950 de Toledo escolhidas pelo Museu Histórico Willy Barth para álbuns, projetos e banners; como essas imagens criaram uma 'cultura da memória' a partir dos anos 1980.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -7451,7 +7484,8 @@
         "u": "https://tede.unioeste.br/handle/tede/7742",
         "nc": true,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -7500,7 +7534,8 @@
         "us": "Permite resumo e trecho curto com crédito",
         "tx": "Os três símbolos do pórtico de Maripá. Datas: primeira corrida de tratores na avenida em 1990; primeira unidade experimental de piscicultura em 1993; Programa de Fomento ao Peixe em 1996; primeira Festa do Peixe e da Orquídea em 1998; Tratoródromo em 2003. Fontes orais, jornais e revistas.",
         "cu": "Horários, visitas e datas de eventos mudam: confirme com o local ou o órgão responsável antes de ir.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -16100,7 +16135,8 @@
         "cu": "O resumo fala em 'marcha de Luiz Carlos Prestes'; o nome 'Coluna Prestes' aparece nas palavras-chave. O resumo não usa o nome 'Memorial Coluna Prestes'.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       }
     ],
     "Capanema": [
@@ -17306,7 +17342,8 @@
         "cu": "Tema sensível: moradia irregular e exclusão social. Não expor endereços ou famílias de alunos.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       }
     ],
     "Cruzeiro do Oeste": [
@@ -19240,7 +19277,8 @@
         "cu": "A pesquisa trata de discursos de identidade e turismo; vale lembrar à turma que a imagem divulgada é uma escolha e não mostra toda a história do município.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 6",
@@ -19281,7 +19319,8 @@
         "cr": "IBGE. Maripá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística, Biblioteca IBGE.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/maripa.pdf",
         "nc": false,
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Matelândia": [
@@ -19354,7 +19393,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/matelandia.pdf",
         "nc": false,
         "cu": "O texto do IBGE traz a data '31 de junho de 1950', que não existe; não use essa data sem outra fonte.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Terra Roxa": [
@@ -19423,7 +19463,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraroxa.pdf",
         "nc": false,
         "cu": "O texto do IBGE dá a instalação do município em 27/10/1962, antes da lei de criação de 15/12/1963; as datas divergem.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Nova Laranjeiras": [
@@ -19493,7 +19534,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novalaranjeiras.pdf",
         "nc": false,
         "cu": "O histórico do IBGE fala só da colonização a partir de 1947 e não menciona os povos indígenas que já viviam na região; complemente com as pesquisas da UFFS.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Cruzeiro do Iguaçu": [
@@ -19563,7 +19605,8 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_89fd5b4f79ad242fca6a71d033a58f96",
         "nc": true,
         "cu": "Estudo regional dos municípios da Região Turística Vales do Iguaçu; a página de registro não diz quais municípios foram analisados em detalhe.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -19575,7 +19618,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzeirodoiguacu.pdf",
         "nc": false,
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -19667,7 +19711,8 @@
         "tx": "A pesquisa analisa a efetividade da proteção social nos serviços de saúde destinados às pessoas idosas em Céu Azul (PR), inserindo o debate no contexto das políticas sociais brasileiras. O trabalho observa as dificuldades de acesso, qualidade e atendimento integral enfrentadas por idosos acamados ou domiciliados classificados como de risco frágil.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 6",
@@ -19906,7 +19951,8 @@
         "nc": false,
         "tx": "O documento do IBGE registra que Coronel Domingos Soares foi criado como distrito de Palmas pela lei municipal nº 129, de 16 de setembro de 1963. Elevou-se à categoria de município pela lei estadual nº 11.265, de 21 de dezembro de 1995, sendo instalado em 1º de janeiro de 1997 e constituído pelo distrito sede.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -20489,7 +20535,8 @@
         "nc": false,
         "tx": "Segundo o histórico do IBGE, o patrimônio de Tupãssi iniciou-se em 1966 por meio de colonização planificada, impulsionada pela fixação de lavradores vindos do Norte do Paraná e do Rio Grande do Sul em solos férteis de terra roxa. O topônimo Tupãssi tem origem tupi e significa mãe do deus raio. Criado como distrito de Assis Chateaubriand em 1967, Tupãssi foi elevado à categoria de município em 1979 e instalado em 1º de fevereiro de 1983.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -20993,7 +21040,8 @@
         "nc": false,
         "tx": "O texto do IBGE situa a origem de Guaraniaçu na faixa de fronteira oeste do Paraná, região que permaneceu pouco povoada entre os séculos anteriores e a fundação da Colônia Militar do Iguaçu em 1888. O município formou-se como parte da ocupação recente desse sertão ocidental paranaense.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Jaboti": [
@@ -21218,7 +21266,8 @@
         "nc": false,
         "tx": "Em 1948, as famílias Essar, Cristòvão Morais Filho e Bazanella instalaram-se na localidade de Encruzilhada Tapejara atraídas pela fertilidade das terras para o café, substituindo as florestas por lavouras de café, milho e feijão. O nome Nova Aurora surgiu após um sermão do padre Luiz Bernardes, sendo o distrito criado em 1961 (subordinado a Cascavel) e elevado a município em 1967.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Nova Tebas": [
@@ -21438,7 +21487,8 @@
         "nc": false,
         "tx": "O desenvolvimento de Salgado Filho foi impulsionado pela firma colonizadora Erechim, com atuação de Adolfo Spessato, que homenageou o senador gaúcho Salgado Filho na escolha do nome. Criado como distrito de Barracão em 1955, tornou-se município em 1963 (instalado em 1964) com os distritos de Salgado Filho, São Sebastião da Bela Vista e Tiradentes, recebendo depois Flor da Serra.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -21555,7 +21605,8 @@
         "nc": false,
         "tx": "Em 1925, os primeiros povoadores João Vieira dos Santos, Francisco Felix e Fabrício Marcondes abriram estrada ligando a localidade a Chopinzinho, construindo as primeiras casas de pau a pique ou madeira lascada em meio à mata virgem. Elevado a município em 1960 (instalado em 1961) com nome herdado do rio São João, o território desmembrou-se de Chopinzinho e passou a reunir os distritos de São João, Dois Irmãos, Nova Lourdes e Vila Paraíso.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Turvo": [
@@ -21708,7 +21759,8 @@
         "escopo": "regiao",
         "recorte": "pequenos municípios (incluindo Bom Sucesso do Sul)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -22062,7 +22114,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/diamantedoeste.pdf",
         "nc": false,
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Enéas Marques": [
@@ -22106,7 +22159,8 @@
         "tx": "Realizada no Programa de Pós-Graduação em Educação da UNIOESTE, a pesquisa analisa representações sobre violência doméstica contra mulheres presentes nas falas de profissionais da rede de proteção e atendimento de Enéas Marques. O trabalho identifica as dinâmicas dos serviços prestados pela rede local e as representações de gênero de quem nela atua.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -22119,7 +22173,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que Enéas Marques surgiu da campanha Marcha para o Oeste, com a criação da Colônia Agrícola General Osório (CANGO) e a posterior legalização de terras pelo Getsop. O povoado foi elevado a distrito de Jaracatiá em 1961, nome inspirado em um córrego e nas árvores de suas margens, e tornou-se município em 1964.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -22603,7 +22658,8 @@
         "nc": false,
         "tx": "O documento do IBGE descreve a região originalmente coberta por mata de pinheiros e habitada por indígenas possivelmente kaingang, até a abertura de picadões liderada por José Nogueira do Amaral e seus descendentes entre o rio Iguaçu e a antiga estrada de Foz do Iguaçu. Entre 1900 e 1910, parte das terras passou a Horácio Pio e a novos moradores dedicados à agricultura de subsistência, surgindo em 1945 o ensino em casa escolar particular.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Sabáudia": [
@@ -25268,7 +25324,8 @@
         "tx": "A dissertação analisa a gênese, a evolução e a consolidação da indústria em Ampére, identificando seus fatores determinantes em articulação com o contexto regional e nacional. Também apresenta um panorama da dinâmica do setor moveleiro no Brasil em relação ao município.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -25309,7 +25366,8 @@
         "nc": false,
         "tx": "O documento registra a chegada dos primeiros moradores vindos de Pato Branco e Francisco Beltrão em 1945 por um picadão até Santo Antônio do Sudoeste, bem como o aumento da colonização a partir de 1948 e a organização da comunidade religiosa em 1949. Informa que Ampére foi criado como distrito de Capanema pela Lei Estadual nº 3511, de 30 de dezembro de 1957, e elevado a município pela Lei Estadual nº 4348, de 11 de abril de 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Bom Jesus do Sul": [
@@ -25339,7 +25397,8 @@
         "nc": false,
         "tx": "O documento informa que o distrito foi criado como Bom Jesus do Barracão pela Lei Municipal nº 13, de 20 de agosto de 1955, subordinado a Barracão. Em 21 de dezembro de 1995, foi elevado à categoria de município com a denominação de Bom Jesus do Sul pela Lei Estadual nº 11.260, sendo instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Capitão Leônidas Marques": [
@@ -25397,7 +25456,8 @@
         "tx": "O relato técnico estuda a viabilidade de implantar uma ciclovia no perímetro urbano de Capitão Leônidas Marques frente às políticas de incentivo ao transporte não motorizado. Por meio de levantamento de dados da população e análise da infraestrutura viária existente e das normas aplicáveis, delineia soluções para melhorar a mobilidade urbana local.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -25410,7 +25470,8 @@
         "nc": false,
         "tx": "O documento registra que a denominação primitiva era Aparecida do Oeste e lista os primeiros moradores e os principais cultivos agrícolas do município, como arroz, feijão, mandioca, milho, soja e fumo. Informa que o povoado foi elevado diretamente a município desmembrado de Cascavel pela Lei Estadual nº 4859, de 28 de abril de 1964, em homenagem ao militar Capitão Leônidas Marques.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Chopinzinho": [
@@ -25482,7 +25543,8 @@
         "nc": false,
         "tx": "O documento relata que Chopinzinho teve origem na Colônia Militar Coronel Santiago Dantas, no lugar denominado Chopin, e que seu nome deriva de um ribeirão afluente do rio Chopin. Registra sua passagem a distrito de Palmas em 1920, posteriormente ligado a Mangueirinha, e sua elevação a município em 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Corbélia": [
@@ -25609,7 +25671,8 @@
         "nc": false,
         "tx": "O documento narra a compra da Fazenda Britânia pela Industrial Madeireira Colonizadora Rio Paraná S/A (Maripá) em 1946 e a atuação de Willy Barth e Gustavo Isernhagen no levantamento de vilas, lotes e chácaras. Registra que a colonização de Nova Santa Rosa começou em 13 de janeiro de 1953 com os primeiros colonos vindos de Santa Rosa, no Rio Grande do Sul.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -25692,7 +25755,8 @@
         "nc": false,
         "tx": "O histórico relata que a ocupação inicial de Realeza ocorreu com o extrativismo da madeira e ganhou impulso com a instalação da indústria Cazaca Ltda., favorecida pelos latossolos férteis, estradas, uma pequena usina hidrelétrica, o plano piloto da cidade e facilidades para adquirir terrenos e madeira. Desmembrado de Ampére e instalado em 1963, o município passou a reunir, além da sede, os distritos de Marmelândia, São Roque e Maravilha.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Renascença": [
@@ -25708,7 +25772,8 @@
         "tx": "A pesquisa analisa a dinâmica geoeconômica do setor industrial no município de Renascença (PR), com ênfase na gênese e na evolução das Áreas Industriais I e II e em seus impactos na economia local. De caráter qualitativo, descritivo e exploratório, o estudo contextualiza a formação do município na ocupação e colonização do Sudoeste do Paraná e identifica fatores históricos, geográficos e institucionais ligados à industrialização.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -25863,7 +25928,8 @@
         "nc": false,
         "tx": "O histórico relata que famílias vindas do sul do país instalaram-se em 1948 no lugar chamado Sarandi, atraídas pela mata de araucária e pela exploração da madeira, que levou a mais de quarenta e duas serrarias nos anos sessenta. Posteriormente denominado Santa Isabel em homenagem à mãe de um dos desbravadores, o território foi elevado a município como Santa Izabel do Oeste em 1963, desmembrado de Ampére e instalado em 1964 com os distritos sede e Sarandi.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Santa Tereza do Oeste": [
@@ -25906,7 +25972,8 @@
         "nc": false,
         "tx": "O histórico informa que os primeiros moradores chegaram a partir de 1924, como Eduardo Agostini, na extinta Serraria Balorotti, seguidos pelos irmãos Weiber vindos de Ipiranga e Laranjeiras do Sul em busca de solos menos acidentados. O texto menciona o transporte por tração animal, o início da linha de ônibus em 1944 a cada quinze dias e a formação de uma vila ao redor da Serraria Lupião, instalada por volta de 1946.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -25965,7 +26032,8 @@
         "tx": "O estudo identifica como os adolescentes de Santa Terezinha de Itaipu utilizam o tempo diário disponível. A partir da coleta e análise desses dados, a pesquisa procura fornecer subsídios para que órgãos públicos ofertem atividades e espaços adequados às práticas de lazer, esporte e cultura voltadas à formação pessoal e ao convívio social dos jovens.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -25999,7 +26067,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Fronteira entre Santo Antônio do Sudoeste (BR) e San Antonio (AR)",
         "s": "pronto",
         "cr": "Mari, Marilce Auxiliadora. Santo Antonio do Sudoeste no Brasil e San Antonio na Argentina: identidade e identificações (2016). UNIOESTE.",
@@ -26013,7 +26081,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Fronteira entre Santo Antônio do Sudoeste (BR) e San Antonio (AR)",
         "s": "pronto",
         "cr": "Campos, Elisandra Aparecida de. As transformações econômicas e culturais nas cidades de fronteira Santo Antônio do Sudoeste - Brasil e San Antonio - Argentina (2014). UNIOESTE.",
@@ -26050,7 +26118,8 @@
         "nc": false,
         "tx": "O histórico registra a chegada dos primeiros moradores vindos do Paraguai em 1902, Dom Lucca Ferrera e João Romero, que iniciaram a extração e exportação de erva-mate nativa para a Argentina em uma região de sertão habitada por grupos indígenas e ligada por picadas na floresta. O povoado consolidou-se em 1912 com colonos liderados por Afonso Arrachea, mantendo o comércio ervateiro com atuação posterior da empresa argentina Pastoriza até cerca de 1920, antes da abertura de estradas como distrito de Clevelândia.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Saudade do Iguaçu": [
@@ -26109,7 +26178,8 @@
         "tx": "A pesquisa busca resgatar e valorizar o patrimônio histórico e propor estratégias para o uso público do Museu Municipal de Serranópolis do Iguaçu (PR), examinando os objetos de seu acervo e suas relações simbólicas com a comunidade. Além de um apanhado histórico do município e da criação do museu, o estudo coletou depoimentos comunitários via formulário on-line sobre episódios históricos e discutiu políticas públicas de preservação cultural.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 6",
@@ -26150,7 +26220,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que Serranópolis do Iguaçu foi elevado à categoria de município pela Lei Estadual nº 11.218, de 7 de dezembro de 1995, desmembrado de Medianeira. Constituído pela área dos extintos distritos de Flor da Serra e Jardinópolis e formado apenas pelo distrito sede, o município foi instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26222,7 +26293,8 @@
         "nc": false,
         "tx": "O documento do IBGE descreve o fluxo migratório ocorrido a partir de 1960 na antiga gleba litigiosa Rio Quarto, ao norte de Céu Azul, e o loteamento traçado em 1964 por Antônio Villas Boas. Também menciona o portão de madeira montado na atual BR-488 para conter a entrada de outros pioneiros, que acabavam contornando a barreira pela mata, além da colonização conduzida pela empresa Bentem e pelo Banco do Estado do Paraná. Em 22 de setembro de 1965 foi celebrada a primeira missa, inspirando o fundador a homenagear o Brasil no nome do povoado e de suas ruas.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26382,7 +26454,8 @@
         "nc": false,
         "tx": "O documento do IBGE associa a origem de Anahy à cultura cafeeira e à colonização conduzida pela Cobrinco, registrando que o povoado recebeu primeiro o nome de Pingo de Ouro em 1959, depois alterado em homenagem à filha de um gerente da companhia. A ocupação reuniu frentes sulista e nortista, com destaque para a chegada de Ricardo Pfeffer e Matilde Hake Pfeffer em 1950 e, em 1955, de famílias vindas de Minas Gerais e São Paulo. Em 1959 surgiram as primeiras casas de comércio, em um ano marcado por forte seca que prejudicou a agricultura local.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -26427,7 +26500,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Braganey surgiu como um pequeno povoado no interior de Corbélia chamado Rio Tigre, devido à proximidade com o rio homônimo. Em 1977 tornou-se distrito com o nome de Braganey e, após plebiscito autorizado em dezembro de 1981 no qual a população opinou pela autonomia, passou a município desmembrado de Corbélia em 1982. O nome homenageia o ex-governador paranaense Ney Aminthas de Barros Braga pela junção do sobrenome Braga com o prenome Ney.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26464,7 +26538,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Frehner, Alícia Leal. O crescimento econômico do município de Cafelândia, Paraná: uma análise de 1987 a 2022 (2024). UNIOESTE.",
@@ -26500,7 +26574,8 @@
         "nc": false,
         "tx": "Segundo o relato histórico do IBGE, a localidade teve o nome inicial de Caixão, ligado a um achado na beira do atual Córrego Cafelândia, e depois foi chamada de Consolata antes de receber em 1951 o nome de Cafelândia por causa das grandes plantações de café. Antes da chegada dos colonizadores da década de 1950, a área era habitada por safristas dedicados ao extrativismo de erva-mate e mantinha comércio com paraguaios e argentinos. A partir de 1951, imigrantes gaúchos, catarinenses e paulistas chegaram atraídos pelo café, em meio a matas densas de madeiras de lei e pinheirais ao sul.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26703,7 +26778,8 @@
         "nc": false,
         "tx": "O histórico territorial do IBGE documenta que o distrito de Diamante foi criado pela lei estadual nº 5494, de 31 de janeiro de 1967, subordinado a Guaraniaçu. Pela lei estadual nº 9316, de 11 de julho de 1990, foi elevado à categoria de município com o nome de Diamante do Sul e instalado em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26761,7 +26837,8 @@
         "nc": false,
         "tx": "Segundo a documentação territorial do IBGE, o distrito de Entre Rios foi criado pela lei municipal nº 31, de 31 de julho de 1962, subordinado a Marechal Cândido Rondon. Pela lei estadual nº 9301, de 18 de junho de 1990, foi elevado a município com o nome de Entre Rios do Oeste e instalado em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -26819,7 +26896,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, o distrito de Espigão Alto foi criado em 31 de dezembro de 1953 em Laranjeiras do Sul e transferido em 1967 para formar Campo Mourão, rebatizado de Quedas do Iguaçu em 1970. A emancipação como município de Espigão Alto do Iguaçu ocorreu pela lei estadual nº 10737, de 18 de abril de 1994, com instalação em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Flor da Serra do Sul": [
@@ -26863,7 +26941,8 @@
         "tx": "A dissertação analisa a formação territorial, a expansão urbana e a dinâmica espacial entre a sede de Flor da Serra do Sul (PR) e o distrito de Rene Damo, em Palma Sola (SC). Mostra que os dois núcleos mantêm continuidade física de ocupação, intensa integração funcional e relações cotidianas que ultrapassam limites administrativos estaduais, trazendo desafios ao planejamento urbano.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 6",
@@ -26920,7 +26999,8 @@
         "nc": false,
         "tx": "Segundo o histórico do IBGE, o distrito de Ibema foi criado pela lei estadual nº 5358, de 24 de junho de 1966, subordinado ao município de Catanduvas. Elevado à categoria de município pela lei estadual nº 9007, de 12 de junho de 1989, foi desmembrado de Catanduvas e instalado em 1º de janeiro de 1990.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -26964,7 +27044,8 @@
         "nc": false,
         "tx": "De acordo com o IBGE, o distrito de Iracema foi criado pela lei estadual nº 7067, de 11 de dezembro de 1978, pertencente ao município de Formosa do Oeste. Pela lei estadual nº 9310, de 4 de julho de 1990, foi elevado a município com o nome de Iracema do Oeste e instalado em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Itapejara d'Oeste": [
@@ -27021,12 +27102,13 @@
         "nc": false,
         "tx": "O histórico do IBGE relata a chegada de famílias do Rio Grande do Sul por volta de 1937 e de Santa Catarina em 1947 ao povoado chamado inicialmente de Chá de Gralha (1950) e Tapejara (1951). Passou a chamar-se Itapejara — termo tupi-guarani para \"caminho de pedra no alto\" —, tornando-se distrito de Pato Branco em 1961 e município autônomo em 1964.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Frigorífico Anhambi em Itapejara d'Oeste",
         "s": "complementar",
         "cr": "Miotti, Luiz Antonio. Grande empreendimento em município de pequeno porte: estudo de caso do Frigorífico Anhambi em Itapejara D'Oeste - Paraná (2012). UFSC.",
@@ -27063,7 +27145,8 @@
         "nc": false,
         "tx": "Conforme a documentação territorial do IBGE, o distrito de Lindoeste foi criado pela lei estadual nº 6851, de 13 de dezembro de 1976, no município de Cascavel. Foi elevado à categoria de município pela lei estadual nº 9006, de 12 de junho de 1989, desmembrado de Cascavel e instalado em 1º de janeiro de 1990.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -27121,7 +27204,8 @@
         "tx": "A pesquisa investiga as relações entre as representações sociais de gestores e profissionais sobre saúde mental, suas práticas cotidianas e as políticas públicas implementadas nos serviços públicos de saúde de Manfrinópolis. Por meio de levantamento com 27 gestores e profissionais e da análise de políticas federais, estaduais e municipais, o estudo busca compreender quais diretrizes orientam o atendimento e o itinerário terapêutico dos usuários do sistema público local.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       }
     ],
     "Mangueirinha": [
@@ -27166,7 +27250,8 @@
         "nc": false,
         "tx": "O documento histórico-administrativo do IBGE registra a criação do Distrito Judiciário e Policial de Mangueirinha em 1887, então pertencente a Palmas e posteriormente a Clevelândia. Em 1943, o distrito passou a integrar o Território Federal do Iguaçu, sendo elevado a município naquele mesmo ano e reincorporado ao Estado do Paraná em 1946 após a extinção do território federal, tendo adotado brevemente o nome de Conceição do Rosário em 1964 antes de retornar à denominação original.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Mariópolis": [
@@ -27209,7 +27294,8 @@
         "nc": false,
         "tx": "O registro do IBGE narra que a formação de Mariópolis começou na antiga Fazenda São Francisco de Sales, área de matas virgens e pinheirais pertencente a Clevelândia e alcançada por picadas carroçáveis por colonos vindos de Guaporé (RS), que inicialmente se dedicaram à criação de suínos. O texto também destaca a abertura da estrada PR-5 Curitiba/Barracão, interrompida em 1930 e retomada em 1932 com a chegada da família Barbosa Rocha.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Marmeleiro": [
@@ -27371,7 +27457,8 @@
         "nc": false,
         "tx": "Segundo o histórico do IBGE, Porto Barreiro originou-se do distrito de Porto Santana, criado pela lei municipal nº 19, de 31-11-1953, subordinado a Laranjeiras do Sul. O território foi elevado à categoria de município com a denominação de Porto Barreiro pela lei estadual nº 11.248, de 13 de dezembro de 1995, desmembrando-se de Laranjeiras do Sul. Sua instalação oficial ocorreu em 1º de janeiro de 1997, permanecendo constituído apenas pelo distrito sede nas divisões territoriais de 2001 e 2007.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -27489,7 +27576,8 @@
         "tx": "O estudo propôs estratégias competitivas para três mercados locais (identificados como A, B e C) de Ramilândia-PR diante das incertezzas do varejo de bens de consumo. Utilizando abordagem qualitativa, exploratória e descritiva com entrevistas semiestruturadas junto aos proprietários, observações e análise de conteúdo, a pesquisa constatou que os estabelecimentos enfrentam dificuldades semelhantes apesar das diferenças de público e estrutura. Como conclusão, indica ações estratégicas específicas para superar desafios e fortalecer a competitividade dessas pequenas empresas.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -27517,7 +27605,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, a vila que deu origem a Ramilândia surgiu em torno de três grandes fazendas: Rami, Padroeira do Brasil e Água Cristalina, devendo seu nome à Fazenda Rami e à cultura do rami inicialmente explorada. O histórico cita a chegada de pioneiros em 1960 e 1965, como as famílias de João Gonçalves da Fonte (vinda de Alvorada do Sul) e Sebastião Dino Dias (natural de Brazópolis/MG), além de 1.550 famílias trabalhadoras atraídas posteriormente pela cafeicultura. Subordinado a Matelândia como distrito desde 1973 (ratificado em 1979), Ramilândia emancipou-se pela lei estadual nº 9.562, de 30 de janeiro de 1991.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -27532,7 +27621,8 @@
         "escopo": "regiao",
         "recorte": "Oeste do Paraná (Programa Oeste em Desenvolvimento)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -27547,7 +27637,8 @@
         "escopo": "regiao",
         "recorte": "9ª Região de Saúde do Paraná",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       }
     ],
     "São Jorge d'Oeste": [
@@ -27636,7 +27727,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu (recorte regional com citação a São José das Palmeiras)"
+        "recorte": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu (recorte regional com citação a São José das Palmeiras)",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -27649,7 +27741,8 @@
         "nc": false,
         "tx": "De acordo com o documento do IBGE, São José das Palmeiras iniciou sua ocupação no final da década de 1960 com colonizadores vindos do norte do Paraná e de outros estados, atraídos por terras férteis e baratas para o plantio de café e também de hortelã. Após a geada de 1975, que quase dizimou os cafezais, a região migrou intensamente para a monocultura do algodão, que chegou a ocupar mais de metade da área total do município e absorveu a mão de obra disponível. Posteriormente, o relevo acentuado e os baixos preços da terra passaram a impulsionar alterações na estrutura fundiária.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Três Barras do Paraná": [
@@ -27750,7 +27843,8 @@
         "tx": "A pesquisa investiga a representação social da saúde bucal entre usuários do sistema público de saúde de Vitorino-PR, partindo da ideia de que o conceito varia conforme cada contexto social, ciclo de vida e necessidade cotidiana. Apoiada na Teoria das Representações Sociais proposta por Serge Moscovici em 1961, Yamada busca compreender significados construídos no senso comum para além da ausência de cáries ou da oclusão dentária. O estudo adota referenciais éticos e científicos para captar ideias, valores e práticas presentes na vida diária do grupo estudado.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       }
     ],
     "Quitandinha": [
@@ -27824,7 +27918,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Candói figurava como distrito de Guarapuava nas divisões territoriais de 1936, 1944-1948 e 1960. Foi elevado à categoria de município pela lei estadual nº 9353, de 27 de agosto de 1990, desmembrado de Guarapuava e constituído inicialmente pelos distritos de Candói e Paz, com instalação em 1º de janeiro de 1993. Em divisão territorial de 1999 e 2007, aparece constituído apenas pelo distrito sede.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -30879,7 +30974,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Formosa do Oeste foi fundada em 26 de março de 1960 pela colonizadora SINOP (Sociedade Imobiliária Noroeste do Paraná Ltda.), que planejou e loteou a área abrindo avenidas e ruas arborizadas e ajardinadas. Criada como distrito de Cascavel em 1961 e depois elevada a município, consolidou sua economia na agricultura de solos férteis e na pecuária.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -30936,7 +31032,8 @@
         "nc": false,
         "tx": "O registro do IBGE aponta que as primeiras referências de Iguatu datam de 1958, quando a empresa Comércio e Indústria Vale do Rio Bom Ltda., formada pelos irmãos Pântano e Artêmio Zancanaro, adquiriu a gleba nº 9 no município de Corbélia. A partir de 1962, a gleba foi loteada em pequenas propriedades de menos de 10 alqueires, atraindo famílias pioneiras e iniciando a construção da cidade.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -31025,7 +31122,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Riquezas do Oeste (recorte regional com citação a São Pedro do Iguaçu)"
+        "recorte": "Riquezas do Oeste (recorte regional com citação a São Pedro do Iguaçu)",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 6",
@@ -32008,7 +32106,7 @@
       {
         "e": "Eixo 6",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Tri-Fronteira: Barracão (PR), Dionísio Cerqueira (SC) e Bernardo de Irigoyen",
         "s": "pronto",
         "cr": "Caye, Luisa Amato. Atores territoriais e dinâmicas (trans)fronteiriças contemporâneas : o caso das cidades gêmeas de Dionísio Cerqueira (SC) - Barracão (PR) - Bernardo de Irigoyen (Misiones) (2022). UFRGS.",
@@ -32076,7 +32174,8 @@
         "nc": false,
         "tx": "O histórico aponta a criação do distrito de Bela Vista em agosto de 1964 no município de Pérola d'Oeste. Em dezembro de 1995 (com alteração em julho de 1996), foi elevado a município com o nome de Bela Vista da Caroba, desmembrado de Pérola do Oeste e Pranchita e instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Foz do Jordão": [
@@ -32118,7 +32217,8 @@
         "nc": false,
         "tx": "O registro administrativo informa que Foz do Jordão foi elevado à categoria de município pela Lei Estadual nº 11.250, de 15 de dezembro de 1995, desmembrando-se de Candói. A sede municipal estabeleceu-se no antigo povoado de Vila Segredo, sendo o município instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Honório Serpa": [
@@ -32174,7 +32274,8 @@
         "nc": false,
         "tx": "O documento relata que o distrito de Honório Serpa foi criado em agosto de 1964, subordinado a Mangueirinha. Em janeiro de 1990 (com alteração em novembro do mesmo ano), foi elevado à categoria de município desmembrado de Mangueirinha, sendo instalado em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Nova Esperança do Sudoeste": [
@@ -32228,7 +32329,8 @@
         "nc": false,
         "tx": "O documento registra a criação do distrito de Nova Esperança em abril de 1964, subordinado a Enéas Marques, e sua alteração para Nova Esperança do Sudoeste em janeiro de 1987. Elevado a município em maio de 1990, foi instalado oficialmente em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Nova Prata do Iguaçu": [
@@ -32329,7 +32431,8 @@
         "nc": false,
         "tx": "O histórico registra a ocupação da área em meados da década de 1940 com uma colônia agrícola e associa o nome à localidade de Pinhal dos Rutes, comunidade religiosa que vivia de pesca, caça, ervas e trocas de mercadorias sem uso de dinheiro. Criado como distrito em 1962 e emancipado pela Lei Estadual nº 9278, de 29 de março de 1990, o município foi desmembrado de Santo Antônio do Sudoeste.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 6",
@@ -32373,7 +32476,8 @@
         "escopo": "regiao",
         "recorte": "Sudoeste do Paraná",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Reserva do Iguaçu": [
@@ -32463,7 +32567,7 @@
         {
           "e": "Eixo 6",
           "p": "A",
-          "linha": "patrimonio-fe",
+          "linha": "povos-originarios",
           "pt": "A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda",
           "s": "pronto",
           "cr": "Nilva Lenz Zimmermann. A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -32478,7 +32582,7 @@
         {
           "e": "Eixo 6",
           "p": "B",
-          "linha": "patrimonio-fe",
+          "linha": "memoria-negra",
           "pt": "'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra…",
           "s": "complementar",
           "cr": "Jéssica de Lima da Silva. 'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra, PR (1960-2014) (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
@@ -32492,7 +32596,7 @@
         {
           "e": "Eixo 6",
           "p": "B",
-          "linha": "patrimonio-fe",
+          "linha": "povos-originarios",
           "pt": "Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo)",
           "s": "complementar",
           "cr": "Paulo Porto. Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo) (2019). Atena Editora (livro org. por Wagner Roberto do Amaral e Elisa Yoshie Ichikawa).",
@@ -32511,7 +32615,8 @@
           "u": "https://tede.unioeste.br/handle/tede/3801",
           "nc": false,
           "us": "Permite resumo e trecho curto com crédito",
-          "tipo": "pesquisa"
+          "tipo": "pesquisa",
+          "sublinha": "Fé e patrimônio"
         }
       ]
     }
