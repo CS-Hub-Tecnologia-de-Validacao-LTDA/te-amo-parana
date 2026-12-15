@@ -125,7 +125,7 @@ html.a11y-contraste {
   --iguacu: #7ce8ff;
   --capa: #ffffff;
   --sombra: #ffffff;
-  --linho: #ffffff;
+  --linho: #000000;
   --acento: #ffff00;
   --sol: #ffff00;
 }
@@ -142,15 +142,40 @@ html.a11y-contraste .hub-ncs .hub-foto-grande,
 html.a11y-contraste .hub-ncs .hub-diptico figure,
 html.a11y-contraste .hub-ncs .hub-festa-aviso,
 html.a11y-contraste .hub-ncs .hub-filtros,
+html.a11y-contraste .retrato .rt-capa,
+html.a11y-contraste .rt-proximo,
+html.a11y-contraste .rt-comandos,
+html.a11y-contraste .rt-topo #aviso-envio,
 html.a11y-contraste .rt-foto,
+html.a11y-contraste .bs-tinta,
+html.a11y-contraste .bs-setas,
+html.a11y-contraste #edicao .at-visor,
+html.a11y-contraste #edicao #at-sessao,
 html.a11y-contraste .bil-cartao,
+html.a11y-contraste .bil-mini,
+html.a11y-contraste .bil-foto,
 html.a11y-contraste .bil-frente figure,
 html.a11y-contraste .bs-cenas figure,
+html.a11y-contraste .vitrine figcaption,
+html.a11y-contraste .preparar-guia,
+html.a11y-contraste .quarto aside,
 html.a11y-contraste .quarto .escolhas,
+html.a11y-contraste #edicao .placa-londrina,
 html.a11y-contraste #edicao .folha {
   background: #000000 !important;
   color: #ffffff !important;
   border-color: #ffffff !important;
+}
+
+html.a11y-contraste .rt-capa:before {
+  background: rgba(0, 0, 0, 0.88) !important;
+}
+
+html.a11y-contraste .rt-selo-extra,
+html.a11y-contraste .rt-ods a {
+  background: #000000 !important;
+  color: #ffff00 !important;
+  border: 1px solid #ffff00 !important;
 }
 
 html.a11y-contraste h1,
@@ -180,7 +205,12 @@ html.a11y-contraste a {
 
 html.a11y-contraste button,
 html.a11y-contraste .hub-btn,
-html.a11y-contraste .hub-btn-sec {
+html.a11y-contraste .hub-btn-sec,
+html.a11y-contraste .rt-gps-cta,
+html.a11y-contraste #edicao .bil-abrir,
+html.a11y-contraste #edicao .partida a:first-child,
+html.a11y-contraste #edicao .bs-ir,
+html.a11y-contraste #edicao.quarto .acoes-ano a {
   background: #000000 !important;
   color: #ffff00 !important;
   border: 2px solid #ffff00 !important;
