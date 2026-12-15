@@ -171,7 +171,7 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
   assert.equal(resumo.cidadesRede, 381);
   assert.equal(resumo.nresDistintosLimpos, 32);
   assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 67);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 104);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 125);
   assert.equal(resumo.cidadesFinasSemReservaRegional, 67);
   assert.equal(resumo.obras, 1878);
 

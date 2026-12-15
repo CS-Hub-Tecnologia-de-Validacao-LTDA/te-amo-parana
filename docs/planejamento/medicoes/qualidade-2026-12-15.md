@@ -9,11 +9,11 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Vínculos obra×cidade em `eixos-escola.json` | **2108** (4 em recortes regionais) |
 | Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
 | Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **67** (**67** sem reserva) |
-| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **103** (**104** por `tipo=pesquisa`) |
-| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **239** vínculos (**40** cidades finas; 988 sem `pertinencia`) |
+| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **124** (**125** por `tipo=pesquisa`) |
+| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **240** vínculos (**49** cidades finas; 996 sem `pertinencia`) |
 | Valores distintos de linha temática no acervo | **9** |
-| Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **231** / 0 |
-| `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **108** |
+| Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **20** / 0 |
+| `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **122** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **155** |
 | Links a trocar ou ausentes — total / `pronto` (Lista 03) | **7** (0 `pronto`) |
 | Ocorrências de gênero adivinhado em `leituras-cidades.json` / `eixos-escola.json` (Lista 04) | **0** / **0** |

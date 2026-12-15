@@ -3,10 +3,10 @@
   "totalVinculos": 2108,
   "totalCatalogado": 2108,
   "obrasPorSituacao": {
-    "pronto": 1198,
+    "pronto": 1216,
     "restricao": 11,
-    "complementar": 500,
-    "conferir": 169
+    "complementar": 485,
+    "conferir": 166
   },
   "obrasPorTipo": {
     "pesquisa": 1486,
@@ -19,10 +19,10 @@
   },
   "obrasPrioridadeA": 856,
   "obrasUsoNaoComercial": 191,
-  "totalProntoTextoBase": 1278,
-  "totalComplementar": 625,
+  "totalProntoTextoBase": 1295,
+  "totalComplementar": 611,
   "totalProntoComRestricao": 11,
-  "totalConferirAntes": 194,
+  "totalConferirAntes": 191,
   "totalPrioridadeA": 917,
   "totalUsoNaoComercial": 214,
   "cidadesCatalogadas": 381,

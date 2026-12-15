@@ -1,0 +1,528 @@
+{
+  "data": "2026-12-15",
+  "escopo": "62 itens da Lista 02b fora das 98 cidades finas (os 22 da Lista 01 seguem no Lote 4)",
+  "revisaoD10": "Amostra 1 em 3 revisada por agente independente; aplicados os 6 ajustes recomendados (des-truncamento de resumos completos + Regra 1/18 em bloqueios Oasisbr/BDTD)",
+  "resumo": {
+    "confirma": 18,
+    "regiao": 18,
+    "regiaoAplicados": 16,
+    "regiaoAdiadosLote4": 2,
+    "semAcesso": 26
+  },
+  "itens": [
+    {
+      "municipio": "Quatro Barras",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Dissertação UFPR sobre cantaria no distrito de Borda do Campo (Quatro Barras)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santo Inácio",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD confirma experimento conduzido em Santo Inácio (noroeste do PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Teixeira Soares",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot (Anubis) na UPF; CR cita assentamento no PR sem citar o município",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Alto Paraíso",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Anahy e Alto Paraíso (PR)",
+      "evidencia": "CR e resumo indicam estudo de dois municípios do PR; TX cita Anahy e Alto Paraíso",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Fernandes Pinheiro",
+      "indice": 0,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo confirma estudo em seis fragmentos florestais de Fernandes Pinheiro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Tebas",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD confirma etnografia em Alvorada, no município de Nova Tebas",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Congonhinhas",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UNESP confirma furos de sondagem no sul do município de Congonhinhas",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Sebastião da Amoreira",
+      "indice": 0,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UEL confirma estudo no Colégio Estadual João Turin, em São Sebastião da Amoreira",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Sebastião da Amoreira",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UENP completo confirma analise em escola publica da cidade de Sao Sebastiao da Amoreira (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jardim Olinda",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Jardim Olinda e Itaguajé (Noroeste do PR)",
+      "evidencia": "Resumo Fiocruz abrange dois municípios do Noroeste do PR: Jardim Olinda e Itaguajé",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Esperança",
+      "indice": 2,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD confirma estudo de caso em escola particular de Nova Esperança (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Terezinha de Itaipu",
+      "indice": 2,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD confirma pesquisa com adolescentes de Santa Terezinha de Itaipu",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Serranópolis do Iguaçu",
+      "indice": 2,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD completo confirma experimento em propriedade rural no municipio de Serranopolis do Iguacu (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Vera Cruz do Oeste",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Anahy e Vera Cruz do Oeste (Oeste do PR)",
+      "evidencia": "Resumo UNIOESTE abrange dois municípios do Oeste do PR: Anahy e Vera Cruz do Oeste",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Anahy",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Anahy e Vera Cruz do Oeste (Oeste do PR)",
+      "evidencia": "Resumo UNIOESTE abrange dois municípios do Oeste do PR: Anahy e Vera Cruz do Oeste",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Braganey",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Braganey e Entre Rios do Oeste (PR)",
+      "evidencia": "Resumo UNIOESTE confirma dois experimentos em Braganey e Entre Rios do Oeste",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Braganey",
+      "indice": 3,
+      "veredito": "regiao",
+      "recorte": "Braganey, Tamarana e Londrina (PR)",
+      "evidencia": "TX indica ensaios em Braganey, Tamarana e Londrina; resumo UEL truncado",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Cafelândia",
+      "indice": 3,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD completo confirma experimento estabelecido na cidade de Cafelandia (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campo Bonito",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo BDTD completo confirma ensaio realizado em Campo Bonito-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pranchita",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo RIUT completo confirma estudo de caso em Agroindustria Familiar Rural em Pranchita-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paula Freitas",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Sudeste do Paraná (General Carneiro, Bituruna e Paula Freitas)",
+      "evidencia": "Resumo UEL abrange General Carneiro, Bituruna e Paula Freitas (Sudeste do PR)",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Paula Freitas",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Sudeste do Paraná (acampamentos do MST)",
+      "evidencia": "CR cobre região Sudeste do PR e TX cita dois acampamentos (resumo BDTD truncado)",
+      "data": "2026-12-15",
+      "aplicadoEm": "aguarda_lote4_d12"
+    },
+    {
+      "municipio": "Amaporã",
+      "indice": 3,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot no Oasisbr (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mirador",
+      "indice": 3,
+      "veredito": "regiao",
+      "recorte": "Estado do Paraná (municípios paranaenses)",
+      "evidencia": "CR e resumo avaliam municípios do Paraná no ODS 15; Mirador é um dos 8 eficientes",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Paranapoema",
+      "indice": 3,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo OpenAlex completo confirma estudo de caso unico no municipio de Paranapoema",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cafezal do Sul",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Cafezal do Sul e Brasilândia do Sul (PR)",
+      "evidencia": "Resumo UEMS confirma dois experimentos em Cafezal do Sul e Brasilândia do Sul",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Douradina",
+      "indice": 3,
+      "veredito": "regiao",
+      "recorte": "Estado do Paraná (municípios paranaenses)",
+      "evidencia": "CR e resumo avaliam governança nos municípios do Paraná; Douradina integra a amostra",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Ivaté",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Sem acesso à fonte (NONE); CR não cita Ivaté nem local da pesquisa",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mariluz",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Mesorregião Noroeste Paranaense (Mariluz e Tuneiras do Oeste)",
+      "evidencia": "CR trata da mesorregião Noroeste Paranaense e TX cita Mariluz e Tuneiras do Oeste",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Mariluz",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Oeste e Centro-Oeste do Paraná",
+      "evidencia": "Resumo BDTD cobre Oeste e Centro-Oeste do PR; TX indica Mariluz entre vários locais",
+      "data": "2026-12-15",
+      "aplicadoEm": "aguarda_lote4_d12"
+    },
+    {
+      "municipio": "Japurá",
+      "indice": 0,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo confirma série de 151 casos de LTA (1993-2009) no município de Japurá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Japurá",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Estado do Paraná (Cianorte, Japurá, Jussara e São Tomé)",
+      "evidencia": "Resumo abrange o Paraná e 4 municípios; TX cita Cianorte, Japurá, Jussara e São Tomé",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Altamira do Paraná",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot no Oasisbr (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Cantu",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot no Oasisbr (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Itambé",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot no Oasisbr (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Munhoz de Melo",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR ('Vila Rural') não cita Munhoz de Melo",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Munhoz de Melo",
+      "indice": 1,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UNINGA confirma estudo em piscicultura de Munhoz de Melo (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Boa Ventura de São Roque",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Sem fonte (NONE); CR cita região Centro-Sul do PR e TX restringe a Boa Ventura",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marquinho",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Sem fonte (NONE); CR não cita local e TX sugere outros experimentos ('Entre os...')",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marquinho",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Sem fonte (NONE); CR cita diferentes condições edafoclimáticas sem detalhar locais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Jundiaí do Sul",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR cita Assentamento Matida/Norte Pioneiro",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Amélia",
+      "indice": 3,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Santa Amélia nem local",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Pedro do Iguaçu",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Sem fonte (NONE); CR cita unidade de conservação no Oeste do PR sem nomear o parque",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Pedro do Iguaçu",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "HTTP 429 no BDTD (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Contenda",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR cita apenas Paraná sem mencionar Contenda",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Doutor Ulysses",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio antibot no Oasisbr (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Doutor Ulysses",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Vale do Ribeira paranaense (Adrianópolis, Cerro Azul e Doutor Ulysses)",
+      "evidencia": "Resumo abrange 3 municípios do Vale do Ribeira (Adrianópolis, Cerro Azul e Dr. Ulysses)",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Paulo Frontin",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR/PT citam Floresta de Santana sem o município",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paulo Frontin",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "HTTP 429 no BDTD (Regra 18); sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ariranha do Ivaí",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio RedeUFSC impede leitura da fonte; CR não cita Ariranha do Ivaí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ariranha do Ivaí",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Conchal (SP) e Ariranha do Ivaí (PR)",
+      "evidencia": "TX indica ensaios em Conchal (SP) e Ariranha do Ivaí (PR); página IBIO sem resumo",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Borrazópolis",
+      "indice": 0,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UFBA confirma estudo com 15 cuidadores familiares em Borrazópolis (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Borrazópolis",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio RedeUFSC impede leitura; CR cita apenas PR sem mencionar Borrazópolis",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Borrazópolis",
+      "indice": 2,
+      "veredito": "confirma",
+      "recorte": null,
+      "evidencia": "Resumo UNOESTE confirma experimento conduzido em Borrazópolis (PR) na safra 2008/09",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Grandes Rios",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Bacia do Ribeirão Água das Antas (centro-norte do PR)",
+      "evidencia": "Resumo UFPR analisa bacia no centro-norte do PR com maior domínio em Grandes Rios",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Jordão",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Foz do Jordão nem local",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Jordão",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Foz do Jordão nem local",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Honório Serpa",
+      "indice": 1,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Honório Serpa nem local",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Honório Serpa",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Honório Serpa nem local",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Esperança do Sudoeste",
+      "indice": 0,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Bloqueio no Oasisbr impede leitura; CR não cita Nova Esperança do Sudoeste",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Esperança do Sudoeste",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Enéas Marques e Nova Esperança do Sudoeste (consórcio)",
+      "evidencia": "CR trata de aterro consorciado e TX indica Enéas Marques e Nova Esperança do Sudoeste",
+      "data": "2026-12-15",
+      "aplicadoEm": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Esperança do Sudoeste",
+      "indice": 2,
+      "veredito": "sem_acesso",
+      "recorte": null,
+      "evidencia": "Timeout/handshake SSL na UFRPE; sem leitura primaria do texto completo (Regra 1)",
+      "data": "2026-12-15"
+    }
+  ]
+}
