@@ -734,5 +734,170 @@
       "tbg-canion-guartela",
       "lnd-museu-historico"
     ]
+  },
+  {
+    "id": "norte-pioneiro-ferrovia-fe",
+    "nome": "Norte Pioneiro: Ferrovia, Mata e Fé",
+    "subtitulo": "Rota regional de 1 dia pelos trilhos, catedrais e floresta do Norte Pioneiro",
+    "escala": "regional",
+    "cor": "#8A4F1D",
+    "duracao": "1 dia",
+    "perfil": "Escolas, memória ferroviária, natureza e patrimônio religioso",
+    "modo": "De carro ou ônibus escolar pela BR-369 e PR-431",
+    "descricao": "Conecta quatro municípios do território turístico Norte Pioneiro — Cornélio Procópio, Santa Mariana, Jacarezinho e Tomazina — entre a antiga estação ferroviária, catedrais históricas, o Parque Estadual Mata São Francisco e o vale do Rio das Cinzas.",
+    "avisoPratico": "Confirme horários de visitação nas paróquias e no Parque Estadual Mata São Francisco (IAT) antes de sair.",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "cp-antiga-estacao",
+      "cp-catedral-cristo-rei",
+      "stm-mata-sao-francisco",
+      "jcz-catedral-sigaud",
+      "tmz-nucleo-rio-das-cinzas-leitura"
+    ],
+    "cidades": [
+      "Cornélio Procópio",
+      "Santa Mariana",
+      "Jacarezinho",
+      "Tomazina"
+    ],
+    "distanciaAprox": "~135 km"
+  },
+  {
+    "id": "vales-do-iguacu-sudoeste",
+    "nome": "Vales do Iguaçu: Sudoeste em Um Dia",
+    "subtitulo": "Rota regional entre Francisco Beltrão, Dois Vizinhos, Pato Branco e Clevelândia",
+    "escala": "regional",
+    "cor": "#2D6A4F",
+    "duracao": "1 dia",
+    "perfil": "Escolas, memória da colonização sudoestina, museus e parques urbanos",
+    "modo": "De carro ou ônibus escolar pela PR-280 e PR-483",
+    "descricao": "Percorre o território turístico Vales do Iguaçu unindo a Torre da Concatedral e o Museu da Colonização em Francisco Beltrão, o Lago Dourado em Dois Vizinhos, o Parque do Alvorecer em Pato Branco e o Museu Grover Cleveland em Clevelândia.",
+    "avisoPratico": "Confirmar horários de museus e parques municipais com as respectivas prefeituras antes de ir.",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "fbl-torre-concatedral",
+      "fbl-museu-da-colonizacao",
+      "dv-lago-dourado",
+      "pb-parque-vitorio-piassa",
+      "clv-centro-clevelandia"
+    ],
+    "cidades": [
+      "Francisco Beltrão",
+      "Dois Vizinhos",
+      "Pato Branco",
+      "Clevelândia"
+    ],
+    "distanciaAprox": "~145 km"
+  },
+  {
+    "id": "lago-de-itaipu-fronteira-aguas",
+    "nome": "Caminho ao Lago de Itaipu: Fronteira e Águas",
+    "subtitulo": "Rota regional de 1 dia da usina de Foz às prainhas, memoriais e praças do Lago de Itaipu",
+    "escala": "regional",
+    "cor": "#0F6275",
+    "duracao": "1 dia",
+    "perfil": "Escolas, história da fronteira oeste, águas e memória das comunidades lindeiras",
+    "modo": "De carro ou ônibus escolar pela BR-277 e PR-495",
+    "descricao": "Liga seis municípios do território Cataratas do Iguaçu e Caminho ao Lago de Itaipu — Foz do Iguaçu, São Miguel do Iguaçu, Medianeira, Itaipulândia, Santa Helena e Marechal Cândido Rondon — acompanhando a transformação da paisagem ao longo do reservatório.",
+    "avisoPratico": "Confirmar horários de Itaipu e dos espaços públicos lindeiros com as prefeituras antes da viagem.",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "foz-usina-itaipu",
+      "smi-igreja-matriz-sao-miguel",
+      "mdn-praca-angelo-darolt",
+      "itp-balneario-jacutinga",
+      "sth-memorial-coluna-prestes",
+      "mcr-portal-enxaimel"
+    ],
+    "cidades": [
+      "Foz do Iguaçu",
+      "São Miguel do Iguaçu",
+      "Medianeira",
+      "Itaipulândia",
+      "Santa Helena",
+      "Marechal Cândido Rondon"
+    ],
+    "distanciaAprox": "~165 km"
+  },
+  {
+    "id": "norte-parana-cafe-parques",
+    "nome": "Norte do Paraná: Café, Parques e Imigração",
+    "subtitulo": "Rota regional de 1 dia por Ibiporã, Cambé, Arapongas e Assaí",
+    "escala": "regional",
+    "cor": "#6B3E26",
+    "duracao": "1 dia",
+    "perfil": "Escolas, história cafeeira, mata nativa e memória da imigração japonesa",
+    "modo": "De carro ou ônibus escolar pela BR-369 e PR-090",
+    "descricao": "Reúne quatro municípios do entorno de Londrina no território Norte do Paraná: Parque Estadual e Museu do Café em Ibiporã, Parque Zezão em Cambé, Estação Ferroviária de Arapongas e Parque Ikeda em Assaí.",
+    "avisoPratico": "Confirmar horários do Parque Estadual de Ibiporã (IAT) e dos museus municipais antes de sair.",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "ibp-parque-estadual-leitura",
+      "ibp-museu-do-cafe",
+      "cbe-parque-zezao",
+      "ara-estacao-e-avenida",
+      "asa-parque-ikeda"
+    ],
+    "cidades": [
+      "Ibiporã",
+      "Cambé",
+      "Arapongas",
+      "Assaí"
+    ],
+    "distanciaAprox": "~110 km"
+  },
+  {
+    "id": "rotas-do-pinhao-serra-mate",
+    "nome": "Rotas do Pinhão: Serra, Mate e Memória",
+    "subtitulo": "Rota regional de 1 dia pelo cinturão metropolitano: Quatro Barras, Pinhais, Piraquara, Campo Largo e Araucária",
+    "escala": "regional",
+    "cor": "#1B5E42",
+    "duracao": "1 dia",
+    "perfil": "Escolas, patrimônio da erva-mate, ciência e áreas de serra na Grande Curitiba",
+    "modo": "De carro ou ônibus escolar pelo Contorno Leste e BR-277",
+    "descricao": "Explora cinco municípios do território Rotas do Pinhão no entorno de Curitiba, ligando a cantaria e a base da Serra da Baitaca em Quatro Barras ao Parque da Ciência em Pinhais, à Casa da Memória de Piraquara, ao Parque Histórico do Mate em Campo Largo e ao Memorial Polonês de Araucária.",
+    "avisoPratico": "Confirmar agendamento do Parque da Ciência (Pinhais) e condições de trilha na base da Serra da Baitaca (IAT).",
+    "ods": [
+      "ODS4",
+      "ODS8",
+      "ODS11",
+      "ODS15"
+    ],
+    "paradas": [
+      "qbr-centro-quatro-barras",
+      "qbr-base-anhangava-pesb",
+      "pnh-parque-da-ciencia",
+      "piq-casa-da-memoria-centro",
+      "clg-parque-historico-mate",
+      "arc-memorial-polones"
+    ],
+    "cidades": [
+      "Quatro Barras",
+      "Pinhais",
+      "Piraquara",
+      "Campo Largo",
+      "Araucária"
+    ],
+    "distanciaAprox": "~115 km"
   }
 ]

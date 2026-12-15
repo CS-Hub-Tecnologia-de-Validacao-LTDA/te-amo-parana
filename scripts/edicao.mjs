@@ -248,7 +248,7 @@ ${ods.map(o => `- ODS ${o.numero} — ${o.titulo}: ${o.descricaoCurta}`).join('\
 ## Cidades da Rede (${resumoCidadesRedeTexto(redeParana.resumo)})
 ${redeParana.cidades.map(c => `- ${c.nome}${ehCidadeRegional(c) ? ' [pesquisa regional]' : ''} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
 
-## 21 Roteiros
+## ${roteiros.length} Roteiros
 ${roteiros.map(r => `- ${r.nome} (${r.duracao}, ${r.paradas.length} paradas): ${r.subtitulo} — ${dominio}/passeios/${r.id}/`).join('\n')}
 
 ## 322 Lugares Mapeados
