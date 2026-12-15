@@ -1,7 +1,8 @@
 # 03 · Rede de gente: pesquisadores, NREs e prefeituras
 
-Estado: preparação e canais públicos no site concluídos em 15/12/2026 (passos 1, 2, 4, 5, 6, 7 e 11 entregues; passo 3 gerado no Drive ao fim da Onda 8; passos 8–10 e 12 aguardam aprovação expressa de envio do Guilherme pela Regra 17).
+Estado: preparação e canais públicos no site concluídos em 15/12/2026 (PR #73 — passos 1, 2, 3, 4, 5, 6, 7 e 11 entregues; passos 8–10 e 12 aguardam aprovação expressa de envio do Guilherme pela Regra 17).
 - **Planilha interna no Drive (passo 1, fora do repositório — Regra 4):** `contatos-institucionais-2026-12-15.csv` (ID Drive `1q10RtjAzPYDLCDYJQ1kgdWTAE-5nf1yj`) — 399 municípios conferidos nos portais oficiais `.pr.gov.br` (313 portais lidos, 182 municípios com e-mail institucional direto, zero e-mails pessoais).
+- **Autores por cidade no Drive (passo 3, fora do repositório — Regra 4):** `autores-por-cidade-2026-12-15.csv` (ID Drive `1_JT6iZ9TJMei0991qONrrL2DubMmecP5`) — 1.029 trabalhos acadêmicos não-IBGE em 381 cidades.
 - **Mapa dos 32 NREs (passo 2):** `docs/planejamento/dados/nre-municipios.json` (399/399 municípios) exibido em toda página `/cidade/<slug>/`.
 - **Modelos de mensagem (passo 4):** `docs/planejamento/modelos/mensagens-rede.md` (rascunhos para aprovação antes de qualquer envio — Regra 17).
 - **Canais no site (passos 5, 6 e 7):** link público `mailto:contato@ncs.org.br` (*Sugerir correção*) em toda ficha e cidade (D6), linha `"Informação confirmada por <quem>, em DD/MM/AAAA"` nas 6 fichas confirmadas e página `/quem-ajuda/` (sem logotipos e sem a palavra parceria — Regra 12).

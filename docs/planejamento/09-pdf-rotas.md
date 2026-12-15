@@ -1,6 +1,6 @@
 # 09 · PDF imprimível das rotas e das cidades
 
-Estado: concluída (PR #59 — 15/12/2026; falta apenas a pergunta de estudo por cidade da frente 02, passo 6, que entra automaticamente no bloco da cidade assim que o arquivo for migrado). Já existiam o botão "Imprimir ou salvar PDF" nas páginas de rota (`scripts/passeios.mjs`) e os PDFs do caderno do 4º ano e das 10 aulas; agora toda rota gera mapa estático SVG (respeitando a Regra 7), ficha detalhada para impressão (o que observar, horários com aviso de confirmação e pesquisa) e QR, e toda página `/cidade/<slug>/` traz botão "Imprimir ou salvar PDF", mapa estático SVG quando há pontos visitáveis, QR e folha A4 com fontes `>= 10pt`.
+Estado: concluída (PR #59 e PR #62 — 15/12/2026). Já existiam o botão "Imprimir ou salvar PDF" nas páginas de rota (`scripts/passeios.mjs`) e os PDFs do caderno do 4º ano e das 10 aulas; agora toda rota (26) gera mapa estático SVG (respeitando a Regra 7), ficha detalhada para impressão (o que observar, horários com aviso de confirmação e pesquisa) e QR, e toda página `/cidade/<slug>/` (381 cidades) traz botão "Imprimir ou salvar PDF", pergunta de estudo para a turma, mapa estático SVG quando há pontos visitáveis, QR e folha A4 com fontes `>= 10pt`.
 
 ## Objetivo
 

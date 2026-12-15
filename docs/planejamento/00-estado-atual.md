@@ -1,49 +1,49 @@
-# 00 · Estado atual (14/12/2026)
+# 00 · Estado atual (15/12/2026)
 
 ## Números no ar
 
 | Item | Valor | Onde está |
 |---|---|---|
-| Cidades na rede | 145 de 399 | `src/data/rede-parana.json` (`resumo.cidades`) |
-| Cidades com lugar no mapa | 108 | `noMapa: true` em `rede-parana.json` |
-| Cidades que entraram só pelas pesquisas | 37 | `noMapa: false`; texto em `src/data/leituras-cidades.json` |
-| Cidades no segundo nível (pesquisas da região) | 0 | decidido em 14/12/2026, ainda não implementado ([01b](01b-segundo-nivel.md)) |
-| Lugares no mapa | 322 | `src/data/atrativos.json` + `atrativos-detalhes.json` |
-| Cidades com 1 lugar / 2 lugares / 3 ou mais | 24 / 41 / 43 | contagem de `atrativos.json` |
-| Fichas com acessibilidade descrita | 17 de 322 | `acessibilidade` em `atrativos-detalhes.json` |
-| Fichas com foto principal | 122 de 322 | `fotoPrincipal` em `atrativos.json` |
-| Referências acadêmicas | 1328 (511 prontas, 619 complementares, 185 a conferir, 13 com restrição) | `src/data/eixos-escola.json` |
-| Rotas | 21 | `src/data/roteiros.json` |
-| Eixos / territórios turísticos | 9 / 18 | `rede-parana.json` |
-| "Minha cidade" | 399 municípios | `src/components/MinhaCidade.ts` |
+| Cidades na rede | **381 de 399 (95,5%)** | `src/data/rede-parana.json` (`357 principais` + `24 regionais`) |
+| Cidades com lugar no mapa | **108** | `noMapa: true` em `rede-parana.json` |
+| Cidades que entraram pelas pesquisas (nível principal sem mapa) | **249** | `noMapa: false`, `nivel` principal |
+| Cidades no segundo nível (pesquisas da região) | **24** | `nivel: "regional"` em `rede-parana.json` ([01b](01b-segundo-nivel.md)) |
+| Municípios fora da rede (lista transparente) | **18** | [dados/sem-pesquisa-suficiente.csv](dados/sem-pesquisa-suficiente.csv) |
+| Cidades com texto de guia escolar e pergunta de estudo | **381 de 381 (100%)** | `src/data/leituras-cidades.json` (`{ texto, pergunta }`) |
+| Lugares no mapa | **322** | `src/data/atrativos.json` + `atrativos-detalhes.json` |
+| Fichas com acessibilidade estruturada com fonte | **8** (17 descrições de texto no acervo) | `acessibilidade` em `atrativos-detalhes.json` |
+| Fichas com data real de conferência (`conferidoEm`) | **126** | `atrativos-detalhes.json` (PRs #21–#45) |
+| Fichas com confirmação institucional (`confirmadoPor`) | **6** | `atrativos-detalhes.json` + `/quem-ajuda/` |
+| Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
+| Referências acadêmicas | **2.117** (`1.276 pronto`, `13 restricao`, `630 complementar`, `198 conferir`, `918` pri A, `212` nc) | `src/data/eixos-escola.json` |
+| Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
+| Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
+| Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
+| Conjuntos de dados abertos (CC BY 4.0) | **4 arquivos** (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv`) | `/dados/` + `scripts/dados-abertos.mjs` |
+| Eixos / territórios turísticos / NREs mapeados | **9 / 18 (399/399) / 32 (399/399)** | `territorios-oficiais.json` + `nre-municipios.json` |
+| Mapa do Turismo Brasileiro 2026 (PR) | **166 municípios** | `docs/planejamento/dados/mapa-turismo-2026.json` |
+| "Minha cidade" | **399 municípios** | `src/components/MinhaCidade.ts` |
 
-## Páginas geradas
+## Páginas geradas no build
 
-- `/cidade/<slug>/` para cada cidade da rede (`scripts/hubs.mjs`). Cidade sem lugar mostra "O que as pesquisas contam" e os trabalhos.
-- `/lugar/<id>/` para cada lugar (`scripts/lugares.mjs`).
-- `/eixo/…`, `/territorio/…`, `/passeios/`, `/escola/`, `/agenda-2030/`, `/sobre/`.
-- Dados estruturados (JSON-LD) em todas as páginas geradas (`scripts/seo-jsonld.mjs`).
-- Link "Pular para o conteúdo" em todas as páginas (PR #48, já no ar).
+- **1.023 páginas indexáveis** (**1.476 HTML totais**), distribuídas em `<sitemapindex>` com 6 sub-sitemaps (`sitemap-cidades.xml`, `sitemap-lugares.xml`, `sitemap-rotas.xml`, `sitemap-eixos.xml`, `sitemap-idiomas.xml`, `sitemap-geral.xml`) + `sitemap-imagens.xml`.
+- Hubs estaduais: `/`, `/lugares/`, `/passeios/`, `/bussola/`, `/atlas/`, `/escola/`, `/festas/`, `/dados/`, `/quem-ajuda/`, `/acessibilidade/`, `/agenda-2030/`, `/sobre/`, `/en/`, `/es/`.
+- 381 páginas `/cidade/<slug>/` (com território oficial SETU, NRE oficial SEED-PR, selo Mapa do Turismo 2026 quando aplicável, linhas temáticas, bloco *"Para levar a turma"*, festas da cidade, folhas A4 imprimíveis com mapa SVG + QR e link *"Sugerir correção"*).
+- 322 fichas `/lugar/<id>/`, 26 rotas imprimíveis `/passeios/<id>/`, 9 eixos `/eixo/<id>/` (com sequência geográfica leste → oeste), 18 territórios `/territorio/<slug>/`, 10 aulas `/aula/<id>/`, 5 cadernos `/quarto-ano/<slug>/`, 112 páginas `/en/` e `/es/`.
+- Índice de busca global `dist/busca.json` (`2.336 itens`, `184,1 KB gz`).
 
 ## Como testar
 
-- `node --test tests/*.test.mjs` roda local; 7 testes precisam do build (`npm run build`) e passam no CI.
-- O CI `verificar` constrói e roda tudo. Publicação pela Cloudflare Pages ao mesclar na `main`.
+- `pnpm typecheck` (`tsc --noEmit`)
+- `pnpm test` (`75/75` testes unitários em `tests/`)
+- `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca e sitemaps)
+- `pnpm test:seo` (`9/9` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
+- O CI `verificar` executa toda a cadeia acima em cada PR. Publicação automática pela Cloudflare Pages ao mesclar na `main`.
 - No ar: `https://ncs.org.br/te-amo-parana/`.
 
-## Fora da rede
+## Material interno fora do repositório (Google Drive)
 
-254 municípios, listados em [dados/municipios-fora-da-rede.csv](dados/municipios-fora-da-rede.csv) com região intermediária do IBGE, território turístico oficial e quantas referências já apareceram no acervo:
-
-| Referências já vistas | Municípios |
-|---|---|
-| 2 ou mais | 13 |
-| 1 | 63 |
-| nenhuma | 178 |
-
-Cinco municípios não casaram com a lista oficial de territórios por grafia: Bela Vista da Caroba, Catanduvas, Espigão Alto do Iguaçu, Ibema e Pérola d'Oeste. Nova Londrina aparece em dois territórios na página oficial.
-
-## Material de trabalho fora do repositório
-
-- Pasta do Drive "Team Olondrina — Expansão Paraná": Visão geral v11, Pendências das 79 cidades, Comparativo com as referências do estado (14/12/2026).
-- Lista oficial de territórios: página "Territórios do Turismo do Paraná" da Secretaria de Turismo (Decreto Estadual 10.256/2025).
+Pasta *"Team Olondrina — Expansão Paraná"* (somente arquivos novos adicionados — Regra 19):
+- `comparativo-2026-12-15.md` (`1sg110cgIxr4wVC1uM9VHKbXp9Ju7wg-h`): comparativo trimestral com portais do estado + Mapa do Turismo 2026.
+- `contatos-institucionais-2026-12-15.csv` (`1q10RtjAzPYDLCDYJQ1kgdWTAE-5nf1yj`): 399 municípios conferidos nos portais `.pr.gov.br` (313 portais lidos, 182 com e-mail institucional direto, zero e-mails pessoais — Regra 4).
+- `autores-por-cidade-2026-12-15.csv` (`1_JT6iZ9TJMei0991qONrrL2DubMmecP5`): 1.029 trabalhos acadêmicos não-IBGE em 381 cidades para apoio aos convites da Frente 03 (Regra 17).

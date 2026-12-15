@@ -1,6 +1,6 @@
 # Planejamento do Te Amo Paraná
 
-Versão 2 · 14/12/2026 · rede no ar com 145 cidades, 322 lugares em 108 cidades, 1328 referências acadêmicas, 21 rotas e 9 eixos.
+Versão 3 · 15/12/2026 · **todas as 13 frentes executadas e no ar** (PRs #53 a #77): **381 de 399 cidades na rede** (`357 principais` + `24 regionais`), 322 lugares em 108 cidades, **2.117 referências acadêmicas**, **26 rotas**, **318 festas em 165 cidades**, **3 idiomas** (`/`, `/en/`, `/es/`), **dados abertos CC BY 4.0** (`/dados/`), **acessibilidade WCAG 2.1 AA + VLibras sob demanda** e **LCP < 2,5 s em 8/8 páginas no 4G**.
 
 Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. Ela foi escrita para ser executada em escala, por pessoas ou por agentes de IA, frente por frente. Nada aqui foi implementado ainda, salvo onde o texto diz "já no ar".
 
@@ -10,28 +10,28 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 
 ## Como ler
 
-| Nº | Frente | Arquivo | Prioridade | Depende de |
+| Nº | Frente | Arquivo | Estado (15/12/2026) | PRs |
 |---|---|---|---|---|
-| — | Norte: o rumo, as palavras com sentido fixo e o que foi superado | [../NORTE.md](../NORTE.md) | **ler antes de tudo** | — |
-| 00 | Estado atual e números de partida | [00-estado-atual.md](00-estado-atual.md) | referência | — |
-| 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | alta | 00 |
-| 01b | Segundo nível: a cidade pelas pesquisas da região (decidido em 14/12/2026) | [01b-segundo-nivel.md](01b-segundo-nivel.md) | alta | 12 |
-| 02 | Profundidade por cidade: texto, eixos e roteiros | [02-profundidade-cidades.md](02-profundidade-cidades.md) | alta | 01 em andamento |
-| 03 | Rede de gente: pesquisadores, NREs e prefeituras | [03-rede-de-gente.md](03-rede-de-gente.md) | média (antes da volta às aulas) | 02, decisões D6 e D7 |
-| 04 | Acessibilidade do site e VLibras | [04-acessibilidade.md](04-acessibilidade.md) | alta | — |
-| 05 | Inglês e espanhol | [05-idiomas.md](05-idiomas.md) | média | 04 |
-| 06 | Festas por cidade | [06-festas-por-cidade.md](06-festas-por-cidade.md) | média | 01 |
-| 07 | Dados abertos | [07-dados-abertos.md](07-dados-abertos.md) | escolha do Guilherme | 02 |
-| 08 | Busca e filtros | [08-busca-filtros.md](08-busca-filtros.md) | alta | — |
-| 09 | PDF imprimível das rotas e das cidades | [09-pdf-rotas.md](09-pdf-rotas.md) | média | — |
-| 10 | Velocidade, SEO e comparativo contínuo | [10-velocidade-seo-comparativo.md](10-velocidade-seo-comparativo.md) | alta | — |
-| 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | alta | — |
-| 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **primeiro** | — |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | obrigatória | — |
-| — | Placar: como saber se estamos à frente | [placar.md](placar.md) | referência | — |
-| — | Regras inegociáveis para quem executa | [regras.md](regras.md) | obrigatória | — |
-| — | Modelos de brief, PR e relatório | [modelos/](modelos/) | obrigatória | — |
-| — | Lista dos 254 municípios fora da rede | [dados/municipios-fora-da-rede.csv](dados/municipios-fora-da-rede.csv) | dado | — |
+| — | Norte: o rumo, as palavras com sentido fixo e o que foi superado | [../NORTE.md](../NORTE.md) | **ativo** | — |
+| 00 | Estado atual e números consolidados | [00-estado-atual.md](00-estado-atual.md) | **atualizado** | #77 |
+| 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | **concluída (381/399 = 95,5%)** | #46, #67–#72, #74 |
+| 01b | Segundo nível: a cidade pelas pesquisas da região | [01b-segundo-nivel.md](01b-segundo-nivel.md) | **concluída (24 cidades regionais)** | #56, #67–#74 |
+| 02 | Profundidade por cidade: texto, eixos e roteiros | [02-profundidade-cidades.md](02-profundidade-cidades.md) | **concluída (381/381 textos, 0 curtas, 26 rotas)** | #62–#65 |
+| 03 | Rede de gente: pesquisadores, NREs e prefeituras | [03-rede-de-gente.md](03-rede-de-gente.md) | **canais e bases concluídos (envios aguardam Regra 17)** | #61, #73 |
+| 04 | Acessibilidade do site e VLibras | [04-acessibilidade.md](04-acessibilidade.md) | **concluída (WCAG AA + VLibras sob demanda)** | #57, #58 |
+| 05 | Inglês e espanhol | [05-idiomas.md](05-idiomas.md) | **concluída (112 páginas EN/ES + hreflang)** | #75 |
+| 06 | Festas por cidade | [06-festas-por-cidade.md](06-festas-por-cidade.md) | **concluída (318 festas em 165 cidades)** | #66 |
+| 07 | Dados abertos | [07-dados-abertos.md](07-dados-abertos.md) | **concluída (`/dados/` CC BY 4.0 + Dataset JSON-LD)** | #76 |
+| 08 | Busca e filtros | [08-busca-filtros.md](08-busca-filtros.md) | **concluída (`busca.json` + filtros URL)** | #58 |
+| 09 | PDF imprimível das rotas e das cidades | [09-pdf-rotas.md](09-pdf-rotas.md) | **concluída (26 rotas + 381 cidades A4 + SVG + QR)** | #59, #62 |
+| 10 | Velocidade, SEO e comparativo contínuo | [10-velocidade-seo-comparativo.md](10-velocidade-seo-comparativo.md) | **concluída (8/8 LCP < 2,5 s, sitemapindex, Mapa Turismo 2026)** | #60–#62 |
+| 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados)** | #55 |
+| 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 decididas; D11 em formalização jurídica** | #53 |
+| — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
+| — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
+| — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos** | #73, #75 |
+| — | Dados oficiais (territórios, NREs, Mapa Turismo, 18 sem pesquisa, dicionário) | [dados/](dados/) | **completos** | #62, #64, #74–#76 |
 
 ## Ordem sugerida
 
