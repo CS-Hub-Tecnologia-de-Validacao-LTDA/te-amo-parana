@@ -78,7 +78,7 @@
     "perfil": "Ecoturismo, geografia, fotografia e famílias",
     "modo": "Carro com trilhas curtas a pé",
     "descricao": "Atravessa a diversidade geológica do Paraná de leste a oeste pelos três planaltos: o Aquífero Carste na Gruta do Bacaetava, os arenitos e furnas da Escarpa Devoniana em Ponta Grossa, o Salto São Francisco (196 m), o Lago Municipal de Cascavel e o encerramento nas Cataratas do Iguaçu.",
-    "avisoPratico": "Agende previamente a Gruta do Bacaetava (aberta em obras de acessibilidade), compre ingressos online para Vila Velha e Cataratas, e nunca desça à base do Salto São Francisco sem guia credenciado.",
+    "avisoPratico": "Agende previamente a Gruta do Bacaetava (aberta durante obras de acessibilidade em dez/2026; confirme a situação atual), compre ingressos online para Vila Velha e Cataratas, e nunca desça à base do Salto São Francisco sem guia credenciado.",
     "ods": [
       "ODS4",
       "ODS11",
@@ -286,14 +286,14 @@
   {
     "id": "curitiba-setor-parques",
     "nome": "Curitiba: Setor Histórico, Niemeyer & Parques",
-    "subtitulo": "O melhor da capital em dois dias entre o marco zero, museus e pedreiras",
+    "subtitulo": "Dois dias na capital entre o marco zero, museus e parques em antigas pedreiras",
     "escala": "regional",
     "cor": "#1E5C45",
     "duracao": "1 a 2 dias",
     "perfil": "Primeira visita à capital, arquitetura, parques e famílias",
     "modo": "A pé no Centro Histórico + Linha Turismo ou aplicativo nos parques",
     "descricao": "Integra o centro histórico caminhável (Praça Tiradentes, Largo da Ordem, MUPA, Paço da Liberdade e Mercado Municipal) aos grandes cartões-postais da capital: Jardim Botânico, Museu Oscar Niemeyer, Ópera de Arame e pôr do sol no Parque Tanguá.",
-    "avisoPratico": "Lembrete atualizado: o Solar do Barão está fechado para restauração (em andamento — Prefeitura de Curitiba), com os museus da Fotografia e da Gravura funcionando no Memorial de Curitiba (Largo da Ordem).",
+    "avisoPratico": "Confirme no portal da Prefeitura de Curitiba o andamento do restauro do Solar do Barão e a localização vigente dos museus da Fotografia e da Gravura (atendimento provisório informado no Memorial de Curitiba, Largo da Ordem).",
     "ods": [
       "ODS4",
       "ODS8",
