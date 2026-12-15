@@ -56,7 +56,7 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 
 - `pnpm check` — executa toda a cadeia abaixo em sequência:
   - `pnpm typecheck` (`tsc --noEmit`)
-  - `pnpm test` (`95/95` testes unitários em `tests/`)
+  - `pnpm test` (`102/102` testes unitários em 15/12/2026, pós-M8 em `tests/`)
   - `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca, eixos sob demanda e sitemaps)
   - `pnpm test:seo` (`10/10` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
 - `pnpm qualidade:check` — geração offline das listas e do resumo em `docs/planejamento/medicoes/qualidade-AAAA-MM-DD.md` (`scripts/conferir-qualidade.mjs`).
