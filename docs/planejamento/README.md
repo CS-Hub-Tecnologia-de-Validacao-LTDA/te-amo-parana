@@ -27,7 +27,8 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 10 | Velocidade, SEO e comparativo contínuo | [10-velocidade-seo-comparativo.md](10-velocidade-seo-comparativo.md) | **concluída (8/8 LCP < 2,5 s, sitemapindex, Mapa Turismo 2026)** | #60–#62 |
 | 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados)** | #55 |
 | 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 decididas; D11 em formalização jurídica** | #53 |
+| 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **planejada (15/12/2026)** | este PR |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 decididas; D11 em formalização jurídica; D12 aberta** | #53 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos** | #73, #75 |
@@ -43,6 +44,10 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 6. Depois das decisões: frentes 05, 06, 07 e 03.
 
 Para saber o que pode rodar junto, veja a tabela "Quem mexe em quê" na frente 12.
+
+### Daqui em diante (15/12/2026)
+
+7. Frente 13, na ordem do próprio arquivo: primeiro revisão e pesquisa (só leitura), depois os PRs de dados um por vez, depois o código, quando a higiene terminar. O passo que muda o nível das cidades espera a D12.
 
 ## Decisões que são do Guilherme
 
@@ -89,3 +94,13 @@ A pedido do Guilherme ("faça agora um pente fino no planejamento e na documenta
 - **Relatório de sondagem de 11/12/2026** marcado como registro histórico (7 eixos, numeração antiga).
 - **Frentes 01, 02 e 12** ajustadas ao segundo nível; ordem entre a onda 2 e a frente 12 explicitada; regra 21 alinhada à decisão D9, que segue aberta.
 - **Frente 11, item 18**: textos do site que ainda falam em "fases" e em "10 maiores cidades", para um PR de site.
+
+## O que mudou em 15/12/2026, 9h
+
+Leitura dos dados depois das ondas 2 a 8, a pedido do Guilherme (*"na perspectiva dos dados, Quais os próximos passos?"* e *"Construa o planejamento detalhado em cima de tudo que você identificou"*):
+
+- **Frente 13 nova**: qualidade dos dados. A cobertura está boa; o trabalho agora é a precisão (98 cidades principais com uma só pesquisa própria, 493 `pronto` sem escopo, 23 links que não levam ao trabalho, 24 frases com gênero adivinhado, 115 leituras que abrem com o IBGE, restos de `fase` e `papel`).
+- **Listas para conferir** em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/).
+- **D12 aberta**: o que fazer com cidade principal que perder a base na revisão.
+- **Norte**: os números do dia saíram do glossário e ficam só em `00-estado-atual.md`.
+

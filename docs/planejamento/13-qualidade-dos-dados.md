@@ -1,0 +1,168 @@
+# 13 · Qualidade dos dados depois das ondas
+
+Estado: planejada em 15/12/2026, a partir da leitura dos dados na `main` (commit `99622f8`). Nada desta frente foi implementado.
+
+Pedido do Guilherme, 15/12/2026: *"na perspectiva dos dados, Quais os próximos passos?"* e, em seguida, *"Construa o planejamento detalhado em cima de tudo que você identificou"*.
+
+## Por que esta frente existe
+
+As ondas 2 a 8 levaram a rede de 145 para 381 cidades em um dia. A cobertura e a coerência entre arquivos estão boas: as contagens por cidade batem com o acervo, o mapa bate com os lugares (108 cidades, 322 lugares), todas as 381 leituras têm pergunta, e nenhuma cidade principal tem menos de 2 trabalhos `pronto`. O risco mudou de lugar. Agora ele está na **precisão** de parte do que entrou depressa:
+
+- muitas cidades principais se apoiam numa pesquisa própria só, e o IBGE completa a conta;
+- há trabalhos marcados como sendo sobre o município que tratam do estado ou da região;
+- quase metade dos `pronto` antigos não tem o campo `escopo`;
+- alguns créditos apontam para uma lista ou uma busca, e não para o trabalho;
+- há leituras que adivinham o gênero de quem pesquisou (regra 11);
+- parte dos textos começa sempre do mesmo jeito, e alguns resumos se repetem entre cidades;
+- restos das narrativas superadas (`fase`, `papel`, "Fase 1") continuam nos dados e aparecem no painel da escola;
+- o mapa e as fichas não acompanharam a rede.
+
+Nenhum desses pontos derruba o site hoje. Juntos, eles são o que separa "muitas cidades" de "a melhor referência sobre cada cidade".
+
+## Objetivo
+
+Cada cidade da rede apoiada por trabalhos que são de fato sobre ela, cada crédito levando ao próprio trabalho, cada texto nomeando sem adivinhar e sem fórmula, e os dados livres das narrativas superadas.
+
+## Ponto de partida (15/12/2026)
+
+As listas estão em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/), geradas por `como-gerar.py` na mesma pasta (roda só leitura sobre `src/data/` e os dados oficiais desta pasta). São listas **para conferir**, não para mudar em massa: as regras que as geram erram para os dois lados.
+
+| # | Ponto | Hoje | Lista |
+|---|---|---|---|
+| 1 | Cidades principais com só **1** trabalho `pronto` próprio que não é do IBGE | **98** (67 delas sem nenhum `pronto` regional de reserva; 27 estão no Mapa do Turismo 2026) | `01-cidades-principais-finas.csv` |
+| 2a | Trabalhos `pronto` (fora o IBGE) sem `escopo` | **493**, em 146 cidades | `02a-prontos-sem-escopo.csv` |
+| 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **87**, em 69 cidades | `02b-escopo-municipal-suspeito.csv` |
+| 2c | Mesmo link usado em 3 ou mais cidades | **146** entradas | `02c-mesmo-trabalho-em-varias-cidades.csv` |
+| 3 | Créditos com link que não leva ao trabalho, ou sem link | **23** (12 para a lista de dissertações da Unicentro, 2 Google Livros, 1 página de busca, 8 sem link) | `03-links-a-trocar.csv` |
+| 3b | Links quebrados (`404`/`410`) | **36** de 2.489 (1,45%) | `../medicoes/links-2026-12-15.md` |
+| 4 | Frases de leitura com "a autora", "o autor" e afins sem o gênero declarado | **24** frases em 23 cidades | `04-leituras-genero.csv` |
+| 5 | Leituras que abrem com "Conforme/Segundo o IBGE" | **115** de 381 (30%) | `05-leituras-abertura-ibge.csv` |
+| 6 | Resumos (`tx`) iguais em cidades diferentes | **40** resumos, 89 entradas | `06-resumos-repetidos.csv` |
+| 7 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) | `07-cidades-sem-mapa.csv` |
+| 8 | Cidades do segundo nível | **24** | `08-cidades-regionais.csv` |
+| 8b | Nomes de NRE com prefixo "NRE " em `dados/nre-municipios.json` | **10** municípios; 40 nomes para 32 núcleos | — |
+| 9 | Restos das narrativas superadas nos dados | `fase` e `papel` em todas as 381 cidades de `rede-parana.json`; campo `f` ("Fase 1" a "Fase 4", "Depois") nos 2.117 trabalhos, exibido no painel da escola; `eixos[].cidades` vazio nos 9 eixos | — |
+
+Exemplos concretos, para calibrar quem executa:
+
+- **Japurá** tem como base municipal "Distribuição da leishmaniose tegumentar por imagens de sensoriamento remoto orbital, no Estado do Paraná" (Lima, 2002). Pelo resumo do próprio acervo, o estudo cobre Cianorte, Japurá e outros municípios: pela regra de [01b](01b-segundo-nivel.md), é `regiao`, não `municipio`. O outro trabalho, de Cella (2012), diz no título "um município do Sul do Brasil"; o resumo do acervo diz que é Japurá, e só abrir o artigo confirma.
+- O contrário também acontece: em **Santo Inácio**, **Jussara** e **Rio Branco do Ivaí**, o título não cita a cidade, mas o resumo do acervo diz que o estudo foi feito ali. Esses provavelmente ficam como estão, depois de abrir o trabalho e conferir.
+- **Iguaraçu** entra no nível principal com um estudo agronômico regional sobre lima ácida Tahiti.
+- **Cambará**: "Como tema de leitura histórica, o autor examina…" — o texto deve usar o nome de quem pesquisou.
+- **Tropeirismo e geodiversidade no Paraná** (Liccardo e Piekarz) aparece como `pronto` em Castro e Lapa e como `conferir` em Carambeí: o mesmo livro com papéis diferentes.
+
+## Critério de pronto da frente
+
+1. Cada uma das 98 cidades da lista 1 teve o seu trabalho próprio revisado por um agente que não o incluiu, com o trecho lido anotado; e o resultado foi aplicado conforme a decisão D12.
+2. Nenhum `pronto` sem `escopo`.
+3. Cada entrada das listas 2b e 2c tem um veredito registrado: confirma, passa a `regiao` ou passa a `complementar`.
+4. Nenhum crédito `pronto` aponta para lista, busca ou Google Livros; nenhum crédito exibido fica sem link.
+5. Nenhuma leitura com gênero adivinhado, e um teste no CI que barra a volta.
+6. No máximo 1 em cada 10 leituras abre com o IBGE.
+7. Nenhum resumo igual em cidades diferentes, salvo quando o trabalho é regional e o texto diz isso.
+8. Nenhum campo `fase`, `papel` ou `f` nos dados, e o painel da escola sem "Fase".
+9. As listas são geradas de novo, e os números entram em `medicoes/qualidade-AAAA-MM-DD.md` e no placar.
+
+## Passos executáveis
+
+Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/data/` seguem a regra 20 (um PR por arquivo de dados por vez) e o integrador da frente 12. Os que mexem em código esperam a higiene do código em curso (PRs #78 e #79) terminar.
+
+### A. Medir e travar
+
+1. **Transformar as listas em checagem do repositório.** Levar a lógica de `como-gerar.py` para `scripts/conferir-qualidade.mjs`, que grava os CSVs em `trabalho/qualidade/AAAA-MM-DD/` e um resumo em `docs/planejamento/medicoes/`. *Código: depois da higiene.*
+2. **Guardas no CI**, em `tests/regras.test.mjs`, que barram regressão em dado novo:
+   - leitura com "a autora", "o autor", "a pesquisadora", "o pesquisador", "da autora", "do autor", "pela autora", "pelo autor";
+   - `pronto` sem `escopo`;
+   - `pronto` com link para `unicentro.br/ppgh/dissertacoes/`, `books.google`, ou com `search`, `busca`, `?q=` no endereço;
+   - campo `f`, `fase` ou `papel` em dado novo.
+
+   Os casos de hoje entram numa lista de exceções com data, que só pode diminuir. A guarda pega o que entrar de novo, e as exceções somem à medida que os passos B a E andam.
+
+### B. A base de cada cidade
+
+3. **Revisão das 98 cidades da lista 1.** Ordem: primeiro as 27 do Mapa do Turismo 2026, depois as 67 sem reserva regional, depois as demais. Para cada uma, um agente que não fez a onda abre o trabalho próprio e responde:
+   - o objeto é o município? O nome aparece no corpo do trabalho, não só no título ou numa lista de municípios;
+   - o resumo (`tx`) diz o que o trabalho diz;
+   - veredito: `confirma`, `regiao`, `complementar` ou `erro`.
+
+   Grava em `trabalho/qualidade/revisao-cidades-finas.json`: cidade, índice do trabalho, veredito, página ou seção lida, data. Regra 1: sem trecho lido, não há veredito. Um em cada três vereditos é conferido por um segundo agente (D10).
+4. **Segundo trabalho próprio para as 98.** Em paralelo ao passo 3, até 6 buscas por município (D10), fora das fontes que as ondas 2 a 8 já esgotaram (BDTD, OASISBR, OpenAlex):
+   - repositórios das estaduais: UEL, UEM, UEPG, Unioeste, Unicentro, UENP, Unespar;
+   - repositórios da UTFPR, UFPR, UNILA e IFPR;
+   - revistas regionais e anais de eventos das universidades;
+   - publicações de museus e arquivos municipais.
+
+   Documento de prefeitura entra como `complementar`, nunca como pesquisa. O que for achado entra pelo integrador, como numa onda.
+5. **Escopo dos 493 `pronto` antigos (lista 2a).** Classificar cada um como `municipio` ou `regiao` pela regra de [01b](01b-segundo-nivel.md): é `municipio` quando o objeto é a cidade, e `regiao` quando o objeto é uma área maior que cita a cidade pelo nome no texto. Lotes por eixo, de 50 a 80 trabalhos, com o mesmo registro do passo 3.
+6. **Vereditos das listas 2b e 2c.** A lista 2b tem 87 entradas e a 2c tem 146, sem sobreposição. Livro ou estudo estadual usado em várias cidades vira `regiao` onde cita a cidade no texto, e `complementar` onde não cita. Estudo feito na cidade, mas cujo título não a nomeia, continua `municipio`, depois de conferido no trabalho. Começar pelas cidades da lista 1, onde um veredito errado muda o nível da cidade.
+7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, linhas 304 a 320) em todas as cidades. A cidade que deixar de fechar o nível principal segue a decisão **D12**. Até o Guilherme decidir a D12, nenhuma cidade muda de nível (regra 23): o resultado fica registrado em `trabalho/qualidade/consequencias.csv`.
+
+### C. Links
+
+8. **Os 23 da lista 3.**
+   - As 12 dissertações da Unicentro: achar a página ou o PDF de cada trabalho no repositório da Unicentro ou na BDTD.
+   - Os 2 Google Livros: trocar pela página da editora ou do repositório. Se não houver, manter com a nota "livro impresso, sem versão aberta".
+   - A página de busca (Sidalc): trocar pelo registro do trabalho.
+   - Os 8 sem link: achar o link. Se não houver depois de 6 buscas, o crédito sai da página pública e fica em `trabalho/`, porque a regra 4 pede link da página do trabalho.
+9. **Os 36 quebrados.** Seguir a frente 12, passo 7: trocar só os que falharem em duas medições seguidas, preferindo `handle` ou DOI, que duram mais que um endereço de arquivo.
+
+### D. Textos
+
+10. **As 24 frases com gênero adivinhado (lista 4).** Reescrever usando o nome de quem pesquisou ("Fulano de Tal examina…"); com mais de uma autoria, "a pesquisa de Fulano e Beltrano". Antes de mudar, abrir o perfil profissional público da pessoa: se o pronome estiver declarado ali, pode ficar.
+11. **As 115 aberturas com o IBGE (lista 5).** A leitura passa a abrir pela pesquisa, que é o diferencial do site; o fato do IBGE vai para a segunda frase, ainda atribuído (regra 5). Lotes de 20 a 30 textos. Quem reescreve não inventa fato: cada frase continua com a mesma fonte. Meta: no máximo 38 leituras (10%) abrindo com o IBGE.
+12. **Os 40 resumos repetidos (lista 6).** Para cada cidade, o resumo diz o que o trabalho diz **sobre aquela cidade**. Se o trabalho só trata da região, o resumo usa a forma do segundo nível ("A pesquisa trata de…, região que inclui…") e o escopo vira `regiao` (passo 6).
+
+### E. Restos das narrativas superadas
+
+*Código e dados num mesmo PR, depois da higiene.*
+
+13. **Tirar `fase` e `papel`** de `rede-parana.json`. Trocar a ordenação por `papel` em `scripts/onda/integrar.mjs` (linha 414) por eixo e território. Conferir quem mais lê esses campos (`PortfolioComturModal.ts` lê `fase`).
+14. **Tirar o campo `f`** dos trabalhos em `eixos-escola.json`. O painel da escola (`EscolaEixosModal.ts`, linhas 65 e 594) passa a mostrar só o eixo e a linha temática.
+15. **`eixos[].cidades` em `rede-parana.json`**: preencher a partir das cidades, ou tirar o campo se nada o lê.
+15b. **Nomes dos NREs em `docs/planejamento/dados/nre-municipios.json`.** Dez municípios trazem o NRE com o prefixo "NRE " (por exemplo "NRE Maringá" em vez de "Maringá"), o que dá 40 nomes para 32 núcleos. O arquivo é lido por `scripts/hubs.mjs` e `scripts/dados-abertos.mjs`, então o nome errado pode aparecer na página da cidade e em `/dados/cidades.csv`. Tirar o prefixo e acrescentar ao teste `rede-gente.test.mjs` que há exatamente 32 nomes.
+16. **Glossário do Norte**: os números do dia passam a ficar só em [00-estado-atual.md](00-estado-atual.md). *Feito neste PR.*
+
+### F. Mapa e fichas
+
+*Depois de B a D, porque lugar novo deve ir para cidade de base firme.*
+
+17. **Lugares para as 273 cidades sem mapa (lista 7).** Ordem da lista: primeiro as 93 do Mapa do Turismo 2026, depois por número de trabalhos. De 1 a 3 lugares públicos por cidade, com fonte oficial e ponto do OpenStreetMap, seguindo as regras de lugar sensível. Cada lote é um PR próprio (Norte, item 4). Meta: registrar, sem número a bater (placar).
+18. **Fotos, de 122 para 250.** Wikimedia Commons com licença livre primeiro. Cessão de fotos por museus e prefeituras depende de envio de e-mail, que é do Guilherme (regra 17).
+19. **Acessibilidade descrita com fonte, de 8 para 150.** Só com fonte. Os pedidos às prefeituras usam os modelos de [modelos/mensagens-rede.md](modelos/mensagens-rede.md), e o envio é do Guilherme (regra 17).
+
+### G. Contínuo
+
+20. **Medição mensal**: `conferir-qualidade` e `conferir-links`, um arquivo em `medicoes/` e as linhas do placar atualizadas.
+21. **Cidades regionais ao nível principal (lista 8)** e **os 18 de fora** (`dados/sem-pesquisa-suficiente.csv`): a cada onda nova, tentar as fontes do passo 4 antes das de sempre.
+
+## Ordem
+
+1. Passos 3, 4 e 8, em paralelo: só leitura e pesquisa, nada que mexa em código.
+2. Passos 5, 6, 10, 11 e 12, um PR de dados por vez (regra 20).
+3. Passo 7, com a D12 decidida.
+4. Passos 1, 2, 13, 14, 15 e 15b, depois da higiene do código.
+5. Passos 17 a 19.
+6. Passos 20 e 21, sempre.
+
+## Riscos
+
+- **A revisão pode tirar cidades da rede.** Das 98 cidades, 67 não têm reserva regional: se o único trabalho próprio cair, elas não fecham nem o segundo nível. É por isso que existe a D12 e que o passo 4 roda junto com o passo 3, e não depois.
+- **Confirmar sem ler.** O registro exige o trecho ou a página lida, e um em cada três vereditos passa por um segundo agente.
+- **Reescrita que muda fato.** Cada frase reescrita mantém a mesma fonte; quem revisa o PR compara frase a frase (modelo [checklist-pr.md](modelos/checklist-pr.md)).
+- **Conflito com a higiene do código.** Os passos de código esperam. Os de dados seguem a regra 20.
+- **As listas erram.** A lista 2b deixa de fora trabalhos que citam a cidade só no corpo, e a 2c inclui trabalhos regionais legítimos. Elas dizem onde olhar, nunca o que mudar.
+
+## Dependências
+
+- Frente 12: o integrador, as guardas e a medição de links.
+- Frente 01b: a regra do que é região.
+- Decisão D12, para o passo 7.
+- Fim da higiene do código, para os passos 1, 2, 13, 14 e 15.
+
+## Como conferir no ar
+
+- A página de Japurá não usa mais o estudo estadual como base municipal.
+- A página de Cambará diz o nome de quem pesquisou.
+- O painel da escola não mostra "Fase".
+- `/dados/referencias.csv` tem `escopo` em todas as linhas `pronto`.
+- O arquivo `medicoes/qualidade-AAAA-MM-DD.md` mais recente mostra as listas 2a, 3 e 4 zeradas.

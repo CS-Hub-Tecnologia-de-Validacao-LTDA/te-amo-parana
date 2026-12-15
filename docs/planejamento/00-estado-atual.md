@@ -24,6 +24,21 @@
 | Mapa do Turismo Brasileiro 2026 (PR) | **166 municípios** | `docs/planejamento/dados/mapa-turismo-2026.json` |
 | "Minha cidade" | **399 municípios** | `src/components/MinhaCidade.ts` |
 
+## Qualidade dos dados (15/12/2026)
+
+Leitura feita na `main` `99622f8`. Plano em [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md); listas em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/).
+
+| Item | Valor |
+|---|---|
+| Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** (67 sem reserva regional) |
+| Trabalhos `pronto` (fora o IBGE) sem `escopo` | **493** |
+| `pronto` municipais cujo crédito e ponto não citam o município | **87** |
+| Créditos com link que não leva ao trabalho, ou sem link | **23** |
+| Frases de leitura com gênero adivinhado | **24** em 23 cidades |
+| Leituras que abrem com o IBGE | **115 de 381** |
+| Resumos iguais em cidades diferentes | **40** |
+| Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) |
+
 ## Páginas geradas no build
 
 - **1.023 páginas indexáveis** (**1.476 HTML totais**), distribuídas em `<sitemapindex>` com 6 sub-sitemaps (`sitemap-cidades.xml`, `sitemap-lugares.xml`, `sitemap-rotas.xml`, `sitemap-eixos.xml`, `sitemap-idiomas.xml`, `sitemap-geral.xml`) + `sitemap-imagens.xml`.
