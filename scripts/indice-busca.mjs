@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { cidadeSlug } from './bussola.mjs';
 import { BASE } from './seo-jsonld.mjs';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 
 const LIMITE_GZIP_BYTES = 400 * 1024;
 
@@ -43,16 +44,17 @@ export function montarIndiceBusca({ ler }) {
     });
   }
 
-  // 2. Lugares
+  // 2. Lugares (Regra 7: registros modoLeitura nunca recebem mapaUrl)
   for (const a of atrativos) {
-    core.push({
+    const item = {
       tipo: 'lugar',
       titulo: a.nome,
       cidade: a.cidade,
       url: `${BASE}/lugar/${a.id}/`,
-      mapaUrl: `${BASE}/?lugar=${a.id}`,
       termos: normalizarTermo(`${a.nome} ${a.nomeCurto} ${a.cidade} ${a.categoria} ${a.subtipo || ''} ${a.acesso}`),
-    });
+    };
+    if (!ehModoLeitura(a)) item.mapaUrl = `${BASE}/?lugar=${a.id}`;
+    core.push(item);
   }
 
   // 3. Rotas / passeios

@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import {
   BASE,
   NCS_ID,
@@ -297,7 +298,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
   const roteiros = new Map(ler('roteiros').map((r) => [r.id, r]));
   const fichaEstudos = ler('ficha-estudos');
   const linkSeguro = (u) => typeof u === 'string' && /^https:\/\/[^/]/.test(u);
-  const leitura = (a) => Boolean(a.modoLeitura) || a.id === 'salto-apucaraninha' || /restrito/i.test(a.acesso);
+  const leitura = (a) => ehModoLeitura(a);
 
   const idsFichas = Object.keys(atrativosEn);
   const idsRotas = Object.keys(roteirosEn);

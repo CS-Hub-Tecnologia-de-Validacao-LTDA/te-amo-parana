@@ -12,6 +12,7 @@ import {
 } from '../data/catalogo';
 import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
+import { ehModoLeitura } from '../lib/modoLeitura';
 import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
 import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../lib/conferidoEm';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
@@ -315,7 +316,10 @@ export class FichaAtrativo {
     const fotos = todasFotosDoAtrativo(a);
     const fotoAtiva = fotos[this.fotoIndex];
     const cor = cat?.cor || '#1B5E42';
-    const dist = coordsUsuario ? formatarDistancia(distanciaKm(coordsUsuario, a.coords)) : null;
+    const leitura = ehModoLeitura(a);
+    const dist = !leitura && coordsUsuario && Array.isArray(a.coords)
+      ? formatarDistancia(distanciaKm(coordsUsuario, a.coords))
+      : null;
 
     const urlMapsFotos = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.nome}, ${a.cidade} - PR`)}`;
     const urlEnviarFotoWa = urlWhatsAppEquipe(
@@ -417,7 +421,7 @@ export class FichaAtrativo {
     const linkOficialSeguro = safeHttpsUrl(a.linkOficial);
     const linkLondrinaSeguro = safeHttpsUrl(a.linkTeAmoLondrina);
     const dataTxt = dataCarimbo ? ` (${escapeHtml(dataCarimbo.split('-').reverse().join('/'))})` : '';
-    const coordsTexto = a.modoLeitura ? 'Modo leitura · referência territorial' : formatarCoordsDms(a.coords);
+    const coordsTexto = leitura || !Array.isArray(a.coords) ? 'Modo leitura · referência territorial' : formatarCoordsDms(a.coords);
 
     const situacaoHtml = detalheEmCache?.situacaoConferencia
       ? `<div class="ficha-situacao-alerta" role="note">
@@ -493,7 +497,7 @@ export class FichaAtrativo {
           <h2 class="ficha-titulo">${escapeHtml(a.nome)}</h2>
           ${memoriaDaFicha(a.id) ? `<a class="ler-memoria" href="${memoriaDaFicha(a.id)}">Ler a memória deste lugar</a>` : ''}
           <p class="ficha-sub">
-            <span>${escapeHtml(a.endereco)}</span>
+            <span>${escapeHtml(leitura ? `${a.cidade}, PR · referência documental (modo leitura)` : a.endereco)}</span>
             ${a.anoMarco ? `<span class="mono-inline ficha-ano-marco"> · ${escapeHtml(a.anoMarco)}</span>` : ''}
           </p>
 

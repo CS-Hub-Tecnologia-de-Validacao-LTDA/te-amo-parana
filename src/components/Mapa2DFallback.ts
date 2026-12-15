@@ -8,6 +8,7 @@ import {
   suavizarRota,
 } from '../lib/geo';
 import { escapeHtml } from '../lib/html';
+import { ehModoLeitura } from '../lib/modoLeitura';
 import { pinMedalhaoSvg } from '../lib/pin2d';
 import type { Atrativo, Regiao, Roteiro } from '../types';
 
@@ -1325,7 +1326,7 @@ export class Mapa2DFallback {
       const pontos: [number, number][] = [];
       for (const id of roteiroAtivo.paradas) {
         const a = ATRATIVOS_POR_ID.get(id);
-        if (a) pontos.push(a.coords);
+        if (a && !ehModoLeitura(a) && Array.isArray(a.coords)) pontos.push(a.coords);
       }
       const suave = suavizarRota(pontos, 14);
       this.rotaSuaveProj = suave.map(([lng, lat]) => lngLatToWorld(lng, lat, 0));
@@ -1574,6 +1575,7 @@ export class Mapa2DFallback {
 
   public voarParaAtrativo(atrativo: Atrativo, fichaAberta = true): void {
     this.selecionadoId = atrativo.id;
+    if (ehModoLeitura(atrativo) || !Array.isArray(atrativo.coords)) return;
     const zoomAlvo = Math.max(
       this.zoom,
       atrativo.categoria === 'natureza' || atrativo.categoria === 'rural' ? 13.0 : 14.6,
@@ -1591,7 +1593,7 @@ export class Mapa2DFallback {
     const coords: [number, number][] = [];
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a && !a.modoLeitura) coords.push(a.coords);
+      if (a && !ehModoLeitura(a) && Array.isArray(a.coords)) coords.push(a.coords);
     }
     if (coords.length === 0) return;
 

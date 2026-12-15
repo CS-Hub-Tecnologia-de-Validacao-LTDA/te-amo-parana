@@ -3,6 +3,7 @@
 // Regra 7: lugares em modoLeitura nunca recebem ponto ou coordenada no SVG.
 import { readFileSync } from 'node:fs';
 import { posicao } from './cartografia.mjs';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 
 let contornoPathCache = null;
 
@@ -30,17 +31,16 @@ function esc(s) {
     .replaceAll('"', '&quot;');
 }
 
-export function mapaRotaSvg(paradas, { titulo = 'Mapa do Paraná', somenteLeitura = false } = {}) {
+export function mapaRotaSvg(paradas, { titulo = 'Mapa do Paraná', somenteLeitura = false, desenharLinha = true } = {}) {
   const borda = obterContornoParana();
   const pontosVisiveis = somenteLeitura
     ? []
     : paradas
-        .map((a, idx) => ({ a, num: idx + 1 }))
-        .filter(({ a }) => a && !a.modoLeitura && !/restrito/i.test(String(a.acesso || '')) && Array.isArray(a.coords))
-        .map(({ a, num }) => ({ a, num, xy: posicao(a.coords, false).map(Math.round) }));
+        .filter((a) => a && !ehModoLeitura(a) && Array.isArray(a.coords))
+        .map((a, idx) => ({ a, num: idx + 1, xy: posicao(a.coords, false).map(Math.round) }));
 
   const linha =
-    pontosVisiveis.length >= 2
+    desenharLinha && pontosVisiveis.length >= 2
       ? `<polyline points="${pontosVisiveis.map((p) => p.xy.join(',')).join(' ')}" fill="none" stroke="#16443a" stroke-width="2.5" stroke-dasharray="6 4"/>`
       : '';
 

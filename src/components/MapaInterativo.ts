@@ -11,6 +11,7 @@ import {
   suavizarRota,
 } from '../lib/geo';
 import { criarSpriteCluster, criarSpriteMedalhao, criarSpritePontoCompacto } from '../lib/mapaSprites';
+import { ehModoLeitura } from '../lib/modoLeitura';
 import type { Atrativo, CategoriaId, Regiao, Roteiro } from '../types';
 import type { Mapa2DFallback } from './Mapa2DFallback';
 
@@ -145,6 +146,7 @@ function separarCoordenadasQuaseCoincidentes(lista: Atrativo[]): Map<string, [nu
   const passo = 0.00028;
 
   for (const a of lista) {
+    if (ehModoLeitura(a) || !Array.isArray(a.coords)) continue;
     const gx = Math.round(a.coords[0] / passo);
     const gy = Math.round(a.coords[1] / passo);
     const chave = `${gx}:${gy}`;
@@ -1837,7 +1839,7 @@ export class MapaInterativo {
     const pontos: [number, number][] = [];
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a) pontos.push(a.coords);
+      if (a && !ehModoLeitura(a) && Array.isArray(a.coords)) pontos.push(a.coords);
     }
 
     const linhaSuave = suavizarRota(pontos, 14);
@@ -1858,6 +1860,7 @@ export class MapaInterativo {
 
   public voarParaAtrativo(atrativo: Atrativo, fichaAberta = true): void {
     this.selecionadoId = atrativo.id;
+    if (ehModoLeitura(atrativo) || !Array.isArray(atrativo.coords)) return;
     if (this.fallback2d) {
       this.fallback2d.voarParaAtrativo(atrativo, fichaAberta);
       return;
@@ -1928,7 +1931,7 @@ export class MapaInterativo {
     let count = 0;
     for (const id of roteiro.paradas) {
       const a = ATRATIVOS_POR_ID.get(id);
-      if (a && !a.modoLeitura) {
+      if (a && !ehModoLeitura(a) && Array.isArray(a.coords)) {
         bounds.extend(this.coordsAjustadas.get(a.id) || a.coords);
         count++;
       }

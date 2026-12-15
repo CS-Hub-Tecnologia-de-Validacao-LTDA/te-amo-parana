@@ -1,5 +1,35 @@
 /* Barra de acessibilidade, alto contraste, escala de fonte e preferências do sistema (Frente 04). */
 
+/* Utilitários de acessibilidade carregados em todas as páginas (capa + SSG + mapa). */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* Link "Pular para o conteúdo": fora de fluxo até receber foco pelo teclado */
+.pular-conteudo {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: #0f3d33;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.pular-conteudo:focus {
+  top: 8px;
+  outline: 3px solid #f2c14e;
+  outline-offset: 2px;
+}
+
 .barra-a11y {
   display: flex;
   flex-wrap: wrap;
@@ -93,9 +123,9 @@ html.a11y-contraste {
   --terra-roxa: #ffdd66;
   --terra-roxa-soft: #1f1700;
   --iguacu: #7ce8ff;
-  --capa: #000000;
+  --capa: #ffffff;
   --sombra: #ffffff;
-  --linho: #000000;
+  --linho: #ffffff;
   --acento: #ffff00;
   --sol: #ffff00;
 }
@@ -107,7 +137,37 @@ html.a11y-contraste .painel-lateral,
 html.a11y-contraste .ficha-drawer,
 html.a11y-contraste .modal-dialog,
 html.a11y-contraste .hub-ncs .hub-card,
-html.a11y-contraste .hub-ncs .hub-aviso {
+html.a11y-contraste .hub-ncs .hub-aviso,
+html.a11y-contraste .hub-ncs .hub-foto-grande,
+html.a11y-contraste .hub-ncs .hub-diptico figure,
+html.a11y-contraste .hub-ncs .hub-festa-aviso,
+html.a11y-contraste .hub-ncs .hub-filtros,
+html.a11y-contraste .rt-foto,
+html.a11y-contraste .bil-cartao,
+html.a11y-contraste .bil-frente figure,
+html.a11y-contraste .bs-cenas figure,
+html.a11y-contraste .quarto .escolhas,
+html.a11y-contraste #edicao .folha {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html.a11y-contraste h1,
+html.a11y-contraste h2,
+html.a11y-contraste h3,
+html.a11y-contraste .hub-ncs h1,
+html.a11y-contraste .hub-ncs h2,
+html.a11y-contraste .hub-ncs h3,
+html.a11y-contraste #edicao .rt-texto h2,
+html.a11y-contraste .rt-indice section h2,
+html.a11y-contraste .chamada-bussola strong {
+  color: #ffffff !important;
+}
+
+html.a11y-contraste input,
+html.a11y-contraste select,
+html.a11y-contraste textarea {
   background: #000000 !important;
   color: #ffffff !important;
   border-color: #ffffff !important;

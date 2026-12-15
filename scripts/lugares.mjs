@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { memoriaDaFicha } from '../src/lib/memoria.ts';
 import { formatarAcessibilidadeTexto, temInfoAcessibilidadeComFonte } from '../src/lib/acessibilidadeLocal.ts';
 import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../src/lib/conferidoEm.ts';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { bussola, cidadeSlug } from './bussola.mjs';
 import { paisagem } from './paisagem.mjs';
 import { posicao, prancha } from './cartografia.mjs';
@@ -17,7 +18,7 @@ import {
   rodapeInstitucionalHtml,
 } from './seo-jsonld.mjs';
 
-const leitura = a => !!a.modoLeitura || a.id === 'salto-apucaraninha' || /restrito/i.test(a.acesso);
+const leitura = a => ehModoLeitura(a);
 const endereco = (id, r = '') => BASE + '/lugar/' + id + '/' + (r ? '?passeio=' + r : '');
 const num = n => String(n).padStart(2, '0');
 const icone = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="21" height="21" aria-hidden="true"><path d="${d}"/></svg>`;

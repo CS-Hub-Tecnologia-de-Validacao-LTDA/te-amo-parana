@@ -44,6 +44,7 @@ import {
 } from './data/catalogo';
 import { distanciaKm, formatarDistancia } from './lib/geo';
 import { escapeHtml } from './lib/html';
+import { ehModoLeitura } from './lib/modoLeitura';
 import { temInfoAcessibilidadeComFonte } from './lib/acessibilidadeLocal';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
 import { alternarCarimbo, carregarPassaporte, dataRegistro, IDS_LEITURA } from './lib/passaporte';
@@ -462,7 +463,7 @@ const INDICE_BUSCA = new Map<string, string>(
   ATRATIVOS.map((a) => [
     a.id,
     normalizarTexto(
-      `${a.nome} ${a.nomeCurto} ${a.cidade} ${REGIOES_POR_ID.get(a.regiao)?.nome || ''} ${a.subtipo || ''} ${a.imperdivel || ''} ${a.resumo} ${a.endereco} ${a.seloEspecial || ''} ${a.faixaPreco || ''}`,
+      `${a.nome} ${a.nomeCurto} ${a.cidade} ${REGIOES_POR_ID.get(a.regiao)?.nome || ''} ${a.subtipo || ''} ${a.imperdivel || ''} ${a.resumo} ${ehModoLeitura(a) ? '' : a.endereco} ${a.seloEspecial || ''} ${a.faixaPreco || ''}`,
     ),
   ]),
 );
@@ -534,7 +535,9 @@ function filtrarAtrativos(): Atrativo[] {
 
   if (estado.ordenarPorDistancia && estado.coordsUsuario) {
     const origem = estado.coordsUsuario;
-    return [...lista].sort((a, b) => distanciaKm(origem, a.coords) - distanciaKm(origem, b.coords));
+    const distOuInf = (a: Atrativo) =>
+      ehModoLeitura(a) || !Array.isArray(a.coords) ? Number.POSITIVE_INFINITY : distanciaKm(origem, a.coords);
+    return [...lista].sort((a, b) => distOuInf(a) - distOuInf(b));
   }
 
   // Usa Set O(1) pré-computado em vez de scan linear de FOTOS dentro do sort
@@ -1037,7 +1040,7 @@ function atualizarListaExplorarSeAtiva(): void {
             const carimbado = Boolean(estado.passaporte.visitados[a.id]);
             const cor = cat?.cor || '#1B5E42';
             const corClara = cat?.corClara || '#E9F3EE';
-            const dist = estado.coordsUsuario && !a.modoLeitura
+            const dist = estado.coordsUsuario && !ehModoLeitura(a) && Array.isArray(a.coords)
               ? formatarDistancia(distanciaKm(estado.coordsUsuario, a.coords))
               : null;
             const regRotulo = formatarRegiaoCard(a.cidade, reg?.nomeCurto || a.regiao);

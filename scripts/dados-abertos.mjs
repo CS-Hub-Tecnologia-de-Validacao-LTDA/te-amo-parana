@@ -4,11 +4,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { cidadeSlug } from './bussola.mjs';
 import { SITE_URL } from './seo-jsonld.mjs';
+import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 
 export const LICENCA_DADOS_NOME = 'CC BY 4.0';
 export const LICENCA_DADOS_URL = 'https://creativecommons.org/licenses/by/4.0/';
 
-const ehLeitura = (a) => Boolean(a.modoLeitura) || a.id === 'salto-apucaraninha' || /restrito/i.test(a.acesso || '');
+const ehLeitura = (a) => ehModoLeitura(a);
 const linkSeguro = (u) => typeof u === 'string' && /^https:\/\/[^/]/.test(u) && !/parana\.pr\.gov\.br/i.test(u);
 
 function csvCell(v) {
