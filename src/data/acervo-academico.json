@@ -1,13 +1,13 @@
 {
-  "totalCatalogado": 1335,
-  "totalPronto": 1139,
-  "totalProntoTextoBase": 526,
-  "totalComplementar": 613,
+  "totalCatalogado": 1384,
+  "totalPronto": 1186,
+  "totalProntoTextoBase": 571,
+  "totalComplementar": 615,
   "totalProntoComRestricao": 13,
-  "totalConferirAntes": 183,
-  "totalPrioridadeA": 552,
-  "totalUsoNaoComercial": 197,
-  "cidadesCatalogadas": 145,
+  "totalConferirAntes": 185,
+  "totalPrioridadeA": 570,
+  "totalUsoNaoComercial": 202,
+  "cidadesCatalogadas": 158,
   "destaques": [
     {
       "cidade": "Antonina",

@@ -1,0 +1,111 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Céu Azul",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Santo Inácio",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Atalaia",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Jussara",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Nossa Senhora das Graças",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Rancho Alegre",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Rebouças",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Rio Branco do Ivaí",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Sengés",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Teixeira Soares",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Tupãssi",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "Boa Esperança do Iguaçu",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Coronel Domingos Soares",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Ariranha do Ivaí",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Barracão",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 156,
+    "cidadesRegionais": 2,
+    "cidadesNoMapa": 108,
+    "totalRede": 158,
+    "total": 1384,
+    "pronto": 571,
+    "restricao": 13,
+    "complementar": 615,
+    "conferir": 185,
+    "priA": 570,
+    "nc": 202
+  }
+}

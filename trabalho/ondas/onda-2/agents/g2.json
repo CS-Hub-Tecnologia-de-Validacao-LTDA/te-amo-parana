@@ -1,0 +1,179 @@
+[
+  {
+    "cidade": "Sengés",
+    "leitura_cidade": "A formação histórica de Sengés, documentada pelo IBGE, remonta ao estabelecimento de moradores às margens do rio Jaguaricatu por volta de 1893, ao trânsito de tropeiros entre o Rio Grande do Sul e São Paulo e à inauguração da Estação de Ferro São Paulo-Rio Grande em 1908, ligada à exploração dos pinheiros. Em perspectiva contemporânea sobre a cidade, a tese de Carla Roseane de Sales Camargo analisa, por meio da história oral, as relações entre aposentadoria, trabalho e envelhecimento entre professores aposentados da rede estadual em Sengés. Em recorte regional que inclui distritos de Sengés, Jaguariaíva e municípios paulistas, o estudo de Alzir Rozak Fiates avalia modelos matemáticos para estimar o volume de povoamentos de Pinus.",
+    "pendencias": [
+      "[Região - Fiates, 2013] Trecho de ocorrência de Sengés no resumo: \"O presente trabalho de pesquisa trata sobre o teste e seleção de modelos matemáticos para equações de volume usadas para estimar o volume total com casca de uma árvore e para as espécies Pinus elliottii e Pinus taeda dos povoamentos da Braskraft S.A. Florestal e Industrial no distrito florestal de Pouso Alto que abrange parte dos municípios de Itararé, Itapeva, Itaberá, Coronel Macedo e Apiaí no Estado de São Paulo e nos distritos Capivari, Ouro Verde e Jaguariaíva nos municípios de Sengés e Jaguariaíva no Estado do Paraná.\"",
+      "A URL fornecida para Camargo (2023) aponta para a página inicial do repositório institucional da UEPG (https://ri.uepg.br/), sendo recomendável localizar o registro específico para acesso direto ao texto completo."
+    ],
+    "pergunta_estudo": "Como a chegada da Estação Ferroviária em 1908 e o trânsito de tropeiros às margens do rio Jaguaricatu marcaram a formação de Sengés, e o que as histórias orais de seus professores aposentados revelam sobre trabalho e envelhecimento?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Camargo, Carla Roseane de Sales. Os professores aposentados da rede estadual de educação do Paraná, do município de Sengés – PR: analogias entre aposentadoria, trabalho e envelhecimento (2023). UEPG.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese de Camargo investiga as relações entre aposentadoria, trabalho e envelhecimento para professores aposentados da rede estadual de educação do Paraná no município de Sengés. A pesquisa defende que a aposentadoria não representa o marco inicial da velhice, pois permite a criação de novos projetos de vida após a ruptura com o mundo do trabalho. Trata-se de uma pesquisa qualitativa que utilizou procedimentos metodológicos da história oral.",
+        "u": "https://ri.uepg.br/"
+      },
+      {
+        "cr": "IBGE. Sengés (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "A",
+        "pt": "Estação Ferroviária de Sengés e rio Jaguaricatu",
+        "s": "pronto",
+        "tx": "Segundo o histórico do IBGE, os primeiros moradores do território do atual município de Sengés estabeleceram-se por volta de 1893 às margens do rio Jaguaricatu, dedicando-se inicialmente ao plantio de milho e à criação de suínos. Em 1908, a inauguração da Estação de Ferro São Paulo-Rio Grande, denominada Sengés, atraiu novos moradores voltados à exploração das reservas de pinheiros da região. O povoado também se desenvolveu com o trânsito intenso de tropeiros entre o Rio Grande do Sul e São Paulo, sendo elevado a Distrito Policial em 1915 e a Distrito Judiciário em 1917.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/senges.pdf"
+      },
+      {
+        "cr": "Fiates, Alzir Rozak. Funçoes de volume para povoamentos de Pinus elliottii var. elliottii e Pinus taeda L. para regiao de Itararé (SP)e Sengés (PR) (2013). UFPR.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "O presente trabalho de pesquisa trata sobre o teste e seleção de modelos matemáticos para equações de volume usadas para estimar o volume total com casca de uma árvore e para as espécies Pinus elliottii e Pinus taeda dos povoamentos da Braskraft S.A. Florestal e Industrial no distrito florestal de Pouso Alto que abrange parte dos municípios de Itararé, Itapeva, Itaberá, Coronel Macedo e Apiaí no Estado de São Paulo e nos distritos Capivari, Ouro Verde e Jaguariaíva nos municípios de Sengés e Jaguariaíva no Estado do Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região de Itararé (SP) e Sengés (PR) — distrito florestal de Pouso Alto",
+        "s": "pronto",
+        "tx": "A pesquisa de Fiates analisa e seleciona modelos matemáticos para estimar o volume total com casca de povoamentos de Pinus elliottii e Pinus taeda em uma área regional do distrito florestal de Pouso Alto. Esse recorte abrange municípios paulistas e os distritos de Capivari, Ouro Verde e Jaguariaíva nos municípios paranaenses de Sengés e Jaguariaíva. Pelo método dos mínimos quadrados, o estudo testou quatorze modelos de equações de volume por distrito e espécie, selecionando oito deles para continuidade dos testes.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_f576ffc0206881c889d0fdfe60a89107"
+      }
+    ]
+  },
+  {
+    "cidade": "Teixeira Soares",
+    "leitura_cidade": "O histórico do IBGE mostra que Teixeira Soares surgiu na antiga localidade de Boa Vista, marcada pela passagem de tropeiros e pela inauguração da Estação da Estrada de Ferro São Paulo-Rio Grande em 1900. Na história política e social do município, Luiz Gustavo de Oliveira e Claudia Monteiro analisam o declínio do coronelismo após a emancipação de 1917 e a eleição do primeiro prefeito integralista do Brasil entre 1935 e 1937, enquanto Anderson Prado registra as trajetórias de trabalhadores rurais do Assentamento Ernesto Che Guevara. Em pesquisa zoológica abrangendo o Paraná e Santa Catarina, Vinalto Graf e Márcia Marzagão Ribeiro descrevem um parasitóide da broca da erva-mate registrado também em Teixeira Soares.",
+    "pendencias": [
+      "[Região - Graf e Ribeiro, 1999] Trecho de ocorrência de Teixeira Soares no resumo: \"Labena fiorii sp.n. was found in branches of this tree, parasitizing larvae of Hedypathes betulinus in Teixeira Soares and in \\\"aroeira\\\" (Schinus sp.) in larvae of Chydarteres striatus (Fabricius, 1787) in Curitiba, Paraná, Brazil. Labena fiorii sp.n., from Paraná (Curitiba; Teixeira Soares) and Santa Catarina (Seara, Nova Teutônia) Brazil, is described.\"",
+      "A dissertação de Oliveira (2015) na UNICENTRO possui apenas a indicação de programa de pós-graduação no campo de resumo, sem texto descritivo completo para extração de síntese escolar."
+    ],
+    "pergunta_estudo": "De que maneira a ferrovia inaugurada em 1900 e as disputas políticas da década de 1930, junto às trajetórias recentes de trabalhadores rurais no município, ajudam a compreender a história de Teixeira Soares?",
+    "territorio_conferido": "Terra dos Pinheirais",
+    "trabalhos": [
+      {
+        "cr": "Luiz Gustavo de Oliveira; Claudia Monteiro. Práticas coronelísticas e Integralismo no município de Teixeira Soares - PR (1930-1937) (2012). Revista Tempo Espaço Linguagem (TEL).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo de Oliveira e Monteiro analisa os projetos políticos em Teixeira Soares entre 1935 e 1937, período em que a estrutura coronelística presente desde a emancipação municipal de 1917 perdeu parte de seu prestígio. No cenário pós-revolução, o estudo mostra a abertura para novas ideias políticas, com destaque para o Integralismo. Segundo os autores, Teixeira Soares foi a única cidade da região dos Campos Gerais a eleger um prefeito integralista, sendo este o primeiro prefeito integralista do Brasil.",
+        "u": "https://revistas.uepg.br/index.php/tel/pt_BR/article/view/3087"
+      },
+      {
+        "cr": "Anderson Prado. O assentamento Ernesto Che Guevara : trajetórias de vidas e luta pela trra no Paraná (2010). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+        "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de ponto no mapa e sem visitação escolar livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo de Prado analisa o Projeto de Assentamento Ernesto Che Guevara, vinculado ao Movimento dos Trabalhadores Sem Terra no município de Teixeira Soares. A pesquisa relata a trajetória de vida de assentados para compreender como suas histórias deram forma à história do assentamento. O autor destaca que, apesar das privações e dificuldades enfrentadas pelos trabalhadores rurais, o movimento representou para essas pessoas uma busca por melhores condições de vida e esperança.",
+        "u": "https://repositorio.upf.br/handle/123456789/3503"
+      },
+      {
+        "cr": "IBGE. Teixeira Soares (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "Estação Ferroviária de Teixeira Soares (antiga Boa Vista)",
+        "s": "pronto",
+        "tx": "Conforme o histórico do IBGE, o território do atual município de Teixeira Soares foi inicialmente percorrido por tropeiros rumo a Ponta Grossa, recebendo os primeiros moradores paulistas a partir de 1890 na localidade então chamada Boa Vista. Em 1896, durante a construção da Estrada de Ferro São Paulo-Rio Grande, os moradores locais ofereceram terrenos para a instalação da estação ferroviária no povoado, com colaboração do engenheiro Doutor Andrade Pinto. Inaugurada em 1º de janeiro de 1900, a estação recebeu o nome de Teixeira Soares em homenagem ao engenheiro paranaense Dr. Teixeira Soares.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/teixeirasoares.pdf"
+      },
+      {
+        "cr": "Vinalto Graf; Márcia Marzagão Ribeiro. Ocorrência do parasitóide Labena fiorii sp.n. (Hymenoptera, Ichneumonidae) em larvas de Hedypathes betulinus (Klug), broca da erva-mate e em Chydarteres striatus (Fabricius), broca da aroeira, (Coleoptera, Cerambycidae) (1999). Revista Brasileira de Zoologia.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": true,
+        "p": "C",
+        "prova": "Labena fiorii sp.n. was found in branches of this tree, parasitizing larvae of Hedypathes betulinus in Teixeira Soares and in \"aroeira\" (Schinus sp.) in larvae of Chydarteres striatus (Fabricius, 1787) in Curitiba, Paraná, Brazil. Labena fiorii sp.n., from Paraná (Curitiba; Teixeira Soares) and Santa Catarina (Seara, Nova Teutônia) Brazil, is described.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Paraná (Curitiba e Teixeira Soares) e Santa Catarina (Seara e Nova Teutônia)",
+        "s": "pronto",
+        "tx": "O artigo de Graf e Ribeiro descreve a espécie Labena fiorii sp.n., registrada em localidades do Paraná e de Santa Catarina, com foco no controle biológico da broca da erva-mate e da broca da aroeira. No recorte que inclui Teixeira Soares, o parasitóide foi encontrado em ramos de erva-mate parasitando larvas de Hedypathes betulinus, além de ocorrer em Curitiba sobre aroeira e em cidades catarinenses.",
+        "u": "https://doi.org/10.1590/s0101-81751999000100013"
+      },
+      {
+        "cr": "OLIVEIRA, Luiz Gustavo de. Devotos do Sigma : integralistas de Teixeira Soares, 1935-1938 (2015). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Dissertação de Mestrado em História pela UNICENTRO que aborda os integralistas de Teixeira Soares no período de 1935 a 1938, sem resumo descritivo disponível nos metadados recebidos.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155693"
+      }
+    ]
+  },
+  {
+    "cidade": "Tupãssi",
+    "leitura_cidade": "Segundo o histórico do IBGE, Tupãssi originou-se em 1966 como patrimônio de colonização planificada em áreas de terra roxa, povoado por lavradores do Norte do Paraná e do Rio Grande do Sul, tendo sido emancipado de Assis Chateaubriand em 1979 e instalado em 1983. No município, o estudo de Bianca Fiori Primieri analisa a geração de energia solar fotovoltaica e sua viabilidade econômica em dois aviários. Em pesquisas regionais sobre o Oeste do Paraná que incluem Tupãssi entre os municípios estudados, Adelaide Marina Schaedler examina a sanidade de tilápias-do-Nilo em viveiros de piscicultura e Rita de Cássia Ribeiro analisa indicadores de sustentabilidade na agricultura familiar.",
+    "pendencias": [
+      "[Região - Schaedler, 2010] Trecho de ocorrência de Tupãssi no resumo: \"To determine the prevalence of ectoparasites were examined Nile-tilapia, Oreochromis niloticus, cultured in ponds, in 20 termination fish farms on the municipalities of Assis Chateaubriand, Maripá, Marechal Cândido Rondon and Toledo including a nursery in Tupãssi on the western region of Paraná.\"",
+      "[Região - Ribeiro, 2015] Trecho de ocorrência de Tupãssi no resumo: \"The research was conducted in order to ascertain the perception of farmers about the challenges and barriers to sustainable rural development, the cutout defined by the \\\"Public-Lot Call 36\\\" -West Paraná, resulting from contract between Emater Institute and Ministry of Agrarian Development, with coverage of nine municipalities (Formosa, Guaíra, Jesuítas, Marechal Cândido Rondon, Nova Santa Rosa, Santa Helena, Toledo, Tupãssi, Ubiratã).\""
+    ],
+    "pergunta_estudo": "Como a colonização planificada de 1966 e os solos de terra roxa se relacionam com os usos contemporâneos do espaço rural em Tupãssi, como a geração de energia solar em aviários?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Primieri, Bianca Fiori. Monitoramento da geração elétrica e viabilidade econômica de um sistema fotovoltaico instalado em dois aviários em Tupãssi – PR (2019). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Primieri monitora a geração de energia elétrica e a viabilidade econômica de geradores fotovoltaicos conectados à rede em dois aviários do tipo Dark House localizados em Tupãssi, no Oeste do Paraná. O estudo analisou a geração efetiva dos sistemas sob a irradiação solar local e comparou os dados com o consumo faturado pela concessionária de energia para cálculos econômicos.",
+        "u": "https://tede.unioeste.br/handle/tede/4317"
+      },
+      {
+        "cr": "IBGE. Tupãssi (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede urbana de Tupãssi (histórico de colonização e emancipação)",
+        "s": "pronto",
+        "tx": "Segundo o histórico do IBGE, o patrimônio de Tupãssi iniciou-se em 1966 por meio de colonização planificada, impulsionada pela fixação de lavradores vindos do Norte do Paraná e do Rio Grande do Sul em solos férteis de terra roxa. O topônimo Tupãssi tem origem tupi e significa mãe do deus raio. Criado como distrito de Assis Chateaubriand em 1967, Tupãssi foi elevado à categoria de município em 1979 e instalado em 1º de fevereiro de 1983.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tupassi.pdf"
+      },
+      {
+        "cr": "Schaedler, Adelaide Marina. Prevalência ectoparasitária em tilápias do Nilo cultivadas em viveiros escavados na Região Oeste do Paraná (2010). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "To determine the prevalence of ectoparasites were examined Nile-tilapia, Oreochromis niloticus, cultured in ponds, in 20 termination fish farms on the municipalities of Assis Chateaubriand, Maripá, Marechal Cândido Rondon and Toledo including a nursery in Tupãssi on the western region of Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Oeste do Paraná",
+        "s": "pronto",
+        "tx": "O estudo de Schaedler avaliou a prevalência de ectoparasitos em 245 tilápias-do-Nilo cultivadas em viveiros escavados na Região Oeste do Paraná ao longo de nove meses. A amostra abrangeu 20 pisciculturas de terminação em Assis Chateaubriand, Maripá, Marechal Cândido Rondon e Toledo, além de um viveiro de alevinos em Tupãssi, identificando oito espécies de parasitos com maior prevalência de tricodinídeos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7ebd5ca7d71b787166393d5f15dafe82"
+      },
+      {
+        "cr": "Ribeiro, Rita de Cássia. Desenvolvimento rural sustentável e agricultura familiar: diagnóstico participativo de indicadores econômicos, sociais e ambientais na região Oeste do Paraná (2015). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The research was conducted in order to ascertain the perception of farmers about the challenges and barriers to sustainable rural development, the cutout defined by the \"Public-Lot Call 36\" -West Paraná, resulting from contract between Emater Institute and Ministry of Agrarian Development, with coverage of nine municipalities (Formosa, Guaíra, Jesuítas, Marechal Cândido Rondon, Nova Santa Rosa, Santa Helena, Toledo, Tupãssi, Ubiratã).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região Oeste do Paraná (Lote 36 da Chamada Pública)",
+        "s": "pronto",
+        "tx": "A pesquisa de Ribeiro investiga a percepção de agricultores familiares sobre os desafios para o desenvolvimento rural sustentável na região Oeste do Paraná, no recorte da Chamada Pública Lote 36 entre o Instituto Emater e o Ministério do Desenvolvimento Agrário. O levantamento abrangeu nove municípios da região, incluindo Tupãssi, analisando as dimensões econômica, social e ambiental da sustentabilidade.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_ca71c56c60f19b089197f663aff7a5db"
+      }
+    ]
+  }
+]

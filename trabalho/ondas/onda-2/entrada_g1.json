@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Céu Azul",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": true,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Santo Inácio",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Ariranha do Ivaí",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ivaiporã"
+  },
+  {
+    "cidade": "Atalaia",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Barracão",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Boa Esperança do Iguaçu",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Dois Vizinhos"
+  },
+  {
+    "cidade": "Coronel Domingos Soares",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Jussara",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Nossa Senhora das Graças",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Rancho Alegre",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Rebouças",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Rio Branco do Ivaí",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ivaiporã"
+  }
+]
