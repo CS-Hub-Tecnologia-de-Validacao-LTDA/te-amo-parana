@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Brasilândia do Sul",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Assis Chateaubriand"
+  },
+  {
+    "cidade": "Cafezal do Sul",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Douradina",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Esperança Nova",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Francisco Alves",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Iguaraçu",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Iporã",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Iretama",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Ivatuba",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Jardim Olinda",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Paranavaí"
+  }
+]

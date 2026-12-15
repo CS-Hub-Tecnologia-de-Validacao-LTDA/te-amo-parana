@@ -1,13 +1,13 @@
 {
-  "versao": "Acervo de 1593 referências em 219 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1671 referências em 247 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "total": 1593,
-    "pronto": 768,
+    "total": 1671,
+    "pronto": 846,
     "restricao": 13,
     "complementar": 623,
     "conferir": 189,
-    "priA": 653,
-    "nc": 209
+    "priA": 684,
+    "nc": 211
   },
   "regrasPublicacao": [
     "Cada registro indica seu estágio de revisão. Consulte as ressalvas de dados divergentes. Para os itens em conferência, aguarde a verificação antes de usar um resumo.",
@@ -179,7 +179,19 @@
         "Salto do Itararé",
         "Santa Cecília do Pavão",
         "São Sebastião da Amoreira",
-        "Uraí"
+        "Uraí",
+        "Iguaraçu",
+        "Ivatuba",
+        "Jardim Olinda",
+        "Santa Fé",
+        "Colorado",
+        "Doutor Camargo",
+        "Floraí",
+        "Flórida",
+        "Lobato",
+        "Nova Esperança",
+        "Ourizona",
+        "Paranacity"
       ]
     },
     {
@@ -297,7 +309,18 @@
         "Santa Isabel do Ivaí",
         "Tamboara",
         "Tuneiras do Oeste",
-        "Xambrê"
+        "Xambrê",
+        "Brasilândia do Sul",
+        "Esperança Nova",
+        "Francisco Alves",
+        "Iporã",
+        "Tapejara",
+        "Cidade Gaúcha",
+        "Cruzeiro do Sul",
+        "Guaporema",
+        "Inajá",
+        "Indianópolis",
+        "Santa Mônica"
       ],
       "rotasIds": [
         "noroeste-mata-e-rio"
@@ -563,7 +586,12 @@
         "Campina da Lagoa",
         "Juranda",
         "Corumbataí do Sul",
-        "Moreira Sales"
+        "Moreira Sales",
+        "Iretama",
+        "Janiópolis",
+        "Luiziana",
+        "Quinta do Sol",
+        "Terra Boa"
       ]
     },
     {
@@ -21031,6 +21059,1090 @@
         "nc": false,
         "tx": "A pesquisa insere-se na compreensão do processo migratório japonês para o Norte do Paraná, tomando como exemplo no título a comunidade Nikkei de Uraí. Conforme o trecho de resumo disponível, o estudo baseia-se em sondagens em colônias e comunidades japonesas das regiões Noroeste e Alta Paulista, no estado de São Paulo, e em pesquisas realizadas nas colônias e comunidades do Norte do Paraná.",
         "escopo": "municipio"
+      }
+    ],
+    "Brasilândia do Sul": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Áreas agrícolas de Brasilândia do Sul (solo franco-arenoso)",
+        "s": "pronto",
+        "cr": "Brasil, João Batista. Adubação da cultura da soja com fontes de boro em solos de diferentes texturas na região Oeste do Paraná (2025). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/8198",
+        "nc": false,
+        "tx": "A dissertação avaliou a disponibilidade e o comportamento de diferentes fontes de boro (ácido bórico, ulexita e bórax) aplicadas em pré-semeadura na cultura da soja, nas doses de 1 e 1,5 kg por hectare. Na safra 2024/2025, os experimentos foram conduzidos em Assis Chateaubriand, em solo argiloso, e em Brasilândia do Sul, em solo franco-arenoso, analisando teores do nutriente no solo e na planta, componentes de rendimento e produtividade.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "Área experimental da Cooperativa C.Vale em Brasilândia do Sul",
+        "s": "pronto",
+        "cr": "E. C. Pellizzaro; Leandro Paiola Albrecht; Fábio Henrique Krenchinski; Alfredo Júnior Paiola Albrecht. Redução no espaçamento do milho em solos de baixa altitude (2019). Revista de Ciências Agrárias.",
+        "u": "https://revistas.rcaap.pt/rca/article/download/17476/14173",
+        "nc": true,
+        "tx": "O artigo avaliou a influência da redução do espaçamento entre linhas (25, 50, 75 e 100 cm) em dois híbridos de milho cultivados em solos de baixa altitude no Oeste do Paraná. Um dos dois campos experimentais da safra 2014/15 foi instalado em Brasilândia do Sul, em solo de textura média, onde se analisaram altura de plantas, diâmetro do colmo e acamamento.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Brasilândia do Sul",
+        "s": "pronto",
+        "cr": "IBGE. Brasilândia do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/brasilandiadosul.pdf",
+        "nc": false,
+        "tx": "O registro do IBGE informa que o distrito de Brasilândia foi criado pela lei estadual nº 1, de 15 de janeiro de 1965, subordinado a Alto Piquiri. Pela lei estadual nº 9351, de 23 de agosto de 1990, foi desmembrado de Alto Piquiri e elevado à categoria de município com a denominação de Brasilândia do Sul.",
+        "escopo": "municipio"
+      }
+    ],
+    "Esperança Nova": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Educação e escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ribeiro, Simone Cristina Palota. Uma proposta de trabalho com a concordância de número em textos de alunos do Ensino Fundamental II (2020). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/4954",
+        "nc": false,
+        "tx": "A dissertação investigou a concordância nominal e verbal de número em textos de estudantes do Ensino Fundamental II de uma escola estadual em Esperança Nova. Apoiada na Sociolinguística Educacional e em pesquisa-ação, a autora aplicou uma unidade didática em sala de aula para ampliar as habilidades de escrita considerando a variação linguística na passagem da fala para a escrita.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Esperança Nova",
+        "s": "pronto",
+        "cr": "IBGE. Esperança Nova (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/esperancanova.pdf",
+        "nc": false,
+        "tx": "De acordo com o IBGE, o distrito foi criado com o nome de Boa Esperança pela lei estadual nº 5903, de 3 de janeiro de 1969, subordinado a Pérola. A elevação à categoria de município, já com o nome de Esperança Nova, ocorreu pela lei estadual nº 11259, de 21 de dezembro de 1995, com instalação em 1º de janeiro de 1997.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Imigrações",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa",
+        "nc": false,
+        "tx": "O estudo examina a formação socioespacial do Noroeste do Paraná a partir da ação da Companhia Colonizadora Byington na microrregião de Umuarama desde 1950, espaço que abrange Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê. Segundo a pesquisa, a cafeicultura foi a base econômica da ocupação regional e atraiu migrantes de diversas partes do país.",
+        "escopo": "regiao",
+        "recorte": "Noroeste do Paraná (microrregião de Umuarama)"
+      }
+    ],
+    "Francisco Alves": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Francisco Alves e rio Piquiri",
+        "s": "pronto",
+        "cr": "IBGE. Francisco Alves (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/franciscoalves.pdf",
+        "nc": false,
+        "tx": "O IBGE narra que por volta de 1952 pioneiros abriram picadas na mata ao longo da estrada entre Maringá e Guaíra, instalando serraria cuja madeira era escoada pelo rio Piquiri e cultivando feijão e café. O nome do município homenageia o cantor Francisco Alves, por pedido de Silvio Caldas, razão pela qual o violão figura como símbolo municipal.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Magnum Rodrigo da; Poletine, Juliano Parisotto; André Felipe Moreira Silva; Juliano Guilherme Sapia. IDENTIFICAÇÃO DE RAÇAS FISIOLÓGICAS DE Colletotrichum lindemuthianum NA CULTURA DO FEIJOEIRO COMUM EM MUNICÍPIOS DO ESTADO DO PARANÁ (2013). Journal of Agronomic Sciences.",
+        "u": "https://zenodo.org/records/17524121",
+        "nc": false,
+        "tx": "O artigo investigou a variabilidade genética de isolados do fungo Colletotrichum lindemuthianum, causador da antracnose no feijoeiro-comum, coletados em cinco municípios produtores do Paraná, entre eles Francisco Alves. A partir de vagens com sintomas coletadas nas localidades, os isolados foram testados em doze cultivares diferenciadoras para identificar raças fisiológicas visando ao controle genético da doença.",
+        "escopo": "regiao",
+        "recorte": "Cinco municípios produtores de feijão do estado do Paraná (Umuarama, Ivaté, Francisco Alves, Maringá e Londrina)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Patrick Luiz Bola Gonsales; Bruno Czerechowicz Hang. New records of the azure gallinule Porphyrio flavirostris (Gmelin, 1789) (Gruiformes: Rallidae) for the state of Paraná (2023). Brazilian Journal of Science.",
+        "u": "https://periodicos.cerradopub.com.br/bjs/article/view/433",
+        "nc": false,
+        "tx": "O estudo apresenta novos registros da ave Porphyrio flavirostris no estado do Paraná, espécie que se tornou rara na região Sul devido à drenagem de áreas úmidas, reservatórios hidrelétricos e redução das florestas. Os registros ocorreram sobre vegetação flutuante em áreas úmidas de floresta estacional semidecidual durante inventário em Capanema e expedições em Francisco Alves e Foz do Iguaçu.",
+        "escopo": "regiao",
+        "recorte": "Estado do Paraná (Capanema, Francisco Alves e Foz do Iguaçu)"
+      }
+    ],
+    "Iguaraçu": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Bacia hidrográfica do Ribeirão Água Iguaraçu, em Iguaraçu",
+        "s": "pronto",
+        "cr": "Villa, João Fernando Dalla. Estabilidade de agregados dos solos de uma topolitossequência da bacia hidrográfica do Ribeirão àgua Iguaraçu, Iguaraçu - PR (2016). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_830acd37dc2830a29e6ad0823254a955",
+        "nc": false,
+        "tx": "A pesquisa foi desenvolvida em Iguaraçu, na bacia do Ribeirão Água Iguaraçu, estudando uma vertente com solos derivados da formação Caiuá na parte alta e da formação Serra Geral na parte baixa. Por meio da análise estrutural da cobertura pedológica, o trabalho avaliou a estabilidade dos agregados e fatores como matéria orgânica, carbono orgânico, argila natural e floculação das argilas.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Iguaraçu",
+        "s": "pronto",
+        "cr": "IBGE. Iguaraçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iguaracu.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, os primeiros povoadores chegaram em 1942, vindos do Paraná, São Paulo e Minas Gerais, e em 1946 iniciou-se o loteamento em datas urbanas após a compra de 14 alqueires paulistas. O povoado tornou-se distrito de Astorga em 1953 e foi elevado a município pela lei estadual nº 2505, de 22 de novembro de 1955, com topônimo de origem tupi associado a \"Bom Lugar\" ou \"Onde há Muita Água\".",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Ricardo Augusto da. Estabelecimento do DRIS para Lima Ácida Tahiti na região Noroeste do Paraná (2017). UNOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UOES_075181e7658f418c01164f958885cb6f",
+        "nc": false,
+        "tx": "A dissertação estabeleceu normas DRIS para o diagnóstico nutricional da lima ácida Tahiti no Noroeste do Paraná, cultura relevante na fruticultura estadual. Entre fevereiro de 2015 e julho de 2016, a coleta ocorreu em propriedades rurais dos municípios de Santa Fé, Ângulo, Iguaraçu, Nova Esperança e Altônia.",
+        "escopo": "regiao",
+        "recorte": "Região Noroeste do Paraná (Santa Fé, Ângulo, Iguaraçu, Nova Esperança e Altônia)"
+      }
+    ],
+    "Iporã": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Iporã e rios locais",
+        "s": "pronto",
+        "cr": "IBGE. Iporã (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ipora.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE relata que a gleba Atlântida, onde está a sede municipal de Iporã, foi planejada e colonizada pela Sociedade Imobiliária Noroeste do Paraná Ltda., com os colonizadores Enio Pipino e João Pedro Moreira de Carvalho. O nome Iporã tem origem indígena e significa \"Água Boa\", em referência à qualidade das águas de seus rios e riachos, tendo sido elevado a município em 25 de julho de 1960 e instalado em 15 de novembro de 1961.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Raymundo, Nelson Kodama Lançoni. Perfil dos consumidores e características microbiológicas e fisío-químicas do leite cru informal comercializado no Oeste do Paraná (2014). UFPR.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_935490ef7b7f62af5dc09ae3642e51a2",
+        "nc": false,
+        "tx": "A dissertação avaliou o perfil dos consumidores, as razões de consumo e a qualidade laboratorial do leite cru informal em cinco municípios do Oeste do Paraná. O sabor foi o principal motivo apontado para a escolha do leite cru informal, preferido principalmente por famílias com renda de um a quatro salários mínimos, registrando 32,7% das famílias entrevistadas em Iporã.",
+        "escopo": "regiao",
+        "recorte": "Região Oeste do Paraná (Iporã, Marechal Cândido Rondon, Assis Chateaubriand, Palotina e Toledo)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Pires, Ely. Levantamento de Meloidogyne incognita em lavouras de algodão no noroeste do Paraná e seleção de genótipos de algodoeiro com resistência a Meloidogyne incognita raça 3 (2007). UNIOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_115a279f04e27004e83bdd16296eb4b1",
+        "nc": false,
+        "tx": "O estudo realizou levantamento da distribuição do nematoide Meloidogyne incognita em lavouras de algodão do Noroeste do Paraná e buscou selecionar genótipos resistentes à raça 3. Entre as áreas infestadas onde foram coletadas plantas com galhas radiculares estavam municípios como Altônia, Iporã e Moreira Sales.",
+        "escopo": "regiao",
+        "recorte": "Noroeste do Paraná"
+      }
+    ],
+    "Iretama": [
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Propriedades rurais com bacias de evapotranspiração em Iretama",
+        "s": "pronto",
+        "cr": "Tiago Vinícius Silva Athaydes; Luciano Zanetti Pessôa Candiotto; Jefferson de Queiroz Crispim; Eloisa Paula de Oliveira. Sistemas de tratamento de esgoto no meio rural: uma avaliação de experiências nos municípios de Iretama e Campo Mourão – PR (2025). Revista de Geografia.",
+        "u": "https://periodicos.ufpe.br/revistas/index.php/revistageografia/article/view/264058",
+        "nc": false,
+        "tx": "O artigo avaliou a eficiência do sistema de Bacia de Evapotranspiração (BET) para tratamento de esgoto doméstico no meio rural, analisando dois casos em Campo Mourão e dois em Iretama. Foram coletadas amostras de efluentes no tanque séptico e na bacia em duas baterias laboratoriais para comparação com parâmetros das resoluções do CONAMA.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "Rio Muquilão em Unidade de Conservação no município de Iretama",
+        "s": "pronto",
+        "cr": "Aggio, José Lucas Toscano. Primeiro registro de Bunocephalus larai (Ihering, 1930) (Siluriformes, Aspredinidae) na bacia hidrográfica do rio Ivaí, alto rio Paraná, Brasil. (2023). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/7131",
+        "nc": false,
+        "tx": "O trabalho relata o primeiro registro do bagre-banjo Bunocephalus larai na bacia do rio Ivaí, ampliando sua distribuição conhecida para o sul da bacia do rio Paraná. Quatro indivíduos foram amostrados por pesca elétrica entre 2022 e 2023 no rio Muquilão, afluente do Ivaí, dentro de uma Unidade de Conservação no município de Iretama.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Iretama e distritos de Marilu e Águas de Jurema",
+        "s": "pronto",
+        "cr": "IBGE. Iretama (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iretama.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o distrito de Iretama foi criado em 3 de novembro de 1955, subordinado a Campo Mourão, e elevado a município pela lei estadual nº 4245, de 25 de julho de 1960, com instalação em 10 de novembro de 1961. O município passou a ser constituído pelos distritos de Iretama, Marilu (criado em 1966) e Águas de Jurema.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "Propriedades rurais com bacias de evapotranspiração em Iretama",
+        "s": "pronto",
+        "cr": "Tiago Vinícius Silva Athaydes; Jefferson de Queiroz Crispim; Eloisa Paula de Oliveira; Samara Simon Christmann. ECOEFICIÊNCIA NO TRATAMENTO DE ESGOTO DOMÉSTICO RURAL: ESTUDO DE CASO COM BACIAS DE EVAPOTRANSPIRAÇÃO NO PARANÁ (2025). Editora Omnis Scietia eBooks.",
+        "u": "https://editoraomnisscientia.com.br/post-artigo/?artigo=5184",
+        "nc": false,
+        "tx": "O capítulo apresenta uma avaliação da eficiência do modelo de Bacia de Evaporação para tratamento de esgoto doméstico rural no Paraná. O estudo analisou quatro sistemas implantados e avaliados em propriedades de dois municípios paranaenses: dois em Campo Mourão e dois em Iretama.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Unidades Básicas de Saúde de Iretama",
+        "s": "pronto",
+        "cr": "Diego Castro Musial; Jorge Eduardo Oliveira; Evandro Luis Walker de Lima; Kelly Ishida. FREQUÊNCIA DE LEVEDURAS EM EXAMES COLPOCITOLÓGICOS OFERECIDOS PELO SUS EM DUAS CIDADES DO NORTE PARANAENSE (2009). SaBios-Revista de Saúde e Biologia.",
+        "u": "https://revista2.grupointegrado.br/revista/index.php/sabios/article/view/511",
+        "nc": true,
+        "tx": "O estudo epidemiológico retrospectivo analisou a frequência de Candidíase Vulvovaginal detectada em exames colpocitológicos realizados em Unidades Básicas de Saúde do SUS em Iretama e Luiziana durante 2006. Em Iretama, a incidência observada foi de 12%, representando o primeiro relato epidemiológico dessa ocorrência para a região analisada.",
+        "escopo": "municipio"
+      }
+    ],
+    "Ivatuba": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Mural artístico no espaço público de Ivatuba",
+        "s": "pronto",
+        "cr": "Sandra de Cássia Araújo Pelegrini. Imagens de Ivatuba/Paraná: arte pública como cúmplice (2014). Revista de História Regional.",
+        "u": "https://doi.org/10.5212/rev.hist.reg.v.19i1.0005",
+        "nc": false,
+        "tx": "O artigo analisa um mural instalado no espaço público de Ivatuba, tomado como expressão da história da população local e da região circunvizinha. A autora examina o monumento artístico e fotografias de inaugurações de placas comemorativas como referências de memórias coletivas que buscam perpetuar um legado histórico comum a municípios do Paraná.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal e zona rural de Ivatuba no Vale do Ivaí",
+        "s": "pronto",
+        "cr": "IBGE. Ivatuba (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivatuba.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o povoamento de Ivatuba começou em 1949 por iniciativa de Primo Francisco Mazzucco e Estevão Grasso, com os primeiros moradores vindos de Santa Catarina em agosto daquele ano e a instalação da primeira cerâmica em 1951. O documento também destaca a conservação do solo na zona rural do Vale do Ivaí e a origem tupi-guarani do topônimo.",
+        "escopo": "municipio"
+      }
+    ],
+    "Jardim Olinda": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Área urbana e gestão municipal de Jardim Olinda",
+        "s": "pronto",
+        "cr": "Vicente Junior, Osmani Jurandyr. Análise do impacto do plano diretor em municípios com pouca população : um estudo de caso nos municípios de Jardim Olinda e Novo Itacolomi - PR (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/ae1ed2a9-50ed-4f41-82b5-ee4a22b0a5e6",
+        "nc": false,
+        "tx": "A dissertação analisou a elaboração e a aplicabilidade do Plano Diretor Municipal em dois municípios pouco populosos do norte do Paraná: Jardim Olinda, no Noroeste Paranaense, e Novo Itacolomi, no Norte Central. Após quatro anos de vigência, o estudo apontou diferenças socioeconômicas associadas à localização geográfica, mas semelhanças na dificuldade para obter recursos.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Marilia de Melo Santos de Castilhos. Caracterização do risco de transmissão de Leishmania (Leishmania) infantum em dois municípios do Paraná limítrofes a São Paulo (2025). Arca - Repositório Institucional da Fiocruz.",
+        "u": "https://arca.fiocruz.br/handle/icict/74608",
+        "nc": false,
+        "tx": "O estudo analisou a expansão do flebotomíneo Lutzomyia longipalpis, vetor da leishmaniose visceral, para o Noroeste do Paraná nos municípios de Jardim Olinda e Itaguajé, limítrofes a São Paulo. Por meio de levantamento entomológico, detecção de DNA de Leishmania e identificação de fontes alimentares, a pesquisa avaliou a população de vetores para subsidiar ações de vigilância entomológica.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Jardim Olinda junto ao rio Pirapó",
+        "s": "pronto",
+        "cr": "IBGE. Jardim Olinda (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jardimolinda.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE informa que em 2 de setembro de 1952 o Dr. José de Almeida Leme do Prado Neto (Dr. Juca Prado), de Jaú (SP), recebeu título de terras na margem esquerda do rio Pirapó, parte da reserva Marcondes. Parte da área foi vendida a José Garcia Munhoz, cujos filhos iniciaram em 1956 o loteamento aprovado por Paranacity que deu origem a Jardim Olinda, seguido pela abertura da fazenda Pau Dalho em 1958.",
+        "escopo": "municipio"
+      }
+    ],
+    "Santa Fé": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Teixeira, Joubert Paulo. Imagens e representações das memórias de uma cidade em formação : Santa Fé (1948-1961) (2008). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_910bb0793138636e714560d1134e5108",
+        "nc": false,
+        "tx": "A pesquisa de Teixeira (2008) estuda a materialização das memórias dos atores sociais santafeenses entre 1948 e 1961 por meio da análise histórico-semiótica de fotografias e outros documentos. Partindo do princípio de que memórias e identidades constituem a cultura urbana, o trabalho examina as escolhas e representações de agentes históricos que construíram um espaço de sociabilidades em Santa Fé.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Patrimônio e distrito sede de Santa Fé",
+        "s": "pronto",
+        "cr": "IBGE. Santa Fé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santafe.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE registra que o povoamento do Patrimônio de Santa Fé começou em 1949, com loteamento iniciado por Luiz Zaporoli e continuado pela Imobiliária Coressato & França, recebendo famílias vindas de São Paulo e Minas Gerais. A fertilidade da terra roxa favoreceu o rápido crescimento da localidade, baseada no cultivo de café e cereais, sendo seu nome ligado à inspiração católica dos fundadores. Elevado a distrito de Astorga em 1954, o núcleo tornou-se município em 1955 e foi instalado em 1956.",
+        "escopo": "municipio"
+      }
+    ],
+    "Tapejara": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Cooperativa BIOLEITE em Tapejara e Cruzeiro do Oeste",
+        "s": "pronto",
+        "cr": "Galuch, Mariana Vieira. Cooperativismo, política pública e economia solidária : o caso da BIOLEITE - Municípios de Cruzeiro do Oeste e Tapejara-PR (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/909b99ce-fc6e-4e19-ad0d-8c1b13978359",
+        "nc": false,
+        "tx": "A pesquisa de Galuch (2024) analisa a constituição da Cooperativa de Produtores de Leite do Arenito Caiuá (BIOLEITE) nos municípios de Cruzeiro do Oeste e Tapejara, no Noroeste do Paraná. Mostra que a cooperativa foi formalizada pelos próprios agricultores familiares por meio de políticas públicas de economia solidária, com incubação da UEM (Campus Avançado de Umuarama), recorrendo a financiamentos como o PRONAF para especializar e adequar a produção leiteira às exigências da cadeia produtiva.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "Área intraurbana e zona rural de Tapejara",
+        "s": "pronto",
+        "cr": "Calderon, Gabriela [UNESP]. Análise das variações térmicas e higrométricas em Tapejara/PR: um estudo para o período de inverno (2016). UNESP.",
+        "u": "https://repositorio.unesp.br/handle/11449/147073",
+        "nc": false,
+        "tx": "O estudo de Calderon (2016) investigou as diferenças de temperatura do ar e umidade relativa entre o campo e as áreas intraurbanas de Tapejara/PR durante o inverno. Utilizando o método do Sistema Clima Urbano e termohigrômetros digitais instalados em pontos urbanos e rurais, a autora elaborou painéis espaço-temporais que evidenciaram a ocorrência de ilhas de calor ou de frescor e ilhas secas ou úmidas no município.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Gleba São Vicente e núcleo inicial de Tapejara",
+        "s": "pronto",
+        "cr": "IBGE. Tapejara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tapejara.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE narra que a Companhia Imobiliária Tapejara, de Adísio Figueiredo dos Santos e Luiz Mattos, iniciou o desbravamento da área entre 1949 e 1950, com povoamento iniciado em 1952 por meio de cabanas rústicas de lona e palhoça. Registra a chegada de migrantes de diversas partes do Paraná e do Brasil, além de imigrantes europeus e asiáticos, relatos dos pioneiros Joaquim Ananias e Antônio Moser sobre a vegetação e fauna locais, e a posterior implantação de loteamentos urbanos e rurais a partir da Gleba São Vicente.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d",
+        "nc": false,
+        "tx": "O trabalho de Dias (2011) analisou 33 propriedades familiares produtoras de leite na microrregião AMERIOS, no noroeste do Paraná, conjunto que inclui Tapejara e outros nove municípios. A partir de questionários semiestruturados com 30 variáveis climáticas, edáficas, estruturais, educacionais e de manejo alimentar e forrageiro, construiu uma tipologia para orientar ações de assistência técnica regional.",
+        "escopo": "regiao",
+        "recorte": "Microrregião AMERIOS (Noroeste do Paraná)"
+      }
+    ],
+    "Cidade Gaúcha": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Área urbana e periurbana de Cidade Gaúcha",
+        "s": "pronto",
+        "cr": "Macedo, Felipe Rodrigues. Ocupação das áreas de risco à erosão na área urbana e periurbana de Cidade Gaúcha - Paraná (2015). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ac5e57d6a5ef014046f52660991a045a",
+        "nc": false,
+        "tx": "A pesquisa de Macedo (2015) reavalia, após 20 anos, a aplicação do mapeamento geotécnico realizado pela UEM na década de 1990 nas áreas urbana e periurbana de Cidade Gaúcha, relacionando-o à Política Nacional de Proteção e Defesa Civil (PNPDEC). O autor observa ausência de problemas erosivos nas áreas rurais com pastagens que mantêm recomendações do Programa Paraná Rural, erosão laminar em áreas com cana-de-açúcar e concentração das principais feições erosivas em três pontos problemáticos da área urbana.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "Áreas de preservação permanente, matas ciliares e recursos hídricos de Cidade Gaúcha",
+        "s": "pronto",
+        "cr": "Gomes, Valdir. O papel dos agentes colonizadores em Cidade Gaúcha-PR a partir da década de 1950 : um estudo na perspectiva neo-institucionalista (2014). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_bcfc236fa6b78b3b86ed8eb42f50f3ba",
+        "nc": false,
+        "tx": "O trabalho de Gomes (2014) caracteriza o papel dos colonizadores pioneiros na ocupação do território que hoje forma Cidade Gaúcha a partir da década de 1950, quando a área ainda pertencia a Rondon-PR. A partir de pesquisa de campo e abordagem sistêmica, analisa como esses agentes atuaram em relação às áreas de preservação permanente, matas ciliares e recursos hídricos e se suas práticas seguiam as normas legais vigentes à época.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Distrito sede de Cidade Gaúcha",
+        "s": "pronto",
+        "cr": "IBGE. Cidade Gaúcha (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cidadegaucha.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE registra a trajetória administrativa de Cidade Gaúcha, criada como distrito subordinado a Rondon em 1955 com terras desmembradas do distrito de Ararauna. Em 1960 foi elevada a município, desmembrada de Rondon e Cruzeiro do Oeste, e instalada em 1961; posteriormente incorporou o distrito de Tapira entre 1962 e 1967, passando a ser constituída apenas pelo distrito sede.",
+        "escopo": "municipio"
+      }
+    ],
+    "Colorado": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
+        "nc": false,
+        "tx": "O estudo de Silva (2016) analisa a evolução da defesa civil no Brasil e no Paraná e compara a implantação dessas políticas públicas em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. Com base em informações do sistema estadual de proteção e defesa civil do Paraná e na experiência do autor como agente da área, examina os órgãos prestadores de serviço e os avanços técnicos obtidos na esfera municipal.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Patrimônio inicial e distrito sede de Colorado",
+        "s": "pronto",
+        "cr": "IBGE. Colorado (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/colorado.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE atribui a fundação de Colorado à Companhia Colonizadora Imobiliária Agrícola de Catanduva, com a chegada dos primeiros colonos em 1948, entre eles Antônio Roberto, os irmãos José e Rodolfo Consalter (serraria e olaria) e Hideu Tonossu (primeira casa comercial). Informa que o nome patrimônio de Colorado teria sido dado pela companhia por influência do estado norte-americano homônimo, que o município foi criado em 1954 desmembrado de Jaguapitã e que o distrito de Alto Alegre foi anexado em 1962.",
+        "escopo": "municipio"
+      }
+    ],
+    "Cruzeiro do Sul": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Margem esquerda do rio Pirapó",
+        "s": "pronto",
+        "cr": "Corino, Helverton Luís. Análise fitossociológica em formação ripária da floresta estacional semidecidual no sul do Brasil : rio Pirapó, Cruzeiro do Sul, PR. (2006). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6d64a886b6407cc296aa031da1be3fdf",
+        "nc": false,
+        "tx": "O estudo fitossociológico foi realizado em remanescente de mata ripária na margem esquerda do rio Pirapó, em Cruzeiro do Sul, utilizando o método de ponto-quadrante em 90 pontos distribuídos ao longo do curso d'água. Foram amostradas 72 espécies de 58 gêneros e 28 famílias, com densidade total estimada em 1.375 indivíduos por hectare. Leguminosae e Myrtaceae apresentaram a maior riqueza específica, destacando-se espécies como Gallesia integrifolia, Ruprechtia laxiflora, Campomanesia xanthocarpa e Diatenopteryx sorbifolia.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Cruzeiro do Sul",
+        "s": "pronto",
+        "cr": "IBGE. Cruzeiro do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzeirodosul.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE relata que, em junho de 1952, a Companhia Melhoramentos Norte do Paraná iniciou a divisão em datas de terras para formar o patrimônio que originou Cruzeiro do Sul, com os primeiros moradores Alípio Gomes de Azevedo, Antonio Sarrão e Manoel Garrote. O povoado foi elevado a distrito administrativo de Nova Esperança em 1954 e obteve autonomia como município pela lei estadual nº 2548, de 26 de dezembro de 1955. A denominação foi escolhida pela companhia colonizadora para diferenciar o lugar de Cruzeiro do Oeste.",
+        "escopo": "municipio"
+      }
+    ],
+    "Doutor Camargo": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Recanto Marista, Doutor Camargo",
+        "s": "pronto",
+        "cr": "Castro, Kárin Rosi Reinhold de. Pesquisa de criadouros naturais, impacto de medidas de controle e dinâmica de flebotomíneos no sul do Brasil (2014). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_4ff6024918e2db9872965c5bfbde822a",
+        "nc": false,
+        "tx": "A pesquisa foi conduzida no Recanto Marista, no município de Doutor Camargo, analisando criadouros naturais e o impacto de medidas de controle sobre flebotomíneos entre julho de 2006 e novembro de 2007. Com armadilhas de Falcão, de emergência de Alencar, armadilhas experimentais e amostras de solo, o trabalho registrou predomínio das espécies Nyssomyia neivai e Nyssomyia whitmani. Ao todo, foram coletados 268.382 exemplares em ecótopos preparados para atração e 19.091 em residências e outras edificações.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Doutor Camargo",
+        "s": "pronto",
+        "cr": "IBGE. Doutor Camargo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doutorcamargo.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o desbravamento da área de Doutor Camargo pela Companhia de Terras Norte do Paraná deu-se entre 1948 e 1950, em área de matas com peroba, cedro, canela, cajarana, ipês e pau-d'alho, onde pioneiros implantaram as primeiras lavouras de café. Em 1950 abriu-se a primeira estrada vicinal e começaram as vendas rurais, ocorrendo a fundação em 1951 com o início do traçado urbano em 10 de dezembro. O documento registra ainda a primeira venda de lote a Clemente Martins, que construiu a primeira residência e a Casa Avenida.",
+        "escopo": "municipio"
+      }
+    ],
+    "Floraí": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Bacia do córrego Gurupá, Floraí",
+        "s": "pronto",
+        "cr": "Barreiros, André Mateus. Estudo sobre a pedogênese na transição arenitos-basaltos na bacia do córrego gurupá (Floraí/PR) (2013). USP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_3733c8fed933ba09ef200280da3d9398",
+        "nc": false,
+        "tx": "O trabalho investiga a gênese e a evolução de horizontes B níticos sobre B latossólicos em área de basaltos situada na faixa de transição arenitos-basaltos, tomando como área de estudo a bacia hidrográfica do córrego Gurupá, em Floraí. Por meio de fotointerpretação, levantamento geológico e Análise Estrutural da Cobertura Pedológica, o autor elaborou um Mapa Morfolitológico para compreender a distribuição de substratos, formas de relevo e solos. O sistema pedológico analisado apresenta um volume superficial arenoso em sua organização multiescalar.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Manosso, Daniele Crislei Czuy. A degradação das propriedades físicas dos latossolos vermelhos distróficos em decorrência dos diferentes usos agrícolas em Floraí-Pr (2006). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_feee50fb39f1c5fe6773ba57fe41afbe",
+        "nc": false,
+        "tx": "A dissertação avalia a degradação das propriedades físicas de latossolos vermelhos distróficos originados do arenito da Formação Caiuá sob diferentes usos agrícolas, como soja e café, no município de Floraí. A autora destaca que o município combina solos derivados da alteração do basalto da Formação Serra Geral e do arenito Caiuá, com características texturais distintas que exigem cuidados específicos. O estudo aponta que técnicas agrícolas inadequadas, a retirada da cobertura vegetal protetora e o uso elevado de produtos químicos intensificam a degradação física do solo.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Nishimura, Fábio Nobuo. Transformações organizacionais em um ambiente de incertezas : respostas dos pecuaristas de gado de corte do município de Floraí-PR (2008). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_22354ca1963f92bbc6e663dc79e760c1",
+        "nc": false,
+        "tx": "A pesquisa discute os fatores que orientam a tomada de decisão dos pecuaristas de gado de corte do município de Floraí, questionando a ideia de que apenas a maximização do lucro explica suas escolhas. Os resultados mostram que os criadores locais levam em conta a racionalidade econômica, mas suas decisões mantêm forte correlação com aspectos institucionais. Entre esses elementos estão regras formais, como leis, regras informais ligadas à cultura, códigos de ética e tradições, além de fatores ambientais.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Floraí",
+        "s": "pronto",
+        "cr": "IBGE. Floraí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florai.pdf",
+        "nc": false,
+        "tx": "Conforme o IBGE, a Companhia de Terras Norte do Paraná iniciou em 1947 um loteamento em terras então pertencentes a Mandaguari, fundando o Patrimônio de Floraí com pioneiros como João Lucas de Freitas, Paschoal Fagion e Matias Garcia. O núcleo passou a integrar Nova Esperança em 1951, tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 2512, de 28 de novembro de 1955, sendo instalado em 1956. O nome Floraí foi solicitado pelos primeiros moradores em razão da grande quantidade de flores silvestres na área.",
+        "escopo": "municipio"
+      }
+    ],
+    "Flórida": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "STORTE, Victor Sesnik. Soroprevalência de neospora caninum em bovinos leiteiros do município de Flórida, estado do Paraná, Brasil (2021). KROTON.",
+        "u": "https://bdtd.ibict.br/vufind/Record/Krot_64bc1bfbb2e6da29d609a607655b42c7",
+        "nc": false,
+        "tx": "O estudo avaliou a soroprevalência de anticorpos contra Neospora caninum em bovinos de propriedades rurais do município de Flórida, na região Norte Central do Paraná. Foram coletadas 118 amostras de sangue de bovinos leiteiros adultos, com predomínio das raças Holandesa e Girolanda. O trabalho contextualiza que a neosporose provoca abortos e perdas econômicas na pecuária leiteira, tendo o cão como hospedeiro definitivo e principal fonte de infecção para o rebanho.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Flórida",
+        "s": "pronto",
+        "cr": "IBGE. Flórida (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florida.pdf",
+        "nc": false,
+        "tx": "O histórico administrativo do IBGE registra que Flórida foi criada como distrito pela lei municipal nº 35, de 9 de novembro de 1955, subordinado ao município de Iguaraçu. Em 25 de julho de 1960, a lei estadual nº 4245 elevou o distrito à categoria de município, desmembrando-o de Iguaraçu. A instalação municipal ocorreu em 15 de dezembro de 1961, mantendo-se constituído apenas pelo distrito sede até a divisão territorial de 2007.",
+        "escopo": "municipio"
+      }
+    ],
+    "Guaporema": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ferreira, William Henrique Kurunczi. Geotecnologias aplicadas à fragilidade ambiental: da análise regional ao estudo local de voçoroca com drone no Noroeste do Paraná (2026). UEL.",
+        "u": "https://repositorio.uel.br/items/6f0d5499-8467-4015-a7cf-d7e6ac1ae7c8",
+        "nc": false,
+        "tx": "A dissertação articula a análise regional da fragilidade ambiental na Região Imediata de Cianorte com o estudo local dos mecanismos de gênese e evolução de uma voçoroca situada em Guaporema, utilizando geoprocessamento e drone. O trabalho situa o problema da degradação dos solos por erosão hídrica no contexto histórico do Noroeste do Paraná, com perdas de solos agricultáveis e custos econômicos. O conhecimento do meio físico é apresentado como base para estratégias de controle e prevenção de feições erosivas.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Guaporema",
+        "s": "pronto",
+        "cr": "IBGE. Guaporema (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaporema.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, entre 1946 e 1948 pioneiros vindos do Rio Grande do Sul e de São Paulo ocuparam as terras férteis próximas ao rio Ivaí visando à expansão da cafeicultura. O texto recolhe duas versões para o nome Guaporema: uma lenda sobre um indígena chamado Guapo, que remava canoas para indígenas e jesuítas na região atribuída a uma antiga missão em Mirador, e outra ligada a colonos oriundos de Guaporé (RS). O documento também menciona povos Botocudos, Kaingang (grafados Caiangangues) e Xetás na memória regional.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d",
+        "nc": false,
+        "tx": "O estudo analisa sistemas familiares de produção de leite na microrregião Amerios, no noroeste do Paraná, abrangendo propriedades em dez municípios, entre eles Guaporema. Foram selecionadas 33 propriedades em que o leite constituía importante fonte de renda e trabalho familiar, avaliadas por questionário semiestruturado com 30 variáveis climáticas, edáficas, educacionais e de manejo alimentar. O objetivo foi construir uma tipologia regional para orientar ações de assistência técnica.",
+        "escopo": "regiao",
+        "recorte": "Microrregião Amerios, noroeste do Paraná"
+      }
+    ],
+    "Inajá": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Solcia, Vanessa Mara [UNESP]. O trabalho social com famílias no SUAS: e o Programa Família Paranaense (2023). UNESP.",
+        "u": "https://repositorio.unesp.br/handle/11449/253374",
+        "nc": false,
+        "tx": "A tese ou dissertação analisa o modo de operação do trabalho social com famílias no âmbito do Programa Família Paranaense, sob a perspectiva de profissionais do PAIF na política de Assistência Social. O estudo contou com a participação de profissionais de Inajá, classificado como município de pequeno porte I (até 20 mil habitantes), além de um município de pequeno porte II. A pesquisa discute a metodologia proposta pelo governo estadual para o acompanhamento familiar nos CRAS.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Inajá",
+        "s": "pronto",
+        "cr": "IBGE. Inajá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/inaja.pdf",
+        "nc": false,
+        "tx": "Conforme o IBGE, a Companhia Melhoramentos Norte do Paraná mandou medir e demarcar em junho de 1952 a área que deu origem ao patrimônio planejado de Inajá. Os primeiros moradores, muitos vindos do Nordeste brasileiro, batizaram o lugar por encontrarem ali uma palmeira conhecida como inajá em sua região de origem, implantando pensão, farmácia, escola e a igreja dedicada a São Pedro. Um loteamento de chácaras ao redor da cidade, dirigido por Oswaldo Rehder Ferreira e Walter Pereira Dias, contribuiu para fixar a população rural em pequenos lotes.",
+        "escopo": "municipio"
+      }
+    ],
+    "Indianópolis": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Corredato, Roberto Aparecido. Análise produtiva e econômica de clones de seringueira submetidos a diferentes frequências de sangrias (2011). UNIOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_54fb4deb2c07022c2b3fca690a0a2a55",
+        "nc": false,
+        "tx": "O estudo conduziu uma análise produtiva e econômica de quatro clones de seringueira (PB235, IAN873, GT1 e RRIM600) com 12 anos de produção em experimento instalado no município de Indianópolis. Foram testadas sangrias em meia espiral a cada três, quatro e cinco dias ao longo de duas safras (2009/2010 e 2010/2011), com dez repetições por tratamento. As seis avaliações realizadas registraram a produtividade natural de látex coagulado nas tigelas de coleta.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Indianópolis",
+        "s": "pronto",
+        "cr": "IBGE. Indianópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/indianopolis.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, Indianópolis foi fundada e colonizada pela Companhia Melhoramentos Norte do Paraná, com povoamento iniciado em 1955 pelas primeiras famílias imigrantes citadas no registro. O nome reúne os termos índio e polis em referência ao rio dos Índios e à presença de remanescentes indígenas nos primórdios da colonização. Em consonância com essa homenagem, ruas, avenidas, praças, córregos e ribeirões da cidade também receberam nomes indígenas.",
+        "escopo": "municipio"
+      }
+    ],
+    "Janiópolis": [
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Janiópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/janiopolis.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE descreve que o antigo povoado de Pinhalzinho foi elevado a distrito em dezembro de 1960, subordinado a Campo Mourão. Pela lei estadual nº 4450, de 20 de outubro de 1961, passou à categoria de município com a denominação de Janiópolis, desmembrado de Campo Mourão, Moreira Sales e Goio-Erê, sendo instalado em novembro de 1962. Na formação administrativa, o município contou inicialmente com os distritos de Janiópolis e Barreirinho d'Oeste, este último renomeado Arapuan em 1967.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Vianna, Gerson Ney de Oliveira. Sincronização do estro mediante utilização de acetato de medroxiprogesterona, gonadotrofina coriônica equina, benzoato de estradiol e desmame interrompido no puerpério de vacas da raça Nelore (2013). UFPR.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_917b51dd07803e1ee102976b7e2e8509",
+        "nc": false,
+        "tx": "A pesquisa de Vianna (2013) comparou dois métodos de sincronização de estro em 150 vacas da raça Nelore no município de Janiópolis, Paraná, entre junho de 2007 e janeiro de 2008. O experimento avaliou dois protocolos distintos no período pós-parto envolvendo dispositivos vaginais com progesterona, aplicação de gonadotrofina coriônica equina (eCG) e separação temporária dos bezerros por 48 horas. No segundo grupo, o protocolo incluiu ainda a aplicação de benzoato de estradiol no retorno dos bezerros para observação e inseminação artificial.",
+        "escopo": "municipio"
+      }
+    ],
+    "Lobato": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Lobato (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lobato.pdf",
+        "nc": false,
+        "tx": "O registro do IBGE relata que o município de Lobato está situado em área de terras roxas do norte paranaense, onde o ciclo cafeeiro atraiu migrantes de várias partes do país. Os primeiros moradores chegaram em 1948, quando a área ainda pertencia a Arapongas, destacando-se os pioneiros paulistas Ildefonso Martins Portelinha, Haride Cavalete e Oscar Coutrin Ribeiro. Após integrar o município de Astorga em 1951, a localidade teve rápido crescimento e foi elevada diretamente a município pela lei estadual nº 2804, de julho de 1956, sendo instalada em dezembro do mesmo ano.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Oliveira, Roney Berti de. Avaliação de atributos dos solos a partir da análise das suas respostas espectrais (2011). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_8d362931bd8e0207ceacff604722ae06",
+        "nc": false,
+        "tx": "A pesquisa de Oliveira (2011) utilizou a resposta espectral de solos para caracterizar, discriminar e quantificar seus atributos em uma área agrícola situada no município de Lobato, no noroeste do Paraná. Conforme o resumo, parte da área estudada apresenta um grande remanescente de floresta semidecidual, atualmente cercado por terras destinadas basicamente ao cultivo intensivo de cana-de-açúcar. Amostras de solo foram coletadas em duas profundidades em malha com pontos distantes 500 metros entre si, com apoio de GPS, para análises físicas, químicas e espectrorradiométricas.",
+        "escopo": "municipio"
+      }
+    ],
+    "Luiziana": [
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Vias urbanas de Luiziana (arborização viária)",
+        "s": "pronto",
+        "cr": "Martins, Larissa Fernanda Vieira. Análise da arborização de acompanhamento viário em uma cidade de pequeno porte : Luiziana, Paraná (2010). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_171bc8ac5870ac503545837ac0a4737a",
+        "nc": false,
+        "tx": "O estudo de Martins (2010) realizou o inventário qualitativo e quantitativo da arborização de acompanhamento viário em Luiziana, então com 4.350 habitantes no noroeste paranaense. Os levantamentos em campo identificaram 3.030 indivíduos distribuídos em 65 espécies, apontando boa distribuição espacial das árvores, porém baixa diversidade específica. Quatro espécies — Ligustro, Chorão, Sibipiruna e Murta — concentravam 72,15% do total de árvores registradas na área urbana.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Luiziana (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/luiziana.pdf",
+        "nc": false,
+        "tx": "Segundo a documentação territorial do IBGE, o distrito de Luiziana foi criado pela lei estadual nº 5162, de 21 de fevereiro de 1965, permanecendo subordinado ao município de Campo Mourão até a década de 1980. A elevação à categoria de município ocorreu pela lei estadual nº 8549, de 25 de setembro de 1987, com desmembramento de Campo Mourão. Constituído apenas pelo distrito sede, o município foi oficialmente instalado em 1º de janeiro de 1989.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Petineli, Rafael. Efeito de fontes e doses de enxofre na soja cultivada em três condições edafoclimáticas do estado do Paraná (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/c83bd387-eb02-4fce-a3d0-04e9dceb8e8c",
+        "nc": false,
+        "tx": "A pesquisa de Petineli (2024) avaliou o efeito da aplicação de diferentes fontes e doses de enxofre no desenvolvimento e na produção da soja em diferentes condições edafoclimáticas do Paraná. Os experimentos em campo foram conduzidos nos municípios de Londrina, Luiziana e Ponta Grossa, em áreas de Latossolos com textura argilosa, durante as safras agrícolas estudadas. O trabalho comparou uma testemunha absoluta sem aplicação com três fontes de enxofre, incluindo gesso agrícola e enxofre elementar.",
+        "escopo": "regiao",
+        "recorte": "Três regiões edafoclimáticas do estado do Paraná (Londrina, Luiziana e Ponta Grossa)"
+      }
+    ],
+    "Nova Esperança": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Asalin, Gilmar Aparecido. Gênese e dinâmica de três cidades na rede urbana de Maringá : Paranavaí, Nova Esperança e Nova Aliança do Ivaí (2015). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a",
+        "nc": false,
+        "tx": "A tese de Asalin (2015) analisou a gênese e a dinâmica funcional de três cidades — Paranavaí, Nova Esperança e Nova Aliança do Ivaí — no contexto da rede urbana de Maringá. O estudo buscou compreender os processos de transformação dessas cidades em diferentes momentos e como elas alteraram suas características e sua inserção na rede urbana regional. A pesquisa interpreta essas mudanças como reflexo da divisão territorial do trabalho e das trajetórias particulares que conferem singularidades a cada centro urbano.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Kraiewski, Ana Lúcia. Caracterizando a política de segurança alimentar e nutricional : uma análise a partir da experiência no município de Nova Esperança - PR (2017). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ab3e47ed4066cca8b82103b09d419843",
+        "nc": false,
+        "tx": "A pesquisa de Kraiewski (2017) analisou a política pública de Segurança Alimentar e Nutricional (SAN) a partir da experiência do município de Nova Esperança entre 2013 e 2016. O estudo considerou a perspectiva das secretarias municipais de Assistência Social, Educação e Saúde para caracterizar como essas ações são executadas localmente. Foram observadas especificidades como o modelo de gestão, o grau de prioridade dado pelas secretarias, a atuação de movimentos sociais, os indicadores de pobreza e as características da produção de alimentos.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Educação e escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Santos Neto, Joaquim Francisco dos. O que querem os jovens na escola? Estudo de caso sobre preferências de leitura (2008). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b86be896e9299cad509f1ce3dc9b61e4",
+        "nc": false,
+        "tx": "O trabalho de Santos Neto (2008) apresenta um estudo de caso sobre o ensino de literatura a partir das preferências de leitura de um grupo de catorze estudantes do primeiro ano do ensino médio de uma escola particular em Nova Esperança, PR. A investigação buscou analisar o gosto dos leitores e suas respostas às práticas de ensino da disciplina por meio do estímulo à predisposição interna pelos textos literários. A análise quantitativa e qualitativa partiu da valorização do contexto histórico, social e cultural na formação do horizonte estético dos jovens.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Nova Esperança (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaesperanca.pdf",
+        "nc": false,
+        "tx": "Conforme o IBGE, Nova Esperança está entre as cidades fundadas pela Companhia de Terras Norte do Paraná em uma região antes percorrida por tropeiros vindos de São Paulo e Mato Grosso rumo aos Campos de Guarapuava e Palmas. A construção de uma capela coberta com folhas de zinco às margens do rio Biguá deu origem ao nome Capelinha, onde o patrimônio começou a ser formado em 1946 com a chegada de José Xavier de Barros e esposa, que montaram uma hospedaria para tropeiros e boiadeiros. Com a instalação da primeira serraria pela família Fabrini em 1947 e rápido crescimento, o núcleo foi elevado diretamente a município cinco anos depois como Nova Esperança.",
+        "escopo": "municipio"
+      }
+    ],
+    "Ourizona": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Ourizona (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ourizona.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE relata que a área de Ourizona pertenceu à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947, tendo sua colonização efetivada a partir de 1948 com a venda de terras a Nicolau Nasser e Hemergildo Calvo. Nasser adquiriu 300 alqueires na gleba Condor, implantou lavouras de café e deu à sua fazenda o nome Ourizona — unindo \"ouro\" e \"zona\" em alusão ao café como ouro verde —, passando a vender lotes urbanos e rurais. Na porção mais baixa, Hemergildo Calvo comprou 500 alqueires e associou-se mais tarde a Lázaro de Lima, doando os pioneiros terrenos para escolas, praças e estádio.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Behlau, Franklin. Epidemiologia do cancro cítrico (Xanthomonas axonopodis pv. citri) em laranja 'Pêra' (Citrus sinensis) sob condições de controle químico e cultural (2006). USP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_7c654e7dac726e9b4bf4ef08256045d4",
+        "nc": false,
+        "tx": "A dissertação de Behlau (2006) foi instalada em um pomar citrícola no município de Ourizona, no noroeste do Paraná, para estudar o progresso em campo do cancro cítrico em laranja 'Pêra'. O trabalho avaliou medidas alternativas de manejo importantes para áreas onde a erradicação de plantas não é o principal método de controle, como ocorre no Paraná. Foram analisados os efeitos da proteção química das plantas com produto cúprico e do controle cultural por meio de quebra-vento sobre a doença e sobre a produção.",
+        "escopo": "municipio"
+      }
+    ],
+    "Paranacity": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Seratto, Celso Daniel. Viabilidade econômica de um projeto de produção de energia elétrica via biomassa florestal : estudo de caso a partir da Usina Santa Terezinha de Paranacity (2010). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_100000e819a95e8474a387a1e53d6af2",
+        "nc": false,
+        "tx": "O trabalho avalia a viabilidade econômica de um projeto de inovação incremental na Usina Santa Terezinha, em Paranacity (PR), voltado à geração de energia elétrica e créditos de carbono na entressafra da cana-de-açúcar. A proposta aproveita a capacidade ociosa do sistema termogerador e substitui o déficit de bagaço por cavacos de eucalipto cultivados em 5.059,8 hectares de terras arrendadas, utilizando equipamentos agrícolas existentes e financiamento do BNDES.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Monteiro, Daniela Carla. Inovação na unidade Paranacity - PR do grupo sucroenergético Santa Terezinha : impactos econômicos, sociais e ambientais (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/0ef704a3-0493-4c9a-b1b9-93127f6a478e",
+        "nc": false,
+        "tx": "A pesquisa analisa os impactos econômicos, sociais e ambientais da adoção e geração de inovações na unidade de Paranacity (PR) do grupo sucroenergético Santa Terezinha, por meio de estudo de caso qualitativo e descritivo. Os resultados indicam avanços econômicos ligados à redução de custos e eficiência produtiva, além de benefícios sociais relacionados à qualidade de vida, ao ambiente de trabalho e à saúde dos colaboradores.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Patrimônio histórico e formação de Paranacity",
+        "s": "pronto",
+        "cr": "IBGE. Paranacity (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paranacity.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE registra que Paranacity originou-se em 1940 como patrimônio da Imobiliária Progresso Limitada, que demarcou 6.400 datas de terras e 200 chácaras e nomeou a localidade em homenagem a um sócio norte-americano. Elevado a distrito de Nova Esperança em 1953, o núcleo tornou-se município autônomo pela lei estadual nº 253, de 26 de novembro de 1954, inicialmente composto pelos distritos de Paranacity e Paranapoema.",
+        "escopo": "municipio"
+      }
+    ],
+    "Quinta do Sol": [
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Jilvan Ribeiro da. Análise da gestão da solução coletiva de abastecimento de água das vilas rurais de Quinta do Sol, Paraná (2021). UTFPR.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/27735",
+        "nc": false,
+        "tx": "O estudo analisa a gestão da Solução Alternativa Coletiva de abastecimento de água, administrada por associações de moradores, nas vilas rurais \"O sol nasce para todos\" (\"The sun rises for everyone\") e \"Judite de Oliveira Rodrigues\", no município de Quinta do Sol (PR). A pesquisa investiga a hipótese de problemas ligados à quantidade e à qualidade da água nesses assentamentos rurais comunitários voltados a trabalhadores rurais.",
+        "cu": "Uso exclusivamente para leitura em sala de aula e contextualização de assentamentos rurais comunitários, sem indicação de visitação livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Souza, João Batista da Luz de. Agricultura familiar e pecuária leiteira : um estudo dos assentamentos nos municípios de Peabirú e Quinta do Sol (2010). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b89ae33941083c3b5a8bb76af82d28bb",
+        "nc": false,
+        "tx": "A dissertação realiza um estudo de caso sobre a produção e a comercialização de leite nos assentamentos dos municípios de Peabirú e Quinta do Sol (PR), com base em entrevistas a 89 produtores e dois laticínios locais. Os resultados apontam o risco de exclusão de produtores com menor especialização produtiva diante das mudanças institucionais no sistema agroindustrial do leite.",
+        "cu": "Uso exclusivamente para leitura em sala de aula e estudo de contexto sobre assentamentos rurais, sem indicação de visitação livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Vale do Ivaí e formação histórica de Quinta do Sol",
+        "s": "pronto",
+        "cr": "IBGE. Quinta do Sol (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quintadosol.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, a ocupação iniciou-se por volta de 1949 no vale do Ivaí, atraindo famílias em sua maioria de origem portuguesa e consolidando uma produção inicial expressiva de hortelã e rami. O nome remete a um povoado português homônimo ou à tradição popular do reaparecimento do sol em uma quinta-feira, tendo sido o distrito criado em 29 de outubro de 1956 sob subordinação a Campo Mourão.",
+        "escopo": "municipio"
+      }
+    ],
+    "Santa Mônica": [
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Colonização em mutirão e formação de Santa Mônica",
+        "s": "pronto",
+        "cr": "IBGE. Santa Mônica (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santamonica.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE descreve o início do desbravamento em 1951, na Fazenda Tarumba, com a chegada de famílias sobretudo nordestinas em sistema de mutirão para o plantio de café e cereais, e o loteamento urbano entre 1951 e 1952. A instalação da Serraria Santa Mônica em 1956 impulsionou o crescimento local e deu nome à cidade, em homenagem à filha de um dos proprietários.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Coelho Júnior, Alberto Ceccon. Diagnóstico técnico de propriedades produtoras de citros nas mesorregiões norte central e noroeste do Paraná (2016). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e86985696e30b16b4052407c65798ddc",
+        "nc": false,
+        "tx": "O estudo regional apresenta um diagnóstico técnico de pragas e doenças na citricultura das mesorregiões Norte Central e Noroeste do Paraná, com questionários aplicados em 12 propriedades distribuídas por oito cidades, entre elas Santa Mônica. O levantamento abrange práticas de manejo, quebra-ventos, controle preventivo de doenças como cancro cítrico e HLB, além do perfil dos proprietários.",
+        "escopo": "regiao",
+        "recorte": "Mesorregiões Norte Central e Noroeste do Paraná"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 8",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb",
+        "nc": false,
+        "tx": "A pesquisa regional inventaria o potencial turístico de oito municípios paranaenses situados às margens da planície aluvial do rio Ivaí, incluindo Santa Mônica. Por meio de entrevistas e mapeamento geoambiental, analisa a atuação do poder público e os atrativos naturais da região para o desenvolvimento do turismo.",
+        "escopo": "regiao",
+        "recorte": "Municípios lindeiros à planície aluvial do rio Ivaí (Noroeste do Paraná)"
+      }
+    ],
+    "Terra Boa": [
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Políticas de defesa civil em Terra Boa (2011–2014)",
+        "s": "pronto",
+        "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
+        "nc": false,
+        "tx": "O trabalho desenvolve um estudo comparativo sobre a evolução e a implementação das políticas públicas de defesa civil no Brasil, no Estado do Paraná e em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. A pesquisa baseia-se em dados coletados junto ao sistema estadual de proteção e defesa civil do Paraná e na experiência prática de atuação na área.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Patrimônio de Terra Boa e formação do município",
+        "s": "pronto",
+        "cr": "IBGE. Terra Boa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraboa.pdf",
+        "nc": false,
+        "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa propício ao café e aos cereais. Sem passar pela etapa de distrito, a localidade foi elevada diretamente a município pela lei estadual nº 2411, de 13 de julho de 1955, desmembrada de Engenheiro Beltrão.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 3",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Souza, Anderson Wesley de Lima. Evolução do uso da terra na bacia do Rio Claro, Paraná : 1985-2015 (2017). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7",
+        "nc": false,
+        "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O recorte regional da bacia abrange cinco municípios — Campo Mourão, Araruna, Peabiru, Terra Boa e Engenheiro Beltrão — apoiando-se em levantamento bibliográfico e cartográfico.",
+        "escopo": "regiao",
+        "recorte": "Bacia hidrográfica do Rio Claro (Mesorregião Centro Ocidental Paranaense)"
       }
     ]
   }

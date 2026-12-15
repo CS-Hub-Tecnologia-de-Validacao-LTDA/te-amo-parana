@@ -1,0 +1,322 @@
+[
+  {
+    "cidade": "Cruzeiro do Sul",
+    "leitura_cidade": "A pesquisa de Helverton Luís Corino (2006) analisa a vegetação remanescente de floresta estacional semidecidual na margem esquerda do rio Pirapó, em Cruzeiro do Sul, identificando 72 espécies vegetais distribuídas em 58 gêneros e 28 famílias. Já o levantamento histórico do IBGE (s.d.) registra que o núcleo urbano começou em junho de 1952 como patrimônio da Companhia Melhoramentos Norte do Paraná, alcançando autonomia municipal em 1955 ao ser desmembrado de Nova Esperança.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a mata ripária do rio Pirapó e a formação do patrimônio planejado nos anos 1950 ajudam a compreender a paisagem atual de Cruzeiro do Sul?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "Corino, Helverton Luís. Análise fitossociológica em formação ripária da floresta estacional semidecidual no sul do Brasil : rio Pirapó, Cruzeiro do Sul, PR. (2006). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Margem esquerda do rio Pirapó",
+        "s": "pronto",
+        "tx": "O estudo fitossociológico foi realizado em remanescente de mata ripária na margem esquerda do rio Pirapó, em Cruzeiro do Sul, utilizando o método de ponto-quadrante em 90 pontos distribuídos ao longo do curso d'água. Foram amostradas 72 espécies de 58 gêneros e 28 famílias, com densidade total estimada em 1.375 indivíduos por hectare. Leguminosae e Myrtaceae apresentaram a maior riqueza específica, destacando-se espécies como Gallesia integrifolia, Ruprechtia laxiflora, Campomanesia xanthocarpa e Diatenopteryx sorbifolia.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6d64a886b6407cc296aa031da1be3fdf"
+      },
+      {
+        "cr": "IBGE. Cruzeiro do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Cruzeiro do Sul",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que, em junho de 1952, a Companhia Melhoramentos Norte do Paraná iniciou a divisão em datas de terras para formar o patrimônio que originou Cruzeiro do Sul, com os primeiros moradores Alípio Gomes de Azevedo, Antonio Sarrão e Manoel Garrote. O povoado foi elevado a distrito administrativo de Nova Esperança em 1954 e obteve autonomia como município pela lei estadual nº 2548, de 26 de dezembro de 1955. A denominação foi escolhida pela companhia colonizadora para diferenciar o lugar de Cruzeiro do Oeste.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzeirodosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Doutor Camargo",
+    "leitura_cidade": "O estudo de Kárin Rosi Reinhold de Castro (2014) investigou criadouros naturais, dinâmica populacional e medidas de controle de flebotomíneos no Recanto Marista, em Doutor Camargo, entre julho de 2006 e novembro de 2007, identificando Nyssomyia neivai e Nyssomyia whitmani como as espécies mais frequentes. Em paralelo, o registro histórico do IBGE (s.d.) documenta que a colonização local pela Companhia de Terras Norte do Paraná ocorreu entre 1948 e 1950 em meio à mata de madeiras de lei e às primeiras lavouras cafeeiras, com traçado urbano iniciado em dezembro de 1951.",
+    "pendencias": [],
+    "pergunta_estudo": "O que os estudos sobre a fauna de insetos no Recanto Marista e os relatos sobre a abertura das primeiras lavouras de café revelam sobre a relação entre ambiente e ocupação em Doutor Camargo?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Castro, Kárin Rosi Reinhold de. Pesquisa de criadouros naturais, impacto de medidas de controle e dinâmica de flebotomíneos no sul do Brasil (2014). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Recanto Marista, Doutor Camargo",
+        "s": "pronto",
+        "tx": "A pesquisa foi conduzida no Recanto Marista, no município de Doutor Camargo, analisando criadouros naturais e o impacto de medidas de controle sobre flebotomíneos entre julho de 2006 e novembro de 2007. Com armadilhas de Falcão, de emergência de Alencar, armadilhas experimentais e amostras de solo, o trabalho registrou predomínio das espécies Nyssomyia neivai e Nyssomyia whitmani. Ao todo, foram coletados 268.382 exemplares em ecótopos preparados para atração e 19.091 em residências e outras edificações.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_4ff6024918e2db9872965c5bfbde822a"
+      },
+      {
+        "cr": "IBGE. Doutor Camargo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Doutor Camargo",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, o desbravamento da área de Doutor Camargo pela Companhia de Terras Norte do Paraná deu-se entre 1948 e 1950, em área de matas com peroba, cedro, canela, cajarana, ipês e pau-d'alho, onde pioneiros implantaram as primeiras lavouras de café. Em 1950 abriu-se a primeira estrada vicinal e começaram as vendas rurais, ocorrendo a fundação em 1951 com o início do traçado urbano em 10 de dezembro. O documento registra ainda a primeira venda de lote a Clemente Martins, que construiu a primeira residência e a Casa Avenida.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doutorcamargo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Floraí",
+    "leitura_cidade": "As pesquisas de André Mateus Barreiros (2013) e Daniele Crislei Czuy Manosso (2006) analisam os solos de Floraí na transição entre arenitos da Formação Caiuá e basaltos da Formação Serra Geral, examinando a bacia do córrego Gurupá e os impactos de diferentes usos agrícolas sobre os latossolos vermelhos distróficos. No campo econômico e social, Fábio Nobuo Nishimura (2008) mostra que as decisões dos pecuaristas de gado de corte locais combinam cálculo econômico e normas formais e informais, enquanto o histórico do IBGE (s.d.) remonta a origem do patrimônio a um loteamento de 1947 batizado pelas flores silvestres da região.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a transição entre solos arenosos e basálticos em Floraí influencia os usos agrícolas, a pecuária de corte e a necessidade de conservação do solo?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Barreiros, André Mateus. Estudo sobre a pedogênese na transição arenitos-basaltos na bacia do córrego gurupá (Floraí/PR) (2013). USP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia do córrego Gurupá, Floraí",
+        "s": "pronto",
+        "tx": "O trabalho investiga a gênese e a evolução de horizontes B níticos sobre B latossólicos em área de basaltos situada na faixa de transição arenitos-basaltos, tomando como área de estudo a bacia hidrográfica do córrego Gurupá, em Floraí. Por meio de fotointerpretação, levantamento geológico e Análise Estrutural da Cobertura Pedológica, o autor elaborou um Mapa Morfolitológico para compreender a distribuição de substratos, formas de relevo e solos. O sistema pedológico analisado apresenta um volume superficial arenoso em sua organização multiescalar.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_3733c8fed933ba09ef200280da3d9398"
+      },
+      {
+        "cr": "Manosso, Daniele Crislei Czuy. A degradação das propriedades físicas dos latossolos vermelhos distróficos em decorrência dos diferentes usos agrícolas em Floraí-Pr (2006). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação avalia a degradação das propriedades físicas de latossolos vermelhos distróficos originados do arenito da Formação Caiuá sob diferentes usos agrícolas, como soja e café, no município de Floraí. A autora destaca que o município combina solos derivados da alteração do basalto da Formação Serra Geral e do arenito Caiuá, com características texturais distintas que exigem cuidados específicos. O estudo aponta que técnicas agrícolas inadequadas, a retirada da cobertura vegetal protetora e o uso elevado de produtos químicos intensificam a degradação física do solo.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_feee50fb39f1c5fe6773ba57fe41afbe"
+      },
+      {
+        "cr": "Nishimura, Fábio Nobuo. Transformações organizacionais em um ambiente de incertezas : respostas dos pecuaristas de gado de corte do município de Floraí-PR (2008). UEM.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa discute os fatores que orientam a tomada de decisão dos pecuaristas de gado de corte do município de Floraí, questionando a ideia de que apenas a maximização do lucro explica suas escolhas. Os resultados mostram que os criadores locais levam em conta a racionalidade econômica, mas suas decisões mantêm forte correlação com aspectos institucionais. Entre esses elementos estão regras formais, como leis, regras informais ligadas à cultura, códigos de ética e tradições, além de fatores ambientais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_22354ca1963f92bbc6e663dc79e760c1"
+      },
+      {
+        "cr": "IBGE. Floraí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Sede municipal de Floraí",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, a Companhia de Terras Norte do Paraná iniciou em 1947 um loteamento em terras então pertencentes a Mandaguari, fundando o Patrimônio de Floraí com pioneiros como João Lucas de Freitas, Paschoal Fagion e Matias Garcia. O núcleo passou a integrar Nova Esperança em 1951, tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 2512, de 28 de novembro de 1955, sendo instalado em 1956. O nome Floraí foi solicitado pelos primeiros moradores em razão da grande quantidade de flores silvestres na área.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florai.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Floresta",
+    "leitura_cidade": "O documento histórico do IBGE (s.d.) registra que a área rural de Floresta começou a ser colonizada pela Companhia de Terras Norte do Paraná no vale do rio Ivaí, formando inicialmente o patrimônio do Km 12, cujo loteamento urbano foi promovido a partir de 1951 por Fukumatsu Kimura e nomeado em homenagem à fazenda Floresta, em São Paulo. Até o momento, os dados abertos disponíveis reúnem apenas essa fonte institucional para o município, pois os demais candidatos da BDTD tratam da vegetação de Floresta Estacional Semidecidual em outros municípios paranaenses sem abordar Floresta.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar o nível mínimo de 2 trabalhos: apenas 1 fonte aproveitável (IBGE s.d.) trata do município de Floresta. Os dois candidatos da BDTD (Carneiro, 2007 e Matos, 2024) referem-se à tipologia vegetal Floresta Estacional Semidecidual em Lupionópolis, Diamante do Norte e Londrina, sem estudar ou citar o município de Floresta, e foram descartados."
+    ],
+    "pergunta_estudo": "Como a trajetória da família Kimura e a formação do antigo patrimônio do Km 12 marcaram o loteamento urbano e a memória de Floresta?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Floresta (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Floresta",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a zona rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná no vale do rio Ivaí, quando famílias pioneiras fundaram o patrimônio do Km 12 na antiga rodovia entre Mandaguari, Maringá e Campo Mourão. A partir de 1951, o sacerdote católico Fukumatsu Kimura projetou e promoveu o loteamento urbano, adotando o nome Floresta em homenagem à fazenda paulista onde sua família se estabelecera ao imigrar do Japão. Sem passar pela condição de distrito, o povoado foi elevado diretamente a município em 25 de julho de 1960, desmembrado de Maringá.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/floresta.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Flórida",
+    "leitura_cidade": "A pesquisa de Victor Sesnik Storte (2021) analisou 118 amostras de sangue de bovinos leiteiros em propriedades rurais de Flórida, no Norte Central do Paraná, para investigar a soroprevalência de Neospora caninum em rebanhos predominantemente das raças Holandesa e Girolanda. Complementando o retrato municipal, o registro do IBGE (s.d.) documenta que Flórida foi criada como distrito de Iguaraçu em 1955 e elevada a município em 1960, sendo instalada em dezembro de 1961.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a pecuária leiteira estudada nas propriedades rurais de Flórida se articula com a história do município desde seu desmembramento de Iguaraçu em 1960?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "STORTE, Victor Sesnik. Soroprevalência de neospora caninum em bovinos leiteiros do município de Flórida, estado do Paraná, Brasil (2021). KROTON.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou a soroprevalência de anticorpos contra Neospora caninum em bovinos de propriedades rurais do município de Flórida, na região Norte Central do Paraná. Foram coletadas 118 amostras de sangue de bovinos leiteiros adultos, com predomínio das raças Holandesa e Girolanda. O trabalho contextualiza que a neosporose provoca abortos e perdas econômicas na pecuária leiteira, tendo o cão como hospedeiro definitivo e principal fonte de infecção para o rebanho.",
+        "u": "https://bdtd.ibict.br/vufind/Record/Krot_64bc1bfbb2e6da29d609a607655b42c7"
+      },
+      {
+        "cr": "IBGE. Flórida (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Flórida",
+        "s": "pronto",
+        "tx": "O histórico administrativo do IBGE registra que Flórida foi criada como distrito pela lei municipal nº 35, de 9 de novembro de 1955, subordinado ao município de Iguaraçu. Em 25 de julho de 1960, a lei estadual nº 4245 elevou o distrito à categoria de município, desmembrando-o de Iguaraçu. A instalação municipal ocorreu em 15 de dezembro de 1961, mantendo-se constituído apenas pelo distrito sede até a divisão territorial de 2007.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florida.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Guaporema",
+    "leitura_cidade": "O estudo de William Henrique Kurunczi Ferreira (2026) aplica geotecnologias na Região Imediata de Cianorte e investiga em escala local a gênese e a evolução de uma voçoroca no município de Guaporema, abordando os processos de erosão hídrica no Noroeste do Paraná. A documentação do IBGE (s.d.) registra a chegada de pioneiros gaúchos e paulistas entre 1946 e 1948 para a cafeicultura junto ao rio Ivaí e as tradições sobre a origem do nome local, enquanto Rodrigo Diorio Souza Dias (2011) analisa a pecuária leiteira familiar na microrregião Amerios, conjunto regional que inclui Guaporema.",
+    "pendencias": [
+      "Trabalho regional (Dias, 2011) — trecho exato do resumo onde o município aparece: \"The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.\""
+    ],
+    "pergunta_estudo": "Quais fatores naturais e de uso da terra explicam os processos erosivos estudados em Guaporema desde a ocupação cafeeira dos anos 1940 até a agricultura e a pecuária leiteira atuais?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Ferreira, William Henrique Kurunczi. Geotecnologias aplicadas à fragilidade ambiental: da análise regional ao estudo local de voçoroca com drone no Noroeste do Paraná (2026). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação articula a análise regional da fragilidade ambiental na Região Imediata de Cianorte com o estudo local dos mecanismos de gênese e evolução de uma voçoroca situada em Guaporema, utilizando geoprocessamento e drone. O trabalho situa o problema da degradação dos solos por erosão hídrica no contexto histórico do Noroeste do Paraná, com perdas de solos agricultáveis e custos econômicos. O conhecimento do meio físico é apresentado como base para estratégias de controle e prevenção de feições erosivas.",
+        "u": "https://repositorio.uel.br/items/6f0d5499-8467-4015-a7cf-d7e6ac1ae7c8"
+      },
+      {
+        "cr": "IBGE. Guaporema (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Guaporema",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, entre 1946 e 1948 pioneiros vindos do Rio Grande do Sul e de São Paulo ocuparam as terras férteis próximas ao rio Ivaí visando à expansão da cafeicultura. O texto recolhe duas versões para o nome Guaporema: uma lenda sobre um indígena chamado Guapo, que remava canoas para indígenas e jesuítas na região atribuída a uma antiga missão em Mirador, e outra ligada a colonos oriundos de Guaporé (RS). O documento também menciona povos Botocudos, Kaingang (grafados Caiangangues) e Xetás na memória regional.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaporema.pdf"
+      },
+      {
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião Amerios, noroeste do Paraná",
+        "s": "pronto",
+        "tx": "O estudo analisa sistemas familiares de produção de leite na microrregião Amerios, no noroeste do Paraná, abrangendo propriedades em dez municípios, entre eles Guaporema. Foram selecionadas 33 propriedades em que o leite constituía importante fonte de renda e trabalho familiar, avaliadas por questionário semiestruturado com 30 variáveis climáticas, edáficas, educacionais e de manejo alimentar. O objetivo foi construir uma tipologia regional para orientar ações de assistência técnica.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d"
+      }
+    ]
+  },
+  {
+    "cidade": "Inajá",
+    "leitura_cidade": "A pesquisa de Vanessa Mara Solcia (2023) investiga o trabalho social com famílias no PAIF e no Programa Família Paranaense a partir da vivência de profissionais da Assistência Social, incluindo participantes de Inajá como município de pequeno porte I. Já o histórico do IBGE (s.d.) conta que o patrimônio de Inajá foi demarcado em junho de 1952 pela Companhia Melhoramentos Norte do Paraná, recebendo esse nome de migrantes, muitos nordestinos, que encontraram ali uma palmeira conhecida como inajá.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história do loteamento de chácaras e da chegada de migrantes em Inajá dialoga com os desafios atuais do atendimento social às famílias no município?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "Solcia, Vanessa Mara [UNESP]. O trabalho social com famílias no SUAS: e o Programa Família Paranaense (2023). UNESP.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese ou dissertação analisa o modo de operação do trabalho social com famílias no âmbito do Programa Família Paranaense, sob a perspectiva de profissionais do PAIF na política de Assistência Social. O estudo contou com a participação de profissionais de Inajá, classificado como município de pequeno porte I (até 20 mil habitantes), além de um município de pequeno porte II. A pesquisa discute a metodologia proposta pelo governo estadual para o acompanhamento familiar nos CRAS.",
+        "u": "https://repositorio.unesp.br/handle/11449/253374"
+      },
+      {
+        "cr": "IBGE. Inajá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Inajá",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, a Companhia Melhoramentos Norte do Paraná mandou medir e demarcar em junho de 1952 a área que deu origem ao patrimônio planejado de Inajá. Os primeiros moradores, muitos vindos do Nordeste brasileiro, batizaram o lugar por encontrarem ali uma palmeira conhecida como inajá em sua região de origem, implantando pensão, farmácia, escola e a igreja dedicada a São Pedro. Um loteamento de chácaras ao redor da cidade, dirigido por Oswaldo Rehder Ferreira e Walter Pereira Dias, contribuiu para fixar a população rural em pequenos lotes.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/inaja.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Indianópolis",
+    "leitura_cidade": "O trabalho de Roberto Aparecido Corredato (2011) avaliou a produtividade de látex e o desempenho econômico de quatro clones de seringueira submetidos a diferentes frequências de sangria em experimento instalado em Indianópolis durante as safras de 2009/2010 e 2010/2011. Complementando essa leitura, o registro do IBGE (s.d.) aponta que a cidade foi fundada pela Companhia Melhoramentos Norte do Paraná a partir de 1955 e recebeu o nome Indianópolis em referência ao rio dos Índios e aos remanescentes indígenas presentes no início da colonização.",
+    "pendencias": [],
+    "pergunta_estudo": "Que relações existem entre a toponímia indígena registrada na fundação de Indianópolis e as atividades rurais desenvolvidas no município, como a heveicultura?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Corredato, Roberto Aparecido. Análise produtiva e econômica de clones de seringueira submetidos a diferentes frequências de sangrias (2011). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo conduziu uma análise produtiva e econômica de quatro clones de seringueira (PB235, IAN873, GT1 e RRIM600) com 12 anos de produção em experimento instalado no município de Indianópolis. Foram testadas sangrias em meia espiral a cada três, quatro e cinco dias ao longo de duas safras (2009/2010 e 2010/2011), com dez repetições por tratamento. As seis avaliações realizadas registraram a produtividade natural de látex coagulado nas tigelas de coleta.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_54fb4deb2c07022c2b3fca690a0a2a55"
+      },
+      {
+        "cr": "IBGE. Indianópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede municipal de Indianópolis",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Indianópolis foi fundada e colonizada pela Companhia Melhoramentos Norte do Paraná, com povoamento iniciado em 1955 pelas primeiras famílias imigrantes citadas no registro. O nome reúne os termos índio e polis em referência ao rio dos Índios e à presença de remanescentes indígenas nos primórdios da colonização. Em consonância com essa homenagem, ruas, avenidas, praças, córregos e ribeirões da cidade também receberam nomes indígenas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/indianopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itambé",
+    "leitura_cidade": "O levantamento histórico do IBGE (s.d.) registra que o desbravamento de Itambé pela Companhia de Terras Norte do Paraná teve início entre o fim de 1946 e janeiro de 1947, a partir da iniciativa de João Cortez Capel, desenvolvendo o traçado urbano junto às lavouras de café e cereais. Nos dados fornecidos para este grupo, há apenas essa fonte institucional disponível para o município, sem estudos acadêmicos adicionais da BDTD ou OpenAlex para fechar dois trabalhos.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar o nível mínimo de 2 trabalhos: apenas 1 fonte aproveitável (IBGE s.d.) foi fornecida para o município de Itambé, sem candidatos acadêmicos na BDTD ou OpenAlex nos dados abertos do grupo."
+    ],
+    "pergunta_estudo": "Como o cultivo do café e de cereais e a atuação dos primeiros comerciantes moldaram a formação urbana inicial de Itambé?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Itambé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Itambé",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, a colonização de Itambé pela Companhia de Terras Norte do Paraná começou entre o fim de 1946 e janeiro de 1947, quando o pioneiro João Cortez Capel pleiteou junto à empresa a abertura de um novo patrimônio. Famílias vindas de diversas partes do país implantaram o traçado urbano em paralelo às lavouras de café e cereais. O histórico destaca ainda os primeiros comerciantes locais, entre eles Paulo Tutti, membros da família Valler, Massakasso Honda, Antônio Naujalis e os irmãos Bindewald.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itambe.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itaúna do Sul",
+    "leitura_cidade": "O documento histórico do IBGE (s.d.) relata que Itaúna do Sul foi fundada pela Imobiliária Ferreira e Toledo Piza Ltda., de Tupã (SP), por meio da subdivisão de terras férteis em pequenos lotes, alcançando autonomia municipal em janeiro de 1961 ao se desmembrar de Nova Londrina. Como os dados abertos recebidos trazem somente essa fonte institucional para o município, a pesquisa ainda requer ao menos mais um estudo acadêmico sobre Itaúna do Sul.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar o nível mínimo de 2 trabalhos: apenas 1 fonte aproveitável (IBGE s.d.) foi fornecida para o município de Itaúna do Sul, sem candidatos acadêmicos na BDTD ou OpenAlex nos dados abertos do grupo."
+    ],
+    "pergunta_estudo": "Qual foi o papel da subdivisão em pequenos lotes e da origem tupi-guarani do nome Itaúna na formação da identidade local de Itaúna do Sul?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Itaúna do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Itaúna do Sul",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Itaúna do Sul foi fundada pela Imobiliária Ferreira e Toledo Piza Ltda., sediada em Tupã (SP), mediante a subdivisão de terras férteis em pequenos lotes para formar o patrimônio de Itaúna, palavra de origem tupi-guarani que significa pedra dura. Entre os primeiros moradores figuram José Xavier Chagas, Pedro Martins Plaza, Júlio Ramos e Silva, Sebastião Soares de Lima, Tsuneji Takahashi e André Romão. O povoado tornou-se distrito de Nova Londrina em 1958 e foi elevado a município pela lei estadual nº 4338, de 25 de janeiro de 1961, sendo instalado em maio do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaunadosul.pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Maria Helena",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Nova Olímpia",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Pérola",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Santa Fé",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Tapejara",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": true,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Alto Piquiri",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Amaporã",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Ângulo",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Cidade Gaúcha",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Colorado",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  }
+]
