@@ -66,7 +66,7 @@ Atualize a coluna "Estado" no mesmo PR que fechar a tarefa: `aberta`, `em PR #N`
 | T3.1 | 37 pesquisas sem pertinência | `src/data/eixos-escola.json` | — | feita (#134) |
 | T3.2a–c | Lista 02b em 3 lotes (A–F, G–O, P–Z) | `src/data/eixos-escola.json` | T3.1 | aberta |
 | T3.3a–e | Sublinhas de `patrimonio-fe` em 5 lotes por eixo | `src/data/eixos-escola.json` | T3.1 | aberta |
-| T4.1 a T4.9 | Leituras das cidades de cada lote da F2 | `src/data/leituras-cidades.json` | lote da F2 | aberta |
+| T4.1 a T4.9 | Leituras das cidades de cada lote da F2 | `src/data/leituras-cidades.json` | lote da F2 | T4.1 feita (#136); T4.2–T4.9 abertas |
 | T5.1, T5.2 | Busca nos 22 fora, em 2 lotes | `docs/planejamento/dados/sem-pesquisa-suficiente.csv` e, se entrar, dados | L9 | aberta |
 | T6.1 a T6.3 | Mapa, fotos e acessibilidade com fonte pública | `src/data/atrativos*.json`, `fotos.json` | F2 | aberta |
 
