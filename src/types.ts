@@ -96,11 +96,21 @@ export interface FonteFicha {
   url?: string;
 }
 
+export interface AcessibilidadeLocal {
+  rampa?: string;
+  banheiro?: string;
+  piso?: string;
+  estacionamento?: string;
+  observacao?: string;
+  fonte: string;
+  data?: string;
+}
+
 export interface AtrativoDetalhe {
   porQueVisitar?: string;
   voceSabia?: string;
   dicaPratica?: string;
-  acessibilidade?: string;
+  acessibilidade?: string | AcessibilidadeLocal;
   acessibilidadeFonte?: string;
   situacaoConferencia?: string;
   fontes?: FonteFicha[];

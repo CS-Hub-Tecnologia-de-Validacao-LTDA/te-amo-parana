@@ -16,10 +16,10 @@
 .hub-ncs .hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:1.5rem;margin:1.5rem 0 2.5rem}
 .hub-ncs .hub-card{background:#fffaf0;border:1px solid #16443a3a;border-top:4px solid var(--card-cor,var(--capa));padding:1.25rem;display:flex;flex-direction:column;gap:.55rem}
 .hub-ncs .hub-card img{width:100%;aspect-ratio:1.5;object-fit:cover;display:block;margin-bottom:.5rem;background:#e6dac6}
-.hub-ncs .hub-card small{font:500 .76rem/1.4 var(--legenda);color:var(--acento)}
+.hub-ncs .hub-card small{font:500 0.8rem/1.4 var(--legenda);color:var(--acento)}
 .hub-ncs .hub-card p{font-size:.98rem;line-height:1.48;margin:0}
 .hub-ncs .hub-card a.hub-card-link{margin-top:auto;padding-top:.5rem;font:600 .92rem/1.2 system-ui,sans-serif;color:var(--capa);text-decoration:underline;min-height:44px;display:inline-flex;align-items:center}
-.hub-ncs .hub-ods-badge{display:inline-block;padding:.25rem .65rem;border-radius:3px;font:600 .78rem/1.2 var(--legenda);color:#fff;width:fit-content}
+.hub-ncs .hub-ods-badge{display:inline-block;padding:.25rem .65rem;border-radius:3px;font:600 0.8rem/1.2 var(--legenda);color:#fff;width:fit-content}
 .hub-ncs .hub-lista{display:grid;gap:.8rem;margin:1.4rem 0 2rem;padding:0;list-style:none}
 .hub-ncs .hub-lista li{border-top:1px dashed #16443a55;padding:.9rem 0;display:grid;gap:.3rem}
 .hub-ncs .hub-lista a{font:700 1.12rem/1.25 var(--tipo);color:var(--capa);text-decoration:underline}

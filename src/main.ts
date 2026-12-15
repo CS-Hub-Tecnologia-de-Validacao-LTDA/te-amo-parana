@@ -586,6 +586,10 @@ function selecionarAtrativo(atrativo: Atrativo, voar = true, empurrarHistorico =
   elMapaPalco.classList.add('is-ficha-aberta');
   const dataCarimbo = dataRegistro(estado.passaporte, atrativo.id);
   ficha.abrir(atrativo, Boolean(dataCarimbo), dataCarimbo, estado.coordsUsuario);
+  const elMapaLive = document.getElementById('mapa-live');
+  if (elMapaLive) {
+    elMapaLive.textContent = `Ficha aberta: ${atrativo.nome}, ${atrativo.cidade}.`;
+  }
   sincronizarEstadoSidebar();
   atualizarSelecaoCards();
   sincronizarMapa();

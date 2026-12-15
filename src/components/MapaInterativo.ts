@@ -259,6 +259,8 @@ export class MapaInterativo {
   private webglRestoredHandler: (() => void) | null = null;
   private webglLostTimer: number | null = null;
   private resizeHandler: (() => void) | null = null;
+  private keydownHandler: ((ev: KeyboardEvent) => void) | null = null;
+  private indiceTeclado = -1;
   private viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1280;
 
   // Memoização de dados para evitar setData() no frame 0 do flyTo quando só selecionadoId muda
@@ -285,6 +287,29 @@ export class MapaInterativo {
       };
       window.addEventListener('resize', this.resizeHandler, { passive: true });
     }
+
+    // Navegação acessível por teclado nos marcadores visíveis (Frente 04, passo 4)
+    this.keydownHandler = (ev: KeyboardEvent) => {
+      const lista = this.ultimosAtrativos;
+      if (!lista.length) return;
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') {
+        ev.preventDefault();
+        this.indiceTeclado = (this.indiceTeclado + 1) % lista.length;
+        const a = lista[this.indiceTeclado];
+        const live = document.getElementById('mapa-live');
+        if (live) live.textContent = `${this.indiceTeclado + 1} de ${lista.length}: ${a.nome}, ${a.cidade}. Pressione Enter para abrir a ficha.`;
+      } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') {
+        ev.preventDefault();
+        this.indiceTeclado = (this.indiceTeclado - 1 + lista.length) % lista.length;
+        const a = lista[this.indiceTeclado];
+        const live = document.getElementById('mapa-live');
+        if (live) live.textContent = `${this.indiceTeclado + 1} de ${lista.length}: ${a.nome}, ${a.cidade}. Pressione Enter para abrir a ficha.`;
+      } else if ((ev.key === 'Enter' || ev.key === ' ') && this.indiceTeclado >= 0 && this.indiceTeclado < lista.length) {
+        ev.preventDefault();
+        this.onSelecionarAtrativo(lista[this.indiceTeclado]);
+      }
+    };
+    this.container.addEventListener('keydown', this.keydownHandler);
 
     const forcar2D =
       typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('modo') === '2d';
@@ -550,6 +575,10 @@ export class MapaInterativo {
     if (this.resizeHandler) {
       window.removeEventListener('resize', this.resizeHandler);
       this.resizeHandler = null;
+    }
+    if (this.keydownHandler) {
+      this.container.removeEventListener('keydown', this.keydownHandler);
+      this.keydownHandler = null;
     }
     if (this.hoverRafId !== null) {
       window.cancelAnimationFrame(this.hoverRafId);

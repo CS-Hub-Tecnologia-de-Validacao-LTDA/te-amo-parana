@@ -33,6 +33,17 @@
   </head>
   <body>
     <a class="pular-conteudo" href="#edicao">Pular para o conteúdo</a>
+    <nav class="barra-a11y" aria-label="Recursos de acessibilidade">
+      <div class="barra-a11y-grupo" role="group" aria-label="Tamanho da fonte">
+        <button type="button" data-a11y-fonte="0" aria-label="Fonte tamanho padrão" aria-pressed="true">A</button>
+        <button type="button" data-a11y-fonte="1" aria-label="Aumentar fonte (nível 1)" aria-pressed="false">A+</button>
+        <button type="button" data-a11y-fonte="2" aria-label="Aumentar fonte (nível 2)" aria-pressed="false">A++</button>
+      </div>
+      <button type="button" data-a11y-contraste aria-pressed="false">Alto contraste</button>
+      <button type="button" data-a11y-libras aria-pressed="false" title="Carregar tradutor oficial VLibras sob demanda">Libras</button>
+      <a href="/te-amo-parana/acessibilidade/">Acessibilidade</a>
+      <span class="barra-a11y-status" role="status" aria-live="polite"></span>
+    </nav>
     <div id="app" hidden class="app-shell">
       <header class="topbar">
         <div class="topbar-brand">
@@ -69,7 +80,8 @@
 
       <div class="workspace is-sidebar-visivel" id="workspace">
         <section class="mapa-palco" id="mapa-palco" aria-label="Mapa turístico interativo do Paraná">
-          <div id="mapa-container" class="mapa-canvas"></div>
+          <div id="mapa-container" class="mapa-canvas" role="region" tabindex="0" aria-label="Mapa interativo do Paraná — use as setas esquerda e direita para percorrer lugares visíveis e Enter para abrir a ficha"></div>
+          <div id="mapa-live" class="sr-only" role="status" aria-live="polite"></div>
 
           <div class="roteiro-banner" id="roteiro-banner" hidden></div>
 
@@ -78,6 +90,9 @@
               <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
               Buscar
             </button>
+            <a href="/te-amo-parana/lugares/" class="mapa-ctrl-btn" id="link-mapa-lista" aria-label="Ver estes lugares em lista">
+              <span class="ctrl-label">Ver estes lugares em lista</span>
+            </a>
             <button type="button" class="mapa-ctrl-btn" id="btn-onde-estou" title="Ver minha localização e lugares mais próximos" aria-label="Perto de mim — localizar minha posição">
               <span id="ico-gps" aria-hidden="true"></span>
               <span class="ctrl-label">Perto de mim</span>

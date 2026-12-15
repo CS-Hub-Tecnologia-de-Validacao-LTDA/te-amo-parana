@@ -11,13 +11,13 @@
 .aula-status { color: var(--araucaria-dark); font-size: .85rem; min-width: 0; }
 .aula-folha { background: var(--bg-card); border-radius: 12px; border: 1px solid var(--borda); padding: clamp(14px,3vw,28px); }
 .aula-folha h3 { font: 700 clamp(1.5rem,3vw,2.25rem)/1.12 var(--font-display); margin: 5px 0 17px; text-wrap: balance; }
-.aula-linha, .aula-folha li strong { color: var(--araucaria); font: 700 .77rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.aula-linha, .aula-folha li strong { color: var(--araucaria); font: 700 0.8rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
 .aula-foto { margin: 0; }
 .aula-moldura { position: relative; background: #282a24; border-radius: 8px; overflow: hidden; }
 .aula-moldura img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: contain; }
 .aula-moldura span { position: absolute; left: 8px; top: 8px; font: bold .84rem var(--font-mono); padding: 3px 8px; color: white; background: #16412f; border-radius: 4px; }
 .aula-foto figcaption { display: grid; gap: 3px; margin-top: 9px; font-size: .86rem; overflow-wrap: anywhere; }
-.aula-foto small, .aula-fontes small { color: var(--ink-muted); font-size: .76rem; }
+.aula-foto small, .aula-fontes small { color: var(--ink-muted); font-size: 0.8rem; }
 .aula a { color: var(--araucaria-dark); text-underline-offset: 2px; }
 .aula-contexto { background: var(--araucaria-soft); border-left: 3px solid var(--araucaria); margin: 20px 0; padding: 13px 17px; }
 .aula-folha ol { padding-left: 1.5em; }
@@ -28,7 +28,7 @@
 .aula-fontes { display: grid; gap: 4px; font-size: .85rem; min-width: 0; overflow-wrap: anywhere; }
 .aula-qr { width: 108px; flex-shrink: 0; align-self: center; }
 .aula-qr svg { display: block; width: 100%; }
-.aula-endereco { font: .73rem var(--font-mono); }
+.aula-endereco { font: 0.8rem var(--font-mono); }
 .aula-identificacao, .aula-resposta { display: none; }
 @media (max-width: 620px) {
   .aula-controles, .aula-par { grid-template-columns: minmax(0,1fr); gap: 10px; }

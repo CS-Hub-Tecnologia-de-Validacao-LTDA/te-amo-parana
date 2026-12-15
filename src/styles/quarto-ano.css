@@ -30,13 +30,13 @@
 #edicao.quarto .seguir-ano{display:inline-block;min-height:44px;font-weight:bold;text-decoration:underline}
 .quarto .para-prof{margin:1rem 0;border-block:1px dashed}
 #edicao.quarto .para-prof p{margin:0 0 1em}
-.quarto .autoria-ano{display:flex;align-items:center;gap:1rem;font-size:.79rem}
+.quarto .autoria-ano{display:flex;align-items:center;gap:1rem;font-size:0.8rem}
 #edicao.quarto .autoria-ano a{text-decoration:underline}
 .quarto .cod-ano svg{display:block;width:88px}
 .quarto .acoes-ano{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1.5rem 0}
 #edicao.quarto .proxima-ano{display:block;padding:1.35rem 0;border-top:2px solid;color:var(--acento);font:700 1.5rem/1.2 var(--tipo)}
 @media screen and (max-width:720px){
-  #edicao.quarto .folio{font-size:.72rem}
+  #edicao.quarto .folio{font-size:0.8rem}
   .quarto .abertura-ano,.quarto .dupla-ano,.quarto .oficina{grid-template-columns:1fr;gap:1.6rem}
   .quarto .abas-ano{font-size:.92rem;justify-content:flex-start}
   .quarto aside{transform:rotate(-1deg)}

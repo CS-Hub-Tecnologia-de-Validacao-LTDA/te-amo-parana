@@ -38,7 +38,7 @@
 .modal-kicker {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.69rem;
+  font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -96,7 +96,7 @@
   border-radius: 999px;
   border: 1px solid var(--borda);
   background: var(--bg-papel);
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-sec);
 }
@@ -153,7 +153,7 @@
 }
 
 .galeria-fallback-txt {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
   padding: 12px;
 }
@@ -187,7 +187,7 @@
 
 .galeria-credito {
   margin: 0;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
   line-height: 1.4;
 }
@@ -207,7 +207,7 @@
   background: none;
   padding: 4px 0 0;
   color: var(--araucaria);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
@@ -265,7 +265,7 @@
 
 .lightbox-legenda p {
   margin: 0;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: var(--ink-sec);
 }
 
@@ -289,7 +289,7 @@
 
 .pass-nivel-label {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--araucaria);
@@ -326,7 +326,7 @@
 }
 
 .pass-placar small {
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 
@@ -355,7 +355,7 @@
 .pass-regiao-topo {
   display: flex;
   justify-content: space-between;
-  font-size: 0.77rem;
+  font-size: 0.8rem;
   margin-bottom: 5px;
 }
 
@@ -433,7 +433,7 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-size: 0.77rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-sec);
 }
@@ -572,7 +572,7 @@
 }
 
 .strip-metric span {
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
   font-weight: 600;
 }
@@ -595,7 +595,7 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   color: var(--ink-sec);
   line-height: 1.4;
 }
@@ -625,7 +625,7 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-size: 0.77rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-sec);
 }
@@ -641,7 +641,7 @@
 
 .qr-builder-dica {
   margin: 0 !important;
-  font-size: 0.75rem !important;
+  font-size: 0.8rem !important;
   color: var(--ink-muted) !important;
 }
 
@@ -698,7 +698,7 @@
 .parceiro-tag,
 .slot-etiqueta {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -765,7 +765,7 @@
 }
 
 .ods-meta {
-  font-size: 0.78rem !important;
+  font-size: 0.8rem !important;
   font-weight: 600;
   color: var(--ink) !important;
   margin-bottom: 4px !important;
@@ -774,7 +774,7 @@
 .ods-contagem {
   display: inline-block;
   margin-top: 3px;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
@@ -819,7 +819,7 @@
 
 .fontes-lista p {
   margin: 2px 0 0;
-  font-size: 0.79rem;
+  font-size: 0.8rem;
 }
 
 .licencas-compromisso-nota {
@@ -858,7 +858,7 @@
 
 .creditos-codigo-nota {
   margin-top: 12px !important;
-  font-size: 0.78rem !important;
+  font-size: 0.8rem !important;
   color: var(--ink-muted) !important;
 }
 
@@ -895,7 +895,7 @@
   border-radius: 8px;
   background: var(--bg-papel);
   border: 1px solid var(--borda);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 
@@ -927,7 +927,7 @@
 }
 
 .pass-rota-cont {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 
@@ -975,7 +975,7 @@
   margin-top: 6px;
   padding: 3px 9px;
   border-radius: 999px;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
@@ -1086,11 +1086,11 @@
   background: var(--bg-card);
   color: var(--ink);
   text-align: left;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
 }
 
 .escola-eixo-pill span {
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -1147,7 +1147,7 @@
   color: var(--ink-sec);
   padding: 6px 12px;
   border-radius: 999px;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
@@ -1166,7 +1166,7 @@
 
 .escola-pergunta-box span {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1261,7 +1261,7 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-sec);
 }
@@ -1278,7 +1278,7 @@
 
 .escola-contagem {
   margin: 0 0 8px;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 
@@ -1305,7 +1305,7 @@
   align-items: center;
   gap: 6px;
   margin-bottom: 6px;
-  font-size: 0.74rem;
+  font-size: 0.8rem;
 }
 
 .escola-cidade-pill {
@@ -1319,7 +1319,7 @@
 .escola-badge {
   padding: 2px 8px;
   border-radius: 999px;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
@@ -1377,7 +1377,7 @@
   background: #fdf5e8;
   padding: 5px 9px;
   border-radius: 4px;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
 }
 
 .escola-credito-pe {
@@ -1387,7 +1387,7 @@
   display: flex;
   flex-direction: column;
   gap: 2px;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 
@@ -1464,7 +1464,7 @@
   background: none;
   color: var(--ink);
   font: inherit;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-decoration: underline;
   cursor: pointer;

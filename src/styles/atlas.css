@@ -22,11 +22,11 @@
 .atlas :is(.at-visor,.at-tela) img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .at-visor[aria-busy=true]{cursor:wait}
 .at-visor[aria-busy=true]:before{position:absolute;z-index:3;top:0;left:0;content:'';height:3px;background:var(--sol);width:100%}
-.at-visor span{position:absolute;bottom:12px;right:12px;display:inline-flex;align-items:center;gap:.6rem;background:#141d1cd9;border:1px solid #fff8;padding:.4em .85em;min-height:40px;color:#fff7e8;font:500 .75rem var(--legenda)}
+.at-visor span{position:absolute;bottom:12px;right:12px;display:inline-flex;align-items:center;gap:.6rem;background:#141d1cd9;border:1px solid #fff8;padding:.4em .85em;min-height:40px;color:#fff7e8;font:500 0.8rem var(--legenda)}
 .at-recado h2{font:700 clamp(2.2rem,4.2vw,4.3rem)/1.04 var(--tipo);letter-spacing:-.05em;text-wrap:balance}
 .at-pagina figcaption{padding:1.5rem 0 .9rem}
 #edicao .at-recado p{font:400 clamp(1.07rem,1.35vw,1.3rem)/1.36 Georgia,serif;margin:.45rem 0 .7rem;max-width:55ch}
-.atlas .at-credito{font-size:.72rem;line-height:1.6}
+.atlas .at-credito{font-size:0.8rem;line-height:1.6}
 #edicao .at-credito a{text-decoration:underline;text-underline-offset:.25em}
 .at-links{border-top:var(--borda);flex-wrap:wrap;margin-top:auto}
 #edicao .at-links{justify-content:flex-start;gap:0 clamp(14px,1.6vw,30px)}
@@ -47,7 +47,7 @@
 #edicao [data-grupo-foto][aria-pressed=true] span{border-style:dashed}
 #at-alvo{position:absolute;width:12px;height:12px;transform:translate(-50%,-50%);background:var(--acento);border:2px solid #fff5dc;border-radius:50%;z-index:-1;pointer-events:none}
 .at-instrucao{text-align:center;font:600 clamp(1.45rem,2.2vw,2rem)/1.05 var(--mao);color:var(--acento);text-wrap:balance;padding:.8rem 0}
-.at-origem{text-align:center;font-size:.68rem;margin-bottom:.9rem}
+.at-origem{text-align:center;font-size:0.8rem;margin-bottom:.9rem}
 .at-fim{border-top:1.5px solid;min-height:70px;flex-wrap:wrap}
 .at-fim a:last-child{color:var(--acento)}
 body:has(.at-sala[open]){overflow:hidden}
@@ -68,7 +68,7 @@ body:has(.at-sala[open]){overflow:hidden}
 .at-sala .at-tempo{position:absolute;bottom:0;left:0;right:0;transform-origin:left;height:3px;background:var(--sol);transform:scaleX(0)}
 .sem-foto:after{content:"Fotografia indisponível";color:white}
 #edicao .at-saltar{display:none}
-#edicao [data-estudo]{font:500 .79rem var(--legenda);text-decoration:underline;text-underline-offset:.3em;min-height:44px}
+#edicao [data-estudo]{font:500 0.8rem var(--legenda);text-decoration:underline;text-underline-offset:.3em;min-height:44px}
 .at-terra .at-rotulos text{font:600 23px var(--mao);fill:var(--sombra);stroke:#fff4d9;stroke-width:5px;paint-order:stroke}
 .at-luz{position:absolute;inset:0;background:center/cover no-repeat;filter:blur(34px);opacity:.28;pointer-events:none}
 .at-sala.limpa .at-luz{opacity:0}
@@ -88,34 +88,34 @@ body:has(.at-sala[open]){overflow:hidden}
   #edicao .at-visor{height:auto;aspect-ratio:1.36}
   .at-pagina figcaption{padding:1rem 0 .75rem}
   .at-recado h2{font-size:clamp(2rem,8.4vw,3rem)}
-  .at-regua{margin-bottom:.45rem;font-size:.74rem}
-  .at-visor span{font-size:.68rem;padding:.34em .65em;min-height:34px}
+  .at-regua{margin-bottom:.45rem;font-size:0.8rem}
+  .at-visor span{font-size:0.8rem;padding:.34em .65em;min-height:34px}
   .at-visor span svg{width:16px}
-  .at-controles{gap:8px;font-size:.76rem}
+  .at-controles{gap:8px;font-size:0.8rem}
   .at-escolha{margin-bottom:.95rem}
   .at-fim{display:grid!important;grid-template-columns:1fr 1fr;gap:0!important;padding:1rem 0}
   .at-fim a:nth-child(even){justify-self:end}
   .at-fim a:last-child{justify-content:flex-end;text-align:right}
-  .at-faixa,.at-fim{font-size:.73rem}
+  .at-faixa,.at-fim{font-size:0.8rem}
   #edicao .at-links a{font-size:.86rem}
   .at-sala .at-base{flex-direction:column;text-align:center;gap:15px}
   .at-sala .at-base p{font-size:1rem}
   .at-sala .at-controles{width:min(100%,380px)}
-  .at-sala header{font-size:.72rem}
-  .at-sala header span{font-size:.65rem;max-width:16ch}
+  .at-sala header{font-size:0.8rem}
+  .at-sala header span{font-size:0.8rem;max-width:16ch}
   .at-sala header button{flex:none}
   .at-pagina{scroll-margin-top:4px}
   .at-mapa{width:100%}
   #edicao [data-grupo-foto]{min-width:26px}
-  #edicao .at-fim a:last-child{font-size:.69rem}
+  #edicao .at-fim a:last-child{font-size:0.8rem}
 }
 @media(max-width:380px){
   #edicao.atlas{--m:14px}
   #edicao #at-sessao{font-size:.8rem;padding:.6rem}
   .at-regua label{font-size:1.4rem}
-  .at-fim,.at-faixa{font-size:.7rem}
+  .at-fim,.at-faixa{font-size:0.8rem}
   #edicao .at-sala header span{display:none}
-  #edicao .at-fim a:last-child{font-size:.64rem}
+  #edicao .at-fim a:last-child{font-size:0.8rem}
 }
 @media(max-height:530px){
   #edicao .at-base{flex-direction:row;padding-block:24px 10px;align-items:flex-end}
@@ -144,7 +144,7 @@ body:has(.at-sala[open]){overflow:hidden}
 .at-ponte>div{max-width:55ch}
 .at-par{flex:0 0 34%;max-width:480px;transform:rotate(-3deg);background:#fffdf6;padding:.5rem;box-shadow:1px 4px 12px #41201433}
 .at-par img{width:100%;aspect-ratio:1.54;object-fit:cover;display:block}
-.at-ponte small{font:500 .79rem var(--legenda);color:var(--acento)}
+.at-ponte small{font:500 0.8rem var(--legenda);color:var(--acento)}
 .at-ponte h2{font:600 clamp(2.3rem,4.2vw,4rem)/1.04 var(--mao);padding:.25em 0}
 .at-ponte p{font:1.18rem/1.45 Georgia,serif}
 #edicao .at-comparar{font-size:.93rem;display:inline-flex;align-items:center;min-height:46px;margin-right:.85rem;font-weight:650;text-decoration:underline;color:var(--acento)}

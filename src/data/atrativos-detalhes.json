@@ -382,7 +382,11 @@
     "porQueVisitar": "Marco do eixo monumental de Maringá, frequentemente apresentada pela Arquidiocese e pela Prefeitura de Maringá como o templo mais alto da América do Sul (124 m considerando a cruz).",
     "voceSabia": "Segundo a dissertação de Jonas Jorge da Silva (2011, UEM), a pedra fundamental foi lançada em 15/08/1958 (vinda da Basílica de São Pedro), o último vitral instalado em dezembro de 1979, a arquidiocese criada em 20/01/1980 e o título de basílica menor concedido em 22/01/1982.",
     "dicaPratica": "A entrada na nave é gratuita; a subida ao mirante interno exige ingresso à parte (confirmar funcionamento na secretaria no dia da visita).",
-    "acessibilidade": "Dispõe de elevador até o mirante interno (confirmar operação e ingresso na secretaria no dia da visita).",
+    "acessibilidade": {
+      "rampa": "Elevador até o mirante interno (confirmar operação e ingresso na secretaria no dia da visita).",
+      "observacao": "Dispõe de elevador até o mirante interno (confirmar operação e ingresso na secretaria no dia da visita).",
+      "fonte": "Pesquisa de campo Maringá (elevador até o mirante)"
+    },
     "acessibilidadeFonte": "Pesquisa de campo Maringá (elevador até o mirante)",
     "fontes": [
       {
@@ -1224,7 +1228,11 @@
         "label": "Museu do Milênio — resposta por e-mail ao projeto Te Amo Paraná (14/12/2026)"
       }
     ],
-    "acessibilidade": "A igreja tem possibilidade de acesso para pessoas com deficiência. O museu não informou sobre banheiro adaptado nem circulação interna.",
+    "acessibilidade": {
+      "observacao": "A igreja tem possibilidade de acesso para pessoas com deficiência. O museu não informou sobre banheiro adaptado nem circulação interna.",
+      "fonte": "Museu do Milênio (e-mail)",
+      "data": "2026-12-14"
+    },
     "acessibilidadeFonte": "Museu do Milênio, e-mail de 14/12/2026"
   },
   "frg-parque-verde": {
@@ -2816,7 +2824,10 @@
         "url": "https://cadastro.museus.gov.br/museus/museu-do-tropeiro-seccional-casa-de-sinhara/"
       }
     ],
-    "acessibilidade": "O cadastro do Ibram informa que o espaço não dispõe de infraestrutura para pessoas com dificuldade de locomoção. Consulte a equipe para planejar alternativas.",
+    "acessibilidade": {
+      "observacao": "O cadastro do Ibram informa que o espaço não dispõe de infraestrutura para pessoas com dificuldade de locomoção. Consulte a equipe para planejar alternativas.",
+      "fonte": "Ibram · Casa de Sinhara"
+    },
     "acessibilidadeFonte": "Ibram · Casa de Sinhara"
   },
   "cst-casa-emilia-erichsen-leitura": {
@@ -2929,7 +2940,11 @@
         "url": "https://palmeira.pr.gov.br/site-novo/turismo"
       }
     ],
-    "acessibilidade": "Segundo a prefeitura, o espaço tem estrutura de acessibilidade para receber visitantes. A resposta não detalha rampas nem banheiro adaptado.",
+    "acessibilidade": {
+      "observacao": "Segundo a prefeitura, o espaço tem estrutura de acessibilidade para receber visitantes. A resposta não detalha rampas nem banheiro adaptado.",
+      "fonte": "Prefeitura de Palmeira (e-mail)",
+      "data": "2026-12-14"
+    },
     "acessibilidadeFonte": "Prefeitura de Palmeira, e-mail de 14/12/2026"
   },
   "clg-parque-historico-mate": {
@@ -3067,7 +3082,11 @@
         "url": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=67"
       }
     ],
-    "acessibilidade": "O portal municipal aponta que os trechos de grama podem dificultar a aproximação ao barco.",
+    "acessibilidade": {
+      "piso": "Trechos de grama podem dificultar a aproximação ao barco.",
+      "observacao": "O portal municipal aponta que os trechos de grama podem dificultar a aproximação ao barco.",
+      "fonte": "Turismo de São Mateus do Sul"
+    },
     "acessibilidadeFonte": "Turismo de São Mateus do Sul"
   },
   "uva-ponte-dos-arcos-cheias-leitura": {
@@ -3255,7 +3274,11 @@
         "url": "https://cultura.ibipora.pr.gov.br/pagina/363_Horto-Florestal.html"
       }
     ],
-    "acessibilidade": "Acessibilidade parcial ou restrita, segundo a gestão do parque. Consulte a equipe antes da visita.",
+    "acessibilidade": {
+      "observacao": "Acessibilidade parcial ou restrita, segundo a gestão do parque. Consulte a equipe antes da visita.",
+      "fonte": "Parque Estadual de Ibiporã (IAT, e-mail)",
+      "data": "2026-12-14"
+    },
     "acessibilidadeFonte": "Parque Estadual de Ibiporã (IAT), e-mail de 14/12/2026"
   },
   "adr-chumbo-vila-mota-leitura": {
@@ -3292,7 +3315,11 @@
         "url": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf"
       }
     ],
-    "acessibilidade": "A base não tem infraestrutura adaptada para pessoas com mobilidade reduzida ou usuários de cadeira de rodas.",
+    "acessibilidade": {
+      "observacao": "A base não tem infraestrutura adaptada para pessoas com mobilidade reduzida ou usuários de cadeira de rodas.",
+      "fonte": "Parque Estadual da Serra da Baitaca (e-mail)",
+      "data": "2026-12-14"
+    },
     "acessibilidadeFonte": "Parque Estadual da Serra da Baitaca, e-mail de 14/12/2026"
   },
   "jgv-complexo-matarazzo": {
@@ -3317,7 +3344,12 @@
         "url": "https://www.openstreetmap.org/way/831967252"
       }
     ],
-    "acessibilidade": "Há elevador para o piso do cinema, segundo o Departamento de Cultura. Consulte a equipe sobre o trajeto desde a rua e os sanitários.",
+    "acessibilidade": {
+      "rampa": "Há elevador para o piso do cinema, segundo o Departamento de Cultura.",
+      "observacao": "Há elevador para o piso do cinema, segundo o Departamento de Cultura. Consulte a equipe sobre o trajeto desde a rua e os sanitários.",
+      "fonte": "Departamento de Cultura de Jaguariaíva",
+      "data": "2026-12-11"
+    },
     "acessibilidadeFonte": "Departamento de Cultura de Jaguariaíva, 11/12/2026"
   },
   "jgv-estacao-cidada": {

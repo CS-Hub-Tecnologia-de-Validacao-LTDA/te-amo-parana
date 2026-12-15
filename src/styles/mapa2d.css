@@ -88,7 +88,7 @@
   padding: 1px 7px;
   min-width: max-content;
   white-space: nowrap;
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-sec);
   background: rgba(255, 253, 248, 0.88);
@@ -111,7 +111,7 @@
   border-radius: 999px;
   background: rgba(255, 253, 248, 0.92);
   border: 1px solid var(--borda);
-  font-size: 0.67rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
   max-width: calc(100vw - 140px);
   white-space: nowrap;
@@ -148,7 +148,7 @@
   border: 2.2px solid #fffdf8;
   background: rgba(27, 94, 66, 0.94);
   color: #fffdf8;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
@@ -225,7 +225,7 @@
   border-radius: 6px;
   background: rgba(36, 25, 20, 0.92);
   color: #fffdf8;
-  font-size: 0.73rem;
+  font-size: 0.8rem;
   font-weight: 600;
   pointer-events: none;
   opacity: 0;
@@ -267,7 +267,7 @@
   }
   .mapa2d-attrib {
     bottom: calc(106px + env(safe-area-inset-bottom, 0px));
-    font-size: 0.62rem;
+    font-size: 0.8rem;
   }
   .mapa2d-ctrl-nav {
     bottom: calc(140px + env(safe-area-inset-bottom, 0px));

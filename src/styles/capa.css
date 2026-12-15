@@ -14,7 +14,7 @@ body:has(#edicao),body:has(.erro-carregar){margin:0;background:var(--linho) var(
 #edicao button{cursor:pointer;font:inherit;border:0;padding:0;background:none}
 #edicao .folha{position:relative;isolation:isolate;color:var(--linho);background:var(--grana),linear-gradient(116deg,var(--capa) 42%,var(--sombra));padding:0 var(--mx);display:flex;flex-direction:column;min-height:clamp(660px,91svh,1050px);overflow:hidden}
 .folha:before{content:'';position:absolute;inset:0 auto 0 calc(var(--mx)*.37);border-left:1px solid #fff6c337;border-right:1px solid #fff6c337;width:4px;box-shadow:-5px 0 12px #190b002b;z-index:-1}
-#edicao .folio{border-bottom:1px solid #fff2cf80;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:78px;font:500 .78rem/1.3 var(--legenda);letter-spacing:.05em}
+#edicao .folio{border-bottom:1px solid #fff2cf80;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:78px;font:500 0.8rem/1.3 var(--legenda);letter-spacing:.05em}
 .folio span{color:var(--sol);text-transform:uppercase;display:flex;align-items:center;gap:10px}
 .folio svg{width:27px;height:27px}
 #edicao .folio a{display:inline-flex;align-items:center;min-height:44px}
@@ -49,7 +49,7 @@ body:has(#edicao),body:has(.erro-carregar){margin:0;background:var(--linho) var(
 .pranchas a:hover img{transform:rotate(-1.5deg)}
 #edicao .pranchas strong{display:block;font:700 clamp(1.55rem,2.2vw,3rem)/1.18 var(--tipo);letter-spacing:-.035em}
 #edicao .pranchas p{font:400 1.12rem/1.45 Georgia,serif;margin:.65em 0}
-#edicao .credito{display:block;font:500 .7rem/1.55 var(--legenda);opacity:.9}
+#edicao .credito{display:block;font:500 0.8rem/1.55 var(--legenda);opacity:.9}
 #edicao .credito a,#edicao .expediente a{text-decoration:underline}
 #edicao .expediente{padding-top:1.6rem;padding-bottom:3rem;border-top:1px solid #67441744;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;font-size:.86rem}
 #edicao #enviar{border:1px solid;padding:.78em 1.25em}
@@ -58,7 +58,7 @@ body:has(#edicao),body:has(.erro-carregar){margin:0;background:var(--linho) var(
 @media(max-width:800px){
  #edicao .folha{min-height:94svh}
  .folha:before{display:none}
- #edicao .folio{min-height:60px;font-size:.66rem;letter-spacing:0}
+ #edicao .folio{min-height:60px;font-size:0.8rem;letter-spacing:0}
  .folio svg{width:21px;height:21px}
  .folio span{gap:7px}
  .frontispicio{grid-template-columns:100%;text-align:center;gap:0;padding:1.6rem 0}
@@ -72,7 +72,7 @@ body:has(#edicao),body:has(.erro-carregar){margin:0;background:var(--linho) var(
  .vitrine figcaption{left:-8%;font-size:clamp(1.1rem,5.3vw,1.48rem)}
  #edicao .convite{font-size:clamp(1.08rem,4.8vw,1.36rem);margin:1.3em auto 1.03em;max-width:33ch}
  #edicao .partida{justify-content:center;gap:1.3rem}
- #edicao .trilhos{display:grid;grid-template-columns:1fr 1fr;gap:1px 5vw;font-size:.79rem;padding:.6rem 0}
+ #edicao .trilhos{display:grid;grid-template-columns:1fr 1fr;gap:1px 5vw;font-size:0.8rem;padding:.6rem 0}
  .trilhos a{gap:8px;min-height:44px}
  #edicao .paisagem{bottom:22%;height:21%}
  .pranchas{grid-template-columns:1fr;gap:42px;margin:2.3rem auto 0;max-width:470px}
@@ -80,8 +80,8 @@ body:has(#edicao),body:has(.erro-carregar){margin:0;background:var(--linho) var(
 }
 @media(max-width:370px){
  #edicao{--mx:1rem}
- #edicao .trilhos{font-size:.72rem}
- #edicao .folio{font-size:.59rem}
+ #edicao .trilhos{font-size:0.8rem}
+ #edicao .folio{font-size:0.8rem}
  #edicao .partida{gap:14px;font-size:.85rem}
  #edicao .partida a:first-child{padding-inline:1.15em}
  .frontispicio{padding:1rem 0}

@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { memoriaDaFicha } from '../src/lib/memoria.ts';
+import { formatarAcessibilidadeTexto } from '../src/lib/acessibilidadeLocal.ts';
 import { bussola, cidadeSlug } from './bussola.mjs';
 import { paisagem } from './paisagem.mjs';
 import { posicao, prancha } from './cartografia.mjs';
@@ -117,7 +118,7 @@ export async function lugaresDaEdicao(ctx) {
     const html = `<main id="edicao" class="retrato" data-retrato="${id}">
       <header class="rt-capa${f ? '' : ' rt-gravura'}">
         <img class="rt-fundo" data-gravura="${gravuras.get(a.categoria)}" fetchpriority="high" src="${f ? BASE + '/' + h(f.arquivo) : gravuras.get(a.categoria)}" alt="${f ? h(altFoto(f, a)) : ''}">
-        <nav class="rt-topo"><a href="${BASE}/">← Te Amo ${local}</a>${top}<button hidden id="enviar" aria-label="Compartilhar este lugar">${enviar}</button><span id="aviso-envio" role="status"></span></nav>
+        <nav class="rt-topo" aria-label="Navegação da ficha"><a href="${BASE}/">← Te Amo ${local}</a>${top}<button hidden id="enviar" aria-label="Compartilhar este lugar">${enviar}</button><span id="aviso-envio" role="status"></span></nav>
         <div class="rt-titulo">
           <div class="rt-num"><span>${sigla} · ${numero}</span> <i></i> ${h(localidade(t))}${estudo ? ' · Só leitura' : ''}</div>
           <h1 class="${maiorPalavra > 11 ? 'rt-longo' : maiorPalavra > 9 ? 'rt-medio' : ''}">${h(titulo)}</h1>
@@ -163,6 +164,11 @@ export async function lugaresDaEdicao(ctx) {
         <div class="rt-texto">
           <h2>${estudo ? 'Para aprofundar' : 'Antes de ir'}</h2>
           <p>${h(d.dicaPratica)}</p>
+          ${(() => {
+            const ac = formatarAcessibilidadeTexto(d);
+            const fonteInfo = ac.temFonte ? ` (${h(ac.fonte)}${ac.data ? `, ${h(ac.data.split('-').reverse().join('/'))}` : ''})` : '';
+            return `<p class="rt-acess"><strong>Acessibilidade:</strong> ${h(ac.partes.join(' '))}${fonteInfo}</p>`;
+          })()}
           ${estudo ? '' : `<dl><dt>Onde</dt><dd>${h(a.endereco)}</dd><dt>Acesso</dt><dd>${h(a.acesso)}${a.faixaPreco ? ` · ${h(a.faixaPreco)}` : ''}</dd><dt>Visita</dt><dd>${h(a.tempoVisita)}</dd></dl>
           <details><summary>Horários e informações de visita</summary>
             <p>${h(a.horarios)}</p><p>Confirme os horários e as condições de acesso antes de sair.</p>
@@ -185,7 +191,7 @@ export async function lugaresDaEdicao(ctx) {
         ${rodapeInstitucionalHtml(true)}
       </nav>
       ${f ? `<dialog class="rt-sala" aria-label="Imagens em tela cheia"><button aria-label="Fechar" autofocus>×</button>
-        <div></div>${galeria ? `<nav><button data-delta="-1" aria-label="Imagem anterior">←</button><span role="status"></span><button data-delta="1" aria-label="Próxima imagem">→</button></nav>` : ''}</dialog>` : ''}
+        <div></div>${galeria ? `<nav aria-label="Navegação da galeria"><button data-delta="-1" aria-label="Imagem anterior">←</button><span role="status"></span><button data-delta="1" aria-label="Próxima imagem">→</button></nav>` : ''}</dialog>` : ''}
     </main>`;
     assert(!/undefined|\[object Object\]/.test(html), id);
     const jsonLd = jsonLdLugar({
@@ -209,7 +215,7 @@ async function indice({ lista, local, outra, h, estilo, publicar }) {
   const titulo = 'Lugares de ' + (local === 'Londrina' ? local : 'todo o Paraná');
   const descricao = `${lista.length} lugares em 108 cidades e 9 eixos do Paraná para ler e visitar. Atlas gratuito da Simprax cedido à NCS.`;
   const html = `<main id="edicao" class="retrato rt-indice" data-lugares>
-    <nav class="rt-topo"><a href="${BASE}/">← Te Amo ${local}</a>${outra}</nav>
+    <nav class="rt-topo" aria-label="Navegação dos lugares"><a href="${BASE}/">← Te Amo ${local}</a>${outra}</nav>
     <header><span class="rt-num">${lista.length} histórias <i></i> Índice</span>
       <h1>${titulo}</h1>
       <a class="ir-bussola" href="${BASE}/bussola/">Escolher pelo ponto de partida →</a>
