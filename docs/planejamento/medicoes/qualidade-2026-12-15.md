@@ -18,7 +18,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Links a trocar ou ausentes — total / `pronto` (Lista 03) | **7** (0 `pronto`) |
 | Ocorrências de gênero adivinhado em `leituras-cidades.json` / `eixos-escola.json` (Lista 04) | **0** / **0** |
 | Leituras que abrem pelo IBGE (Lista 05) | **0** de 377 |
-| Linhas com resumo `tx` repetido — total / mesma cidade (Lista 06) | **85** (0 na mesma cidade) |
+| Linhas com resumo `tx` repetido — total / mesma cidade (Lista 06) | **0** (0 na mesma cidade) |
 | Cidades da rede sem lugar no mapa (Lista 07) | **269** |
 | NREs distintos brutos / limpos / com prefixo `NRE ` | **32** / **32** / **0** |
 | Campos legados (`f` / `l` / `eixos.fase` / `papel` / `cidade.fase` / `papeis` / `destaques.fase` / `faseLabel`) | 0 / 0 / 0 / 0 / 0 / 0 / 0 / 0 |
