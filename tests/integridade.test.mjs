@@ -472,6 +472,9 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     ...Object.entries(eixosEscola.porCidade),
     ...Object.entries(eixosEscola.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
   ];
+  // 13c P3 (D13): todo vínculo pesquisa pronto tem pertinencia em {lugar, coleta}, com teto decrescente para dúvidas bloqueadas
+  const MAX_PESQUISA_PRONTO_SEM_PERTINENCIA = 49;
+  let pesquisaProntoSemPertinencia = 0;
   for (const [cid, lista] of todosComRecorte) {
     for (const item of lista) {
       assert.ok(!Object.hasOwn(item, 'l'), `Campo legado l ainda presente em ${cid} (13c P6)`);
@@ -479,6 +482,15 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
         item.linha && LINHAS_TEMATICAS_IDS.has(item.linha),
         `Linha temática inválida ou ausente em ${cid}: ${item.linha}`,
       );
+      if (item.pertinencia !== undefined) {
+        assert.ok(
+          item.pertinencia === 'lugar' || item.pertinencia === 'coleta',
+          `pertinencia inválida em ${cid}: ${item.pertinencia}`,
+        );
+      }
+      if (item.s === 'pronto' && item.tipo === 'pesquisa' && !item.pertinencia) {
+        pesquisaProntoSemPertinencia++;
+      }
       if (item.s === 'conferir') {
         assert.ok(!item.tx, `Trabalho em conferência (${cid}) não pode publicar texto-base como fato!`);
       }
@@ -487,6 +499,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
       }
     }
   }
+  assert.ok(
+    pesquisaProntoSemPertinencia <= MAX_PESQUISA_PRONTO_SEM_PERTINENCIA,
+    `Vínculos pesquisa pronto sem pertinencia subiram acima do teto (${pesquisaProntoSemPertinencia} > ${MAX_PESQUISA_PRONTO_SEM_PERTINENCIA})`,
+  );
 
   // Critérios do acervo (revisão de 11/12/2026): crédito obrigatório e link quando disponível.
   // "Pronto, com ressalva" (restricao) só para dados divergentes entre fontes, com o aviso visível.
