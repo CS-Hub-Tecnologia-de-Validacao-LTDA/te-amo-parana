@@ -15,6 +15,15 @@ export const PALAVRAS_PROIBIDAS = [
 
 const ESTADOS_VALIDOS = new Set(['pronto', 'complementar', 'restricao', 'conferir']);
 const PRIORIDADES_VALIDAS = new Set(['A', 'B', 'C']);
+export const TIPOS_OBRA = new Set([
+  'pesquisa',
+  'dado_oficial',
+  'poder_publico',
+  'norma',
+  'registro_inpi',
+  'noticia',
+  'editorial_institucional',
+]);
 const ORDEM_ESTADO = { pronto: 0, restricao: 1, complementar: 2, conferir: 3 };
 const ORDEM_PRIO = { A: 0, B: 1, C: 2 };
 
@@ -85,6 +94,18 @@ export function contarAcervo(porCidade) {
     porObra.get(chave).push(it);
   }
   const obrasPorSituacao = { pronto: 0, restricao: 0, complementar: 0, conferir: 0 };
+  const temAlgumTipo = todos.some((i) => typeof i.tipo === 'string' && i.tipo.length > 0);
+  const porTipo = temAlgumTipo
+    ? {
+        pesquisa: 0,
+        dado_oficial: 0,
+        poder_publico: 0,
+        norma: 0,
+        registro_inpi: 0,
+        noticia: 0,
+        editorial_institucional: 0,
+      }
+    : null;
   let obrasPriA = 0;
   let obrasNc = 0;
   for (const lista of porObra.values()) {
@@ -97,8 +118,12 @@ export function contarAcervo(porCidade) {
     if (melhor in obrasPorSituacao) obrasPorSituacao[melhor]++;
     if (lista.some((it) => it.p === 'A')) obrasPriA++;
     if (lista.some((it) => Boolean(it.nc))) obrasNc++;
+    if (porTipo) {
+      const tObra = lista.find((it) => it.tipo)?.tipo;
+      if (tObra && tObra in porTipo) porTipo[tObra]++;
+    }
   }
-  return {
+  const resultado = {
     vinculos: todos.length,
     obras: porObra.size,
     pronto: todos.filter((i) => i.s === 'pronto').length,
@@ -111,6 +136,8 @@ export function contarAcervo(porCidade) {
     obrasPriA,
     obrasNc,
   };
+  if (porTipo) resultado.porTipo = porTipo;
+  return resultado;
 }
 
 export function normalizarTextoUrl(url) {
@@ -168,9 +195,11 @@ export function normalizarTrabalho(raw, eixoNumero) {
   const pt = String(raw.pt || 'leitura de contexto (sem ponto no mapa)').trim();
   const escopo = raw.escopo === 'regiao' ? 'regiao' : raw.escopo === 'municipio' ? 'municipio' : undefined;
   const recorte = typeof raw.recorte === 'string' && raw.recorte.trim() ? raw.recorte.trim() : undefined;
+  const tipo = typeof raw.tipo === 'string' && raw.tipo.trim() ? raw.tipo.trim() : undefined;
 
   if (!ESTADOS_VALIDOS.has(s)) erros.push(`estado inválido: ${s}`);
   if (!PRIORIDADES_VALIDAS.has(p)) erros.push(`prioridade inválida: ${p}`);
+  if (tipo && !TIPOS_OBRA.has(tipo)) erros.push(`tipo inválido: ${tipo}`);
   if (!l) erros.push('linha temática (l) obrigatória');
   if (!cr) erros.push('crédito (cr) obrigatório');
 
@@ -210,6 +239,7 @@ export function normalizarTrabalho(raw, eixoNumero) {
   if (cu) item.cu = cu;
   if (escopo) item.escopo = escopo;
   if (recorte) item.recorte = recorte;
+  if (tipo) item.tipo = tipo;
 
   return { ok: true, item, prova: typeof raw.prova === 'string' ? raw.prova.trim() : '' };
 }
@@ -413,10 +443,11 @@ export function integrarOnda({
     });
     const prontosRegiaoNaoIbge = prontosRegiaoComProva.filter((t) => !ehIbge(t));
 
+    const prontosTotalRegional = prontosMunicipio.length + prontosRegiaoComProva.length;
     let nivelEscolhido = null;
     if (prontosMunicipio.length >= 2 && prontosMunicipioNaoIbge.length >= 1) {
       nivelEscolhido = 'principal';
-    } else if (!podePromover && prontosRegiaoComProva.length >= 2 && prontosRegiaoNaoIbge.length >= 1) {
+    } else if (!podePromover && prontosTotalRegional >= 2 && prontosRegiaoNaoIbge.length >= 1) {
       nivelEscolhido = 'regional';
     } else {
       const detalhes = [
@@ -536,6 +567,7 @@ export function integrarOnda({
   acervoAcademico.totalCatalogado = contagens.vinculos;
   delete acervoAcademico.totalPronto;
   acervoAcademico.obrasPorSituacao = contagens.obrasPorSituacao;
+  if (contagens.porTipo) acervoAcademico.obrasPorTipo = contagens.porTipo;
   acervoAcademico.obrasPrioridadeA = contagens.obrasPriA;
   acervoAcademico.obrasUsoNaoComercial = contagens.obrasNc;
   acervoAcademico.totalProntoTextoBase = contagens.pronto;

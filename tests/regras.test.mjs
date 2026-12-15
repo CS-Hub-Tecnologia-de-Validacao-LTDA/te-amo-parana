@@ -259,8 +259,14 @@ test('Frente 01b (Segundo nível): contagens separadas, aviso fixo, título e co
 
   for (const cid of regionais) {
     const trabalhos = eixos.porCidade[cid.nome] || [];
-    const prontosReg = trabalhos.filter((t) => t.s === 'pronto' && t.escopo === 'regiao' && t.recorte);
-    assert.ok(prontosReg.length >= 2, `Cidade regional ${cid.nome} exige >= 2 pronto com escopo=regiao e recorte`);
+    const prontos = trabalhos.filter((t) => t.s === 'pronto');
+    const prontosRegNaoIbge = prontos.filter(
+      (t) => t.escopo === 'regiao' && t.recorte && !/\bibge\b/i.test(t.cr || '') && !/ibge\.gov\.br/i.test(t.u || ''),
+    );
+    assert.ok(
+      prontos.length >= 2 && prontosRegNaoIbge.length >= 1,
+      `Cidade regional ${cid.nome} exige >= 2 pronto (regra 01b) e >= 1 pesquisa regional não-IBGE com recorte`,
+    );
   }
 
   // Contrato dos textos e contagens do segundo nível
