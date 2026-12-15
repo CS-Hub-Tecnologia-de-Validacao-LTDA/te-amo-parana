@@ -115,7 +115,7 @@ export interface AtrativoDetalhe {
   situacaoConferencia?: string;
   conferidoEm?: string;
   conferidoRef?: string;
-  confirmadoPor?: { instituicao: string; data: string; nota?: string };
+  confirmadoPor?: { quem: string; data: string; como?: string };
   fontes?: FonteFicha[];
   depoimento?: DepoimentoLocal;
 }
