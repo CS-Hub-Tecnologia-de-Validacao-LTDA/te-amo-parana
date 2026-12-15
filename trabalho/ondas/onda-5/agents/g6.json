@@ -1,0 +1,24 @@
+[
+  {
+    "cidade": "Uniflor",
+    "leitura_cidade": "Segundo o levantamento do IBGE, a formação de Uniflor começou em meados de 1950 com o loteamento promovido pela Companhia de Terras Norte do Paraná na região do Norte Novo, em área então pertencente a Mandaguari. Impulsionado pela cafeicultura e pelos primeiros moradores, o povoado formou a Vila de Uniflor em 1951, integrou Nova Esperança, tornou-se distrito em 1954 e alcançou a emancipação como município em 25 de janeiro de 1961. Como os dados abertos fornecem apenas esse documento territorial, a leitura escolar permanece restrita a esse recorte histórico até que novas pesquisas sejam incorporadas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável nos candidatos fornecidos (documento do IBGE sobre histórico e formação administrativa de Uniflor), sendo necessários pelo menos 2 trabalhos para fechar o nível principal ou o segundo nível regional (encaminhar para sem-pesquisa-suficiente.csv)."
+    ],
+    "pergunta_estudo": "Como o loteamento pela Companhia de Terras Norte do Paraná e o cultivo do café influenciaram a formação da Vila de Uniflor e sua emancipação em 1961?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Uniflor (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que Uniflor foi fundada pela Companhia de Terras Norte do Paraná, na região do Norte Novo, quando em meados de 1950 dividiu em lotes terras no interior do Município de Mandaguari, tendo Antônio Cândido como primeiro adquirente e Mário Mondadori como primeiro habitante. Com terras férteis próprias para o plantio de café, outros pioneiros se estabeleceram e tornaram a cafeicultura a principal riqueza do lugar, formando a Vila de Uniflor em meados de 1951. Após passar a integrar o território de Nova Esperança em 1951, o povoado foi elevado a Distrito Administrativo em 29 de maio de 1954 e elevado à categoria de Município em 25 de janeiro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/uniflor.pdf"
+      }
+    ]
+  }
+]

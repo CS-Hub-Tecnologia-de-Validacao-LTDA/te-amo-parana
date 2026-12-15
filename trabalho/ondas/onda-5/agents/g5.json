@@ -1,0 +1,341 @@
+[
+  {
+    "cidade": "Paranacity",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Paranacity surgiu como um patrimônio planejado pela Imobiliária Progresso Limitada em 1940, sendo elevado a município em 1954 ao se desmembrar de Nova Esperança. No campo econômico e produtivo, a pesquisa de Seratto (2010) analisa a viabilidade de geração de energia elétrica com biomassa florestal na Usina Santa Terezinha de Paranacity durante a entressafra da cana-de-açúcar. Já o estudo de Monteiro (2024) examina como as inovações nessa mesma unidade sucroenergética geram impactos econômicos, sociais e ambientais no município, incluindo eficiência produtiva e melhorias para os colaboradores.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição de um patrimônio planejado na década de 1940 para um polo sucroenergético inovador transformou o trabalho e a economia de Paranacity?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Seratto, Celso Daniel. Viabilidade econômica de um projeto de produção de energia elétrica via biomassa florestal : estudo de caso a partir da Usina Santa Terezinha de Paranacity (2010). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho avalia a viabilidade econômica de um projeto de inovação incremental na Usina Santa Terezinha, em Paranacity (PR), voltado à geração de energia elétrica e créditos de carbono na entressafra da cana-de-açúcar. A proposta aproveita a capacidade ociosa do sistema termogerador e substitui o déficit de bagaço por cavacos de eucalipto cultivados em 5.059,8 hectares de terras arrendadas, utilizando equipamentos agrícolas existentes e financiamento do BNDES.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_100000e819a95e8474a387a1e53d6af2"
+      },
+      {
+        "cr": "Monteiro, Daniela Carla. Inovação na unidade Paranacity - PR do grupo sucroenergético Santa Terezinha : impactos econômicos, sociais e ambientais (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa os impactos econômicos, sociais e ambientais da adoção e geração de inovações na unidade de Paranacity (PR) do grupo sucroenergético Santa Terezinha, por meio de estudo de caso qualitativo e descritivo. Os resultados indicam avanços econômicos ligados à redução de custos e eficiência produtiva, além de benefícios sociais relacionados à qualidade de vida, ao ambiente de trabalho e à saúde dos colaboradores.",
+        "u": "https://repositorio.uel.br/items/0ef704a3-0493-4c9a-b1b9-93127f6a478e"
+      },
+      {
+        "cr": "IBGE. Paranacity (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio histórico e formação de Paranacity",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que Paranacity originou-se em 1940 como patrimônio da Imobiliária Progresso Limitada, que demarcou 6.400 datas de terras e 200 chácaras e nomeou a localidade em homenagem a um sócio norte-americano. Elevado a distrito de Nova Esperança em 1953, o núcleo tornou-se município autônomo pela lei estadual nº 253, de 26 de novembro de 1954, inicialmente composto pelos distritos de Paranacity e Paranapoema.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paranacity.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Paranapoema",
+    "leitura_cidade": "Segundo o registro histórico do IBGE, a Vila de Paranapoema foi fundada em 1952 em área pertencente à firma Irmãos Victorelli, com planta urbana elaborada pelo engenheiro Kleper Gonçalves Palhano, emancipando-se de Paranacity em 1964. Em escala estadual, a pesquisa de Brambilla (2024) analisou a eficiência da gestão do Programa Bolsa Família nos 399 municípios do Paraná e apontou que apenas três deles alcançaram índice eficiente no modelo avaliado, entre os quais Paranapoema. Como há apenas um estudo focado exclusivamente no município e um estudo estadual que o destaca, a cidade aguarda mais pesquisas locais para completar o conjunto principal.",
+    "pendencias": [
+      "Não fechou pesquisa municipal suficiente para o nível principal (há 1 trabalho de escopo municipal do IBGE e 1 trabalho estadual de Brambilla, 2024, com escopo regional).",
+      "Prova textual (Brambilla, 2024): \"Os resultados obtidos apontam que pela análise de eficiência relativa dos municípios do Paraná na gestão do PBF, três dos 399 municípios foram eficientes (Apucarana, Mangueirinha e Paranapoema), localizados nas regiões Norte Central, Centro-Sul e Noroeste\""
+    ],
+    "pergunta_estudo": "Quais práticas de organização local ajudam a explicar a trajetória de Paranapoema desde a fundação da vila em 1952 até o destaque estadual na gestão de políticas sociais?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "Brambilla, Marcos Aurélio. Análise da eficiência da gestão do Programa Bolsa Família para os municípios do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Os resultados obtidos apontam que pela análise de eficiência relativa dos municípios do Paraná na gestão do PBF, três dos 399 municípios foram eficientes (Apucarana, Mangueirinha e Paranapoema), localizados nas regiões Norte Central, Centro-Sul e Noroeste",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Municípios do Estado do Paraná",
+        "s": "pronto",
+        "tx": "O estudo estadual avalia a eficiência da gestão do Programa Bolsa Família nos 399 municípios paranaenses por meio da Análise Envoltória de Dados, com base em indicadores do Ministério do Desenvolvimento Social. Nesse levantamento estadual, Paranapoema figura entre os três municípios que alcançaram eficiência relativa, ao lado de Apucarana e Mangueirinha, com destaque para a Taxa de Cobertura Qualificada de Cadastro.",
+        "u": "https://repositorio.uel.br/items/7b869fff-888b-482e-a498-3ac9a292147e"
+      },
+      {
+        "cr": "IBGE. Paranapoema (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Vila de Paranapoema e formação do município",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que a área de Paranapoema pertencia à firma Irmãos Victorelli e teve sua vila fundada em 1952 por pioneiros como José Cordeiro de Souza, Justo Domingos Sierra e Pedro Paiva, com planta traçada pelo engenheiro Kleper Gonçalves Palhano. Criado como distrito de Paranacity em 1954, o povoado foi elevado a município pela lei estadual nº 4844, de 6 de março de 1964, e instalado em 14 de dezembro do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paranapoema.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Planaltina do Paraná",
+    "leitura_cidade": "De acordo com o levantamento histórico do IBGE, Planaltina do Paraná teve colonização conduzida pela imobiliária agrícola Madalozzo, recebendo pioneiros vindos de Erechim (RS), além de famílias de São Paulo e Minas Gerais interessadas no cultivo de café. O nome faz referência à localização em planalto e à existência prévia de Planaltina em Goiás, tendo sido o município desmembrado de Paranavaí em 1960. Por contar apenas com essa referência documental entre os candidatos disponíveis, o município segue com pendência para ampliação da pesquisa acadêmica.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (documento histórico do IBGE), sem dissertações, teses ou artigos acadêmicos adicionais disponíveis nos candidatos."
+    ],
+    "pergunta_estudo": "De que maneira a vinda de famílias do Rio Grande do Sul, São Paulo e Minas Gerais para o cultivo do café moldou os primeiros anos de Planaltina do Paraná?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Planaltina do Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação histórica de Planaltina do Paraná",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que os primeiros moradores de Planaltina do Paraná chegaram de Erechim (RS), além de famílias oriundas de São Paulo e Minas Gerais em busca de terras para a cafeicultura, em processo de colonização conduzido pela imobiliária agrícola Madalozzo. Criado como distrito de Paranavaí em 1956, o território foi elevado a município pela lei estadual nº 4245, de 25 de julho de 1960, e instalado em 12 de novembro de 1961 com os distritos de Planaltina do Paraná e Comur.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/planaltinadoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Presidente Castelo Branco",
+    "leitura_cidade": "Segundo o histórico do IBGE, Presidente Castelo Branco originou-se no final da década de 1940 como patrimônio Irói — termo de origem indígena que significa Água Fria — em área colonizada pela Companhia Melhoramentos Norte do Paraná, tornando-se município em 1964. Entre os candidatos acadêmicos, a dissertação de Binotto (2019) investiga o ensino de estatística por resolução de problemas no ensino médio da Escola Estadual Presidente Castelo Branco, mas o resumo disponível não explicita a cidade em que a escola se situa. Assim, permanece pendente a conferência desse vínculo territorial para fechar duas pesquisas municipais confirmadas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente com confirmação plena: o histórico do IBGE trata diretamente do município, mas o resumo da dissertação de Binotto (2019) menciona a \"State School Presidente Castelo Branco\" sem explicitar a localização municipal da escola (necessário conferir no texto completo se pertence ao município de Presidente Castelo Branco ou a instituição homônima em outra cidade paranaense)."
+    ],
+    "pergunta_estudo": "Como a passagem do antigo patrimônio Irói para o município de Presidente Castelo Branco se reflete na memória local e nas escolas da região?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Binotto, Charlote de Oliveira. Ensino de estatística através da metodologia de resolução de problemas: uma proposta aplicada ao ensino médio (2019). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Escola Estadual Presidente Castelo Branco (a conferir localização)",
+        "s": "conferir",
+        "tx": "A dissertação qualitativa em educação matemática analisa contribuições da metodologia de resolução de problemas para o ensino de estatística no 3º ano do ensino médio, com aplicação de questionário a estudantes da State School Presidente Castelo Branco. O resumo detalha o uso de cinco etapas metodológicas e triangulação de dados entre anotações dos alunos, referencial teórico e registros da professora pesquisadora, sem informar no trecho disponível o município onde a escola está sediada.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/4687"
+      },
+      {
+        "cr": "IBGE. Presidente Castelo Branco (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Antigo patrimônio Irói e formação de Presidente Castelo Branco",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que a colonização da área iniciou-se no final dos anos 1940 pela Companhia Melhoramentos Norte do Paraná, com a implantação do patrimônio Irói, palavra indígena que significa Água Fria. Elevado a distrito de Nova Esperança em 1954, o núcleo passou a município denominado Presidente Castelo Branco pela lei estadual nº 4992, de 21 de dezembro de 1964, com terras desmembradas de Nova Esperança, Floraí, Mandaguaçu, São Jorge e Atalaia.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/presidentecastelobranco.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Quinta do Sol",
+    "leitura_cidade": "O histórico do IBGE relata que Quinta do Sol formou-se a partir de 1949 no vale do Ivaí, atraindo famílias sobretudo de origem portuguesa e destacando-se inicialmente pelo cultivo de hortelã e rami. No campo rural contemporâneo, Souza (2010) estudou assentamentos em Peabirú e Quinta do Sol para analisar a produção e a comercialização de leite na agricultura familiar, entrevistando produtores e laticínios. Complementando essa leitura, Silva (2021) examinou a gestão comunitária do abastecimento de água em duas vilas rurais de Quinta do Sol, evidenciando os desafios enfrentados pelas associações de moradores.",
+    "pendencias": [],
+    "pergunta_estudo": "Quais desafios os moradores das vilas rurais e assentamentos de Quinta do Sol enfrentam para manter a gestão da água e a produção familiar de leite?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Silva, Jilvan Ribeiro da. Análise da gestão da solução coletiva de abastecimento de água das vilas rurais de Quinta do Sol, Paraná (2021). UTFPR.",
+        "cu": "Uso exclusivamente para leitura em sala de aula e contextualização de assentamentos rurais comunitários, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a gestão da Solução Alternativa Coletiva de abastecimento de água, administrada por associações de moradores, nas vilas rurais \"O sol nasce para todos\" (\"The sun rises for everyone\") e \"Judite de Oliveira Rodrigues\", no município de Quinta do Sol (PR). A pesquisa investiga a hipótese de problemas ligados à quantidade e à qualidade da água nesses assentamentos rurais comunitários voltados a trabalhadores rurais.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/27735"
+      },
+      {
+        "cr": "Souza, João Batista da Luz de. Agricultura familiar e pecuária leiteira : um estudo dos assentamentos nos municípios de Peabirú e Quinta do Sol (2010). UEM.",
+        "cu": "Uso exclusivamente para leitura em sala de aula e estudo de contexto sobre assentamentos rurais, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação realiza um estudo de caso sobre a produção e a comercialização de leite nos assentamentos dos municípios de Peabirú e Quinta do Sol (PR), com base em entrevistas a 89 produtores e dois laticínios locais. Os resultados apontam o risco de exclusão de produtores com menor especialização produtiva diante das mudanças institucionais no sistema agroindustrial do leite.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b89ae33941083c3b5a8bb76af82d28bb"
+      },
+      {
+        "cr": "IBGE. Quinta do Sol (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Vale do Ivaí e formação histórica de Quinta do Sol",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a ocupação iniciou-se por volta de 1949 no vale do Ivaí, atraindo famílias em sua maioria de origem portuguesa e consolidando uma produção inicial expressiva de hortelã e rami. O nome remete a um povoado português homônimo ou à tradição popular do reaparecimento do sol em uma quinta-feira, tendo sido o distrito criado em 29 de outubro de 1956 sob subordinação a Campo Mourão.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quintadosol.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Inês",
+    "leitura_cidade": "Conforme o histórico do IBGE, o território de Santa Inês, às margens do rio Paranapanema, possui referências históricas ligadas à antiga redução de Santo Inácio Mini, do século XVI, e recebeu a partir de 1947 caravanas vindas de São Paulo que iniciaram a ocupação e construíram, em 1950, a primeira escola rural local. Os demais candidatos listados para o município tratam da raça de ovinos Santa Inês e foram descartados por não abordarem a cidade. Desse modo, a pesquisa municipal permanece em aberto por contar com apenas um trabalho aproveitável.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE). Os outros 4 candidatos da BDTD (Queiroz, 2013; Lourenço, 2009; Pereira, 2024; Libardi, 2014) tratam de estudos veterinários/zootécnicos sobre a raça de ovinos Santa Inês, não tendo o município de Santa Inês (PR) como objeto, motivo pelo qual foram descartados."
+    ],
+    "pergunta_estudo": "Como a memória das margens do rio Paranapanema conecta a antiga redução de Santo Inácio Mini à chegada das caravanas e da primeira escola rural em Santa Inês?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santa Inês (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Margem do rio Paranapanema e origem de Santa Inês",
+        "s": "pronto",
+        "tx": "O texto do IBGE localiza Santa Inês à margem esquerda do rio Paranapanema, na altura do ribeirão Santa Inês, associando seu passado remoto à antiga redução jesuítica de Santo Inácio Mini, do século XVI. Na ocupação recente, registra posseiros em 1940 e a chegada de caravanas paulistas a partir de 1947, com a construção da primeira escola rural (Claro Ferreira) em 1950.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaines.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Mônica",
+    "leitura_cidade": "De acordo com o registro histórico do IBGE, Santa Mônica teve seu desbravamento rural iniciado em 1951 com a chegada de famílias sobretudo nordestinas em sistema de mutirão para o cultivo de café e cereais, impulsionadas depois pela Serraria Santa Mônica em 1956. Segundo as pesquisas de Coelho Júnior (2016) e Marcotti (2013), a região de que Santa Mônica faz parte — abrangendo o Noroeste paranaense e os municípios lindeiros à planície aluvial do rio Ivaí — apresenta tanto produção citrícola analisada quanto ao manejo fitossanitário quanto atrativos naturais e turísticos ligados ao rio Ivaí. Assim, o município integra o segundo nível regional, combinando uma fonte histórica municipal com dois estudos regionais que o citam expressamente.",
+    "pendencias": [
+      "Segundo nível (regional): 1 trabalho municipal (IBGE) e 2 trabalhos regionais (Coelho Júnior, 2016; Marcotti, 2013). A tese de Mackeivicz (2025, UEPG) foi descartada porque o resumo menciona a \"comunidade Santa Mônica\" e a \"Marist Santa Mônica Social School\" sem indicar relação com o município de Santa Mônica (PR).",
+      "Prova textual (Coelho Júnior, 2016): \"The research presents a diagnosis of pests and diseases in Messoregiões North Central and Northwest Paraná. Therefore, we conducted questionnaires applications in 12 properties located in the cities of Santa Monica, Gaucha City, Santa Izabel do Ivai, Apucarana, Arapongas, Parana, Rolândia and Paranavaí.\"",
+      "Prova textual (Marcotti, 2013): \"This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.\""
+    ],
+    "pergunta_estudo": "Como a história da colonização em mutirão e o vínculo regional com a planície do rio Ivaí ajudam a compreender a paisagem e a economia de Santa Mônica?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "Coelho Júnior, Alberto Ceccon. Diagnóstico técnico de propriedades produtoras de citros nas mesorregiões norte central e noroeste do Paraná (2016). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The research presents a diagnosis of pests and diseases in Messoregiões North Central and Northwest Paraná. Therefore, we conducted questionnaires applications in 12 properties located in the cities of Santa Monica, Gaucha City, Santa Izabel do Ivai, Apucarana, Arapongas, Parana, Rolândia and Paranavaí.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregiões Norte Central e Noroeste do Paraná",
+        "s": "pronto",
+        "tx": "O estudo regional apresenta um diagnóstico técnico de pragas e doenças na citricultura das mesorregiões Norte Central e Noroeste do Paraná, com questionários aplicados em 12 propriedades distribuídas por oito cidades, entre elas Santa Mônica. O levantamento abrange práticas de manejo, quebra-ventos, controle preventivo de doenças como cancro cítrico e HLB, além do perfil dos proprietários.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e86985696e30b16b4052407c65798ddc"
+      },
+      {
+        "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Municípios lindeiros à planície aluvial do rio Ivaí (Noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "A pesquisa regional inventaria o potencial turístico de oito municípios paranaenses situados às margens da planície aluvial do rio Ivaí, incluindo Santa Mônica. Por meio de entrevistas e mapeamento geoambiental, analisa a atuação do poder público e os atrativos naturais da região para o desenvolvimento do turismo.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb"
+      },
+      {
+        "cr": "IBGE. Santa Mônica (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Colonização em mutirão e formação de Santa Mônica",
+        "s": "pronto",
+        "tx": "O histórico do IBGE descreve o início do desbravamento em 1951, na Fazenda Tarumba, com a chegada de famílias sobretudo nordestinas em sistema de mutirão para o plantio de café e cereais, e o loteamento urbano entre 1951 e 1952. A instalação da Serraria Santa Mônica em 1956 impulsionou o crescimento local e deu nome à cidade, em homenagem à filha de um dos proprietários.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santamonica.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São Manoel do Paraná",
+    "leitura_cidade": "De acordo com os registros administrativos do IBGE, São Manoel do Paraná foi criado originalmente como distrito de São Manoel em 1968, subordinado ao município de Indianópolis. A emancipação político-administrativa ocorreu em 13 de setembro de 1990, com a instalação oficial do município em 1º de janeiro de 1993. Por haver apenas essa fonte documental disponível entre os candidatos, o município apresenta pendência de novas pesquisas acadêmicas locais.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico e formação administrativa do IBGE), sem dissertações, teses ou artigos acadêmicos disponíveis nos candidatos."
+    ],
+    "pergunta_estudo": "Que mudanças ocorreram na organização local de São Manoel do Paraná após o desmembramento de Indianópolis e a instalação do município em 1993?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "IBGE. São Manoel do Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de São Manoel do Paraná",
+        "s": "pronto",
+        "tx": "O documento do IBGE informa que o distrito de São Manoel foi criado pela lei estadual nº 5769, de 15 de maio de 1968, sob subordinação ao município de Indianópolis. Pela lei estadual nº 9369, de 13 de setembro de 1990, foi elevado a município com o nome de São Manoel do Paraná, sendo instalado em 1º de janeiro de 1993 com distrito sede único.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saomanoeldoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Tapira",
+    "leitura_cidade": "Segundo a documentação territorial do IBGE, Tapira foi criada como distrito subordinado a Cidade Gaúcha em novembro de 1962. Sua elevação à categoria de município ocorreu pela lei estadual nº 5495, de 2 de fevereiro de 1967, com terras desmembradas de Cidade Gaúcha e Maria Helena, sendo instalada em dezembro de 1968. Como há somente essa referência institucional nos candidatos enviados, o município segue com pendência para levantamento de estudos acadêmicos específicos.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico e formação administrativa do IBGE), sem dissertações, teses ou artigos acadêmicos disponíveis nos candidatos do município."
+    ],
+    "pergunta_estudo": "Como a história de Tapira se conectou aos municípios vizinhos de Cidade Gaúcha e Maria Helena antes de sua emancipação em 1967?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Tapira (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de Tapira",
+        "s": "pronto",
+        "tx": "O registro do IBGE aponta que o distrito de Tapira foi criado pela lei estadual nº 49, de 21 de novembro de 1962, subordinado a Cidade Gaúcha. Em 2 de fevereiro de 1967, a lei estadual nº 5495 elevou-o a município desmembrado de Cidade Gaúcha e Maria Helena, com instalação oficial em 15 de dezembro de 1968.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tapira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Terra Boa",
+    "leitura_cidade": "Conforme o histórico do IBGE, Terra Boa foi fundada em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, recebendo esse nome em referência à fertilidade da terra roxa para o café e cereais, e emancipando-se de Engenheiro Beltrão em 1955. Na pesquisa municipal comparada, Silva (2016) analisou as políticas públicas de defesa civil em Terra Boa e em outros três municípios paranaenses entre 2011 e 2014. Além disso, em escala de bacia hidrográfica, Souza (2017) investigou a evolução do uso da terra entre 1985 e 2015 na bacia do Rio Claro, recorte regional que abrange cinco municípios, incluindo Terra Boa.",
+    "pendencias": [
+      "Prova textual do trabalho regional (Souza, 2017): \"The present paper was developed in hydrographic basin that is located in Mesoregion Occidental Center Paranaense PR, that covers five municipalities, Campo Mourão, Araruna, Peabiru, Terra Boa and EngenheiroBeltrão.\""
+    ],
+    "pergunta_estudo": "De que modo a fertilidade da terra roxa que originou Terra Boa em 1951 se relaciona hoje às transformações do uso da terra e à atuação da defesa civil?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Políticas de defesa civil em Terra Boa (2011–2014)",
+        "s": "pronto",
+        "tx": "O trabalho desenvolve um estudo comparativo sobre a evolução e a implementação das políticas públicas de defesa civil no Brasil, no Estado do Paraná e em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. A pesquisa baseia-se em dados coletados junto ao sistema estadual de proteção e defesa civil do Paraná e na experiência prática de atuação na área.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77"
+      },
+      {
+        "cr": "Souza, Anderson Wesley de Lima. Evolução do uso da terra na bacia do Rio Claro, Paraná : 1985-2015 (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "The present paper was developed in hydrographic basin that is located in Mesoregion Occidental Center Paranaense PR, that covers five municipalities, Campo Mourão, Araruna, Peabiru, Terra Boa and EngenheiroBeltrão.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia hidrográfica do Rio Claro (Mesorregião Centro Ocidental Paranaense)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O recorte regional da bacia abrange cinco municípios — Campo Mourão, Araruna, Peabiru, Terra Boa e Engenheiro Beltrão — apoiando-se em levantamento bibliográfico e cartográfico.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7"
+      },
+      {
+        "cr": "IBGE. Terra Boa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Patrimônio de Terra Boa e formação do município",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa propício ao café e aos cereais. Sem passar pela etapa de distrito, a localidade foi elevada diretamente a município pela lei estadual nº 2411, de 13 de julho de 1955, desmembrada de Engenheiro Beltrão.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraboa.pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "cidade": "Maria Helena",
+    "leitura_cidade": "Segundo o documento histórico do IBGE (s.d.), o povoado de Maria Helena foi fundado em 1953 pela Sociedade Colonizadora Paraná Ltda, dirigida por Moacyr Loures Pacheco, com o levantamento de um cruzeiro onde hoje fica a igreja matriz. Os primeiros colonizadores vieram principalmente de São Paulo, além de famílias de Minas Gerais, de outros estados e imigrantes japoneses vindos de Marialva/PR, sendo o nome da localidade uma homenagem à filha do pioneiro Mário de Abreu. A formação territorial foi marcada inicialmente pela Serraria Santa Terezinha e por uma indústria de beneficiamento de arroz, tornando-se distrito de Cruzeiro do Oeste em 1955 antes de alcançar a condição de município.",
+    "pendencias": [
+      "Faltam fontes suficientes: há apenas 1 trabalho aproveitável (documento histórico do IBGE), sem alcançar o mínimo de 2 trabalhos para o Nível Principal ou Segundo Nível."
+    ],
+    "pergunta_estudo": "Como a chegada de colonizadores de diferentes estados e de imigrantes japoneses vindos de Marialva influenciou a fundação e as primeiras atividades econômicas de Maria Helena?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Maria Helena (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Igreja Matriz e núcleo inicial de Maria Helena",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que o povoado foi fundado em 1953 pela Sociedade Colonizadora Paraná Ltda, que dividiu terras do imóvel Ivaí em lotes, sítios e chácaras. Destaca a vinda de colonos de São Paulo, Minas Gerais e outros estados, além de imigrantes de origem japonesa provenientes de Marialva/PR, e a homenagem à filha de Mário de Abreu no nome da localidade. Relata também o surgimento da Serraria Santa Terezinha e de uma indústria de beneficiamento de arroz, além da criação do distrito em 1955, subordinado a Cruzeiro do Oeste, e sua posterior elevação a município.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mariahelena.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Olímpia",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE (s.d.), a fundação e colonização de Nova Olímpia deveram-se a Moacir Loures Pacheco em 1959, inicialmente como núcleo denominado Olímpia em homenagem à esposa do fundador, depois transferido para área próxima com melhores condições de desenvolvimento e emancipado em 1967 a partir de Cidade Gaúcha. No contexto regional, a pesquisa de Rodrigo Diorio Souza Dias (2011) analisa sistemas de produção de leite de base familiar na microrregião AMERIOS, no noroeste do Paraná, abrangendo Nova Olímpia e outros nove municípios vizinhos para orientar ações de assistência técnica.",
+    "pendencias": [
+      "Faltam 2 trabalhos de escopo municipal para o Nível Principal (há 1 trabalho municipal do IBGE e 1 trabalho regional de Dias, 2011). Candidato descartado por ser homônimo de Mato Grosso: Vieira (2025), Nova Olímpia – MT.",
+      "Trecho de prova (Dias, 2011): \"The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.\""
+    ],
+    "pergunta_estudo": "Por que o núcleo inicial de Olímpia precisou ser transferido de local logo após sua fundação e que papel a pecuária leiteira familiar cumpre na microrregião em que Nova Olímpia está inserida?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Nova Olímpia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo urbano de Nova Olímpia",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que Moacir Loures Pacheco chegou ao local em 1959, encontrando mata virgem, e iniciou a medição e demarcação de terrenos para formar um núcleo inicialmente chamado Olímpia em homenagem à sua esposa. Diante das dificuldades iniciais de progresso, o aglomerado urbano foi transferido para uma área próxima com melhores condições, passando a denominar-se Nova Olímpia. A localidade tornou-se distrito administrativo e judiciário em 1964, subordinado a Cidade Gaúcha, e município autônomo em 1967.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaolimpia.pdf"
+      },
+      {
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião AMERIOS (Noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "O estudo de Dias (2011) investigou sistemas familiares de produção de leite na microrregião AMERIOS, no noroeste do Paraná, abrangendo dez municípios, entre eles Nova Olímpia. Foram selecionadas 33 propriedades nas quais o leite representava fonte relevante de renda e trabalho familiar, analisando 30 variáveis climáticas, edáficas, estruturais, educacionais e de manejo alimentar e forrageiro para orientar a assistência técnica regional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d"
+      }
+    ]
+  },
+  {
+    "cidade": "Pérola",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), o território de Pérola pertencia originalmente a Peabiru e foi colonizado a partir dos anos 1950 pela Companhia Colonizadora Byington, que recebeu as terras como pagamento por serviços prestados ao governo estadual, incluindo trechos da via férrea central do Paraná, promovendo abertura de estradas, construção de pontes e divisão em lotes voltados ao cultivo do café. No âmbito regional, a pesquisa de Flávio Fabrini (2014) analisa a formação socioespacial do Noroeste do Paraná pela ação da Companhia Colonizadora Byington na microrregião de Umuarama, incluindo o espaço dos municípios de Pérola, Altônia, Esperança Nova, São Jorge do Patrocínio e Xambrê, destacando a cafeicultura como base econômica de ocupação.",
+    "pendencias": [
+      "Faltam 2 trabalhos de escopo municipal para o Nível Principal (há 1 trabalho municipal do IBGE e 1 trabalho regional de Fabrini, 2014). Descartados por tratarem de cultivar de milheto, do cantor Wilson Simonal e de cultivar de feijão: Priesnitz (2009), Hartwig (2008) e Borges (2024).",
+      "Trecho de prova (Fabrini, 2014): \"This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.\""
+    ],
+    "pergunta_estudo": "De que maneira a atuação da Companhia Colonizadora Byington e a expansão da cafeicultura moldaram a ocupação rural e urbana de Pérola e dos municípios vizinhos a partir de 1950?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Pérola (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede e área rural loteada de Pérola",
+        "s": "pronto",
+        "tx": "O documento do IBGE descreve que, nos anos 1950, a área de Pérola integrava o município de Peabiru e foi colonizada pela Companhia Colonizadora Byington, sediada em São Paulo, que recebeu as terras como pagamento por obras estaduais, inclusive trechos do leito da via férrea central do Paraná. A partir de 1952, diante da demanda por terras para o café, a empresa planejou o desbravamento, abriu estradas principais e secundárias, construiu pontes e demarcou os lotes.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/perola.pdf"
+      },
+      {
+        "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná (microrregião de Umuarama)",
+        "s": "pronto",
+        "tx": "A dissertação de Fabrini (2014) analisa a formação socioespacial do Noroeste do Paraná na microrregião de Umuarama a partir de 1950, por meio da atuação da Companhia Colonizadora Byington na área dos municípios de Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê. O estudo destaca que a base econômica da ocupação capitalista regional foi a cafeicultura, responsável por atrair migrantes de diferentes partes do país.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Fé",
+    "leitura_cidade": "Segundo a pesquisa de Joubert Paulo Teixeira (2008) e o histórico do IBGE (s.d.), a formação de Santa Fé iniciou-se em 1949 com o loteamento promovido por Luiz Zaporoli e pela Imobiliária Coressato & França, atraindo colonos e agricultores de São Paulo e Minas Gerais dedicados ao café e aos cereais em áreas de terra roxa. Enquanto o documento do IBGE registra a inspiração católica do nome e a emancipação em 1955 a partir de Astorga, a investigação histórico-semiótica de Teixeira analisa fotografias de 1948 a 1961 para compreender como os moradores construíram suas memórias, identidades e espaços de sociabilidade na cidade em formação.",
+    "pendencias": [
+      "Descartados por serem homônimos de Santa Fé do Sul (SP): Calazans (2008) e Monteiro (2014)."
+    ],
+    "pergunta_estudo": "O que as fotografias antigas e os relatos dos primeiros moradores revelam sobre o cotidiano, as sociabilidades e a identidade de Santa Fé nos anos de sua formação?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Teixeira, Joubert Paulo. Imagens e representações das memórias de uma cidade em formação : Santa Fé (1948-1961) (2008). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Teixeira (2008) estuda a materialização das memórias dos atores sociais santafeenses entre 1948 e 1961 por meio da análise histórico-semiótica de fotografias e outros documentos. Partindo do princípio de que memórias e identidades constituem a cultura urbana, o trabalho examina as escolhas e representações de agentes históricos que construíram um espaço de sociabilidades em Santa Fé.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_910bb0793138636e714560d1134e5108"
+      },
+      {
+        "cr": "IBGE. Santa Fé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio e distrito sede de Santa Fé",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que o povoamento do Patrimônio de Santa Fé começou em 1949, com loteamento iniciado por Luiz Zaporoli e continuado pela Imobiliária Coressato & França, recebendo famílias vindas de São Paulo e Minas Gerais. A fertilidade da terra roxa favoreceu o rápido crescimento da localidade, baseada no cultivo de café e cereais, sendo seu nome ligado à inspiração católica dos fundadores. Elevado a distrito de Astorga em 1954, o núcleo tornou-se município em 1955 e foi instalado em 1956.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santafe.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Tapejara",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Tapejara começou a ser desbravada entre 1949 e 1950 pela Companhia Imobiliária Tapejara e recebeu, a partir de 1952, povoadores de várias regiões do país além de imigrantes europeus e asiáticos. Pesquisas acadêmicas aprofundam aspectos ambientais e econômicos atuais do município: Gabriela Calderon (2016) analisou variações de temperatura e umidade entre a área urbana e a zona rural no inverno, identificando ilhas de calor ou de frescor e ilhas secas ou úmidas, enquanto Mariana Vieira Galuch (2024) estudou a cooperativa de agricultores familiares BIOLEITE em Tapejara e Cruzeiro do Oeste, também contemplada no estudo regional de Rodrigo Diorio Souza Dias (2011) sobre pecuária leiteira na microrregião AMERIOS.",
+    "pendencias": [
+      "Trecho de prova (Dias, 2011): \"The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.\""
+    ],
+    "pergunta_estudo": "Como a organização cooperativa da agricultura familiar e as diferenças climáticas entre o campo e a área urbana ajudam a compreender a vida atual em Tapejara?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Galuch, Mariana Vieira. Cooperativismo, política pública e economia solidária : o caso da BIOLEITE - Municípios de Cruzeiro do Oeste e Tapejara-PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Cooperativa BIOLEITE em Tapejara e Cruzeiro do Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa de Galuch (2024) analisa a constituição da Cooperativa de Produtores de Leite do Arenito Caiuá (BIOLEITE) nos municípios de Cruzeiro do Oeste e Tapejara, no Noroeste do Paraná. Mostra que a cooperativa foi formalizada pelos próprios agricultores familiares por meio de políticas públicas de economia solidária, com incubação da UEM (Campus Avançado de Umuarama), recorrendo a financiamentos como o PRONAF para especializar e adequar a produção leiteira às exigências da cadeia produtiva.",
+        "u": "https://repositorio.uel.br/items/909b99ce-fc6e-4e19-ad0d-8c1b13978359"
+      },
+      {
+        "cr": "Calderon, Gabriela [UNESP]. Análise das variações térmicas e higrométricas em Tapejara/PR: um estudo para o período de inverno (2016). UNESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Área intraurbana e zona rural de Tapejara",
+        "s": "pronto",
+        "tx": "O estudo de Calderon (2016) investigou as diferenças de temperatura do ar e umidade relativa entre o campo e as áreas intraurbanas de Tapejara/PR durante o inverno. Utilizando o método do Sistema Clima Urbano e termohigrômetros digitais instalados em pontos urbanos e rurais, a autora elaborou painéis espaço-temporais que evidenciaram a ocorrência de ilhas de calor ou de frescor e ilhas secas ou úmidas no município.",
+        "u": "https://repositorio.unesp.br/handle/11449/147073"
+      },
+      {
+        "cr": "IBGE. Tapejara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Gleba São Vicente e núcleo inicial de Tapejara",
+        "s": "pronto",
+        "tx": "O histórico do IBGE narra que a Companhia Imobiliária Tapejara, de Adísio Figueiredo dos Santos e Luiz Mattos, iniciou o desbravamento da área entre 1949 e 1950, com povoamento iniciado em 1952 por meio de cabanas rústicas de lona e palhoça. Registra a chegada de migrantes de diversas partes do Paraná e do Brasil, além de imigrantes europeus e asiáticos, relatos dos pioneiros Joaquim Ananias e Antônio Moser sobre a vegetação e fauna locais, e a posterior implantação de loteamentos urbanos e rurais a partir da Gleba São Vicente.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tapejara.pdf"
+      },
+      {
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião AMERIOS (Noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "O trabalho de Dias (2011) analisou 33 propriedades familiares produtoras de leite na microrregião AMERIOS, no noroeste do Paraná, conjunto que inclui Tapejara e outros nove municípios. A partir de questionários semiestruturados com 30 variáveis climáticas, edáficas, estruturais, educacionais e de manejo alimentar e forrageiro, construiu uma tipologia para orientar ações de assistência técnica regional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d"
+      }
+    ]
+  },
+  {
+    "cidade": "Alto Piquiri",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), o povoamento das terras de Alto Piquiri começou em 1952, com desbravadores e pioneiros atraídos pela fertilidade do solo e pelo clima favorável à implantação dos primeiros cafezais e casas comerciais. Chegando por picadas percorridas a pé ou de burro, as famílias pioneiras acamparam inicialmente próximo ao riacho Saltinho e formaram depois um pequeno aglomerado denominado Saltinho do Oeste, vinculado ao distrito administrativo de Umuarama, então pertencente a Peabiru.",
+    "pendencias": [
+      "Faltam fontes suficientes: há apenas 1 trabalho aproveitável (documento histórico do IBGE), sem alcançar o mínimo de 2 trabalhos para o Nível Principal ou Segundo Nível."
+    ],
+    "pergunta_estudo": "Quais dificuldades os pioneiros de Alto Piquiri enfrentaram ao abrir picadas até o riacho Saltinho para iniciar os primeiros cafezais e comércios?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Alto Piquiri (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Proximidades do riacho Saltinho e núcleo inicial de Alto Piquiri",
+        "s": "pronto",
+        "tx": "O documento do IBGE aponta que o povoamento de Alto Piquiri teve início em 1952, motivado pela fertilidade do solo e pelo clima propício à agricultura, especialmente ao café e ao comércio. Os primeiros moradores percorreram picadas a pé ou de burro para demarcar suas posses e acamparam inicialmente próximo ao riacho Saltinho, dando origem ao pequeno aglomerado de Saltinho do Oeste, ligado ao distrito de Umuarama no então município de Peabiru.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altopiquiri.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Amaporã",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), as terras de Amaporã pertenciam ao estado e foram adquiridas em 1948 por lavradores voltados ao café, milho, algodão, feijão e à pecuária com gado zebu, formando o povoado de Jurema, emancipado de Paranavaí em 1960 com o nome de origem indígena que significa chuva bonita. No âmbito da pecuária regional, Leandro Molina Kamei (2024) analisou registros de peso de 7.112 bovinos da raça Nelore em uma propriedade de Amaporã, no noroeste do Paraná, avaliando fatores ambientais e genéticos no desenvolvimento do rebanho.",
+    "pendencias": [
+      "Faltam 2 trabalhos de escopo municipal com foco territorial/histórico-social para o Nível Principal: há 1 trabalho municipal do IBGE e 1 estudo zootécnico (Kamei, 2024) focado em genética bovina em uma propriedade localizada em Amaporã no recorte regional do noroeste do Paraná.",
+      "Trecho de prova (Kamei, 2024): \"Resumo: Com o objetivo de estudar os fatores ambientais e genéticos sobre as características peso ao nascer (PN), peso ajustado aos 12 (P12), aos 25 (P25), aos 365 (P365) e aos 55 dias de idade (P55) foram analisados registros de 7112 animais da raça Nelore, coletados no período de 25 a 211 em uma propriedade situada em Amaporã-PR\""
+    ],
+    "pergunta_estudo": "Como a transição do antigo povoado de Jurema entre lavouras de café e pecuária zebuína se relaciona com a continuidade da criação de gado Nelore em Amaporã?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Amaporã (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Amaporã (antigo povoado de Jurema)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que as terras da atual sede municipal pertenciam ao estado e começaram a ser adquiridas em 1948 por lavradores para o plantio de café, outras lavouras como milho, algodão e feijão, além da criação de gado zebu vindo de São Paulo e Mato Grosso. O povoado recebeu inicialmente o nome de Jurema, tornou-se distrito de Paranavaí em 1955 e foi elevado a município em 1960 com o nome Amaporã, de origem indígena (\"amá\" = chuva, \"porã\" = bonita).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/amapora.pdf"
+      },
+      {
+        "cr": "Kamei, Leandro Molina. Efeitos ambientais e genéticos sobre pesos em bovinos da raça nelore em um rebanho no noroeste do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Resumo: Com o objetivo de estudar os fatores ambientais e genéticos sobre as características peso ao nascer (PN), peso ajustado aos 12 (P12), aos 25 (P25), aos 365 (P365) e aos 55 dias de idade (P55) foram analisados registros de 7112 animais da raça Nelore, coletados no período de 25 a 211 em uma propriedade situada em Amaporã-PR",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa de Kamei (2024) avaliou fatores ambientais e genéticos sobre o desenvolvimento ponderal (peso ao nascer e pesos ajustados em diferentes idades) em 7.112 bovinos da raça Nelore de um rebanho localizado em Amaporã-PR, no contexto da pecuária do noroeste do Paraná. Os dados revelaram estimativas de médias de peso, componentes de variância, herdabilidades e correlações fenotípicas do rebanho estudado.",
+        "u": "https://repositorio.uel.br/items/b5683439-7440-49a7-8c24-5b166aa584eb"
+      }
+    ]
+  },
+  {
+    "cidade": "Ângulo",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), a primeira povoação de Ângulo foi iniciada na década de 1940 por três desbravadores de origem russa — Basílio Pertesew, Dimitri Novikov e George Felmanas — que adquiriram terras da Companhia de Terras Norte do Paraná para formar fazendas de café. Após denominarem o núcleo inicial de Fazenda Dois Irmãos, separaram 30 alqueires para a área urbana com projeto urbanístico traçado pelo engenheiro Novikov, passando a localidade a chamar-se Ângulo e a reunir os primeiros comércios, serraria e serviços básicos.",
+    "pendencias": [
+      "Faltam fontes suficientes: há apenas 1 trabalho aproveitável (documento histórico do IBGE), sem alcançar o mínimo de 2 trabalhos para o Nível Principal ou Segundo Nível."
+    ],
+    "pergunta_estudo": "Como o projeto urbanístico traçado pelo engenheiro Dimitri Novikov e a iniciativa dos fundadores de origem russa marcaram a organização inicial de Ângulo?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Ângulo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Projeto urbanístico inicial de Ângulo (antiga Fazenda Dois Irmãos)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que a primeira povoação do atual município de Ângulo foi formada na década de 1940 por três pioneiros de origem russa: Basílio Pertesew (engenheiro químico), Dimitri Novikov e George Felmanas (engenheiros civis), em terras adquiridas da Companhia de Terras Norte do Paraná. Inicialmente denominada Fazenda Dois Irmãos, a localidade teve 30 alqueires reservados para a área urbana com traçado urbanístico do engenheiro Novikov, surgindo logo os primeiros estabelecimentos comerciais, máquina de arroz, serraria e serviços locais.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/angulo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cidade Gaúcha",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Cidade Gaúcha foi criada como distrito de Rondon em 1955 e elevada a município em 1960, com terras desmembradas de Rondon e Cruzeiro do Oeste. Valdir Gomes (2014) investigou o papel dos colonizadores pioneiros a partir dos anos 1950 na ocupação dessas terras e sua relação com áreas de preservação permanente, matas ciliares e recursos hídricos, enquanto Felipe Rodrigues Macedo (2015) examinou a evolução ao longo de 20 anos do mapeamento geotécnico de áreas de risco à erosão na zona urbana e periurbana do município frente às ações da Defesa Civil.",
+    "pendencias": [
+      "Candidato descartado por ser experimento veterinário sem foco territorial no município: Capovilla (2006), indução de estro em ovinos no Campus do Arenito da UEM."
+    ],
+    "pergunta_estudo": "De que modo a forma como o território de Cidade Gaúcha foi ocupado desde a década de 1950 se relaciona com a conservação das matas ciliares e com as áreas urbanas suscetíveis à erosão?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Macedo, Felipe Rodrigues. Ocupação das áreas de risco à erosão na área urbana e periurbana de Cidade Gaúcha - Paraná (2015). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Área urbana e periurbana de Cidade Gaúcha",
+        "s": "pronto",
+        "tx": "A pesquisa de Macedo (2015) reavalia, após 20 anos, a aplicação do mapeamento geotécnico realizado pela UEM na década de 1990 nas áreas urbana e periurbana de Cidade Gaúcha, relacionando-o à Política Nacional de Proteção e Defesa Civil (PNPDEC). O autor observa ausência de problemas erosivos nas áreas rurais com pastagens que mantêm recomendações do Programa Paraná Rural, erosão laminar em áreas com cana-de-açúcar e concentração das principais feições erosivas em três pontos problemáticos da área urbana.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ac5e57d6a5ef014046f52660991a045a"
+      },
+      {
+        "cr": "Gomes, Valdir. O papel dos agentes colonizadores em Cidade Gaúcha-PR a partir da década de 1950 : um estudo na perspectiva neo-institucionalista (2014). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Áreas de preservação permanente, matas ciliares e recursos hídricos de Cidade Gaúcha",
+        "s": "pronto",
+        "tx": "O trabalho de Gomes (2014) caracteriza o papel dos colonizadores pioneiros na ocupação do território que hoje forma Cidade Gaúcha a partir da década de 1950, quando a área ainda pertencia a Rondon-PR. A partir de pesquisa de campo e abordagem sistêmica, analisa como esses agentes atuaram em relação às áreas de preservação permanente, matas ciliares e recursos hídricos e se suas práticas seguiam as normas legais vigentes à época.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_bcfc236fa6b78b3b86ed8eb42f50f3ba"
+      },
+      {
+        "cr": "IBGE. Cidade Gaúcha (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Distrito sede de Cidade Gaúcha",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra a trajetória administrativa de Cidade Gaúcha, criada como distrito subordinado a Rondon em 1955 com terras desmembradas do distrito de Ararauna. Em 1960 foi elevada a município, desmembrada de Rondon e Cruzeiro do Oeste, e instalada em 1961; posteriormente incorporou o distrito de Tapira entre 1962 e 1967, passando a ser constituída apenas pelo distrito sede.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cidadegaucha.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Colorado",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Colorado foi fundada pela Companhia Colonizadora Imobiliária Agrícola de Catanduva, recebendo em 1948 seus primeiros colonos, serraria, olaria e casa comercial, e sendo elevada a município em 1954 ao desmembrar-se de Jaguapitã. Em perspectiva contemporânea, Jorge Inácio da Silva (2016) compara a implementação das políticas públicas de proteção e defesa civil entre 2011 e 2014 em Colorado, Maringá, Querência do Norte e Terra Boa, analisando os avanços técnicos e o papel dos órgãos municipais e estaduais no Paraná.",
+    "pendencias": [
+      "Candidato descartado por tratar do simulador educacional PhET Colorado e não do município paranaense: Patel (2026)."
+    ],
+    "pergunta_estudo": "Como a colonização planejada em meados do século XX e a atuação recente da defesa civil ajudam a compreender a organização urbana e a proteção à população em Colorado?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo de Silva (2016) analisa a evolução da defesa civil no Brasil e no Paraná e compara a implantação dessas políticas públicas em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. Com base em informações do sistema estadual de proteção e defesa civil do Paraná e na experiência do autor como agente da área, examina os órgãos prestadores de serviço e os avanços técnicos obtidos na esfera municipal.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77"
+      },
+      {
+        "cr": "IBGE. Colorado (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Patrimônio inicial e distrito sede de Colorado",
+        "s": "pronto",
+        "tx": "O documento do IBGE atribui a fundação de Colorado à Companhia Colonizadora Imobiliária Agrícola de Catanduva, com a chegada dos primeiros colonos em 1948, entre eles Antônio Roberto, os irmãos José e Rodolfo Consalter (serraria e olaria) e Hideu Tonossu (primeira casa comercial). Informa que o nome patrimônio de Colorado teria sido dado pela companhia por influência do estado norte-americano homônimo, que o município foi criado em 1954 desmembrado de Jaguapitã e que o distrito de Alto Alegre foi anexado em 1962.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/colorado.pdf"
+      }
+    ]
+  }
+]

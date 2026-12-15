@@ -1,0 +1,285 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Brasilândia do Sul",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Esperança Nova",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Iguaraçu",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Iretama",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Ivatuba",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Jardim Olinda",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Santa Fé",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Tapejara",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Cidade Gaúcha",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Colorado",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Cruzeiro do Sul",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Doutor Camargo",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Floraí",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Flórida",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Guaporema",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Inajá",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Indianópolis",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Janiópolis",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Lobato",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Luiziana",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Nova Esperança",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Ourizona",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Paranacity",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Quinta do Sol",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Terra Boa",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 3
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "Francisco Alves",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Iporã",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Santa Mônica",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "trabalhos": 3
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Cafezal do Sul",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Douradina",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Maria Helena",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Nova Olímpia",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Pérola",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Alto Piquiri",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Amaporã",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Ângulo",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Floresta",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Itambé",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Itaúna do Sul",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Ivaté",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Japurá",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Mirador",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Munhoz de Melo",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Paraíso do Norte",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Paranapoema",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Planaltina do Paraná",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Presidente Castelo Branco",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Santa Inês",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "São Manoel do Paraná",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Tapira",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Uniflor",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 234,
+    "cidadesRegionais": 13,
+    "cidadesNoMapa": 108,
+    "totalRede": 247,
+    "total": 1671,
+    "pronto": 846,
+    "restricao": 13,
+    "complementar": 623,
+    "conferir": 189,
+    "priA": 684,
+    "nc": 211
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Paranacity",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Paranapoema",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Planaltina do Paraná",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Loanda"
+  },
+  {
+    "cidade": "Presidente Castelo Branco",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Quinta do Sol",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Santa Inês",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Santa Mônica",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Loanda"
+  },
+  {
+    "cidade": "São Manoel do Paraná",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Tapira",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Umuarama"
+  },
+  {
+    "cidade": "Terra Boa",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  }
+]

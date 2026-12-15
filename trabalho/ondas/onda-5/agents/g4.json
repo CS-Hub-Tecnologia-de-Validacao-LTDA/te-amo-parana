@@ -1,0 +1,331 @@
+[
+  {
+    "cidade": "Ivaté",
+    "leitura_cidade": "De acordo com o histórico do IBGE, a ocupação do território de Ivaté ganhou impulso por volta de 1955 com a frente cafeeira promovida pela companhia Cobrinco, quando os primeiros moradores vindos do Norte do Paraná se estabeleceram em terras roxas e encontraram um acampamento de índios Caigangues na área urbana inicial. Segundo a pesquisa de Angelo Ricardo Marcotti (2013), a região dos municípios lindeiros à planície aluvial do rio Ivaí, da qual Ivaté faz parte junto a outros sete municípios do noroeste paranaense, foi analisada quanto ao potencial turístico, à organização estadual e aos atrativos naturais por meio de mapeamento geoambiental.",
+    "pendencias": [
+      "Não fechou 2 trabalhos de escopo estritamente municipal (possui 1 trabalho municipal do IBGE e 1 trabalho regional de Marcotti, 2013).",
+      "Trecho de prova (Marcotti, 2013): \"This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.\""
+    ],
+    "pergunta_estudo": "Como a expansão da cafeicultura descrita pelo IBGE e os ambientes naturais da planície do rio Ivaí estudados por Marcotti ajudam a compreender a formação de Ivaté?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Ivaté (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "O texto registra a presença histórica de um acampamento da nação indígena Caigangue no local do assentamento urbano; utilizar exclusivamente como leitura histórica de contexto, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro histórico do IBGE aponta que a frente cafeeira atingiu a região de Umuarama e o atual território de Ivaté por volta de 1955, atraída pelas terras roxas e pelo surto migratório das décadas de 1940 e 1950. A ocupação da gleba foi promovida pela Cobrinco (Companhia Brasileira de Imigração e Colonização), que dividiu os lotes rurais e reservou área para o patrimônio, recebendo famílias vindas do Norte do Paraná que antes atuavam como porcenteiros no café. O documento também relata que os primeiros moradores encontraram um acampamento de índios da nação Caigangues no local destinado ao núcleo urbano, cujos remanescentes passaram a viver em reservas indígenas de Mato Grosso.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivate.pdf"
+      },
+      {
+        "cr": "Marcotti, Angelo Ricardo. Atratividade turística na região dos municípios lindeiros com a planície aluvial do rio Ivaí - Paraná (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "This research had as the main objective to realize a lifting of the tourist potential from eight surrounding municipalities with the floodplain of the Ivaí river, located in Paranaense northwest region, they are: Douradina, Icaraíma, Ivaté, Querência do Norte, Santa Cruz de Monte Castelo, Santa Isabel do Ivaí, Santa Mônica and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região dos municípios lindeiros com a planície aluvial do rio Ivaí (noroeste paranaense)",
+        "s": "pronto",
+        "tx": "A dissertação de Marcotti (2013) levantou o potencial turístico de oito municípios paranaenses lindeiros à planície aluvial do rio Ivaí, incluindo Ivaté, na região noroeste do estado. O estudo utilizou pesquisa de campo com entrevistas sobre a organização turística municipal e regional, além de levantamento quantitativo e qualitativo dos componentes da oferta turística. Também empregou o mapeamento geoambiental para interpretar os atrativos naturais presentes na região estudada.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0fab3888bca6b2848f29c86a63deb5fb"
+      }
+    ]
+  },
+  {
+    "cidade": "Janiópolis",
+    "leitura_cidade": "Segundo o registro do IBGE, Janiópolis originou-se do povoado e distrito de Pinhalzinho, subordinado a Campo Mourão, sendo elevado à categoria de município em 1961 com território desmembrado de Campo Mourão, Moreira Sales e Goio-Erê. No campo agropecuário, a pesquisa de Gerson Ney de Oliveira Vianna (2013) investigou em Janiópolis protocolos de sincronização de estro e inseminação artificial em 150 vacas da raça Nelore entre 2007 e 2008.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma o desmembramento territorial relatado pelo IBGE e a pecuária estudada por Vianna retratam a história e a economia rural de Janiópolis?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Janiópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE descreve que o antigo povoado de Pinhalzinho foi elevado a distrito em dezembro de 1960, subordinado a Campo Mourão. Pela lei estadual nº 4450, de 20 de outubro de 1961, passou à categoria de município com a denominação de Janiópolis, desmembrado de Campo Mourão, Moreira Sales e Goio-Erê, sendo instalado em novembro de 1962. Na formação administrativa, o município contou inicialmente com os distritos de Janiópolis e Barreirinho d'Oeste, este último renomeado Arapuan em 1967.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/janiopolis.pdf"
+      },
+      {
+        "cr": "Vianna, Gerson Ney de Oliveira. Sincronização do estro mediante utilização de acetato de medroxiprogesterona, gonadotrofina coriônica equina, benzoato de estradiol e desmame interrompido no puerpério de vacas da raça Nelore (2013). UFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Vianna (2013) comparou dois métodos de sincronização de estro em 150 vacas da raça Nelore no município de Janiópolis, Paraná, entre junho de 2007 e janeiro de 2008. O experimento avaliou dois protocolos distintos no período pós-parto envolvendo dispositivos vaginais com progesterona, aplicação de gonadotrofina coriônica equina (eCG) e separação temporária dos bezerros por 48 horas. No segundo grupo, o protocolo incluiu ainda a aplicação de benzoato de estradiol no retorno dos bezerros para observação e inseminação artificial.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_917b51dd07803e1ee102976b7e2e8509"
+      }
+    ]
+  },
+  {
+    "cidade": "Japurá",
+    "leitura_cidade": "Segundo o histórico do IBGE, a área de Japurá foi desbravada pela Companhia Melhoramentos Norte do Paraná, que demarcou o patrimônio em fins de 1953 e recebeu os primeiros moradores, seguidos por famílias de origem italiana, espanhola e japonesa. Não houve outros estudos sobre o município paranaense entre os candidatos aproveitáveis, pois as demais referências tratavam de homônimos no Amazonas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para Japurá (PR): há apenas 1 trabalho aproveitável de escopo municipal (histórico do IBGE). Os dois candidatos da BDTD (Oliveira, 2025 e Silva, 2021) tratam do rio Japurá e do município de Japurá no estado do Amazonas e foram descartados por serem homônimos de outro estado."
+    ],
+    "pergunta_estudo": "Qual foi o papel da Companhia Melhoramentos Norte do Paraná e das famílias de imigrantes na fundação de Japurá?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Japurá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o histórico do IBGE, o plano de fundação do povoado foi elaborado pela Companhia Melhoramentos Norte do Paraná, que mediu e demarcou a área do patrimônio no final de 1953. Os primeiros povoadores citados foram Irineu Batista Câmara, Eurico G. Berbert e Hermenegildo Lanaro, seguidos pela chegada de moradores de origem italiana, espanhola e japonesa. Inicialmente ligado ao distrito de Cianorte, no município de Araruna, o local recebeu o nome em homenagem ao Barão de Japurá e foi elevado a município em 1961, com instalação em 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japura.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Lobato",
+    "leitura_cidade": "Segundo o IBGE, Lobato formou-se em terras roxas do norte paranaense durante o ciclo cafeeiro a partir de 1948, quando pioneiros vindos de São Paulo se estabeleceram na região e escolheram o nome do futuro município em homenagem ao escritor Monteiro Lobato. No campo ambiental e agrícola, Roney Berti de Oliveira (2011) analisou atributos dos solos por meio de suas respostas espectrais em uma área agrícola de Lobato marcada por um grande remanescente de floresta semidecidual cercado pelo cultivo intensivo de cana-de-açúcar.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a passagem da cafeicultura descrita pelo IBGE para o cultivo de cana-de-açúcar observado por Oliveira ajuda a entender a transformação da paisagem e dos solos de Lobato?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Lobato (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE relata que o município de Lobato está situado em área de terras roxas do norte paranaense, onde o ciclo cafeeiro atraiu migrantes de várias partes do país. Os primeiros moradores chegaram em 1948, quando a área ainda pertencia a Arapongas, destacando-se os pioneiros paulistas Ildefonso Martins Portelinha, Haride Cavalete e Oscar Coutrin Ribeiro. Após integrar o município de Astorga em 1951, a localidade teve rápido crescimento e foi elevada diretamente a município pela lei estadual nº 2804, de julho de 1956, sendo instalada em dezembro do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lobato.pdf"
+      },
+      {
+        "cr": "Oliveira, Roney Berti de. Avaliação de atributos dos solos a partir da análise das suas respostas espectrais (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Oliveira (2011) utilizou a resposta espectral de solos para caracterizar, discriminar e quantificar seus atributos em uma área agrícola situada no município de Lobato, no noroeste do Paraná. Conforme o resumo, parte da área estudada apresenta um grande remanescente de floresta semidecidual, atualmente cercado por terras destinadas basicamente ao cultivo intensivo de cana-de-açúcar. Amostras de solo foram coletadas em duas profundidades em malha com pontos distantes 500 metros entre si, com apoio de GPS, para análises físicas, químicas e espectrorradiométricas.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_8d362931bd8e0207ceacff604722ae06"
+      }
+    ]
+  },
+  {
+    "cidade": "Luiziana",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Luiziana foi criada como distrito de Campo Mourão em 1965 e alcançou autonomia municipal em 1987, com instalação em 1989. As pesquisas acadêmicas também investigam o território em diferentes frentes: Larissa Fernanda Vieira Martins (2010) inventariou a arborização viária da cidade, identificando 3.030 árvores de 65 espécies com predomínio de quatro espécies principais, enquanto Rafael Petineli (2024) conduziu experimentos com fontes e doses de enxofre no cultivo de soja em Latossolos argilosos de diferentes regiões edafoclimáticas do Paraná, abrangendo a região de que Luiziana faz parte, além de Londrina e Ponta Grossa.",
+    "pendencias": [],
+    "pergunta_estudo": "O que o inventário da arborização urbana feito por Martins e os estudos sobre manejo do solo na soja de Petineli revelam sobre o ambiente urbano e rural de Luiziana?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Martins, Larissa Fernanda Vieira. Análise da arborização de acompanhamento viário em uma cidade de pequeno porte : Luiziana, Paraná (2010). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Vias urbanas de Luiziana (arborização viária)",
+        "s": "pronto",
+        "tx": "O estudo de Martins (2010) realizou o inventário qualitativo e quantitativo da arborização de acompanhamento viário em Luiziana, então com 4.350 habitantes no noroeste paranaense. Os levantamentos em campo identificaram 3.030 indivíduos distribuídos em 65 espécies, apontando boa distribuição espacial das árvores, porém baixa diversidade específica. Quatro espécies — Ligustro, Chorão, Sibipiruna e Murta — concentravam 72,15% do total de árvores registradas na área urbana.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_171bc8ac5870ac503545837ac0a4737a"
+      },
+      {
+        "cr": "IBGE. Luiziana (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo a documentação territorial do IBGE, o distrito de Luiziana foi criado pela lei estadual nº 5162, de 21 de fevereiro de 1965, permanecendo subordinado ao município de Campo Mourão até a década de 1980. A elevação à categoria de município ocorreu pela lei estadual nº 8549, de 25 de setembro de 1987, com desmembramento de Campo Mourão. Constituído apenas pelo distrito sede, o município foi oficialmente instalado em 1º de janeiro de 1989.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/luiziana.pdf"
+      },
+      {
+        "cr": "Petineli, Rafael. Efeito de fontes e doses de enxofre na soja cultivada em três condições edafoclimáticas do estado do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "este trabalho teve como objetivo avaliar o efeito da aplicação no solo de diferentes fontes e doses de S no desenvolvimento e produção da soja em diferentes regiões edafoclimáticas Os experimentos foram conduzidos nos municípios de Londrina, Luiziana e Ponta Grossa, no Estado do Paraná em áreas de Latossolos com textura argilosa",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Três regiões edafoclimáticas do estado do Paraná (Londrina, Luiziana e Ponta Grossa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Petineli (2024) avaliou o efeito da aplicação de diferentes fontes e doses de enxofre no desenvolvimento e na produção da soja em diferentes condições edafoclimáticas do Paraná. Os experimentos em campo foram conduzidos nos municípios de Londrina, Luiziana e Ponta Grossa, em áreas de Latossolos com textura argilosa, durante as safras agrícolas estudadas. O trabalho comparou uma testemunha absoluta sem aplicação com três fontes de enxofre, incluindo gesso agrícola e enxofre elementar.",
+        "u": "https://repositorio.uel.br/items/c83bd387-eb02-4fce-a3d0-04e9dceb8e8c"
+      }
+    ]
+  },
+  {
+    "cidade": "Mirador",
+    "leitura_cidade": "Conforme o IBGE, os primeiros moradores de Mirador chegaram por volta de 1951 atraídos pela fertilidade das terras para o cultivo de café, recebendo a cidade esse nome por estar localizada em terreno alto de onde se avistam várias localidades. Segundo a pesquisa de Ivonete de Almeida Souza Domingues (2010), a região norte e noroeste do Paraná, da qual Mirador faz parte como área representativa de solos arenosos, destaca-se pelo cultivo de cana-de-açúcar e teve analisada a influência da variabilidade climática sobre a produtividade dessa cultura.",
+    "pendencias": [
+      "Não fechou 2 trabalhos de escopo estritamente municipal (possui 1 trabalho municipal do IBGE e 1 trabalho regional de Domingues, 2010).",
+      "Trecho de prova (Domingues, 2010): \"A atividade agrícola é essencialmente importante para o estado do Paraná, onde a região deste estudo é a porção Norte e Noroeste, representadas pelos municípios de Cambé e Mirador. Regiões estas localizadas sob solos distintos, argilosos e arenosos, respectivamente.\""
+    ],
+    "pergunta_estudo": "Por que o relevo elevado descrito pelo IBGE inspirou o nome de Mirador e como os solos arenosos citados na pesquisa de Domingues influenciam a agricultura da região?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Mirador (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que os primeiros moradores da região de Mirador chegaram por volta de 1951, atraídos pelas terras férteis propícias ao café, entre eles Gabriel Fai Ney e José Dores. Já em 1954 o povoado contava com duas casas comerciais, e seu nome deve-se ao terreno alto onde foi implantada a sede, que permite avistar várias localidades vizinhas. Criado como distrito de Paraíso do Norte em 1955, Mirador foi elevado a município pela lei estadual nº 4338, de janeiro de 1961, sendo instalado em novembro do mesmo ano.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mirador.pdf"
+      },
+      {
+        "cr": "Domingues, Ivonete de Almeida Souza. Variabilidade climática e sua influência na produtividade da cultura da cana-de-açúcar (Saccharum spp) na região norte e noroeste do Paraná (2010). USP.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "A atividade agrícola é essencialmente importante para o estado do Paraná, onde a região deste estudo é a porção Norte e Noroeste, representadas pelos municípios de Cambé e Mirador. Regiões estas localizadas sob solos distintos, argilosos e arenosos, respectivamente.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Norte e Noroeste do Paraná",
+        "s": "pronto",
+        "tx": "A tese de Domingues (2010) analisa a relação entre a variabilidade dos controles climáticos e a produtividade da cana-de-açúcar na porção Norte e Noroeste do Paraná, representadas no estudo pelos municípios de Cambé (solos argilosos) e Mirador (solos arenosos). O resumo destaca que o ciclo vegetativo da cana varia entre 12 e 18 meses e exige duas estações definidas: uma quente e úmida na fase vegetativa e outra seca ou fria na maturação. A pesquisa determinou como essa variabilidade climática regional influencia o rendimento agrícola da cultura.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_bb5f2d81f64d1ee9a84c3ba2c7215587"
+      }
+    ]
+  },
+  {
+    "cidade": "Munhoz de Melo",
+    "leitura_cidade": "Segundo a documentação do IBGE, há poucas referências históricas registradas sobre Munhoz de Melo, sabendo-se que seus primeiros habitantes se estabeleceram para cultivar café e cereais quando a área ainda integrava o município de Astorga, recebendo inicialmente o nome de Interventor Manoel Ribas até adotar a denominação atual em 1956. Não houve outros trabalhos acadêmicos disponíveis entre os candidatos fornecidos para complementar o levantamento municipal.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para Munhoz de Melo: há apenas 1 trabalho disponível para o município (histórico administrativo do IBGE)."
+    ],
+    "pergunta_estudo": "Como a economia cafeeira inicial e a mudança de nome de Interventor para Munhoz de Melo marcaram a criação do município?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Munhoz de Melo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o histórico do IBGE, o desenvolvimento inicial de Munhoz de Melo ocorreu sob a influência do cultivo do café e do comércio de terras, quando ainda pertencia a Astorga. Os primeiros moradores, como Olivério Bahls, Artur Moreira, Ricardo Daleski, Raimundo Pedro de Souza e Jorge Ricardo de Lima, dedicaram-se ao plantio de café e cereais na localidade então chamada Interventor Manoel Ribas. Em 1955 foi criado o município com o nome de Interventor, que pela Lei Estadual nº 2553, de 7 de janeiro de 1956, passou a denominar-se Munhoz de Melo em homenagem ao desembargador José Munhoz de Mello.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/munhozdemelo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Esperança",
+    "leitura_cidade": "O histórico do IBGE mostra que Nova Esperança surgiu em 1946 como o núcleo de Capelinha às margens do rio Biguá, em rota já percorrida por tropeiros, sendo implantada pela Companhia de Terras Norte do Paraná. Pesquisas acadêmicas analisam diferentes dimensões da cidade: Gilmar Aparecido Asalin (2015) examinou a inserção e a dinâmica funcional de Nova Esperança na rede urbana de Maringá, Ana Lúcia Kraiewski (2017) estudou a política municipal de segurança alimentar e nutricional entre 2013 e 2016, e Joaquim Francisco dos Santos Neto (2008) investigou o ensino de literatura e as preferências de leitura de estudantes em uma escola local.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira Nova Esperança passou de um pequeno pouso de tropeiros conhecido como Capelinha a um polo dinâmico na rede urbana de Maringá?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "Asalin, Gilmar Aparecido. Gênese e dinâmica de três cidades na rede urbana de Maringá : Paranavaí, Nova Esperança e Nova Aliança do Ivaí (2015). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese de Asalin (2015) analisou a gênese e a dinâmica funcional de três cidades — Paranavaí, Nova Esperança e Nova Aliança do Ivaí — no contexto da rede urbana de Maringá. O estudo buscou compreender os processos de transformação dessas cidades em diferentes momentos e como elas alteraram suas características e sua inserção na rede urbana regional. A pesquisa interpreta essas mudanças como reflexo da divisão territorial do trabalho e das trajetórias particulares que conferem singularidades a cada centro urbano.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a"
+      },
+      {
+        "cr": "Kraiewski, Ana Lúcia. Caracterizando a política de segurança alimentar e nutricional : uma análise a partir da experiência no município de Nova Esperança - PR (2017). UEM.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa de Kraiewski (2017) analisou a política pública de Segurança Alimentar e Nutricional (SAN) a partir da experiência do município de Nova Esperança entre 2013 e 2016. O estudo considerou a perspectiva das secretarias municipais de Assistência Social, Educação e Saúde para caracterizar como essas ações são executadas localmente. Foram observadas especificidades como o modelo de gestão, o grau de prioridade dado pelas secretarias, a atuação de movimentos sociais, os indicadores de pobreza e as características da produção de alimentos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ab3e47ed4066cca8b82103b09d419843"
+      },
+      {
+        "cr": "Santos Neto, Joaquim Francisco dos. O que querem os jovens na escola? Estudo de caso sobre preferências de leitura (2008). UEM.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho de Santos Neto (2008) apresenta um estudo de caso sobre o ensino de literatura a partir das preferências de leitura de um grupo de catorze estudantes do primeiro ano do ensino médio de uma escola particular em Nova Esperança, PR. A investigação buscou analisar o gosto dos leitores e suas respostas às práticas de ensino da disciplina por meio do estímulo à predisposição interna pelos textos literários. A análise quantitativa e qualitativa partiu da valorização do contexto histórico, social e cultural na formação do horizonte estético dos jovens.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b86be896e9299cad509f1ce3dc9b61e4"
+      },
+      {
+        "cr": "IBGE. Nova Esperança (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o IBGE, Nova Esperança está entre as cidades fundadas pela Companhia de Terras Norte do Paraná em uma região antes percorrida por tropeiros vindos de São Paulo e Mato Grosso rumo aos Campos de Guarapuava e Palmas. A construção de uma capela coberta com folhas de zinco às margens do rio Biguá deu origem ao nome Capelinha, onde o patrimônio começou a ser formado em 1946 com a chegada de José Xavier de Barros e esposa, que montaram uma hospedaria para tropeiros e boiadeiros. Com a instalação da primeira serraria pela família Fabrini em 1947 e rápido crescimento, o núcleo foi elevado diretamente a município cinco anos depois como Nova Esperança.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaesperanca.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Ourizona",
+    "leitura_cidade": "Segundo o IBGE, as terras de Ourizona pertenciam à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947 e passaram a ser colonizadas em 1948 por Nicolau Nasser e Hemergildo Calvo, surgindo o nome da fazenda Ourizona da junção de \"ouro\" e \"zona\" em referência ao café considerado ouro verde. Em estudo agrícola realizado em um pomar citrícola do município, Franklin Behlau (2006) analisou o progresso do cancro cítrico em laranja 'Pêra' sob proteção química cúprica e controle cultural com quebra-vento.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a origem ligada ao café descrita pelo IBGE se relaciona com outras atividades agrícolas estudadas em Ourizona, como a citricultura pesquisada por Behlau?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Ourizona (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que a área de Ourizona pertenceu à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947, tendo sua colonização efetivada a partir de 1948 com a venda de terras a Nicolau Nasser e Hemergildo Calvo. Nasser adquiriu 300 alqueires na gleba Condor, implantou lavouras de café e deu à sua fazenda o nome Ourizona — unindo \"ouro\" e \"zona\" em alusão ao café como ouro verde —, passando a vender lotes urbanos e rurais. Na porção mais baixa, Hemergildo Calvo comprou 500 alqueires e associou-se mais tarde a Lázaro de Lima, doando os pioneiros terrenos para escolas, praças e estádio.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ourizona.pdf"
+      },
+      {
+        "cr": "Behlau, Franklin. Epidemiologia do cancro cítrico (Xanthomonas axonopodis pv. citri) em laranja 'Pêra' (Citrus sinensis) sob condições de controle químico e cultural (2006). USP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação de Behlau (2006) foi instalada em um pomar citrícola no município de Ourizona, no noroeste do Paraná, para estudar o progresso em campo do cancro cítrico em laranja 'Pêra'. O trabalho avaliou medidas alternativas de manejo importantes para áreas onde a erradicação de plantas não é o principal método de controle, como ocorre no Paraná. Foram analisados os efeitos da proteção química das plantas com produto cúprico e do controle cultural por meio de quebra-vento sobre a doença e sobre a produção.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_7c654e7dac726e9b4bf4ef08256045d4"
+      }
+    ]
+  },
+  {
+    "cidade": "Paraíso do Norte",
+    "leitura_cidade": "Segundo o registro do IBGE, Paraíso do Norte foi fundado no fim de 1949 pelo engenheiro civil Leôncio de Oliveira Cunha na Gleba Pacheco, região de Paranavaí, recebendo esse nome pela fertilidade das terras e crescendo rapidamente com migrantes de São Paulo, Minas Gerais e outros estados até alcançar a autonomia municipal em 1954. Não foram fornecidas outras pesquisas acadêmicas sobre o município para ampliar o levantamento.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para Paraíso do Norte: há apenas 1 trabalho disponível para o município (histórico administrativo do IBGE)."
+    ],
+    "pergunta_estudo": "Como o planejamento da Gleba Pacheco pelo engenheiro Leôncio de Oliveira Cunha impulsionou a rápida ocupação e emancipação de Paraíso do Norte?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Paraíso do Norte (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o histórico do IBGE, no final de 1949 o engenheiro civil Leôncio de Oliveira Cunha adquiriu as terras da Gleba Pacheco, na região de Paranavaí, realizou o levantamento topográfico e fundou o patrimônio de Paraíso do Norte, nome escolhido devido à exuberância e fertilidade do solo. Entre os primeiros moradores estiveram José Gonçalves da Silva, Alcides Fernandes Godói e José Tomaz, surgindo em 1951 a primeira casa comercial e uma farmácia, enquanto compradores de São Paulo, Minas Gerais e outros estados adquiriam datas e sítios. Elevado a distrito em 1953, o patrimônio tornou-se município em novembro de 1954 pela lei estadual nº 253, desmembrado de Paranavaí e instalado em 1955.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paraisodonorte.pdf"
+      }
+    ]
+  }
+]

@@ -1,8 +1,8 @@
 {
-  "versao": "Rede de 219 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 247 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 209,
-    "cidadesRegionais": 10,
+    "cidades": 234,
+    "cidadesRegionais": 13,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108
@@ -66,7 +66,9 @@
         "Terra Rica",
         "Nova Aliança do Ivaí",
         "São Carlos do Ivaí",
-        "Tamboara"
+        "Tamboara",
+        "Cruzeiro do Sul",
+        "Inajá"
       ]
     },
     {
@@ -79,7 +81,11 @@
         "Altônia",
         "São Jorge do Patrocínio",
         "Alto Paraíso",
-        "Xambrê"
+        "Xambrê",
+        "Brasilândia do Sul",
+        "Esperança Nova",
+        "Francisco Alves",
+        "Iporã"
       ]
     },
     {
@@ -130,7 +136,11 @@
         "Rondon",
         "São Tomé",
         "Jussara",
-        "Tuneiras do Oeste"
+        "Tuneiras do Oeste",
+        "Tapejara",
+        "Cidade Gaúcha",
+        "Guaporema",
+        "Indianópolis"
       ]
     },
     {
@@ -151,7 +161,12 @@
         "Campina da Lagoa",
         "Juranda",
         "Corumbataí do Sul",
-        "Moreira Sales"
+        "Moreira Sales",
+        "Iretama",
+        "Janiópolis",
+        "Luiziana",
+        "Quinta do Sol",
+        "Terra Boa"
       ]
     },
     {
@@ -169,7 +184,19 @@
         "Nossa Senhora das Graças",
         "Astorga",
         "Mandaguaçu",
-        "Itaguajé"
+        "Itaguajé",
+        "Iguaraçu",
+        "Ivatuba",
+        "Jardim Olinda",
+        "Santa Fé",
+        "Colorado",
+        "Doutor Camargo",
+        "Floraí",
+        "Flórida",
+        "Lobato",
+        "Nova Esperança",
+        "Ourizona",
+        "Paranacity"
       ]
     },
     {
@@ -184,7 +211,8 @@
         "Diamante do Norte",
         "Querência do Norte",
         "Santa Cruz de Monte Castelo",
-        "Santa Isabel do Ivaí"
+        "Santa Isabel do Ivaí",
+        "Santa Mônica"
       ]
     },
     {
@@ -713,7 +741,34 @@
       "trabalhos": 14
     },
     {
+      "nome": "Iretama",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Janiópolis",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Juranda",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Luiziana",
       "eixo": 3,
       "papel": "parada",
       "fase": "Depois",
@@ -747,6 +802,24 @@
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 2
+    },
+    {
+      "nome": "Quinta do Sol",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Terra Boa",
+      "eixo": 3,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Ubiratã",
@@ -1101,6 +1174,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Colorado",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Congonhinhas",
       "eixo": 5,
       "papel": "parada",
@@ -1119,6 +1201,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Doutor Camargo",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Figueira",
       "eixo": 5,
       "papel": "parada",
@@ -1128,11 +1219,38 @@
       "trabalhos": 4
     },
     {
+      "nome": "Floraí",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Flórida",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Guaraci",
       "eixo": 5,
       "papel": "parada",
       "fase": "Depois",
       "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Iguaraçu",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
     },
@@ -1154,6 +1272,15 @@
       "territorio": "Norte Pioneiro",
       "noMapa": false,
       "trabalhos": 4
+    },
+    {
+      "nome": "Ivatuba",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Jaboti",
@@ -1183,6 +1310,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Jardim Olinda",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Jataizinho",
       "eixo": 5,
       "papel": "parada",
@@ -1190,6 +1326,15 @@
       "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 5
+    },
+    {
+      "nome": "Lobato",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Lupionópolis",
@@ -1248,6 +1393,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Nova Esperança",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
       "nome": "Nova Santa Bárbara",
       "eixo": 5,
       "papel": "parada",
@@ -1266,6 +1420,15 @@
       "trabalhos": 3
     },
     {
+      "nome": "Ourizona",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Paiçandu",
       "eixo": 5,
       "papel": "parada",
@@ -1273,6 +1436,15 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 9
+    },
+    {
+      "nome": "Paranacity",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 3
     },
     {
       "nome": "Pinhalão",
@@ -1362,6 +1534,15 @@
       "papel": "parada",
       "fase": "Depois",
       "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Santa Fé",
+      "eixo": 5,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
     },
@@ -2080,6 +2261,24 @@
       "trabalhos": 5
     },
     {
+      "nome": "Brasilândia do Sul",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Cidade Gaúcha",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Cruzeiro do Oeste",
       "eixo": 8,
       "papel": "parada",
@@ -2087,6 +2286,15 @@
       "territorio": "Caminho das Águas",
       "noMapa": true,
       "trabalhos": 5
+    },
+    {
+      "nome": "Cruzeiro do Sul",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": false,
+      "trabalhos": 2
     },
     {
       "nome": "Diamante do Norte",
@@ -2098,6 +2306,34 @@
       "trabalhos": 2
     },
     {
+      "nome": "Esperança Nova",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Francisco Alves",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Guaporema",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
       "nome": "Icaraíma",
       "eixo": 8,
       "papel": "parada",
@@ -2105,6 +2341,34 @@
       "territorio": "Caminho das Águas",
       "noMapa": true,
       "trabalhos": 2
+    },
+    {
+      "nome": "Inajá",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Indianópolis",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Iporã",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Jussara",
@@ -2179,6 +2443,16 @@
       "trabalhos": 3
     },
     {
+      "nome": "Santa Mônica",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
       "nome": "São Carlos do Ivaí",
       "eixo": 8,
       "papel": "parada",
@@ -2222,6 +2496,15 @@
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 3
+    },
+    {
+      "nome": "Tapejara",
+      "eixo": 8,
+      "papel": "parada",
+      "fase": "Depois",
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 4
     },
     {
       "nome": "Terra Rica",

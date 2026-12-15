@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Cruzeiro do Sul",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Doutor Camargo",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Floraí",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Floresta",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Flórida",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Guaporema",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Inajá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Indianópolis",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Cianorte"
+  },
+  {
+    "cidade": "Itambé",
+    "eixo": 5,
+    "territorio": "Encantos dos Ipês",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Maringá"
+  },
+  {
+    "cidade": "Itaúna do Sul",
+    "eixo": 8,
+    "territorio": "Encontro das Águas e Biomas",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Loanda"
+  }
+]
