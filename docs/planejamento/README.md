@@ -28,7 +28,7 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados)** | #55 |
 | 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
 | 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **planejada (15/12/2026)** | este PR |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 decididas; D11 em formalização jurídica; D12 aberta** | #53 |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais** | #77 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos** | #73, #75 |
@@ -47,7 +47,7 @@ Para saber o que pode rodar junto, veja a tabela "Quem mexe em quê" na frente 1
 
 ### Daqui em diante (15/12/2026)
 
-7. Frente 13, na ordem do próprio arquivo: primeiro revisão e pesquisa (só leitura), depois os PRs de dados um por vez, depois o código, quando a higiene terminar. O passo que muda o nível das cidades espera a D12.
+7. Frente 13, na ordem do próprio arquivo: primeiro revisão e pesquisa (só leitura), depois os PRs de dados um por vez, depois o código, quando a higiene terminar. O passo que muda o nível das cidades segue a D12, decidida em 15/12/2026.
 
 ## Decisões que são do Guilherme
 
@@ -101,6 +101,6 @@ Leitura dos dados depois das ondas 2 a 8, a pedido do Guilherme (*"na perspectiv
 
 - **Frente 13 nova**: qualidade dos dados. A cobertura está boa; o trabalho agora é a precisão (98 cidades principais com uma só pesquisa própria, 493 `pronto` sem escopo, 23 links que não levam ao trabalho, 24 frases com gênero adivinhado, 115 leituras que abrem com o IBGE, restos de `fase` e `papel`).
 - **Listas para conferir** em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/).
-- **D12 aberta**: o que fazer com cidade principal que perder a base na revisão.
+- **D12**: o que fazer com cidade principal que perder a base na revisão. Decidida às 9h04: *"Segundo nível ou sai"*.
 - **Norte**: os números do dia saíram do glossário e ficam só em `00-estado-atual.md`.
 

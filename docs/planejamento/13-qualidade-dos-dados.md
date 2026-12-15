@@ -95,7 +95,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
    Documento de prefeitura entra como `complementar`, nunca como pesquisa. O que for achado entra pelo integrador, como numa onda.
 5. **Escopo dos 493 `pronto` antigos (lista 2a).** Classificar cada um como `municipio` ou `regiao` pela regra de [01b](01b-segundo-nivel.md): é `municipio` quando o objeto é a cidade, e `regiao` quando o objeto é uma área maior que cita a cidade pelo nome no texto. Lotes por eixo, de 50 a 80 trabalhos, com o mesmo registro do passo 3.
 6. **Vereditos das listas 2b e 2c.** A lista 2b tem 87 entradas e a 2c tem 146, sem sobreposição. Livro ou estudo estadual usado em várias cidades vira `regiao` onde cita a cidade no texto, e `complementar` onde não cita. Estudo feito na cidade, mas cujo título não a nomeia, continua `municipio`, depois de conferido no trabalho. Começar pelas cidades da lista 1, onde um veredito errado muda o nível da cidade.
-7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, linhas 304 a 320) em todas as cidades. A cidade que deixar de fechar o nível principal segue a decisão **D12**. Até o Guilherme decidir a D12, nenhuma cidade muda de nível (regra 23): o resultado fica registrado em `trabalho/qualidade/consequencias.csv`.
+7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, linhas 304 a 320) em todas as cidades. A cidade que deixar de fechar o nível principal segue a **D12, decidida em 15/12/2026** (*"Segundo nível ou sai"*): passa ao segundo nível se fechar o critério de [01b](01b-segundo-nivel.md); se não fechar, sai da rede e entra em `dados/sem-pesquisa-suficiente.csv`, com o motivo, até uma onda nova achar pesquisa. Registrar cada mudança em `trabalho/qualidade/consequencias.csv` (cidade, nível antes, nível depois, motivo, data) e aplicar num PR de dados só para isso, depois que os passos 3 e 4 tiverem rodado para a cidade: ninguém sai da rede antes da busca do segundo trabalho.
 
 ### C. Links
 
@@ -139,14 +139,14 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 
 1. Passos 3, 4 e 8, em paralelo: só leitura e pesquisa, nada que mexa em código.
 2. Passos 5, 6, 10, 11 e 12, um PR de dados por vez (regra 20).
-3. Passo 7, com a D12 decidida.
+3. Passo 7 (D12 decidida em 15/12/2026).
 4. Passos 1, 2, 13, 14, 15 e 15b, depois da higiene do código.
 5. Passos 17 a 19.
 6. Passos 20 e 21, sempre.
 
 ## Riscos
 
-- **A revisão pode tirar cidades da rede.** Das 98 cidades, 67 não têm reserva regional: se o único trabalho próprio cair, elas não fecham nem o segundo nível. É por isso que existe a D12 e que o passo 4 roda junto com o passo 3, e não depois.
+- **A revisão pode tirar cidades da rede.** Das 98 cidades, 67 não têm reserva regional: se o único trabalho próprio cair, elas não fecham nem o segundo nível. A D12 aceita esse custo: quem não fecha nenhum nível sai da rede. Por isso o passo 4 roda junto com o passo 3, e nenhuma cidade sai antes da busca do segundo trabalho.
 - **Confirmar sem ler.** O registro exige o trecho ou a página lida, e um em cada três vereditos passa por um segundo agente.
 - **Reescrita que muda fato.** Cada frase reescrita mantém a mesma fonte; quem revisa o PR compara frase a frase (modelo [checklist-pr.md](modelos/checklist-pr.md)).
 - **Conflito com a higiene do código.** Os passos de código esperam. Os de dados seguem a regra 20.
@@ -156,7 +156,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 
 - Frente 12: o integrador, as guardas e a medição de links.
 - Frente 01b: a regra do que é região.
-- Decisão D12, para o passo 7.
+- Decisão D12 (decidida em 15/12/2026), para o passo 7.
 - Fim da higiene do código, para os passos 1, 2, 13, 14 e 15.
 
 ## Como conferir no ar
