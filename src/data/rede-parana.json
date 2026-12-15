@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1959,
-    "vinculos": 2190,
-    "pronto": 1376,
-    "pesquisas": 1566,
-    "obrasPronto": 1301
+    "trabalhos": 1960,
+    "vinculos": 2191,
+    "pronto": 1377,
+    "pesquisas": 1567,
+    "obrasPronto": 1302
   },
   "eixos": [
     {
@@ -839,7 +839,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Juranda",
