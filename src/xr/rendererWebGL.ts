@@ -87,6 +87,7 @@ export interface CallbacksRendererXR {
   ) => void;
   onGazeAtivarHotspot: (hotspot: HotspotXR, emWebXR: boolean) => void;
   onSessaoWebXRMudou: (ativa: boolean) => void;
+  onContextoPerdidoDefinitivo?: () => void;
 }
 
 interface MeshGPU {
@@ -443,6 +444,7 @@ export class RendererWebGLXR {
   private cargaSeq = 0;
   private destruido = false;
   private contextoPerdido = false;
+  private contextLostTimer: number | null = null;
   private contextLostHandler: ((ev: Event) => void) | null = null;
   private contextRestoredHandler: ((ev: Event) => void) | null = null;
 
@@ -487,8 +489,19 @@ export class RendererWebGLXR {
         this.rafId = null;
       }
       this.callbacks.onStatusCarregamento('erro', 'Contexto WebGL pausado pelo sistema. Aguardando restauração…');
+      if (this.contextLostTimer !== null) window.clearTimeout(this.contextLostTimer);
+      this.contextLostTimer = window.setTimeout(() => {
+        this.contextLostTimer = null;
+        if (!this.destruido && this.contextoPerdido) {
+          this.callbacks.onContextoPerdidoDefinitivo?.();
+        }
+      }, 1500);
     };
     this.contextRestoredHandler = () => {
+      if (this.contextLostTimer !== null) {
+        window.clearTimeout(this.contextLostTimer);
+        this.contextLostTimer = null;
+      }
       if (this.destruido || !this.gl) return;
       this.contextoPerdido = false;
       if (this.inicializarRecursosGPU() && this.vistaAtual) {
@@ -1562,6 +1575,10 @@ export class RendererWebGLXR {
     if (this.rafId !== null) {
       window.cancelAnimationFrame(this.rafId);
       this.rafId = null;
+    }
+    if (this.contextLostTimer !== null) {
+      window.clearTimeout(this.contextLostTimer);
+      this.contextLostTimer = null;
     }
     if (this.xrSession) {
       void this.xrSession.end().catch(() => {});

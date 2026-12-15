@@ -6,7 +6,8 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { gerarIndiceBusca, montarIndiceBusca } from '../scripts/indice-busca.mjs';
-import { buscarNoIndice, sugerirMunicipiosProximos } from '../src/lib/buscaMotor.ts';
+import { buscarNoIndice, hrefBuscaSeguro, sugerirMunicipiosProximos } from '../src/lib/buscaMotor.ts';
+import { safePushState, safeReplaceState } from '../src/lib/destino.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -62,4 +63,34 @@ test('Frente 08: busca tolerante a acento ("sao jose" e "foz") e sugestões úte
   assert.equal(rInexistente.total, 0);
   const sug = sugerirMunicipiosProximos(municipios, 'curitibba', 3);
   assert.ok(sug.some((s) => s.nome === 'Curitiba'), 'Sugestão de busca vazia deve apontar Curitiba');
+});
+
+test('H3: hrefBuscaSeguro rejeita esquemas externos/relativos e safeReplaceState suporta SecurityError da History API', () => {
+  assert.equal(hrefBuscaSeguro('/te-amo-parana/cidade/curitiba/', '/te-amo-parana'), '/te-amo-parana/cidade/curitiba/');
+  assert.equal(hrefBuscaSeguro('/te-amo-parana/?lugar=foz-cataratas-iguacu', '/te-amo-parana'), '/te-amo-parana/?lugar=foz-cataratas-iguacu');
+  assert.equal(hrefBuscaSeguro('javascript:alert(1)', '/te-amo-parana'), null);
+  assert.equal(hrefBuscaSeguro('https://evil.example/te-amo-parana/', '/te-amo-parana'), null);
+  assert.equal(hrefBuscaSeguro('//evil.example/te-amo-parana/', '/te-amo-parana'), null);
+  assert.equal(hrefBuscaSeguro('/te-amo-parana/../fora/', '/te-amo-parana'), null);
+  assert.equal(hrefBuscaSeguro('/outro-caminho/', '/te-amo-parana'), null);
+
+  const histAntigo = globalThis.history;
+  try {
+    Object.defineProperty(globalThis, 'history', {
+      configurable: true,
+      value: {
+        replaceState() {
+          throw new Error('SecurityError: quota exceeded');
+        },
+        pushState() {
+          throw new Error('SecurityError: quota exceeded');
+        },
+      },
+    });
+    assert.doesNotThrow(() => safeReplaceState(null, '/te-amo-parana/'));
+    assert.doesNotThrow(() => safePushState(null, '/te-amo-parana/'));
+  } finally {
+    if (histAntigo === undefined) delete globalThis.history;
+    else Object.defineProperty(globalThis, 'history', { configurable: true, value: histAntigo });
+  }
 });

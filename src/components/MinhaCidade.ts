@@ -89,6 +89,6 @@ export function mostrarCidades(
   select.onchange = render;
   input.oninput = () => filtrar();
   filtrar(id || padrao);
-  d.showModal();
+  if (!d.open) d.showModal();
   d.scrollTop = 0;
 }

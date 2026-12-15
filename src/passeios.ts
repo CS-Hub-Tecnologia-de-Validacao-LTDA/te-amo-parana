@@ -1,6 +1,7 @@
 import { normalizar, ultimaParada } from './lib/viagem';
 import { memoriaDaFicha } from './lib/memoria';
-import { carregarPassaporte } from './lib/passaporte';
+import { carregarPassaporte, CHAVE_PASSAPORTE } from './lib/passaporte';
+import { safeReplaceState } from './lib/destino';
 import { safeStorageGet } from './lib/html';
 
 const chave = (id: string) => 'te-amo:passeio:v1:' + id;
@@ -75,7 +76,9 @@ export function montarPasseios(el: HTMLElement) {
     });
     atualizar();
     window.addEventListener('pageshow',atualizar);
-    window.addEventListener('storage',atualizar);
+    window.addEventListener('storage',(ev)=>{
+      if (ev.key === null || ev.key === CHAVE_PASSAPORTE || ev.key === chave(id) || ev.key.startsWith('te-amo:continuar:v1')) atualizar();
+    });
     return;
   }
   const form = el.querySelector<HTMLElement>('.bil-filtro')!;
@@ -108,7 +111,7 @@ export function montarPasseios(el: HTMLElement) {
   };
   opcoes.forEach(b=>b.addEventListener('click',()=>{
     ativo=b;
-    history.replaceState(history.state,'',location.pathname+location.search+fragmento(b));
+    safeReplaceState(history.state, location.pathname+location.search+fragmento(b));
     filtrar();
   }));
   window.addEventListener('hashchange',()=>{ativo=peloEndereco();filtrar();});
@@ -116,5 +119,7 @@ export function montarPasseios(el: HTMLElement) {
   form.hidden=false;
   filtrar();
   window.addEventListener('pageshow',filtrar);
-  window.addEventListener('storage',filtrar);
+  window.addEventListener('storage',(ev)=>{
+    if (ev.key === null || ev.key.startsWith('te-amo:passeio:v1:')) filtrar();
+  });
 }

@@ -1,6 +1,6 @@
 import { montarRetomada } from './lib/viagem';
 import { tentarRecarregarPorNovaVersao } from './lib/chunkRecovery';
-import { abreAtlas, lerEndereco } from './lib/destino';
+import { abreAtlas, lerEndereco, safeReplaceState } from './lib/destino';
 import { BASE, semBase } from './lib/rotas';
 import { registrarUsoNcs } from './lib/usoNcs';
 import '@fontsource/fraunces/latin-700.css';
@@ -46,7 +46,7 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
     const contexto = item && JSON.parse(item);
     if (contexto?.destino === location.href && typeof contexto.painel?.busca === 'string'
         && ['explorar', 'roteiros'].includes(contexto.painel.aba))
-      history.replaceState({ ...history.state, painel: contexto.painel }, '');
+      safeReplaceState({ ...history.state, painel: contexto.painel });
   } catch { /* a ficha continua acessível */ }
   if (!document.querySelector('base')) {
     const base = document.createElement('base');

@@ -54,7 +54,9 @@ export function montarRetomada(bloco: HTMLElement) {
   };
   atualizar();
   window.addEventListener('pageshow', atualizar);
-  window.addEventListener('storage', atualizar);
+  window.addEventListener('storage', (ev) => {
+    if (ev.key === null || ev.key === chave || ev.key.startsWith(chave + ':')) atualizar();
+  });
 }
 
 const rotas = new Map<string, string[]>(Object.entries(percursos));

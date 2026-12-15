@@ -28,7 +28,7 @@ interface FotoPostalCandidata {
   licenca: string;
 }
 
-const cacheImagens = new Map<string, HTMLImageElement | null>();
+const cacheImagens = new Map<string, HTMLImageElement>();
 const sequenciaRender = new WeakMap<HTMLCanvasElement, number>();
 
 function criarPrng(semente: number): () => number {
@@ -43,7 +43,8 @@ function criarPrng(semente: number): () => number {
 }
 
 function carregarImagem(src: string): Promise<HTMLImageElement | null> {
-  if (cacheImagens.has(src)) return Promise.resolve(cacheImagens.get(src) || null);
+  const cached = cacheImagens.get(src);
+  if (cached) return Promise.resolve(cached);
   return new Promise((resolve) => {
     const img = new Image();
     img.decoding = 'async';
@@ -52,7 +53,7 @@ function carregarImagem(src: string): Promise<HTMLImageElement | null> {
       resolve(img);
     };
     img.onerror = () => {
-      cacheImagens.set(src, null);
+      // Não fixa cache negativo permanente para permitir nova tentativa após reconexão
       resolve(null);
     };
     img.src = src;
