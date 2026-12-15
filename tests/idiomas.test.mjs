@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import test from 'node:test';
-import { carregarTraducoes, hashCamposTexto } from '../scripts/idiomas.mjs';
+import { carregarTraducoes, gerarPaginasIdiomas, hashCamposTexto } from '../scripts/idiomas.mjs';
 
 const PROIBIDAS_3_IDIOMAS =
   /\b(auditoria|auditad[oa]s?|certifica[çc][ãa]o\s+de\s+conformidade|assegura[çc][ãa]o\s+independente|verificad[oa]s?|cidade-dormit[óo]rio|audit|audited|auditing|compliance\s+certification|independent\s+assurance|verified|dormitory\s+town|bedroom\s+community|auditor[íi]a|certificaci[óo]n\s+de\s+conformidad|aseguramiento\s+independiente|ciudad\s+dormitorio)\b/i;
@@ -69,8 +71,95 @@ test('Frente 05: as 14 rotas estaduais têm traduções EN e ES completas, hashO
       for (const c of camposObr) {
         assert.ok(typeof tr[c] === 'string' && tr[c].trim().length > 0, `Campo ${c} vazio em ${lang}/roteiro/${id}`);
         assert.ok(!PROIBIDAS_3_IDIOMAS.test(tr[c]), `Palavra proibida (Regra 8) em ${lang}/roteiro/${id}.${c}`);
-        assert.ok(!/\b(Phase|Fase)\s+1\b/i.test(tr[c]), `Narrativa de Fase 1 em ${lang}/roteiro/${id}.${c}`);
+        assert.ok(!/\b(Phase|Fase)\s+[1-4]\b/i.test(tr[c]), `Narrativa de fases em ${lang}/roteiro/${id}.${c}`);
       }
     }
+  }
+});
+
+test('H7: gerarPaginasIdiomas gera EN/ES isolado com og:locale, título único e Regra 7 em modoLeitura', async () => {
+  const ler = (n) => JSON.parse(readFileSync(`src/data/${n}.json`, 'utf8'));
+  const h = (s) =>
+    String(s ?? '')
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;');
+  const atrativos = ler('atrativos');
+  const fotosLista = ler('fotos').fotos;
+  const lugares = new Map(atrativos.map((a) => [a.id, a]));
+  const fotos = new Map(fotosLista.map((f) => [f.id, f]));
+
+  // Ficha sintética de modoLeitura traduzida para validar o ramo ético em EN e ES
+  const leituraReal = atrativos.find((a) => a.modoLeitura);
+  assert.ok(leituraReal, 'Deve existir ao menos um lugar modoLeitura em atrativos.json');
+  const rotaComLeitura = ler('roteiros').find((r) => r.somenteLeitura || r.paradas.some((pid) => lugares.get(pid)?.modoLeitura));
+  assert.ok(rotaComLeitura, 'Deve existir ao menos uma rota somente leitura');
+
+  const trAtr = {
+    [leituraReal.id]: {
+      nome: 'Protected Study Territory',
+      resumo: 'Educational reading record without public visiting coordinates or directions.',
+      porQueVisitar: 'Reading context for classrooms across Paraná.',
+      voceSabia: 'Protected community context documented in public records.',
+      dicaPratica: 'Reading only; do not drive to community land.',
+      horarios: 'Reading only',
+      hashOriginal: 'sintetico',
+    },
+  };
+  const trRot = {
+    [rotaComLeitura.id]: {
+      nome: 'Reading Route',
+      subtitulo: 'Educational itinerary',
+      descricao: 'Study route without GPS navigation.',
+      tituloPasseio: 'Study Journey',
+      convite: 'Read the territorial context carefully.',
+      pergunta: 'What traces connect these landscapes?',
+      hashOriginal: 'sintetico',
+    },
+  };
+
+  const modelo = `<!DOCTYPE html><html lang="pt-BR"><head><title>Te Amo Paraná</title><meta name="description" content="" /><meta property="og:description" content="" /><meta name="twitter:description" content="" /><meta property="og:title" content="" /><meta name="twitter:title" content="" /><meta property="og:type" content="" /><meta property="og:locale" content="pt_BR" /><meta property="og:url" content="" /><meta property="og:image:alt" content="" /><meta name="twitter:image:alt" content="" /><link rel="canonical" href="https://ncs.org.br/te-amo-parana/" /><link rel="alternate" hreflang="pt-BR" href="https://ncs.org.br/te-amo-parana/" /></head><body></body></html>`;
+
+  const tmp = mkdtempSync(path.join(tmpdir(), 'te-amo-i18n-'));
+  try {
+    const indexaveis = new Set();
+    const links = new Set();
+    const res = await gerarPaginasIdiomas({
+      ler,
+      h,
+      fotos,
+      lugares,
+      modelo,
+      indexaveis,
+      links,
+      outDir: tmp,
+      traducoes: {
+        atrativosEn: trAtr,
+        atrativosEs: trAtr,
+        roteirosEn: trRot,
+        roteirosEs: trRot,
+        caminhosTraduzidos: new Set(['/', '/sobre/', `/lugar/${leituraReal.id}/`, `/passeios/${rotaComLeitura.id}/`]),
+      },
+    });
+    assert.equal(res.totalGeradas, 8);
+
+    for (const [lang, locale] of [['en', 'en_US'], ['es', 'es_ES']]) {
+      const lugarHtml = readFileSync(path.join(tmp, lang, 'lugar', leituraReal.id, 'index.html'), 'utf8');
+      assert.ok(lugarHtml.includes(`property="og:locale" content="${locale}"`), `og:locale ${locale} ausente`);
+      assert.ok(!lugarHtml.includes('"GeoCoordinates"'), `Regra 7: GeoCoordinates vazou em /${lang}/lugar/${leituraReal.id}/`);
+      assert.ok(!lugarHtml.includes('data-gps-cta'), `Regra 7: CTA GPS vazou em /${lang}/lugar/${leituraReal.id}/`);
+      assert.ok(!lugarHtml.includes(leituraReal.endereco), `Regra 7: endereço restrito vazou em /${lang}/lugar/${leituraReal.id}/`);
+
+      const rotaHtml = readFileSync(path.join(tmp, lang, 'passeios', rotaComLeitura.id, 'index.html'), 'utf8');
+      assert.ok(
+        rotaHtml.includes('Reading &amp; research route') || rotaHtml.includes('Ruta solo de lectura'),
+        `Aviso modoLeitura ausente em /${lang}/passeios/${rotaComLeitura.id}/`,
+      );
+      const titulo = rotaHtml.match(/<title>([^<]+)<\/title>/)?.[1] || '';
+      assert.equal((titulo.match(/Te Amo Paraná/g) || []).length, 1, `Marca duplicada no título: ${titulo}`);
+    }
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
   }
 });

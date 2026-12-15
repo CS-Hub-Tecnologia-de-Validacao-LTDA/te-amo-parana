@@ -69,16 +69,31 @@ test('Regra 7: nenhum lugar sensível tem ponto no mapa fora de modoLeitura ou e
   }
 });
 
-test('Regra 13: todo u, url, linkOficial, origem e licencaUrl em src/data/ usa https:// e nunca parana.pr.gov.br', () => {
+test('Regra 13: todo u, url, linkOficial, origem, licencaUrl, XR, linkTeAmoLondrina e edicao.fonte em src/data/ usa https:// e nunca parana.pr.gov.br', () => {
   const dataDir = path.join(root, 'src/data');
-  const camposUrl = new Set(['u', 'url', 'linkOficial', 'origem', 'licencaUrl']);
+  const camposUrl = new Set([
+    'u',
+    'url',
+    'linkOficial',
+    'origem',
+    'licencaUrl',
+    'panoramaUrl',
+    'panoramaUrlMobile',
+    'panoramaUrlFallback',
+    'origemUrl',
+    'linkTeAmoLondrina',
+  ]);
 
   function inspecionar(valor, arqRel, caminho) {
     if (Array.isArray(valor)) {
       valor.forEach((item, i) => inspecionar(item, arqRel, `${caminho}[${i}]`));
     } else if (valor && typeof valor === 'object') {
       for (const [k, v] of Object.entries(valor)) {
-        if (camposUrl.has(k) && typeof v === 'string' && v.trim() !== '') {
+        const ehUrlString =
+          typeof v === 'string' &&
+          v.trim() !== '' &&
+          (camposUrl.has(k) || (arqRel === 'festas.json' && k === 'fonte' && caminho.endsWith('.edicao')));
+        if (ehUrlString) {
           // quarto-ano.json usa rotas internas relativas começando por "/"
           if (arqRel === 'quarto-ano.json' && k === 'url' && v.startsWith('/')) continue;
           assert.match(v, /^https:\/\/[^\s]+$/, `URL inválida em ${arqRel} (${caminho}.${k}): ${v}`);
@@ -211,7 +226,7 @@ test('Norte único (Frente 11, item 18): site e geradores sem narrativa superada
   ];
   const proibidosNorte = [
     /implanta[çc][ãa]o\s+por\s+fases/i,
-    /\bFase\s+[1-4]\b/,
+    /\b(Fase|Phase)\s+[1-4]\b/i,
     /As\s+10\s+maiores\s+cidades\s+s[ãa]o\s+as\s+portas\s+de\s+entrada/i,
     /r\.faseLabel/,
   ];
@@ -220,6 +235,18 @@ test('Norte único (Frente 11, item 18): site e geradores sem narrativa superada
     for (const re of proibidosNorte) {
       assert.doesNotMatch(txt, re, `Narrativa superada (${re}) encontrada em ${rel}`);
     }
+  }
+  const arquivosDadosNorte = [
+    'src/data/atrativos-detalhes.json',
+    'src/data/roteiros.json',
+    'src/data/i18n/atrativos.en.json',
+    'src/data/i18n/atrativos.es.json',
+    'src/data/i18n/roteiros.en.json',
+    'src/data/i18n/roteiros.es.json',
+  ];
+  for (const rel of arquivosDadosNorte) {
+    const txt = fs.readFileSync(path.join(root, rel), 'utf8');
+    assert.doesNotMatch(txt, /\b(Fase|Phase)\s+[1-4]\b/i, `Narrativa superada de fases encontrada em ${rel}`);
   }
 });
 
@@ -249,6 +276,101 @@ test('Frente 01b (Segundo nível): contagens separadas, aviso fixo, título e co
     resumoCidadesRedeTexto({ cidades: 145, cidadesRegionais: 12 }),
     '145 cidades com pesquisa própria e 12 pela pesquisa regional',
   );
+});
+
+test('H7: Regra 8 trilíngue em scripts/, sem URLs duplicadas na mesma cidade, limites de rede-parana e 100% dos testes registrados', () => {
+  // 1. Regra 8 trilíngue nos geradores em scripts/ (evita falso positivo no literal regex audit[oó]rio)
+  const PROIBIDAS_3_IDIOMAS_SCRIPTS =
+    /\b(auditoria|auditad[oa]s?|certifica[çc][ãa]o\s+de\s+conformidade|assegura[çc][ãa]o\s+independente|verificad[oa]s?|cidade-dormit[óo]rio|audit(?!\[)|audited|auditing|compliance\s+certification|independent\s+assurance|verified|dormitory\s+town|bedroom\s+community|auditor[íi]a|certificaci[óo]n\s+de\s+conformidad|aseguramiento\s+independiente|ciudad\s+dormitorio)\b/i;
+  const walkScripts = (dir, pref = '') => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const rel = pref ? `${pref}/${e.name}` : e.name;
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) walkScripts(full, rel);
+      else if (e.name.endsWith('.mjs')) {
+        const txt = fs.readFileSync(full, 'utf8');
+        assert.doesNotMatch(txt, PROIBIDAS_3_IDIOMAS_SCRIPTS, `Regra 8 trilíngue violada em scripts/${rel}`);
+      }
+    }
+  };
+  walkScripts(path.join(root, 'scripts'));
+
+  // 2. Proíbe duplicata de estudo (crédito ou URL individual) na mesma cidade em eixos-escola.json
+  const URLS_COLETANEA_JUSTIFICADAS = {
+    'https://revistas.ufpr.br/clio/article/view/50126': 'Curitiba: resenha e obra resenhada apontam para a mesma URL da revista Clio',
+    'https://www.editora.ufpr.br/portal/wp-content/uploads/2020/12/a-cidade-e-os-problemas-socioambientais_digital.pdf':
+      'Fazenda Rio Grande: capítulos distintos do mesmo livro coletivo em PDF da Editora UFPR',
+    'https://museu.sjp.pr.gov.br/publicacoes': 'São José dos Pinhais: página índice do catálogo de publicações do Museu Municipal',
+    'https://www3.unicentro.br/ppgh/dissertacoes': 'Guarapuava: página índice de dissertações do PPGH/UNICENTRO',
+    'https://www.prudentopolis.pr.gov.br/uploads/pagina/arquivos/04prudentopolis-(1).pdf':
+      'Prudentópolis: capítulos distintos da mesma coletânea municipal em PDF',
+  };
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const normUrl = (u) => String(u || '').trim().replace(/\/+$/, '').toLowerCase();
+  const normCr = (cr) => String(cr || '').trim().replace(/\s+/g, ' ').toLowerCase();
+  const coletaneasUsadas = new Set();
+
+  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+    const crs = new Set();
+    const urls = new Set();
+    for (const item of lista) {
+      const crKey = normCr(item.cr);
+      assert.ok(!crs.has(crKey), `Crédito duplicado na mesma cidade (${cid}): ${item.cr}`);
+      crs.add(crKey);
+
+      const uKey = normUrl(item.u);
+      if (!uKey) continue;
+      if (urls.has(uKey)) {
+        assert.ok(
+          Object.hasOwn(URLS_COLETANEA_JUSTIFICADAS, uKey),
+          `URL duplicada na mesma cidade (${cid}): ${item.u}`,
+        );
+        coletaneasUsadas.add(uKey);
+      } else {
+        urls.add(uKey);
+      }
+    }
+  }
+  for (const uKey of Object.keys(URLS_COLETANEA_JUSTIFICADAS)) {
+    assert.ok(coletaneasUsadas.has(uKey), `Exceção obsoleta em URLS_COLETANEA_JUSTIFICADAS: ${uKey}`);
+  }
+
+  // 3. Coerência territorial em rede-parana.json (cidadesDaRede <= municipiosNaPagina e soma estadual = 399)
+  const rede = lerJson('src/data/rede-parana.json');
+  const terrOficiais = lerJson('docs/planejamento/dados/territorios-oficiais.json');
+  const contagemOficial = new Map();
+  for (const nomeTerr of Object.values(terrOficiais.municipios)) {
+    contagemOficial.set(nomeTerr, (contagemOficial.get(nomeTerr) || 0) + 1);
+  }
+  let somaPagina = 0;
+  for (const t of rede.territorios) {
+    somaPagina += t.municipiosNaPagina;
+    assert.ok(
+      t.cidadesDaRede.length <= t.municipiosNaPagina,
+      `Território ${t.nome} tem cidadesDaRede (${t.cidadesDaRede.length}) > municipiosNaPagina (${t.municipiosNaPagina})`,
+    );
+    assert.equal(
+      t.municipiosNaPagina,
+      contagemOficial.get(t.nome),
+      `municipiosNaPagina divergente em ${t.nome} frente a territorios-oficiais.json`,
+    );
+  }
+  assert.equal(somaPagina, 399, `Soma de municipiosNaPagina deve ser 399, obtido ${somaPagina}`);
+
+  // 4. Meta-guarda: 100% dos tests/*.test.mjs em disco estão registrados em package.json
+  const pkg = lerJson('package.json');
+  const scriptsTeste = `${pkg.scripts.test || ''} ${pkg.scripts['test:seo'] || ''}`;
+  const arquivosTeste = fs
+    .readdirSync(path.join(root, 'tests'))
+    .filter((f) => f.endsWith('.test.mjs'))
+    .sort();
+  assert.ok(arquivosTeste.length >= 20, 'Esperados >= 20 arquivos em tests/');
+  for (const arq of arquivosTeste) {
+    assert.ok(
+      scriptsTeste.includes(`tests/${arq}`),
+      `Arquivo de teste não registrado em package.json (test ou test:seo): tests/${arq}`,
+    );
+  }
 });
 
 

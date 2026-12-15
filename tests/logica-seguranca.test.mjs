@@ -60,19 +60,18 @@ test('segurança XSS e URLs: escapeHtml neutraliza tags/aspas e safeHttpsUrl blo
 test('Web Storage defensivo: safeStorageGet/Set não lançam exceções sem window ou em modo privado', () => {
   const prev = globalThis.window;
   try {
-    // @ts-ignore simulando ambiente sem window
     globalThis.window = undefined;
     assert.equal(safeStorageGet('local', 'x'), null);
     assert.doesNotThrow(() => safeStorageSet('local', 'x', '1'));
   } finally {
-    globalThis.window = prev;
+    if (prev === undefined) delete globalThis.window;
+    else globalThis.window = prev;
   }
 });
 
 test('Passaporte Paraná: filtra IDs inválidos, datas malformadas e calcula progressão corretamente', () => {
   const prev = globalThis.window;
   try {
-    // @ts-ignore mock mínimo de Web Storage para testes unitários
     globalThis.window = criarMockWindow();
 
     // Injeta carga corrompida com ID inexistente e data XSS
@@ -101,13 +100,18 @@ test('Passaporte Paraná: filtra IDs inválidos, datas malformadas e calcula pro
     assert.equal(r2.carimbado, false);
     assert.equal(Object.keys(r2.estado.visitados).length, 1);
 
-    // Níveis do viajante
-    assert.equal(nivelViajante(0, 108).titulo, 'Recém-Chegado ao Planalto');
-    assert.equal(nivelViajante(4, 108).titulo, 'Explorador das Araucárias');
-    assert.equal(nivelViajante(12, 108).titulo, 'Viajante dos Três Planaltos');
-    assert.equal(nivelViajante(24, 108).titulo, 'Embaixador do Paraná');
+    // Níveis do viajante (totalAtrativos=322)
+    assert.equal(nivelViajante(0, 322).titulo, 'Recém-Chegado ao Planalto');
+    assert.equal(nivelViajante(0, 322).proximaMeta, 4);
+    assert.equal(nivelViajante(4, 322).titulo, 'Explorador das Araucárias');
+    assert.equal(nivelViajante(4, 322).proximaMeta, 12);
+    assert.equal(nivelViajante(12, 322).titulo, 'Viajante dos Três Planaltos');
+    assert.equal(nivelViajante(12, 322).proximaMeta, 24);
+    assert.equal(nivelViajante(24, 322).titulo, 'Embaixador do Paraná');
+    assert.equal(nivelViajante(24, 322).proximaMeta, 322);
   } finally {
-    globalThis.window = prev;
+    if (prev === undefined) delete globalThis.window;
+    else globalThis.window = prev;
   }
 });
 

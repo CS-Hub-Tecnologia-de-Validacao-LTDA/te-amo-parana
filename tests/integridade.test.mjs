@@ -33,9 +33,9 @@ function luminanciaRelativa(hex) {
   const limpo = hex.replace('#', '');
   const canais = [0, 2, 4].map((i) => {
     const c = parseInt(limpo.slice(i, i + 2), 16) / 255;
-    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
   });
-  return 0.2160 * canais[0] + 0.7152 * canais[1] + 0.0722 * canais[2];
+  return 0.2126 * canais[0] + 0.7152 * canais[1] + 0.0722 * canais[2];
 }
 
 function contrasteWcag(hexA, hexB) {
@@ -377,7 +377,7 @@ test('governança, ética e anti-vazamento: ZERO termos proibidos e ZERO notas i
   }
 });
 
-test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (1328 trabalhos e 9 eixos)', () => {
+test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Para a Escola (acervo acadêmico e 9 eixos)', () => {
   const porId = new Map(atrativos.map((a) => [a.id, a]));
   assert.ok(!porId.has('cwb-solar-do-barao'), 'Solar do Barão em restauro não consta como ponto aberto');
   assert.ok(!porId.has('clb-igreja-caravaggio'), 'Igreja Caravaggio sem fonte/templo definido removida (Rodada 4)');
@@ -434,7 +434,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (1328 URLs válidas ou vazias, zero tx em conferir!)
+  // Valida eixos-escola.json (URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
   assert.equal(eixosEscola.resumoContagens.total, 2116, 'eixos-escola.json deve indexar todos os 2116 trabalhos');
@@ -497,7 +497,7 @@ test('Open Graph e Twitter refletem os números atuais do atlas', () => {
   assert.ok(ogDesc.includes(`${nFotos} fotos`), `og:description deve citar ${nFotos} fotos`);
   assert.ok(ogDesc.includes(`${acervoAcademico.totalCatalogado} trabalhos`), 'og:description deve citar o total do acervo');
   assert.ok(ogDesc.includes(`${new Set(atrativos.map((a) => a.cidade)).size} cidades`) && ogDesc.includes(`${regioes.length} eixos`), 'og:description deve citar as cidades e os eixos do mapa');
-  assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de 145 cidades em 9 eixos');
+  assert.ok(ogDesc.includes(`${redeParana.resumo.cidades} cidades`) && ogDesc.includes(`${redeParana.resumo.eixos} eixos`), 'og:description deve citar a rede de cidades em 9 eixos');
   assert.equal(meta('name', 'twitter:description'), ogDesc, 'twitter:description igual ao og:description');
   assert.equal(meta('name', 'twitter:title'), meta('property', 'og:title'), 'twitter:title igual ao og:title');
   const ogImg = meta('property', 'og:image');
@@ -539,6 +539,28 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(headers.includes("form-action 'self'"), 'CSP deve conter form-action self');
   assert.ok(headers.includes('https://thumb.wikimedia.org') && headers.includes('https://upload.wikimedia.org'), 'CSP deve autorizar apenas domínios abertos validados de mídia 360°');
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
+
+  // Parse estruturado de diretivas CSP: rejeita unsafe-inline/unsafe-eval/wildcard em script-src
+  const cspLinha = headers.match(/Content-Security-Policy:\s*(.+)/)?.[1] || '';
+  const diretivas = new Map(
+    cspLinha
+      .split(';')
+      .map((p) => p.trim())
+      .filter(Boolean)
+      .map((p) => {
+        const [nome, ...vals] = p.split(/\s+/);
+        return [nome.toLowerCase(), vals];
+      }),
+  );
+  const scriptSrc = diretivas.get('script-src') || [];
+  assert.ok(scriptSrc.includes("'self'"), "CSP script-src deve conter 'self'");
+  assert.ok(!scriptSrc.includes("'unsafe-inline'"), "CSP script-src não pode permitir 'unsafe-inline'");
+  assert.ok(!scriptSrc.includes("'unsafe-eval'"), "CSP script-src não pode permitir 'unsafe-eval'");
+  assert.ok(!scriptSrc.includes('*'), 'CSP script-src não pode usar wildcard *');
+  assert.deepEqual(diretivas.get('object-src'), ["'none'"], "CSP object-src deve ser 'none'");
+  assert.deepEqual(diretivas.get('base-uri'), ["'self'"], "CSP base-uri deve ser 'self'");
+  assert.deepEqual(diretivas.get('frame-ancestors'), ["'self'"], "CSP frame-ancestors deve ser 'self'");
+  assert.deepEqual(diretivas.get('form-action'), ["'self'"], "CSP form-action deve ser 'self'");
 });
 
 test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1 a 9 cobertos (8 e 9 pendentes de panorama livre), isolamento lazy (0 B no boot), créditos TASL e ética modoLeitura', () => {
@@ -651,7 +673,7 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1
   assert.ok(viteCfg.includes('xrModal'), 'vite.config.ts deve excluir xrModal do modulePreload inicial');
 });
 
-test('rede de 145 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
+test('rede de 381 cidades: 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
   const { cidades, territorios, resumo, fonteTerritorios } = redeParana;
   assert.equal(cidades.length, 381);
   assert.equal(resumo.cidades, 357);

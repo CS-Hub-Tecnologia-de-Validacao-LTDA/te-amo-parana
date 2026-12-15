@@ -1,6 +1,6 @@
 // Testes unitários da Frente 10: conferidoEm, sitemap particionado (> 300 cidades), JSON-LD Place e divisão de eixos.
 import assert from 'node:assert/strict';
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -9,6 +9,7 @@ import { gerarSitemaps } from '../scripts/sitemap.mjs';
 import { jsonLdCidade } from '../scripts/seo-jsonld.mjs';
 import { dividirEixosSeGrande } from '../scripts/dividir-eixos.mjs';
 import { coletarUrlsSitemap } from '../scripts/indexnow.mjs';
+import { carregarFalhasAnteriores, coletarLinks, csvCell, parseCsvLine, testarUrl } from '../scripts/conferir-links.mjs';
 
 test('Frente 10 (passo 10): textoConferidoEm formata data real e nunca inventa data quando ausente', () => {
   assert.equal(formatarDataBr('2026-12-14'), '14/12/2026');
@@ -105,4 +106,45 @@ test('H4: indexnow.mjs expande sitemapindex para URLs HTML canônicas e exclui a
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test('H7: conferir-links.mjs exporta helpers testáveis offline (CSV com vírgula na URL, campos XR/festas e fallback HTTP 405/416)', async () => {
+  // 1. Round-trip RFC 4180 com vírgula e aspas dentro da URL (ex.: fotos.json:32)
+  const urlComVirgula = 'https://commons.wikimedia.org/wiki/File:Curitiba,_Parana_"Centro".jpg';
+  const linha = [urlComVirgula, 404, 'Not Found', 'nao', 'fotos.json:$.fotos[32].origem'].map(csvCell).join(',');
+  assert.deepEqual(parseCsvLine(linha), [urlComVirgula, '404', 'Not Found', 'nao', 'fotos.json:$.fotos[32].origem']);
+
+  // 2. carregarFalhasAnteriores preserva integralmente URLs contendo vírgula
+  const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-links-'));
+  try {
+    writeFileSync(path.join(dir, '2026-12-10.csv'), `url,status,erro,reincidente_2x,origens\n${linha}\n`, 'utf8');
+    const prev = carregarFalhasAnteriores(dir, '2026-12-15.csv');
+    assert.ok(prev.has(urlComVirgula), 'carregarFalhasAnteriores deve recuperar URL com vírgula via parser RFC 4180');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+
+  // 3. coletarLinks inclui campos XR (panoramaUrl*, origemUrl), linkTeAmoLondrina e edicao.fonte
+  const encontrados = coletarLinks('src/data');
+  const origensFlat = [...encontrados.values()].flat();
+  assert.ok(origensFlat.some((o) => o.includes('pontos-xr.json') && o.endsWith('.panoramaUrl')), 'coletarLinks deve incluir panoramaUrl');
+  assert.ok(origensFlat.some((o) => o.includes('pontos-xr.json') && o.endsWith('.panoramaUrlMobile')), 'coletarLinks deve incluir panoramaUrlMobile');
+  assert.ok(origensFlat.some((o) => o.includes('pontos-xr.json') && o.endsWith('.origemUrl')), 'coletarLinks deve incluir origemUrl');
+  assert.ok(origensFlat.some((o) => o.includes('atrativos.json') && o.endsWith('.linkTeAmoLondrina')), 'coletarLinks deve incluir linkTeAmoLondrina');
+
+  // 4. testarUrl faz fallback HEAD 405 -> GET Range 416 -> GET completo 200
+  const chamadas = [];
+  const fakeFetch = async (_url, opts) => {
+    chamadas.push({ method: opts.method, range: opts.headers?.Range || '' });
+    if (opts.method === 'HEAD') return { status: 405, body: { cancel: async () => {} } };
+    if (opts.headers?.Range) return { status: 416, body: { cancel: async () => {} } };
+    return { status: 200, body: { cancel: async () => {} } };
+  };
+  const r = await testarUrl('https://ncs.org.br/te-amo-parana/', fakeFetch);
+  assert.equal(r.ok, true);
+  assert.equal(r.status, 200);
+  assert.equal(chamadas.length, 3);
+  assert.equal(chamadas[0].method, 'HEAD');
+  assert.equal(chamadas[1].range, 'bytes=0-0');
+  assert.equal(chamadas[2].range, '');
 });
