@@ -15,7 +15,9 @@
 | Fichas com data real de conferência (`conferidoEm`) | **126** | `atrativos-detalhes.json` (PRs #21–#45) |
 | Fichas com confirmação institucional (`confirmadoPor`) | **6** | `atrativos-detalhes.json` + `/quem-ajuda/` |
 | Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
-| Referências acadêmicas | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`, `918` pri A, `212` nc) | `src/data/eixos-escola.json` |
+| Referências distintas (obras) | **1.882** (`1.189 pronto`, `13 restricao`, `507 complementar`, `173 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
+| Distribuição das 1.882 obras por `tipo` | **1.490** `pesquisa`, **313** `dado_oficial`, **42** `poder_publico`, **14** `noticia`, **12** `registro_inpi`, **9** `editorial_institucional`, **2** `norma` | `resumoContagens.porTipo` em `eixos-escola.json` |
+| Vínculos obra×cidade (linhas em `porCidade` e `referencias.csv`) | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`; `918` pri A, `217` nc) | `src/data/eixos-escola.json` |
 | Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
 | Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
 | Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
@@ -24,19 +26,22 @@
 | Mapa do Turismo Brasileiro 2026 (PR) | **166 municípios** | `src/data/mapa-turismo-2026.json` |
 | "Minha cidade" | **399 municípios** | `src/components/MinhaCidade.ts` |
 
-## Qualidade dos dados (15/12/2026)
+## Qualidade dos dados (15/12/2026, pós-M1–M8)
 
-Leitura feita na `main` `99622f8`. Plano em [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md); listas em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/).
+Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) sobre `src/data/`. Plano em [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md), resumo em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md) e listas detalhadas em `trabalho/qualidade/2026-12-15/`.
 
 | Item | Valor |
 |---|---|
-| Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** (67 sem reserva regional) |
-| Trabalhos `pronto` (fora o IBGE) sem `escopo` | **493** |
-| `pronto` municipais cujo crédito e ponto não citam o município | **87** |
-| Créditos com link que não leva ao trabalho, ou sem link | **23** |
-| Frases de leitura com gênero adivinhado | **24** em 23 cidades |
-| Leituras que abrem com o IBGE | **115 de 381** |
-| Resumos iguais em cidades diferentes | **40** |
+| Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **490** / 33 |
+| `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** |
+| Vínculos em URL usada em ≥ 3 cidades | **166** |
+| Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | **30** (**6** `pronto`) |
+| Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0** / **0** (zerado em M7, PR #100) |
+| Leituras que abrem com o IBGE | **155 de 381** |
+| Linhas com resumo `tx` repetido (total / mesma cidade) | **87** (**0** na mesma cidade) |
+| NREs distintos (brutos / limpos / com prefixo `NRE `) | **32** / **32** / **0** (zerado em M2, PR #93) |
+| Campos legados (`f`, `fase`, `papel`, `papeis`, `faseLabel`, selos `"Fase 1"`) | **0** (zerado em M5, PR #96) |
 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) |
 
 ## Páginas geradas no build
@@ -45,22 +50,23 @@ Leitura feita na `main` `99622f8`. Plano em [13-qualidade-dos-dados.md](13-quali
 - Hubs estaduais: `/`, `/lugares/`, `/passeios/`, `/bussola/`, `/atlas/`, `/escola/`, `/festas/`, `/dados/`, `/quem-ajuda/`, `/acessibilidade/`, `/agenda-2030/`, `/sobre/`, `/en/`, `/es/`.
 - 381 páginas `/cidade/<slug>/` (com território oficial SETU, NRE oficial SEED-PR, selo Mapa do Turismo 2026 quando aplicável, linhas temáticas, bloco *"Para levar a turma"*, festas da cidade, folhas A4 imprimíveis com mapa SVG + QR e link *"Sugerir correção"*).
 - 322 fichas `/lugar/<id>/`, 26 rotas imprimíveis `/passeios/<id>/`, 9 eixos `/eixo/<id>/` (com sequência geográfica leste → oeste), 18 territórios `/territorio/<slug>/`, 10 aulas `/aula/<id>/`, 5 cadernos `/quarto-ano/<slug>/`, 112 páginas `/en/` e `/es/`.
-- Índice de busca global `dist/busca.json` (`2.336 itens`, `183,8 KB gz`).
+- Índice de busca global `dist/busca.json` (`2.336 itens`, `183,9 KB gz`).
 
 ## Como testar
 
 - `pnpm check` — executa toda a cadeia abaixo em sequência:
   - `pnpm typecheck` (`tsc --noEmit`)
-  - `pnpm test` (`86/86` testes unitários em `tests/`)
+  - `pnpm test` (`95/95` testes unitários em `tests/`)
   - `pnpm build` (Vite + `scripts/edicao.mjs`, incluindo geração de `/dados/`, `/en/`, `/es/`, busca, eixos sob demanda e sitemaps)
   - `pnpm test:seo` (`10/10` testes pós-build: `tests/seo.test.mjs`, `tests/peso-bundle.test.mjs` e `tests/dados-abertos.test.mjs`)
+- `pnpm qualidade:check` — geração offline das listas e do resumo em `docs/planejamento/medicoes/qualidade-AAAA-MM-DD.md` (`scripts/conferir-qualidade.mjs`).
 - `pnpm links:check` — checagem manual de links externos (`scripts/conferir-links.mjs`, fora do CI).
 - O CI `verificar` executa toda a cadeia acima em cada PR. Publicação automática pela Cloudflare Pages ao mesclar na `main`.
 - No ar: `https://ncs.org.br/te-amo-parana/`.
 
 ## Material interno fora do repositório (Google Drive)
 
-Pasta *"Team Olondrina — Expansão Paraná"* (somente arquivos novos adicionados — Regra 19; IDs internos mantidos fora do repositório público pela Regra 4):
+Pasta *"Team Olondrina — Expansão Paraná"* (somente arquivos novos adicionados — Regra 19; IDs internos mantidos fora do repositório público pela Regra 22):
 - `comparativo-2026-12-15.md`: comparativo trimestral com portais do estado + Mapa do Turismo 2026.
-- `contatos-institucionais-2026-12-15.csv`: 399 municípios conferidos nos portais `.pr.gov.br` (313 portais lidos, 182 com e-mail institucional direto, zero e-mails pessoais — Regra 4).
-- `autores-por-cidade-2026-12-15.csv`: 1.029 trabalhos acadêmicos não-IBGE em 381 cidades para apoio aos convites da Frente 03 (Regra 17).
+- `contatos-institucionais-2026-12-15.csv`: 399 municípios conferidos nos portais `.pr.gov.br` (313 portais lidos, 182 com e-mail institucional direto, zero e-mails pessoais — Regra 22).
+- `autores-por-cidade-2026-12-15.csv`: recorte filtrado de 1.029 trabalhos `pronto`/`restricao` não-IBGE em 381 cidades para apoio aos convites da Frente 03 (Regra 17; não representa o acervo completo).

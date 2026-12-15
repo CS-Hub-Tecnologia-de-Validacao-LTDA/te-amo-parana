@@ -53,7 +53,13 @@ test('Frente 04: preferências do sistema (reduced-motion e prefers-contrast), b
   assert.ok(/^\.pular-conteudo\s*\{/m.test(a11yCss) && a11yCss.includes('.pular-conteudo:focus'), 'Regras de tela .pular-conteudo devem estar em src/styles/acessibilidade.css');
   assert.ok(a11yCss.includes('html.a11y-contraste .hub-ncs h1') && a11yCss.includes('html.a11y-contraste .rt-foto'), 'Alto contraste deve cobrir títulos de hubs e superfícies claras');
   assert.ok(a11yCss.includes('--linho: #000000;') && a11yCss.includes('html.a11y-contraste .retrato .rt-capa') && a11yCss.includes('html.a11y-contraste .rt-proximo'), 'Alto contraste deve manter fundo escuro (#000000) em --linho, .rt-capa e .rt-proximo');
+  assert.ok(a11yCss.includes("html.a11y-contraste .barra-a11y a[aria-current='page']"), 'Alto contraste deve garantir leitura da pílula ativa de idioma');
   assert.ok(a11yCss.includes('html.a11y-fonte-1') && a11yCss.includes('html.a11y-fonte-2'), 'Escalas A+/A++ ausentes');
+
+  const hubCss = fs.readFileSync(path.join(root, 'src/styles/hub.css'), 'utf8');
+  assert.ok(hubCss.includes('#edicao.hub-ncs .hub-btn'), 'hub.css deve usar especificidade #edicao.hub-ncs .hub-btn para vencer #edicao a { color: inherit }');
+  const lugCss = fs.readFileSync(path.join(root, 'src/styles/lugares.css'), 'utf8');
+  assert.ok(lugCss.includes('#edicao .rt-ods a') && lugCss.includes('#edicao .rt-gps-cta'), 'lugares.css deve usar especificidade #edicao em .rt-ods a e .rt-gps-cta');
 
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(html.includes('class="pular-conteudo"'), 'Link pular para o conteúdo ausente em index.html');

@@ -1,10 +1,10 @@
 # 08 · Busca e filtros
 
-Estado: concluída em 14/12/2026 (PR #58 — índice `dist/busca.json` no build com particionamento automático acima de 400 KB gz, busca global única no topo com carregamento sob demanda, teclado e sugestões para "Minha cidade", filtros compartilháveis por URL em `/lugares/`, chip "Com informação de acessibilidade" no mapa e em `/lugares/`, filtros de linha/tipo/ano no acervo escolar e `tests/busca.test.mjs`).
+Estado: concluída em 14/12/2026 (PR #58 — índice `dist/busca.json` no build com particionamento automático acima de 280 KB gz e teto de 300 KB no CI, busca global única no topo com carregamento sob demanda, teclado e sugestões para "Minha cidade", filtros compartilháveis por URL em `/lugares/`, chip "Com informação de acessibilidade" no mapa e em `/lugares/`, filtros de linha/tipo revisado/ano no acervo escolar e `tests/busca.test.mjs`).
 
 ## Objetivo
 
-Achar qualquer coisa do site em uma busca só, de qualquer página: cidade, lugar, rota, trabalho acadêmico, festa. E filtrar a lista de lugares e o acervo pelo que interessa a uma escola.
+Achar qualquer coisa do site em uma busca só, de qualquer página: cidade, lugar, rota, referência, festa. E filtrar a lista de lugares e o acervo pelo que interessa a uma escola.
 
 ## Ponto de partida
 
@@ -21,7 +21,7 @@ Achar qualquer coisa do site em uma busca só, de qualquer página: cidade, luga
 
 ## Passos executáveis
 
-1. **Índice de busca no build.** `scripts/indice-busca.mjs` gera `dist/busca.json` pequeno: para cada item, `{tipo, titulo, cidade, url, termos}`, com termos sem acento. Sem biblioteca nova. Medir o tamanho; se passar de 400 KB comprimido, dividir por tipo e carregar sob demanda.
+1. **Índice de busca no build.** `scripts/indice-busca.mjs` gera `dist/busca.json` pequeno: para cada item, `{tipo, titulo, cidade, url, termos}`, com termos sem acento. Sem biblioteca nova. Medir o tamanho; se passar de 280 KB comprimido (teto CI: 300 KB), dividir por tipo e carregar sob demanda.
 2. **Busca no cabeçalho.** Componente pequeno em TypeScript que carrega o índice no primeiro foco da caixa, busca por prefixo e por palavras, e agrupa o resultado por tipo. Teclado completo (setas, Enter, Esc) e anúncio do número de resultados em `aria-live`.
 3. **Páginas geradas.** `scripts/edicao.mjs` injeta a caixa de busca em todas as páginas, como já faz com o link de pular.
 4. **Filtros em `/lugares/`.** Os dados já estão em `atrativos.json`; os filtros são botões que escondem e mostram itens da lista gerada, sem recarregar. Estado no endereço (`?eixo=5&gratuito=1`).

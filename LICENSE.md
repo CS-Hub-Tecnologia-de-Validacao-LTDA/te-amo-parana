@@ -12,7 +12,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## 2. Dados Abertos (`/dados/`, CC BY 4.0)
 
-- **Conjuntos abertos gerados em `/dados/` (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv` e `versoes.json`):** distribuídos sob licença **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**, preservando a marcação `uso_nao_comercial` (`nc: true`) das referências acadêmicas originais e a supressão de coordenadas em registros `modoLeitura` (Regra 7).
+- **Conjuntos abertos gerados em `/dados/` (`lugares.csv`, `lugares.geojson`, `cidades.csv`, `referencias.csv` e `versoes.json`):** distribuídos sob licença **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**, preservando a coluna `tipo`, a marcação `uso_nao_comercial` (`nc: true`) das obras originais e a supressão de coordenadas em registros `modoLeitura` (Regra 7).
 
 ## 3. Dados Cartográficos e Fotográficos
 

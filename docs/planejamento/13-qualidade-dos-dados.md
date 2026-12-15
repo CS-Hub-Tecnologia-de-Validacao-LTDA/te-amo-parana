@@ -1,6 +1,6 @@
 # 13 · Qualidade dos dados depois das ondas
 
-Estado: planejada em 15/12/2026, a partir da leitura dos dados na `main` (commit `99622f8`), e alinhada às 9h45 à série Higiene H1 a H8 (PRs #78 a #87, concluída). Nenhum passo desta frente foi executado; o que a higiene já resolveu está em "O que a série Higiene já resolveu", abaixo.
+Estado: em andamento contínuo — **passos técnicos 1, 2, 10, 13, 14, 15, 15b e 16 concluídos em 15/12/2026** na rodada de Unificação Metodológica M1–M8 (PRs #92 a #101), alinhados à série Higiene H1–H8 (PRs #78 a #89). Medição atualizada em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md) e listas geradas por `pnpm qualidade:check` em `trabalho/qualidade/2026-12-15/`. Passos editoriais de leitura documental (B, C, D passos 11–12, e F) permanecem como frentes contínuas.
 
 Os números mostrados no site (obras contra vínculos, cidades, "pesquisa regional" e o rótulo "referências universitárias") têm guia próprio em [13b-numeros-do-site.md](13b-numeros-do-site.md), da revisão do site de 15/12/2026.
 
@@ -25,25 +25,25 @@ Nenhum desses pontos derruba o site hoje. Juntos, eles são o que separa "muitas
 
 Cada cidade da rede apoiada por trabalhos que são de fato sobre ela, cada crédito levando ao próprio trabalho, cada texto nomeando sem adivinhar e sem fórmula, e os dados livres das narrativas superadas.
 
-## Ponto de partida (15/12/2026, depois da Higiene H8)
+## Ponto de partida atualizado (15/12/2026, pós-M1–M8)
 
-As listas estão em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/), geradas por `como-gerar.py` na mesma pasta (roda só leitura sobre `src/data/` e os dados oficiais desta pasta). São listas **para conferir**, não para mudar em massa: as regras que as geram erram para os dois lados.
+A medição corrente é gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`, leitura exclusiva de `src/data/`), com resumo em [medicoes/qualidade-2026-12-15.md](medicoes/qualidade-2026-12-15.md) e CSVs em `trabalho/qualidade/2026-12-15/`. As listas históricas originais da manhã de 15/12 (`como-gerar.py`, também leitura exclusiva de `src/data/`) seguem preservadas em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/). São listas **para conferir**, não para mudar em massa.
 
-| # | Ponto | Hoje | Lista |
+| # | Ponto | Pós-M8 (15/12/2026) | Lista |
 |---|---|---|---|
-| 1 | Cidades principais com só **1** trabalho `pronto` próprio que não é do IBGE | **98** (67 delas sem nenhum `pronto` regional de reserva; 27 estão no Mapa do Turismo 2026) | `01-cidades-principais-finas.csv` |
-| 2a | Trabalhos `pronto` (fora o IBGE) sem `escopo` | **493**, em 146 cidades | `02a-prontos-sem-escopo.csv` |
-| 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **87**, em 69 cidades | `02b-escopo-municipal-suspeito.csv` |
-| 2c | Mesmo link usado em 3 ou mais cidades | **142** entradas (eram 146 antes da Higiene H6) | `02c-mesmo-trabalho-em-varias-cidades.csv` |
-| 3 | Créditos com link que não leva ao trabalho, ou sem link | **24** (12 para a lista de dissertações da Unicentro, 2 Google Livros, 1 página de busca, 1 raiz de site, 8 sem link) | `03-links-a-trocar.csv` |
+| 1 | Cidades principais com só **1** trabalho `pronto` próprio que não é do IBGE | **98** | `01-cidades-principais-finas.csv` |
+| 2a | Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **490** / 33 | `02a-prontos-sem-escopo.csv` |
+| 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** | `02b-escopo-municipal-suspeito.csv` |
+| 2c | Vínculos em URL usada em 3 ou mais cidades | **166** (após canonização de 27 espelhos em M4) | `02c-mesmo-trabalho-em-varias-cidades.csv` |
+| 3 | Créditos com link que não leva ao trabalho, ou sem link | **30** (**6** `pronto`: 3 Museu SJP + 3 Unicentro; `Guarapuava[22]` corrigido em M4) | `03-links-a-trocar.csv` |
 | 3b | Links quebrados (`404`/`410`) | **36** de 2.489 (1,45%) | `../medicoes/links-2026-12-15.md` |
-| 4 | Frases de leitura com "a autora", "o autor" e afins sem o gênero declarado | **24** frases em 23 cidades | `04-leituras-genero.csv` |
-| 5 | Leituras que abrem com "Conforme/Segundo o IBGE" | **115** de 381 (30%) | `05-leituras-abertura-ibge.csv` |
-| 6 | Resumos (`tx`) iguais em cidades diferentes | **39** resumos, 87 entradas (eram 40 e 89 antes da Higiene H6) | `06-resumos-repetidos.csv` |
+| 4 | Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0 / 0** (concluído em M7, PR #100, com guarda permanente no CI) | `04-leituras-genero.csv` |
+| 5 | Leituras que abrem pelo IBGE | **155** de 381 (regex ampliada em `conferir-qualidade.mjs`) | `05-leituras-abertura-ibge.csv` |
+| 6 | Linhas com resumo (`tx`) repetido (total / mesma cidade) | **87** (**0** na mesma cidade) | `06-resumos-repetidos.csv` |
 | 7 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) | `07-cidades-sem-mapa.csv` |
 | 8 | Cidades do segundo nível | **24** | `08-cidades-regionais.csv` |
-| 8b | Nomes de NRE com prefixo "NRE " em `src/data/nre-municipios.json` | **10** municípios; 40 nomes para 32 núcleos | — |
-| 9 | Restos das narrativas superadas nos dados | `fase` e `papel` em todas as 381 cidades de `rede-parana.json`; campo `f` ("Fase 1" a "Fase 4", "Depois") nos 2.116 trabalhos, exibido no painel da escola (a Higiene H6 já tirou "Fase 1" e "Fase 2" dos textos de lugares, rotas e traduções); `eixos[].cidades` vazio nos 9 eixos | — |
+| 8b | Nomes de NRE com prefixo `"NRE "` em `src/data/nre-municipios.json` | **0** (32/32 núcleos limpos em M2, PR #93, com guarda em `tests/rede-gente.test.mjs`) | — |
+| 9 | Restos das narrativas superadas nos dados | **0** (`fase`, `papel`, `papeis`, `f`, `faseLabel` e 6 selos `"Fase 1"` removidos em M5, PR #96; nota: `rede-parana.json` não possui campo `eixos[].cidades`) | — |
 
 Exemplos concretos, para calibrar quem executa:
 
@@ -62,7 +62,9 @@ A série Higiene H1 a H8 (PRs #78 a #87) foi conduzida pelo Guilherme em 15/12/2
 - **H8 (#87):** levou `nre-municipios.json`, `territorios-oficiais.json` e `mapa-turismo-2026.json` para `src/data/`, criou `pnpm check` e `pnpm links:check` e passou o repositório a fim de linha LF.
 - **H4 e H5 (#82, #84):** contagens do site lidas dos dados, sem número fixo no texto.
 
-O que continua só nesta frente: a revisão das 98 cidades finas, o `escopo` dos 493 `pronto`, as listas 2b e 2c, os 24 links que não levam ao trabalho, o gênero e a abertura das leituras, os resumos repetidos, os campos `fase`, `papel` e `f`, os 10 nomes de NRE com prefixo e o mapa.
+- **Unificação Metodológica M1–M8 (PRs #92 a #101):** concluiu os passos **1** (`scripts/conferir-qualidade.mjs` e `pnpm qualidade:check`), **2** (guardas permanentes em `tests/regras.test.mjs` e `tests/numeros.test.mjs`), **10** (zeradas 100% das ocorrências de Regra 11 e Regra 9 em `leituras-cidades.json`, `eixos-escola.json`, `ficha-estudos.json`, `atrativos.json` e `atrativos-detalhes.json`), **13 e 14** (extinção integral de `fase`, `papel`, `papeis`, `f`, `faseLabel` e 6 selos `"Fase 1"` em `atrativos.json`), **15b** (32/32 NREs limpos em `src/data/nre-municipios.json`), além de todos os 5 erros de [13b-numeros-do-site.md](13b-numeros-do-site.md).
+
+O que permanece aberto nesta frente (revisão editorial e pesquisa): a revisão das 98 cidades finas (Lista 01), o `escopo` dos 490 `pronto` não-IBGE antigos (Lista 02a), os vereditos das Listas 02b e 02c, os 30 links ruins/ausentes (6 `pronto`, Lista 03), a reescrita gradual das aberturas pelo IBGE (Lista 05) e dos resumos repetidos (Lista 06), e novos lugares no mapa (Lista 07).
 
 ## Critério de pronto da frente
 
@@ -82,14 +84,8 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 
 ### A. Medir e travar
 
-1. **Transformar as listas em checagem do repositório.** Levar a lógica de `como-gerar.py` para `scripts/conferir-qualidade.mjs`, que grava os CSVs em `trabalho/qualidade/AAAA-MM-DD/` e um resumo em `docs/planejamento/medicoes/`. *Código.*
-2. **Guardas no CI**, em `tests/regras.test.mjs`, que barram regressão em dado novo:
-   - leitura com "a autora", "o autor", "a pesquisadora", "o pesquisador", "da autora", "do autor", "pela autora", "pelo autor";
-   - `pronto` sem `escopo`;
-   - `pronto` com link para `unicentro.br/ppgh/dissertacoes/`, `books.google`, só para a raiz de um site, ou com `search`, `busca`, `?q=` no endereço;
-   - campo `f`, `fase` ou `papel` em dado novo.
-
-   Ficam de fora as checagens que a Higiene H7 já pôs no CI (duplicata na mesma cidade, soma dos territórios, fases nos textos, palavras proibidas). Os casos de hoje entram numa lista de exceções com data, que só pode diminuir. A guarda pega o que entrar de novo, e as exceções somem à medida que os passos B a E andam.
+1. **Transformar as listas em checagem do repositório.** *Concluído no PR #92 (M1)*: `scripts/conferir-qualidade.mjs` (`pnpm qualidade:check`), gravando CSVs em `trabalho/qualidade/AAAA-MM-DD/` e resumo em `docs/planejamento/medicoes/`.
+2. **Guardas no CI.** *Concluído nos PRs #92, #96 e #100*: `tests/regras.test.mjs`, `tests/numeros.test.mjs` e `tests/integridade.test.mjs` barram gênero adivinhado (Regra 11), jargão de processo (Regra 9), `pronto` sem `escopo` em cidade nova, links ruins em `pronto`, campos legados (`f`, `fase`, `papel`, `papeis`, `faseLabel`), prefixos `"NRE "` e rótulos indevidos do conjunto misto.
 
 ### B. A base de cada cidade
 
@@ -108,32 +104,32 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
    Documento de prefeitura entra como `complementar`, nunca como pesquisa. O que for achado entra pelo integrador, como numa onda.
 5. **Escopo dos 493 `pronto` antigos (lista 2a).** Classificar cada um como `municipio` ou `regiao` pela regra de [01b](01b-segundo-nivel.md): é `municipio` quando o objeto é a cidade, e `regiao` quando o objeto é uma área maior que cita a cidade pelo nome no texto. Lotes por eixo, de 50 a 80 trabalhos, com o mesmo registro do passo 3.
 6. **Vereditos das listas 2b e 2c.** A lista 2b tem 87 entradas e a 2c tem 142, sem sobreposição. Livro ou estudo estadual usado em várias cidades vira `regiao` onde cita a cidade no texto, e `complementar` onde não cita. Estudo feito na cidade, mas cujo título não a nomeia, continua `municipio`, depois de conferido no trabalho. Começar pelas cidades da lista 1, onde um veredito errado muda o nível da cidade.
-7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, linhas 304 a 320) em todas as cidades. A cidade que deixar de fechar o nível principal segue a **D12, decidida em 15/12/2026** (*"Segundo nível ou sai"*): passa ao segundo nível se fechar o critério de [01b](01b-segundo-nivel.md); se não fechar, sai da rede e entra em `dados/sem-pesquisa-suficiente.csv`, com o motivo, até uma onda nova achar pesquisa. Registrar cada mudança em `trabalho/qualidade/consequencias.csv` (cidade, nível antes, nível depois, motivo, data) e aplicar num PR de dados só para isso, depois que os passos 3 e 4 tiverem rodado para a cidade: ninguém sai da rede antes da busca do segundo trabalho.
+7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, função `integrarOnda`) em todas as cidades. A cidade que deixar de fechar o nível principal segue a **D12, decidida em 15/12/2026** (*"Segundo nível ou sai"*): passa ao segundo nível se fechar o critério de [01b](01b-segundo-nivel.md); se não fechar, sai da rede e entra em `dados/sem-pesquisa-suficiente.csv`, com o motivo, até uma onda nova achar pesquisa. Registrar cada mudança em `trabalho/qualidade/consequencias.csv` (cidade, nível antes, nível depois, motivo, data) e aplicar num PR de dados só para isso, depois que os passos 3 e 4 tiverem rodado para a cidade: ninguém sai da rede antes da busca do segundo trabalho.
 
 ### C. Links
 
-8. **Os 23 da lista 3.**
-   - As 12 dissertações da Unicentro: achar a página ou o PDF de cada trabalho no repositório da Unicentro ou na BDTD.
+8. **Os 30 da lista 3 (sendo 6 `pronto`).**
+   - Listas de dissertações/publicações (`unicentro.br/ppgh/dissertacoes/`, `museu.sjp.pr.gov.br/publicacoes/`, `pge.uem.br/dissertacoes/`) e perfis (`escavador.com/sobre/`): achar a página ou o PDF de cada trabalho no repositório institucional ou na BDTD (`Guarapuava[22]` já substituído pelo handle real da Unicentro em M4).
    - Os 2 Google Livros: trocar pela página da editora ou do repositório. Se não houver, manter com a nota "livro impresso, sem versão aberta".
-   - A página de busca (Sidalc): trocar pelo registro do trabalho.
+   - A página de busca (Sidalc) e raízes de site: trocar pelo registro do trabalho.
    - Os 8 sem link: achar o link. Se não houver depois de 6 buscas, o crédito sai da página pública e fica em `trabalho/`, porque a regra 4 pede link da página do trabalho.
 9. **Os 36 quebrados.** Seguir a frente 12, passo 7: trocar só os que falharem em duas medições seguidas, preferindo `handle` ou DOI, que duram mais que um endereço de arquivo.
 
 ### D. Textos
 
-10. **As 24 frases com gênero adivinhado (lista 4).** Reescrever usando o nome de quem pesquisou ("Fulano de Tal examina…"); com mais de uma autoria, "a pesquisa de Fulano e Beltrano". Antes de mudar, abrir o perfil profissional público da pessoa: se o pronome estiver declarado ali, pode ficar.
-11. **As 115 aberturas com o IBGE (lista 5).** A leitura passa a abrir pela pesquisa, que é o diferencial do site; o fato do IBGE vai para a segunda frase, ainda atribuído (regra 5). Lotes de 20 a 30 textos. Quem reescreve não inventa fato: cada frase continua com a mesma fonte. Meta: no máximo 38 leituras (10%) abrindo com o IBGE.
-12. **Os 39 resumos repetidos (lista 6).** Para cada cidade, o resumo diz o que o trabalho diz **sobre aquela cidade**. Se o trabalho só trata da região, o resumo usa a forma do segundo nível ("A pesquisa trata de…, região que inclui…") e o escopo vira `regiao` (passo 6).
+10. **Gênero adivinhado (lista 4).** *Concluído no PR #100 (M7)*: zeradas 100% das ocorrências em `leituras-cidades.json` (31 em 28 cidades), `eixos-escola.json` (171 itens, incluindo `Ele`/`Ela` e `doutoranda`), `ficha-estudos.json` (61 itens) e `atrativos.json` (`stm-matriz-medianeira`), com guarda permanente no CI.
+11. **Aberturas com o IBGE (lista 5 — 155 de 381).** A leitura passa a abrir pela pesquisa, que é o diferencial do site; o fato do IBGE vai para a segunda frase, ainda atribuído (regra 5). Lotes de 20 a 30 textos. Quem reescreve não inventa fato: cada frase continua com a mesma fonte. Meta: no máximo 38 leituras (10%) abrindo com o IBGE.
+12. **Resumos repetidos (lista 6 — 87 linhas em cidades distintas).** Para cada cidade, o resumo diz o que o trabalho diz **sobre aquela cidade**. Se o trabalho só trata da região, o resumo usa a forma do segundo nível ("A pesquisa trata de…, região que inclui…") e o escopo vira `regiao` (passo 6).
 
 ### E. Restos das narrativas superadas
 
-*Código e dados num mesmo PR.*
+*Concluído nos PRs #93 (M2) e #96 (M5).*
 
-13. **Tirar `fase` e `papel`** de `rede-parana.json`. Trocar a ordenação por `papel` em `scripts/onda/integrar.mjs` (linha 414) por eixo e território. Conferir quem mais lê esses campos (`PortfolioComturModal.ts` lê `fase`).
-14. **Tirar o campo `f`** dos trabalhos em `eixos-escola.json`. O painel da escola (`EscolaEixosModal.ts`, linhas 65 e 594) passa a mostrar só o eixo e a linha temática.
-15. **`eixos[].cidades` em `rede-parana.json`**: preencher a partir das cidades, ou tirar o campo se nada o lê.
-15b. **Nomes dos NREs em `docs/planejamento/dados/nre-municipios.json`.** Dez municípios trazem o NRE com o prefixo "NRE " (por exemplo "NRE Maringá" em vez de "Maringá"), o que dá 40 nomes para 32 núcleos. O arquivo é lido por `scripts/hubs.mjs` e `scripts/dados-abertos.mjs`, então o nome errado pode aparecer na página da cidade e em `/dados/cidades.csv`. Tirar o prefixo e acrescentar ao teste `rede-gente.test.mjs` que há exatamente 32 nomes.
-16. **Glossário do Norte**: os números do dia passam a ficar só em [00-estado-atual.md](00-estado-atual.md). *Feito neste PR.*
+13. **Tirar `fase` e `papel`** de `rede-parana.json` (e `papeis`, `destaques[].fase`, `faseLabel` e 6 selos `"Fase 1"` em `atrativos.json`). *Concluído no PR #96 (M5)*: ordenação em `scripts/onda/integrar.mjs` trocada para `eixo`, `territorio` e `nome`.
+14. **Tirar o campo `f`** dos trabalhos em `eixos-escola.json` (e `eixos[].fase`). *Concluído no PR #96 (M5)*: `EscolaEixosModal.ts` exibe apenas eixo, linha temática e `tipo` revisado.
+15. **`eixos[].cidades` em `rede-parana.json`**: *não aplicável* — conferido em disco que `rede-parana.json` não possui esse campo (apenas `numero` e `nome` em `eixos[]`).
+15b. **Nomes dos NREs em `src/data/nre-municipios.json`.** *Concluído no PR #93 (M2)*: removidos os 10 prefixos `"NRE "` diretamente em `src/data/nre-municipios.json` (32/32 núcleos limpos) e adicionada guarda permanente em `tests/rede-gente.test.mjs`.
+16. **Glossário do Norte**: os números do dia ficam apenas em [00-estado-atual.md](00-estado-atual.md). *Concluído.*
 
 ### F. Mapa e fichas
 

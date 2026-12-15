@@ -18,6 +18,10 @@ Regras editoriais fixas aplicadas às traduções em `/en/` e `/es/` (Decisão D
 | Da memória do lugar | From the memory of this place | De la memoria del lugar |
 | Sobre | About | Acerca de |
 | Texto em português | Text in Portuguese | Texto en portugués |
+| Nível principal (pesquisa própria) | Dedicated municipal research | Investigación propia del municipio |
+| Pesquisa regional (2º nível) | Regional research (cities without at least two dedicated studies yet; pages gather regional studies that cite them by name) | Investigación regional (municipios que aún no reúnen al menos dos estudios propios; sus páginas reúnen estudios regionales que los citan por nombre) |
+| Referências (conjunto misto) | References (research studies and other public sources) | Referencias (investigaciones y otras fuentes públicas) |
+| Pesquisas (subconjunto `tipo: pesquisa`) | Research studies | Investigaciones |
 
 ## 2. Aviso obrigatório de tradução (passo 5)
 

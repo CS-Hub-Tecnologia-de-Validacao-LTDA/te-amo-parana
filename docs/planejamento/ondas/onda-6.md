@@ -1,4 +1,4 @@
-# Onda 6 · 15/12/2026 · PR #onda-6
+# Onda 6 · 15/12/2026 · PR #71
 
 | | Planejado | Entrou (principal) | Entrou (2º nível regional) | Ficou de fora |
 |---|---:|---:|---:|---:|

@@ -1,6 +1,6 @@
 # 13b. Números do site: um número para cada coisa
 
-Estado: sinalizado em 15/12/2026, a partir da revisão diária do site (rodada 10, documento "Revisão do site, rodada 10 (15/12/2026)" no Drive) e conferido na `main` (commit `ab70e8f`). Nada desta página foi executado no site.
+Estado: **concluída em 15/12/2026 (PRs #92 a #101 — Unificação Metodológica M1–M8)**. Todos os 5 erros sinalizados na rodada 10 foram corrigidos nos dados, templates, modais, traduções EN/ES, dados abertos (`/dados/referencias.csv`) e travados por guardas permanentes em `tests/numeros.test.mjs`, `tests/regras.test.mjs` e `tests/dados-abertos.test.mjs`.
 
 Pedido do Guilherme, 15/12/2026: *"Sinaliza todos esses erros grosseiros e norteia a correção no te amo Paraná"*.
 
@@ -8,14 +8,14 @@ Esta página é um anexo da [frente 13](13-qualidade-dos-dados.md) e segue o [NO
 
 ## Resumo
 
-| # | Erro visto no site | Causa | Número certo |
+| # | Erro visto no site | Causa | Resultado aplicado (PRs #92–#99) |
 |---|---|---|---|
-| 1 | Trabalhos aparecem como 2.116, 2.117, 1.328 e 1.199 | 2.116 conta vínculos obra×cidade, não obras; 2.117, 1.328 e 1.199 são números escritos à mão e antigos | **1.883 obras distintas**, ligadas a 381 cidades por **2.116 vínculos** |
-| 2 | Cidades: 381 na capa, 145 no Sobre, 359 + 22 na exportação | 145 é texto à mão antigo; 359 + 22 conta outra coisa (escopo das linhas), não o nível da cidade | **381 = 357 no nível principal + 24 no segundo nível** |
-| 2b | "Pesquisa regional" sem explicação | A definição só aparece na página da cidade | Uma frase fixa, igual em todo lugar |
-| 3 | "Referências universitárias" e "trabalhos acadêmicos" cobrem IBGE, INPI, prefeituras, normas e notícias | O rótulo nasceu quando o acervo só tinha pesquisa | Rótulo "referências"; "pesquisas" só para o que é pesquisa (estimativa: **1.503** das 1.883 obras) |
-| 4 | Sobre: "Sul do Paraná ... a ser implementado em 2025" | Nota copiada da página oficial em 2025 e não relida | O que a página oficial disser no dia da leitura, com a data |
-| 5 | Sobre e README: "60 fps em GPU" | Afirmação sem medição | Sai, ou entra só com medição registrada |
+| 1 | Trabalhos aparecem como 2.116, 2.117, 1.328 e 1.199 | 2.116 conta vínculos obra×cidade, não obras; 2.117, 1.328 e 1.199 eram números escritos à mão e antigos | **1.882 obras distintas** (após canonização de 27 espelhos e separação de capítulos de coletânea), ligadas a 381 cidades por **2.116 vínculos** (PR #95 / M4) |
+| 2 | Cidades: 381 na capa, 145 no Sobre, 359 + 22 na exportação | 145 era texto à mão antigo; 359 + 22 contava escopo das linhas, não o nível da cidade | **381 = 357 no nível principal + 24 no segundo nível**, unificado em PT/EN/ES, JSON-LD, `llms.txt` e modais (PRs #93–#94 / M2–M3) |
+| 2b | "Pesquisa regional" sem explicação | A definição só aparecia na página da cidade | Frase fixa única `DEFINICAO_PESQUISA_REGIONAL` (+ EN/ES) em `src/lib/segundoNivel.ts`, exibida em todas as superfícies (PR #94 / M3) |
+| 3 | "Referências universitárias" e "trabalhos acadêmicos" cobriam IBGE, INPI, prefeituras, normas e notícias | O rótulo nasceu quando o acervo só tinha pesquisa | Campo revisado `tipo` (7 valores) em 100% dos 2.116 vínculos: **1.490 `pesquisa`**, **313 `dado_oficial`**, **42 `poder_publico`**, **14 `noticia`**, **12 `registro_inpi`**, **9 `editorial_institucional`**, **2 `norma`**; rótulos PT/EN/ES, filtro e `referencias.csv` unificados (PRs #97–#99 / M6a–M6c) |
+| 4 | Sobre: "Sul do Paraná ... a ser implementado em 2025" | Nota copiada da página oficial em 2025 e não relida | Releitura registrada em **15/12/2026** sem ano caduco em `rede-parana.json` e `fontes.json` (PR #93 / M2) |
+| 5 | Sobre e README: "60 fps em GPU" | Afirmação sem medição | Removido de `PortfolioComturModal.ts`, `fontes.json` e `README.md`, travado por guarda em `tests/numeros.test.mjs` (PR #93 / M2) |
 
 A exportação usada pela revisão como "fonte certa" (`autores-por-cidade-2026-12-15.csv`, 1.029 linhas, 942 a 955 obras conforme a regra de contagem) é a lista filtrada da frente 03: só trabalhos `pronto` e `restricao` que não são do IBGE. Ela serve para contato com autores e não é o acervo inteiro, por isso não é o número a mostrar.
 
