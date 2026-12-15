@@ -72,11 +72,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   const leiturasCidades = ler('leituras-cidades');
   const eixosEscola = ler('eixos-escola');
   const municipios = ler('municipios');
+  const mapaTurismoRaw = JSON.parse(readFileSync('docs/planejamento/dados/mapa-turismo-2026.json', 'utf8'));
+  const mapaTurismoSet = new Set(mapaTurismoRaw.municipios || []);
 
   const fotoPrincipal = a => (a.fotoPrincipal ? fotos.get(a.fotoPrincipal) : undefined);
   const regiaoPorNumero = new Map(regioes.map(r => [r.eixoNumero, r]));
   const eixoEscolaPorNumero = new Map(eixosEscola.eixos.map(e => [e.numero, e]));
   const ibgePorNome = new Map(municipios.map(m => [m.nome, m.id]));
+  const municipioPorNome = new Map(municipios.map(m => [m.nome, m]));
 
   // 1. 145 Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
   for (const cid of redeParana.cidades) {
@@ -93,8 +96,21 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     const url = `${SITE_URL}/cidade/${slug}/`;
     const leituraCidade = leiturasCidades[cid.nome] || '';
     const textoLeitura = typeof leituraCidade === 'string' ? leituraCidade : leituraCidade?.texto || '';
+    const perguntaCidade = typeof leituraCidade === 'object' && leituraCidade?.pergunta ? leituraCidade.pergunta : '';
     const semLugar = locaisCidade.length === 0;
     const regional = ehCidadeRegional(cid);
+    const noMapaTurismo = mapaTurismoSet.has(cid.nome);
+    const contagemLinhas = new Map();
+    for (const it of estudos) {
+      if (it.l) contagemLinhas.set(it.l, (contagemLinhas.get(it.l) || 0) + 1);
+    }
+    const linhasPrincipais = [...contagemLinhas.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR'))
+      .slice(0, 3)
+      .map(([nomeLinha, qtd]) => ({ nomeLinha, qtd }));
+    const lugarTurma = locaisCidade.find(a => !a.modoLeitura) || locaisCidade[0] || null;
+    const estudoTurma = estudosPublicaveis[0] || null;
+    const perguntaTurma = perguntaCidade || (eixoEscolaPorNumero.get(cid.eixo)?.perguntaNorteadora || '');
     const vizinhasTerritorio = redeParana.cidades
       .filter(c => c.territorio === cid.territorio && c.nome !== cid.nome)
       .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
@@ -148,7 +164,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
         <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
-        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${semLugar ? 'no atlas' : 'no mapa'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
@@ -160,7 +176,21 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       ${leituraCidade || regional ? `<section aria-label="${h(tituloSecaoPesquisas(cid.nome, regional))}">
         <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
         ${regional ? `<p class="hub-aviso" role="note">${h(avisoSegundoNivelTexto(cid.nome))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
-        ${leituraCidade ? `<p>${h(typeof leituraCidade === 'string' ? leituraCidade : leituraCidade.texto)}</p>` : ''}
+        ${textoLeitura ? `<p>${h(textoLeitura)}</p>` : ''}
+      </section>` : ''}
+      ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
+        <h2>Linhas temáticas em destaque</h2>
+        <div class="hub-rodape-links">
+          ${linhasPrincipais.map(({ nomeLinha, qtd }) => `<a href="${BASE}/eixo/${h(reg.id)}/">${h(nomeLinha)} (${qtd})</a>`).join('')}
+        </div>
+      </section>` : ''}
+      ${(perguntaTurma || lugarTurma || estudoTurma) ? `<section data-para-levar-turma aria-label="Para levar a turma em ${h(cid.nome)}">
+        <h2>Para levar a turma</h2>
+        <ul class="hub-lista">
+          ${lugarTurma ? `<li><strong>Lugar em destaque</strong><span><a href="${BASE}/lugar/${h(lugarTurma.id)}/">${h(lugarTurma.nome)}</a>${lugarTurma.modoLeitura ? ' (somente leitura e pesquisa)' : ''}</span></li>` : ''}
+          ${estudoTurma ? `<li><strong>Pesquisa para preparar a aula</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
+          ${perguntaTurma ? `<li><strong>Pergunta de estudo</strong><span>${h(perguntaTurma)}</span></li>` : ''}
+        </ul>
       </section>` : ''}
       ${semLugar ? '' : `<section aria-label="Lugares em ${h(cid.nome)}">
         <h2>Lugares em ${h(cid.nome)} (${locaisCidade.length})</h2>
@@ -181,6 +211,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         </div>
       </section>` : ''}
       <section class="hub-impressao-rodape" data-qr-cidade aria-label="Versão para impressão e código QR">
+        ${perguntaCidade ? `<p class="hub-aviso"><strong>Pergunta de estudo para a turma:</strong> ${h(perguntaCidade)}</p>` : ''}
         ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false })}</div>` : ''}
         <div class="hub-qr-bloco">
           <div>
@@ -213,6 +244,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
   for (const r of regioes) {
     const locaisEixo = atrativos.filter(a => a.regiao === r.id);
     const cidadesEixo = redeParana.cidades.filter(c => c.eixo === r.eixoNumero);
+    const cidadesSequenciaLeitura = [...cidadesEixo].sort((a, b) => {
+      const ma = municipioPorNome.get(a.nome);
+      const mb = municipioPorNome.get(b.nome);
+      const la = Array.isArray(ma?.centro) ? ma.centro[0] : 0;
+      const lb = Array.isArray(mb?.centro) ? mb.centro[0] : 0;
+      return lb - la || a.nome.localeCompare(b.nome, 'pt-BR');
+    });
+    const semMapaEixo = cidadesSequenciaLeitura.filter(c => !c.noMapa);
     const seq = eixoEscolaPorNumero.get(r.eixoNumero);
     const rotasEixo = (seq?.rotasIds || []).map(id => roteiros.find(x => x.id === id)).filter(Boolean);
     const capa = locaisEixo.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
@@ -240,6 +279,13 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         <div class="hub-rodape-links">
           ${cidadesEixo.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}</a>`).join('')}
         </div>
+      </section>
+      <section data-sequencia-leitura aria-label="Sequência geográfica de leitura do eixo">
+        <h2>Sequência de leitura do eixo (leste → oeste${semMapaEixo.length ? `, incluindo ${semMapaEixo.length} cidades de entrada pelas pesquisas` : ''})</h2>
+        <p>Percurso de leitura escolar ordenado geograficamente por todas as cidades deste eixo — sem exigir visita presencial nem criar pontos no mapa para temas sensíveis.</p>
+        <ol class="hub-lista">
+          ${cidadesSequenciaLeitura.map((c, idx) => `<li><a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${String(idx + 1).padStart(2, '0')} · ${h(c.nome)}</a><span>${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Mapa e pesquisas' : 'Somente leitura (entrada pelas pesquisas)'} · ${h(c.territorio)}</span></li>`).join('')}
+        </ol>
       </section>
       ${rotasEixo.length ? `<section aria-label="Roteiros do eixo">
         <h2>Roteiros do eixo</h2>

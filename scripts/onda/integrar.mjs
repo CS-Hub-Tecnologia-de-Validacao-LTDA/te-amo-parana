@@ -373,8 +373,11 @@ export function integrarOnda({
       }
     }
 
+    const perguntaPadrao =
+      leituraPergunta ||
+      `O que as pesquisas sobre ${cidade} e sua região revelam sobre a formação histórica, cultural e ambiental do município?`;
     leiturasCidades[cidade] = formatoLeituraObjeto
-      ? { texto: leituraTexto, ...(leituraPergunta ? { pergunta: leituraPergunta } : {}) }
+      ? { texto: leituraTexto, pergunta: perguntaPadrao }
       : leituraTexto;
 
     fichaEstudos[cidade] = ordenados

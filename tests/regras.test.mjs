@@ -150,11 +150,32 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
     );
 
     const leitura = leituras[cid.nome];
-    const texto = typeof leitura === 'string' ? leitura : leitura?.texto;
     assert.ok(
-      typeof texto === 'string' && texto.trim().length >= 80,
+      leitura && typeof leitura === 'object',
+      `Cidade ${cid.nome} deve usar formato objeto { texto, pergunta } em leituras-cidades.json`,
+    );
+    assert.ok(
+      typeof leitura.texto === 'string' && leitura.texto.trim().length >= 80,
       `Cidade ${cid.nome} sem texto de leitura escolar em leituras-cidades.json`,
     );
+    assert.ok(
+      typeof leitura.pergunta === 'string' && leitura.pergunta.trim().length >= 20 && leitura.pergunta.trim().endsWith('?'),
+      `Cidade ${cid.nome} sem pergunta de estudo válida em leituras-cidades.json`,
+    );
+  }
+
+  for (const [cidade, val] of Object.entries(leituras)) {
+    assert.ok(val && typeof val === 'object' && typeof val.texto === 'string' && val.texto.trim().length >= 80, `Entrada inválida em leituras-cidades.json: ${cidade}`);
+    assert.ok(typeof val.pergunta === 'string' && val.pergunta.trim().length >= 20 && val.pergunta.trim().endsWith('?'), `Pergunta inválida em leituras-cidades.json: ${cidade}`);
+  }
+});
+
+test('Frente 10 (passo 11): lista oficial do Mapa do Turismo Brasileiro 2026 tem 166 municípios válidos do Paraná', () => {
+  const mapa = lerJson('docs/planejamento/dados/mapa-turismo-2026.json');
+  const municipios = new Set(lerJson('src/data/municipios.json').map((m) => m.nome));
+  assert.equal(mapa.municipios.length, 166);
+  for (const nome of mapa.municipios) {
+    assert.ok(municipios.has(nome), `Município do Mapa do Turismo não casa com municipios.json: "${nome}"`);
   }
 });
 
