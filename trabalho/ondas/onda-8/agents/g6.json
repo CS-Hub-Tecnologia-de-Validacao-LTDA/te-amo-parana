@@ -1,0 +1,551 @@
+[
+  {
+    "cidade": "São Pedro do Iguaçu",
+    "leitura_cidade": "O histórico levantado pelo IBGE mostra que o povoamento de São Pedro do Iguaçu começou em 1963 em área de mata virgem, marcado por graves conflitos fundiários, pelo ciclo da madeira e do palmito e pelo encontro de pioneiros mineiros, nordestinos e descendentes de teuto-germânicos e italianos. A pesquisa de Adalberto Telesca Barbosa analisa as disparidades de desenvolvimento local entre São Pedro do Iguaçu e Maripá a partir da colonização, da terra e do associativismo, enquanto Josiane Carine Hammes avalia os serviços ecossistêmicos do Parque Estadual Cabeça do Cachorro.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a ocupação pioneira e os conflitos agrários descritos pelo IBGE se relacionam às desigualdades locais estudadas por Barbosa e à preservação do Parque Estadual Cabeça do Cachorro analisada por Hammes?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Hammes, Josiane Carine. Avaliação de serviços ecossistêmicos em uma unidade de conservação do oeste do Paraná, Brasil (2026). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Parque Estadual Cabeça do Cachorro",
+        "s": "pronto",
+        "tx": "O estudo avalia o potencial de fornecimento de serviços ecossistêmicos pelo Parque Estadual Cabeça do Cachorro (PECC), localizado em São Pedro do Iguaçu. A pesquisa destaca a fragmentação da Mata Atlântica no Paraná pela exploração madeireira e expansão agrícola e busca valorizar os benefícios sociais, econômicos e ambientais da vegetação nativa para orientar políticas públicas.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_516e387d387cd170c0da798645fbe1b0"
+      },
+      {
+        "cr": "Barbosa, Adalberto Telesca. Desenvolvimento local e nível de organização social: estudo da disparidade entre dois municípios da região de Toledo PR (2012). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a organização das sociedades locais por meio de suas entidades associativas na região administrativa de Toledo, no Oeste do Paraná. O estudo compara diretamente os municípios de Maripá e São Pedro do Iguaçu, que apresentam semelhanças territoriais e populacionais, mas forte discrepância nos níveis de desenvolvimento ligados ao processo de colonização, solos e distribuição de terras.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_bca86f402b1fb174eeed980a7c820a6c"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de São Pedro do Iguaçu (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O povoamento iniciou-se em 1963 com a derrubada de 1.452 hectares de mata virgem e enfrentou graves conflitos de terra com derramamento de sangue dos pioneiros. A população reuniu mineiros, nordestinos e grupos teuto-germânicos e italianos vindos do Rio Grande do Sul e de Santa Catarina, tendo a primeira década marcada pelo ciclo da madeira e pela extração do palmito.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Agudos do Sul",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE, Agudos do Sul surgiu incentivado por extensos ervais de erva-mate e pela fixação inicial das famílias Fagundes, Alves e Cuba, recebendo o nome de Agudos em 1903 por causa de um cerro local. No campo do planejamento urbano, a tese de Hamilton Costa Junior utiliza o Índice de Desenvolvimento Humano (IDH) como subsídio para pensar municípios de pequeno porte a partir do caso de Agudos do Sul.",
+    "pendencias": [
+      "O registro de Costa Junior (2012) na BDTD traz apenas nota catalográfica da tese na UFSC, sem resumo expandido; recomenda-se leitura do trabalho completo."
+    ],
+    "pergunta_estudo": "De que modo a transição da economia ervateira descrita pelo IBGE para os desafios contemporâneos de planejamento urbano aparece quando se analisa o IDH de Agudos do Sul na pesquisa de Costa Junior?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Costa Junior, Hamilton. O índice de desenvolvimento humano como subsídio ao planejamento urbano em municípios de pequeno porte: caso de Agudos do Sul - PR (2012). UFSC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Tese de doutorado defendida no Programa de Pós-Graduação em Engenharia Civil da Universidade Federal de Santa Catarina (UFSC), registrada em 2012. A pesquisa analisa a aplicação do Índice de Desenvolvimento Humano (IDH) como instrumento de subsídio ao planejamento urbano em municípios de pequeno porte, tomando como estudo de caso Agudos do Sul (PR).",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFSC_f88ebb0e45f0e25122e184e1cb5c5d79"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Agudos do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A povoação formou-se a partir da exploração da erva-mate e da fixação das famílias Fagundes, Alves e Cuba, tendo como fundador o coronel da Guarda Nacional José João Machado Fagundes. Em 1903 tornou-se distrito de São José dos Pinhais e recebeu o nome de Agudos devido a um cerro no local, passando temporariamente a Carijos em 1943 para evitar troca de correspondências com Agudos (SP).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/agudosdosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Contenda",
+    "leitura_cidade": "O histórico do IBGE registra que Contenda nasceu por volta de 1895, quando imigrantes poloneses enviados às proximidades do Rio Iguaçu enfrentaram disputas de terras com posseiros antes de consolidar um povoado agrícola emancipado em 1951. Na produção contemporânea, José Luiz Ferreira da Trindade caracteriza variedades de batata cultivadas em Contenda para uso doméstico e tecnológico, e Israel L-Medina investiga a ocorrência do nematoide das galhas em lavouras de batata do município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o passado agrícola construído pelos imigrantes poloneses descrito pelo IBGE se conecta à consolidação de Contenda como grande produtora de batata estudada por Trindade e L-Medina?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Trindade, José Luiz Ferreira da. Caracterização de variedades de batata do município de Contenda-PR e indicações quanto ao uso doméstico e tecnológico (2012). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho destaca Contenda como um dos maiores produtores de batata do estado do Paraná e analisa as variedades Achat, Contenda, Delta, Elvira e Monalisa. Foram avaliados componentes físico-químicos como umidade, cinzas, sólidos totais, amido, acidez titulável e vitamina C, além da classificação comercial, apontando Delta, Elvira e Monalisa com os melhores índices de sólidos totais.",
+        "u": "https://periodicos.utfpr.edu.br/rbta/article/view/1237"
+      },
+      {
+        "cr": "L-Medina,Israel. Ocorrência de Meloidogyne ethiopica no Paraná e reação de cultivares de batata ao nematoide das galhas (2014). ABH.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa relata a detecção de plantas de batata das cultivares Agata e Caesar debilitadas, com sistema radicular repleto de galhas e empipocamento severo nos tubérculos causado pelo nematoide das galhas (Meloidogyne sp.), foram detectadas em Contenda, município produtor tradicional do Paraná. Por meio de eletroforese identificou-se o nematoide Meloidogyne ethiopica (Est E3) e conduziram-se ensaios em casa de vegetação para avaliar o fator de reprodução da praga em diferentes cultivares.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/ABH-1_0020824a0f3e01be9e04c136d521a1a0"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Contenda (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Por volta de 1895, imigrantes poloneses encaminhados para o leste da Lapa, perto do Rio Iguaçu, enfrentaram combates pela posse das terras com posseiros locais, dando origem ao nome Contenda. Após a resolução das disputas, os colonos dedicaram-se à agricultura, sendo o núcleo elevado a distrito da Lapa em 1918 e emancipado em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/contenda.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Doutor Ulysses",
+    "leitura_cidade": "O histórico do IBGE aponta que Doutor Ulysses se originou do antigo distrito de Varzeão, pertencente a Cerro Azul, alcançando emancipação inicialmente como Vila Branca em 1990 e instalação em 1993. Estudos recentes de Suelen Guadanhin, Carolina Krzyzanoski dos Santos e Andriéli Gmach examinam, respectivamente, a mobilidade rural-urbana pelas estradas do município, o empoderamento feminino na revisão dos planos diretores participativos e o papel das rodovias no crescimento econômico local.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma as condições das estradas rurais e rodovias estudadas por Guadanhin e Gmach influenciam a vida cotidiana e a participação das mulheres nas decisões urbanas analisadas por Santos em Doutor Ulysses?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Guadanhin, Suelen. Mobilidade cotidiana populacional entre o campo e a cidade no município de Doutor Ulysses, Paraná (2024). UEPG.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa como a mobilidade cotidiana entre o campo e a cidade estrutura a conectividade espacial de Doutor Ulysses (PR). Com apoio de Sistemas de Informações Geográficas (SIG) e leituras comunitárias em convênio entre a UEPG e a Prefeitura Municipal, o estudo levantou características de estradas e caminhos rurais e o papel do transporte individual frente às dificuldades das localidades rurais.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEPG-25_53facc9a0652999ec9dea76956c13754"
+      },
+      {
+        "cr": "Santos, Carolina Krzyzanoski dos. Empoderamento de mulheres através da revisão de planos diretores participativos de municípios com IDH baixo no estado do Paraná (2024). UEPG.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investiga o empoderamento de mulheres na construção de projetos de desenvolvimento por meio da revisão dos Planos Diretores Participativos em Cerro Azul e Doutor Ulysses, os dois municípios com menor IDH do Paraná. A pesquisa destaca a vulnerabilidade institucional local e evidencia que a precariedade de serviços públicos e equipamentos urbanos afeta mais diretamente as mulheres, associadas ao trabalho doméstico e de cuidado.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEPG-25_0a89b6a905abe16a6ca4fe39be7aa369"
+      },
+      {
+        "cr": "Gmach, Andriéli. ALGUMAS CONSIDERAÇÕES SOBRE O PAPEL DOS SISTEMAS DE ENGENHARIA NO VALE DO RIBEIRA PARANAENSE (2025). UNITAU.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo discute a relação entre sistemas de engenharia rodoviários e o crescimento econômico de Adrianópolis, Cerro Azul e Doutor Ulysses, no Vale do Ribeira paranaense. Comparando a arrecadação de ICMS entre 1997 e 2022, a autora conclui que as rodovias não geram desenvolvimento por si sós, mas atuam como condição importante para ampliar a arrecadação municipal e regional.",
+        "u": "https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8195"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Doutor Ulysses (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Entre 1936 e 1988, a localidade figurou como o distrito de Varzeão no município de Cerro Azul, tendo cedido parte de seu território em 1943 para a criação de Sengés. Em novembro de 1990 foi emancipado como Vila Branca, sendo instalado em janeiro de 1993 já após a alteração legislativa de dezembro de 1992.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doutorulysses.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Tijucas do Sul",
+    "leitura_cidade": "De acordo com o IBGE, Tijucas do Sul tem origens ligadas aos antigos arraiais de mineração dos Campos Gerais de Curitiba no século XVII e ao desmembramento de São José dos Pinhais, com freguesia criada em 1882 sob invocação de Nossa Senhora das Dores. Na produção acadêmica sobre o município, Talita Matucheski propõe acomodações sustentáveis integradas à paisagem rural local, enquanto Gabriela Pasini Tamanho investiga a prevalência de leptospirose em rebanho bovino de corte na Fazenda Iracema.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a vocação rural de Tijucas do Sul, estudada tanto na pecuária bovina por Tamanho quanto no turismo de cabanas sustentáveis por Matucheski, dialoga com sua formação histórica descrita pelo IBGE?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Matucheski, Talita. Cabanas de refúgio: acomodações sustentáveis em Tijucas do Sul/PR (2022). Ânima.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho analisa diretrizes para a concepção arquitetônica de cabanas de refúgio sustentáveis inseridas na paisagem rural de Tijucas do Sul (PR). A pesquisa examina três estudos de caso e o histórico desse tipo de moradia, destacando como acomodações voltadas ao lazer e à qualidade de vida podem valorizar a natureza local e o conforto dos visitantes.",
+        "u": "https://repositorio.animaeducacao.com.br/handle/ANIMA/29530"
+      },
+      {
+        "cr": "Tamanho, Gabriela Pasini. Leptospirose: levantamento da prevalência em um rebanho de bovinos de corte na região de Tijucas do Sul-PR (2020). UNICSUL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Fazenda Iracema",
+        "s": "pronto",
+        "tx": "O estudo determinou a prevalência de sorovares de leptospirose no rebanho bovino da Fazenda Iracema, em Tijucas do Sul (PR), visando avaliar possíveis impactos na taxa de fertilidade da estação de monta de 2018 a 2019. Foram analisadas 50 amostras de sangue por soroaglutinação microscópica para oito sorovares, registrando-se 22% de animais reagentes.",
+        "u": "https://repositorio.cruzeirodosul.edu.br/handle/123456789/3301"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Tijucas do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A área pertenceu aos Campos Gerais de Curitiba, onde mineradores bandeirantes, vicentistas e portugueses fundaram arraiais no século XVII em busca de ouro, entre eles o Arraial Grande, que originou Curitiba, São José dos Pinhais e Tijucas do Sul. A colonização efetiva avançou de modo lento, levando à criação da freguesia sob invocação de Nossa Senhora das Dores apenas em 1882.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tijucasdosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cruz Machado",
+    "leitura_cidade": "O histórico do IBGE destaca a fundação do Núcleo Colonial Federal Cruz Machado em 1910 para colonização agrícola por imigrantes poloneses, então vinculado a União da Vitória. Essa trajetória rural e camponesa é aprofundada por Luciane Maria Serrer de Mattos, que investiga a Pedagogia da Alternância na Casa Familiar Rural de Cruz Machado, e por Vanderlei Marinheski, que analisa a perda de solo e a capacidade de uso da terra na agricultura familiar da bacia do Rio do Atalho.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira os saberes da agricultura familiar estudados por Marinheski na bacia do Rio do Atalho dialogam com a formação escolar dos jovens do campo investigada por Mattos na Casa Familiar Rural de Cruz Machado?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Mattos, Luciane Maria Serrer de. O plano de formação no contexto da pedagogia da alternância: articulações entre temas geradores e conteúdos do ensino médio na Casa Familiar Rural de Cruz Machado - PR (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Casa Familiar Rural de Cruz Machado",
+        "s": "pronto",
+        "tx": "A pesquisa investiga como se estruturam as articulações do Plano de Formação no contexto da Pedagogia da Alternância na Casa Familiar Rural de Cruz Machado (PR). O estudo analisa de que modo essa proposta pedagógica busca oferecer aos jovens do campo uma educação de ensino médio que integre saberes experienciais à formação geral e profissional.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_7638d67d82f4b728e1253959da8eb171"
+      },
+      {
+        "cr": "Marinheski, Vanderlei. CAPACIDADE DE USO DA TERRA E PERDA DE SOLO EM UMA PROPRIEDADE REPRESENTATIVA NA BACIA HIDROGRÁFICA DO RIO DO ATALHO, CRUZ MACHADO – PR. (2011). UEPG.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia Hidrográfica do Rio do Atalho",
+        "s": "pronto",
+        "tx": "O trabalho avaliou fontes de produção de sedimentos e elaborou um mapa de capacidade de uso da terra em propriedade representativa da bacia do Rio do Atalho, em Cruz Machado (PR). Em relevo íngreme e sistema de agricultura familiar com uso de ferramentas manuais e tração animal, foram monitoradas perdas de solo com pinos de erosão em cultivos de milho, erva-mate, pastagem e estradas rurais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG_498a0ea18c2da013820f4bab2b35a4c8"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Cruz Machado (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Ligado à imigração polonesa iniciada no Paraná em 1870 e à formação de colônias agrícolas no sul do estado, o Núcleo Colonial Federal Cruz Machado foi fundado por iniciativa governamental em 19 de dezembro de 1910. O núcleo visava aproveitar e povoar terras voltadas à agricultura e foi elevado a Distrito Judiciário de União da Vitória em 22 de fevereiro de 1918.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzmachado.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Paulo Frontin",
+    "leitura_cidade": "Segundo o IBGE, Paulo Frontin originou-se do Núcleo Federal Vera Guarani, fundado em 1902 para imigrantes ucranianos e poloneses e impulsionado em 1904 pela chegada da Estrada de Ferro São Paulo–Rio Grande. Sobre o ambiente natural e a produção agrícola do município, Eduardo Biella inventariou a anurofauna da Floresta Estadual de Santana, enquanto Marina Fernanda da Silva Junges avaliou a qualidade tecnológica de farinhas de trigo cultivadas em Paulo Frontin.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a convivência entre remanescentes de Floresta com Araucária estudados por Biella na Floresta Estadual de Santana e a produção agrícola de trigo pesquisada por Junges ajuda a explicar o território de Paulo Frontin desde a chegada da ferrovia?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Biella, Eduardo. ANUROFAUNA TERRESTRE DA FLORESTA ESTADUAL DE SANTANA (2020). UNOCHAPO.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Floresta Estadual de Santana",
+        "s": "pronto",
+        "tx": "O estudo descreve a estrutura da anurofauna em um remanescente de 60,50 hectares de Floresta Ombrófila Mista na Floresta Estadual de Santana, em Paulo Frontin (PR). Entre novembro de 2018 e fevereiro de 2019, por meio de armadilhas de queda (pitfall-trap), foram registradas 13 espécies de anfíbios, com destaque para as famílias Hylidae e Leptodactylidae.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNOCHAPO-4_7e99471d72bd3abfebdf43b0f63526e4"
+      },
+      {
+        "cr": "Junges, Marina Fernanda da Silva. Qualidade tecnológica da farinha trigo (triticum aestivum l.) obtida a partir de variedades cultivadas no Paraná (2024). UEPG.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avalia parâmetros físico-químicos e reológicos de farinhas obtidas de variedades de trigo cultivadas no Paraná para orientar suas aplicações industriais. Foram analisadas amostras de trigo provenientes de Arapoti, Paulo Frontin e Ponta Grossa quanto ao peso hectolítrico, peso de mil grãos, moagem experimental e rendimento de extração.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Paulo Frontin (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "Estação Ferroviária de Paulo Frontin (núcleo histórico)",
+        "s": "pronto",
+        "tx": "A partir da chegada de imigrantes poloneses, ucranianos e russos à região de Mallet em 1900, o Governo Federal fundou em 20 de janeiro de 1902 o Núcleo Federal Vera Guarani, sede da futura Estação Ferroviária de Paulo Frontin. A colônia recebeu forte impulso com a inauguração, em 20 de abril de 1904, do trecho ferroviário entre Dorizon e Paulo Frontin pela Estrada de Ferro São Paulo–Rio Grande.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paulofrontin.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Pinhão",
+    "leitura_cidade": "O levantamento histórico do IBGE registra que a região de Pinhão era originalmente habitada por povos indígenas com aldeias nos Campos de Pinhão e que o povoado Vila Nova do Pinhão nasceu de conflitos pela ocupação da terra, da construção de uma casa de pedra e da capela do Divino Espírito Santo. Nesta passada, todas as candidaturas acadêmicas listadas tratavam da semente do pinheiro (pinhão) ou da planta pinhão-manso, não havendo pesquisa universitária sobre o município de Pinhão (PR).",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Quais relatos locais e fontes documentais poderiam esclarecer a história das aldeias indígenas nos Campos de Pinhão e da formação de Vila Nova do Pinhão registradas no histórico do IBGE?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Pinhão (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre a antigas áreas indígenas ou propriedades particulares.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Os habitantes originários da região eram povos indígenas com aldeias nos Campos de Pinhão, onde surgiu Vila Nova do Pinhão após a instalação de Silvério de Oliveira e Antônia Maria de Jesus, que doaram em 1844 um imóvel aos filhos e ergueram uma casa de pedra para defesa em meio a conflitos. Posteriormente, novos moradores construíram a capela do Divino Espírito Santo, consolidando o povoado cujo nome deriva do fruto abundante das araucárias locais.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Inácio Martins",
+    "leitura_cidade": "De acordo com o IBGE, Inácio Martins originou-se do distrito de Guarapuavinha, desmembrado de Guarapuava em 1960 e instalado em 1961. A produção acadêmica da UNICENTRO aborda expressões territoriais e comunitárias do município, como o Faxinal do Posto estudado por Lucélia Santos de Lima, a Escola Arandu Miri da Aldeia Rio D'Areia analisada por Jucelly Sheila Chaves, além dos assentamentos rurais pesquisados por Maricléia Aparecida Leite Novak e Ingridi Daiele Mollmann.",
+    "pendencias": [
+      "Os registros da UNICENTRO na BDTD apresentam apenas ficha catalográfica sem resumo expandido; recomenda-se consulta aos textos completos."
+    ],
+    "pergunta_estudo": "Como convivem no território de Inácio Martins as diferentes formas de organização comunitária — faxinais, aldeias indígenas e assentamentos rurais — identificadas nos estudos da UNICENTRO?",
+    "territorio_conferido": "Terra dos Pinheirais",
+    "trabalhos": [
+      {
+        "cr": "Lima, Lucélia Santos de. A dinâmica das territorialidades na Comunidade de Faxinal do Posto Inácio Martins-PR (2011). UNICENTRO.",
+        "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre à comunidade de faxinal.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Dissertação de mestrado desenvolvida no Programa de Pós-Graduação em Geografia da Universidade Estadual do Centro-Oeste (UNICENTRO), defendida em 2011. O estudo analisa a dinâmica das territorialidades na Comunidade de Faxinal do Posto, no município de Inácio Martins (PR).",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155075"
+      },
+      {
+        "cr": "Chaves, Jucelly Sheila. O papel das políticas educacionais indígenas para o reconhecimento dos professores indígenas da Escola Arandu Miri da Aldeia Rio D'Areia - Inácio Martins - PR (2019). UNICENTRO.",
+        "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre à aldeia ou escola indígena.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Dissertação de mestrado apresentada ao Programa de Pós-Graduação Interdisciplinar em Desenvolvimento Comunitário da UNICENTRO em 2019. A pesquisa examina o papel das políticas educacionais indígenas para o reconhecimento dos professores indígenas da Escola Arandu Miri, situada na Aldeia Rio D'Areia, em Inácio Martins (PR).",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155824"
+      },
+      {
+        "cr": "NOVAK, Maricléia Aparecida Leite. Consequências socioambientais após descontinuação do Programa Bolsa Verde em assentamentos rurais no município de Inácio Martins (Paraná) (2023). UNICENTRO.",
+        "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre aos assentamentos rurais.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Tese de doutorado defendida em 2023 no Programa de Pós-Graduação Interdisciplinar em Desenvolvimento Comunitário da UNICENTRO. O trabalho investiga as consequências socioambientais da descontinuação do Programa Bolsa Verde em assentamentos rurais localizados em Inácio Martins (PR).",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155389"
+      },
+      {
+        "cr": "Mollmann, Ingridi Daiele. Entre cartelas e pedras : a construção da sociabilidade e os papéis de gênero no centro comunitário do assentamento José Dias - Inácio Martins/PR (1991-2021) (2022). UNICENTRO.",
+        "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre ao assentamento.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Dissertação de mestrado defendida em 2022 no Programa de Pós-Graduação em História da UNICENTRO. A pesquisa analisa a construção da sociabilidade e os papéis de gênero no centro comunitário do assentamento José Dias, em Inácio Martins (PR), entre 1991 e 2021.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155675"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Inácio Martins (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Nas divisões territoriais entre 1936 e 1960, a localidade figurava como o distrito de Guarapuavinha no município de Guarapuava. Pela Lei Estadual nº 4245, de 25 de julho de 1960, foi desmembrada de Guarapuava e elevada a município com o nome de Inácio Martins, sendo instalada em 25 de novembro de 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/inaciomartins.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Ariranha do Ivaí",
+    "leitura_cidade": "Segundo o IBGE, Ariranha do Ivaí formou-se entre 1940 e 1960 a partir de Arroio Bonito da Fazenda Ubá, recebendo o nome do Ribeirão Ariranha — habitat natural do animal homônimo — e adotando Nossa Senhora do Rosário como padroeira. No âmbito acadêmico, Danieli Silva Cruz investiga a concessão dos benefícios eventuais na política de assistência social do município, enquanto Alessandra Coelho Odorissi inclui Ariranha do Ivaí em ensaios de campo sobre dissipação de fungicidas na cultura do feijoeiro.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as políticas públicas de proteção social analisadas por Cruz e os cuidados agrícolas pesquisados por Odorissi refletem as demandas atuais da população rural e urbana de Ariranha do Ivaí?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Cruz, Danieli Silva. A VIABILIZAÇÃO DOS BENEFÍCIOS EVENTUAIS: em busca da garantia da segurança de acolhida (2017). UFSC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo investiga o processo de concessão dos benefícios eventuais na política de assistência social no município de Ariranha do Ivaí (PR), buscando avaliar a garantia das seguranças sociais e da proteção social. As conclusões apontam a necessidade de articulação com outras políticas públicas, respaldo de condições materiais e recursos humanos para assegurar atendimento qualificado na segurança de acolhida.",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204"
+      },
+      {
+        "cr": "Odorissi, Alessandra Coelho. Dissipção de carbendazim e de mancozebe nas culturas do feifoeiro (Phaseolus vulgaris) e da laranjeira (Citrus sinensis) (2014). IBIO.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa compara o comportamento de dissipação de resíduos dos fungicidas carbendazim e mancozebe visando à segurança dos alimentos e ao registro de defensivos agrícolas. Para o estudo em feijoeiro, foram instalados três ensaios de campo nos municípios de Conchal (SP) e Ariranha do Ivaí (PR), complementados por análises laboratoriais.",
+        "u": "https://repositoriobiologico.com.br/jspui/handle/123456789/266"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Ariranha do Ivaí (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo, onde viviam esses animais. A maioria dos primeiros moradores era católica e transferiu para o povoado a capela de Nossa Senhora do Rosário, que se tornou paróquia e padroeira após a emancipação.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ariranhadoivai.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Bom Sucesso",
+    "leitura_cidade": "O levantamento histórico do IBGE informa que Bom Sucesso foi fundado pela Companhia de Terras Norte do Paraná na região do Norte Novo, em área antes ligada a Jandaia do Sul, com rápida ocupação por colonos de São Paulo e Minas Gerais e emancipação em 1954. Todos os candidatos acadêmicos desta passada tratavam de homônimos em Minas Gerais, Maranhão e Bahia, restando apenas a fonte oficial do IBGE sobre o município paranaense.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Que registros locais da colonização empreendida pela Companhia de Terras Norte do Paraná ajudam a contar a origem dos bairros, fazendas e famílias pioneiras de Bom Sucesso (PR)?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Bom Sucesso (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Fundado pela Companhia de Terras Norte do Paraná na zona do Norte Novo, em área anteriormente pertencente a Jandaia do Sul, o patrimônio formou-se pela demarcação de lotes, datas e fazendas. O rápido povoamento por colonos vindos de São Paulo e Minas Gerais levou à criação do distrito em 1951 e à emancipação em 1954, originando o nome Bom Sucesso.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bomsucesso.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Borrazópolis",
+    "leitura_cidade": "Segundo o IBGE, Borrazópolis nasceu em 1948 como patrimônio chamado Catugi, implantado pela Colonizadora Rio Bom no Vale do Ivaí para a cultura do café, conquistando autonomia em cinco anos. As pesquisas e fontes locais abrangem desde uma prova escolar de 1968 da Escola Isolada Olavo Bilac (acervo Aúria Vaz Domiciano) e experimentos agrícolas com soja conduzidos por Juliano Carlos Calonego até entrevistas sobre o cuidado familiar a idosos realizadas por Camila Moraes Garollo.",
+    "pendencias": [],
+    "pergunta_estudo": "O que a comparação entre o histórico da cafeicultura de 1948 no IBGE, o caderno escolar de 1968 e os estudos recentes de Calonego e Garollo revela sobre as mudanças no cotidiano e na economia de Borrazópolis?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Garollo, Camila Moraes. CUIDADO E RECUPERAÇÃO DO IDOSO COM FRATURA DECORRENTE DE QUEDA NA PERSPECTIVA DO CUIDADOR FAMILIAR (2020). UFBA.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Estudo descritivo e exploratório realizado entre junho e julho de 2018 com 15 cuidadores familiares de idosos no município de Borrazópolis (PR). A análise das entrevistas identificou quatro categorias temáticas: apoio da equipe de enfermagem, dependência gerada pela imobilização, peculiaridades do cuidado após fraturas e fortalecimento cotidiano pela religiosidade e espiritualidade.",
+        "u": "https://periodicos.ufba.br/index.php/enfermagem/article/view/34778"
+      },
+      {
+        "cr": "Domiciano, Aúria Vaz. Prova Final de Diversas Matérias, Domiciano, 1968, PR. (1968). UFSC.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola Isolada Olavo Bilac (acervo histórico)",
+        "s": "pronto",
+        "tx": "Documento histórico escolar de 1968 pertencente à ex-aluna Aúria Vaz Domiciano, da Escola Isolada Olavo Bilac, sob registro da Inspetoria Auxiliar de Ensino de Borrazópolis. O conjunto de sete páginas datilografadas com respostas a lápis traz notas de Português, Aritmética e Conhecimentos Gerais, preservado no acervo do GHEMAT.",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/182486"
+      },
+      {
+        "cr": "Calonego, Juliano Carlos. ADUBAÇÃO BORATADA FOLIAR NA CULTURA DA SOJA (2011). UNOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O experimento agrícola foi conduzido em Borrazópolis (PR) na safra 2008/2009 para avaliar a resposta da soja à adubação boratada foliar em sete tratamentos nas fases V4 e R2. Foram analisados teores foliares de nutrientes, produtividade, massa de 100 grãos, número de grãos por vagem e composição nutricional dos grãos.",
+        "u": "https://journal.unoeste.br/index.php/ca/article/view/530"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Borrazópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A história do município vincula-se à Colonizadora Rio Bom, do Banco do Rio Grande do Sul S/A, que em 1948 derrubou a mata, abriu estradas e demarcou datas no Vale do Rio Ivaí para a cultura cafeeira. Denominado inicialmente Catugi, o povoado ligou-se a Apucarana e depois a Rio Bom em 1951, alcançando autonomia municipal em 1953.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/borrazopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Califórnia",
+    "leitura_cidade": "O histórico do IBGE relata que Califórnia foi fundada pelo engenheiro francês Alberto L. V. Duplessés com apoio do topógrafo Minotti Bolinelli e povoada a partir de 1942 por colonos vindos de Minas Gerais, emancipando-se em 1954. No campo das políticas urbanas atuais, Elisângela Costa de Araujo investiga limites e desafios na elaboração dos Planos Locais de Habitação de Interesse Social em Califórnia e Jardim Alegre, municípios da AMUVI.",
+    "pendencias": [
+      "O registro de Oliveira (2019) na UFPR não apresenta resumo no metadado consultado, aguardando leitura integral."
+    ],
+    "pergunta_estudo": "Quais desafios atuais de moradia apontados na pesquisa de Araujo sobre o plano habitacional de Califórnia dialogam com o crescimento urbano iniciado pela colonização de 1942 descrita pelo IBGE?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Araujo, Elisângela Costa de. Planos Locais de Habitação de Interesse Social (PLHIS) em municípios de pequeno porte 1, pertencentes à Associação dos Municípios do Vale do Ivaí (AMUVI) : limites e desafios (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga a elaboração dos Planos Locais de Habitação de Interesse Social (PLHIS Simplificado) nos municípios de Califórnia e Jardim Alegre, integrantes da Associação dos Municípios do Vale do Ivaí (AMUVI). O estudo situa esses planos no contexto da Política Nacional de Habitação e do Sistema Nacional de Habitação de Interesse Social (SNHIS), analisando o papel dos municípios de pequeno porte na gestão descentralizada da moradia.",
+        "u": "https://repositorio.uel.br/handle/123456789/9369"
+      },
+      {
+        "cr": "Oliveira, Thomaz Daniel de. Análise da gestão estratégica de recursos humanos da prefeitura do município de Califórnia-PR (2019). UFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "u": "https://hdl.handle.net/1884/60546"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Califórnia (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Califórnia foi fundada pelo engenheiro civil francês Alberto L. V. Duplessés e pelo topógrafo Minotti Bolinelli em área de mata virgem, com colonos vindos de Minas Gerais a partir de 1942. O povoado tornou-se Distrito Judiciário de Araruva (atual Marilândia do Sul) em 1948 e foi elevado à categoria de município em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/california.pdf"
+      }
+    ]
+  }
+]

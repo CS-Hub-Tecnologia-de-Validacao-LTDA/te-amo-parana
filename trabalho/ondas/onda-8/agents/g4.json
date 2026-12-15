@@ -1,0 +1,547 @@
+[
+  {
+    "cidade": "Palmital",
+    "leitura_cidade": "De acordo com o histórico levantado pelo IBGE, a ocupação ligada à origem de Palmital começou em 1929, quando Maximiliano Vicentin deixou sua casa comercial no Rio Capivari devido à queda do preço da erva-mate e organizou uma expedição de 15 homens para plantar e criar suínos. Durante a abertura da picada a partir de Santa Maria, o grupo nomeou diversos pousos ao longo do trajeto até alcançar Palmital em 25 de março de 1929. Todos os trabalhos acadêmicos candidatos fornecidos para esta rodada referiam-se a homônimos em outras cidades ou estados, permanecendo apenas o registro oficial do IBGE.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Como a queda do preço da erva-mate em 1929 impulsionou a expedição de Maximiliano Vicentin que deu origem aos povoados da região de Palmital?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Palmital (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Em 1929, diante da queda do preço da erva-mate, Maximiliano Vicentin encerrou seu comércio no Rio Capivari e organizou um grupo de 15 homens para abrir picadas pelo sertão com o objetivo de plantar e criar suínos. No percurso a partir de Santa Maria, os viajantes nomearam localidades conforme ocorrências cotidianas até chegarem a Palmital em 25 de março de 1929, origem do distrito e do gentílico palmitalense.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/palmital.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Roncador",
+    "leitura_cidade": "Segundo o registro histórico do IBGE, a sede de Roncador teve origem por volta de 1920 a partir de um acampamento instalado por uma comissão exploradora que demarcava a estrada entre o Paraná e Mato Grosso. A partir de 1923, novas famílias chegaram à localidade, abrindo plantações, criando suínos e construindo em 1927 a primeira estrada para carroças. Como todos os estudos acadêmicos listados tratavam de homônimos no Rio de Janeiro, na Paraíba e em Bocaiúva do Sul, apenas o documento do IBGE pôde ser aproveitado nesta etapa.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "De que maneira a abertura da estrada entre o Paraná e Mato Grosso e a estrada de carroças de 1927 influenciaram a chegada das primeiras famílias e escolas em Roncador?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Roncador (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Por volta de 1920, uma comissão encarregada de demarcar a estrada entre o Paraná e Mato Grosso montou acampamento onde hoje fica a sede de Roncador, dando início às primeiras lavouras e criações de suínos. A colonização ganhou impulso entre 1923 e 1936 com a chegada de diversas famílias, a construção da estrada para carroças em 1927 e a atuação dos primeiros professores até 1944.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/roncador.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Maria do Oeste",
+    "leitura_cidade": "O histórico do IBGE registra que a região de Santa Maria do Oeste era originalmente habitada por povos indígenas coroados, organizados em quatro toldos, recebendo a partir de 1911 e sobretudo entre 1919 e 1921 a chegada de novos ocupantes e, mais tarde, descendentes de imigrantes italianos, portugueses e, em maior número, ucranianos. No campo ambiental e de infraestrutura, as pesquisas de André Fernão Martins de Andrade (2010) e de Nelson Moura Brasil do Amaral Sobrinho (2019) analisam a contaminação por bário e chumbo e estratégias de remediação do solo em área de descarte de resíduos de perfuração de petróleo no município. Já o estudo de Ingrid Rodrigues Nervis (2019) examina a viabilidade de implantação de sistema de esgotamento sanitário em Santa Maria do Oeste e as dificuldades enfrentadas por municípios de pequeno porte.",
+    "pendencias": [],
+    "pergunta_estudo": "Quais desafios ambientais e de saneamento básico marcam a história recente de Santa Maria do Oeste, considerando desde os antigos toldos indígenas e a imigração até o uso atual do solo e das águas?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Andrade, André Fernão Martins de. Avaliação de estratégias para remediação de solo contaminado por chumbo e bário provenientes de resíduos de perfuração de poço de prospecção de petróleo (2010). UFRRJ.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Área de despejo de resíduo de perfuração em Santa Maria do Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa partiu de levantamento de campo em uma área aproximada de um hectare em Santa Maria do Oeste onde foram despejados cascalhos e fluidos de perfuração de poço de prospecção de petróleo. Após identificar teores de bário e chumbo na faixa de investigação legal, o estudo avaliou em laboratório e casa de vegetação a eficiência de estratégias de lavagem do solo e fitorremediação.",
+        "u": "https://rima.ufrrj.br/jspui/handle/20.500.14407/9003"
+      },
+      {
+        "cr": "Nervis, Ingrid Rodrigues. Viabilidade de implantação de um sistema de esgotamento sanitário no município de Santa Maria do Oeste - PR (2019). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Município de Santa Maria do Oeste",
+        "s": "pronto",
+        "tx": "O estudo analisa a viabilidade de implantação de um sistema de esgotamento sanitário no município de Santa Maria do Oeste, destacando a importância do saneamento para a saúde e o meio ambiente. Também discute os altos custos e as dificuldades técnicas de municípios pequenos e o papel de programas federais como o PNSR e a FUNASA para viabilizar essas obras.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4bafb3370d237de1a9b2df30c6b0631a"
+      },
+      {
+        "cr": "Amaral Sobrinho, Nelson Moura Brasil do. BARIUM AND LEAD LEVELS IN SITES FOR DISPOSAL OF OIL WELL WASTE (2019). UFERSA.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Área de descarte de resíduos de poço de petróleo em Santa Maria do Oeste",
+        "s": "pronto",
+        "tx": "O artigo avalia a variabilidade espacial de bário e chumbo em área de Latossolo Vermelho utilizada para descarte de resíduos de perfuração e prospecção de petróleo em Santa Maria do Oeste. Utilizando uma grade amostral de 76 pontos em quatro faixas de profundidade e ensaios de lixiviação e solubilização, o trabalho mapeou a distribuição dos metais no solo.",
+        "u": "https://periodicos.ufersa.edu.br/index.php/caatinga/article/view/8335"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santa Maria do Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "cu": "Uso exclusivamente pedagógico por leitura histórica em sala de aula, sem indicação de visitação livre aos antigos territórios e toldos indígenas mencionados.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o levantamento do IBGE, a região onde surgiu Santa Maria do Oeste era habitada por indígenas coroados distribuídos em quatro toldos, entre eles os ligados ao capitão Atanazildo Corimba de Artur Bangue. Entre 1919 e 1921, Francisco Teixeira dos Santos (Chico Novo) chegou ao local e deu o nome de Campina de Santa Maria, sendo seguido mais tarde por descendentes de imigrantes italianos, portugueses e, em maior número, ucranianos.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santamariadooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cafeara",
+    "leitura_cidade": "Conforme o histórico do IBGE, Cafeara formou-se no contexto do ciclo do café no norte do Paraná a partir da concessão de 50 mil hectares ao engenheiro Manoel Firmino de Almeida em 1937, dando origem à Colônia Zacarias de Goes e ao Patrimônio de Vila Guairacá, onde foi erguido um cruzeiro diante da capela de Santa Luzia em 1947. Em relação à paisagem urbana atual, os estudos de João Karlos Locastro (2015 e 2017) realizaram um censo de 1.918 árvores nas ruas de Cafeara e avaliaram a sustentabilidade da arborização local, apontando tanto iniciativas de plantio de mudas nativas quanto conflitos com calçadas e fiação elétrica.",
+    "pendencias": [],
+    "pergunta_estudo": "Como Cafeara pode equilibrar a preservação da arborização urbana nas ruas da cidade e a redução de conflitos com calçadas e fiação elétrica desde a época de sua formação cafeeira?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Locastro, João Karlos. CENSO DA ARBORIZAÇÃO URBANA DO MUNICÍPIO DE CAFEARA, PARANÁ (2015). UFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Ruas urbanas de Cafeara",
+        "s": "pronto",
+        "tx": "O trabalho realizou um censo da arborização urbana de Cafeara para mapear problemas e subsidiar planos de manejo municipal. Foram inventariados 1.918 espécimes arbóreos, com predominância de Ficus benjamina, identificando 183 árvores em conflito com calçamentos, 185 com a fiação elétrica e 27 indivíduos de Murraya paniculata em desacordo com a legislação.",
+        "u": "https://revistas.ufpr.br/revsbau/article/view/63204"
+      },
+      {
+        "cr": "Locastro, João Karlos. EVALUATION OF SUSTAINABLE USE OF URBAN AFFORESTATION IN CAFEARA CITY, PARANÁ STATE (2017). UFSM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Ruas urbanas de Cafeara",
+        "s": "pronto",
+        "tx": "A pesquisa avalia as condições de sustentabilidade da arborização urbana de Cafeara por meio de inventário arbóreo associado a entrevistas realizadas no município. Os resultados apontam ações positivas, como o plantio de mudas nativas e projetos ambientais, mas destacam o potencial de avanço no manejo para reduzir conflitos com equipamentos públicos.",
+        "u": "https://periodicos.ufsm.br/cienciaflorestal/article/view/27735"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Cafeara (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Capela de Santa Luzia e núcleo de Cafeara",
+        "s": "pronto",
+        "tx": "Ligada ao ciclo do café no norte do Paraná, Cafeara teve origem em área de 50.000 hectares concedida em 1937 ao engenheiro civil Manoel Firmino de Almeida no então território de Sertanópolis. Ali se formaram a Colônia Zacarias de Goes e o Patrimônio de Vila Guairacá, marcando-se em 2 de janeiro de 1947 o plantio do Cruzeiro em frente à capela de Santa Luzia, padroeira local.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafeara.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Florestópolis",
+    "leitura_cidade": "De acordo com o IBGE, o povoamento da área de Florestópolis inseriu-se na colonização do Vale do Paranapanema iniciada na década de 1940 com lavouras de café, algodão, cana-de-açúcar e cereais, quando João Dias dos Reis loteou terras em Porecatu para formar o patrimônio local. Na pesquisa científica municipal, Leandro Feronato (2023) investigou populações do mosquito Aedes aegypti em Florestópolis e a ocorrência de mutações ligadas à resistência a inseticidas piretróides usados no controle da dengue. No plano regional do CISMEPAR, Josilaine Amancio Corcóvia (2025) analisou a qualidade das águas de abastecimento e constatou que Florestópolis, junto com Assaí e Jaguapitã, excedeu o Valor Máximo Permitido para fluoreto.",
+    "pendencias": [],
+    "pergunta_estudo": "De que modo o controle do mosquito Aedes aegypti e o monitoramento dos níveis de fluoreto na água de abastecimento afetam a saúde coletiva da população de Florestópolis?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Feronato, Leandro. Análise da ocorrência de duas mutações de resistência à piretróides em populações de Aedes (Stegomyia) aegypti (Linnaeus, 1762) em Florestópolis – PR (2023). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Município de Florestópolis",
+        "s": "pronto",
+        "tx": "A pesquisa contextualiza o impacto da dengue no Brasil e no Paraná, que figurou como a terceira unidade federativa com mais óbitos em 2022, e analisa o controle químico do vetor Aedes aegypti. O estudo investiga especificamente a presença de duas mutações de resistência a inseticidas piretróides em populações do mosquito coletadas em Florestópolis.",
+        "u": "https://repositorio.uel.br/handle/123456789/18995"
+      },
+      {
+        "cr": "Corcóvia, Josilaine Amancio. Geografia da saúde: estudo sobre o fluoreto em águas de abastecimento público e as implicações na saúde coletiva na regional de Londrina (PR) (2025). UEL.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "Os resultados apontaram que sete municípios ultrapassaram o Valor Máximo Recomendado (VMR) para fluoreto, sendo que Assaí, Florestópolis e Jaguapitã excederam também o Valor Máximo Permitido (VMP), configurando risco potencial de fluorose dentária.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Regional de Londrina (PR) / Consórcio Intermunicipal de Saúde do Médio Paranapanema (CISMEPAR)",
+        "s": "pronto",
+        "tx": "O trabalho avaliou entre 2021 e 2025 a relação entre os teores de fluoreto nas águas de abastecimento público e a saúde bucal na Regional de Londrina, abrangendo anomalias hidrogeoquímicas dos aquíferos Serra Geral e Guarani. Entre 586 amostras analisadas, sete municípios superaram o Valor Máximo Recomendado, e Florestópolis esteve entre os três que ultrapassaram o Valor Máximo Permitido, com risco potencial de fluorose dentária.",
+        "u": "https://repositorio.uel.br/handle/123456789/18906"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Florestópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Patrimônio de Florestópolis no Vale do Paranapanema",
+        "s": "pronto",
+        "tx": "O povoamento da região iniciou-se em 1940 na bacia do Paranapanema sob impulso de Ricardo Lunardelli com lavouras de café, algodão, cana-de-açúcar e cereais, avançando após a fundação de Porecatu. Nesse processo, João Dias dos Reis loteou uma gleba de terras e vendeu datas para atividades agrícolas e pastoris, dando origem ao Patrimônio de Florestópolis.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/florestopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Leópolis",
+    "leitura_cidade": "Conforme o IBGE, as primeiras penetrações no território de Leópolis datam de 1926, e o patrimônio foi fundado em 1940 pela Companhia Agrícola Barboza, em faixa de terra roxa então pertencente a Cornélio Procópio, priorizando a pequena propriedade. No contexto educacional local, o artigo de Pedro Henrique Carnevalli Fernandes (2019) analisou a violência no ambiente escolar contra docentes de uma escola estadual de ensino médio em Leópolis e seus impactos sobre a saúde e permanência profissional dos professores. No âmbito regional, Nathan Felipe da Silva Caldana (2021) examinou o balanço hídrico do Norte Pioneiro do Paraná entre 1976 e 2018 e apontou que a porção noroeste próxima a Leópolis apresentou as menores chuvas e os cenários mais críticos de déficit hídrico.",
+    "pendencias": [],
+    "pergunta_estudo": "Quais ações coletivas podem fortalecer a convivência e a saúde docente na escola de ensino médio de Leópolis, e como o regime de chuvas da região influencia a vida rural local?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Fernandes, Pedro Henrique Carnevalli. Violência contra o docente em escola estadual de ensino médio em Leópolis, norte do Paraná (2019). UFSM.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola estadual de ensino médio em Leópolis",
+        "s": "pronto",
+        "tx": "O artigo investiga a violência escolar contra docentes e as formas de enfrentamento em uma escola estadual de ensino médio de Leópolis, por meio de dados secundários do município e questionários aplicados aos professores. Os resultados mostram que os docentes enfrentam situações diárias de violência, gerando síndromes, desânimo, pânico, depressão e até abandono da profissão.",
+        "u": "https://periodicos.ufsm.br/geografia/article/view/36314"
+      },
+      {
+        "cr": "Caldana, Nathan Felipe da Silva. ANALYSES OF WATER BALANCE AND ANNUAL, SEASONAL AND MONTHLY PLUVIOMETRIC VARIABILITY IN PIONEER NORTHERN PARANÁ STATE MESOREGION, BRAZIL (2021). ABCLIMA.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "We verified the Northwestern portion of the region, near to the municipality of Leópolis, had the lowest rainfall and the worst scenarios evaluated in the water balance, while the upper portion, in the Southwest, near Sapopema, presented more rain and less risk of drought.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião do Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "O estudo analisou a variabilidade das chuvas e o balanço hídrico na mesorregião do Norte Pioneiro do Paraná entre 1976 e 2018 em escalas anuais, sazonais, mensais e diárias. Identificou-se grande disparidade regional na precipitação, com a porção noroeste próxima a Leópolis registrando os menores volumes de chuva e os cenários mais desfavoráveis de balanço hídrico.",
+        "u": "https://ojs.ufgd.edu.br/rbclima/article/view/14297"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Leópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo original de Leópolis",
+        "s": "pronto",
+        "tx": "O território de Leópolis começou a ser penetrado em 1926 por diversos desbravadores e teve o Patrimônio fundado em 1940 pela Companhia Agrícola Barboza, em área de terra roxa então pertencente a Cornélio Procópio. A gleba pertencia a Léo Barboza, que conduziu um projeto de colonização voltado à fixação das famílias por meio da pequena propriedade.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/leopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Fátima",
+    "leitura_cidade": "Segundo o IBGE, Nova Fátima originou-se da povoação chamada Divisora, situada entre três fazendas, e ganhou impulso em 1940 quando Antônio José Fogaça, conhecido como Antônio da Luz, loteou dez alqueires de terras dando origem ao Patrimônio da Luz. Sobre o município na atualidade, Mariana Cuani de Souza (2016) pesquisou a percepção ambiental de 382 moradores das áreas urbana e rural de Nova Fátima a respeito dos resíduos sólidos e seus impactos no ambiente e na saúde. Em escala regional, Suzany Mendes Mota (2019) incluiu Nova Fátima entre as cidades analisadas no estudo sobre o potencial eólico do Norte Pioneiro do Paraná.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a população urbana e rural de Nova Fátima percebe o manejo dos resíduos sólidos e quais mudanças cotidianas podem reduzir impactos ambientais no município?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Souza, Mariana Cuani de. O entendimento sobre as questões inerentes aos resíduos sólidos no município de Nova Fátima - Paraná (2016). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Áreas urbana e rural de Nova Fátima",
+        "s": "pronto",
+        "tx": "A pesquisa investigou a percepção ambiental como instrumento de gestão pública em Nova Fátima, entrevistando 382 moradores divididos entre a zona urbana e a zona rural. O questionário semiestruturado buscou compreender como a população percebe problemas e danos ambientais, o descarte de resíduos comuns e perigosos e suas implicações socioambientais.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_6251c67daaff7a9e2e2fb34ef015b3d5"
+      },
+      {
+        "cr": "Mota, Suzany Mendes. Análise do potencial eólico da região do norte pioneiro do Paraná (2019). UTFPR.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "Using a numerical computational tool, data processing, determination of Weibull parameters, annual delivered energy and capacity factor were calculated, considering a 2.35MW wind turbine and heights of 10 and 100 meters in the cities of Japira, Joaquim Távora and Nova Fátima.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná por meio de ferramenta computacional numérica e cálculo de parâmetros de Weibull, energia anual entregue e fator de capacidade. Para simular turbinas eólicas de 2,35 MW em alturas de 10 e 100 metros, foram analisados dados das cidades de Japira, Joaquim Távora e Nova Fátima.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Nova Fátima (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Antiga povoação de Divisora / Patrimônio da Luz",
+        "s": "pronto",
+        "tx": "Os primeiros moradores de Nova Fátima estabeleceram-se em terras de Maria da Conceição de Carvalho Macedo, fundando a povoação de Divisora na divisa entre três fazendas. Em 1940, Antônio José Fogaça (Antônio da Luz) adquiriu e loteou 10 alqueires próximos ao povoado, fazendo a localidade ficar conhecida como Patrimônio da Luz.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novafatima.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Prado Ferreira",
+    "leitura_cidade": "No âmbito municipal, Adriana Pereira dos Santos (2025) conduziu um ensaio clínico com 75 pessoas idosas em uma Unidade Básica de Saúde de Prado Ferreira, avaliando os efeitos de uma cartilha educativa para incentivar a atividade física na atenção primária à saúde. Em estudos que abrangem a região e o estado, Ana Cristina Góis Fuentes (2024) analisou a intersetorialidade no SUAS em cinco municípios pequenos da AMEPAR, incluindo Prado Ferreira, enquanto Jessica Belentani (2023) desenvolveu painéis de monitoramento da COVID-19 e apontou letalidade de 10,09% no município frente à média estadual de 1,57%. O arquivo do IBGE precisa de conferência porque o trecho inicial do histórico reproduz dados de Capitão Leônidas Marques antes da seção administrativa de Prado Ferreira.",
+    "pendencias": [
+      "O texto da seção Histórico no PDF do IBGE para Prado Ferreira reproduz informações de Capitão Leônidas Marques antes do trecho sobre o gentílico prado ferreirense e a criação do distrito.",
+      "A coleta de dados foi realizada por meio da técnica do Grupo Focal, com cinco representantes dos órgãos gestores da Política de Assistência Social nas cidades de Guaraci, Lupionópolis, Pitangueiras, Prado Ferreira e Sabáudia, no estado do Paraná.",
+      "Regarding Paraná, higher lethality was observed in the municipality of Prado Ferreira (10.09%) compared to the state average (1.57%)."
+    ],
+    "pergunta_estudo": "De que maneira as ações de saúde na Unidade Básica de Saúde e a articulação da assistência social em Prado Ferreira apoiam o bem-estar das pessoas idosas e das famílias do município?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Santos, Adriana Pereira dos. Efetividade de uma cartilha para incentivo à atividade física, aplicada por abordagens autoinstrucional e orientada, sobre variáveis comportamentais, de saúde e aptidão física de pessoas idosas da atenção primária à saúde (2025). UEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Unidade Básica de Saúde de Prado Ferreira",
+        "s": "pronto",
+        "tx": "A dissertação avaliou, em ensaio clínico randomizado, o uso de uma cartilha educativa de incentivo à atividade física aplicada com abordagem autoinstrucional e orientada na atenção primária à saúde. Participaram do estudo 75 pessoas idosas fisicamente independentes recrutadas em uma Unidade Básica de Saúde de Prado Ferreira, analisando-se ganhos de conhecimento, saúde e aptidão física.",
+        "u": "https://repositorio.uel.br/handle/123456789/19068"
+      },
+      {
+        "cr": "Fuentes, Ana Cristina Góis. Proteção social no SUAS: uma análise a partir da intersetorialidade e suas particularidades nos municípios de pequeno porte I, com até 10 mil habitantes da região da AMEPAR (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "A coleta de dados foi realizada por meio da técnica do Grupo Focal, com cinco representantes dos órgãos gestores da Política de Assistência Social nas cidades de Guaraci, Lupionópolis, Pitangueiras, Prado Ferreira e Sabáudia, no estado do Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Associação dos Municípios do Médio Paranapanema (AMEPAR)",
+        "s": "pronto",
+        "tx": "O estudo investiga como a intersetorialidade do Sistema Único da Assistência Social (SUAS) se efetiva em municípios de pequeno porte I, com até 10 mil habitantes, na região da AMEPAR. A pesquisa de campo utilizou grupo focal com representantes da gestão da assistência social de cinco municípios paranaenses da região, incluindo Prado Ferreira.",
+        "u": "https://repositorio.uel.br/handle/123456789/18011"
+      },
+      {
+        "cr": "Belentani, Jessica. Inteligência de negócios para elaboração de painés interativos em contribuição ao monitoramento de pandemia: estudo de caso da COVID-19 (2023). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "Regarding Paraná, higher lethality was observed in the municipality of Prado Ferreira (10.09%) compared to the state average (1.57%).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa construiu painéis interativos em Power BI para monitoramento de dados abertos da pandemia de COVID-19 no Brasil, nos estados e nos municípios. No recorte referente ao Paraná, o levantamento indicou maior letalidade no município de Prado Ferreira (10,09%) em comparação com a média estadual (1,57%).",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a7290974fd0489e9fa1e9539b5f6c20"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Prado Ferreira (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "O arquivo registra o gentílico prado ferreirense e o início da seção de Formação Administrativa sobre a criação do distrito de Prado Ferreira. Entretanto, o texto preliminar de histórico presente no documento refere-se a outro município (Capitão Leônidas Marques), exigindo conferência documental.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pradoferreira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santo Antônio do Paraíso",
+    "leitura_cidade": "De acordo com o IBGE, Santo Antônio do Paraíso iniciou seu povoamento em 1936 com famílias atraídas pela fertilidade do solo para o cultivo de café e cereais, consolidando-se em 1950 com o loteamento promovido por João Gerardis no chamado patrimônio do dez. Na pesquisa municipal, Pedro Henrique Carnevalli Fernandes (2020) analisou a geografia eleitoral e a decisão do voto dos eleitores de Santo Antônio do Paraíso por meio de questionários e mapas locais. Já Luiz Fernando Favacho Morais Filho (2021) utilizou sensoriamento remoto por satélite para acompanhar índices de vegetação e fluxos de CO2 em uma área de sucessão soja-milho no município dentro de estudo comparativo no centro-sul brasileiro.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição histórica das lavouras de café para a sucessão soja-milho e as decisões eleitorais dos moradores moldam o cotidiano e as políticas públicas em Santo Antônio do Paraíso?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Fernandes, Pedro Henrique Carnevalli. O VOTO E A DECISÃO DO VOTO EM SANTO ANTÔNIO DO PARAÍSO (PR) (2020). UFMA.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Município de Santo Antônio do Paraíso",
+        "s": "pronto",
+        "tx": "O artigo analisa a Geografia Eleitoral e os fatores que influenciam a decisão do voto em eleições municipais de Santo Antônio do Paraíso, relacionando essas escolhas ao futuro das políticas públicas locais. A investigação combinou levantamento bibliográfico, aplicação de questionários com moradores do município e elaboração de mapas, tabelas e gráficos.",
+        "u": "https://periodicoseletronicos.ufma.br/index.php/interespaco/article/view/11370"
+      },
+      {
+        "cr": "Morais Filho, Luiz Fernando Favacho [UNESP]. xCO2 temporal variability above Brazilian agroecosystems: A remote sensing approach (2021). UNESP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "The study was carried out in areas corresponding to the three agroecosystems&apos;: sugarcane (Pradópolis, State of São Paulo, Brazil), cropland with soybean-corn succession (Santo Antônio do Paraíso, State of Paraná, Brazil), and grassland (Águas Claras, State of Mato Grosso do Sul, Brazil).",
+        "pt": "Área agrícola de sucessão soja-milho em Santo Antônio do Paraíso",
+        "recorte": "Centro-Sul do Brasil (agroecossistema amostral em Santo Antônio do Paraíso - PR)",
+        "s": "pronto",
+        "tx": "O estudo investigou por sensoriamento remoto a relação entre o manejo agrícola e a variabilidade temporal de CO2 atmosférico (xCO2), fluorescência da clorofila (SIF) e índice de vegetação (NDVI) no centro-sul do Brasil. Entre os três agroecossistemas comparados, Santo Antônio do Paraíso representou a área agrícola com sucessão soja-milho.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_01d05998b61d53285c419d52495d8698"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santo Antônio do Paraíso (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Antigo patrimônio do dez / Santo Antônio do Paraíso",
+        "s": "pronto",
+        "tx": "Em 1936, cinco famílias instalaram-se na região dedicando-se ao café e a cereais e formando um pequeno núcleo urbano. Em 1950, o proprietário João Gerardis mandou dividir e vender a gleba em lotes e datas pelo engenheiro Elias Daher e pelo agrimensor Eugênio Machado de Almeida, originando o patrimônio do dez.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodoparaiso.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Sertaneja",
+    "leitura_cidade": "Conforme o IBGE, o núcleo colonial de Sertaneja foi iniciado em 1945 em terras então pertencentes a Cornélio Procópio, no Sertão do Paranapanema, por colonizadores vindos principalmente de São Paulo e Minas Gerais, tornando-se distrito em 1947 e município em 1951. Em estudo ambiental no município, José Américo de Sousa (2001) investigou as comunidades bacterianas associadas a peixes e à água do Rio Congonhas, em Sertaneja, identificando diferentes grupos de bactérias e avaliando sua resistência a antimicrobianos. O segundo candidato listado tratava de música sertaneja raiz e foi descartado por não abordar o município paranaense.",
+    "pendencias": [],
+    "pergunta_estudo": "O que o estudo das águas e dos peixes do Rio Congonhas revela sobre a relação entre a conservação dos rios e a história da ocupação florestal de Sertaneja?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Sousa,José Américo de. Bacterial Community Associated with Fish and Water from Congonhas River, Sertaneja, Paraná, Brazil (2001). TECPAR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Rio Congonhas em Sertaneja",
+        "s": "pronto",
+        "tx": "O estudo bacteriológico analisou peixes e amostras de água coletadas no Rio Congonhas, em Sertaneja, isolando grupos como Aeromonas (mais frequente nos peixes), Flavobacterium e Acinetobacter (mais abundantes na água), entre outros. Também avaliou a suscetibilidade das cepas a nove substâncias antimicrobianas, registrando maior resistência entre bactérias aeróbias Gram-negativas.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/TECPAR-1_bfcc95a102ce66b6a0a21844718fb9c4"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Sertaneja (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo colonial de Sertaneja no Sertão do Paranapanema",
+        "s": "pronto",
+        "tx": "A partir de Cornélio Procópio, colonizadores oriundos sobretudo de São Paulo e Minas Gerais estabeleceram-se no Sertão do Paranapanema por meio de plano acessível de venda de terras. Iniciado em 1945 em área originalmente coberta por densas florestas, o povoado de Sertaneja tornou-se distrito administrativo em 1947 e município em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sertaneja.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Sertanópolis",
+    "leitura_cidade": "Segundo o IBGE, o povoamento de Sertanópolis começou em 1923 com famílias vindas de São Paulo através da Colônia de Primeiro de Maio, alcançando autonomia municipal em 1929. As transformações do campo e da cidade foram estudadas por Cristiane do Rocio Krüger (2009), sobre a tecnificação agrícola e o agronegócio no município, e por Fábio de Souza Oliveira (2024), que examinou a inserção de Sertanópolis na Região Metropolitana de Londrina a partir da soja, do milho, do trigo e de indústrias alimentícias e confeccionistas. No recorte socioambiental rural, Mariza Cleonice Pissinati (2024) analisou os impactos da modernização agrícola sobre água, solo e vegetação nativa no bairro rural Água das Sete Ilhas.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a passagem da cafeicultura pioneira para a agricultura tecnificada e a integração metropolitana transformaram a economia e os rios e nascentes da zona rural de Sertanópolis?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Krüger, Cristiane do Rocio. Tecnificação e agronegócio : o caso de Sertanópolis/PR (2009). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Município de Sertanópolis",
+        "s": "pronto",
+        "tx": "A dissertação analisa as transformações no sistema de produção agrícola provocadas pela ampliação da tecnificação e pela expansão do agronegócio em Sertanópolis e sua interferência na dinâmica econômica local. A obra aborda a colonização do Paraná, as mudanças de uso do solo decorrentes da Revolução Verde e os impactos sobre a estrutura fundiária e a produção de alimentos.",
+        "u": "https://repositorio.uel.br/handle/123456789/12101"
+      },
+      {
+        "cr": "Oliveira, Fábio de Souza. A inserção das pequenas cidades de Sertanópolis e Jataizinho na região metropolitana de Londrina-PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sertanópolis na Região Metropolitana de Londrina",
+        "s": "pronto",
+        "tx": "A pesquisa compara como as pequenas cidades de Sertanópolis e Jataizinho se articulam economicamente dentro da Região Metropolitana de Londrina. No caso de Sertanópolis, o estudo destaca a presença de atividades ligadas ao agronegócio da soja, do milho e do trigo, além de indústrias dos setores alimentício e confeccionista.",
+        "u": "https://repositorio.uel.br/handle/123456789/16034"
+      },
+      {
+        "cr": "Pissinati, Mariza Cleonice. Água, solo e vegetação nativa : sustentabilidade ambiental para o bairro rural Água das Sete Ilhas - Sertanópolis/PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bairro rural Água das Sete Ilhas em Sertanópolis",
+        "s": "pronto",
+        "tx": "O estudo aborda a sustentabilidade ambiental no bairro rural Água das Sete Ilhas, em Sertanópolis, diante das exigências legais de reversão da degradação ambiental no campo. Destaca impactos da modernização agrícola como a substituição de vegetação nativa, o assoreamento de rios, o desaparecimento de nascentes e processos erosivos.",
+        "u": "https://repositorio.uel.br/handle/123456789/9796"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Sertanópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo inicial de Sertanópolis",
+        "s": "pronto",
+        "tx": "O povoamento iniciou-se em 1923 por famílias vindas de São Paulo sob o regime oficial de colonização do Decreto nº 1642 de 1916, que alcançaram o território pela Colônia de Primeiro de Maio em busca de terras férteis para o café. Criado distrito judiciário em 1927 no município de São Jerônimo, Sertanópolis foi elevado a município autônomo em 1929.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sertanopolis.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Abatiá",
+    "leitura_cidade": "Conforme o histórico do IBGE, Abatiá surgiu em 1925 quando famílias pioneiras estabeleceram-se no lugar chamado Lageado, às margens do Rio Laranjinhas, formando um patrimônio impulsionado pela cafeicultura e também conhecido inicialmente como Carvalhópolis. Em pesquisa etnográfica no município, Patricia Carola Facina (2021) estudou a retomada da Tekoa Ywy Porã (Posto Velho) pelos Guarani Ñandéva em Abatiá, analisando as redes de parentesco e a organização dos grupos domésticos no retorno à Terra Indígena Laranjinha.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história de formação do município de Abatiá às margens do Rio Laranjinhas convive com as trajetórias e redes de parentesco dos Guarani Ñandéva na retomada da Tekoa Ywy Porã?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Facina, Patricia Carola. Trajetórias que compõem a aldeia: a composição dos grupos domésticos Guarani Ñandéva em retomada no Posto Velho (Abatiá-Paraná) (2021). UFSC.",
+        "cu": "Uso exclusivamente pedagógico em sala de aula por meio de leitura e estudo do texto, sem visitação livre à terra indígena.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo apresenta aspectos da retomada da Tekoa Ywy Porã, conhecida como Posto Velho, pelos Guarani Ñandéva no município de Abatiá. A partir de pesquisa etnográfica e genealogia em campo, analisa as trajetórias familiares e as redes de parentesco que possibilitaram o retorno à Terra Indígena Laranjinha e estruturam a organização territorial da aldeia.",
+        "u": "https://repositorio.ufsc.br/handle/123456789/230566"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Abatiá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo de Lageado às margens do Rio Laranjinhas",
+        "s": "pronto",
+        "tx": "Em 1925, pioneiros como Antonio Maria, João Carvalho, Cândido Coelho, José Vicente Ramalheiro e Manoel José Pereira estabeleceram-se com suas famílias em Lageado, às margens do Rio Laranjinhas, originando Abatiá. A cultura do café foi a principal base econômica da localidade, elevada a distrito em 1938 sob o nome de Carvalhópolis e depois renomeada Lageado.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Barra do Jacaré",
+    "leitura_cidade": "Segundo a pesquisa de Renata Ferreira da Silva (2024), a região de que Barra do Jacaré faz parte foi estudada quanto aos planos de carreira e remuneração de professores da Educação Infantil em sete municípios da AMUNORPI selecionados pelo IDHM, figurando Barra do Jacaré entre os três maiores índices da associação. Da mesma forma, segundo a pesquisa de Miguel Cesar Antonucci (2016), a região do Norte Pioneiro do Paraná teve o consumo e a produção de peixes diagnosticados por meio de entrevistas regionais e caracterização de pisciculturas em seis municípios, entre eles Barra do Jacaré. No plano histórico, o levantamento do IBGE situa a área original de Barra do Jacaré na antiga comarca de São José da Boa Vista, registrando a chegada da família de José Pedro Lopes em 1881, a legalização das posses em 1922 e a formação do povoado em 1936.",
+    "pendencias": [
+      "Como critério de seleção levamos em conta o IDHM dos municípios e fizemos um ranking entre os municípios da AMUNORPI: os três primeiros de maior índice (Barra do Jacaré, Jacarezinho e Cambará), os três últimos com menor índice (Figueira, São José da Boa Vista e Curiúva) e um de indicador médio (Siqueira Campos).",
+      "Napesquisa para conhecer o perfil das pisciculturas do Norte Pioneiro do Paraná, osmunicípios selecionados foram: Andirá, Assaí, Barra do Jacaré, Cambará,Itambaracá e Santo Antônio da Platina.",
+      "Toda essa área pertencia à comarca de São José da Boa Vista. Afirma-se que a fundação de Barra do Jacaré data de 1881, ocasião que ali se estabeleceu o senhor José Pedro Lopes e sua família, procedente do estado de Minas Gerais."
+    ],
+    "pergunta_estudo": "O que os estudos regionais sobre o Norte Pioneiro e a AMUNORPI permitem compreender sobre a valorização docente e a piscicultura nos municípios que compõem a região de Barra do Jacaré?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Silva, Renata Ferreira da. A valorização do professor da Educação Infantil: formação, remuneração e condições de trabalho (2024). UENP.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "Como critério de seleção levamos em conta o IDHM dos municípios e fizemos um ranking entre os municípios da AMUNORPI: os três primeiros de maior índice (Barra do Jacaré, Jacarezinho e Cambará), os três últimos com menor índice (Figueira, São José da Boa Vista e Curiúva) e um de indicador médio (Siqueira Campos).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Associação dos Municípios do Norte Pioneiro do Estado do Paraná (AMUNORPI)",
+        "s": "pronto",
+        "tx": "A pesquisa documental e bibliográfica analisou planos de carreira e remuneração do magistério público da Educação Infantil em sete dos 25 municípios da AMUNORPI, avaliando as condições históricas, políticas e econômicas de sua efetivação. Na seleção baseada no ranking regional de IDHM, Barra do Jacaré integrou o grupo dos três municípios de maior índice analisados na associação.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/322"
+      },
+      {
+        "cr": "Antonucci, Miguel Cesar. Caracterização da produção e consumo de peixes da região do norte pioneiro do paraná (2016). UENP.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "prova": "Napesquisa para conhecer o perfil das pisciculturas do Norte Pioneiro do Paraná, osmunicípios selecionados foram: Andirá, Assaí, Barra do Jacaré, Cambará,Itambaracá e Santo Antônio da Platina.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "O estudo diagnosticou a produção e o consumo de peixes na região do Norte Pioneiro do Paraná, apontando que 92% dos 346 entrevistados no levantamento de consumo consomem pescado, com média de 18 kg por habitante ao ano. Para caracterizar o perfil das pisciculturas da região, foram selecionados seis municípios, incluindo Barra do Jacaré.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/457"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Barra do Jacaré (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "Toda essa área pertencia à comarca de São José da Boa Vista. Afirma-se que a fundação de Barra do Jacaré data de 1881, ocasião que ali se estabeleceu o senhor José Pedro Lopes e sua família, procedente do estado de Minas Gerais.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte Pioneiro / antiga comarca de São José da Boa Vista",
+        "s": "pronto",
+        "tx": "Segundo o histórico do IBGE, a área correspondente à Fazenda Dourada, Água do Barreiro e Barra do Jacaré pertencia à comarca de São José da Boa Vista e teve início em 1881 com a chegada da família mineira de José Pedro Lopes. Após questões de posse resolvidas e legalizadas em 1922 em favor dos posseiros, o local transformou-se em povoado em 1936 com a construção de uma capela.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/barradojacare.pdf"
+      }
+    ]
+  }
+]

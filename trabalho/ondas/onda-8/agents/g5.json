@@ -1,0 +1,556 @@
+[
+  {
+    "cidade": "Guapirama",
+    "leitura_cidade": "Segundo a pesquisa de Rafael Costa da Silva (2004), a região de que Guapirama faz parte integra a Bacia do Paraná, onde registros da Formação Irati preservam icnofósseis atribuídos a répteis mesossaurídeos em antigos ambientes de planície de maré. O histórico administrativo do IBGE complementa esse olhar regional ao registrar que Guapirama surgiu como distrito de Joaquim Távora em 1947 e foi instalada como município em 1964.",
+    "pendencias": [
+      "Trecho regional (Silva, 2004): \"The material comprises six samples with ichnofossils from Rio do Rasto Formation (São Jerônimo da Serra, PR) and others 25 from lrati Formation (Guapirama, PR, Portelândia e Perolândia, GO), besides 21 photographies and two plastic maps drew on the footprints from Corumbataí Formation (Taguar, SP).\"",
+      "Descartados 3 candidatos homônimos referentes a assentamentos e fazenda no estado de Mato Grosso."
+    ],
+    "pergunta_estudo": "O que os registros fósseis da Formação Irati na Bacia do Paraná e o desmembramento de Joaquim Távora em 1964 revelam sobre as diferentes escalas de tempo presentes na história de Guapirama?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Silva, Rafael Costa da. Análise das pegadas fósseis de tetrápodes do Permiano Superior da Bacia do Paraná (2004). UFRJ.",
+        "cu": "Uso escolar restrito à leitura contextual em sala de aula, sem indicação de visitação livre a afloramentos fossilíferos.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "The material comprises six samples with ichnofossils from Rio do Rasto Formation (São Jerônimo da Serra, PR) and others 25 from lrati Formation (Guapirama, PR, Portelândia e Perolândia, GO), besides 21 photographies and two plastic maps drew on the footprints from Corumbataí Formation (Taguar, SP).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia do Paraná (Formação Irati)",
+        "s": "pronto",
+        "tx": "A dissertação analisa pegadas fósseis de tetrápodes do Permiano Superior na Bacia do Paraná, abrangendo as formações Irati, Rio do Rasto e Corumbataí. Entre o material estudado, constam 25 amostras com icnofósseis da Formação Irati coletadas em Guapirama (PR), além de exemplares de outros municípios do Paraná, de Goiás e de São Paulo. Os vestígios da Formação Irati foram atribuídos a répteis mesossaurídeos e interpretados como produzidos durante natação próxima ao fundo, sob ação de ondas de tempestade em planície de maré.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRJ_6ee24d10c609bc05d4c9e32975fa2a41"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Guapirama (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE documenta a formação administrativa de Guapirama, distrito criado pela Lei Estadual nº 2, de 10 de outubro de 1947, então subordinado a Joaquim Távora. O município foi elevado a essa categoria pela Lei Estadual nº 4.842, de 2 de março de 1964, com desmembramento de Joaquim Távora e instalação em 19 de dezembro de 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guapirama.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Japira",
+    "leitura_cidade": "Segundo a pesquisa de Suzany Mendes Mota (2019), a região de que Japira faz parte tem potencial analisado para geração de energia eólica em estudos que abrangem o Norte Pioneiro do Paraná. Outros estudos regionais de Herintha Coeto Neitzke-Abreu (2020) e Flávio Haragushiku Otomura (2016) investigam aspectos de saúde ambiental e fauna de vetores em municípios vizinhos da mesma região, enquanto o IBGE registra a formação administrativa de Japira a partir do desmembramento de Tomazina em 1951.",
+    "pendencias": [
+      "Trecho regional (Mota, 2019): \"Using a numerical computational tool, data processing, determination of Weibull parameters, annual delivered energy and capacity factor were calculated, considering a 2.35MW wind turbine and heights of 10 and 100 meters in the cities of Japira, Joaquim Távora and Nova Fátima.\"",
+      "Trecho regional (Neitzke-Abreu, 2020): \"Abstract The occurrence of cutaneous leishmaniasis (CL) in the municipalities of Jaboti, Japira, Pinhalão, and Tomazina in the North Pioneer of the State of Paraná, where this disease is endemic, prompted the investigation of sandfly fauna, their population changes throughout the year, and their behavior in and around human accommodation.\"",
+      "Trecho regional (Otomura, 2016): \"Occurrences of BSF in the northeast of the state of Paraná prompted investigation of areas at risk of this rickettsiosis in the municipalities of Japira, Jaboti, Pinhalão and Tomazina.\"",
+      "Descartados dois artigos de Fagner de Souza (2013 e 2015) por tratarem do córrego Japira no município de Apucarana (PR)."
+    ],
+    "pergunta_estudo": "Como os estudos regionais sobre potencial eólico e saúde ambiental no Norte Pioneiro ajudam a compreender os desafios e possibilidades do território em que Japira se insere?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Mota, Suzany Mendes. Análise do potencial eólico da região do norte pioneiro do Paraná (2019). UTFPR.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "Using a numerical computational tool, data processing, determination of Weibull parameters, annual delivered energy and capacity factor were calculated, considering a 2.35MW wind turbine and heights of 10 and 100 meters in the cities of Japira, Joaquim Távora and Nova Fátima.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná, considerando a geração de energia a partir dos ventos. Por meio de ferramenta computacional numérica, foram calculados parâmetros de Weibull, energia anual fornecida e fator de capacidade para alturas de 10 e 100 metros nos municípios de Japira, Joaquim Távora e Nova Fátima.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d"
+      },
+      {
+        "cr": "Neitzke-Abreu, Herintha Coeto. Sandfly fauna and behavior (Diptera: Psychodidae) in municipalities of the Mesoregion North Pioneer of Paraná, Brazil (2020). SBE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Abstract The occurrence of cutaneous leishmaniasis (CL) in the municipalities of Jaboti, Japira, Pinhalão, and Tomazina in the North Pioneer of the State of Paraná, where this disease is endemic, prompted the investigation of sandfly fauna, their population changes throughout the year, and their behavior in and around human accommodation.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Pioneiro do Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa investigou a fauna de flebotomíneos, suas variações sazonais e seu comportamento no entorno de moradias nos municípios de Jaboti, Japira, Pinhalão e Tomazina, no Norte Pioneiro do Paraná. Em coletas mensais com armadilhas Falcão, foram reunidos 32.994 exemplares de 13 espécies, com predomínio de Nyssomyia neivai em Japira (46,9%), Pinhalão (53,1%) e Tomazina (38,9%).",
+        "u": "https://oasisbr.ibict.br/vufind/Record/SBE-1_34023189f6b8d0f974f30f19c533d2f6"
+      },
+      {
+        "cr": "Otomura, Flávio Haragushiku. Probability of occurrence of the Brazilian spotted fever in northeast of Paraná state, Brazil (2016). CBPV.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Occurrences of BSF in the northeast of the state of Paraná prompted investigation of areas at risk of this rickettsiosis in the municipalities of Japira, Jaboti, Pinhalão and Tomazina.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Nordeste do Paraná",
+        "s": "pronto",
+        "tx": "O trabalho investigou áreas de risco de febre maculosa brasileira nos municípios de Japira, Jaboti, Pinhalão e Tomazina, no nordeste do Paraná. Foram analisadas amostras de soro de 592 cães e 230 equídeos por imunofluorescência indireta, indicando soropositividade média de 5% a 6% e presença de anticorpos para Rickettsia em 5,3% das amostras.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/CBPV-1_46a5a2681bf6baf07ff1479ab7e0c75b"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Japira (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que Japira foi criada como distrito subordinado a Tomazina em 19 de setembro de 1948 e elevada a município pela Lei Estadual nº 790, de 14 de novembro de 1951, com instalação em 9 de novembro de 1952. Na emancipação, o território incluía os distritos de Japira, Conselheiro Mairinck e Jaboti, tendo os dois últimos sido desmembrados em 1954 para formar novamente Jaboti.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Joaquim Távora",
+    "leitura_cidade": "Os registros do IBGE mostram que Joaquim Távora cresceu impulsionada pela passagem da estrada de ferro da Rede de Viação Paraná-Santa Catarina, pela extração madeireira e pela cafeicultura. Em estudos contemporâneos sobre o município, Luiza Regina Peralta (2024) analisa consórcios intermunicipais de aterro sanitário e coleta seletiva no Norte Pioneiro, enquanto Kleber Santana Macedo Junior (2024) propõe a mediação extrajudicial associada à música em tabelionato local.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a chegada da ferrovia no passado e os atuais desafios de gestão de resíduos sólidos se relacionam com a organização regional de Joaquim Távora no Norte Pioneiro?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Peralta, Luiza Regina. Consórcio intermunicipal para aterro sanitário no norte pioneiro do estado do Paraná - Joaquim Távora (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa aborda o contexto da Política Nacional de Resíduos Sólidos (PNRS), que proibiu lixões e aterros controlados e determinou a destinação de rejeitos em aterros sanitários. O estudo destaca o desafio dos altos custos para municípios de pequeno porte e analisa a alternativa dos consórcios intermunicipais no Norte Pioneiro, com foco em Joaquim Távora e na importância da coleta seletiva e dos catadores de material reciclável.",
+        "u": "https://repositorio.uel.br/handle/123456789/14613"
+      },
+      {
+        "cr": "Macedo Junior, Kleber Santana. A inserção da música no ambiente de mediação extrajudicial: uma proposta de intervenção no tabelionato de notas e tabelionato de protesto de títulos de Joaquim Távora/PR (2024). UNIFOR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Tabelionato de notas e tabelionato de protesto de títulos de Joaquim Távora",
+        "s": "pronto",
+        "tx": "O trabalho interdisciplinar relaciona música e Direito para propor alternativas extrajudiciais que ampliem a celeridade na resolução de conflitos e reduzam a demanda por processos judiciais. A pesquisa desenvolve um projeto de intervenção voltado a incluir a música no ambiente de negociação e mediação extrajudicial no tabelionato de notas e de protesto de títulos de Joaquim Távora.",
+        "u": "https://uol.unifor.br/auth-sophia/exibicao/39667"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Joaquim Távora (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal e antiga linha férrea de Joaquim Távora",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que a povoação começou como Distrito de Afonso Camargo, tendo entre seus pioneiros o Capitão Miguel Dias, e progrediu com a fertilidade do solo e a passagem da Estrada de Ferro da Rede de Viação Paraná-Santa Catarina. Posteriormente recebeu o nome de Joaquim Távora, desenvolvendo atividades ligadas à retirada de madeira transportada à estação ferroviária e serrarias, além da agricultura, com destaque para o café.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/joaquimtavora.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jundiaí do Sul",
+    "leitura_cidade": "A formação administrativa de Jundiaí do Sul, documentada pelo IBGE, passa pelas antigas denominações de Jundiaí, Cinzas e Rio Cinzas após seu desmembramento de Santo Antônio da Platina em 1947. No âmbito rural contemporâneo, pesquisas de Evandro Del Negro da Silva (2022) e de Wellington Felipe Caetano (2021) analisam a trajetória social e a produção leiteira em assentamentos do município.",
+    "pendencias": [],
+    "pergunta_estudo": "De que modo as mudanças de nome ligadas ao rio das Cinzas e os estudos sobre organização comunitária e produção leiteira no campo ajudam a entender a história rural de Jundiaí do Sul?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Del Negro da Silva, Evandro. As lutas sociais no campo e a Igreja Católica: um estudo de caso do Assentamento Nango Vive, em Jundiaí do Sul - PR (2022). UNIMONTES.",
+        "cu": "Tema sensível referente a assentamento rural: uso exclusivo de leitura em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa as relações entre as lutas pela terra e a atuação da Igreja Católica no Norte Pioneiro paranaense, tomando como estudo de caso o Assentamento Nango Vive, em Jundiaí do Sul. O trabalho combina levantamento bibliográfico, mapas de localização, entrevistas e relatos de moradores com vivência de campo iniciada em 2018.",
+        "u": "https://www.periodicos.unimontes.br/index.php/verdegrande/article/view/4972"
+      },
+      {
+        "cr": "Caetano, Wellington Felipe. Diferenciação socioeconômica dos produtores de leite no assentamento Matida - região do norte pioneiro, estado do Paraná (2021). UTFPR.",
+        "cu": "Tema sensível referente a assentamento rural: uso exclusivo de leitura em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a condução da atividade leiteira em propriedades de um assentamento rural localizado em Jundiaí do Sul, no Norte Pioneiro do Paraná. A partir de questionários aplicados a 15 produtores de leite do Assentamento Matida, busca tipificar os produtores segundo nível tecnológico, volume e qualidade do leite, além de comparar estratégias produtivas e faixa etária.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_da88b26c7c7e2d5688469d172d0a5b3b"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Jundiaí do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Jundiaí do Sul",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, o distrito de Jundiaí foi criado em 19 de janeiro de 1937, subordinado a Santo Antônio da Platina, passando a se chamar Cinzas pelo decreto-lei de 30 de dezembro de 1943. Elevado a município de Cinzas pela Lei Estadual nº 2, de 10 de outubro de 1947, foi instalado em dezembro daquele ano e renomeado para Rio Cinzas em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jundiaidosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Quatiguá",
+    "leitura_cidade": "Segundo o histórico do IBGE, Quatiguá teve origem no início do século XX com famílias vindas de Minas Gerais e de São Paulo para o cultivo de café e cereais na região então ligada a São José da Boa Vista e Tomazina. Em pesquisa recente sobre recursos hídricos locais, Anna Carolina Leonelli Pires de Campos (2026) monitorou a qualidade físico-química e microbiológica da água em nascentes e poços artesianos do município ao longo das quatro estações do ano.",
+    "pendencias": [],
+    "pergunta_estudo": "Por que o monitoramento sazonal de nascentes e poços artesianos estudado por Anna Carolina Leonelli Pires de Campos é importante para a saúde e o abastecimento rural de Quatiguá?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Leonelli Pires de Campos, Anna Carolina. Assessment of Physicochemical and Microbiological Parameters of Water from Springs and Artesian Wells in Quatiguá, Paraná, Brazil (2026). REAT.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Nascentes e poços artesianos da zona rural de Quatiguá",
+        "s": "pronto",
+        "tx": "O artigo avaliou a qualidade da água em cinco pontos de amostragem em Quatiguá, sendo três nascentes canalizadas e dois poços artesianos, ao longo das quatro estações de 2024. Foram analisados parâmetros físico-químicos e microbiológicos, como temperatura, pH, turbidez, DBO, sólidos dissolvidos totais e coliformes, observando-se influência sazonal e maior turbidez e contaminação microbiológica no ponto P5.",
+        "u": "https://www.revistabrasileirademeioambiente.com/index.php/RVBMA/article/view/2086"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Quatiguá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Quatiguá",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que os primeiros moradores de Quatiguá vieram de Minas Gerais e de São Paulo, quando a localidade pertencia à comarca de São José da Boa Vista e era conhecida como Chapada e Jaboticabal. A partir de 1903, com a chegada do fundador João Ferreira de Paiva e de outros pioneiros, iniciou-se o povoamento voltado ao plantio de café e cereais, antes da vinculação ao município de Tomazina criado em 1911.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatigua.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Amélia",
+    "leitura_cidade": "O histórico do IBGE registra que Santa Amélia nasceu em 1938 como um projeto de loteamento e formação de patrimônio em terras originalmente pertencentes a Bandeirantes. Na produção acadêmica voltada ao município, Ana Emanuele Utida de Miranda (2023) desenvolveu oficinas de educação ambiental e arte com estudantes locais, Juliana Haddad Haddad (2018) conduziu ações educativas de saúde nas escolas, na APAE e na UBS, e M. H. Otenio (2010) estudou saberes comunitários sobre a esquistossomose.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as oficinas escolares sobre coleta seletiva e agricultura propostas por Ana Emanuele Utida de Miranda dialogam com os cuidados ambientais e de saúde presentes na história de Santa Amélia?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Miranda, Ana Emanuele Utida de. E-arte: oficinas de educação ambiental e as linguagens artísticas para os anos iniciais do ensino fundamental (2023). UENP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola municipal de Santa Amélia",
+        "s": "pronto",
+        "tx": "O produto educacional, vinculado ao mestrado profissional da UENP, apresenta um roteiro de cinco oficinas semanais de Educação Ambiental com abordagem CTSA por meio das linguagens artísticas para os anos iniciais do Ensino Fundamental. Implementada em uma escola municipal de Santa Amélia, a proposta trabalhou temas escolhidos a partir da realidade local, como coleta seletiva, separação de resíduos pelos moradores e impactos das mudanças climáticas na agricultura.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/438"
+      },
+      {
+        "cr": "Haddad, Juliana Haddad. IMPLEMENTAÇÃO DE AÇÕES EDUCATIVAS PARA PREVENÇÃO DE DOENÇAS BUCAIS EM MUNICÍPIO DE BAIXO IDH (2018). UFMG.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Escolas, APAE e UBS de Santa Amélia",
+        "s": "pronto",
+        "tx": "O artigo relata ações educativas voltadas à prevenção de doenças bucais e à promoção da saúde junto à comunidade escolar de Santa Amélia, envolvendo professores e estudantes. Durante um ano, com visitas semanais, as atividades foram realizadas em cinco escolas, uma APAE e uma Unidade Básica de Saúde do município.",
+        "u": "https://periodicos.ufmg.br/index.php/revistainterfaces/article/view/19044"
+      },
+      {
+        "cr": "OTENIO, M. H. O conhecimento da esquistossomose para pacientes positivos. (2010). EMBRAPA.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Desenvolvida no município de Santa Amélia, a pesquisa qualitativa investigou como pacientes diagnosticados com esquistossomose compreendem e representam a doença. O estudo destaca que fatores ambientais e sociais se relacionam à transmissão e busca entender como a comunidade constrói sentidos sobre prevenção.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_b6000da9e12ac29701397e00a61bfd9f"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santa Amélia (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Patrimônio inicial e sede municipal de Santa Amélia",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Santa Amélia teve origem em 1938, quando Ângelo Pavan adquiriu cerca de 2.800 alqueires no interior de Bandeirantes para formar um patrimônio com divisão e venda de lotes. Em 1939, uma caravana realizou a demarcação das terras, seguindo-se a instalação da primeira serraria por Abel Fernandes de Abreu e das primeiras casas comerciais.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaamelia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santana do Itararé",
+    "leitura_cidade": "Segundo a pesquisa de Vanessa Issuzu Miyakawa (2009), a região de que Santana do Itararé faz parte, na divisa entre Paraná e São Paulo, concentra criações leiteiras estudadas quanto à saúde animal em propriedades locais e de Itaberá (SP). O estudo regional de Lilian Gregory (2014) também inclui uma propriedade leiteira do município em levantamento sobre bubalinocultura entre Paraná e São Paulo, enquanto o IBGE registra a fundação de Santana do Itararé em 1854 em torno de terras doadas a Santa Ana.",
+    "pendencias": [
+      "Trecho regional (Miyakawa, 2009): \"Foram investigados aspectos clínicos relacionados à ocorrência natural da estefanofilariose em 58 vacas de leite de sete rebanhos criados nos municípios de Santana do Itararé, PR e de Itaberá, SP durante o período de janeiro de 2006 a agosto de 2008.\"",
+      "Trecho regional (Gregory, 2014): \"De março de 2010 a junho de 2011, foram colhidas 53 amostras para exame coproparasitológico e 46 amostras para o exame bacteriológico de animais com quadro de diarreia nos municípios paulistas de São João da Boa Vista, Dourado, Pirassununga, Registro, Pariquera Açu, Pilar do Sul e uma propriedade no estado do Paraná, município de Santana do Itararé\""
+    ],
+    "pergunta_estudo": "Como a posição de Santana do Itararé na divisa entre o Norte Pioneiro paranaense e o estado de São Paulo se reflete tanto nos caminhos históricos registrados pelo IBGE quanto nas pesquisas sobre pecuária leiteira?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Miyakawa, Vanessa Issuzu. Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico (2009). EMBRAPA.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "prova": "Foram investigados aspectos clínicos relacionados à ocorrência natural da estefanofilariose em 58 vacas de leite de sete rebanhos criados nos municípios de Santana do Itararé, PR e de Itaberá, SP durante o período de janeiro de 2006 a agosto de 2008.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Divisa Paraná–São Paulo (Santana do Itararé/PR e Itaberá/SP)",
+        "s": "pronto",
+        "tx": "A pesquisa investigou aspectos epidemiológicos e clínicos da estefanofilariose, dermatite causada por nematódeo em bovinos, além de comparar os exames histopatológico e direto para diagnóstico. Entre janeiro de 2006 e agosto de 2008, o estudo acompanhou 58 vacas leiteiras de sete rebanhos nos municípios de Santana do Itararé (PR) e Itaberá (SP).",
+        "u": "https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_00ed5709306c7527e180959b0c19d626"
+      },
+      {
+        "cr": "Gregory, Lilian. Ocorrência dos principais agentes bacterianos e parasitários em fezes diarreicas de bezerros búfalos nos estados de São Paulo e Paraná (2014). IBIO.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "De março de 2010 a junho de 2011, foram colhidas 53 amostras para exame coproparasitológico e 46 amostras para o exame bacteriológico de animais com quadro de diarreia nos municípios paulistas de São João da Boa Vista, Dourado, Pirassununga, Registro, Pariquera Açu, Pilar do Sul e uma propriedade no estado do Paraná, município de Santana do Itararé",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estados de São Paulo e Paraná (incluindo Santana do Itararé/PR)",
+        "s": "pronto",
+        "tx": "O trabalho avaliou agentes bacterianos e parasitários associados à diarreia em bezerros búfalos de explorações leiteiras semi-intensivas e intensivas entre março de 2010 e junho de 2011. As amostras foram coletadas em seis municípios de São Paulo e em uma propriedade localizada em Santana do Itararé, no Paraná.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/IBIO-1_76e2985dd4eb8b7f7433cbd8b53f9ac5"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santana do Itararé (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE aponta a fundação de Santana do Itararé em 1854, a partir de terras doadas a Nossa Senhora Santa Ana por Ana Barbosa, sob atuação de frei Matias de Gênova. Elevada a distrito em 1893, a localidade teve na suinocultura sua base econômica inicial, passando depois à agricultura e conectando-se por caminhos a Wenceslau Braz, Itaporanga e Siqueira Campos.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santanadoitarare.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São José da Boa Vista",
+    "leitura_cidade": "Segundo a pesquisa de Renata Ferreira da Silva (2024), a região de que São José da Boa Vista faz parte, articulada pela Associação dos Municípios do Norte Pioneiro do Estado do Paraná (AMUNORPI), apresenta contrastes de IDHM entre seus municípios ao se analisarem os planos de carreira e a valorização dos professores da Educação Infantil. Já o histórico do IBGE remonta a 1848, registrando a chegada de mineiros acompanhados por pessoas escravizadas e com apoio de indígenas guaranis na subida do rio Itararé.",
+    "pendencias": [
+      "Trecho regional (Silva, 2024): \"Como critério de seleção levamos em conta o IDHM dos municípios e fizemos um ranking entre os municípios da AMUNORPI: os três primeiros de maior índice (Barra do Jacaré, Jacarezinho e Cambará), os três últimos com menor índice (Figueira, São José da Boa Vista e Curiúva) e um de indicador médio (Siqueira Campos).\""
+    ],
+    "pergunta_estudo": "O que a comparação entre a formação histórica às margens do rio Itararé em 1848 e os dados regionais da AMUNORPI sobre educação infantil revela sobre os desafios sociais de São José da Boa Vista?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Silva, Renata Ferreira da. A valorização do professor da Educação Infantil: formação, remuneração e condições de trabalho (2024). UENP.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "Como critério de seleção levamos em conta o IDHM dos municípios e fizemos um ranking entre os municípios da AMUNORPI: os três primeiros de maior índice (Barra do Jacaré, Jacarezinho e Cambará), os três últimos com menor índice (Figueira, São José da Boa Vista e Curiúva) e um de indicador médio (Siqueira Campos).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Associação dos Municípios do Norte Pioneiro do Estado do Paraná (AMUNORPI)",
+        "s": "pronto",
+        "tx": "A pesquisa bibliográfica e documental analisa planos de carreira e remuneração do magistério público em sete municípios da Associação dos Municípios do Norte Pioneiro do Estado do Paraná (AMUNORPI), selecionados a partir do IDHM, entre eles São José da Boa Vista. O trabalho busca compreender as condições materiais de efetivação dos direitos docentes e os aspectos político-econômicos que influenciam as políticas para a Educação Infantil na associação regional.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/322"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de São José da Boa Vista (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Memória negra",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que, em 1848, o sertanista mineiro Domiciano Corrêa Machado partiu de São Caetano da Vargem Grande (MG) com sua esposa Ana Cândida de Farias Machado, filhos e pessoas escravizadas rumo à 5ª comarca de Curitiba e Paranaguá. Estabelecendo-se inicialmente às margens dos rios Verde e Itararé, subiu de canoa o rio Itararé com auxílio de seus filhos, pessoas escravizadas e indígenas guaranis para tomar posse das terras adquiridas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedaboavista.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Boa Vista da Aparecida",
+    "leitura_cidade": "O histórico do IBGE narra que Boa Vista da Aparecida foi povoada antes de 1960 em terras devolutas, atravessando disputas agrárias e conflitos com jagunços até a consolidação do povoado. Na produção científica ligada ao município, Flávio Endrigo Cechim (2013) realizou experimento de piscicultura no lago da Usina de Salto Caxias, no rio Jacutinga, tema também abordado em título de dissertação de João Edson Kaefer (2003) sobre impactos ambientais da hidrelétrica.",
+    "pendencias": [
+      "O registro de Kaefer (2003) na BDTD traz apenas o título e o programa de pós-graduação, sem resumo detalhado; por isso foi classificado como complementar."
+    ],
+    "pergunta_estudo": "De que forma a passagem dos antigos conflitos pela terra para a convivência com o lago da Usina Hidrelétrica de Salto Caxias transformou os usos das águas e do território em Boa Vista da Aparecida?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Cechim, Flávio Endrigo. Características morfológicas do epitélio intestinal e desempenho de Tilápia-do-Nilo, Oreochromis niloticus, suplementada com mananoligossacarídeo (MOS) (2013). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Lago da Usina Hidrelétrica de Salto Caxias (rio Jacutinga)",
+        "s": "pronto",
+        "tx": "O experimento foi conduzido no lago da usina hidrelétrica de Salto Caxias, no rio Jacutinga, em Boa Vista da Aparecida, em área experimental da UNIOESTE. Foram avaliados juvenis de tilápia-do-nilo mantidos em tanques-rede por 60 dias, testando quatro níveis de inclusão do prebiótico mananoligossacarídeo (MOS) na dieta quanto ao desempenho e à morfologia intestinal.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_9ff9e148331197eec9f2dbb33b79b693"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Boa Vista da Aparecida (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Boa Vista da Aparecida",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que os primeiros moradores de Boa Vista da Aparecida, João Pinto e Valdomiro Fogaça, chegaram antes de 1960 e ocuparam terras devolutas da União, seguidos por outras famílias vindas do sul e do norte do país. O início da ocupação foi marcado por conflitos pela posse da terra com ataques de jagunços e atuação de soldados comandados pelo capitão Moura, de Francisco Beltrão, antes da construção da capela.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boavistadaaparecida.pdf"
+      },
+      {
+        "cr": "Kaefer, João Edson. A avaliação de impactos ambientais em empreendimentos hidrelétricos: estudo de caso - a usina hidrelétrica de Salto Caxias e seus impactos sobre o município de Boa Vista da Aparecida - PR (2003). UFSC.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Área de influência da Usina Hidrelétrica de Salto Caxias",
+        "s": "complementar",
+        "tx": "Dissertação de mestrado defendida na UFSC (Programa de Pós-Graduação em Engenharia de Produção) sobre a avaliação de impactos ambientais da usina hidrelétrica de Salto Caxias no município de Boa Vista da Aparecida. O registro consultado apresenta apenas o título e a referência acadêmica, sem resumo expandido.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFSC_44012da30a2457697aa02eeac0888fef"
+      }
+    ]
+  },
+  {
+    "cidade": "Formosa do Oeste",
+    "leitura_cidade": "O histórico do IBGE registra que Formosa do Oeste foi planejada e fundada em 1960 pela colonizadora SINOP, com ruas arborizadas e economia ligada à agricultura e à pecuária. No ambiente escolar e comunitário contemporâneo, pesquisas de Sabrina Thais Vieira Santos Senkowski (2014), Pollyanna Santos Gimenes (2018) e Mariana Furlan Tissiani (2025) investigam respectivamente o destino dos resíduos sólidos, o descarte de óleo de cozinha e o acompanhamento do crescimento infantil na rede municipal.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as ações de educação ambiental propostas por Senkowski e Gimenes junto às escolas de Formosa do Oeste podem contribuir para cuidar da cidade planejada em 1960?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Senkowski, Sabrina Thais Vieira Santos. Um estudo sobre a deposição dos resíduos sólidos no município de Formosa do Oeste e a educação ambiental (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola pública e área de deposição de resíduos de Formosa do Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa analisou a geração e a disposição de resíduos sólidos em Formosa do Oeste entre agosto e setembro de 2014, incluindo visita ao local de depósito do lixo coletado no município. Também aplicou questionários a estudantes do 8º ano de uma escola pública e desenvolveu atividades de sensibilização ambiental voltadas à redução, reciclagem e reutilização de resíduos.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e6ee0224b346d72adf43c5d576d8a855"
+      },
+      {
+        "cr": "Gimenes, Pollyanna Santos. DESCARTE DE ÓLEO DE COZINHA NO MUNICIPIO DE FORMOSA DO OESTE: DIAGNÓSTICO E EDUCAÇÃO AMBIENTAL EM ENSINO FUNDAMENTAL (2018). FASF.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Escola de ensino fundamental de Formosa do Oeste",
+        "s": "pronto",
+        "tx": "O artigo diagnosticou como ocorre o descarte do óleo de cozinha em Formosa do Oeste com vistas a subsidiar um programa municipal de reciclagem. Um questionário foi aplicado às famílias de 62 alunos do 4º ano do ensino fundamental, revelando 35% de reciclagem e 65% de descarte incorreto, embora haja interesse da maioria em reciclar.",
+        "u": "https://revistavalore.emnuvens.com.br/valore/article/view/106"
+      },
+      {
+        "cr": "Tissiani, Mariana Furlan. Modelagem matemática do ganho de peso de crianças de 0 a 5 anos da rede municipal de ensino de Formosa do Oeste-PR nos anos de 2017-2019 e 2022-2024 (2025). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Rede municipal de ensino de Formosa do Oeste",
+        "s": "pronto",
+        "tx": "O trabalho utiliza modelagem matemática e equações diferenciais ordinárias para analisar o ganho de peso de crianças de 0 a 5 anos da rede municipal de ensino de Formosa do Oeste entre 2017 e 2024. A partir do parâmetro peso por idade, compara modelos clássicos como Malthus, Verhulst, Montroll e Gompertz como apoio a indicadores de saúde infantil.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_482aa34d291173fd9142821f3a2897f3"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Formosa do Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Traçado urbano inicial e sede de Formosa do Oeste",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Formosa do Oeste foi fundada em 26 de março de 1960 pela colonizadora SINOP (Sociedade Imobiliária Noroeste do Paraná Ltda.), que planejou e loteou a área abrindo avenidas e ruas arborizadas e ajardinadas. Criada como distrito de Cascavel em 1961 e depois elevada a município, consolidou sua economia na agricultura de solos férteis e na pecuária.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/formosadooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Iguatu",
+    "leitura_cidade": "Segundo o IBGE, Iguatu surgiu a partir do loteamento da gleba nº 9 em pequenas propriedades rurais no antigo território de Corbélia, entre 1958 e 1966. Em diálogo com essa história de migração para a fronteira agrícola do Oeste paranaense, Fernando Hélio Tavares de Barros (2020) analisou 27 sobrenomes de origem portuguesa e espanhola inscritos em lápides do cemitério municipal.",
+    "pendencias": [
+      "Descartados 5 candidatos homônimos referentes ao município e ao IFCE Campus de Iguatu no estado do Ceará."
+    ],
+    "pergunta_estudo": "O que os sobrenomes registrados no cemitério de Iguatu revelam sobre as origens e os deslocamentos das famílias que formaram as pequenas propriedades da antiga gleba nº 9?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Tavares de Barros, Fernando Hélio. Family names of Portuguese and Spanish origin on tombstones of the Iguatu- PR cemetery (2020). UFU.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Cemitério municipal de Iguatu (PR)",
+        "s": "pronto",
+        "tx": "O estudo aborda a história da ocupação humana no Oeste do Paraná por meio da paisagem linguística e da antroponímia ibérica observada no cemitério de Iguatu (PR). A partir de 21 iconografias de lápides funerárias, foram identificados 27 sobrenomes de origem portuguesa e espanhola e descritas suas etimologias e trajetórias históricas.",
+        "u": "https://seer.ufu.br/index.php/dominiosdelinguagem/article/view/51779"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Iguatu (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Gleba nº 9 e sede municipal de Iguatu",
+        "s": "pronto",
+        "tx": "O registro do IBGE aponta que as primeiras referências de Iguatu datam de 1958, quando a empresa Comércio e Indústria Vale do Rio Bom Ltda., formada pelos irmãos Pântano e Artêmio Zancanaro, adquiriu a gleba nº 9 no município de Corbélia. A partir de 1962, a gleba foi loteada em pequenas propriedades de menos de 10 alqueires, atraindo famílias pioneiras e iniciando a construção da cidade.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/iguatu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jesuítas",
+    "leitura_cidade": "Segundo o histórico do IBGE, o nome de Jesuítas remete à presença histórica dos indígenas Kaingang e à atuação missionária jesuítica no oeste do Paraná, enquanto a economia moderna do município consolidou-se com a cafeicultura e outras culturas agrícolas. A importância dessa lavoura é estudada por Roberto Natal Dal Molin (2008), que analisou as características físicas, químicas e sensoriais do café produzido sob as condições topoclimáticas locais.",
+    "pendencias": [
+      "Descartada 1 tese homônima de Juliano Sauter (2022) por tratar das Cartas Ânuas da Província Jesuítica do Paraguai nos séculos XVII e XVIII, sem vínculo específico com o município de Jesuítas (PR)."
+    ],
+    "pergunta_estudo": "Como as condições do clima e do relevo de Jesuítas influenciam a qualidade do café estudada por Roberto Natal Dal Molin na história agrícola do município?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Molin, Roberto Natal Dal. Caracterização física e sensorial do café produzido nas condições topoclimáticas de jesuitas, paraná (2008). UNESP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Cafezais de Jesuítas",
+        "s": "pronto",
+        "tx": "O estudo investigou o efeito das condições ambientais e das práticas de cultivo sobre a composição química e a qualidade sensorial de cafés produzidos na região de Jesuítas, no Paraná, durante a safra 2002-2003. Observou-se que 86% das amostras foram classificadas como bebida mole ou dura e 14% como riada/rio, indicando reflexo positivo do manejo adotado pelos produtores.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_95bc1ce2e8c6bac48e9e79714c1c26d6"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Jesuítas (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que o território de Jesuítas integrava o sertão do oeste paranaense habitado pelos indígenas Kaingang (grafados no documento como caiagangues), catequizados pelos jesuítas, origem do nome do município. Na colonização moderna, teve como pioneiro Amaro Martins Felício e desenvolveu sua economia com destaque para o café, além de soja, milho, arroz, feijão, algodão, trigo, pecuária e suinocultura.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jesuitas.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Lúcia",
+    "leitura_cidade": "Segundo a pesquisa de Paulo Roberto Azevedo (2011), a região de que Santa Lúcia faz parte no Oeste do Paraná abriga agroindústrias familiares vinculadas à pequena propriedade rural, marcadas pelo trabalho familiar e por desafios ligados ao crédito, à legislação e à comercialização. O histórico do IBGE complementa esse cenário ao registrar o início da ocupação em 1960 e o esforço comunitário dos moradores para abrir a primeira estrada rumo a Capitão Leônidas Marques.",
+    "pendencias": [
+      "Trecho regional (Azevedo, 2011): \"This present work comprises a collection of primary data which aim at providing a general outlook on the situation of family agro-industries in some locations in the western side of the state of Paraná (Marechal Cândido Rondon, Santa Helena, Santa Lúcia, Missal, Vera Cruz do Oeste and Lindoeste) for the year 1998.\"",
+      "Descartados 2 candidatos homônimos referentes a Santa Lúcia (SP) e ao assentamento Santa Lúcia em Araçagi (PB)."
+    ],
+    "pergunta_estudo": "Como a trajetória das primeiras pequenas propriedades de Santa Lúcia nos anos 1960 ajuda a compreender o papel das agroindústrias familiares no Oeste do Paraná analisado por Paulo Roberto Azevedo?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Azevedo, Paulo Roberto. AGROINDÚSTRIAS FAMILIARES NO OESTE DO PARANÁ: UM PANORAMA PRELIMINAR (2011). UFLA.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "prova": "This present work comprises a collection of primary data which aim at providing a general outlook on the situation of family agro-industries in some locations in the western side of the state of Paraná (Marechal Cândido Rondon, Santa Helena, Santa Lúcia, Missal, Vera Cruz do Oeste and Lindoeste) for the year 1998.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Oeste do Paraná",
+        "s": "pronto",
+        "tx": "O artigo apresenta um panorama de dados primários sobre agroindústrias familiares em municípios do Oeste do Paraná — Marechal Cândido Rondon, Santa Helena, Santa Lúcia, Missal, Vera Cruz do Oeste e Lindoeste — referentes a 1998. O estudo analisa comercialização, clientela, legislação, assistência técnica, crédito e mão de obra, concluindo que essas agroindústrias vinculam-se à pequena propriedade, com baixa capitalização e gestão tradicional.",
+        "u": "https://www.revista.dae.ufla.br/index.php/ora/article/view/286"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Santa Lúcia (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE narra que a povoação de Santa Lúcia começou em 26 de dezembro de 1960, quando o catarinense Dinarte Tibes trocou seu caminhão por uma área de 150 alqueires de terras. Nos anos seguintes chegaram novas famílias pioneiras, celebrou-se a primeira missa em agosto de 1963 e os moradores dividiram despesas para abrir a estrada até Capitão Leônidas Marques.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santalucia.pdf"
+      }
+    ]
+  }
+]

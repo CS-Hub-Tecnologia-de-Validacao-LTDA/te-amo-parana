@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Mariluz",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4115101
+  },
+  {
+    "cidade": "Nova Olímpia",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4117206
+  },
+  {
+    "cidade": "Perobal",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4118857
+  },
+  {
+    "cidade": "Pérola",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4118907
+  },
+  {
+    "cidade": "Tapira",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4126900
+  },
+  {
+    "cidade": "Reserva",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_imediata": "",
+    "ibge": 4121703
+  },
+  {
+    "cidade": "São João do Triunfo",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_imediata": "",
+    "ibge": 4125100
+  },
+  {
+    "cidade": "Japurá",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_imediata": "",
+    "ibge": 4112405
+  },
+  {
+    "cidade": "São Manoel do Paraná",
+    "eixo": 8,
+    "territorio": "Cinturão Verde",
+    "regiao_imediata": "",
+    "ibge": 4125555
+  },
+  {
+    "cidade": "Altamira do Paraná",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_imediata": "",
+    "ibge": 4100459
+  },
+  {
+    "cidade": "Farol",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_imediata": "",
+    "ibge": 4107553
+  },
+  {
+    "cidade": "Nova Cantu",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_imediata": "",
+    "ibge": 4116802
+  },
+  {
+    "cidade": "Rancho Alegre D'Oeste",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_imediata": "",
+    "ibge": 4121356
+  }
+]

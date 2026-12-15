@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Alto Paraná",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4100608
+  },
+  {
+    "cidade": "Amaporã",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4100905
+  },
+  {
+    "cidade": "Guairaçá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4108908
+  },
+  {
+    "cidade": "Mirador",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4115903
+  },
+  {
+    "cidade": "Paraíso do Norte",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4118006
+  },
+  {
+    "cidade": "Paranapoema",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4118303
+  },
+  {
+    "cidade": "Santo Antônio do Caiuá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4124202
+  },
+  {
+    "cidade": "São João do Caiuá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_imediata": "",
+    "ibge": 4124905
+  },
+  {
+    "cidade": "Alto Piquiri",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4100707
+  },
+  {
+    "cidade": "Cafezal do Sul",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4103479
+  },
+  {
+    "cidade": "Douradina",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4107256
+  },
+  {
+    "cidade": "Ivaté",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4111555
+  },
+  {
+    "cidade": "Maria Helena",
+    "eixo": 8,
+    "territorio": "Caminho das Águas",
+    "regiao_imediata": "",
+    "ibge": 4114708
+  }
+]

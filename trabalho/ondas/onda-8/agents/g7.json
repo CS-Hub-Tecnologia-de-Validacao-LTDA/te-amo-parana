@@ -1,0 +1,543 @@
+[
+  {
+    "cidade": "Cruzmaltina",
+    "leitura_cidade": "De acordo com o histórico do IBGE, a localidade que originou Cruzmaltina teve os nomes de Mamoré, Pau Lascado e Jardim Florida antes de homenagear os padres vindos da ilha de Malta, destacando-se ainda a primeira capela de 1956 e a primeira escola improvisada na casa de Dionísio Lopes. No campo científico, a pesquisa de Larissa Nóbrega de Carvalho (2024) analisou amostras de capim Brachiaria brizantha cv. Marandu coletadas no município de Cruzmaltina, juntamente com amostras de Londrina, para prever a degradação de carboidratos na alimentação animal.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição histórica do café e das matas descrita pelo IBGE se relaciona com o uso atual das pastagens estudado em Cruzmaltina?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Carvalho, Larissa Nóbrega de. Modelos de predição do fracionamento e da cinética de degradação in vitro de carboidratos de Brachiaria brizantha usando a espectroscopia NIR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa desenvolveu modelos de calibração por espectroscopia de infravermelho próximo para estimar frações e cinética de degradação de carboidratos em Brachiaria brizantha. Para o estudo, foram coletadas amostras da cultivar Marandu no município de Cruzmaltina (PR) e da cultivar Piatã no distrito de Maravilha, em Londrina (PR), avaliando frações fibrosas, não fibrosas e produção de gases in vitro.",
+        "u": "https://repositorio.uel.br/handle/123456789/16890"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Cruzmaltina (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Cruzmaltina",
+        "s": "pronto",
+        "tx": "O município teve como denominações anteriores Mamoré, de origem indígena, Pau Lascado, pelas casas de madeira lascada, e Jardim Florida, devido ao café, às matas e às flores, recebendo o nome Cruzmaltina em homenagem aos padres malteses. O documento também registra a construção da primeira capela em 1956 e o início do ensino escolar em um cômodo cedido por Dionísio Lopes, com as professoras Julieta e Dona Maria.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzmaltina.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Faxinal",
+    "leitura_cidade": "Segundo o histórico do IBGE, os primeiros desbravadores de Faxinal fixaram-se em 1920 em terras roxas férteis, impulsionando a área cafeeira e originando o Distrito Policial de Faxinal de São Sebastião em 1926. Em diálogo com essa base física, a pesquisa de Bruno Augusto Candelari (2015) investigou a morfogênese e a morfodinâmica da planície alveolar do rio Bufadeira, em Faxinal, mostrando como os depósitos sedimentares se relacionam com falhas tectônicas e com as rochas da Formação Rio do Rastro.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira as estruturas geológicas da bacia do rio Bufadeira influenciaram a formação do relevo e o aproveitamento do solo em Faxinal?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Candelari, Bruno Augusto. Morfogênese e morfodinâmica da planície alveolar do rio Bufadeira, Faxinal-PR (2015). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Planície alveolar do rio Bufadeira",
+        "s": "pronto",
+        "tx": "O estudo analisou os depósitos sedimentares da planície alveolar no curso inferior do rio Bufadeira, em Faxinal (PR), relacionando-os às estruturas tectônicas locais e regionais e às rochas da bacia hidrográfica. Os sedimentos associam-se a falhas norte-sul que afetam a Formação Rio do Rastro, favorecendo o escoamento contínuo do rio e originando depósitos de fluxos torrenciais, leques aluviais, barras de canal e planície de inundação.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_009fc5874f205aee50ba0d52bb38aa3b"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Faxinal (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Faxinal",
+        "s": "pronto",
+        "tx": "O registro relata que o povoado surgiu em terras roxas férteis cobertas por florestas virgens, atraindo colonizadores a partir de 1920, entre eles Cecílio Caetano dos Santos, João Vacheski, Evaldo Vekerkin e Francisco Leocádio dos Santos. O Distrito Policial de Faxinal de São Sebastião foi criado pelo Decreto Estadual nº 85, em 27 de janeiro de 1926.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/faxinal.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Grandes Rios",
+    "leitura_cidade": "Conforme o levantamento do IBGE, as terras de Grandes Rios integravam a Fazenda Ribeirão Bonito, registrada em Tibagi desde 1856, e passaram a ser loteadas a partir de 1951 por Olympio Nogueira Monteiro e Irene do Nascimento Monteiro. Na produção acadêmica sobre o município, Edison José Trento (2009) pesquisou o grau de participação e satisfação dos cafeicultores na Associação de Produtores de Café de Grandes Rios (ACAFÉ), enquanto Karine Bueno Vargas (2015) analisou a morfoestrutura da bacia do ribeirão Água das Antas, cujo maior domínio está no território municipal.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as características do relevo entre o Segundo e o Terceiro Planalto Paranaense se conectam com a organização histórica da cafeicultura em Grandes Rios?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Trento, Edison José. Avaliação do Grau de Participação e do Nível de Satisfação dos Cafeicultores na Associação de Produtores de Café de Grandes Rios, ParanáEvaluation of the Degree of Participation and of the Level of Satisfaction of the Coffee Producers in the Association of Coffee Producers of Grandes Rios, in Paraná (2009). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou o perfil e a percepção de 50 produtores de café de Grandes Rios (PR) sobre a Associação dos Cafeicultores de Grandes Rios (ACAFÉ), em parceria entre a UNICENTRO e a EMATER-PR. Os questionários abrangeram associados, ex-associados, não associados e dirigentes durante um dia de campo dedicado à produção cafeeira.",
+        "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/329"
+      },
+      {
+        "cr": "Vargas, Karine Bueno. ANÁLISE MORFOESTRUTURAL DA BACIA DO RIBEIRÃO ÁGUA DAS ANTAS – PR (2015). UFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia do Ribeirão Água das Antas",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a bacia hidrográfica do ribeirão Água das Antas, no centro-norte do Paraná, cuja maior área pertence a Grandes Rios, na transição do Segundo para o Terceiro Planalto Paranaense. Por meio de índices morfométricos, sensoriamento remoto e geoprocessamento sobre formações da Bacia Sedimentar do Paraná, o estudo identifica anomalias de drenagem associadas a processos morfoestruturais e morfotectônicos.",
+        "u": "https://revistas.ufpr.br/raega/article/view/37358"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Grandes Rios (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Terras da antiga Fazenda Ribeirão Bonito",
+        "s": "pronto",
+        "tx": "O histórico aponta que a área pertencia ao Quinhão VIII da Gleba I da Fazenda Ribeirão Bonito, com registros fundiários na comarca de Tibagi em 1856, 1892 e 1923. Em 30 de julho de 1951, Olympio Nogueira Monteiro e Irene do Nascimento Monteiro adquiriram as terras e organizaram a imobiliária responsável pelo loteamento e colonização.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/grandesrios.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Jardim Alegre",
+    "leitura_cidade": "O histórico do IBGE informa que a colonização de Jardim Alegre iniciou em 1952 pelos proprietários da Fazenda Rancho Alegre, dando origem aos antigos nomes Placa Rancho Alegre e Patrimônio Três Machado. Em pesquisas realizadas no município, Paula Marçal Natali (2019) ouviu crianças sobre o brincar e o direito ao lazer na praça da cidade, ao passo que Cleiton Costa Denez (2012) investigou as relações territoriais no Assentamento 8 de Abril envolvendo Estado, mercado e organização comunitária.",
+    "pendencias": [],
+    "pergunta_estudo": "De que formas os espaços públicos de lazer da cidade e as dinâmicas territoriais do campo revelam diferentes modos de viver em Jardim Alegre?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Natali, Paula Marçal. “I PLAY BALL, RIDE MY BIKE AND PLAY WITH MY FRIENDS”: THE RECREATION OF CHILDREN FORM DE JARDIM ALEGRE ’S TOWN SQUARE (2019). UFMG.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Praça central de Jardim Alegre",
+        "s": "pronto",
+        "tx": "A pesquisa qualitativa entrevistou crianças de Jardim Alegre (PR) para discutir o lazer como direito de crianças e adolescentes por meio de jogos e brincadeiras na praça da cidade. Os resultados mostraram que elas apreciam o espaço público onde brincam, mas reivindicam locais com melhor qualidade e equipamentos de recreação, apontando a necessidade de participação infantil nas decisões urbanas.",
+        "u": "https://periodicos.ufmg.br/index.php/rbel/article/view/598"
+      },
+      {
+        "cr": "Denez, Cleiton Costa. Os conceitos de macro & microterritorialidades: uma análise dos processos relacionais no Assentamento 8 de Abril - Jardim Alegre-PR (2012). UFU.",
+        "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e debate em sala de aula, sem indicação de visitação livre ao local.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo analisa os conceitos de macro e microterritorialidades a partir de observações, diálogos e entrevistas realizadas no Assentamento 8 de Abril, em Jardim Alegre (PR). Segundo o estudo, atores como o Estado, o mercado e o MST atuam de forma relacional sobre a microterritorialidade do assentamento, em um processo marcado por confluências e contradições que envolve também os assentados.",
+        "u": "https://seer.ufu.br/index.php/campoterritorio/article/view/14255"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Jardim Alegre (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Antiga Fazenda Rancho Alegre (Patrimônio Três Machado)",
+        "s": "pronto",
+        "tx": "A colonização começou em 1952 com a família Machado e Acincino Aires Vidal, proprietários da Fazenda Rancho Alegre, cuja placa na estrada entre Ivaiporã e Faxinal originou o nome Placa Rancho Alegre. Posteriormente, o povoado passou a ser chamado de Patrimônio Três Machado antes da adoção do nome Jardim Alegre.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jardimalegre.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Kaloré",
+    "leitura_cidade": "Segundo o histórico do IBGE, a gleba Kaloré foi aberta a partir de 1948 pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, com destaque inicial para o desbravador Heleno Justino da Silva (Gato Preto) e o cultivo do café. No plano acadêmico, Jackeline Mondini (2011) avaliou parâmetros físico-químicos e microbiológicos da água de uma mina em Kaloré que abastece a ilha Associação Atlética Balneário Ivaí, enquanto Janete Lane Amadei (2009) descreveu o atendimento e o estilo de vida de idosos hipertensos na rede pública de saúde do município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a qualidade das águas locais e a atenção à saúde pública ajudam a compreender as condições de vida da população de Kaloré hoje?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "MONDINI, Jackeline. ANÁLISE FÍSICO-QUÍMICA E MICROBIOLÓGICA DA ÁGUA IN NATURADE MINA DO MUNICÍPIO DE KALORÉ, PR (2011). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo propôs a análise da potabilidade da água coletada em uma mina localizada no município de Kaloré (PR), responsável pelo abastecimento de cerca de 150 pessoas na ilha Associação Atlética Balneário Ivaí. Com base na Portaria nº 518 do Ministério da Saúde, foram investigados 25 parâmetros físico-químicos e microbiológicos, incluindo pH, turbidez, dureza, metais e compostos nitrogenados.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_78ede6f17ee73d0a8349d4b314c12fbf"
+      },
+      {
+        "cr": "AMADEI, Janete Lane. ATENDIMENTO DE IDOSOS HIPERTENSOS EM REDE PÚBLICA DE SAÚDE, KALORÉ, PARANÁ, 2008 (2009). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa realizou uma análise descritiva da população idosa hipertensa atendida na rede pública de saúde de Kaloré (PR), a partir de fichas familiares e entrevistas domiciliares. Identificou-se que 59,40% dos idosos eram hipertensos e 99,30% faziam tratamento, com predominância de controle alimentar e baixo tabagismo, apontando bom suporte do município à saúde dos idosos.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_4b410c3b1507bccbdb01b6c78e9c9209"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Kaloré (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Gleba Kaloré",
+        "s": "pronto",
+        "tx": "O documento descreve a colonização da gleba Kaloré pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, atraída pela fertilidade da terra para a cafeicultura. O mineiro Heleno Justino da Silva, conhecido como Gato Preto, iniciou o desbravamento das matas em 1948 como funcionário das companhias loteadoras.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/kalore.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Marilândia do Sul",
+    "leitura_cidade": "Conforme o histórico do IBGE, Marilândia do Sul surgiu como patrimônio no Norte Novo do Paraná com os primeiros moradores Santiago Lopes, José e João Pedro Juliano, tendo integrado os municípios de Londrina e Apucarana antes de sua emancipação. Na pesquisa educacional e social local, Alex Barbosa da Silva (2024) examinou a abordagem Ciência, Tecnologia e Sociedade e a Educação Ambiental nos livros didáticos de Ciências da rede municipal de Marilândia do Sul, e Paloma Andressa Xavier de Paula (2022) estudou a implementação das medidas socioeducativas na comarca composta por Marilândia do Sul, Califórnia e Rio Bom.",
+    "pendencias": [],
+    "pergunta_estudo": "Como os livros didáticos da rede municipal e os serviços socioeducativos de Marilândia do Sul dialogam com os desafios ambientais e sociais da cidade?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Silva, Alex Barbosa da. CTS in Elementary School I: Analysis of the Science Textbook Used in the Municipal Network of Marilândia do Sul (2024). CEEINTER.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investigou o potencial da abordagem Ciência, Tecnologia e Sociedade (CTS) nos livros didáticos de Ciências do 1º ao 5º ano (Coleção \"A Conquista – Ciências\", PNLD 2023-2026) adotados pela rede municipal de ensino de Marilândia do Sul (PR). A análise documental destacou atividades de Educação Ambiental alinhadas ao Currículo da Rede Estadual Paranaense (CREP), indicando que os livros oferecem boas possibilidades de integração CTS quando bem mediados.",
+        "u": "https://revistas.ceeinter.com.br/revistadeestudosinterdisciplinar/article/view/1082"
+      },
+      {
+        "cr": "Xavier de Paula, Paloma Andressa. Challenges of implementing Socio-Educational Measures in Small-Sized Municipalities I: a case study from the Marilandia do Sul/PR (2022). UCPEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo analisa a execução das políticas de medidas socioeducativas nos municípios paranaenses de Califórnia, Marilândia do Sul e Rio Bom, que integram a Comarca de Marilândia do Sul (PR). Por meio de pesquisa qualitativa e documental com assistentes sociais, o trabalho apontou escassez de recursos humanos, falta de articulação da rede e ausência de implementação do serviço de proteção para medidas em meio aberto.",
+        "u": "https://revistas.ucpel.edu.br/rsd/article/view/2985"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Marilândia do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Marilândia do Sul",
+        "s": "pronto",
+        "tx": "O registro relata a formação do povoado no Norte Novo do Paraná a partir da atuação de Santiago Lopes, José e João Pedro Juliano, recebendo o nome Marilândia em referência a \"terra de Marília\". O distrito foi criado em 1938 no município de Londrina e transferido para o município de Apucarana em dezembro de 1943.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marilandiadosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Marumbi",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Marumbi foi planejada em 1942 pela Companhia de Terras Norte do Paraná às margens do rio homônimo, tornando-se distrito de Jandaia do Sul em 1951 e município instalado em 1961. Em pesquisa de campo no município, Marcel Hideyuki Fumiya (2013) estudou as transformações estruturais dos solos sobre basaltos da Formação Serra Geral na bacia do córrego Água do Sete, em Marumbi, no Terceiro Planalto Paranaense.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a presença dos solos basálticos férteis e dos rios locais explica a escolha do sítio de Marumbi pela Companhia de Terras Norte do Paraná?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Fumiya, Marcel Hideyuki. Transformações estruturais em uma topossequência sobre basaltos em Maruinbi-PR (2013). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia do córrego Água do Sete",
+        "s": "pronto",
+        "tx": "A dissertação investigou as propriedades físicas, químicas e mineralógicas dos solos ao longo de uma vertente na bacia hidrográfica do córrego Água do Sete, em Marumbi (PR), sobre rochas basálticas da Formação Serra Geral cortadas por diques de diabásio. Ao longo da topossequência, foram identificados Nitossolos, Nitossolo latossólico e Cambissolo, evidenciando processos de fragmentação que transformam estruturas em blocos em estruturas granulares.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_85fb73e5311f8808776f1d7991775c8f"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Marumbi (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Marumbi (rio Marumbi)",
+        "s": "pronto",
+        "tx": "O povoado originou-se em meados de 1942 a partir da demarcação e venda de lotes pela Companhia de Terras Norte do Paraná, recebendo o nome do rio Marumbi. Elevado a distrito de Jandaia do Sul em 1951, conquistou autonomia municipal em 1960 e foi instalado em 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marumbi.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Rio Bom",
+    "leitura_cidade": "Segundo a pesquisa de Karine Bueno Vargas (2017), a região de que Rio Bom faz parte — abrangendo também Mauá da Serra, Faxinal e Bairro dos França na Serra do Cadeado, no centro-norte paranaense — caracteriza-se pela transição entre o Segundo e o Terceiro Planalto do Paraná e por superfícies geomorfológicas moldadas por aspectos paleoclimáticos e tectono-estruturais. De modo complementar, segundo a pesquisa de Paloma Andressa Xavier de Paula (2022), a região da Comarca de Marilândia do Sul, de que Rio Bom faz parte junto com Califórnia e Marilândia do Sul, enfrenta desafios de recursos humanos e articulação de rede na execução de medidas socioeducativas, enquanto o histórico do IBGE registra a trajetória administrativa de Rio Bom entre Apucarana, Catugi e Araruva desde 1947.",
+    "pendencias": [
+      "Regional (Vargas, 2017): \"The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.\"",
+      "Regional (Xavier de Paula, 2022): \"It aims to demonstrate how the socio-educational policy is implemented in the small Paraná municipalities of California, Marilândia do Sul and Rio Bom, which make up the Marilândia do Sul / PR District.\""
+    ],
+    "pergunta_estudo": "De que maneira a transição de planaltos na Serra do Cadeado e a integração regional com municípios vizinhos marcaram a formação territorial de Rio Bom?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Vargas, Karine Bueno. Superfícies geomorfológicas do centro norte paranaense e evolução do relevo regional (2017). UEM.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "prova": "The spatial delimitation of this research encompasses an area of 2.930 km², located in the North Center of Paraná, an area comprised by the topographic map of Rio Bom, Mauá da Serra, Faxinal e Bairro dos França, in the scale of 1:50.000.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Centro-Norte Paranaense (Serra do Cadeado: cartas de Rio Bom, Mauá da Serra, Faxinal e Bairro dos França)",
+        "s": "pronto",
+        "tx": "A tese analisa a gênese das superfícies geomorfológicas e a evolução do relevo regional em uma área de 2.930 km² no Centro-Norte do Paraná, definida pelas cartas topográficas de Rio Bom, Mauá da Serra, Faxinal e Bairro dos França. Situada na borda da Bacia Sedimentar do Paraná conhecida como Serra do Cadeado, a área integra aspectos paleoclimáticos e deformações tectono-estruturais na transição do Segundo para o Terceiro Planalto.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f77fa770723c9571c5f93132cc847ae6"
+      },
+      {
+        "cr": "Xavier de Paula, Paloma Andressa. Challenges of implementing Socio-Educational Measures in Small-Sized Municipalities I: a case study from the Marilandia do Sul/PR (2022). UCPEL.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "It aims to demonstrate how the socio-educational policy is implemented in the small Paraná municipalities of California, Marilândia do Sul and Rio Bom, which make up the Marilândia do Sul / PR District.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Comarca de Marilândia do Sul (Califórnia, Marilândia do Sul e Rio Bom)",
+        "s": "pronto",
+        "tx": "O artigo investiga a implementação da política socioeducativa nos municípios paranaenses de Califórnia, Marilândia do Sul e Rio Bom, que compõem a Comarca de Marilândia do Sul. A partir de entrevistas com assistentes sociais e análise documental, o estudo evidencia carência de pessoal, desarticulação da rede de atendimento e não implantação do serviço de proteção em meio aberto.",
+        "u": "https://revistas.ucpel.edu.br/rsd/article/view/2985"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Rio Bom (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Rio Bom",
+        "s": "pronto",
+        "tx": "O documento registra a criação do distrito de Rio Bom em 1947, subordinado a Apucarana, e sua primeira elevação a município em 1951. Em 1953 a sede foi transferida para o distrito de Catugi e, em 1954, o distrito de Rio Bom passou a integrar o município de Araruva antes de recuperar sua autonomia municipal.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobom.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Barracão",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Barracão foi fundada em 4 de julho de 1903 pelo General Dionísio Cerqueira na fronteira entre Brasil e Argentina, nas cabeceiras dos rios Capanema e Peperi Guaçu, recebendo colonos gaúchos e catarinenses dedicados à madeira, à erva-mate e à lavoura. Na pesquisa contemporânea, Luisa Amato Caye (2022) investigou as dinâmicas transfronteiriças e a atuação de atores territoriais nas cidades gêmeas de Barracão (PR), Dionísio Cerqueira (SC) e Bernardo de Irigoyen (Misiones, Argentina).",
+    "pendencias": [],
+    "pergunta_estudo": "Como a condição histórica de cidade de fronteira desde 1903 se expressa hoje na convivência entre Barracão (PR), Dionísio Cerqueira (SC) e Bernardo de Irigoyen?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Caye, Luisa Amato. Atores territoriais e dinâmicas (trans)fronteiriças contemporâneas : o caso das cidades gêmeas de Dionísio Cerqueira (SC) - Barracão (PR) - Bernardo de Irigoyen (Misiones) (2022). UFRGS.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Tri-Fronteira: Barracão (PR), Dionísio Cerqueira (SC) e Bernardo de Irigoyen",
+        "s": "pronto",
+        "tx": "A dissertação analisa políticas e ações de atores territoriais multiescalares na fronteira entre Brasil e Argentina, com foco na cooperação transfronteiriça. O estudo toma como área empírica a microrregião das cidades gêmeas de Barracão (PR), Dionísio Cerqueira (SC) e Bernardo de Irigoyen (Misiones), identificando dinâmicas e processos contemporâneos relevantes na Tri-Fronteira.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_e48422dc215c126f5f2e01394a1a7b3a"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Barracão (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "Cabeceiras dos rios Capanema e Peperi Guaçu (fronteira)",
+        "s": "pronto",
+        "tx": "O histórico registra a fundação do povoado em 4 de julho de 1903 pelo General Dionísio Cerqueira, chefe da Comissão de Demarcação dos Limites entre Brasil e Argentina, tendo Misael Siqueira Bello como primeiro morador e prefeito. Colonos vindos do Rio Grande do Sul e de Santa Catarina estabeleceram-se no local dedicando-se à extração de madeira e erva-mate e ao cultivo de cereais, fumo e cana-de-açúcar.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/barracao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Bela Vista da Caroba",
+    "leitura_cidade": "Segundo a pesquisa de Raquel Biz Biral (2011; 2014), a região de que Bela Vista da Caroba faz parte — formada por oito municípios da microrregião de Capanema e do Sudoeste do Paraná atendidos pelo Núcleo Regional de Educação de Francisco Beltrão — apresenta desafios na prática docente e no apoio público para consolidar a Educação Ambiental na relação entre escola e sociedade. Em complemento local, o histórico do IBGE registra que o antigo distrito de Bela Vista, criado em 1964 em Pérola d'Oeste, foi elevado a município com o nome de Bela Vista da Caroba em 1995 e instalado em 1997 após desmembramento de Pérola do Oeste e Pranchita.",
+    "pendencias": [
+      "Regional (Biral, 2011): \"This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.\"",
+      "Regional (Biral, 2014): \"Este artigo resultou de pesquisa sobre a Educação Ambiental realizada em oito escolas, dos municípios de Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, pertencentes a região Sudoeste do Paraná, área de abrangência do Núcleo Regional de Educação de Francisco Beltrão.\""
+    ],
+    "pergunta_estudo": "Como as escolas de Bela Vista da Caroba e da microrregião vizinha podem fortalecer projetos de Educação Ambiental conectados à realidade local?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Biral, Raquel Biz. Diagnóstico da educação Ambiental nas escolas da microrregião de Capanema - PR: que práxis é esta? (2011). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião de Capanema / Núcleo Regional de Educação de Francisco Beltrão",
+        "s": "pronto",
+        "tx": "A dissertação diagnosticou a prática da Educação Ambiental em escolas estaduais de oito municípios da área do Núcleo Regional de Educação de Francisco Beltrão, incluindo Bela Vista da Caroba. Com a participação de 186 estudantes do 3º ano do Ensino Médio e 42 professores, o estudo analisou o suporte governamental e o potencial da Educação Ambiental na relação escola-sociedade.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a16b82c1690bb634d02ef2ac4563849"
+      },
+      {
+        "cr": "Biral, Raquel Biz. A dialética na educação ambiental: elementos para pensar a prática docente (2014). FURG.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "prova": "Este artigo resultou de pesquisa sobre a Educação Ambiental realizada em oito escolas, dos municípios de Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, pertencentes a região Sudoeste do Paraná, área de abrangência do Núcleo Regional de Educação de Francisco Beltrão.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região Sudoeste do Paraná (Núcleo Regional de Educação de Francisco Beltrão)",
+        "s": "pronto",
+        "tx": "O artigo sintetiza o diagnóstico sobre a práxis da Educação Ambiental realizado em oito escolas do Sudoeste do Paraná, envolvendo uma turma de 3º ano do Ensino Médio por município, entre eles Bela Vista da Caroba, e 42 docentes. Apoiado em referenciais de Gramsci, o trabalho discute a dinâmica da Educação Ambiental na escola e seus reflexos sociais.",
+        "u": "https://periodicos.furg.br/remea/article/view/4429"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Bela Vista da Caroba (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Bela Vista da Caroba",
+        "s": "pronto",
+        "tx": "O histórico aponta a criação do distrito de Bela Vista em agosto de 1964 no município de Pérola d'Oeste. Em dezembro de 1995 (com alteração em julho de 1996), foi elevado a município com o nome de Bela Vista da Caroba, desmembrado de Pérola do Oeste e Pranchita e instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/belavistadacaroba.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Foz do Jordão",
+    "leitura_cidade": "Conforme o histórico do IBGE, Foz do Jordão originou-se do antigo povoado de Vila Segredo, sendo desmembrado de Candói em dezembro de 1995 e instalado como município em 1º de janeiro de 1997. Sobre a vida cultural e produtiva local, Marcia Denise de L. Dias (2022) analisou o ofício do benzimento e os saberes afro-indígenas de cuidado em escolas, CMEI, UBS, CRAS e CREAS de Foz do Jordão, enquanto Nícolas Eduardo Barbieri Hermann (2020) avaliou em propriedade rural do município a adubação foliar à base de água de xisto na cultura do milho.",
+    "pendencias": [],
+    "pergunta_estudo": "De que modo os saberes tradicionais de cuidado presentes nas instituições públicas e as práticas agrícolas convivem no cotidiano de Foz do Jordão?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Dias, Marcia Denise de L.. CONSTELAÇÕES DE APRENDIZAGENS NO CUIDADO E AUTOCUIDADO DA SAÚDE MATERNO-INFANTIL: SABERES TRADICIONAIS E PRÁTICAS AFRO-INDÍGENAS NA EDUCAÇÃO (2022). APAPIEP.",
+        "cu": "Conteúdo sobre saberes tradicionais e práticas afro-indígenas em serviços públicos locais: utilizar apenas para leitura reflexiva, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória negra",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa etnográfica investigou a presença do ofício do benzimento e de práticas afro-indígenas em setores públicos de Foz do Jordão (PR), incluindo a Escola Municipal Padre Emílio Barbieri, o CMEI, a UBS, o CRAS e o CREAS. Com base nas Constelações de Aprendizagens, o estudo evidenciou uma rede comunitária de saberes tradicionais voltada ao cuidado e autocuidado físico, mental e espiritual das crianças e à valorização das demandas da comunidade negra.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/APAPIEP_3b71141279eb784f272b64d269f9f01d"
+      },
+      {
+        "cr": "Hermann, Nícolas Eduardo Barbieri. Avaliação da influência da adubação foliar à base de água de xisto, através de técnicas de sensoriamento remoto, na cultura do milho (2020). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho avaliou a eficiência da adubação foliar com bioestimulante produzido a partir de água de xisto em lavoura de milho sob sistema de plantio direto em uma propriedade familiar de Foz do Jordão (PR). Em diferentes doses e estádios fenológicos, foram medidos altura, diâmetro do colmo, teor de clorofila e o índice de folha verde por sensoriamento remoto.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Foz do Jordão (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Antigo povoado de Vila Segredo (Foz do Jordão)",
+        "s": "pronto",
+        "tx": "O registro administrativo informa que Foz do Jordão foi elevado à categoria de município pela Lei Estadual nº 11.250, de 15 de dezembro de 1995, desmembrando-se de Candói. A sede municipal estabeleceu-se no antigo povoado de Vila Segredo, sendo o município instalado em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fozdojordao.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Honório Serpa",
+    "leitura_cidade": "Segundo o histórico do IBGE, Honório Serpa foi criado como distrito de Mangueirinha em 1964, emancipado em 1990 e instalado como município em 1993. A produção científica sobre o município inclui o estudo de G. R. Curcio (1998) com famílias reassentadas da Usina Hidrelétrica de Segredo nos reassentamentos Segredo I e III (Mangueirinha e Honório Serpa), além das pesquisas de Jordana Samara Ekert (2017) sobre qualidade física do solo em sistemas agrícolas e de Amanda Madureira (2025) sobre pecuária leiteira no município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a reorganização das propriedades rurais após o reassentamento da Usina de Segredo e os sistemas de manejo do solo e da pecuária moldaram a vida rural em Honório Serpa?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "CURCIO, G. R.. Pesquisa participativa em áreas dos reassentamentos Segredo I e III - gleba Chapecó (Mangueirinha - Honorio Serpa - PR). (1998). EMBRAPA.",
+        "cu": "Tema sensível (reassentamentos rurais): utilizar apenas para leitura e estudo em sala de aula, sem indicação de visitação livre às comunidades.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa participativa conduzida pela EMBRAPA-Florestas e pela COPEL buscou alternativas produtivas para produtores rurais dos reassentamentos Segredo I e III, nos municípios de Mangueirinha e Honório Serpa (PR), oriundos de áreas atingidas pela Usina Hidrelétrica de Segredo. O trabalho identificou ajustes necessários na gestão das propriedades e as principais demandas relacionadas ao componente florestal.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_ff1fdb69981dfb15b46de2c3dad69bbd"
+      },
+      {
+        "cr": "Ekert, Jordana Samara. Atributos físicos e químicos do solo submetidos a diferentes sistemas de produção agrícola (2017). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investigou atributos físicos do solo em áreas de Latossolo, Neossolo e Litossolo no município de Honório Serpa (PR), comparando o sistema de plantio direto sem animais ao sistema de integração lavoura-pecuária no inverno. Avaliando escoamento superficial, densidade e matéria orgânica em baixa declividade, não houve diferenças significativas na infiltração, densidade e matéria orgânica entre os dois sistemas.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_3366634134354aeb163c388e808cbdf4"
+      },
+      {
+        "cr": "Madureira, Amanda. Qualidade do colostro e transferência de imunidade passiva em bezerros leiteiros da raça holandesa: estudo de caso (2025). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo de caso acompanhou dez bezerros leiteiros da raça holandesa nascidos no Sítio Madureira, em Honório Serpa (PR), durante os primeiros 60 dias de vida. Ao relacionar a qualidade do colostro medida por refratômetro Brix à imunidade passiva e ao peso semanal, observou-se boa transferência de imunidade em 80% dos animais e maior ganho de peso diário no grupo que recebeu colostro de maior Brix.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_e4f956a560e1e6ba3879a6a4610be550"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Honório Serpa (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Honório Serpa",
+        "s": "pronto",
+        "tx": "O documento relata que o distrito de Honório Serpa foi criado em agosto de 1964, subordinado a Mangueirinha. Em janeiro de 1990 (com alteração em novembro do mesmo ano), foi elevado à categoria de município desmembrado de Mangueirinha, sendo instalado em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/honorioserpa.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Esperança do Sudoeste",
+    "leitura_cidade": "De acordo com o histórico do IBGE, o distrito de Nova Esperança foi criado em 1964 em Enéas Marques, passando a chamar-se Nova Esperança do Sudoeste em 1987 e instalando-se como município em 1993. Entre as pesquisas realizadas no território, Juliana Julio (2021) conduziu experimento sobre a competição entre cultivares de feijão e soja guaxa em propriedade rural do município, enquanto Ezequias da Luz (2018) mapeou áreas potenciais para aterro sanitário consorciado com Enéas Marques e Isaque de Souza Mendes (2016) caracterizou a bacia hidrográfica compartilhada com Salto do Lontra.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o planejamento ambiental consorciado, o cuidado com as bacias hidrográficas e o manejo das lavouras se articulam no desenvolvimento de Nova Esperança do Sudoeste?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Julio, Juliana. Habilidade competitiva de cultivares de feijão comum com soja guaxa (2021). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou em campo a habilidade competitiva relativa de cultivares de feijão comum (BRS Estilo e IPR Uirapuru) frente à soja guaxa (plantas voluntárias nascidas de grãos perdidos na colheita). O experimento foi conduzido em propriedade rural no município de Nova Esperança do Sudoeste (PR), em 2018, utilizando diferentes proporções populacionais entre feijão e soja.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_8d6d14ac7eed6a1f7a4d6b68f2a928f0"
+      },
+      {
+        "cr": "Luz, Ezequias da. Utilização de Sistema de Informação Geográfica para identificação de áreas potenciais à implantação de aterro sanitário consorciadoUsing Geographical Information System for identifying potential areas to sanitary landfill deployment consortium (2018). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo aplicou técnicas de geoprocessamento para identificar áreas aptas à implantação de um aterro sanitário consorciado entre os municípios paranaenses de Enéas Marques e Nova Esperança do Sudoeste. Foram integrados planos de informação sobre cursos de água, núcleos urbanos, mananciais, classes de solo e declividade como alternativa de gestão ambiental para pequenos municípios.",
+        "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/3867"
+      },
+      {
+        "cr": "Mendes, Isaque de Souza. Geoprocessing applied to physiographic characterization of the Lontras River Basin - Paraná, Brazil | Geoprocessamento aplicado à caracterização fisiográfica da Bacia do Rio Lontras - Paraná, Brasil (2016). UFRPE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Bacia do Rio Lontras",
+        "s": "pronto",
+        "tx": "A pesquisa realizou a caracterização morfométrica e pluviométrica da bacia hidrográfica abrangendo os municípios de Salto do Lontra e Nova Esperança do Sudoeste, no Paraná, utilizando o software QGIS 2.14. O levantamento geoprocessado oferece informações fisiográficas de apoio ao planejamento territorial e à gestão de bacias hidrográficas.",
+        "u": "https://www.journals.ufrpe.br/index.php/geama/article/view/872"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Nova Esperança do Sudoeste (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede histórica de Nova Esperança do Sudoeste",
+        "s": "pronto",
+        "tx": "O documento registra a criação do distrito de Nova Esperança em abril de 1964, subordinado a Enéas Marques, e sua alteração para Nova Esperança do Sudoeste em janeiro de 1987. Elevado a município em maio de 1990, foi instalado oficialmente em 1º de janeiro de 1993.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaesperancadosudoeste.pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,571 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Amaporã",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Guairaçá",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Mirador",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Paraíso do Norte",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Paranapoema",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Alto Piquiri",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Cafezal do Sul",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Douradina",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Ivaté",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Mariluz",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Perobal",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Reserva",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "São João do Triunfo",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Japurá",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Altamira do Paraná",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Nova Cantu",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Ângulo",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Floresta",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Itambé",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Munhoz de Melo",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Uniflor",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Itaúna do Sul",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Boa Ventura de São Roque",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Campina do Simão",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Goioxim",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Marquinho",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Santa Maria do Oeste",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Cafeara",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Florestópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Leópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Nova Fátima",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Santo Antônio do Paraíso",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Sertaneja",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Sertanópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Abatiá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Joaquim Távora",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Jundiaí do Sul",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Quatiguá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Santa Amélia",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Boa Vista da Aparecida",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Formosa do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Iguatu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Jesuítas",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "São Pedro do Iguaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Agudos do Sul",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Contenda",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Doutor Ulysses",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Tijucas do Sul",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Cruz Machado",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Paulo Frontin",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Inácio Martins",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Ariranha do Ivaí",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Borrazópolis",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Califórnia",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Cruzmaltina",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Faxinal",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Grandes Rios",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Jardim Alegre",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Kaloré",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Marilândia do Sul",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Marumbi",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Barracão",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Foz do Jordão",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Honório Serpa",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Nova Esperança do Sudoeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Nova Prata do Iguaçu",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Pérola d'Oeste",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Pinhal de São Bento",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Reserva do Iguaçu",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Sulina",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 2
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "São João do Caiuá",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Pérola",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Rancho Alegre D'Oeste",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Prado Ferreira",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Barra do Jacaré",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Japira",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Santana do Itararé",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Rio Bom",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Bela Vista da Caroba",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 3
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Alto Paraná",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Santo Antônio do Caiuá",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Maria Helena",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Nova Olímpia",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Tapira",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "São Manoel do Paraná",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Farol",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Presidente Castelo Branco",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Santa Inês",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Planaltina do Paraná",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Palmital",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Roncador",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=0 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Guapirama",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "São José da Boa Vista",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Santa Lúcia",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Pinhão",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Bom Sucesso",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Planalto",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 357,
+    "cidadesRegionais": 24,
+    "cidadesNoMapa": 108,
+    "totalRede": 381,
+    "total": 2117,
+    "pronto": 1276,
+    "restricao": 13,
+    "complementar": 630,
+    "conferir": 198,
+    "priA": 918,
+    "nc": 212
+  }
+}

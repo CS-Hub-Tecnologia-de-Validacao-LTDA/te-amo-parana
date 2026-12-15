@@ -1,0 +1,523 @@
+[
+  {
+    "cidade": "Mariluz",
+    "leitura_cidade": "Os registros do IBGE mostram que a ocupação moderna de Mariluz começou em 1953 e ganhou impulso com a colonizadora organizada por Francisco Antônio da Silva e José Alfredo de Almeida, atraindo paulistas de Marília para o plantio de café. A pesquisa de Cintia Silvia Carvalho (2016) analisa a perda populacional no Noroeste Paranaense e avalia a acessibilidade de serviços públicos em Mariluz e Tuneiras do Oeste. Já o estudo de Jonatas Marcolin (2017) utiliza áreas plantadas em Mariluz para representar o arenito Caiuá em experimentos de produtividade de milho safrinha no oeste e centro-oeste do Paraná.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a transição da cafeicultura inicial para a produção de grãos e as mudanças populacionais influenciam hoje a oferta de serviços públicos em Mariluz?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "Carvalho, Cintia Silvia. Espacialidades em esvaziamento demográfico da mesorregião noroeste Paranaense e a oferta de serviços públicos (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga a dinâmica populacional e o esvaziamento demográfico em pequenos municípios da mesorregião Noroeste Paranaense. No estudo, os serviços públicos ofertados em Mariluz e Tuneiras do Oeste são contextualizados para avaliar sua acessibilidade a partir das percepções de moradores e representantes do poder público.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f82ab22d9675bf9ed767904b281e76d0"
+      },
+      {
+        "cr": "Marcolin, Jonatas. Estratificação ambiental, controle genético e heterose para maturação e produtividade de milho safrinha (2017). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou a estratificação ambiental, o controle genético e a heterose para maturação e produtividade de milho safrinha no oeste e centro-oeste do Paraná. Híbridos comerciais e experimentais foram plantados em Mariluz, representando o arenito Caiuá, além de outros municípios paranaenses nas safras de 2014 e 2015.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_6750aba764b82836f911fc7833a7d946"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Mariluz (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Em 1953, Francisco Antônio da Silva abriu picada na floresta da região de Mariluz e, em 1954, organizou com José Alfredo de Almeida a colonizadora que vendeu lotes a paulistas vindos de Marília para cultivar café. O povoado foi elevado a distrito administrativo em 1958 e a município autônomo em 1963, recebendo o nome em homenagem aos primeiros moradores vindos de Marília.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mariluz.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Olímpia",
+    "leitura_cidade": "Segundo o histórico oficial do IBGE, a fundação e a colonização de Nova Olímpia devem-se a Moacir Loures Pacheco, que em 1959 demarcou terrenos em meio à mata virgem para formar o núcleo inicialmente chamado Olímpia em homenagem à sua esposa. Como o patrimônio não progredia no ponto original, o aglomerado foi transferido para uma área próxima com melhores condições de desenvolvimento, recebendo o nome de Nova Olímpia. Nesta passada, o levantamento conta apenas com o registro oficial do IBGE sobre o município paranaense.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Por que os primeiros moradores de Nova Olímpia decidiram transferir o núcleo urbano inicial para outra área próxima e como essa mudança favoreceu o crescimento local?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Nova Olímpia (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Em 1959, Moacir Loures Pacheco demarcou terrenos em mata virgem para criar o núcleo de Olímpia, onde se instalaram as famílias de Wilson Teobald Rode, Diogo de Lima Filho, João Ferreira de Souza e Omar Laudino Alves. Diante das dificuldades iniciais, o aglomerado foi transferido para uma área próxima e passou a se chamar Nova Olímpia, registrando rápido desenvolvimento a partir de 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaolimpia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Perobal",
+    "leitura_cidade": "De acordo com o IBGE, Perobal recebeu esse nome pela abundância de madeira peroba encontrada pelos colonizadores por volta de 1950, reunindo migrantes de vários estados brasileiros e descendentes de italianos, japoneses e espanhóis. A pesquisa de André Ricardo Bechlin (2020) analisa como a falência de uma agroindústria canavieira transformou a estrutura produtiva e o mercado de trabalho formal em Perobal entre 2007 e 2016. Complementam esse retrato o estudo de Claudio Victor Ortiz Martinez (2009) sobre gestão rural na propriedade Monte Belo e o projeto de intervenção de João Emanuel Granato (2024) voltado ao cuidado em saúde mental de idosos em comunidade rural do município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a economia e a vida das famílias rurais de Perobal se reorganizaram desde o ciclo madeireiro inicial até as mudanças recentes no trabalho e na agropecuária?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "Bechlin, André Ricardo. ALTERAÇÕES NA ESTRUTURA PRODUTIVA E NO MERCADO DE TRABALHO FORMAL DECORRENTES DA FALÊNCIA DE UMA AGROINDÚSTRIA CANAVIEIRA EM ENGENHEIRO BELTRÃO E PEROBAL (PR)/Changes in the productive structure and formal labor market resulting from the bankruptcy of a sugarcane agroindustry in Engenheiro Beltrão and Perobal (PR) (2020). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo analisa as mudanças na estrutura produtiva e no mercado de trabalho formal de Perobal e Engenheiro Beltrão após a falência de uma agroindústria canavieira, no período de 2007 a 2016. Os indicadores regionais mostram processos de diversificação e reestruturação econômica, com deslocamento de trabalhadores formais em Perobal para outros setores, como a administração pública.",
+        "u": "https://e-revista.unioeste.br/index.php/gepec/article/view/25282"
+      },
+      {
+        "cr": "João Emanuel Granato. Projeto de intervenção para cuidados com a saúde mental de usuários idosos em uma comunidade rural do município de Perobal/PR (2024). UFMG.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Comunidade rural de Perobal",
+        "s": "pronto",
+        "tx": "O trabalho propõe uma intervenção voltada a idosos em isolamento social e sofrimento psíquico em uma comunidade rural de Perobal, no noroeste do Paraná. A proposta prevê triagem com a escala GDS-15, encaminhamento especializado por parcerias e telemedicina, além de uma rede comunitária com agentes de saúde e voluntários.",
+        "u": "https://hdl.handle.net/1843/821"
+      },
+      {
+        "cr": "MARTINEZ, Claudio Victor Ortiz. GESTÃO DA PROPRIEDADE COMO EMPRESA RURAL E VIABILIDADE REAL DAS ATIVIDADES AGRÍCOLAS – CASO PROPRIEDADE MONTE BELO (PEROBAL - PR) (2009). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Propriedade Monte Belo (Perobal)",
+        "s": "pronto",
+        "tx": "O trabalho realizou o levantamento econômico da propriedade Monte Belo, localizada em Perobal, na safra 2007/2008, a partir de dados coletados com o proprietário, revendas de insumos e cooperativas. Os resultados apontam queda de rentabilidade quando os custos fixos são contabilizados, especialmente na safra de verão de milho.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_bf213850e3bfe581d8d428dbc369dcbe"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Perobal (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Por volta de 1950, a área de Perobal era coberta por mata fechada com grande presença de peroba, origem do nome do município criado como distrito de Umuarama em 1961. A população local formou-se pela chegada de paranaenses, paulistas, nordestinos, mineiros, catarinenses, gaúchos e descendentes de italianos, japoneses e espanhóis.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/perobal.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Pérola",
+    "leitura_cidade": "Segundo a pesquisa de Flávio Fabrini (2014), a região de que Pérola faz parte no Noroeste do Paraná, na microrregião de Umuarama, teve sua formação socioespacial marcada a partir de 1950 pela atuação da Companhia Colonizadora Byington e pela cafeicultura que atraiu migrantes de várias partes do país. O histórico do IBGE confirma que a Companhia Byington recebeu as terras onde hoje estão Pérola, Altônia e Xambrê em pagamento por serviços prestados ao governo estadual, promovendo o loteamento rural e urbano a partir de 1952. Como o trabalho acadêmico disponível trata da escala regional, esses dados situam Pérola no processo mais amplo de colonização da área.",
+    "pendencias": [
+      "Trecho literal (Fabrini, 2014): \"This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.\"",
+      "Trecho literal (IBGE): \"Como pagamento deste serviços a empresa recebeu as terras que hoje cobrem os municípios de Pérola, Altônio, e Xambre.\""
+    ],
+    "pergunta_estudo": "De que maneira a atuação da Companhia Colonizadora Byington e o cultivo do café moldaram a organização dos municípios vizinhos a Pérola na microrregião de Umuarama?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná (microrregião de Umuarama)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a formação socioespacial do Noroeste do Paraná, na microrregião de Umuarama, a partir da atuação da Companhia Colonizadora Byington desde 1950, abrangendo áreas dos municípios de Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê. O estudo destaca a cafeicultura como base econômica que impulsionou a ocupação da região e atraiu migrantes de diversas regiões do país.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Pérola (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "regiao",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "prova": "Como pagamento deste serviços a empresa recebeu as terras que hoje cobrem os municípios de Pérola, Altônio, e Xambre.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Caminho das Águas / Noroeste do Paraná (antiga área de Peabiru)",
+        "s": "pronto",
+        "tx": "Nos anos 1950, a região pertencia ao município de Peabiru e foi colonizada pela Companhia Byington, sediada em São Paulo, que recebeu as terras que abrangem Pérola, Altônia e Xambrê como pagamento por obras ao governo paranaense, inclusive trechos da via férrea central do Paraná. A partir de 1952, diante da demanda por terras para café, a empresa planejou o desbravamento e a divisão da área coberta por matas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/perola.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Tapira",
+    "leitura_cidade": "Conforme o registro oficial do IBGE, Tapira foi criada como distrito em 21 de novembro de 1962, subordinado a Cidade Gaúcha, e elevada à categoria de município em 2 de fevereiro de 1967, com desmembramento de Cidade Gaúcha e Maria Helena e instalação em 15 de dezembro de 1968. Nesta passada, os registros disponíveis sobre o município limitam-se a essa ficha administrativa oficial do IBGE, pois o candidato acadêmico listado referia-se a homônimo em outro estado.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Como ocorreu o processo de desmembramento de Tapira em relação a Cidade Gaúcha e Maria Helena na década de 1960?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Tapira (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "O distrito de Tapira foi criado pela lei estadual nº 49, de 21 de novembro de 1962, vinculado ao município de Cidade Gaúcha. Em 2 de fevereiro de 1967, a lei estadual nº 5495 elevou a localidade a município, desmembrado de Cidade Gaúcha e Maria Helena e instalado em 15 de dezembro de 1968.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tapira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Reserva",
+    "leitura_cidade": "O histórico do IBGE relata que o povoamento de Reserva remonta à primeira metade do século XIX, com a chegada de José Mariano de Marins, vindo de Faxina (SP) por volta de 1840 para uma gleba junto ao rio Tibagi e às nascentes do rio Imbaú, seguido por José Florentino de Sá Bittencourt e por buscas de ouro de aluvião por volta de 1845. No campo da gestão pública contemporânea, o estudo de caso de Jomar Rickli Pereira (2013) analisa a implantação do sistema de controle interno integrado no Poder Executivo municipal de Reserva. Há ainda dissertações de Fernando José Krause Rodrigues (2025) sobre resíduos sólidos urbanos e de Adalberto Alves Pereira (2013) sobre uso e degradação do solo no município, cujos resumos completos precisam ser consultados.",
+    "pendencias": [
+      "Conferir resumo completo da dissertação de Rodrigues (2025) sobre resíduos sólidos urbanos em Reserva - PR.",
+      "Conferir resumo completo da dissertação de Pereira (2013, UNICENTRO) sobre uso e degradação do solo em Reserva - PR."
+    ],
+    "pergunta_estudo": "De que forma a ocupação histórica do século XIX às margens dos rios Tibagi e Imbaú se relaciona com os desafios atuais de gestão pública e ambiental em Reserva?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Pereira, Jomar Rickli. O controle interno integrado na administração pública: estudo de caso no município de Reserva-PR (2013). UTFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho combina revisão bibliográfica e documental com estudo de caso aplicado ao Poder Executivo do município de Reserva, no Paraná. A pesquisa examina conceitos e metodologias do Sistema de Controle Interno municipal para avaliar se sua implantação segue as referências disponíveis.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b90d880db99dfe2f9ec4dd6077cf45fc"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Reserva (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Margens do Rio Tibagi e nascentes do Rio Imbaú",
+        "s": "pronto",
+        "tx": "Por volta de 1840, José Mariano de Marins, vindo de Faxina (SP), estabeleceu-se com título possessório na margem esquerda do rio Tibagi, próximo às nascentes do rio Imbaú, no local chamado Marins. Posteriormente chegaram José Florentino de Sá Bittencourt, em Capinas Belas, e José de Morais Cunha, por volta de 1845, interessado em garimpar ouro de aluvião no Tibagi.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reserva.pdf"
+      },
+      {
+        "cr": "Rodrigues, Fernando José Krause. A gestão dos resíduos sólidos urbanos e suas implicações no município de Reserva - PR (2025). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Dissertação do Programa de Pós-Graduação em Administração da Universidade Estadual do Centro-Oeste dedicada à gestão dos resíduos sólidos urbanos e suas implicações em Reserva - PR. O registro consultado apresenta apenas o título e os dados de autoria e programa, sem resumo expandido.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/157279"
+      },
+      {
+        "cr": "PEREIRA, Adalberto Alves. Uso e degradação do solo em áreas sob diferentes sistemas de manejo, município de Reserva - PR (2013). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "Dissertação do Programa de Pós-Graduação em Geografia da Universidade Estadual do Centro-Oeste sobre uso e degradação do solo sob diferentes sistemas de manejo em Reserva - PR. O registro disponível informa apenas título, autoria, ano e vínculo acadêmico, necessitando consulta ao resumo completo.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155029"
+      }
+    ]
+  },
+  {
+    "cidade": "São João do Triunfo",
+    "leitura_cidade": "Segundo o IBGE, São João do Triunfo originou-se em 1864 a partir da propriedade rural de João Nunes de Souza e Antonio Dotes, na localidade conhecida como Rio da Várzea, tornando-se freguesia em 1871 e município desmembrado de Palmeira em 1890. A dissertação de Fernanda de Arruda Paes (2024) examina redes sociotécnicas, patrimônio biocultural e a experiência da agroindústria de derivados do milho crioulo no município, destacando o valor da preservação de sementes crioulas frente à padronização agroindustrial. Também consta no levantamento a pesquisa de Thailine Ellen Chimin Woicolesco (2018) sobre qualidade de vida de mulheres profissionais das Unidades Básicas de Saúde locais, cujo resumo completo aguarda consulta.",
+    "pendencias": [
+      "Conferir resumo completo da dissertação de Woicolesco (2018) sobre profissionais das Unidades Básicas de Saúde de São João do Triunfo – PR."
+    ],
+    "pergunta_estudo": "Como a preservação das sementes de milho crioulo e as redes de agricultura familiar ajudam a manter saberes tradicionais em São João do Triunfo?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Paes , Fernanda de Arruda. “Um mais um é sempre mais que dois”: Redes sociotécnicas, patrimônio biocultural e a experiência da agroindústria de derivados do milho crioulo no município de São João do Triunfo, Paraná. (2024). UEPG.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Agroindústria de derivados do milho crioulo em São João do Triunfo",
+        "s": "pronto",
+        "tx": "A dissertação analisa redes sociotécnicas, patrimônio biocultural e a experiência da agroindústria de derivados do milho crioulo em São João do Triunfo, no Paraná. O estudo contrapõe a padronização dos sistemas agroalimentares hegemônicos aos saberes, práticas tradicionais e preservação de sementes crioulas por agricultores familiares de base ecológica.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG_5025b2da949f72e6c8303c06f9001993"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de São João do Triunfo (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "B",
+        "pt": "Rio da Várzea / São João do Triunfo",
+        "s": "pronto",
+        "tx": "Em 1864, João Nunes de Souza e Antonio Dotes iniciaram uma propriedade rural que deu origem ao povoado de Rio da Várzea. A freguesia de São João do Triunfo foi criada em 1871 no município de Palmeira, alcançando emancipação municipal em 1890 com nome religioso em homenagem ao santo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodotriunfo.pdf"
+      },
+      {
+        "cr": "Woicolesco, Thailine Ellen Chimin. Qualidade de Vida em Mulheres Profissionais das Unidades Básicas de Saúde de São João do Triunfo – PR (2018). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "Unidades Básicas de Saúde de São João do Triunfo",
+        "s": "conferir",
+        "tx": "Dissertação do Programa de Pós-Graduação Interdisciplinar em Desenvolvimento Comunitário da UNICENTRO voltada à qualidade de vida de mulheres profissionais das Unidades Básicas de Saúde de São João do Triunfo. A fonte traz apenas a referência bibliográfica da dissertação, sem resumo expandido.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156020"
+      }
+    ]
+  },
+  {
+    "cidade": "Japurá",
+    "leitura_cidade": "O histórico do IBGE registra que Japurá foi demarcada em fins de 1953 pela Companhia Melhoramentos Norte do Paraná, recebendo povoadores de origem italiana, espanhola e japonesa em terras antes ligadas a Cianorte e Araruna. Na produção acadêmica sobre o município, os estudos de Wilsandrei Cella (2011; 2012) investigam a captura de flebotomíneos na área rural de Japurá e revisam 17 anos de registros de leishmaniose tegumentar americana na população local. A pesquisa de Airton Pereira Lima (2002) complementa essa leitura ao relacionar casos da doença em Japurá e municípios vizinhos à presença de matas residuais e matas ciliares.",
+    "pendencias": [],
+    "pergunta_estudo": "Qual é a relação entre as matas ciliares remanescentes, o trabalho no meio rural e as ações preventivas contra a leishmaniose em Japurá?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Cella, Wilsandrei. Dezessete anos de leishmaniose tegumentar americana em um município do Sul do Brasil (2012). IMT.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O artigo revisou 151 registros de pacientes diagnosticados com leishmaniose tegumentar americana entre 1993 e 2009 no município de Japurá, no Paraná. Os dados revelam predominância de casos em homens, moradores da área rural e agricultores, apontando Japurá como área endêmica que demanda ações públicas e educação preventiva.",
+        "u": "https://revistas.usp.br/rimtsp/article/view/48392"
+      },
+      {
+        "cr": "Cella, Wilsandrei. Flebotomíneos de localidades rurais no noroeste do Estado do Paraná, Brasil (2011). FIOCRUZ.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Localidades rurais de Japurá",
+        "s": "pronto",
+        "tx": "O estudo apresenta resultados de capturas de flebotomíneos em seis sítios da área rural de Japurá, no noroeste do Paraná, em ambientes internos, externos e de mata residual. Foram coletados 8.453 exemplares, com predomínio de Nyssomyia neivai especialmente em abrigos de animais domésticos e matas ciliares nos meses mais quentes e chuvosos.",
+        "u": "https://cadernos.ensp.fiocruz.br/ojs/index.php/csp/article/view/4613"
+      },
+      {
+        "cr": "Lima,Airton Pereira. Distribuição da leishmaniose tegumentar por imagens de sensoreamento remoto orbital, no Estado do Paraná, Brasil (2002). SBD.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa utilizou imagens de sensoreamento remoto orbital para analisar 231 casos de leishmaniose tegumentar ocorridos entre 1993 e 1998 em Cianorte, Japurá, Jussara e São Tomé, no Paraná. Os resultados mostram forte relação entre a distribuição dos casos e a proximidade de áreas de mata nativa modificada e pequenas matas ciliares.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/SBD-1_7867bf26477024e2b449031a11218249"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Japurá (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Em fins de 1953, a Companhia Melhoramentos Norte do Paraná demarcou a área onde surgiu o patrimônio de Japurá, então pertencente ao distrito de Cianorte, município de Araruna. Os primeiros povoadores receberam o reforço de famílias de origem italiana, espanhola e japonesa, e o nome homenageia Miguel Maria Lisboa, Barão de Japurá.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/japura.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São Manoel do Paraná",
+    "leitura_cidade": "Conforme o registro oficial do IBGE, São Manoel foi criado como distrito em 15 de maio de 1968, subordinado ao município de Indianópolis. Em 13 de setembro de 1990, a lei estadual nº 9369 elevou a localidade à categoria de município com o nome de São Manoel do Paraná, instalado em 1º de janeiro de 1993. Nesta passada, não há estudos acadêmicos externos no conjunto de dados além desse histórico oficial do IBGE.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Quais fatores marcaram a passagem de São Manoel do Paraná de distrito de Indianópolis a município autônomo instalado em 1993?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de São Manoel do Paraná (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Criado em 1968 como distrito de São Manoel vinculado a Indianópolis, o núcleo recebeu a denominação atual pela lei estadual nº 9369, de 13 de setembro de 1990, ao ser emancipado. O município de São Manoel do Paraná foi instalado oficialmente em 1º de janeiro de 1993, constituído pelo distrito sede.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saomanoeldoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Altamira do Paraná",
+    "leitura_cidade": "O histórico do IBGE mostra que o território de Altamira do Paraná integrava os Campos de Guarapuava, passou à jurisdição de Pitanga em 1943 e teve colonização impulsionada a partir de 1962 pela companhia Codal. Em estudos contemporâneos sobre o município, Amarana Paula Viana Camara (2017) desenvolveu uma intervenção pedagógica em Química com 67 estudantes do ensino médio da Escola Estadual de Altamira do Paraná sobre o tema petróleo e derivados. Já Caroline Graciana Morello (2011) avaliou por visitas em campo a disposição final de resíduos urbanos em Altamira do Paraná, Campina da Lagoa e Nova Cantu.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as práticas escolares e o manejo dos resíduos sólidos podem dialogar com a história de ocupação e transformação ambiental de Altamira do Paraná?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Camara, Amarana Paula Viana. Experimentação no ensino de química: elaboração de um material paradidático para o ensino médio com o tema “petróleo e seus derivados” (2017). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola Estadual de Altamira do Paraná",
+        "s": "pronto",
+        "tx": "O trabalho elaborou e aplicou uma proposta didática com experimentação problematizadora no ensino de Química sobre o tema petróleo e seus derivados. A pesquisa qualitativa de intervenção envolveu 67 estudantes de três turmas do 3º ano do ensino médio da Escola Estadual de Altamira do Paraná, ligada ao Núcleo Regional de Educação de Campo Mourão.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_75d5a24b742fe757f85b1a986061a0fa"
+      },
+      {
+        "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a situação ambiental da disposição final de resíduos em Altamira do Paraná, Campina da Lagoa e Nova Cantu por meio de visitas aos locais. Com base no Índice de Qualidade de Aterros de Resíduos (IQR), a autora conclui pela necessidade urgente de áreas adequadas para reduzir a degradação e a poluição urbana.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Altamira do Paraná (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Originalmente inserido nos Campos de Guarapuava, onde moradores esparsos viviam do extrativismo vegetal, o povoado já apresentava crescimento em 1941 e passou ao município de Pitanga em 1943. A partir de 1962, a companhia de colonização e desenvolvimento rural Codal instalou-se na área para promover a colonização.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altamiradoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Farol",
+    "leitura_cidade": "Segundo o histórico oficial do IBGE, o povoado que deu origem a Farol começou em 1942 com famílias vindas do Sul do Paraná, entre elas as de Manoel Soares de Lima e Antonio Dutra, sendo elevado a patrimônio em 1948 como Pinhalão D'Oeste. Em 30 de novembro de 1955, a Câmara Municipal de Campo Mourão criou o Distrito Administrativo de Farol, desmembrado de Mamborê. Nesta passada, os três candidatos acadêmicos listados tratavam de outros contextos ou homônimos, restando apenas o registro oficial do IBGE.",
+    "pendencias": [
+      "Sem pesquisa acadêmica não-IBGE suficiente nesta passada."
+    ],
+    "pergunta_estudo": "Como a chegada de famílias do Sul do Paraná nos anos 1940 deu origem ao antigo patrimônio de Pinhalão D'Oeste e ao distrito de Farol?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Farol (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "Iniciado em 1942 por famílias vindas do Sul do Paraná, como as de Manoel Soares de Lima, Antonio Dutra e Silvino Chumowski, o núcleo recebeu em 1948 o nome de Pinhalão D'Oeste. Em 30 de novembro de 1955, foi criado o Distrito Administrativo de Farol, desmembrado de Mamborê na comarca de Campo Mourão.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/farol.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Cantu",
+    "leitura_cidade": "O histórico do IBGE informa que desbravadores vindos do sul do Paraná chegaram a Nova Cantu entre 1948 e 1955 para cultivar solos férteis, tendo o núcleo sido distrito de Campo Mourão e depois de Roncador no início dos anos 1960. No campo educacional e ambiental, Gabriel Silveira Kawatoko (2019) elaborou um projeto de captação de água pluvial para o Colégio Estadual do Campo Santo Rei, no distrito de Santo Rei. Somam-se a esse trabalho os estudos de Crislayne Gotardo (2014), sobre programa de autocontrole em um laticínio da cidade, e de Caroline Graciana Morello (2011), sobre a disposição final de resíduos sólidos.",
+    "pendencias": [],
+    "pergunta_estudo": "Como iniciativas na escola do campo de Santo Rei, na agroindústria de laticínios e na destinação de resíduos podem fortalecer a sustentabilidade de Nova Cantu?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Kawatoko, Gabriel Silveira. Projeto de captação de água pluvial no Colégio Estadual do Campo Santo Rei, distrito Santo Rei, cidade Nova Cantu - Paraná (2019). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Colégio Estadual do Campo Santo Rei (distrito Santo Rei)",
+        "s": "pronto",
+        "tx": "O trabalho propõe um projeto de captação e reúso de água da chuva no Colégio Estadual do Campo Santo Rei, localizado no distrito Santo Rei, em Nova Cantu. A iniciativa busca promover economia hídrica nas atividades diárias da instituição e conscientizar estudantes e comunidade escolar sobre o uso adequado da água.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_10fd5de1c3863f6cb714234be2501532"
+      },
+      {
+        "cr": "Gotardo, Crislayne. Programa de autocontrole em um laticínio da cidade de Nova Cantu-PR (2014). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou exigências sanitárias em uma indústria de laticínios de Nova Cantu durante a produção de queijo mussarela, com base na Circular nº 175/2005 do Ministério da Agricultura. Após levantar falhas em aspectos como água, controle de pragas, higienização e temperatura, a autora propôs a implantação de um Programa de Autocontrole.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b88feff5facaf8a69c40221a1e42c321"
+      },
+      {
+        "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou em visitas de campo a disposição final de resíduos urbanos em Nova Cantu, Campina da Lagoa e Altamira do Paraná. Os resultados baseados no Índice de Qualidade de Aterros de Resíduos (IQR) apontaram necessidade urgente de adequação das áreas de descarte para reduzir impactos ambientais.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Nova Cantu (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Entre 1948 e 1955, colonizadores vindos do sul do Paraná iniciaram plantações no solo fértil da região de Nova Cantu. A localidade funcionou como distrito de Campo Mourão entre 1958 e 1960 e passou a integrar o município de Roncador em 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novacantu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Rancho Alegre D'Oeste",
+    "leitura_cidade": "Segundo as pesquisas de Adalberto Dias de Souza (2016) e Sandra Aparecida Brasil (2015), a região de que Rancho Alegre D'Oeste faz parte abrange a Mesorregião Centro-Ocidental do Paraná e a Microrregião de Goioerê, marcada por emancipações municipais após 1988, redução no número de propriedades rurais, valorização das terras e forte produção agropecuária. O histórico do IBGE situa o território nas bacias dos rios Tibagi, Ivaí e Piquiri e registra que Manoel Medina Martins foi o primeiro morador a se estabelecer às margens do rio Barreiro, em 1962. Como os estudos universitários disponíveis têm recorte regional, eles contextualizam a dinâmica microrregional em que o município se insere.",
+    "pendencias": [
+      "Trecho literal (Souza, 2016): \"The sample was composed of four counties, two of the micro-region of Campo Mourao (Luiziana and Farol) and two micro-Goioerê (Quarto Centenário and Rancho Alegre d'Oeste).\"",
+      "Trecho literal (Brasil, 2015): \"The municipalities are: Altamira do Paraná, Boa Esperança, Campina da Lagoa, Goioerê, Janiópolis, Juranda, Moreira Sales, Nova Cantu, Rancho Alegre D'Oeste, Quarto Centenário and Ubiratã.\"",
+      "Trecho literal (IBGE): \"A história de Rancho Alegre D Oeste, assim como as demais unidades administrativas do noroeste paranaense, é a própria história de toda uma extensa região que constitui as bacias do Tibagi, Ivaí e do Piquiri, conhecida de espanhois e lusitanos desde a segunda metade do século XV. O senhor Manoel Medina Martins, foi o primeiro a se estabelecer as margens do rio Barreiro, sendo proprietário do lote 04 (quatro) alqueires da terra no ano de 1962.\""
+    ],
+    "pergunta_estudo": "Como a emancipação política recente e as transformações fundiárias da Microrregião de Goioerê ajudam a compreender a realidade de Rancho Alegre D'Oeste?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Souza, Adalberto Dias de. Novos municípios como espaços sociais e políticos : implicações do processo de emancipação político-administrativa na mesorregião centro-ocidental do Paraná (2016). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "prova": "The sample was composed of four counties, two of the micro-region of Campo Mourao (Luiziana and Farol) and two micro-Goioerê (Quarto Centenário and Rancho Alegre d'Oeste).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Centro-Ocidental do Paraná (microrregião de Goioerê)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa as implicações da emancipação político-administrativa na Mesorregião Centro-Ocidental do Paraná entre 1988 e 2015, selecionando quatro municípios como amostra, entre eles Rancho Alegre d'Oeste na microrregião de Goioerê. O estudo discute a consolidação do espaço social e político local, a descentralização após a Constituição de 1988 e a questão tributária municipal.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_57e25fcd73ee3e257c4a62eacabc5fc6"
+      },
+      {
+        "cr": "Brasil, Sandra Aparecida. Estruturas de governança e recursos : geração e apropriação de valor no segmento produtor na microrregião de Goioerê/Paraná (2015). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The municipalities are: Altamira do Paraná, Boa Esperança, Campina da Lagoa, Goioerê, Janiópolis, Juranda, Moreira Sales, Nova Cantu, Rancho Alegre D'Oeste, Quarto Centenário and Ubiratã.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião de Goioerê (PR)",
+        "s": "pronto",
+        "tx": "O estudo investiga como estruturas de governança e recursos influenciam o valor gerado no segmento rural produtor da Microrregião de Goioerê, conjunto que inclui Rancho Alegre D'Oeste entre onze municípios. A pesquisa destaca o volume da produção agrícola regional, acompanhado pela redução no número de propriedades e pelo aumento do preço da terra.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_80bf7cdcca71798fe6b3021ffd60a517"
+      },
+      {
+        "cr": "IBGE. Histórico e formação administrativa de Rancho Alegre D'Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "A história de Rancho Alegre D Oeste, assim como as demais unidades administrativas do noroeste paranaense, é a própria história de toda uma extensa região que constitui as bacias do Tibagi, Ivaí e do Piquiri, conhecida conhecida de espanhois e lusitanos desde a segunda metade do século XV. O senhor Manoel Medina Martins, foi o primeiro a se estabelecer as margens do rio Barreiro, sendo proprietário do lote 04 (quatro) alqueires da terra no ano de 1962.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná / Bacias dos rios Tibagi, Ivaí e Piquiri",
+        "s": "pronto",
+        "tx": "O documento situa Rancho Alegre D'Oeste na história mais ampla do noroeste paranaense e das bacias dos rios Tibagi, Ivaí e Piquiri. Em escala local, aponta Manoel Medina Martins como o primeiro ocupante às margens do rio Barreiro, no lote 04 de quatro alqueires, no ano de 1962.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ranchoalegredoeste.pdf"
+      }
+    ]
+  }
+]

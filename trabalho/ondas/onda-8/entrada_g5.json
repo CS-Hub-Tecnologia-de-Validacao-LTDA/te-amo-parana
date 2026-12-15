@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Guapirama",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4109005
+  },
+  {
+    "cidade": "Japira",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4112306
+  },
+  {
+    "cidade": "Joaquim Távora",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4112801
+  },
+  {
+    "cidade": "Jundiaí do Sul",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4112900
+  },
+  {
+    "cidade": "Quatiguá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4120705
+  },
+  {
+    "cidade": "Santa Amélia",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4123105
+  },
+  {
+    "cidade": "Santana do Itararé",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4124004
+  },
+  {
+    "cidade": "São José da Boa Vista",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4125407
+  },
+  {
+    "cidade": "Boa Vista da Aparecida",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4103057
+  },
+  {
+    "cidade": "Formosa do Oeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4108205
+  },
+  {
+    "cidade": "Iguatu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4110052
+  },
+  {
+    "cidade": "Jesuítas",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4112751
+  },
+  {
+    "cidade": "Santa Lúcia",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_imediata": "",
+    "ibge": 4123824
+  }
+]

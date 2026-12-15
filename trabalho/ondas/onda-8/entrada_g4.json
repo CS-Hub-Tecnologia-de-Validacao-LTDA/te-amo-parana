@@ -1,0 +1,93 @@
+[
+  {
+    "cidade": "Palmital",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4117800
+  },
+  {
+    "cidade": "Roncador",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4122503
+  },
+  {
+    "cidade": "Santa Maria do Oeste",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_imediata": "",
+    "ibge": 4123857
+  },
+  {
+    "cidade": "Cafeara",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4103404
+  },
+  {
+    "cidade": "Florestópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4108007
+  },
+  {
+    "cidade": "Leópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4113403
+  },
+  {
+    "cidade": "Nova Fátima",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4117008
+  },
+  {
+    "cidade": "Prado Ferreira",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4120333
+  },
+  {
+    "cidade": "Santo Antônio do Paraíso",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4124301
+  },
+  {
+    "cidade": "Sertaneja",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4126405
+  },
+  {
+    "cidade": "Sertanópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_imediata": "",
+    "ibge": 4126504
+  },
+  {
+    "cidade": "Abatiá",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4100103
+  },
+  {
+    "cidade": "Barra do Jacaré",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_imediata": "",
+    "ibge": 4102703
+  }
+]
