@@ -1,0 +1,32 @@
+# Normalização de fim de linha (LF) e classificação para GitHub Linguist
+* text=auto eol=lf
+
+*.ts text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.geojson text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+public/_headers text eol=lf
+public/_redirects text eol=lf
+
+# Ativos binários (nunca alterar bytes)
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+
+# Insumos/saídas de ondas e logs de checagem colapsados em diffs de PR
+trabalho/** linguist-generated
