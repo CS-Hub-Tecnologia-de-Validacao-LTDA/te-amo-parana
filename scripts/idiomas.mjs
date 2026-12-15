@@ -69,9 +69,18 @@ const UI = {
     lugarVersaoPt: 'Read full Portuguese entry →',
     rotaParadas: 'Stops along this route',
     rotaLeituras: 'Readings along this route',
+    rotaModoLeitura: 'Reading & research route. This sequence does not indicate open visitation or publish GPS navigation.',
     rotaPergunta: 'Guiding question',
     rotaEmPt: 'Text in Portuguese',
     rotaVersaoPt: 'Open printable Portuguese sheet →',
+    fonteGrupoLabel: 'Font size',
+    fontePadrao: 'Default text size',
+    fonteMaior1: 'Larger text (level 1)',
+    fonteMaior2: 'Larger text (level 2)',
+    altoContraste: 'High contrast',
+    ogLocale: 'en_US',
+    ogAltPadrao: 'Te Amo Paraná — Free cultural and nature atlas of Paraná, Brazil',
+    assuntoCorrecao: 'Correction (EN)',
     rodapeTexto: 'Te Amo Paraná — product by Simprax donated free of charge to Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40). Free public access, no ads, no registration.',
     acessoMap: {
       'Gratuito': 'Free admission',
@@ -129,9 +138,18 @@ const UI = {
     lugarVersaoPt: 'Leer ficha completa en portugués →',
     rotaParadas: 'Paradas de esta ruta',
     rotaLeituras: 'Lecturas de esta ruta',
+    rotaModoLeitura: 'Ruta solo de lectura e investigación. Esta secuencia no indica visita libre ni publica navegación GPS.',
     rotaPergunta: 'Pregunta guía',
     rotaEmPt: 'Texto en portugués',
     rotaVersaoPt: 'Abrir hoja imprimible en portugués →',
+    fonteGrupoLabel: 'Tamaño de fuente',
+    fontePadrao: 'Tamaño de fuente estándar',
+    fonteMaior1: 'Aumentar fuente (nivel 1)',
+    fonteMaior2: 'Aumentar fuente (nivel 2)',
+    altoContraste: 'Alto contraste',
+    ogLocale: 'es_ES',
+    ogAltPadrao: 'Te Amo Paraná — Atlas cultural y natural gratuito de Paraná, Brasil',
+    assuntoCorrecao: 'Sugerencia de corrección (ES)',
     rodapeTexto: 'Te Amo Paraná — producto de Simprax cedido gratuitamente a Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40). Acceso público gratuito, sin anuncios y sin registro.',
     acessoMap: {
       'Gratuito': 'Entrada gratuita',
@@ -214,12 +232,12 @@ function barraIdioma(lang, ptPath) {
   const ui = UI[lang];
   return `<a class="pular-conteudo" href="#edicao">${ui.pular}</a>
 <nav class="barra-a11y" aria-label="${ui.barraLabel}">
-  <div class="barra-a11y-grupo" role="group" aria-label="Font size">
-    <button type="button" data-a11y-fonte="0" aria-label="Default text size" aria-pressed="true">A</button>
-    <button type="button" data-a11y-fonte="1" aria-label="Larger text (1)" aria-pressed="false">A+</button>
-    <button type="button" data-a11y-fonte="2" aria-label="Larger text (2)" aria-pressed="false">A++</button>
+  <div class="barra-a11y-grupo" role="group" aria-label="${ui.fonteGrupoLabel}">
+    <button type="button" data-a11y-fonte="0" aria-label="${ui.fontePadrao}" aria-pressed="true">A</button>
+    <button type="button" data-a11y-fonte="1" aria-label="${ui.fonteMaior1}" aria-pressed="false">A+</button>
+    <button type="button" data-a11y-fonte="2" aria-label="${ui.fonteMaior2}" aria-pressed="false">A++</button>
   </div>
-  <button type="button" data-a11y-contraste aria-pressed="false">${lang === 'en' ? 'High contrast' : 'Alto contraste'}</button>
+  <button type="button" data-a11y-contraste aria-pressed="false">${ui.altoContraste}</button>
   ${seletorIdiomaHtml(ptPath, lang, BASE)}
   <span class="barra-a11y-status" role="status" aria-live="polite"></span>
 </nav>`;
@@ -233,7 +251,7 @@ function topoIdioma(lang) {
       <a href="${BASE}/${lang}/#places">${ui.navLugares}</a>
       <a href="${BASE}/${lang}/#routes">${ui.navRotas}</a>
       <a href="${BASE}/${lang}/sobre/">${ui.navSobre}</a>
-      <a href="${BASE}/" lang="pt-BR">${ui.navPt}</a>
+      <a href="${BASE}/" hreflang="pt-BR">${ui.navPt}</a>
     </div>
   </nav>`;
 }
@@ -245,13 +263,30 @@ function rodapeIdioma(lang) {
     <div class="hub-rodape-links">
       <a href="${BASE}/${lang}/">${lang === 'en' ? 'English Home' : 'Inicio en Español'}</a>
       <a href="${BASE}/${lang}/sobre/">${ui.navSobre}</a>
-      <a href="${BASE}/" lang="pt-BR">Te Amo Paraná (PT-BR)</a>
+      <a href="${BASE}/" hreflang="pt-BR">Te Amo Paraná (PT-BR)</a>
       <a href="${NCS_URL}">NCS ↗</a>
     </div>
   </footer>`;
 }
 
-function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, htmlMain, jsonLd, h, dominio }) {
+function normalizarComparacao(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+function formatarEnderecoIdioma(endereco, cidade, h) {
+  const end = String(endereco || '').trim();
+  if (!end) return `${h(cidade)}, Paraná`;
+  if (cidade && normalizarComparacao(end).includes(normalizarComparacao(cidade))) {
+    return `<span lang="pt-BR">${h(end)}</span>`;
+  }
+  return `<span lang="pt-BR">${h(end)}</span> — ${h(cidade)}, Paraná`;
+}
+
+function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, htmlMain, jsonLd, h, dominio, ogType = 'article', ogImageAlt = '' }) {
+  const ui = UI[lang];
   const pathFinal = caminhoNoIdioma(ptPath, lang);
   const canon = dominio + pathFinal;
   const nome = normalizarTitulo(titulo, 'Te Amo Paraná');
@@ -261,14 +296,18 @@ function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, html
       ? 'Free cultural and nature atlas of Paraná, Brazil (Simprax / NCS).'
       : 'Atlas cultural y natural gratuito de Paraná, Brasil (Simprax / NCS).',
   );
+  const altOg = ogImageAlt || ui.ogAltPadrao;
   const campos = {
     description: resumo,
     'og:description': resumo,
     'twitter:description': resumo,
     'og:title': nome,
     'twitter:title': nome,
-    'og:type': 'article',
+    'og:type': ogType,
+    'og:locale': ui.ogLocale,
     'og:url': canon,
+    'og:image:alt': altOg,
+    'twitter:image:alt': altOg,
   };
 
   let doc = modelo
@@ -297,11 +336,21 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
   const detalhes = ler('atrativos-detalhes');
   const roteiros = new Map(ler('roteiros').map((r) => [r.id, r]));
   const fichaEstudos = ler('ficha-estudos');
-  const linkSeguro = (u) => typeof u === 'string' && /^https:\/\/[^/]/.test(u);
+  const redeParana = ler('rede-parana');
+  const eixosEscola = ler('eixos-escola');
+  const linkSeguro = (u) =>
+    typeof u === 'string' &&
+    /^https:\/\/[^/]/.test(u) &&
+    !/^https:\/\/(?:[^/]+\.)?parana\.pr\.gov\.br(?:\/|$)/i.test(u);
   const leitura = (a) => ehModoLeitura(a);
 
   const idsFichas = Object.keys(atrativosEn);
   const idsRotas = Object.keys(roteirosEn);
+  const totalCidadesRede = redeParana.cidades.length;
+  const totalLugaresMapa = lugares.size;
+  const totalRotasAtlas = roteiros.size;
+  const totalFotosAbertas = fotos.size;
+  const totalEstudos = eixosEscola.resumoContagens.total;
   let totalGeradas = 0;
 
   for (const lang of ['en', 'es']) {
@@ -321,24 +370,25 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
           <p class="hub-lead">${h(ui.homeLead)}</p>
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
           <div class="hub-acoes">
-            <a class="hub-btn" href="${BASE}/?mapa=1" lang="pt-BR">${h(ui.homeCtaMapa)}</a>
+            <a class="hub-btn" href="${BASE}/?mapa=1" hreflang="pt-BR">${h(ui.homeCtaMapa)}</a>
             <a class="hub-btn-sec" href="${BASE}/${lang}/sobre/">${h(ui.homeCtaSobre)}</a>
           </div>
         </header>
         <section id="routes" aria-label="${h(ui.homeSecRotas)}">
-          <h2>${h(ui.homeSecRotas)} (${idsRotas.length})</h2>
+          <h2>${h(ui.homeSecRotas)}</h2>
           <ul class="hub-lista">
             ${idsRotas
               .map((rid) => {
                 const tr = mapaRot[rid];
                 const r = roteiros.get(rid);
-                return `<li><a href="${BASE}/${lang}/passeios/${h(rid)}/">${h(tr.tituloPasseio)} — ${h(tr.nome)}</a><span>${h(tr.subtitulo)} · ${r.paradas.length} ${r.somenteLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span></li>`;
+                const rotaLeitura = Boolean(r.somenteLeitura || r.paradas.some((pid) => leitura(lugares.get(pid))));
+                return `<li><a href="${BASE}/${lang}/passeios/${h(rid)}/">${h(tr.tituloPasseio)} — ${h(tr.nome)}</a><span>${h(tr.subtitulo)} · ${r.paradas.length} ${rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span></li>`;
               })
               .join('')}
           </ul>
         </section>
         <section id="places" aria-label="${h(ui.homeSecLugares)}">
-          <h2>${h(ui.homeSecLugares)} (${idsFichas.length})</h2>
+          <h2>${h(ui.homeSecLugares)}</h2>
           <div class="hub-grid">
             ${idsFichas
               .map((fid) => {
@@ -362,7 +412,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
       const jsonLd = {
         '@context': 'https://schema.org',
         '@graph': [
-          ...entidadesBase(),
+          ...entidadesBase({ lang }),
           {
             '@type': 'CollectionPage',
             '@id': `${url}#webpage`,
@@ -392,6 +442,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         jsonLd,
         h,
         dominio,
+        ogType: 'website',
       });
       mkdirSync(`dist${pathFinal}`, { recursive: true });
       writeFileSync(`dist${pathFinal}index.html`, doc);
@@ -404,6 +455,14 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
     {
       const ptPath = '/sobre/';
       const url = `${dominio}/${lang}/sobre/`;
+      const textoSobre1Dinamico =
+        lang === 'en'
+          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities, ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalEstudos.toLocaleString('en-US')} academic references for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD).`
+          : `La edición completa en portugués reúne ${totalCidadesRede} municipios, ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalEstudos.toLocaleString('es-ES')} referencias académicas para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD).`;
+      const textoSobre3Dinamico =
+        lang === 'en'
+          ? `This English edition presents ${idsFichas.length} priority places (including Foz do Iguaçu, Curitiba, Coast, and Campos Gerais) and ${idsRotas.length} statewide routes. Original Portuguese titles, author names, and official citations are preserved as in the source.`
+          : `Esta edición en español reúne ${idsFichas.length} lugares prioritarios (incluidos Foz do Iguaçu, Curitiba, Litoral y Campos Gerais) y ${idsRotas.length} rutas estatales. Los títulos de investigaciones, nombres de autores y citas oficiales se conservan tal como figuran en la fuente original.`;
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}">
         ${topoIdioma(lang)}
         <header class="hub-cabeca">
@@ -413,14 +472,14 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
           <div class="hub-acoes">
             <a class="hub-btn" href="${BASE}/${lang}/">${h(ui.sobreVoltar)}</a>
-            <a class="hub-btn-sec" href="${BASE}/sobre/" lang="pt-BR">${h(ui.navPt)}</a>
+            <a class="hub-btn-sec" href="${BASE}/sobre/" hreflang="pt-BR">${h(ui.navPt)}</a>
             <a class="hub-btn-sec" href="mailto:contato@ncs.org.br">contato@ncs.org.br</a>
           </div>
         </header>
         <section aria-label="${h(ui.sobreTitulo)}">
-          <p>${h(ui.sobreTexto1)}</p>
+          <p>${h(textoSobre1Dinamico)}</p>
           <p>${h(ui.sobreTexto2)}</p>
-          <p>${h(ui.sobreTexto3)}</p>
+          <p>${h(textoSobre3Dinamico)}</p>
         </section>
         ${rodapeIdioma(lang)}
       </main>`;
@@ -428,7 +487,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
       const jsonLd = {
         '@context': 'https://schema.org',
         '@graph': [
-          ...entidadesBase(),
+          ...entidadesBase({ lang }),
           {
             '@type': 'AboutPage',
             '@id': `${url}#webpage`,
@@ -480,7 +539,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         : '';
       const estudos = (fichaEstudos[a.cidade] || []).slice(0, 4);
       const acessoTrad = ui.acessoMap[a.acesso] || a.acesso;
-      const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`Correction (${lang.toUpperCase()}): ${a.nome} (${id}) — Te Amo Paraná`)}`;
+      const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`${ui.assuntoCorrecao}: ${a.nome} (${id}) — Te Amo Paraná`)}`;
 
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-lugar="${h(id)}">
         ${topoIdioma(lang)}
@@ -490,14 +549,14 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
           <p class="hub-lead">${h(tr.resumo)}</p>
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
           <div class="hub-acoes">
-            ${urlGps ? `<a class="hub-btn" data-gps-cta href="${h(urlGps)}" target="_blank" rel="noopener">${h(ui.lugarComoChegar)}</a>` : ''}
-            ${linkSeguro(a.linkOficial) ? `<a class="hub-btn-sec" href="${h(a.linkOficial)}" target="_blank" rel="noopener">${h(ui.lugarSiteOficial)}</a>` : ''}
-            <a class="hub-btn-sec" href="${BASE}/lugar/${h(id)}/" lang="pt-BR">${h(ui.lugarVersaoPt)}</a>
+            ${urlGps ? `<a class="hub-btn" data-gps-cta href="${h(urlGps)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarComoChegar)}</a>` : ''}
+            ${linkSeguro(a.linkOficial) ? `<a class="hub-btn-sec" href="${h(a.linkOficial)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarSiteOficial)}</a>` : ''}
+            <a class="hub-btn-sec" href="${BASE}/lugar/${h(id)}/" hreflang="pt-BR">${h(ui.lugarVersaoPt)}</a>
           </div>
         </header>
         ${f ? `<figure class="hub-foto-grande">
-          <img fetchpriority="high" src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, a))}" width="${f.largura}" height="${f.altura}" />
-          <figcaption><strong>${h(f.dataTexto)}</strong> · <span lang="pt-BR">${h(f.legenda)}</span> · <a href="${h(f.origem)}" target="_blank" rel="noopener">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener">${h(f.licenca)}</a></figcaption>
+          <img fetchpriority="high" src="${BASE}/${h(f.arquivo)}" alt="${h(tr.nome)} — ${h(a.cidade)}, Paraná" width="${f.largura}" height="${f.altura}" />
+          <figcaption><strong>${h(f.dataTexto)}</strong> · <span lang="pt-BR">${h(f.legenda)}</span> · <a href="${h(f.origem)}" target="_blank" rel="noopener noreferrer">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(f.licenca)}</a></figcaption>
         </figure>` : ''}
         ${estudo ? `<p class="hub-aviso" role="note"><strong>${h(ui.lugarModoLeitura)}</strong></p>` : ''}
         <section aria-label="${h(estudo ? ui.lugarPorQueLeitura : ui.lugarPorQue)}">
@@ -513,7 +572,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
           <p>${h(tr.dicaPratica)}</p>
           ${estudo ? '' : `<ul class="hub-lista">
             <li><strong>${h(ui.lugarHorarios)}</strong><span>${h(tr.horarios)}. ${h(ui.lugarConfirmar)}</span></li>
-            <li><strong>${h(ui.lugarEndereco)}</strong><span>${h(a.endereco)} — ${h(a.cidade)}, Paraná</span></li>
+            <li><strong>${h(ui.lugarEndereco)}</strong><span>${formatarEnderecoIdioma(a.endereco, a.cidade, h)}</span></li>
             <li><strong>${h(ui.lugarAcesso)}</strong><span>${h(acessoTrad)}${a.tempoVisita ? ` · ${h(ui.lugarDuracao)}: ${h(a.tempoVisita)}` : ''}</span></li>
           </ul>`}
           <p><a data-sugerir-correcao href="${h(mailCorr)}">${h(ui.lugarCorrigir)} ↗</a></p>
@@ -522,7 +581,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
           <h2>${h(ui.lugarEstudosTitulo)}</h2>
           <p>${h(ui.lugarEstudosNota)}</p>
           <ul class="hub-lista">
-            ${estudos.map((st) => `<li lang="pt-BR"><strong>${h(st.cr)}</strong>${st.u ? `<span><a href="${h(st.u)}" target="_blank" rel="noopener">${h(ui.lugarFonte)}</a></span>` : ''}</li>`).join('')}
+            ${estudos.map((st) => `<li lang="pt-BR"><strong>${h(st.cr)}</strong>${st.u ? `<span><a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a></span>` : ''}</li>`).join('')}
           </ul>
         </section>` : ''}
         ${rodapeIdioma(lang)}
@@ -552,7 +611,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
       const jsonLd = {
         '@context': 'https://schema.org',
         '@graph': [
-          ...entidadesBase(),
+          ...entidadesBase({ lang }),
           lugarLd,
           {
             '@type': 'WebPage',
@@ -583,6 +642,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         jsonLd,
         h,
         dominio,
+        ogImageAlt: `${tr.nome} — ${a.cidade}, Paraná · Te Amo Paraná`,
       });
       mkdirSync(`dist${pathFinal}`, { recursive: true });
       writeFileSync(`dist${pathFinal}index.html`, doc);
@@ -598,26 +658,28 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
       const ptPath = `/passeios/${rid}/`;
       const url = `${dominio}/${lang}${ptPath}`;
       const paradas = r.paradas.map((pid) => lugares.get(pid)).filter(Boolean);
+      const rotaLeitura = Boolean(r.somenteLeitura || paradas.some(leitura));
 
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-rota="${h(rid)}">
         ${topoIdioma(lang)}
         <header class="hub-cabeca">
-          <span class="hub-selo">${h(tr.nome)} · ${paradas.length} ${r.somenteLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span>
+          <span class="hub-selo">${h(tr.nome)} · ${paradas.length} ${rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span>
           <h1>${h(tr.tituloPasseio)}</h1>
           <p class="hub-lead">${h(tr.subtitulo)}</p>
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
           <div class="hub-acoes">
-            <a class="hub-btn" href="${BASE}/passeios/${h(rid)}/" lang="pt-BR">${h(ui.rotaVersaoPt)}</a>
+            <a class="hub-btn" href="${BASE}/passeios/${h(rid)}/" hreflang="pt-BR">${h(ui.rotaVersaoPt)}</a>
             <a class="hub-btn-sec" href="${BASE}/${lang}/">${h(ui.voltarHome)}</a>
           </div>
         </header>
+        ${rotaLeitura ? `<p class="hub-aviso" role="note"><strong>${h(ui.rotaModoLeitura)}</strong></p>` : ''}
         <section aria-label="${h(tr.nome)}">
           <p>${h(tr.convite)}</p>
           <p>${h(tr.descricao)}</p>
           <p class="hub-aviso"><strong>${h(ui.rotaPergunta)}:</strong> ${h(tr.pergunta)}</p>
         </section>
-        <section aria-label="${h(r.somenteLeitura ? ui.rotaLeituras : ui.rotaParadas)}">
-          <h2>${h(r.somenteLeitura ? ui.rotaLeituras : ui.rotaParadas)} (${paradas.length})</h2>
+        <section aria-label="${h(rotaLeitura ? ui.rotaLeituras : ui.rotaParadas)}">
+          <h2>${h(rotaLeitura ? ui.rotaLeituras : ui.rotaParadas)} (${paradas.length})</h2>
           <ol class="hub-lista">
             ${paradas
               .map((p, idx) => {
@@ -626,7 +688,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
                 const nomeStop = trStop ? trStop.nome : p.nome;
                 const resStop = trStop ? trStop.resumo : p.resumo;
                 return `<li>
-                  <a href="${href}"${trStop ? '' : ' lang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
+                  <a href="${href}"${trStop ? '' : ' lang="pt-BR" hreflang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
                   <span${trStop ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
                 </li>`;
               })
@@ -639,7 +701,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
       const jsonLd = {
         '@context': 'https://schema.org',
         '@graph': [
-          ...entidadesBase(),
+          ...entidadesBase({ lang }),
           {
             '@type': 'TouristTrip',
             '@id': `${url}#trip`,
@@ -668,6 +730,7 @@ export async function gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio = SI
         jsonLd,
         h,
         dominio,
+        ogImageAlt: `${tr.tituloPasseio} — ${tr.nome} · Te Amo Paraná`,
       });
       mkdirSync(`dist${pathFinal}`, { recursive: true });
       writeFileSync(`dist${pathFinal}index.html`, doc);

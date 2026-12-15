@@ -62,8 +62,9 @@ function cardLugar(a, foto, h) {
   </article>`;
 }
 
-export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos = null }) {
+export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos = null, lastmod = '' }) {
   const estilo = cssHub();
+  const dataBuildBr = /^\d{4}-\d{2}-\d{2}$/.test(lastmod) ? formatarDataBr(lastmod) : formatarDataBr(new Date().toISOString().slice(0, 10));
   const atrativos = ler('atrativos');
   const regioes = ler('regioes');
   const roteiros = ler('roteiros');
@@ -190,11 +191,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <ul class="hub-lista">
             ${estudosPublicaveis.slice(0, 12).map(it => `<li>
               <strong>${h(it.pt || it.l)}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}</strong>
-              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener">Consultar fonte ↗</a>` : ''}</span>
+              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
             </li>`).join('')}
             ${estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao').slice(0, 8).map(it => `<li>
               <strong>${h(it.pt || it.l)} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})</strong>
-              <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener">Referência ↗</a>` : ''}</span>
+              <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
             </li>`).join('')}
           </ul>
           ${ibge ? `<p><a class="hub-btn-sec" href="${BASE}/?cidade=${ibge}">Ver todas as ${estudos.length} referências no módulo escolar →</a></p>` : ''}
@@ -207,7 +208,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
         <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'registro em modo leitura' : 'registros em modo leitura'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar registrado' : 'lugares registrados'} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
-        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
@@ -232,7 +233,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Para levar a turma</h2>
         <ul class="hub-lista">
           ${lugarTurma ? `<li><strong>Lugar em destaque</strong><span><a href="${BASE}/lugar/${h(lugarTurma.id)}/">${h(lugarTurma.nome)}</a>${lugarTurma.modoLeitura ? ' (somente leitura e pesquisa)' : ''}</span></li>` : ''}
-          ${estudoTurma ? `<li><strong>Pesquisa para preparar a aula</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
+          ${estudoTurma ? `<li><strong>Pesquisa para preparar a aula</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
           ${perguntaTurma ? `<li><strong>Pergunta de estudo</strong><span>${h(perguntaTurma)}</span></li>` : ''}
         </ul>
       </section>` : ''}
@@ -251,9 +252,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         if (!fc.length) return '';
         return `<section data-festas-cidade aria-label="Festas da cidade em ${h(cid.nome)}">
         <h2>Festas da cidade (${fc.length})</h2>
-        <p>Festas fixas anuais com fonte oficial. Confira a data deste ano no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener">calendário oficial da Secretaria de Turismo do Paraná ↗</a>.</p>
+        <p>Festas fixas anuais com fonte oficial. Confira a data deste ano no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener noreferrer">calendário oficial da Secretaria de Turismo do Paraná ↗</a>.</p>
         <ul class="hub-lista">
-          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)} <a href="${h(f.fonte.url)}" target="_blank" rel="noopener">${h(f.fonte.label)} ↗</a>${f.pesquisa?.u ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<div class="hub-festa-aviso">${h(f.aviso)}</div>` : ''}</span></li>`).join('')}
+          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)} <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>${f.pesquisa?.u ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span></li>`).join('')}
         </ul>
         <p><a class="hub-btn-sec" href="${BASE}/festas/">Ver calendário estadual completo de festas →</a></p>
       </section>`;
@@ -273,7 +274,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <div>
             <strong>Te Amo Paraná · ${h(cid.nome)}</strong><br />
             <span>${h(url.slice(8))}</span><br />
-            <span>Atualizado em ${h(new Date().toLocaleDateString('pt-BR'))} · Confirme horários e condições de acesso antes de ir.</span>
+            <span>Atualizado em ${h(dataBuildBr)} · Confirme horários e condições de acesso antes de ir.</span>
           </div>
           <div class="hub-qr-svg" role="img" aria-label="Código QR para abrir ${h(cid.nome)} no Te Amo Paraná">${renderSVG(url, { border: 4 })}</div>
         </div>
@@ -389,9 +390,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Território Turístico do Paraná · ${h(redeParana.fonteTerritorios.norma)}</span>
         <h1>${h(t.nome)}</h1>
-        <p class="hub-lead">Um dos 18 territórios listados na página oficial <a href="${h(redeParana.fonteTerritorios.url)}" target="_blank" rel="noopener">${h(redeParana.fonteTerritorios.titulo)} ↗</a>, reunindo ${t.municipiosNaPagina} municípios na fonte estadual e ${t.cidadesDaRede.length} ${t.cidadesDaRede.length === 1 ? 'cidade mapeada' : 'cidades mapeadas'} nesta rede.${t.situacao ? ` Nota da fonte: ${h(t.situacao)}.` : ''}</p>
+        <p class="hub-lead">Um dos 18 territórios listados na página oficial <a href="${h(redeParana.fonteTerritorios.url)}" target="_blank" rel="noopener noreferrer">${h(redeParana.fonteTerritorios.titulo)} ↗</a>, reunindo ${t.municipiosNaPagina} municípios na fonte estadual e ${t.cidadesDaRede.length} ${t.cidadesDaRede.length === 1 ? 'cidade mapeada' : 'cidades mapeadas'} nesta rede.${t.situacao ? ` Nota da fonte: ${h(t.situacao)}.` : ''}</p>
         <div class="hub-acoes">
-          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os 322 lugares</a>
+          <a class="hub-btn" href="${BASE}/lugares/">Ver todos os ${atrativos.length} lugares</a>
           <a class="hub-btn-sec" href="${BASE}/sobre/">Fontes e recorte territorial</a>
         </div>
       </header>
@@ -488,7 +489,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section data-turismo-na-escola aria-label="Material complementar público estadual">
         <h2>Material complementar: Turismo na Escola (SETU-PR)</h2>
-        <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências acadêmicas do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
+        <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências acadêmicas do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener noreferrer">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
       </section>
       <section aria-label="${totalEstudos} trabalhos acadêmicos por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
@@ -532,7 +533,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Calendário Anual · ${festas.length} festas fixas · ${cidadesComFesta} cidades</span>
         <h1>Festas fixas do Paraná por mês e cidade</h1>
-        <p class="hub-lead">Registro de celebrações anuais com fonte oficial para apoiar o planejamento escolar e cultural. O Te Amo Paraná não é agenda comercial de eventos: confirme sempre datas exatas de cada edição no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener">calendário da Secretaria de Turismo do Paraná ↗</a>.</p>
+        <p class="hub-lead">Registro de celebrações anuais com fonte oficial para apoiar o planejamento escolar e cultural. O Te Amo Paraná não é agenda comercial de eventos: confirme sempre datas exatas de cada edição no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener noreferrer">calendário da Secretaria de Turismo do Paraná ↗</a>.</p>
       </header>
       <section aria-label="Filtrar festas por busca, mês, eixo e território">
         <form class="hub-filtros">
@@ -575,7 +576,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
             const buscaTxt = normBusca(`${f.nome} ${f.cidade} ${terr} ${f.linha} ${f.oQueCelebra}`);
             return `<li id="${h(f.id)}" data-festa-card data-mes="${f.mes || 0}" data-eixo="${eixoNum}" data-territorio="${h(terr)}" data-busca="${h(buscaTxt)}">
               <strong>${h(f.nome)} — ${cidLink}${terr ? ` · ${h(terr)}` : ''}</strong>
-              <span>${h(f.periodo)} · <em>${h(f.linha)}</em>. ${h(f.oQueCelebra)} Confira a data deste ano na fonte oficial: <a href="${h(f.fonte.url)}" target="_blank" rel="noopener">${h(f.fonte.label)} ↗</a>.${f.pesquisa?.u ? ` <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<div class="hub-festa-aviso">${h(f.aviso)}</div>` : ''}</span>
+              <span>${h(f.periodo)} · <em>${h(f.linha)}</em>. ${h(f.oQueCelebra)} Confira a data deste ano na fonte oficial: <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>.${f.pesquisa?.u ? ` <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span>
             </li>`;
           }).join('')}
         </ul>
@@ -679,7 +680,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
             <small>Tecnologia &amp; Cartografia Aberta</small>
             <h3>Simprax</h3>
             <p>Engenharia de software, cartografia sobre dados abertos (IBGE e OpenStreetMap), visores imersivos 360° com mídias de licença aberta e cessão gratuita contínua sob licença MIT.</p>
-            <a class="hub-card-link" href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana" target="_blank" rel="noopener">Código aberto no GitHub ↗</a>
+            <a class="hub-card-link" href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana" target="_blank" rel="noopener noreferrer">Código aberto no GitHub ↗</a>
           </article>
           <article class="hub-card" style="--card-cor:#7C4716">
             <small>Metodologia Territorial &amp; Educação</small>
@@ -703,7 +704,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
         <ul class="hub-lista">
-          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${f.url ? ` <a href="${h(f.url)}" target="_blank" rel="noopener">Fonte ↗</a>` : ''}</span></li>`).join('')}
+          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${f.url ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
         </ul>
       </section>
       ${rodapeInstitucionalHtml()}
@@ -853,7 +854,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Dados Abertos · ${h(dadosAbertos.licenca)} · Versão ${h(dataBr)}</span>
         <h1>Dados abertos do Te Amo Paraná</h1>
-        <p class="hub-lead">Planilhas CSV e camada geográfica GeoJSON geradas automaticamente no build a partir dos mesmos arquivos do site, sob licença <a href="${h(dadosAbertos.licencaUrl)}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 (CC BY 4.0) ↗</a>, para escolas, universidades, jornalistas e gestores públicos.</p>
+        <p class="hub-lead">Planilhas CSV e camada geográfica GeoJSON geradas automaticamente no build a partir dos mesmos arquivos do site, sob licença <a href="${h(dadosAbertos.licencaUrl)}" target="_blank" rel="noopener noreferrer">Creative Commons Atribuição 4.0 (CC BY 4.0) ↗</a>, para escolas, universidades, jornalistas e gestores públicos.</p>
         <div class="hub-aviso" role="note">
           <strong>Regras éticas e exceções de licença:</strong> (1) As fotografias possuem licenças próprias (Wikimedia Commons, domínio público ou cessões por escrito) e <strong>não</strong> entram neste pacote. (2) Lugares em <em>modo leitura</em> (terras indígenas, quilombos, faxinais, sítios arqueológicos e áreas privadas restritas) <strong>não</strong> levam coordenadas no CSV e não aparecem no GeoJSON. (3) Obras acadêmicas marcadas como não comerciais preservam essa restrição na coluna <code>uso_nao_comercial</code>.
         </div>
@@ -873,7 +874,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Como citar este conjunto de dados">
         <h2>Como citar</h2>
         <p class="hub-aviso">Nossa Comunidade Sustentável (NCS); Simprax. <em>Te Amo Paraná — Conjunto de dados abertos (versão ${h(dadosAbertos.versao)})</em>. Licença CC BY 4.0. Disponível em: <code>${h(url)}</code>. Acesso em: ${h(dataBr)}.</p>
-        <p>O dicionário detalhado de colunas, tipos e origens está versionado no repositório aberto em <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/docs/planejamento/dados/dicionario.md" target="_blank" rel="noopener">docs/planejamento/dados/dicionario.md ↗</a>.</p>
+        <p>O dicionário detalhado de colunas, tipos e origens está versionado no repositório aberto em <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/docs/planejamento/dados/dicionario.md" target="_blank" rel="noopener noreferrer">docs/planejamento/dados/dicionario.md ↗</a>.</p>
       </section>
       <section aria-label="Últimas versões publicadas">
         <h2>Últimas versões publicadas</h2>
@@ -925,7 +926,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           const lug = lugares.get(f.espaco);
           return `<figure>
             <a href="${BASE}/lugar/${h(f.espaco)}/"><img ${j === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, lug))}" width="${f.largura}" height="${f.altura}" /></a>
-            <figcaption><strong>Imagem ${j === 0 ? 'A' : 'B'} · <a href="${BASE}/lugar/${h(f.espaco)}/">${h(lug.nome)} (${h(lug.cidade)})</a></strong><br />${h(f.dataTexto)} · ${h(f.legenda)}<br /><a href="${h(f.origem)}" target="_blank" rel="noopener">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener">${h(f.licenca)}</a></figcaption>
+            <figcaption><strong>Imagem ${j === 0 ? 'A' : 'B'} · <a href="${BASE}/lugar/${h(f.espaco)}/">${h(lug.nome)} (${h(lug.cidade)})</a></strong><br />${h(f.dataTexto)} · ${h(f.legenda)}<br /><a href="${h(f.origem)}" target="_blank" rel="noopener noreferrer">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(f.licenca)}</a></figcaption>
           </figure>`;
         }).join('')}
       </div>
@@ -941,7 +942,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Fontes da aula">
         <h2>Fontes públicas para consulta</h2>
         <ul class="hub-lista">
-          ${a.fontes.map(f => `<li><a href="${h(f.url)}" target="_blank" rel="noopener">${h(f.nome)} ↗</a></li>`).join('')}
+          ${a.fontes.map(f => `<li><a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">${h(f.nome)} ↗</a></li>`).join('')}
         </ul>
       </section>
       <nav class="hub-nav-seq" aria-label="Outras aulas com fotos">
@@ -996,7 +997,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         </header>
         <figure class="hub-foto-grande">
           <img fetchpriority="high" src="${BASE}/${h(f.arquivo)}" alt="${h(altFoto(f, a))}" width="${f.largura}" height="${f.altura}" />
-          <figcaption><strong>${h(f.dataTexto)}</strong> · ${h(f.legenda)} · <a href="${h(f.origem)}" target="_blank" rel="noopener">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener">${h(f.licenca)}</a> · ${h(f.alterada)}</figcaption>
+          <figcaption><strong>${h(f.dataTexto)}</strong> · ${h(f.legenda)} · <a href="${h(f.origem)}" target="_blank" rel="noopener noreferrer">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(f.licenca)}</a> · ${h(f.alterada)}</figcaption>
         </figure>
         <nav class="hub-nav-seq" aria-label="Sequência da viagem fotográfica">
           <a href="${BASE}/viagem/${h(ant.slug)}/">← ${h(ant.titulo || lugares.get(fotos.get(ant.foto).espaco).cidade)}</a>
@@ -1048,11 +1049,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <div class="hub-diptico">
         <figure>
           <a href="${BASE}/lugar/${h(imgPr.espaco)}/"><img fetchpriority="high" src="${BASE}/${h(imgPr.arquivo)}" width="${fPr.largura}" height="${fPr.altura}" alt="${h(altFoto(fPr, aPr))}" /></a>
-          <figcaption><strong>${h(imgPr.cidade)} · <a href="${BASE}/lugar/${h(imgPr.espaco)}/">${h(imgPr.nome)}</a></strong><br />${h(imgPr.legenda)}<br /><a href="${h(imgPr.origem)}" target="_blank" rel="noopener">${h(imgPr.autor)}</a> · <a href="${h(imgPr.licencaUrl)}" target="_blank" rel="noopener">${h(imgPr.licenca)}</a></figcaption>
+          <figcaption><strong>${h(imgPr.cidade)} · <a href="${BASE}/lugar/${h(imgPr.espaco)}/">${h(imgPr.nome)}</a></strong><br />${h(imgPr.legenda)}<br /><a href="${h(imgPr.origem)}" target="_blank" rel="noopener noreferrer">${h(imgPr.autor)}</a> · <a href="${h(imgPr.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(imgPr.licenca)}</a></figcaption>
         </figure>
         <figure>
           <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/"><img loading="lazy" src="${IRMA_URL}/${h(imgLd.arquivo)}" width="${imgLd.largura || 960}" height="${imgLd.altura || 640}" alt="${h(imgLd.legenda)}" /></a>
-          <figcaption><strong>${h(imgLd.cidade)} · <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/">${h(imgLd.nome)} ↗</a></strong><br />${h(imgLd.legenda)}<br /><a href="${h(imgLd.origem)}" target="_blank" rel="noopener">${h(imgLd.autor)}</a> · <a href="${h(imgLd.licencaUrl)}" target="_blank" rel="noopener">${h(imgLd.licenca)}</a></figcaption>
+          <figcaption><strong>${h(imgLd.cidade)} · <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/">${h(imgLd.nome)} ↗</a></strong><br />${h(imgLd.legenda)}<br /><a href="${h(imgLd.origem)}" target="_blank" rel="noopener noreferrer">${h(imgLd.autor)}</a> · <a href="${h(imgLd.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(imgLd.licenca)}</a></figcaption>
         </figure>
       </div>
       <nav class="hub-nav-seq" aria-label="Mais dípticos Dois Olhares">

@@ -10,7 +10,73 @@ export interface PrefsA11y {
   fonte: 0 | 1 | 2;
 }
 
+type IdiomaUi = 'pt' | 'en' | 'es';
 type EstadoVLibras = 'idle' | 'loading' | 'ready';
+
+const TEXTOS_A11Y: Record<
+  IdiomaUi,
+  {
+    contrasteOn: string;
+    contrasteOff: string;
+    fonte0: string;
+    fonte1: string;
+    fonte2: string;
+    vlibrasOffline: string;
+    vlibrasCarregando: string;
+    vlibrasTimeout: string;
+    vlibrasPronto: string;
+    vlibrasErro: string;
+    vlibrasIndisponivel: string;
+  }
+> = {
+  pt: {
+    contrasteOn: 'Alto contraste ativado.',
+    contrasteOff: 'Alto contraste desativado.',
+    fonte0: 'Tamanho de fonte padrão.',
+    fonte1: 'Fonte ampliada (A+).',
+    fonte2: 'Fonte extra ampliada (A++).',
+    vlibrasOffline: 'Sem conexão no momento para carregar o VLibras.',
+    vlibrasCarregando: 'Carregando tradutor VLibras sob demanda...',
+    vlibrasTimeout: 'Tempo esgotado ao carregar o VLibras. Tente novamente.',
+    vlibrasPronto: 'VLibras carregado. Use o botão azul na lateral direita.',
+    vlibrasErro: 'Não foi possível iniciar o VLibras neste navegador.',
+    vlibrasIndisponivel: 'VLibras indisponível no momento.',
+  },
+  en: {
+    contrasteOn: 'High contrast enabled.',
+    contrasteOff: 'High contrast disabled.',
+    fonte0: 'Default font size.',
+    fonte1: 'Larger font size (A+).',
+    fonte2: 'Extra large font size (A++).',
+    vlibrasOffline: 'Offline: unable to load VLibras right now.',
+    vlibrasCarregando: 'Loading VLibras sign language translator on demand...',
+    vlibrasTimeout: 'Timed out loading VLibras. Please try again.',
+    vlibrasPronto: 'VLibras loaded. Use the blue button on the right side.',
+    vlibrasErro: 'Could not start VLibras in this browser.',
+    vlibrasIndisponivel: 'VLibras is unavailable right now.',
+  },
+  es: {
+    contrasteOn: 'Alto contraste activado.',
+    contrasteOff: 'Alto contraste desactivado.',
+    fonte0: 'Tamaño de fuente estándar.',
+    fonte1: 'Fuente ampliada (A+).',
+    fonte2: 'Fuente extra ampliada (A++).',
+    vlibrasOffline: 'Sin conexión en este momento para cargar VLibras.',
+    vlibrasCarregando: 'Cargando traductor VLibras bajo demanda...',
+    vlibrasTimeout: 'Tiempo agotado al cargar VLibras. Intente nuevamente.',
+    vlibrasPronto: 'VLibras cargado. Use el botón azul en el lateral derecho.',
+    vlibrasErro: 'No fue posible iniciar VLibras en este navegador.',
+    vlibrasIndisponivel: 'VLibras no disponible en este momento.',
+  },
+};
+
+function idiomaDocumento(): IdiomaUi {
+  if (typeof document === 'undefined') return 'pt';
+  const lang = (document.documentElement?.lang || 'pt-BR').toLowerCase();
+  if (lang.startsWith('en')) return 'en';
+  if (lang.startsWith('es')) return 'es';
+  return 'pt';
+}
 
 let vlibrasEstado: EstadoVLibras = 'idle';
 
@@ -47,6 +113,7 @@ export function aplicarPrefsNoDocumento(prefs: PrefsA11y): void {
 }
 
 function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButtonElement): void {
+  const txt = TEXTOS_A11Y[idiomaDocumento()];
   if (vlibrasEstado === 'ready') {
     const acesso = document.querySelector<HTMLElement>('[vw-access-button]');
     acesso?.click();
@@ -56,13 +123,13 @@ function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButton
 
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     btn.setAttribute('aria-pressed', 'false');
-    if (statusEl) statusEl.textContent = 'Sem conexão no momento para carregar o VLibras.';
+    if (statusEl) statusEl.textContent = txt.vlibrasOffline;
     return;
   }
 
   vlibrasEstado = 'loading';
   btn.setAttribute('aria-pressed', 'true');
-  if (statusEl) statusEl.textContent = 'Carregando tradutor VLibras sob demanda...';
+  if (statusEl) statusEl.textContent = txt.vlibrasCarregando;
 
   if (!document.querySelector('[vw]')) {
     const wrap = document.createElement('div');
@@ -97,7 +164,7 @@ function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButton
   };
 
   const timer = setTimeout(() => {
-    falhar('Tempo esgotado ao carregar o VLibras. Tente novamente.');
+    falhar(txt.vlibrasTimeout);
   }, VLIBRAS_TIMEOUT_MS);
 
   script.onload = () => {
@@ -109,23 +176,23 @@ function carregarVLibrasSobDemanda(statusEl: HTMLElement | null, btn: HTMLButton
       if (w.VLibras?.Widget) {
         new w.VLibras.Widget('https://vlibras.gov.br/app');
         vlibrasEstado = 'ready';
-        if (statusEl) statusEl.textContent = 'VLibras carregado. Use o botão azul na lateral direita.';
+        if (statusEl) statusEl.textContent = txt.vlibrasPronto;
       } else {
         vlibrasEstado = 'idle';
         btn.setAttribute('aria-pressed', 'false');
         script.remove();
-        if (statusEl) statusEl.textContent = 'Não foi possível iniciar o VLibras neste navegador.';
+        if (statusEl) statusEl.textContent = txt.vlibrasErro;
       }
     } catch {
       vlibrasEstado = 'idle';
       btn.setAttribute('aria-pressed', 'false');
       script.remove();
-      if (statusEl) statusEl.textContent = 'Não foi possível iniciar o VLibras neste navegador.';
+      if (statusEl) statusEl.textContent = txt.vlibrasErro;
     }
   };
 
   script.onerror = () => {
-    falhar('VLibras indisponível no momento.');
+    falhar(txt.vlibrasIndisponivel);
   };
 
   document.head.appendChild(script);
@@ -179,7 +246,8 @@ export function montarBarraAcessibilidade(): void {
     prefs = { ...prefs, contraste: !prefs.contraste };
     salvarPrefsA11y(prefs);
     sincronizar();
-    if (statusEl) statusEl.textContent = prefs.contraste ? 'Alto contraste ativado.' : 'Alto contraste desativado.';
+    const txt = TEXTOS_A11Y[idiomaDocumento()];
+    if (statusEl) statusEl.textContent = prefs.contraste ? txt.contrasteOn : txt.contrasteOff;
   });
 
   for (const b of botoesFonte) {
@@ -188,9 +256,9 @@ export function montarBarraAcessibilidade(): void {
       prefs = { ...prefs, fonte: nivel === 1 || nivel === 2 ? nivel : 0 };
       salvarPrefsA11y(prefs);
       sincronizar();
+      const txt = TEXTOS_A11Y[idiomaDocumento()];
       if (statusEl) {
-        statusEl.textContent =
-          prefs.fonte === 0 ? 'Tamanho de fonte padrão.' : prefs.fonte === 1 ? 'Fonte ampliada (A+).' : 'Fonte extra ampliada (A++).';
+        statusEl.textContent = prefs.fonte === 0 ? txt.fonte0 : prefs.fonte === 1 ? txt.fonte1 : txt.fonte2;
       }
     });
   }

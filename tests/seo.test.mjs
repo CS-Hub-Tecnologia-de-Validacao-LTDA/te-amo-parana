@@ -221,4 +221,13 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(chunkCatalogo, 'Chunk catalogo-atrativos não encontrado em dist/assets');
   const txtCatalogo = readFileSync(`dist/assets/${chunkCatalogo}`, 'utf8');
   assert.ok(!txtCatalogo.includes('Rua Rio Palmital, s/n'), 'Regra 7: endereço restrito vazou em catalogo-atrativos');
+
+  // H5: paridade /en/ e /es/, og:locale, título sem marca duplicada, sem <div> dentro de <span>
+  assert.ok(enHome.includes('property="og:locale" content="en_US"') && enHome.includes('property="og:type" content="website"'), 'og:locale/og:type de /en/ ausentes');
+  assert.ok(esHome.includes('property="og:locale" content="es_ES"') && esHome.includes('property="og:type" content="website"'), 'og:locale/og:type de /es/ ausentes');
+  assert.ok(esHome.includes('aria-label="Tamaño de fuente"'), 'Rótulo de acessibilidade em /es/ deve estar em espanhol');
+  const enTitle = enHome.match(/<title>([^<]+)<\/title>/)?.[1] || '';
+  assert.equal((enTitle.match(/Te Amo Paraná/g) || []).length, 1, `Marca duplicada no <title> de /en/: ${enTitle}`);
+  assert.ok(!enFoz.includes('Foz do Iguaçu — Foz do Iguaçu'), 'Cidade duplicada no endereço em /en/lugar/foz-cataratas-iguacu/');
+  assert.ok(!festasCspHtml.includes('<div class="hub-festa-aviso">'), 'Aviso de festa deve usar <span> em vez de <div> dentro de <span>');
 });

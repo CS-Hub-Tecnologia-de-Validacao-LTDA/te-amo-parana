@@ -24,14 +24,14 @@ test('mapaRotaSvg gera contorno do Paraná e numera apenas paradas visitáveis (
   assert.ok(svgLeitura.includes('Percurso de leitura'), 'Rota somenteLeitura deve avisar ausência de pontos');
 });
 
-test('CSS de impressão de rotas e cidades não usa fonte menor que 10pt', () => {
-  for (const arquivo of ['src/styles/passeios.css', 'src/styles/hub.css']) {
+test('CSS de impressão de rotas, cidades e 4º ano não usa fonte menor que 10pt', () => {
+  for (const arquivo of ['src/styles/passeios.css', 'src/styles/hub.css', 'src/styles/quarto-ano.css']) {
     const css = readFileSync(arquivo, 'utf8');
     const inicio = css.indexOf('@media print');
     assert.ok(inicio !== -1, `@media print ausente em ${arquivo}`);
     const blocoPrint = css.slice(inicio);
-    const matches = [...blocoPrint.matchAll(/(\d+(?:\.\d+)?)pt\b/gi)];
-    assert.ok(matches.length > 0, `Nenhum tamanho em pt encontrado em @media print de ${arquivo}`);
+    const matches = [...blocoPrint.matchAll(/(?:font-size\s*:\s*|font\s*:[^;{}]*?\b)(\d+(?:\.\d+)?)pt\b/gi)];
+    assert.ok(matches.length > 0, `Nenhum tamanho de fonte em pt encontrado em @media print de ${arquivo}`);
     for (const m of matches) {
       const pt = Number(m[1]);
       assert.ok(pt >= 10, `Fonte menor que 10pt (${pt}pt) em @media print de ${arquivo}`);

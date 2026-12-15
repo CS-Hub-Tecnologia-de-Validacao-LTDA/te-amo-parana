@@ -65,15 +65,15 @@
   .quarto .ampliar{background:none;box-shadow:none;padding:0}
   .quarto figure img{height:48mm;aspect-ratio:auto;background:none}
   .quarto .ampliar span{display:none}
-  .quarto figcaption{font-size:9.5pt;margin-top:2mm}
-  #edicao.quarto .credito{font:8pt/1.25 Arial,sans-serif;opacity:1}
+  .quarto figcaption{font-size:10pt;margin-top:2mm}
+  #edicao.quarto .credito{font:10pt/1.25 Arial,sans-serif;opacity:1}
   .quarto .oficina{display:block;padding-top:3mm;margin:4mm 0}
   .quarto li{font:inherit;padding:0 0 2.5mm 1.5mm}
   .quarto li::marker{font-size:11pt}
   .quarto .escolhas{background:none;border-top:1pt dashed;padding:3mm 0 0}
   #edicao.quarto .alternativas button{background:none!important;color:black!important;font:11pt/1.25 Arial,sans-serif;min-height:0;border:none;padding:0;margin:0 6mm 1mm 0;width:auto;display:inline-block}
   .quarto .alternativas button:before{content:'(   ) ';white-space:pre}
-  .quarto .autoria-ano{font-size:8pt;border-top:1pt solid;gap:5mm;padding:2mm 0}
+  .quarto .autoria-ano{font-size:10pt;border-top:1pt solid;gap:5mm;padding:2mm 0}
   .quarto .cod-ano svg{width:23mm}
 }
 

@@ -170,11 +170,12 @@ for (const f of fotos.values()) {
   );
 }
 
+const lastmod = new Date().toISOString().slice(0, 10);
 if (!ld) await quartoAno({ ler, h, fotos, lugares, publicar });
 await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
-await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local, preparados });
+await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local, preparados, lastmod });
 const dadosAbertos = ld ? null : gerarDadosAbertos({ ler, outDir: 'dist' });
-await gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos });
+await gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos, lastmod });
 
 // Frente 05: páginas traduzidas (/en/ e /es/) — hreflang e seletor já injetados nas páginas PT durante publicar()
 let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos };
@@ -189,7 +190,6 @@ for (const m of pagina.matchAll(regexCapa)) {
   assert(links.has(path) || existsSync('dist' + path), 'Link ausente na capa ' + path);
 }
 
-const lastmod = new Date().toISOString().slice(0, 10);
 const redeParana = ler('rede-parana');
 
 // 1. sitemap.xml — simples até 300 cidades; sitemapindex por tipo acima de 300 cidades (Frente 10, passo 9)
@@ -287,7 +287,7 @@ ${redeParana.cidades.map(c => `- ${c.nome}${ehCidadeRegional(c) ? ' [pesquisa re
 ## ${roteiros.length} Roteiros
 ${roteiros.map(r => `- ${r.nome} (${r.duracao}, ${r.paradas.length} paradas): ${r.subtitulo} — ${dominio}/passeios/${r.id}/`).join('\n')}
 
-## 322 Lugares Mapeados
+## ${atrativos.length} Lugares Mapeados
 ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeitura ? 'Somente leitura' : a.acesso}): ${a.resumo} — ${dominio}/lugar/${a.id}/`).join('\n')}
 `,
 );

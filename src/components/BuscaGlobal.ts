@@ -7,10 +7,78 @@ import {
   sugerirMunicipiosProximos,
   type IndiceBuscaPayload,
   type ItemBusca,
+  type TipoItemBusca,
 } from '../lib/buscaMotor';
 
 const FETCH_TIMEOUT_MS = 8_000;
 const DEBOUNCE_INPUT_MS = 130;
+
+type IdiomaBusca = 'pt' | 'en' | 'es';
+
+const TEXTOS_BUSCA: Record<
+  IdiomaBusca,
+  {
+    label: string;
+    placeholder: string;
+    resultadosLabel: string;
+    indisponivel: string;
+    abrirLista: string;
+    nenhumStatus: string;
+    nadaPara: string;
+    abrirMinhaCidade: string;
+    voceQuisDizer: string;
+    encontrados: (n: number) => string;
+    grupos: Record<TipoItemBusca, string>;
+  }
+> = {
+  pt: {
+    label: 'Buscar cidade, lugar, rota ou pesquisa no Paraná',
+    placeholder: 'Buscar cidade, lugar, rota ou pesquisa…',
+    resultadosLabel: 'Resultados da busca',
+    indisponivel: 'Busca indisponível no momento.',
+    abrirLista: 'Abrir lista de lugares',
+    nenhumStatus: 'Nenhum resultado encontrado.',
+    nadaPara: 'Nada encontrado para',
+    abrirMinhaCidade: 'Abrir Minha cidade (todos os 399 municípios) →',
+    voceQuisDizer: 'Você quis dizer:',
+    encontrados: (n) => `${n} ${n === 1 ? 'resultado encontrado' : 'resultados encontrados'}. Use as setas para navegar.`,
+    grupos: { cidade: 'Cidades', lugar: 'Lugares', rota: 'Rotas e passeios', festa: 'Festas', trabalho: 'Pesquisas' },
+  },
+  en: {
+    label: 'Search city, place, route or study in Paraná',
+    placeholder: 'Search city, place, route or study…',
+    resultadosLabel: 'Search results',
+    indisponivel: 'Search is unavailable right now.',
+    abrirLista: 'Open list of places',
+    nenhumStatus: 'No results found.',
+    nadaPara: 'No results for',
+    abrirMinhaCidade: 'Open My City (all 399 municipalities, PT) →',
+    voceQuisDizer: 'Did you mean:',
+    encontrados: (n) => `${n} ${n === 1 ? 'result found' : 'results found'}. Use arrow keys to navigate.`,
+    grupos: { cidade: 'Cities', lugar: 'Places', rota: 'Routes', festa: 'Festivals', trabalho: 'Studies' },
+  },
+  es: {
+    label: 'Buscar ciudad, lugar, ruta o estudio en Paraná',
+    placeholder: 'Buscar ciudad, lugar, ruta o estudio…',
+    resultadosLabel: 'Resultados de búsqueda',
+    indisponivel: 'Búsqueda no disponible en este momento.',
+    abrirLista: 'Abrir lista de lugares',
+    nenhumStatus: 'Ningún resultado encontrado.',
+    nadaPara: 'Nada encontrado para',
+    abrirMinhaCidade: 'Abrir Mi ciudad (los 399 municipios, PT) →',
+    voceQuisDizer: 'Quizás quiso decir:',
+    encontrados: (n) => `${n} ${n === 1 ? 'resultado encontrado' : 'resultados encontrados'}. Use las flechas para navegar.`,
+    grupos: { cidade: 'Ciudades', lugar: 'Lugares', rota: 'Rutas', festa: 'Fiestas', trabalho: 'Estudios' },
+  },
+};
+
+function idiomaBuscaAtual(): IdiomaBusca {
+  if (typeof document === 'undefined') return 'pt';
+  const lang = (document.documentElement?.lang || 'pt-BR').toLowerCase();
+  if (lang.startsWith('en')) return 'en';
+  if (lang.startsWith('es')) return 'es';
+  return 'pt';
+}
 
 let cacheIndice: IndiceBuscaPayload | null = null;
 let promessaIndice: Promise<IndiceBuscaPayload> | null = null;
@@ -79,23 +147,24 @@ export function montarBuscaGlobal(): void {
   const barra = document.querySelector<HTMLElement>('.barra-a11y');
   if (!barra || barra.querySelector('.busca-global')) return;
 
+  const txt = TEXTOS_BUSCA[idiomaBuscaAtual()];
   const wrap = document.createElement('div');
   wrap.className = 'busca-global';
   wrap.setAttribute('role', 'search');
   wrap.innerHTML = `
-    <label class="sr-only" for="busca-global-input">Buscar cidade, lugar, rota ou pesquisa no Paraná</label>
+    <label class="sr-only" for="busca-global-input">${escapeHtml(txt.label)}</label>
     <input
       type="search"
       id="busca-global-input"
       class="busca-global-input"
-      placeholder="Buscar cidade, lugar, rota ou pesquisa…"
+      placeholder="${escapeHtml(txt.placeholder)}"
       autocomplete="off"
       aria-expanded="false"
       aria-controls="busca-global-resultados"
       aria-autocomplete="list"
     />
     <span class="sr-only" id="busca-global-status" role="status" aria-live="polite"></span>
-    <div id="busca-global-resultados" class="busca-global-painel" hidden role="listbox" aria-label="Resultados da busca"></div>
+    <div id="busca-global-resultados" class="busca-global-painel" hidden role="listbox" aria-label="${escapeHtml(txt.resultadosLabel)}"></div>
   `;
   barra.prepend(wrap);
 
@@ -147,7 +216,7 @@ export function montarBuscaGlobal(): void {
       indice = await carregarIndice();
     } catch {
       if (seq !== renderSeq || input.value.trim() !== q) return;
-      painel.innerHTML = `<p class="busca-global-vazio">Busca indisponível no momento. <a href="${BASE}/lugares/">Abrir lista de lugares</a>.</p>`;
+      painel.innerHTML = `<p class="busca-global-vazio">${escapeHtml(txt.indisponivel)} <a href="${BASE}/lugares/">${escapeHtml(txt.abrirLista)}</a>.</p>`;
       painel.hidden = false;
       input.setAttribute('aria-expanded', 'true');
       return;
@@ -161,14 +230,14 @@ export function montarBuscaGlobal(): void {
 
     if (total === 0) {
       const sugestoes = sugerirMunicipiosProximos(indice.municipios || [], q, 3);
-      status.textContent = 'Nenhum resultado encontrado.';
+      status.textContent = txt.nenhumStatus;
       painel.innerHTML = `
         <div class="busca-global-vazio">
-          <p>Nada encontrado para <strong>${escapeHtml(q)}</strong>.</p>
-          <p><a role="option" aria-selected="false" href="${BASE}/?cidade=">Abrir Minha cidade (todos os 399 municípios) →</a></p>
+          <p>${escapeHtml(txt.nadaPara)} <strong>${escapeHtml(q)}</strong>.</p>
+          <p><a role="option" aria-selected="false" href="${BASE}/?cidade=">${escapeHtml(txt.abrirMinhaCidade)}</a></p>
           ${
             sugestoes.length
-              ? `<p class="busca-global-sugestoes">Você quis dizer: ${sugestoes
+              ? `<p class="busca-global-sugestoes">${escapeHtml(txt.voceQuisDizer)} ${sugestoes
                   .map(
                     (s) =>
                       `<a role="option" aria-selected="false" href="${BASE}/?cidade=${s.id}">${escapeHtml(s.nome)}</a>`,
@@ -179,12 +248,12 @@ export function montarBuscaGlobal(): void {
         </div>
       `;
     } else {
-      status.textContent = `${total} ${total === 1 ? 'resultado encontrado' : 'resultados encontrados'}. Use as setas para navegar.`;
+      status.textContent = txt.encontrados(total);
       painel.innerHTML = grupos
         .map(
           (g) => `
           <div class="busca-global-grupo">
-            <div class="busca-global-grupo-titulo">${escapeHtml(g.rotulo)}</div>
+            <div class="busca-global-grupo-titulo">${escapeHtml(txt.grupos[g.tipo] || g.rotulo)}</div>
             ${g.itens
               .map((it) => {
                 const candidato = noMapa && it.tipo === 'lugar' && it.mapaUrl ? it.mapaUrl : it.url;
