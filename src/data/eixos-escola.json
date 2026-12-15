@@ -2699,7 +2699,8 @@
         "tx": "Plano de Jorge de Macedo Vieira (meados dos anos 1940), com ideias de cidade-jardim; eixo ferroviário e eixo monumental no espigão entre os córregos Moscados e Cleópatra, onde ficam dois parques; avenidas largas com canteiros e rotatórias ajardinadas; fundação em 10/05/1947 e município em 14/11/1951; projeto Ágora/Novo Centro de Oscar Niemeyer (1985) no lugar do pátio ferroviário.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -2729,7 +2730,8 @@
         "tx": "Avaliação por fotos e entrevistas com visitantes: as paisagens mais valorizadas do Ingá são o Jardim Japonês (1º lugar) e a Gruta Nossa Senhora da Glória (2º); cenas organizadas e harmônicas são as preferidas.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé, patrimônio e natureza"
       },
       {
         "e": "Eixo 5",
@@ -2743,7 +2745,8 @@
         "tx": "Leitura do sistema de espaços livres: o desenho original ainda guarda boa qualidade urbana, mas as áreas novas não repetiram as qualidades do plano.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -2757,7 +2760,8 @@
         "tx": "Plano de 1945 de Macedo Vieira com diretrizes de Cássio Vidigal: proteger nascentes, guardar manchas de mata e arborizar as ruas; Parque do Ingá, Parque dos Pioneiros e Horto Florestal; plano viário de 1979 com faixa mínima de 60 m de cada lado dos córregos para parques lineares; Praça da Catedral muito usada.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -2774,7 +2778,7 @@
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "O potencial turístico da arborização viária de Maringá/PR sob a ótica dos turistas",
         "s": "pronto",
         "cr": "Rafaela De Angelis Barros. O potencial turístico da arborização viária de Maringá/PR sob a ótica dos turistas (2012). Revista da Sociedade Brasileira de Arborização Urbana (REVSBAU), v. 7, n. 2.",
@@ -2798,7 +2802,8 @@
         "tx": "Pedra fundamental em 15/08/1958, vinda das escavações da Basílica de São Pedro e benta por Pio XII; projeto de José Augusto Bellucci; forma cônica em concreto aparente, cerca de 50 m de diâmetro e 114 m de altura (124 m com a cruz); inspiração no satélite Sputnik contada pelo bispo; último vitral em dezembro de 1979; instalação da arquidiocese em 20/01/1980; título de basílica menor em 22/01/1982; campanhas de doação de café, quermesses e rifas; 26 entrevistas com moradores antigos.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 5",
@@ -2885,7 +2890,7 @@
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Identidades, rituais, práticas e negócios no cotidiano da morte budista de nikkeys na cidade de…",
         "s": "complementar",
         "cr": "Fábio da Silva Rodrigues. Identidades, rituais, práticas e negócios no cotidiano da morte budista de nikkeys na cidade de Maringá (2018). UEM, Programa de Pós-Graduação em Administração.",
@@ -2902,7 +2907,8 @@
         "cr": "Jonas Jorge da Silva. Para além das paredes: a construção da Catedral de Maringá (2010). Acta Scientiarum. Human and Social Sciences (UEM), v. 32, n. 2.",
         "u": "https://ibl.kb.nl/article/0000000140063//2/54",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 5",
@@ -2913,12 +2919,13 @@
         "cr": "Márcia Elisa de Campos Graf. Arrolamento do Arquivo da Catedral e Paróquia de Nossa Senhora da Glória de Maringá (PR.) (1973). Anais do VI Simpósio Nacional dos Professores Universitários de História (ANPUH), Goiânia, 1971.",
         "u": "https://www.anpuh.org.br/uploads/anais-simposios/pdf/2018-12/1545755656_b42a39fb7f5f4362b088e7074071b94c.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "A arborização viária de Maringá/PR enquanto um atrativo turístico",
         "s": "complementar",
         "cr": "Rafaela De Angelis Barros; Nestor Alexandre Perehouskei; Larissa De Angelis Guizelini; Bruno Luiz Domingos De Angelis. A arborização viária de Maringá/PR enquanto um atrativo turístico (2011). Anais do VII EPCC – Encontro Internacional de Produção Científica Cesumar.",
@@ -2946,7 +2953,8 @@
         "cr": "Reginaldo Benedito Dias; José Henrique Rollo Gonçalves. Maringá e o norte do Paraná: estudos de história regional (1999). EDUEM.",
         "u": "https://sidalc.net/search/Record/cat-unco-ar-30536/Holdings",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -2957,7 +2965,8 @@
         "cr": "Alessandra Corsato Hoffmann. Registrar para preservar: a arquitetura religiosa em madeira na cidade de Maringá-PR (2015). UEM/UEL, Programa Associado de Pós-Graduação em Arquitetura e Urbanismo.",
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_7d6ee11203e6294f98090eacce7397b4",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 5",
@@ -2973,7 +2982,8 @@
         "cu": "Dados com data da pesquisa: a situação atual pode ser outra.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 5",
@@ -2984,12 +2994,13 @@
         "cr": "Márcia Maria Pereira. A Igreja Católica em Maringá e a gestão de D. Jaime Luiz Coelho (1947-1980) (2007). UFGD, Programa de Mestrado em História.",
         "u": "https://dspace.ufgd.edu.br/jspui/bitstream/123456789/209/1/DISSERTA%c3%87%c3%83O_MarciaMariaPereira.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Cem anos da imigração japonesa e as representações da cultura nipo-brasileira em Maringá",
         "s": "pronto",
         "cr": "Paula Regina Goto. Cem anos da imigração japonesa e as representações da cultura nipo-brasileira em Maringá (2009). UEL, Mestrado em Ciências Sociais.",
@@ -3010,7 +3021,8 @@
         "cr": "Ana Lúcia Rodrigues. Características do processo de urbanização de Maringá, PR: uma cidade de 'porte médio' (2004). Cadernos Metrópole (PUC-SP), n. 12.",
         "u": "https://revistas.pucsp.br/index.php/metropole/article/view/8811",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -3021,7 +3033,8 @@
         "cr": "Cleres do Nascimento Mansano. O bairro do Jardim Alvorada em Maringá/PR: da colonização à expansão urbana (2013). UEM, Programa de Pós-Graduação em Geografia.",
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_28630c5fd0b8cba7ec85a43568be559d",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -3032,7 +3045,8 @@
         "cr": "Layane Nunes. A expansão urbana de Maringá concomitante à implantação do plano de Jorge de Macedo Vieira (2016). Anais do Seminário de História da Cidade e do Urbanismo (SHCU 2016), IAU-USP.",
         "u": "https://www.iau.usp.br/shcu2016/anais/wp-content/uploads/pdfs/39.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -15320,7 +15334,8 @@
         "cr": "Ana Lúcia Rodrigues. Características do processo de urbanização de Maringá, PR: uma cidade de 'porte médio' (2004). Cadernos Metrópole (PUC-SP), n. 12.",
         "u": "https://revistas.pucsp.br/index.php/metropole/article/view/8811",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       }
     ],
     "Marialva": [
@@ -16010,7 +16025,8 @@
         "cu": "É acervo de família: usar como exemplo de fonte histórica, não como roteiro de visita.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 5",
@@ -17476,7 +17492,7 @@
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Santa Margarida (leitura de contexto, sem ponto no mapa)",
         "s": "pronto",
         "cr": "Jéssica Justino Brandão; Edinéia Vilanova Grizio-Orita. Disposição irregular de resíduos sólidos em um bairro de Bela Vista do Paraíso-PR: uma perspectiva da percepção dos moradores quanto ao problema (s.d., provável 2018). Anais do Simpósio Nacional de Geografia e Gestão Territorial / Semana de Geografia, Universidade Estadual de Londrina.",
@@ -17499,7 +17515,8 @@
         "nc": false,
         "tx": "O histórico conta que a ocupação começou em 1939, com os proprietários Brasílio de Araújo e Maria Paliere Galdioli, e que o lugar cresceu com o café. 'Bela Vista' era o nome do povoado, e 'Paraíso' homenageia Brasílio de Araújo, dono da Fazenda Paraíso, que loteou a fazenda e doou terras para a cidade. O município foi criado em 1947, sem ter sido distrito antes.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -17511,7 +17528,8 @@
         "u": "https://www.tjpr.jus.br/documents/397262/4513290/BELA+VISTA+DO+PARA%C3%8DSO/db7a2b94-950b-40f1-b829-ce7cd10c7e8d?version=1.0",
         "nc": false,
         "cu": "Sem autoria e sem ano. Diz que a terra fazia parte da Fazenda Floresta Ribeirão Vermelho e que a comarca foi criada em 1953; também cita duas datas legais (1947 e 1953) para a separação de Sertanópolis sem explicar.",
-        "tipo": "poder_publico"
+        "tipo": "poder_publico",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -17523,7 +17541,8 @@
         "u": "https://sites.uel.br/ndph/wp-content/uploads/2022/08/MDG.CPR_.DOSSIE-BVP.pdf",
         "nc": false,
         "cu": "Só li a ficha do acervo (títulos e datas); o texto dos trabalhos não está on-line.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Figueira": [
@@ -17570,7 +17589,8 @@
         "tx": "O histórico explica que o nome vem de uma grande figueira encontrada pelos pioneiros, que acampavam debaixo dela. A família Fajardo e outros pioneiros vindos de São Paulo ajudaram a abrir as minas de carvão, e garimpeiros já viviam no lugar antes dos mineiros. O distrito foi criado em 1980, dentro de Curiúva, e o município em 1982.",
         "cu": "O documento tem erros de digitação no gentílico e na data de instalação; não use esses dois dados.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -17656,7 +17676,8 @@
         "tx": "O artigo mostra como Jandaia do Sul, cidade pequena entre Maringá e Londrina, atrai moradores de municípios vizinhos como Marumbi, Bom Sucesso, São Pedro do Ivaí e Kaloré. Essa dependência aparece na saúde, na educação, no emprego e em serviços. Os autores usam dados secundários, entrevistas de campo e teoria da geografia urbana, e defendem a importância de estudar cidades pequenas.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -17671,7 +17692,8 @@
         "cu": "Bertti apresenta os resultados como indícios preliminares, não como conclusão fechada. O trabalho trata de desigualdade de renda e cor; conduza o tema com cuidado.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -17684,7 +17706,8 @@
         "nc": false,
         "tx": "O histórico explica que o nome vem da jandaia, ave nativa da região. A história da cidade está ligada à Companhia de Terras Norte do Paraná, chamada de 'semeadora de cidades'. Jandaia do Sul foi criada como distrito de Apucarana em 1947, virou município em 1951 e foi instalada em 1952.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Lidianópolis": [
@@ -17851,7 +17874,8 @@
         "tx": "O histórico conta que o Barão de Antonina mandou abrir um caminho para Mato Grosso, aberto pelo sertanista Joaquim Francisco Lopes com freis capuchinhos. Em 1854 foi fundado um aldeamento, e em 1870 Frei Luiz de Cemitille construiu a capela de São Jerônimo, que deu nome ao lugar. O município mudou de nome várias vezes (Jataí, Araiporanga) até receber o nome São Jerônimo da Serra em 1951.",
         "cu": "O documento traz informações conflitantes sobre o município de origem em 1920 (Tibagi ou Tomazina).",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "São Pedro do Ivaí": [
@@ -17881,7 +17905,8 @@
         "nc": false,
         "tx": "O histórico conta que diretores da empresa A Junqueira & Cia. instalaram uma serraria no rio Ivaí para explorar madeira. Em 1950 abriram o loteamento Patrimônio do Ivaí, que atraiu colonos e posseiros. O nome junta o padroeiro São Pedro e o rio Ivaí. O município foi criado em 1954, separado de Jandaia do Sul, e instalado em 1955; tem também o distrito de Mariza, criado em 1978.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -17893,7 +17918,8 @@
         "u": "https://periodicos.uem.br/ojs/index.php/Geoinga/article/download/49297/751375140418",
         "nc": false,
         "cu": "São Pedro do Ivaí aparece só como um dos municípios atendidos por Jandaia do Sul.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -17940,7 +17966,8 @@
         "cu": "As datas de chegada dos pioneiros variam: o IBGE fala em 1915 a 1925; este artigo, em 1921.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -17968,7 +17995,8 @@
         "nc": false,
         "tx": "O histórico conta que trabalhadores chegaram à área de Três Bocas entre 1915 e 1925 e abriram trilhas na mata. Evaristo Camargo construiu uma capela a São Roque, e o distrito foi criado em 1930 com esse nome, ligado a Tibagi. Em 1943 passou a se chamar Tamarana; virou município em 1995, separado de Londrina, e foi instalado em 1997.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -18606,7 +18634,8 @@
         "tipo": "pesquisa",
         "pertinencia": "lugar",
         "escopo": "regiao",
-        "recorte": "Encantos dos Ipês (recorte regional com citação a São Jorge do Ivaí)"
+        "recorte": "Encantos dos Ipês (recorte regional com citação a São Jorge do Ivaí)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -18619,7 +18648,8 @@
         "nc": false,
         "tx": "O documento oficial conta que, em meados de 1946, Oswaldo Barbosa e Ibrahim Rodrigues compraram terras loteadas pela Companhia de Terras Norte do Paraná e começaram a vender lotes, com compradores vindos da Alta Sorocabana e da Paulista Velha, em São Paulo. O nome homenageia o padroeiro São Jorge; 'do Ivaí' foi acrescentado em 1971 (Lei estadual nº 6228) por causa do rio. O município foi criado em 1954, separado de Mandaguaçu, e tem também o distrito de Copacabana do Norte, criado em 1965.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -19591,7 +19621,8 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Norte do Paraná (sete cidades com bens tombados)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 5",
@@ -19605,7 +19636,8 @@
         "tx": "A dissertação da UEL analisa as vivências, relações socioculturais e ações políticas da população LGBTI+ em Londrina, discutindo disputas de espaço e cidadania no interior do Paraná.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       }
     ],
     "Céu Azul": [
@@ -19707,12 +19739,13 @@
         "tx": "O histórico do IBGE relata que, em 1924, o engenheiro civil Manoel Firmino de Almeida obteve do governo estadual a concessão de 50.000 hectares de terras devolutas onde se encontravam as ruínas da Redução de Santo Inácio Mini. Com pioneiros vindos da Alta Sorocabana (SP), fundou-se a Colônia Zacarias de Goes e o povoado de Santo Inácio, elevado a distrito em 1947 sob o nome de Redução de Santo Inácio, então pertencente a Jaguapitã.",
         "cu": "Menciona as ruínas da antiga Redução de Santo Inácio Mini: manter uso exclusivamente como leitura de contexto histórica e preservação patrimonial, sem estimular visitação livre sem mediação.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Almeida, André Martins de. O turismo como alternativa de desenvolvimento regional endógeno na região da AMUSEP (2007). UEM.",
@@ -19781,7 +19814,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que Atalaia foi projetada por Geraldo Brook, da Companhia de Terras Norte do Paraná, com início da colonização em janeiro de 1950 por famílias pioneiras, pertencendo inicialmente a Mandaguari e depois a Nova Esperança. O nome Atalaia foi atribuído pelo Departamento Topográfico dirigido por Wladimir Babkav em referência à posição geográfica elevada da sede, semelhante a um ponto de sentinela.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -20603,7 +20637,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que o projeto do patrimônio de Astorga foi elaborado em 8 de maio de 1945 pela Companhia de Melhoramentos Norte do Paraná em formato de triângulo, simbolizando a letra V pela vitória dos aliados na Segunda Guerra Mundial. O município foi criado em 1951 por desmembramento de Arapongas, instalado em 1952 e recebeu o nome em homenagem à cidade espanhola de Astorga.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -20974,7 +21009,8 @@
         "tx": "O artigo investiga o município de Jaboti, com menos de cinco mil habitantes, considerando sua inserção no processo de colonização e na rede urbana do Norte do Paraná. A pesquisa combinou levantamento documental e bibliográfico, coleta de dados municipais, trabalho de campo com questionários aplicados à população local e produção cartográfica.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -21001,7 +21037,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que Antônio José de Azevedo e João de Paula formaram um patrimônio doado a Nossa Senhora das Dores em terras da Fazenda Jaboticabal, adotando o nome Jaboti pela existência de outra cidade homônima. Distrito de Tomazina a partir de 1909 e elevado a município em 1929, foi extinto em 1934, anexado a Japira em 1951 e restabelecido como município autônomo em 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Juranda": [
@@ -21076,7 +21113,8 @@
         "nc": false,
         "tx": "O documento do IBGE narra que Mandaguaçu foi fundada pela Companhia de Terras Norte do Paraná a partir de 1944, atraindo moradores pela fertilidade das terras voltadas à lavoura cafeeira. Conhecida inicialmente como Vila Guaíra e Governador Lupion, foi elevada diretamente a município em 1951, com topônimo de origem indígena que significa \"abelha grande\".",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -21090,12 +21128,13 @@
         "tx": "A dissertação analisa a história de Mandaguari e sua inserção na colonização do Norte Novo pela Companhia de Terras Norte do Paraná. Ao ser emancipado de Apucarana em 1947, o município abrangia uma circunscrição de cerca de 14.000 km² que incluía o distrito de Guaíra (Mandaguaçu), além de Marialva, Maringá, Capelinha e Paranavaí.",
         "escopo": "regiao",
         "recorte": "Circunscrição histórica de Mandaguari (Norte Novo do Paraná)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Moraes, Eliene. Diagnóstico da gestão de resíduos sólidos urbanos de sete municípios da região metropolitana de Maringá - Paraná (2011). UEM.",
@@ -21135,7 +21174,8 @@
         "escopo": "regiao",
         "recorte": "Cinco municípios da região Norte do Estado do Paraná",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       }
     ],
     "Nova Aurora": [
@@ -21194,7 +21234,8 @@
         "tx": "A dissertação examina o desenvolvimento local em pequenos municípios da região Central do Paraná, articulando dados históricos e regionais da Emater ao estudo específico de Nova Tebas. O trabalho traça o perfil geoeconômico da cidade e analisa os aspectos econômicos, sociais e políticos de sua emancipação para compreender o processo de despovoamento rural e urbano.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -21221,7 +21262,8 @@
         "nc": false,
         "tx": "Originalmente criado como distrito de Bela Vista em 1957, subordinado a Pitanga, o território foi elevado à categoria de município com o nome de Nova Tebas pela lei estadual nº 8624, de 1987, e instalado em 1989. Em sua formação administrativa posterior, o município passou a ser constituído pelos distritos de Nova Tebas, Catuporanga e Poema.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Ortigueira": [
@@ -21572,7 +21614,8 @@
         "nc": false,
         "tx": "O histórico do IBGE aponta que, embora escassas as referências iniciais, os primeiros moradores dedicaram-se à agricultura e à pecuária, impulsionando o povoado então ligado a Guarapuava. O topônimo deriva do rio Turvo, situado próximo ao município. Turvo foi criado como distrito em 1980, elevado à categoria de município pela lei estadual nº 7576 de 12-05-1982 e instalado em 01-02-1983.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Antônio Olinto": [
@@ -21876,7 +21919,8 @@
         "nc": false,
         "tx": "De acordo com o IBGE, o município originou-se na década de 1920 em torno do patrimônio da primeira moradora, Maria Souza, que chegou com seu filho João de Souza a terras de propriedade do Conselheiro Francisco de Paula Mairinck. A povoação situada à margem esquerda de um pequeno riacho chamou-se Ribeirão do Patrimônio antes de receber o nome atual, crescendo com a chegada de diversas famílias pioneiras. O distrito foi criado em 1951 (então subordinado a Japira) e depois transferido para constituir Jaboti em 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -22154,7 +22198,7 @@
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Almeida, André Martins de. O turismo como alternativa de desenvolvimento regional endógeno na região da AMUSEP (2007). UEM.",
@@ -22208,7 +22252,8 @@
         "nc": false,
         "tx": "Em 1850, por iniciativa do Barão de Antonina, abriu-se uma picada até o Porto do Jataí, no Rio Tibagi, onde foi fundada em 1855 uma Colônia Militar com participação do sertanista Joaquim Francisco Lopes. O povoado tornou-se freguesia em 1872, passou a chamar-se Jataizinho em 1943 — derivação do vocábulo indígena Jataí — e firmou sua autonomia municipal em 1947.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -22223,7 +22268,8 @@
         "escopo": "regiao",
         "recorte": "Aglomeração Urbana de Londrina - PR (Londrina, Jataizinho, Ibiporã, Cambé e Rolândia)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -22366,7 +22412,8 @@
         "nc": false,
         "tx": "O município originou-se da chegada de pioneiros às margens do Rio Paranapanema em 1º de maio de 1915, formando depois em 1922 um núcleo colonial na barra do Tibagi com o Paranapanema. Atingidos por um surto de malária, os moradores recuaram para o ponto onde hoje está a sede municipal, alcançando autonomia política em 1951.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Quatro Pontes": [
@@ -22481,7 +22528,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que, em 1923, José Domingues Faustino partiu das margens do rio das Cinzas com familiares e companheiros, acampando perto da Fazenda Santa Rita em área primitivamente habitada por indígenas coroados. Antes denominado Espírito Santo do Pinhal e depois distrito de Pinhal (1938) e Laranjinha (1943) em Santo Antônio da Platina, o território tornou-se município de Ribeirão do Pinhal em referência ao ribeirão onde havia grande quantidade de pinheiros.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Rio Bonito do Iguaçu": [
@@ -22585,7 +22633,8 @@
         "escopo": "regiao",
         "recorte": "Mesorregião Norte Central paranaense (Microrregiões de Apucarana, Maringá e Londrina)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -22888,12 +22937,13 @@
         "nc": false,
         "tx": "Entre 1948 e 1950, aproveitando os acessos a Bela Vista do Paraíso e Centenário do Sul, o corretor de terras Izac Junqueira idealizou o povoado com terras das famílias Tonin, Cósimo, Volpato e Cavalheri para loteamento. O topônimo Miraselva originou-se da exclamação \"mira selva\" (\"olha a mata\") feita por um explorador de descendência espanhola ao avistar a floresta. Criada como distrito de Florestópolis em 1958, foi elevada a município em 15 de julho de 1960, inicialmente composta pelos distritos de Miraselva e Prado Ferreira.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Oguido, Vinícius. Gestão intermunicipal de resíduos sólidos urbanos em municípios de pequeno porte - estudo de caso do consórcio CIRES (2024). UEL.",
@@ -22979,7 +23029,8 @@
         "tx": "A dissertação analisa as transformações do bairro rural Ribeirão Vermelho, em Alvorada do Sul, desde sua colonização, destacando a convivência entre a agricultura camponesa tradicional e a ocupação recente por moradores urbanos em busca de terras de lazer. O trabalho examina a relação entre organização familiar e estratégias de reprodução social diante das mudanças produtivas e espaciais. Ao longo de 70 anos, o bairro foi impactado por eventos como a construção da Represa Capivara em 1975 e dois processos de parcelamento da terra por divisão de herança.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -22992,7 +23043,8 @@
         "nc": false,
         "tx": "O surgimento de Alvorada do Sul seguiu o processo de colonização do Norte do Paraná conduzido por companhias imobiliárias que dividiam glebas em lotes urbanos e datas rurais voltadas principalmente ao café. A firma Lima, Nogueira, Comercial e Exportadora, de Santos (SP), adquiriu vasta área de terras onde ficava a Fazenda Alvorada e estruturou o plano urbanístico do povoado, ocupado inicialmente por moradores vindos de São Paulo. Criado como distrito de Porecatu em 1947, o município alcançou autonomia em 1951.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23054,7 +23106,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Norte do Paraná (recorte regional com citação a Centenário do Sul)"
+        "recorte": "Norte do Paraná (recorte regional com citação a Centenário do Sul)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -23067,7 +23120,8 @@
         "nc": false,
         "tx": "Centenário do Sul teve origem na organização de um patrimônio por volta de 1943, com terras distribuídas em fazendas e pequenas datas pela Companhia de Terras Norte do Paraná. O nome Centenário deriva de um rio homônimo existente no território municipal. Criado como distrito de Jaguapitã em outubro de 1947, o núcleo foi elevado a município pela lei estadual nº 790, de 14 de novembro de 1951, e instalado em 14 de dezembro de 1952.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23124,7 +23178,8 @@
         "nc": false,
         "tx": "O povoamento de Congonhinhas iniciou-se em 1926, quando fundadores doaram nove alqueires à Mitra Diocesana no então município de São Jerônimo e ergueram uma capela de madeira dedicada a Nossa Senhora Aparecida. O nome do município deve-se à abundância da planta congonha, tradicionalmente usada pelos primeiros habitantes como substituta da erva-mate no chimarrão. Distrito criado em 1938, Congonhinhas recebeu a sede do município (então chamado Araiporanga) em 1945 e tornou-se município com esse nome enquanto Araiporanga passou a distrito.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23184,7 +23239,8 @@
         "tx": "A dissertação explora identidade e memória no município de Guaraci-PR por meio da análise de fotografias produzidas por Manoel Vieira de Lima, à luz da História Social. A pesquisa examina registros de estruturas urbanas, como construções e pontes, cenas do cotidiano em lojas e no cinema da cidade, além de retratos de famílias e moradores. Esses conjuntos fotográficos são tratados como fontes relevantes para a história social e cultural local.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 5",
@@ -23197,7 +23253,8 @@
         "nc": false,
         "tx": "O documento registra que o povoamento da área onde hoje está o município de Guaraci começou em 1945, com história vinculada à de Jaguapitã. Esse processo integrou o avanço do cultivo do café no norte do Paraná, marcado pela derrubada de matas e pelo loteamento de terras roxas para a criação de patrimônios que originaram novas cidades.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Itambaracá": [
@@ -23240,7 +23297,8 @@
         "nc": false,
         "tx": "De acordo com o IBGE, o centro urbano de Itambaracá foi fundado em 1922 por iniciativa da Prefeitura de Jacarezinho, inicialmente com o nome de Jaborandi, em uma gleba de 35 alqueires às margens do córrego Jaborandi. A fertilidade das terras e as reservas florestais atraíram moradores que impulsionaram a agricultura, a pecuária e a introdução da cultura do café.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23271,7 +23329,8 @@
         "tx": "O estudo investiga a reinserção de Jaguapitã-PR na rede urbana norte-paranaense por meio de sua especialização produtiva na fabricação industrial de mesas para bilhar. A pesquisa aborda a gênese do núcleo urbano nos aspectos econômico, social e político e mostra como iniciativas de agentes sociais locais, incluindo agricultores e filhos de agricultores, impulsionaram novas indústrias na cidade.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -23286,7 +23345,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Norte do Paraná (recorte regional com citação a Jaguapitã)"
+        "recorte": "Norte do Paraná (recorte regional com citação a Jaguapitã)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -23299,7 +23359,8 @@
         "nc": false,
         "tx": "O IBGE registra que a localidade recebeu em 1937 uma caravana de famílias, destacando-se as de Antonio Pinto e Izaltino Rodrigues, formando o Patrimônio São José dos Bandeirantes voltado ao cultivo de cereais e café. Elevada a distrito de Sertanópolis em 1943, Jaguapitã tornou-se município autônomo em 1947, com nome de origem indígena que significa onça pintada.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Lupionópolis": [
@@ -23329,7 +23390,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, a Empresa Imobiliária Aniz Abud & Cia. Ltda. obteve concessão de terras, demarcou os perímetros urbano e rural e construiu cerca de 30% das casas do povoado para venda facilitada aos moradores. Impulsionada pela cultura do café, a localidade cresceu rapidamente e foi elevada diretamente a município em 1951, desmembrada de Jaguapitã, recebendo o nome em homenagem ao governador Moysés Lupion.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23349,7 +23411,7 @@
       {
         "e": "Eixo 5",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Oguido, Vinícius. Gestão intermunicipal de resíduos sólidos urbanos em municípios de pequeno porte - estudo de caso do consórcio CIRES (2024). UEL.",
@@ -23492,7 +23554,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Nova América da Colina originou-se da expansão territorial, da agricultura e do povoamento liderado por pioneiros como Oberom França de Oliveira, Athaide Rosa de Lima, Eugênio Messa e Eurico Rocco, recebendo esse nome por situar-se no alto. Criado como distrito de São Sebastião da Amoreira em 1951, o município foi elevado pela lei estadual nº 4245, de 25 de julho de 1960, e instalado em 31 de outubro de 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -23507,7 +23570,8 @@
         "escopo": "regiao",
         "recorte": "Estado do Paraná (sete municípios periféricos com menos de cinco mil habitantes)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Nova Santa Bárbara": [
@@ -23524,7 +23588,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Norte do Paraná (recorte regional com citação a Nova Santa Bárbara)"
+        "recorte": "Norte do Paraná (recorte regional com citação a Nova Santa Bárbara)",
+        "sublinha": "Fé, patrimônio e natureza"
       },
       {
         "e": "Eixo 5",
@@ -23537,7 +23602,8 @@
         "nc": false,
         "tx": "A partir de 1940, a gleba Santa Bárbara Congonhas, conhecida como Água do Sabiá e adquirida majoritariamente pela família Couto de Camargo, passou a ser desmatada para a abertura da estrada estadual do Cerne, servindo de pouso para safristas de porcos e tropeiros. Em 1943 instalou-se o primeiro comércio, pertencente a José Kunisiki, e em 1947 o topógrafo Edson Gonçalves Palhano demarcou o loteamento, ano em que também foram erguidos o primeiro cruzeiro e celebrada a primeira missa. Com a conclusão da estrada em 1948, a localidade já apresentava feição urbana com seus primeiros moradores.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Novo Itacolomi": [
@@ -23612,7 +23678,8 @@
         "nc": false,
         "tx": "Em 1942, Antônio Rodrigues Paes doou um alqueire de terras em Rolândia para constituir o Patrimônio de Santo Antônio, onde a igreja matriz foi inaugurada no ano seguinte e surgiu um pequeno núcleo comercial. Elevada a distrito administrativo em 1954 com o nome de Pitangueiras — em referência ao rio homônimo e à abundância de pitangueiras —, a localidade cresceu com mutirões de casas populares estimulados pelo padre Cózimo Damiani, sendo desmembrada de Rolândia em 1990 e instalada em 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Salto do Itararé": [
@@ -23767,7 +23834,7 @@
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Distrito de Cruzeiro do Norte (Uraí)",
         "s": "pronto",
         "cr": "Oliveira, Cleuza Batista de. Produção familiar e formas de permanência no campo : distrito de Cruzeiro do Norte - Uraí/PR (2024). UEL.",
@@ -23995,7 +24062,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, os primeiros povoadores chegaram em 1942, vindos do Paraná, São Paulo e Minas Gerais, e em 1946 iniciou-se o loteamento em datas urbanas após a compra de 14 alqueires paulistas. O povoado tornou-se distrito de Astorga em 1953 e foi elevado a município pela lei estadual nº 2505, de 22 de novembro de 1955, com topônimo de origem tupi associado a \"Bom Lugar\" ou \"Onde há Muita Água\".",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24159,7 +24227,8 @@
         "tx": "O artigo analisa um mural instalado no espaço público de Ivatuba, tomado como expressão da história da população local e da região circunvizinha. Pelegrini examina o monumento artístico e fotografias de inaugurações de placas comemorativas como referências de memórias coletivas que buscam perpetuar um legado histórico comum a municípios do Paraná.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 5",
@@ -24172,7 +24241,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o povoamento de Ivatuba começou em 1949 por iniciativa de Primo Francisco Mazzucco e Estevão Grasso, com os primeiros moradores vindos de Santa Catarina em agosto daquele ano e a instalação da primeira cerâmica em 1951. O documento também destaca a conservação do solo na zona rural do Vale do Ivaí e a origem tupi-guarani do topônimo.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24204,7 +24274,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Encantos dos Ipês (recorte regional com citação a Jardim Olinda)"
+        "recorte": "Encantos dos Ipês (recorte regional com citação a Jardim Olinda)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -24232,7 +24303,8 @@
         "nc": false,
         "tx": "O histórico do IBGE informa que em 2 de setembro de 1952 o Dr. José de Almeida Leme do Prado Neto (Dr. Juca Prado), de Jaú (SP), recebeu título de terras na margem esquerda do rio Pirapó, parte da reserva Marcondes. Parte da área foi vendida a José Garcia Munhoz, cujos filhos iniciaram em 1956 o loteamento aprovado por Paranacity que deu origem a Jardim Olinda, seguido pela abertura da fazenda Pau Dalho em 1958.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24277,7 +24349,8 @@
         "nc": false,
         "tx": "O histórico do IBGE registra que o povoamento do Patrimônio de Santa Fé começou em 1949, com loteamento iniciado por Luiz Zaporoli e continuado pela Imobiliária Coressato & França, recebendo famílias vindas de São Paulo e Minas Gerais. A fertilidade da terra roxa favoreceu o rápido crescimento da localidade, baseada no cultivo de café e cereais, sendo seu nome ligado à inspiração católica dos fundadores. Elevado a distrito de Astorga em 1954, o núcleo tornou-se município em 1955 e foi instalado em 1956.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "cr": "Tânia Maria Fresca (UEL) e Léia Aparecida Veiga (UEM). \"Pequenas cidades e especializações funcionais: o caso de Santa Fé - PR\". Sociedade & Natureza, v. 23, n. 3, p. 387-395, 2011.",
@@ -24410,7 +24483,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Encantos dos Ipês (recorte regional com citação a Colorado)"
+        "recorte": "Encantos dos Ipês (recorte regional com citação a Colorado)",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -24423,7 +24497,8 @@
         "nc": false,
         "tx": "O documento do IBGE atribui a fundação de Colorado à Companhia Colonizadora Imobiliária Agrícola de Catanduva, com a chegada dos primeiros colonos em 1948, entre eles Antônio Roberto, os irmãos José e Rodolfo Consalter (serraria e olaria) e Hideu Tonossu (primeira casa comercial). Informa que o nome patrimônio de Colorado teria sido dado pela companhia por influência do estado norte-americano homônimo, que o município foi criado em 1954 desmembrado de Jaguapitã e que o distrito de Alto Alegre foi anexado em 1962.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24511,7 +24586,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o desbravamento da área de Doutor Camargo pela Companhia de Terras Norte do Paraná deu-se entre 1948 e 1950, em área de matas com peroba, cedro, canela, cajarana, ipês e pau-d'alho, onde pioneiros implantaram as primeiras lavouras de café. Em 1950 abriu-se a primeira estrada vicinal e começaram as vendas rurais, ocorrendo a fundação em 1951 com o início do traçado urbano em 10 de dezembro. O documento registra ainda a primeira venda de lote a Clemente Martins, que construiu a primeira residência e a Casa Avenida.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24597,7 +24673,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, a Companhia de Terras Norte do Paraná iniciou em 1947 um loteamento em terras então pertencentes a Mandaguari, fundando o Patrimônio de Floraí com pioneiros como João Lucas de Freitas, Paschoal Fagion e Matias Garcia. O núcleo passou a integrar Nova Esperança em 1951, tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 2512, de 28 de novembro de 1955, sendo instalado em 1956. O nome Floraí foi solicitado pelos primeiros moradores em razão da grande quantidade de flores silvestres na área.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Flórida": [
@@ -24626,7 +24703,8 @@
         "nc": false,
         "tx": "O histórico administrativo do IBGE registra que Flórida foi criada como distrito pela lei municipal nº 35, de 9 de novembro de 1955, subordinado ao município de Iguaraçu. Em 25 de julho de 1960, a lei estadual nº 4245 elevou o distrito à categoria de município, desmembrando-o de Iguaraçu. A instalação municipal ocorreu em 15 de dezembro de 1961, mantendo-se constituído apenas pelo distrito sede até a divisão territorial de 2007.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "cr": "Ricardo Massulo Albertin, Eliene Moraes, Generoso De Angelis Neto, Bruno Luiz Domingos De Angelis, Elida Corveloni e Frederico Fonseca da Silva. \"Diagnóstico da gestão dos resíduos sólidos urbanos do município de Flórida, Paraná\". Revista Agro@mbiente On-line, v. 4, n. 2, p. 118-125, 2010.",
@@ -24847,7 +24925,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Encantos dos Ipês (recorte regional com citação a Nova Esperança)"
+        "recorte": "Encantos dos Ipês (recorte regional com citação a Nova Esperança)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -24888,7 +24967,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, Nova Esperança está entre as cidades fundadas pela Companhia de Terras Norte do Paraná em uma região antes percorrida por tropeiros vindos de São Paulo e Mato Grosso rumo aos Campos de Guarapuava e Palmas. A construção de uma capela coberta com folhas de zinco às margens do rio Biguá deu origem ao nome Capelinha, onde o patrimônio começou a ser formado em 1946 com a chegada de José Xavier de Barros e esposa, que montaram uma hospedaria para tropeiros e boiadeiros. Com a instalação da primeira serraria pela família Fabrini em 1947 e rápido crescimento, o núcleo foi elevado diretamente a município cinco anos depois como Nova Esperança.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24917,7 +24997,8 @@
         "nc": false,
         "tx": "O documento do IBGE relata que a área de Ourizona pertenceu à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947, tendo sua colonização efetivada a partir de 1948 com a venda de terras a Nicolau Nasser e Hemergildo Calvo. Nasser adquiriu 300 alqueires na gleba Condor, implantou lavouras de café e deu à sua fazenda o nome Ourizona — unindo \"ouro\" e \"zona\" em alusão ao café como ouro verde —, passando a vender lotes urbanos e rurais. Na porção mais baixa, Hemergildo Calvo comprou 500 alqueires e associou-se mais tarde a Lázaro de Lima, doando os pioneiros terrenos para escolas, praças e estádio.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -24967,7 +25048,7 @@
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Monteiro, Daniela Carla. Inovação na unidade Paranacity - PR do grupo sucroenergético Santa Terezinha : impactos econômicos, sociais e ambientais (2024). UEL.",
@@ -24989,7 +25070,8 @@
         "nc": false,
         "tx": "O documento do IBGE registra que Paranacity originou-se em 1940 como patrimônio da Imobiliária Progresso Limitada, que demarcou 6.400 datas de terras e 200 chácaras e nomeou a localidade em homenagem a um sócio norte-americano. Elevado a distrito de Nova Esperança em 1953, o núcleo tornou-se município autônomo pela lei estadual nº 253, de 26 de novembro de 1954, inicialmente composto pelos distritos de Paranacity e Paranapoema.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Quinta do Sol": [
@@ -27929,7 +28011,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, o distrito de Laranjal foi criado pela lei estadual nº 5492, de 31 de janeiro de 1967, subordinado ao município de Palmital. Foi elevado à categoria de município pela lei estadual nº 9533, de 9 de janeiro de 1991, desmembrado de Palmital, e instalado oficialmente em 1º de janeiro de 1993.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -27958,7 +28041,8 @@
         "escopo": "regiao",
         "recorte": "Estado do Paraná (399 municípios)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Mato Rico": [
@@ -27973,7 +28057,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o histórico local registra a implantação do cemitério por volta de 1942, a construção da primeira escola por volta de 1945 e a chegada da família Dal Santo em 1952 para criação de suínos. A igreja católica foi erguida na década de 1950 e, em 1968, Luiz Bini adquiriu o armazém local junto à estrada principal, onde casas de madeira eram construídas sem delimitação formal de lotes. Por volta de 1975, a prefeitura de Pitanga contratou um agrimensor para elaborar o projeto de loteamento em chácaras ao longo da estrada principal.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -27988,7 +28073,8 @@
         "escopo": "regiao",
         "recorte": "Estado do Paraná (399 municípios)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -28003,7 +28089,8 @@
         "escopo": "regiao",
         "recorte": "Estado do Paraná (municípios periféricos)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Paula Freitas": [
@@ -29388,7 +29475,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná junto ao vale do rio Ivaí, quando pioneiros fundaram o patrimônio denominado Km 12 à margem da rodovia entre Mandaguari, Maringá e Campo Mourão. A partir de 1951, o loteamento urbano foi promovido por Fukumatsu Kimura e passou a chamar-se Floresta em homenagem a uma fazenda localizada em São Paulo.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -29462,7 +29550,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, a colonização de Itambé foi conduzida pela Companhia de Terras Norte do Paraná a partir do fim de 1946 e início de 1947, mediante pedido do pioneiro João Cortez Capel para abertura de um novo patrimônio. O traçado urbano desenvolveu-se junto às lavouras de café e cereais, atraindo famílias de diferentes regiões do país.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Munhoz de Melo": [
@@ -29505,7 +29594,8 @@
         "nc": false,
         "tx": "O histórico do IBGE aponta que Munhoz de Melo integrou originalmente o município de Astorga, desenvolvendo-se a partir do cultivo de café e cereais e do comércio de terras. Denominada inicialmente Interventor Manoel Ribas, a localidade foi emancipada diretamente como município em 1955 sob o nome de Interventor.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "cr": "Laiza Geovana Andreotti, Thalia Alves Ferreira, Gustavo Henrique Andrade da Cruz, Hélio Silveira e Francieli Sant'Ana Marcatto (UEM). \"Análise da cobertura pedológica da cabeceira de drenagem do Córrego Água Suíça, município de Munhoz de Melo, Paraná, Brasil\". Geoingá: Revista do Programa de Pós-Graduação em Geografia (PGE/UEM), v. 15, n. 2, p. 446-472, 2023.",
@@ -29548,7 +29638,8 @@
         "tx": "A pesquisa bibliográfica e de campo analisa o funcionamento do controle interno no setor de compras da administração municipal de Uniflor-PR. O estudo aborda as normas que regem licitações e contratos públicos e o papel do controle interno na fiscalização do cumprimento legal pelos órgãos municipais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -29561,7 +29652,8 @@
         "nc": false,
         "tx": "O histórico do IBGE explica que Uniflor originou-se por volta de 1950, quando a Companhia de Terras Norte do Paraná subdividiu lotes no interior de Mandaguari, na região do Norte Novo. Os primeiros moradores dedicaram-se à agricultura, transformando o café na principal riqueza inicial do povoado.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -29635,7 +29727,8 @@
         "tx": "O artigo reflete sobre a comunidade virtual Boa Ventura de São Roque é Assim no Facebook como um projeto de história pública voltado ao município paranaense. O estudo exploratório mostra a importância dessas iniciativas informais nas redes sociais para a circulação de memórias e narrativas históricas locais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 5",
@@ -29703,7 +29796,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que Campina do Simão foi criada como distrito do município de Guarapuava pela lei estadual n.º 4838, de 26 de fevereiro de 1964. Em 16 de novembro de 1995 foi elevada à categoria de município pela lei estadual n.º 11180, sendo instalada em 1.º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -29726,7 +29820,7 @@
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Zorzanello, Liamar Bonatti. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
@@ -29763,7 +29857,8 @@
         "tx": "O estudo analisa como a equipe gestora da prefeitura municipal de Goioxim organiza suas ações de Planejamento Estratégico e articula leis municipais ao desenvolvimento sustentável. A partir de análise documental das leis aprovadas em 22 anos de emancipação e entrevistas com sete participantes, observa-se concentração do planejamento nos setores financeiro e de planejamento.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -29776,7 +29871,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Goioxim figurava na década de 1930 como distrito de Juquiá, pertencente a Guarapuava, passando a denominar-se Goioxim pelo decreto-lei estadual n.º 199, de 30 de dezembro de 1943. Em 1982 o distrito foi transferido para o novo município de Cantagalo e posteriormente alcançou a emancipação municipal.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Marquinho": [
@@ -29835,7 +29931,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que a história de Marquinho começou com a demarcação das terras pelo índio Francisco Tororó entre o cemitério e o Rio Bonito, sendo o local habitado em 1899 na área de Marquinho Velho pela família Ribeiro e atendido por missas celebradas pelo padre Gino, vindo a cavalo de Virmond. Em 1942 foi fundada a atual sede do município, com a chegada de novos moradores.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -29951,7 +30048,8 @@
         "nc": false,
         "tx": "Ligada ao ciclo do café no norte do Paraná, Cafeara teve origem em área de 50.000 hectares concedida em 1937 ao engenheiro civil Manoel Firmino de Almeida no então território de Sertanópolis. Ali se formaram a Colônia Zacarias de Goes e o Patrimônio de Vila Guairacá, marcando-se em 2 de janeiro de 1947 o plantio do Cruzeiro em frente à capela de Santa Luzia, padroeira local.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Florestópolis": [
@@ -29980,7 +30078,8 @@
         "nc": false,
         "tx": "O povoamento da região iniciou-se em 1940 na bacia do Paranapanema sob impulso de Ricardo Lunardelli com lavouras de café, algodão, cana-de-açúcar e cereais, avançando após a fundação de Porecatu. Nesse processo, João Dias dos Reis loteou uma gleba de terras e vendeu datas para atividades agrícolas e pastoris, dando origem ao Patrimônio de Florestópolis.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30038,7 +30137,8 @@
         "nc": false,
         "tx": "O território de Leópolis começou a ser penetrado em 1926 por diversos desbravadores e teve o Patrimônio fundado em 1940 pela Companhia Agrícola Barboza, em área de terra roxa então pertencente a Cornélio Procópio. A gleba pertencia a Léo Barboza, que conduziu um projeto de colonização voltado à fixação das famílias por meio da pequena propriedade.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30094,7 +30194,8 @@
         "nc": false,
         "tx": "Os primeiros moradores de Nova Fátima estabeleceram-se em terras de Maria da Conceição de Carvalho Macedo, fundando a povoação de Divisora na divisa entre três fazendas. Em 1940, Antônio José Fogaça (Antônio da Luz) adquiriu e loteou 10 alqueires próximos ao povoado, fazendo a localidade ficar conhecida como Patrimônio da Luz.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30125,7 +30226,8 @@
         "tx": "O artigo analisa a Geografia Eleitoral e os fatores que influenciam a decisão do voto em eleições municipais de Santo Antônio do Paraíso, relacionando essas escolhas ao futuro das políticas públicas locais. A investigação combinou levantamento bibliográfico, aplicação de questionários com moradores do município e elaboração de mapas, tabelas e gráficos.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 5",
@@ -30138,7 +30240,8 @@
         "nc": false,
         "tx": "Em 1936, cinco famílias instalaram-se na região dedicando-se ao café e a cereais e formando um pequeno núcleo urbano. Em 1950, o proprietário João Gerardis mandou dividir e vender a gleba em lotes e datas pelo engenheiro Elias Daher e pelo agrimensor Eugênio Machado de Almeida, originando o patrimônio do dez.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30182,7 +30285,8 @@
         "nc": false,
         "tx": "A partir de Cornélio Procópio, colonizadores oriundos sobretudo de São Paulo e Minas Gerais estabeleceram-se no Sertão do Paranapanema por meio de plano acessível de venda de terras. Iniciado em 1945 em área originalmente coberta por densas florestas, o povoado de Sertaneja tornou-se distrito administrativo em 1947 e município em 1951.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30204,7 +30308,7 @@
       {
         "e": "Eixo 5",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Município de Sertanópolis",
         "s": "pronto",
         "cr": "Krüger, Cristiane do Rocio. Tecnificação e agronegócio : o caso de Sertanópolis/PR (2009). UEL.",
@@ -30227,7 +30331,8 @@
         "tx": "A pesquisa compara como as pequenas cidades de Sertanópolis e Jataizinho se articulam economicamente dentro da Região Metropolitana de Londrina. No caso de Sertanópolis, o estudo destaca a presença de atividades ligadas ao agronegócio da soja, do milho e do trigo, além de indústrias dos setores alimentício e confeccionista.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 5",
@@ -30254,7 +30359,8 @@
         "nc": false,
         "tx": "O povoamento iniciou-se em 1923 por famílias vindas de São Paulo sob o regime oficial de colonização do Decreto nº 1642 de 1916, que alcançaram o território pela Colônia de Primeiro de Maio em busca de terras férteis para o café. Criado distrito judiciário em 1927 no município de São Jerônimo, Sertanópolis foi elevado a município autônomo em 1929.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Abatiá": [
@@ -30284,7 +30390,8 @@
         "nc": false,
         "tx": "Em 1925, pioneiros como Antonio Maria, João Carvalho, Cândido Coelho, José Vicente Ramalheiro e Manoel José Pereira estabeleceram-se com suas famílias em Lageado, às margens do Rio Laranjinhas, originando Abatiá. A cultura do café foi a principal base econômica da localidade, elevada a distrito em 1938 sob o nome de Carvalhópolis e depois renomeada Lageado.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30343,7 +30450,8 @@
         "nc": false,
         "tx": "Segundo o histórico do IBGE, a área correspondente à Fazenda Dourada, Água do Barreiro e Barra do Jacaré pertencia à comarca de São José da Boa Vista e teve início em 1881 com a chegada da família mineira de José Pedro Lopes. Após questões de posse resolvidas e legalizadas em 1922 em favor dos posseiros, o local transformou-se em povoado em 1936 com a construção de uma capela.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Japira": [
@@ -30358,7 +30466,8 @@
         "nc": false,
         "tx": "O documento do IBGE registra que Japira foi criada como distrito subordinado a Tomazina em 19 de setembro de 1948 e elevada a município pela Lei Estadual nº 790, de 14 de novembro de 1951, com instalação em 9 de novembro de 1952. Na emancipação, o território incluía os distritos de Japira, Conselheiro Mairinck e Jaboti, tendo os dois últimos sido desmembrados em 1954 para formar novamente Jaboti.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30462,7 +30571,8 @@
         "tx": "O trabalho interdisciplinar relaciona música e Direito para propor alternativas extrajudiciais que ampliem a celeridade na resolução de conflitos e reduzam a demanda por processos judiciais. A pesquisa desenvolve um projeto de intervenção voltado a incluir a música no ambiente de negociação e mediação extrajudicial no tabelionato de notas e de protesto de títulos de Joaquim Távora.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Jundiaí do Sul": [
@@ -30492,7 +30602,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o distrito de Jundiaí foi criado em 19 de janeiro de 1937, subordinado a Santo Antônio da Platina, passando a se chamar Cinzas pelo decreto-lei de 30 de dezembro de 1943. Elevado a município de Cinzas pela Lei Estadual nº 2, de 10 de outubro de 1947, foi instalado em dezembro daquele ano e renomeado para Rio Cinzas em 1951.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30536,7 +30647,8 @@
         "nc": false,
         "tx": "O histórico do IBGE informa que os primeiros moradores de Quatiguá vieram de Minas Gerais e de São Paulo, quando a localidade pertencia à comarca de São José da Boa Vista e era conhecida como Chapada e Jaboticabal. A partir de 1903, com a chegada do fundador João Ferreira de Paiva e de outros pioneiros, iniciou-se o povoamento voltado ao plantio de café e cereais, antes da vinculação ao município de Tomazina criado em 1911.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
@@ -30579,7 +30691,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Santa Amélia teve origem em 1938, quando Ângelo Pavan adquiriu cerca de 2.800 alqueires no interior de Bandeirantes para formar um patrimônio com divisão e venda de lotes. Em 1939, uma caravana realizou a demarcação das terras, seguindo-se a instalação da primeira serraria por Abel Fernandes de Abreu e das primeiras casas comerciais.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 5",
