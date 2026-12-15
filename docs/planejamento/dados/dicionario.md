@@ -7,7 +7,7 @@
 
 1. **Fotografias fora do pacote:** as imagens possuem licenças próprias (Wikimedia Commons, domínio público ou cessões por escrito) e continuam disponíveis apenas com atribuição completa no `/atlas/` e em cada ficha.
 2. **Proteção de lugares sensíveis (`modoLeitura`, Regra 7):** terras indígenas, comunidades quilombolas, comunidades faxinalenses, sítios arqueológicos vulneráveis e áreas privadas restritas **não publicam latitude/longitude** em `lugares.csv` e **são totalmente omitidos** de `lugares.geojson`.
-3. **Obras acadêmicas não comerciais (`nc: true`):** metadados bibliográficos entram em `referencias.csv` com a coluna `uso_nao_comercial=sim` e aviso explícito preservando a licença não comercial da obra original.
+3. **Obras não comerciais (`nc: true`):** metadados bibliográficos entram em `referencias.csv` com a coluna `uso_nao_comercial=sim` e aviso explícito preservando a licença não comercial da obra original.
 
 ---
 
@@ -65,6 +65,7 @@
 | `prioridade` | `A` \| `B` \| `C` | Prioridade escolar. |
 | `linha_tematica` | string | Linha temática transversal. |
 | `escopo` | `municipio` \| `regiao` \| vazio | Escopo do estudo quando classificado (`municipio` ou `regiao`); vazio quando o escopo ainda não foi revisado (nunca assumido como `municipio`). |
+| `tipo` | `pesquisa` \| `dado_oficial` \| `poder_publico` \| `registro_inpi` \| `noticia` \| `editorial_institucional` \| `norma` | Classificação revisada da natureza da fonte (taxonomia fechada de 7 valores). |
 | `recorte` | string ou vazio | Nome da região estudada quando `escopo = regiao`. |
 | `credito` | string | Referência bibliográfica completa (autoria, título, ano, instituição). |
 | `url_fonte` | URL HTTPS ou vazio | Link direto do repositório acadêmico/fonte oficial. |

@@ -10,7 +10,7 @@ import {
   DEFINICAO_PESQUISA_REGIONAL_ES,
   totalCidadesRede,
 } from '../src/lib/segundoNivel.ts';
-import { chaveObraUnica, contarAcervo } from '../scripts/onda/integrar.mjs';
+import { TIPOS_OBRA, chaveObraUnica, contarAcervo } from '../scripts/onda/integrar.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -88,25 +88,44 @@ test('13b (guarda 1): contagens de rede-parana, eixos-escola e acervo-academico 
   assert.equal(acervo.totalObras, calculado.obras, 'acervo.totalObras diverge de contarAcervo');
   assert.equal(acervo.totalVinculos, calculado.vinculos, 'acervo.totalVinculos diverge de contarAcervo');
   assert.deepEqual(acervo.obrasPorSituacao, calculado.obrasPorSituacao, 'acervo.obrasPorSituacao diverge');
+  assert.deepEqual(acervo.obrasPorTipo, calculado.porTipo, 'acervo.obrasPorTipo diverge de contarAcervo.porTipo');
   const somaObrasSit = Object.values(calculado.obrasPorSituacao).reduce((a, b) => a + b, 0);
   assert.equal(somaObrasSit, calculado.obras, 'Partição disjunta obrasPorSituacao deve somar exatamente obras');
+  const somaPorTipo = Object.values(calculado.porTipo || {}).reduce((a, b) => a + b, 0);
+  assert.equal(somaPorTipo, calculado.obras, 'Partição porTipo deve somar exatamente obras');
   assert.ok(
     eixos.versao.includes(`${calculado.obras} obras`) && eixos.versao.includes(`${calculado.vinculos} vínculos`),
     `eixos-escola.versao desatualizado: ${eixos.versao}`,
   );
 
-  // Zero URL de captcha da UFRGS e zero conflito de nc entre vínculos da mesma obra
-  const porObra = new Map();
+  // Zero URL de captcha da UFRGS, 100% com tipo válido, zero conflito de nc ou tipo entre vínculos da mesma obra
+  const porObraNc = new Map();
+  const porObraTipo = new Map();
+  const tipoPorUrl = new Map();
   for (const [cid, lista] of Object.entries(eixos.porCidade)) {
     for (const it of lista) {
       assert.ok(!/error_pages\/captcha\.html/i.test(it.u || ''), `URL de captcha em ${cid}: ${it.u}`);
+      assert.ok(it.tipo && TIPOS_OBRA.has(it.tipo), `tipo ausente ou inválido em ${cid}: ${it.tipo} (${it.cr})`);
       const k = chaveObraUnica(it);
-      if (!porObra.has(k)) porObra.set(k, new Set());
-      porObra.get(k).add(Boolean(it.nc));
+      if (!porObraNc.has(k)) porObraNc.set(k, new Set());
+      porObraNc.get(k).add(Boolean(it.nc));
+      if (!porObraTipo.has(k)) porObraTipo.set(k, new Set());
+      porObraTipo.get(k).add(it.tipo);
+      if (it.u) tipoPorUrl.set(it.u, it.tipo);
     }
   }
-  for (const [k, ncs] of porObra) {
+  for (const [k, ncs] of porObraNc) {
     assert.equal(ncs.size, 1, `Conflito de licença nc na mesma obra (${k})`);
+  }
+  for (const [k, tipos] of porObraTipo) {
+    assert.equal(tipos.size, 1, `Conflito de tipo na mesma obra (${k}): ${[...tipos].join(', ')}`);
+  }
+
+  // Todos os destaques de acervo-academico.json devem ser tipo === 'pesquisa'
+  assert.ok(acervo.destaques.length > 0, 'acervo.destaques não pode estar vazio');
+  for (const d of acervo.destaques) {
+    const tipoDest = tipoPorUrl.get(d.url);
+    assert.equal(tipoDest, 'pesquisa', `Destaque não é pesquisa em acervo-academico.json: ${d.cidade} — ${d.titulo} (tipo=${tipoDest})`);
   }
 });
 
@@ -135,15 +154,8 @@ test('13b (guarda 2): proíbe números escritos à mão de obras/trabalhos e "14
 });
 
 test('13b (guarda 3): proíbe rótulos "referências universitárias" / "trabalhos acadêmicos" descrevendo o conjunto misto', () => {
-  // Exceções datadas (15/12/2026) — zeradas no PR M6c após criação do campo tipo.
-  const EXCECOES_ROTULOS_CONJUNTO = {
-    'src/components/PortfolioComturModal.ts': { max: 1, data: '2026-12-15', motivo: 'Levantamento Acadêmico — PR M6c' },
-    'scripts/dados-abertos.mjs': { max: 2, data: '2026-12-15', motivo: 'referências acadêmicas — PR M6c' },
-    'scripts/edicao.mjs': { max: 1, data: '2026-12-15', motivo: 'llms.txt referências acadêmicas — PR M6c' },
-    'scripts/hubs.mjs': { max: 10, data: '2026-12-15', motivo: 'hubs cidades/escola/sobre — PR M6c' },
-    'scripts/idiomas.mjs': { max: 5, data: '2026-12-15', motivo: 'EN/ES academic references e estudios universitarios — PR M6c' },
-    'scripts/seo-jsonld.mjs': { max: 2, data: '2026-12-15', motivo: 'JSON-LD EN/ES — PR M6c' },
-  };
+  // Zerado no PR M6c (15/12/2026): nenhuma exceção permitida.
+  const EXCECOES_ROTULOS_CONJUNTO = {};
 
   const RE_ROTULO =
     /(?:refer[êe]ncias\s+universit[áa]rias|trabalhos\s+acad[êe]micos|estudios\s+universitarios|refer[êe]ncias\s+acad[êe]micas|academic\s+references|referencias\s+acad[ée]micas|levantamento\s+acad[êe]mico)/gi;
@@ -203,4 +215,5 @@ test('13b (guarda 5): frase única de pesquisa regional e soma totalCidadesRede 
   const escola = fs.readFileSync(path.join(root, 'src/components/EscolaEixosModal.ts'), 'utf8');
   assert.ok(escola.includes('totalCidadesRede('), 'EscolaEixosModal deve exibir totalCidadesRede(REDE.resumo)');
   assert.ok(escola.includes('DEFINICAO_PESQUISA_REGIONAL'), 'EscolaEixosModal deve usar DEFINICAO_PESQUISA_REGIONAL');
+  assert.ok(!escola.includes('detectarTipoCredito'), 'Heurística detectarTipoCredito removida no PR M6c não pode voltar');
 });

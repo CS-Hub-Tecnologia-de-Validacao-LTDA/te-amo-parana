@@ -61,8 +61,8 @@ const UI = {
     lugarSiteOficial: 'Official website ↗',
     lugarComoChegar: 'Directions (Google Maps) ↗',
     lugarModoLeitura: 'Reading & research only. This entry does not indicate open visitation and publishes no GPS route.',
-    lugarEstudosTitulo: 'Academic references (original Portuguese titles)',
-    lugarEstudosNota: 'Titles and author names below remain in their original Portuguese source form (free translation note: academic studies about this municipality and region cataloged for non-commercial educational use).',
+    lugarEstudosTitulo: 'References & research (original Portuguese titles)',
+    lugarEstudosNota: 'Titles and author names below remain in their original Portuguese source form (free translation note: research studies and public references about this municipality and region cataloged for non-commercial educational use).',
     lugarFonte: 'Open source ↗',
     lugarCorrigir: 'Suggest a correction by email',
     lugarVersaoPt: 'Read full Portuguese entry →',
@@ -128,8 +128,8 @@ const UI = {
     lugarSiteOficial: 'Sitio oficial ↗',
     lugarComoChegar: 'Cómo llegar (Google Maps) ↗',
     lugarModoLeitura: 'Solo lectura e investigación. Esta ficha no indica acceso libre ni publica ruta GPS.',
-    lugarEstudosTitulo: 'Referencias académicas (títulos originales en portugués)',
-    lugarEstudosNota: 'Los títulos y nombres de autores se mantienen en portugués tal como en la fuente original (nota de traducción libre: estudios universitarios sobre el municipio y la región catalogados para uso educativo no comercial).',
+    lugarEstudosTitulo: 'Referencias e investigaciones (títulos originales en portugués)',
+    lugarEstudosNota: 'Los títulos y nombres de autores se mantienen en portugués tal como en la fuente original (nota de traducción libre: investigaciones y fuentes públicas sobre el municipio y la región catalogadas para uso educativo no comercial).',
     lugarFonte: 'Consultar fuente ↗',
     lugarCorrigir: 'Sugerir corrección por correo',
     lugarVersaoPt: 'Leer ficha completa en portugués →',
@@ -360,6 +360,7 @@ export async function gerarPaginasIdiomas({
   const totalFotosAbertas = fotos.size;
   const totalObras = eixosEscola.resumoContagens.obras;
   const totalVinculos = eixosEscola.resumoContagens.vinculos;
+  const totalPesquisas = eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0;
   let totalGeradas = 0;
 
   for (const lang of ['en', 'es']) {
@@ -469,8 +470,8 @@ export async function gerarPaginasIdiomas({
       const cidadesMapa = redeParana.resumo.cidadesNoMapa;
       const textoSobre1Dinamico =
         lang === 'en'
-          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities (${cidadesPrincipais} with dedicated research and ${cidadesRegionais} through regional research; ${cidadesMapa} with mapped places), ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalObras.toLocaleString('en-US')} distinct works (${totalVinculos.toLocaleString('en-US')} city links) in academic references for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_EN}`
-          : `La edición completa en portugués reúne ${totalCidadesRede} municipios (${cidadesPrincipais} con investigación propia y ${cidadesRegionais} mediante investigación regional; ${cidadesMapa} con lugares en el mapa), ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalObras.toLocaleString('es-ES')} obras distintas (${totalVinculos.toLocaleString('es-ES')} vínculos por ciudad) en referencias académicas para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_ES}`;
+          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities (${cidadesPrincipais} with dedicated research and ${cidadesRegionais} through regional research; ${cidadesMapa} with mapped places), ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalObras.toLocaleString('en-US')} distinct references (${totalPesquisas.toLocaleString('en-US')} research studies and other public sources; ${totalVinculos.toLocaleString('en-US')} city links) for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_EN}`
+          : `La edición completa en portugués reúne ${totalCidadesRede} municipios (${cidadesPrincipais} con investigación propia y ${cidadesRegionais} mediante investigación regional; ${cidadesMapa} con lugares en el mapa), ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalObras.toLocaleString('es-ES')} referencias distintas (${totalPesquisas.toLocaleString('es-ES')} investigaciones y otras fuentes públicas; ${totalVinculos.toLocaleString('es-ES')} vínculos por ciudad) para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_ES}`;
       const textoSobre3Dinamico =
         lang === 'en'
           ? `This English edition presents ${idsFichas.length} priority places (including Foz do Iguaçu, Curitiba, Coast, and Campos Gerais) and ${idsRotas.length} statewide routes. Original Portuguese titles, author names, and official citations are preserved as in the source.`

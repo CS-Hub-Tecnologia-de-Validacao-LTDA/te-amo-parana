@@ -160,8 +160,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const descBase = regional
       ? `${cid.nome} (PR): o que as pesquisas sobre a região contam (${estudos.length} referências) no ${reg.nomeCurto}, território ${cid.territorio}.`
       : semLugar
-        ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências acadêmicas no ${reg.nomeCurto}, território ${cid.territorio}.`
-        : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
+        ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências no ${reg.nomeCurto}, território ${cid.territorio}.`
+        : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências` : ''}.`;
     const desc = textoLeitura && textoLeitura.length >= 80
       ? `${cid.nome} (PR): ${textoLeitura}`
       : descBase;
@@ -186,8 +186,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       : '';
 
     const blocoEstudos = estudos.length
-      ? `<section aria-label="Acervo acadêmico educativo de ${h(cid.nome)}">
-          <h2>Acervo acadêmico e leitura escolar (${estudos.length} referências)</h2>
+      ? `<section aria-label="Acervo educativo de ${h(cid.nome)}">
+          <h2>Acervo de referências e leitura escolar (${estudos.length} referências)</h2>
           <p>Seleção catalogada para uso exclusivamente educativo e não comercial, sem venda, anúncio ou patrocinador. Itens em conferência exibem apenas a referência bibliográfica até a conclusão da leitura.</p>
           <ul class="hub-lista">
             ${estudosPublicaveis.slice(0, 12).map(it => `<li>
@@ -208,7 +208,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
-        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'registro em modo leitura' : 'registros em modo leitura'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar registrado' : 'lugares registrados'} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
+        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'registro em modo leitura' : 'registros em modo leitura'}${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar registrado' : 'lugares registrados'} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS.`}</p>
         <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
@@ -435,16 +435,18 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const capa = fotos.get('cwb-passeio-1900') || fotos.get('pg-buraco-padre-cach');
     const totalObras = eixosEscola.resumoContagens.obras;
     const totalVinculos = eixosEscola.resumoContagens.vinculos;
+    const totalPesquisas = eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0;
     const totalObrasBr = totalObras.toLocaleString('pt-BR');
     const totalVinculosBr = totalVinculos.toLocaleString('pt-BR');
-    const desc = `Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e ${totalObras} trabalhos acadêmicos.`;
+    const totalPesquisasBr = totalPesquisas.toLocaleString('pt-BR');
+    const desc = `Materiais gratuitos para escolas do Paraná (ODS 4): 9 sequências didáticas, 10 aulas com fotos, 5 folhas do 4º ano, PDFs imprimíveis e ${totalObras} referências (${totalPesquisas} pesquisas e outras fontes públicas).`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
         <span class="hub-selo">Educação Pública · ODS 4 · Uso Não Comercial</span>
         <h1>Para a escola: o Paraná em aula</h1>
-        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalObrasBr} referências universitárias (${totalVinculosBr} vínculos por cidade) organizadas por município — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
+        <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalObrasBr} referências (${totalPesquisasBr} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${totalVinculosBr} vínculos por cidade) organizadas por município — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
           <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
@@ -492,9 +494,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section data-turismo-na-escola aria-label="Material complementar público estadual">
         <h2>Material complementar: Turismo na Escola (SETU-PR)</h2>
-        <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências acadêmicas do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener noreferrer">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
+        <p>Professoras e professores da rede estadual podem usar as fichas municipais, as 10 aulas com fotografias e as referências do Te Amo Paraná em complemento ao programa oficial <strong>Turismo na Escola</strong>, instituído pelo Decreto Estadual nº 12.550/2026 pela Secretaria do Turismo do Paraná (SETU), que oferece Caderno do Professor, Cartilha do Aluno e curso online gratuito na Escola de Gestão (<a href="https://www.ead.pr.gov.br/course/view.php?id=3203" target="_blank" rel="noopener noreferrer">Curso Turismo na Escola — Escola de Gestão PR ↗</a>). O Te Amo Paraná é um atlas independente e gratuito mantido pela NCS, sem vínculo formal ou institucional com a SETU.</p>
       </section>
-      <section aria-label="${totalObras} trabalhos acadêmicos por cidade">
+      <section aria-label="${totalObras} referências por cidade">
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <p>${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-rodape-links">
@@ -664,7 +666,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.obras.toLocaleString('pt-BR')} obras (${eixosEscola.resumoContagens.vinculos.toLocaleString('pt-BR')} vínculos por cidade) em trabalhos acadêmicos para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.obras.toLocaleString('pt-BR')} referências (${(eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosEscola.resumoContagens.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>
@@ -860,7 +862,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h1>Dados abertos do Te Amo Paraná</h1>
         <p class="hub-lead">Planilhas CSV e camada geográfica GeoJSON geradas automaticamente no build a partir dos mesmos arquivos do site, sob licença <a href="${h(dadosAbertos.licencaUrl)}" target="_blank" rel="noopener noreferrer">Creative Commons Atribuição 4.0 (CC BY 4.0) ↗</a>, para escolas, universidades, jornalistas e gestores públicos.</p>
         <div class="hub-aviso" role="note">
-          <strong>Regras éticas e exceções de licença:</strong> (1) As fotografias possuem licenças próprias (Wikimedia Commons, domínio público ou cessões por escrito) e <strong>não</strong> entram neste pacote. (2) Lugares em <em>modo leitura</em> (terras indígenas, quilombos, faxinais, sítios arqueológicos e áreas privadas restritas) <strong>não</strong> levam coordenadas no CSV e não aparecem no GeoJSON. (3) Obras acadêmicas marcadas como não comerciais preservam essa restrição na coluna <code>uso_nao_comercial</code>.
+          <strong>Regras éticas e exceções de licença:</strong> (1) As fotografias possuem licenças próprias (Wikimedia Commons, domínio público ou cessões por escrito) e <strong>não</strong> entram neste pacote. (2) Lugares em <em>modo leitura</em> (terras indígenas, quilombos, faxinais, sítios arqueológicos e áreas privadas restritas) <strong>não</strong> levam coordenadas no CSV e não aparecem no GeoJSON. (3) Obras marcadas como não comerciais preservam essa restrição na coluna <code>uso_nao_comercial</code>.
         </div>
       </header>
       <section aria-label="Arquivos para baixar">

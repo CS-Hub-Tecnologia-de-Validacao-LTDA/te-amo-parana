@@ -146,24 +146,24 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
           cidade: 'Abatiá',
           leitura_cidade: 'Segundo o IBGE, o município foi emancipado em 1947.',
           trabalhos: [
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE. Abatiá (s.d.).', u: 'https://biblioteca.ibge.gov.br/1.pdf', nc: false, tx: 'Resumo IBGE 1.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE. Censo Abatiá (2022).', u: 'https://cidades.ibge.gov.br/2', nc: false, tx: 'Resumo IBGE 2.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Abatiá (s.d.).', u: 'https://biblioteca.ibge.gov.br/1.pdf', nc: false, tx: 'Resumo IBGE 1.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Censo Abatiá (2022).', u: 'https://cidades.ibge.gov.br/2', nc: false, tx: 'Resumo IBGE 2.' },
           ],
         },
         {
           cidade: 'Agudos do Sul',
           leitura_cidade: 'Estudo com auditoria da prefeitura local.',
           trabalhos: [
-            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', cr: 'Autor X (2020). UFPR.', u: 'https://ufpr.br/1', nc: false, tx: 'Texto.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/1', nc: false, tx: 'Texto.' },
+            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'pesquisa', cr: 'Autor X (2020). UFPR.', u: 'https://ufpr.br/1', nc: false, tx: 'Texto.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/1', nc: false, tx: 'Texto.' },
           ],
         },
         {
           cidade: 'Ampére',
           leitura_cidade: 'Segundo Autor Y, a cidade cresceu no sudoeste.',
           trabalhos: [
-            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', cr: 'Autor Y (2021).', u: 'https://www.parana.pr.gov.br/proibido', nc: false, tx: 'Texto.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/2', nc: false, tx: 'Texto.' },
+            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'pesquisa', cr: 'Autor Y (2021).', u: 'https://www.parana.pr.gov.br/proibido', nc: false, tx: 'Texto.' },
+            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/2', nc: false, tx: 'Texto.' },
           ],
         },
       ],
@@ -184,6 +184,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               p: 'A',
               l: 'Trabalho e ferrovia',
               s: 'pronto',
+              tipo: 'pesquisa',
               escopo: 'regiao',
               recorte: 'Norte Pioneiro do Paraná',
               cr: 'Silva. Cafeicultura no Norte Pioneiro (2020). UEL.',
@@ -196,6 +197,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               p: 'B',
               l: 'Patrimônio e cidade',
               s: 'pronto',
+              tipo: 'pesquisa',
               escopo: 'regiao',
               recorte: 'Microrregião de Cornélio Procópio',
               cr: 'Souza. Formação urbana no Norte Pioneiro (2019). UENP.',
@@ -208,6 +210,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               p: 'C',
               l: 'Patrimônio e cidade',
               s: 'conferir',
+              tipo: 'pesquisa',
               cr: 'Outro registro em conferência (2018).',
               u: 'https://example.org/conf',
               nc: false,
@@ -239,6 +242,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               p: 'A',
               l: 'Patrimônio e cidade',
               s: 'pronto',
+              tipo: 'pesquisa',
               escopo: 'municipio',
               cr: 'Oliveira. História escolar de Abatiá (2023). UEL.',
               u: 'https://repositorio.uel.br/abatia',
@@ -249,6 +253,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               p: 'C',
               l: 'Patrimônio e cidade',
               s: 'pronto',
+              tipo: 'dado_oficial',
               escopo: 'municipio',
               cr: 'IBGE. Abatiá (PR): histórico (s.d.). Biblioteca do IBGE.',
               u: 'https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf',
@@ -305,6 +310,21 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
   );
   assert.equal(badTipo.ok, false);
   assert.ok(badTipo.erros.some((e) => e.includes('tipo inválido')));
+
+  const semTipo = normalizarTrabalho(
+    {
+      p: 'A',
+      l: 'Patrimônio e cidade',
+      s: 'pronto',
+      cr: 'Autor Z (2024).',
+      u: 'https://example.org/z',
+      nc: false,
+      tx: 'Resumo.',
+    },
+    1,
+  );
+  assert.equal(semTipo.ok, false);
+  assert.ok(semTipo.erros.some((e) => e.includes('tipo inválido ou ausente')));
 
   const cont = contarAcervo({
     CidadeA: [
