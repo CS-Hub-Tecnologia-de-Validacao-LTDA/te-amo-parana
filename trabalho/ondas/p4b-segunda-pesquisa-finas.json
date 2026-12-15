@@ -1,0 +1,440 @@
+{
+  "data": "2026-12-15",
+  "lote": "P4b (2a pesquisa propria em cidades finas — prioridade Mapa do Turismo 2026 e sem reserva regional)",
+  "regraBuscaD10": "Maximo de 6 buscas por municipio (UEPG, Unespar, UEM, Unioeste, Unicentro, Crossref); todas as 43 obras novas tiveram resumo/PDF lido ao vivo (Regra 1), sem homonimos e sem duplicatas.",
+  "incluidosPesquisa": 43,
+  "adiadosDesbloqueados": 4,
+  "adiadosRestantesParaLote5": 18,
+  "obras": [
+    {
+      "municipio": "Altamira do Paraná",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/559",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "a partir das narrativas e experiências dos alunos do 9º ano A e de alunos de turmas do Ensino Médio do Colégio Estadual Altamira do Paraná",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Barbosa Ferraz",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/139",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "In Barbosa Ferraz (PR), the Parque Verde Vida is the main public space for leisure and sports in the city, and it stands out for its active use, which can be observed daily.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Boa Vista da Aparecida",
+      "url": "https://periodicos.univel.br/ojs/index.php/rebeis/article/view/430",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "A pesquisa visa compreender as características urbanas de Boa Vista da Aparecida, e a sua relação com a região metropolitana de Cascavel (RMCVEL)",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Campina Grande do Sul",
+      "url": "https://revistas.ufpr.br/floresta/article/view/33612",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "O objetivo deste estudo foi caracterizar a composição florística e estrutural de um trecho de Floresta Altomontana na Serra do Capivari, Campina Grande do Sul.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Campo Magro",
+      "url": "https://revistas.ufpr.br/extensao/article/view/59674",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "Arborização, saneamento e ambiente urbano",
+      "trecho": "Este trabalho teve como objetivo realizar um diagnóstico da situação da coleta, acondicionamento e disposição final dos resíduos sólidos domiciliares do município de Campo Magro",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Cruzeiro do Iguaçu",
+      "url": "https://periodicos.ufba.br/index.php/cmbio/article/view/33860",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Saúde coletiva e território",
+      "trecho": "o presente trabalho teve por objetivo analisar os dados epidemiológicos dos casos de araneísmo notificados nosanos de 2014 e 2015 no município de Cruzeiro do Iguaçu-Paraná.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Douradina",
+      "url": "https://periodicos.ufpe.br/revistas/index.php/rbgfe/article/view/232787",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "O objetivo do presente estudo é realizar a elaboração das cartas de suscetibilidade e potencialidade à erosão laminar, do município de Douradina-PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Ivatuba",
+      "url": "https://seer.unisc.br/index.php/agora/article/view/15159",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Memória coletiva e história local",
+      "trecho": "No presente artigo, é apresentada uma análise sobre esta publicação buscando compreender a construção de alguns discursos sobre a memória coletiva de Ivatuba",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Jardim Olinda",
+      "url": "https://ime.events/iii-conasf/pdf/54057",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Saúde coletiva e território",
+      "trecho": "A adoção do pré-natal compartilhado em Jardim Olinda tem proporcionado um acompanhamento mais seguro das gestantes, minimizando falhas na estratificação de risco",
+      "secao": "Discussão (p. 3)"
+    },
+    {
+      "municipio": "Juranda",
+      "url": "https://periodicos.ufsm.br/geografia/article/view/53300",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "Thus, this research aims at analyzing the squares in the small town of Juranda-PR, highlighting the functionality of such public spaces.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Quedas do Iguaçu",
+      "url": "https://doi.org/10.1590/s1676-06032011000100011",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "Nesse trabalho é feita a caracterização florística e estrutural de três áreas de vegetação nativa, localizadas em Quedas do Iguaçu, sudoeste do Paraná, na bacia do rio Iguaçu.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Santa Isabel do Ivaí",
+      "url": "https://www.ovid.com/jnls/pidj/abstract/10.1097/inf.0000000000001614~ocular-lesions-in-congenital-toxoplasmosis-in-santa-isabel?redirectionsource=fulltextview",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Saúde coletiva e território",
+      "trecho": "13 years after toxoplasmosis outbreak in Santa Isabel do Ivaí, and current seroprevalence of this zoonosis in pregnant women.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "São Pedro do Ivaí",
+      "url": "https://rsdjournal.org/index.php/rsd/article/view/49125",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Saúde coletiva e território",
+      "trecho": "in stool samples from children aged 1 to 3 years, enrolled in a CMEI in the municipality of São Pedro do Ivaí- PR.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Saudade do Iguaçu",
+      "url": "https://revistas.unipar.br/index.php/veterinaria/article/view/7277",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "Objetivou-se realizar um levantamento da avifauna presente em uma propriedade rural do município de Saudade do Iguaçu, Sudoeste do Paraná.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Tijucas do Sul",
+      "url": "https://periodicos.pucpr.br/estudosdebiologia/article/view/22738",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "A Serra do Cabral, município de Tijucas do Sul, Paraná (25º57’S - 49º15’W), localiza-se no primeiro planalto Paranaense, sendo caracterizada por um ecótone",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Tomazina",
+      "url": "https://ri.uepg.br/handle/123456789/2892",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "povos-originarios",
+      "sublinha": "",
+      "trecho": "linguistic representations and attitudes - about languages and cultures present in the community - and (re) construction of indigenous identity on the Guarani village Pinhalzinho, Tomazina, Paraná",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Vera Cruz do Oeste",
+      "url": "https://revistas.unipar.br/index.php/empresarial/article/view/7062",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "devido ao setor primário possuir maior participação na economia de Vera Cruz do Oeste, com atividades relacionadas à agropecuária",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Arapongas",
+      "url": "https://ri.uepg.br/handle/123456789/4861",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "memoria-conflitos",
+      "sublinha": "",
+      "trecho": "This work is a study of a case using as research verbal histories of Dorcelina Folador Nesting inhabitants lives’, in the city of Arapongas, North of Paraná",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Catanduvas",
+      "url": "https://ojs.uel.br/revistas/uel/index.php/Geographia/article/view/18285",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História militar — Revolução de 1924",
+      "trecho": "guerra de trincheiras na localidade denominada Catanduvas, antigo distrito de Guarapuava, hoje município de Catanduvas.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Colorado",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/281",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Cultura popular e Festa do Peão",
+      "trecho": "A pesquisa foi realizada na cidade de Colorado-PR, que sedia esse evento desde 1974, sendo considerada a Capital do Rodeio do Paraná",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Conselheiro Mairinck",
+      "url": "https://periodicos.ufsm.br/experiencia/article/view/65064",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "Este artigo tem como objetivo principal compreender a educação ambiental a partir de uma atividade de extensão na Operação Rondon 2017, no município de Conselheiro Mairinck (PR).",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Cruz Machado",
+      "url": "https://revistas.ufpr.br/revistax/article/view/76803",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "imigracoes-migracoes",
+      "sublinha": "",
+      "trecho": "O presente trabalho objetiva analisar acusticamente as fricativas [ʐ ʂ ʃ ʒ ɕ ʑ] do polonês falado na comunidade do Rio do Banho, Cruz Machado-PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Engenheiro Beltrão",
+      "url": "https://doi.org/10.1590/s0101-90742007000200014",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "Esta pesquisa de história ambiental se limita ao município de Engenheiro Beltrão, Paraná, no período de 1948, início da colonização dirigida, até 1970.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Florestópolis",
+      "url": "https://doi.org/10.1590/s0103-20032013000300001",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "conhecer os anseios, as perspectivas de futuro e a realidade em que vivem os jovens rurais moradores do assentamento Florestan Fernandes, localizado no município de Florestópolis (PR)",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Guairaçá",
+      "url": "https://repositorio.uem.br/jspui/handle/1/8975",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "professores/pedagogos que lecionam Geografia nos anos iniciais do ensino fundamental da educação básica, tomando, como um estudo de caso, a realidade do pequeno município de Guairaçá PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Itaúna do Sul",
+      "url": "https://periodicos.ufsm.br/index.php/geografia/article/view/7339",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "O município de Itaúna do Sul, localizado no noroeste do estado do Paraná, durante aproximadamente cinqüenta anos sofreu inúmeras transformações nem seu território.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Ivaí",
+      "url": "https://ri.uepg.br/handle/123456789/6067",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "Este estudo analisou a influência percebida dos projetos esportivos de futebol na trajetória escolar e social de adolescentes do município de Ivaí-PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Janiópolis",
+      "url": "https://ocs.ige.unicamp.br/ojs/sbgfa/pt_BR/article/view/2266",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "A pesquisa teve como objetivo a construção de um conjunto de mapas temáticos e outros produtos cartográficos representando a dinâmica da paisagem da bacia hidrográfica do rio Riozinho.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Jataizinho",
+      "url": "https://ojs.uel.br/revistas/uel/index.php/semagrarias/article/view/11889",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Saúde coletiva e território",
+      "trecho": "O objetivo deste trabalho foi determinar a prevalência de anticorpos antileptospiras em 653 cães de 369 domicílios distribuídos na área urbana do município de Jataizinho, PR",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Jesuítas",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/532",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Religiosidade católica, toponímia e memória local",
+      "trecho": "A pesquisa busca investigar as influências da religião católica na fundação, desenvolvimento e constituição identitária do município de Jesuítas, localizado na região oeste do Paraná.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Lidianópolis",
+      "url": "https://revistas.uepg.br/index.php/tel/pt_BR/article/view/22010",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "O artigo analisou os impactos das transformações no campo e nas formas de produção agrícola. O recorte espacial é o município de Lidianópolis, localizado no centro-norte do Paraná.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Moreira Sales",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/187",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "closing 36 schools located in the rural area of the municipality, highlighting the points that led to this phenomenon and the permanence of the last rural school in Moreira Sales/PR.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Nova Esperança",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/717",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "documental analysis of the closed rural schools of the municipality of Nova Esperança, of the 44 rural schools that existed, 42 were closed.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Rebouças",
+      "url": "https://ri.uepg.br/handle/123456789/6017",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "Benzedeiras, Lei Municipal nº 1401/2010 e ofício tradicional de saúde popular",
+      "trecho": "O presente artigo, tem como objetivo analisar a mobilização social que resultou na Lei n.º 1401/2010 ou Lei das Benzedeiras, do município de Rebouças/PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Rio Azul",
+      "url": "https://ri.uepg.br/handle/123456789/4450",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "the municipality of Rio Azul has been chosen to understand the formation and dynamics of rural environments through their communities.",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Santa Cecília do Pavão",
+      "url": "https://ojs.observatoriolatinoamericano.com/ojs/index.php/olel/article/view/11905",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "memoria-conflitos",
+      "sublinha": "",
+      "trecho": "Este estudo analisa o papel da contabilidade pública na promoção da transparência governamental no município de Santa Cecília do Pavão, localizado no estado do Paraná",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "São João do Triunfo",
+      "url": "https://ri.uepg.br/handle/123456789/1527",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "o trabalho teve como objetivo principal compreender a territorialização da fumicultura a partir da agricultura familiar em São João do Triunfo- PR.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "São Pedro do Iguaçu",
+      "url": "https://revistas.ufpr.br/rber/article/view/36916",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "natureza-aguas",
+      "sublinha": "",
+      "trecho": "a Salubridade do município de São Pedro do Iguaçu – PR, o qual apresentou ISA no valor de 79,58 sendo considerado salubre.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Tamboara",
+      "url": "https://repositorio.uem.br/jspui/handle/1/6350",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "o presente estudo tem por objetivo analisar o trabalho das cortadoras de cana-de-açúcar no Município de Tamboara, identificando como essas mulheres desenvolvem o serviço no corte de cana",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Teixeira Soares",
+      "url": "https://ri.uepg.br/handle/123456789/651",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "trata da produção de leite do município de Teixeira\r\nSoares-PR, desenvolvido no período de novembro de 2007 a outubro\r\nde 2008, através do Programa UNIVERSIDADE SEM FRONTEIRAS/SETI.",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Terra Boa",
+      "url": "https://repositorio.unespar.edu.br/handle/123456789/267",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "patrimonio-fe",
+      "sublinha": "História urbana, espaços públicos e planejamento",
+      "trecho": "Results show that the center of Terra Boa is constituted by the axes formed by Brasil Avenue and its adjacent streets, being the locus of the main business establishments and specialized services",
+      "secao": "Abstract"
+    },
+    {
+      "municipio": "Tuneiras do Oeste",
+      "url": "https://revistas.usp.br/agraria/pt_BR/article/view/89",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "sabores-saberes",
+      "sublinha": "",
+      "trecho": "Este trabalho se propõe a caracterizar o Bairro Concórdia, no município de Tuneiras do Oeste, noroeste do Paraná, sul do Brasil, demonstrando como a produção cafeeira determinou a caracterização",
+      "secao": "Resumo"
+    },
+    {
+      "municipio": "Uniflor",
+      "url": "https://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd/article/view/487",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "linha": "educacao-escola",
+      "sublinha": "",
+      "trecho": "O objetivo da pesquisa foi analisar a concepção dos alunos do Ensino Médio de uma instituição pública do município de Uniflor sobre Educação Ambiental",
+      "secao": "Resumo"
+    }
+  ]
+}

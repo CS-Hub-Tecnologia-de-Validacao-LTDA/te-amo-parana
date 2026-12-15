@@ -5,15 +5,15 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Indicador | Valor |
 |---|---:|
 | Cidades na rede (principais + regionais) | **381** (357 + 24) |
-| Referências distintas (obras) / `tipo=pesquisa` | **1926** (**1529** pesquisas) |
-| Vínculos obra×cidade em `eixos-escola.json` | **2157** (4 em recortes regionais) |
+| Referências distintas (obras) / `tipo=pesquisa` | **1969** (**1572** pesquisas) |
+| Vínculos obra×cidade em `eixos-escola.json` | **2200** (4 em recortes regionais) |
 | Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
-| Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **65** (**56** sem reserva) |
-| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **123** (**134** por `tipo=pesquisa`) |
-| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **250** vínculos (**42** cidades finas; 38 sem `pertinencia`) |
+| Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **53** (**38** sem reserva) |
+| Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **92** (**105** por `tipo=pesquisa`) |
+| Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **257** vínculos (**31** cidades finas; 38 sem `pertinencia`) |
 | Valores distintos de linha temática no acervo | **9** |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **5** / 0 |
-| `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **129** |
+| `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **149** |
 | Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **155** |
 | Links a trocar ou ausentes — total / `pronto` (Lista 03) | **7** (0 `pronto`) |
 | Ocorrências de gênero adivinhado em `leituras-cidades.json` / `eixos-escola.json` (Lista 04) | **0** / **0** |

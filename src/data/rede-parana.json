@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108,
-    "trabalhos": 1926,
-    "vinculos": 2157,
-    "pronto": 1344,
-    "pesquisas": 1529,
-    "obrasPronto": 1267
+    "trabalhos": 1969,
+    "vinculos": 2200,
+    "pronto": 1387,
+    "pesquisas": 1572,
+    "obrasPronto": 1310
   },
   "eixos": [
     {
@@ -646,7 +646,7 @@
       "eixo": 2,
       "territorio": "Campos Gerais",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Jaguariaíva",
@@ -695,7 +695,7 @@
       "eixo": 2,
       "territorio": "Campos Gerais",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Sengés",
@@ -765,7 +765,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Araruna",
@@ -779,7 +779,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Boa Esperança",
@@ -814,7 +814,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Fênix",
@@ -842,14 +842,14 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Juranda",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Luiziana",
@@ -870,7 +870,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Nova Cantu",
@@ -913,7 +913,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Ubiratã",
@@ -949,7 +949,7 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "General Carneiro",
@@ -1054,21 +1054,21 @@
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Rio Azul",
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Teixeira Soares",
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Ângulo",
@@ -1096,7 +1096,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Doutor Camargo",
@@ -1153,14 +1153,14 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Jardim Olinda",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Lobato",
@@ -1217,7 +1217,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Ourizona",
@@ -1273,7 +1273,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Boa Ventura de São Roque",
@@ -1372,7 +1372,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": true,
-      "trabalhos": 11
+      "trabalhos": 12
     },
     {
       "nome": "Assaí",
@@ -1428,7 +1428,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Guaraci",
@@ -1456,7 +1456,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Leópolis",
@@ -1564,7 +1564,7 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Santo Antônio do Paraíso",
@@ -1670,7 +1670,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Cornélio Procópio",
@@ -1805,7 +1805,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": true,
-      "trabalhos": 8
+      "trabalhos": 9
     },
     {
       "nome": "Apucarana",
@@ -1826,7 +1826,7 @@
       "eixo": 5,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Céu Azul",
@@ -2001,7 +2001,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Braganey",
@@ -2043,7 +2043,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Corbélia",
@@ -2107,7 +2107,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Lindoeste",
@@ -2163,14 +2163,14 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "São Pedro do Iguaçu",
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Toledo",
@@ -2198,7 +2198,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Ampére",
@@ -2293,7 +2293,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 6
+      "trabalhos": 7
     },
     {
       "nome": "Dois Vizinhos",
@@ -2496,7 +2496,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Sulina",
@@ -2566,7 +2566,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Campo do Tenente",
@@ -2580,7 +2580,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Cerro Azul",
@@ -2692,7 +2692,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Tunas do Paraná",
@@ -2720,7 +2720,7 @@
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Inajá",
@@ -2784,7 +2784,7 @@
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Terra Rica",
@@ -2840,7 +2840,7 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Esperança Nova",
@@ -2991,7 +2991,7 @@
       "eixo": 8,
       "territorio": "Cinturão Verde",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Diamante do Norte",
@@ -3005,7 +3005,7 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Loanda",
@@ -3054,7 +3054,7 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Santa Mônica",
@@ -3174,7 +3174,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Lunardelli",

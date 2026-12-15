@@ -170,10 +170,10 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
   const { resumo } = analisarQualidade({ dataDir: 'src/data' });
   assert.equal(resumo.cidadesRede, 381);
   assert.equal(resumo.nresDistintosLimpos, 32);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 65);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 134);
-  assert.equal(resumo.cidadesFinasSemReservaRegional, 56);
-  assert.equal(resumo.obras, 1926);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 53);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 105);
+  assert.equal(resumo.cidadesFinasSemReservaRegional, 38);
+  assert.equal(resumo.obras, 1969);
 
   const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-qual-'));
   try {
