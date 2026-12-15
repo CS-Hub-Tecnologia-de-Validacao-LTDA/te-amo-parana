@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 2008 obras (2239 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 2019 obras (2250 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2239,
+    "vinculos": 2250,
     "vinculosRecorte": 4,
-    "obras": 2008,
-    "pronto": 1408,
+    "obras": 2019,
+    "pronto": 1419,
     "restricao": 10,
     "complementar": 612,
     "conferir": 209,
-    "priA": 1021,
-    "nc": 232,
+    "priA": 1032,
+    "nc": 233,
     "obrasPorSituacao": {
-      "pronto": 1334,
+      "pronto": 1345,
       "restricao": 10,
       "complementar": 482,
       "conferir": 182
     },
-    "obrasPriA": 959,
-    "obrasNc": 209,
+    "obrasPriA": 970,
+    "obrasNc": 210,
     "porTipo": {
-      "pesquisa": 1615,
+      "pesquisa": 1626,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -21549,6 +21549,21 @@
       },
       {
         "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Gestão pública e políticas sociais",
+        "pt": "Agricultura familiar e crédito rural — Salgado Filho (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Diego Luiz Risso. O papel do PRONAF no desenvolvimento rural no município de Salgado Filho - PR (2014). Universidade Tecnológica Federal do Paraná (UTFPR), campus Dois Vizinhos, Bacharelado em Zootecnia.",
+        "u": "https://repositorio.utfpr.edu.br/jspui/handle/1/11191",
+        "nc": false,
+        "tx": "O estudo avalia os resultados do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) junto a 20 famílias de agricultores associadas desde 2008 à cooperativa de crédito CRESOL em Salgado Filho (PR). A partir de levantamento bibliográfico e questionários em campo (registrando 18 financiamentos ativos entre R$ 7 mil e R$ 300 mil e apenas um estabelecimento gerenciado por jovem), analisa se o crédito rural atua como instrumento de desenvolvimento local e permanência no campo ou se gera riscos de endividamento.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "Sede de Salgado Filho e antigos distritos desmembrados de Barracão",
@@ -21637,6 +21652,20 @@
       }
     ],
     "São João": [
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "Estabelecimentos leiteiros familiares — São João (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Elianara Carvalho da Silva. A pecuária leiteira de São João – PR: um estudo das relações campo-indústria (2008). Universidade Estadual de Londrina (UEL), Programa de Pós-Graduação em Geografia, Meio Ambiente e Desenvolvimento, dissertação de mestrado.",
+        "u": "https://repositorio.uel.br/handle/123456789/11831",
+        "nc": false,
+        "tx": "A dissertação investiga as relações entre agricultores familiares produtores de leite e a indústria de laticínios no município de São João (PR), por meio de pesquisa de campo com 27 agricultores familiares e levantamento das políticas públicas do setor. Mostra que o leite assegura renda mensal que ajuda a conter o êxodo rural e que, embora as empresas diferenciem produtores por volume e produtividade em desvantagem dos menores, a Cooperativa de Leite de Agricultores Familiares (CLAF) amenizou assimetrias na comercialização.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
       {
         "e": "Eixo 6",
         "p": "A",
@@ -21964,6 +21993,21 @@
         "tx": "A dissertação analisa os impactos da Prova Paraná, avaliação diagnóstica em larga escala criada pela SEED em 2019, em escolas das redes municipal e estadual de Cantagalo. Apoiada em pesquisa documental, bibliográfica e de campo com questionários aplicados a professores e equipes gestoras, Savaris investiga o papel dessa avaliação na construção da qualidade da educação no município.",
         "escopo": "municipio",
         "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "Unidade Básica de Saúde Sede — Cantagalo (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodrigo Francisco da Silva. Intervenção para a cessação do tabagismo na comunidade de Cantagalo - Paraná (2020). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/78354",
+        "nc": false,
+        "tx": "O trabalho de conclusão de especialização analisa o elevado índice de tabagismo entre a população idosa de Cantagalo (PR), associado a casos oncológicos e a três das cinco principais causas de morte no município segundo dados do DataSUS. Voltado à população atendida na Unidade Básica de Saúde Sede, o plano de intervenção mobilizou equipe multiprofissional (medicina, enfermagem, fisioterapia, odontologia, farmácia, nutrição e psicologia) e realizou o primeiro grupo antitabagismo com 20 participantes na Secretaria Municipal de Saúde entre novembro de 2019 e março de 2020, interrompido pela pandemia de COVID-19.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
       },
       {
@@ -26223,6 +26267,35 @@
       {
         "e": "Eixo 6",
         "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Bruna Caroline Bratti e Fernando Rodrigo Treco. \"Levantamento da avifauna presente em propriedade particular no município de Saudade do Iguaçu, Paraná\". Arquivos de Ciências Veterinárias e Zoologia da UNIPAR, v. 23, n. 1cont, 2020.",
+        "u": "https://revistas.unipar.br/index.php/veterinaria/article/view/7277",
+        "nc": false,
+        "tx": "O estudo realiza o primeiro levantamento científico da avifauna em Saudade do Iguaçu, em área rural na Linha Biguá com fragmentos de mata secundária, registrando 31 espécies de aves distribuídas em 20 famílias e 10 ordens.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Memória coletiva e cultura popular",
+        "pt": "Comunidades rurais e espaços de convivência — Saudade do Iguaçu (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Celí Maziero; Cristiane Maria Tonetto Godoy; José Ricardo da Rocha Campos; Nilvania Aparecida de Mello. O lazer como fator de permanência e reprodução social no meio rural: estudo do município de Saudade do Iguaçu, PR (2019). Interações (Campo Grande, UCDB), v. 20, n. 2, p. 509-522.",
+        "u": "https://interacoes.ucdb.br/interacoes/article/view/1763",
+        "nc": false,
+        "tx": "O artigo analisa como as práticas de lazer e sociabilidade comunitária influenciam a qualidade de vida e a permanência das famílias no meio rural de Saudade do Iguaçu (PR), a partir de entrevistas semiestruturadas com 26 agricultores. Registra que o lazer local se apoia no convívio familiar e comunitário — visitas a vizinhos, festas, celebrações religiosas, futebol, cancha de bocha e salão comunitário — e discute a conservação desses espaços diante do êxodo juvenil e da sucessão rural.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -26246,20 +26319,6 @@
         "tx": "O documento do IBGE relata que a ocupação de Saudade do Iguaçu começou em 1954 com a abertura de uma picada pela BRAVIACO S.A. até um pequeno planalto, atraindo colonos do Rio Grande do Sul e de Santa Catarina que plantavam feijão e milho e criavam suínos. Criado em 1992 por desmembramento de Chopinzinho, o município abriga a usina hidrelétrica de Salto Santiago e relaciona seu nome ao rio Iguaçu, descrito no texto quanto à sua formação e curso.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "A",
-        "linha": "natureza-aguas",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Bruna Caroline Bratti e Fernando Rodrigo Treco. \"Levantamento da avifauna presente em propriedade particular no município de Saudade do Iguaçu, Paraná\". Arquivos de Ciências Veterinárias e Zoologia da UNIPAR, v. 23, n. 1cont, 2020.",
-        "u": "https://revistas.unipar.br/index.php/veterinaria/article/view/7277",
-        "nc": false,
-        "tx": "O estudo realiza o primeiro levantamento científico da avifauna em Saudade do Iguaçu, em área rural na Linha Biguá com fragmentos de mata secundária, registrando 31 espécies de aves distribuídas em 20 famílias e 10 ordens.",
-        "escopo": "municipio",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
       }
     ],
     "Serranópolis do Iguaçu": [
@@ -26479,6 +26538,22 @@
         "tx": "A tese investiga as crenças e atitudes linguísticas de descendentes de poloneses moradores de Virmond, município cuja população é formada essencialmente por descendentes desse grupo étnico. O objetivo principal é identificar como o contato entre o polonês e o português moldou essas atitudes ao longo do tempo. A pesquisa relaciona os processos de estigmatização e de valorização da língua às transformações de papel social, de status linguístico e de práticas políticas locais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Arquitetura e patrimônio cultural",
+        "pt": "Memória da Colônia Amola Faca e cultura polonesa — Virmond (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ana Paula Palinski. Centro de cultura polonesa em Virmond - PR (2023). Universidade Tecnológica Federal do Paraná (UTFPR), campus Curitiba, Bacharelado em Arquitetura e Urbanismo.",
+        "u": "https://repositorio.utfpr.edu.br/jspui/handle/1/36007",
+        "nc": true,
+        "us": "Licença CC BY-NC 4.0 (uso não comercial com crédito)",
+        "tx": "O trabalho de conclusão de curso investiga a herança cultural e arquitetônica da imigração polonesa em Virmond (PR), retomando a formação histórica da antiga Colônia Amola Faca até a constituição do município. A partir do perfil populacional local, de referências da arquitetura polonesa no Brasil e da análise da área de intervenção, formula diretrizes projetuais para um Centro de Cultura Polonesa voltado ao acesso à cultura, ao lazer e ao potencial turístico local.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
       },
       {
@@ -27535,6 +27610,34 @@
         "linha": "educacao-escola",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
+        "cr": "Kunrath, Mirian Maria. A proposta pedagógica da casa familiar rural de Porto Barreiro e o ensino na área de linguagens. Analecta, v. 13, n. 1, p. 49-65, 2012/2014.",
+        "u": "https://revistas.unicentro.br/index.php/analecta/article/download/3281/2338",
+        "nc": false,
+        "tx": "O artigo analisa o histórico, os fundamentos pedagógicos e os documentos escolares da Casa Familiar Rural de Porto Barreiro, enfocando o regime de alternância e a organização do ensino na área de Linguagens com análise documental e questionários.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "Comunidade Linha Gonçalves — Porto Barreiro (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Jorge Gonsalves de Oliveira. Os desafios da formação, da organização e da produção agroecológica em face do modelo agrário brasileiro: um estudo com pequenos agricultores organizados no município de Porto Barreiro, Paraná (2008). Universidade Federal do Paraná (UFPR), Especialização em Educação do Campo.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/83742",
+        "nc": false,
+        "tx": "A monografia analisa a organização comunitária e os desafios da transição agroecológica entre pequenos agricultores familiares da comunidade Linha Gonçalves, no município de Porto Barreiro (PR). Contextualizando a formação agrária regional e os impactos da Revolução Verde no Centro-Oeste paranaense, levanta cultivos, custos de produção leiteira e práticas coletivas de planejamento familiar articuladas à Educação do Campo.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
         "cr": "Krug, Carbone Bruno Schmidt. Ensino dos números racionais comparando medidas de unidade (2015). UTFPR.",
         "u": "https://repositorio.utfpr.edu.br/handle/1/1697",
         "nc": false,
@@ -27584,20 +27687,6 @@
         "tx": "O estudo analisa o Território Cantuquiriguaçu, incluído no Programa Territórios da Cidadania em 2009 por apresentar baixos indicadores de desenvolvimento no Paraná, e o papel do campus da UFFS de Laranjeiras do Sul. A pesquisa lista Porto Barreiro entre os vinte municípios integrantes desse território e discute como parte da população ainda permanece à margem das ações de desenvolvimento regional.",
         "escopo": "regiao",
         "recorte": "Território Cantuquiriguaçu",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "A",
-        "linha": "educacao-escola",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Kunrath, Mirian Maria. A proposta pedagógica da casa familiar rural de Porto Barreiro e o ensino na área de linguagens. Analecta, v. 13, n. 1, p. 49-65, 2012/2014.",
-        "u": "https://revistas.unicentro.br/index.php/analecta/article/download/3281/2338",
-        "nc": false,
-        "tx": "O artigo analisa o histórico, os fundamentos pedagógicos e os documentos escolares da Casa Familiar Rural de Porto Barreiro, enfocando o regime de alternância e a organização do ensino na área de Linguagens com análise documental e questionários.",
-        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -30106,6 +30195,21 @@
       {
         "e": "Eixo 5",
         "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "Unidade Básica de Saúde — Marquinho (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Lucas Vinicius Oliveira Alves de Lara. Roda de conversa como estratégia terapêutica para tratamento da depressão na terceira idade (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/71017",
+        "nc": false,
+        "tx": "O plano de intervenção aplicado na comunidade de Marquinho (PR) investiga o diagnóstico e o acompanhamento de episódios depressivos e ansiedade generalizada em idosos atendidos na atenção básica. Em duas rodas de conversa realizadas em junho com 33 e 46 participantes (total de 79 idosos), aplicou-se a Escala de Depressão Geriátrica: 35 participantes alcançaram pontuação igual ou superior a 5 e foram encaminhados a consultas individuais na Unidade Básica de Saúde.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
         "linha": "memoria-conflitos",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -32334,15 +32438,18 @@
       },
       {
         "e": "Eixo 6",
-        "p": "B",
-        "linha": "sabores-saberes",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "conferir",
-        "cr": "Hermann, Nícolas Eduardo Barbieri. Avaliação da influência da adubação foliar à base de água de xisto, através de técnicas de sensoriamento remoto, na cultura do milho (2020). UTFPR.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "Atenção básica e prevenção em saúde — Foz do Jordão (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Nayara Pravato Maziero. Educação em saúde para prevenção de câncer colo uterino no município de Foz do Jordão-PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/70898",
         "nc": false,
+        "tx": "O plano de intervenção baseado em pesquisa-ação promove ações de educação em saúde para prevenção e rastreio precoce do câncer do colo do útero no município de Foz do Jordão (PR). Em parceria com a equipe da atenção básica e organizações religiosas locais, realiza palestras e rodas de conversa voltadas a mulheres de 25 a 64 anos para esclarecer sobre o exame preventivo e ampliar o acolhimento e a flexibilidade de atendimento no posto de saúde.",
+        "tipo": "pesquisa",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 6",
@@ -32357,6 +32464,18 @@
         "escopo": "municipio",
         "tipo": "dado_oficial",
         "sublinha": "História local e formação municipal"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "B",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "Hermann, Nícolas Eduardo Barbieri. Avaliação da influência da adubação foliar à base de água de xisto, através de técnicas de sensoriamento remoto, na cultura do milho (2020). UTFPR.",
+        "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_988f38fbe51e8e56b4a1e262b8a33020",
+        "nc": false,
+        "escopo": "municipio",
+        "tipo": "pesquisa"
       }
     ],
     "Honório Serpa": [
@@ -32555,6 +32674,21 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "Secretaria Municipal de Saúde — Pérola d'Oeste (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Jannice Adriana Tomasi. Síndrome de Burnout: um estudo de caso com profissionais da secretaria de saúde no município de Pérola D'Oeste – PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Perícia Médica.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/65480",
+        "nc": false,
+        "tx": "O estudo de caso avalia indícios da Síndrome de Burnout entre trabalhadores da Secretaria Municipal de Saúde de Pérola d'Oeste (PR), contextualizando o funcionamento local dos serviços e a ausência de hospital municipal. A partir de 13 questionários voluntários baseados no Maslach Burnout Inventory (MBI), identifica níveis expressivos de esgotamento emocional e despersonalização (100% com pontuação alta em despersonalização) coexistindo com alta percepção de realização profissional.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       }
     ],
     "Pinhal de São Bento": [
@@ -32649,6 +32783,20 @@
       },
       {
         "e": "Eixo 6",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "Comunidade rural Santa Luzia — Reserva do Iguaçu (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Matheus Ochiov. Dinâmica agrária da comunidade Santa Luzia, município de Reserva do Iguaçu-PR: perspectivas para permanência no campo (2020). Universidade Federal da Fronteira Sul (UFFS), campus Laranjeiras do Sul, Licenciatura em Educação do Campo.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/4175",
+        "nc": false,
+        "tx": "O trabalho de conclusão de curso analisa a formação fundiária e a dinâmica agrária da comunidade rural Santa Luzia, em Reserva do Iguaçu (PR), combinando histórico regional do Centro-Sul paranaense e pesquisa de campo. Identifica dois grupos de moradores — pequenos e médios proprietários com maior estabilidade socioeconômica e famílias sem terra residentes em pequenos lotes na sede comunitária — e examina como o acesso à terra e a políticas públicas condiciona o trabalho e a permanência no campo.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
         "p": "C",
         "linha": "educacao-escola",
         "pt": "leitura de contexto (sem ponto no mapa)",
@@ -32688,6 +32836,21 @@
         "tx": "O estudo avaliou a eficácia de suplementos prebióticos derivados de parede celular de leveduras na sobrevivência e no crescimento de tilápias-do-nilo (Oreochromis niloticus) como alternativa para sistemas de cultivo com maior densidade. O experimento foi instalado na comunidade Linha Surubí, no município de Sulina, utilizando 12 tanques-rede de 1 m³ e dois aeradores para manutenção do oxigênio dissolvido.",
         "escopo": "municipio",
         "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "pt": "Unidade Básica de Saúde Terezinha de Albuquerque — Sulina (leitura de contexto, sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Bruna Rafaela de Jesus Vicario. Qualificação da atenção prestada a família e ao idoso fragilizado na UBS Terezinha Albuquerque em Sulina/PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/70338",
+        "nc": false,
+        "tx": "O projeto de intervenção busca qualificar o cuidado à pessoa idosa fragilizada e às famílias cuidadoras na área de abrangência da Unidade Básica de Saúde Terezinha de Albuquerque, em Sulina (PR). Envolve o mapeamento dos idosos de risco, a atualização dos registros clínicos, a implantação da carteira do idoso, atendimento multiprofissional (medicina, enfermagem, odontologia, nutrição, psicologia e fisioterapia) e palestras e rodas de conversa com cuidadores.",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
         "pertinencia": "lugar"
       }
     ]

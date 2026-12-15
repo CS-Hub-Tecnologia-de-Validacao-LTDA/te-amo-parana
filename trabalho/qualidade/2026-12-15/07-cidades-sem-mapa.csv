@@ -37,7 +37,10 @@ Quedas do Iguaçu,principal,6,Riquezas do Oeste,4,sim,não
 Vera Cruz do Oeste,principal,6,Riquezas do Oeste,4,sim,não
 Honório Serpa,principal,6,Vales do Iguaçu,4,sim,não
 Nova Prata do Iguaçu,principal,6,Vales do Iguaçu,4,sim,não
+Salgado Filho,principal,6,Vales do Iguaçu,4,sim,não
 Santa Izabel do Oeste,principal,6,Vales do Iguaçu,4,sim,não
+São João,principal,6,Vales do Iguaçu,4,sim,não
+Saudade do Iguaçu,principal,6,Vales do Iguaçu,4,sim,não
 Verê,principal,6,Vales do Iguaçu,4,sim,não
 Campina Grande do Sul,principal,7,Rotas do Pinhão,4,sim,não
 Alto Paraíso,principal,8,Caminho das Águas,4,sim,não
@@ -62,9 +65,7 @@ Pinhalão,principal,5,Norte Pioneiro,3,sim,não
 Iguatu,principal,6,Riquezas do Oeste,3,sim,não
 Nova Aurora,principal,6,Riquezas do Oeste,3,sim,não
 Renascença,principal,6,Vales do Iguaçu,3,sim,não
-Salgado Filho,principal,6,Vales do Iguaçu,3,sim,não
-São João,principal,6,Vales do Iguaçu,3,sim,não
-Saudade do Iguaçu,principal,6,Vales do Iguaçu,3,sim,não
+Sulina,principal,6,Vales do Iguaçu,3,sim,não
 Balsa Nova,principal,7,Rotas do Pinhão,3,sim,não
 Campo do Tenente,regional,7,Rotas do Pinhão,3,sim,não
 Rio Branco do Sul,principal,7,Rotas do Pinhão,3,sim,não
@@ -76,12 +77,13 @@ Kaloré,principal,9,Vale do Ivaí,3,sim,não
 Rio Bom,regional,9,Vale do Ivaí,3,sim,não
 Rosário do Ivaí,principal,9,Vale do Ivaí,3,sim,não
 Bom Jesus do Sul,regional,6,Vales do Iguaçu,2,sim,não
-Sulina,principal,6,Vales do Iguaçu,2,sim,não
 Quitandinha,principal,7,Rotas do Pinhão,2,sim,não
 Pérola,regional,8,Caminho das Águas,2,sim,não
 Rebouças,principal,4,Terra dos Pinheirais,6,não,não
 Teixeira Soares,principal,4,Terra dos Pinheirais,6,não,não
+Marquinho,principal,5,"Entre Matas, Morros e Rios",6,não,não
 Jataizinho,principal,5,Norte do Paraná,6,não,não
+Porto Barreiro,principal,6,Vales do Iguaçu,6,não,não
 Jussara,principal,8,Cinturão Verde,6,não,não
 São Tomé,principal,8,Cinturão Verde,6,não,não
 Terra Boa,principal,3,"Ecoaventuras, Histórias e Sabores",5,não,não
@@ -89,7 +91,7 @@ Porto Vitória,principal,4,Sul do Paraná,5,não,não
 Inácio Martins,principal,4,Terra dos Pinheirais,5,não,não
 Rio Azul,principal,4,Terra dos Pinheirais,5,não,não
 Nova Esperança,principal,5,Encantos dos Ipês,5,não,não
-Marquinho,principal,5,"Entre Matas, Morros e Rios",5,não,não
+Cantagalo,principal,5,"Entre Matas, Morros e Rios",5,não,não
 Alvorada do Sul,principal,5,Norte do Paraná,5,não,não
 Bela Vista do Paraíso,principal,5,Norte do Paraná,5,não,não
 Congonhinhas,principal,5,Norte do Paraná,5,não,não
@@ -106,7 +108,6 @@ Candói,principal,6,Vales do Iguaçu,5,não,não
 Enéas Marques,principal,6,Vales do Iguaçu,5,não,não
 Flor da Serra do Sul,principal,6,Vales do Iguaçu,5,não,não
 Itapejara d'Oeste,principal,6,Vales do Iguaçu,5,não,não
-Porto Barreiro,principal,6,Vales do Iguaçu,5,não,não
 Rio Bonito do Iguaçu,principal,6,Vales do Iguaçu,5,não,não
 Doutor Ulysses,principal,7,Rotas do Pinhão,5,não,não
 Perobal,principal,8,Caminho das Águas,5,não,não
@@ -138,7 +139,6 @@ Munhoz de Melo,principal,5,Encantos dos Ipês,4,não,não
 Nossa Senhora das Graças,principal,5,Encantos dos Ipês,4,não,não
 Uniflor,principal,5,Encantos dos Ipês,4,não,não
 Cândido de Abreu,principal,5,"Entre Matas, Morros e Rios",4,não,não
-Cantagalo,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Goioxim,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Laranjal,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Santa Maria do Oeste,principal,5,"Entre Matas, Morros e Rios",4,não,não
@@ -162,6 +162,7 @@ Formosa do Oeste,principal,6,Riquezas do Oeste,4,não,não
 São Pedro do Iguaçu,principal,6,Riquezas do Oeste,4,não,não
 Três Barras do Paraná,principal,6,Riquezas do Oeste,4,não,não
 Tupãssi,regional,6,Riquezas do Oeste,4,não,não
+Foz do Jordão,principal,6,Vales do Iguaçu,4,não,não
 Nova Esperança do Sudoeste,regional,6,Vales do Iguaçu,4,não,não
 Pinhal de São Bento,regional,6,Vales do Iguaçu,4,não,não
 Pranchita,principal,6,Vales do Iguaçu,4,não,não
@@ -221,11 +222,11 @@ Bela Vista da Caroba,regional,6,Vales do Iguaçu,3,não,não
 Boa Esperança do Iguaçu,regional,6,Vales do Iguaçu,3,não,não
 Bom Sucesso do Sul,regional,6,Vales do Iguaçu,3,não,não
 Coronel Domingos Soares,regional,6,Vales do Iguaçu,3,não,não
-Foz do Jordão,principal,6,Vales do Iguaçu,3,não,não
 Manfrinópolis,principal,6,Vales do Iguaçu,3,não,não
 Mangueirinha,principal,6,Vales do Iguaçu,3,não,não
 Mariópolis,principal,6,Vales do Iguaçu,3,não,não
 Marmeleiro,principal,6,Vales do Iguaçu,3,não,não
+Pérola d'Oeste,principal,6,Vales do Iguaçu,3,não,não
 São Jorge d'Oeste,principal,6,Vales do Iguaçu,3,não,não
 Vitorino,principal,6,Vales do Iguaçu,3,não,não
 Contenda,principal,7,Rotas do Pinhão,3,não,não
@@ -250,7 +251,6 @@ Nova Santa Bárbara,regional,5,Norte do Paraná,2,não,não
 Pitangueiras,regional,5,Norte do Paraná,2,não,não
 Iracema do Oeste,principal,6,Riquezas do Oeste,2,não,não
 Barracão,regional,6,Vales do Iguaçu,2,não,não
-Pérola d'Oeste,principal,6,Vales do Iguaçu,2,não,não
 Cruzeiro do Sul,principal,8,Águas do Arenito Caiuá,2,não,não
 Inajá,regional,8,Águas do Arenito Caiuá,2,não,não
 São Carlos do Ivaí,regional,8,Águas do Arenito Caiuá,2,não,não
