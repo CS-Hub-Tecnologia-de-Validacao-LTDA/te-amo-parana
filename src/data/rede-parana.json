@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1997,
-    "vinculos": 2228,
-    "pronto": 1397,
-    "pesquisas": 1604,
-    "obrasPronto": 1323
+    "trabalhos": 1998,
+    "vinculos": 2229,
+    "pronto": 1398,
+    "pesquisas": 1605,
+    "obrasPronto": 1324
   },
   "eixos": [
     {
@@ -1136,7 +1136,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Ivatuba",
