@@ -24,7 +24,7 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 ## O que ainda é do Guilherme
 
-Meta e datas (D2), VLibras (D3), idiomas (D4), dados abertos (D5), contatos (D6), Turismo na Escola (D7), medir uso (D8), onde guardar o trabalho das ondas (D9), custo de agentes (D10) e o termo Simprax–NCS (D11). Quem executa faz o resto e para nessas linhas ([decisoes.md](planejamento/decisoes.md), regra 23).
+As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
 
 ## Palavras com um sentido só
 
