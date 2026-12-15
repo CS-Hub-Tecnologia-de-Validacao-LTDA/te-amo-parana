@@ -28,7 +28,6 @@ const PARAMS_RUIDO_URL = new Set([
 ]);
 
 const URLS_COLETANEA_OU_INDICE = [
-  /^www3\.unicentro\.br\/ppgh\/dissertacoes$/i,
   /^museu\.sjp\.pr\.gov\.br\/publicacoes$/i,
   /^revistas\.ufpr\.br\/clio\/article\/view\/50126$/i,
   /\/A-cidade-e-os-problemas-socioambientais_digital\.pdf$/i,

@@ -15,9 +15,9 @@
 | Fichas com data real de conferência (`conferidoEm`) | **126** | `atrativos-detalhes.json` (PRs #21–#45) |
 | Fichas com confirmação institucional (`confirmadoPor`) | **6** | `atrativos-detalhes.json` + `/quem-ajuda/` |
 | Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
-| Referências distintas (obras) | **1.882** (`1.189 pronto`, `13 restricao`, `507 complementar`, `173 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
-| Distribuição das 1.882 obras por `tipo` | **1.490** `pesquisa`, **313** `dado_oficial`, **42** `poder_publico`, **14** `noticia`, **12** `registro_inpi`, **9** `editorial_institucional`, **2** `norma` | `resumoContagens.porTipo` em `eixos-escola.json` |
-| Vínculos obra×cidade (`porCidade`) + recortes (`porRecorte`) | **2.112** (`1.275 pronto`, `13 restricao`, `626 complementar`, `198 conferir`; `917` pri A, `214` nc) + **4** em recortes (`Oeste do Paraná`) | `src/data/eixos-escola.json` |
+| Referências distintas (obras) | **1.878** (`1.186 pronto`, `13 restricao`, `507 complementar`, `172 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
+| Distribuição das 1.878 obras por `tipo` | **1.486** `pesquisa`, **313** `dado_oficial`, **42** `poder_publico`, **14** `noticia`, **12** `registro_inpi`, **9** `editorial_institucional`, **2** `norma` | `resumoContagens.porTipo` em `eixos-escola.json` |
+| Vínculos obra×cidade (`porCidade`) + recortes (`porRecorte`) | **2.108** (`1.272 pronto`, `13 restricao`, `626 complementar`, `197 conferir`; `917` pri A, `214` nc) + **4** em recortes (`Oeste do Paraná`) | `src/data/eixos-escola.json` |
 | Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
 | Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
 | Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
@@ -33,10 +33,10 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 | Item | Valor |
 |---|---|
 | Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** |
-| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **490** / 33 |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **487** / 33 |
 | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** |
-| Vínculos em URL usada em ≥ 3 cidades | **166** |
-| Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | **30** (**6** `pronto`) |
+| Vínculos em URL usada em ≥ 3 cidades | **155** |
+| Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | **7** (**0** `pronto` — zerado em P10a) |
 | Ocorrências de gênero adivinhado (`leituras-cidades.json` / `eixos-escola.json`) | **0** / **0** (zerado em M7, PR #100) |
 | Leituras que abrem com o IBGE | **155 de 381** |
 | Linhas com resumo `tx` repetido (total / mesma cidade) | **87** (**0** na mesma cidade) |
@@ -50,7 +50,7 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 - Hubs estaduais: `/`, `/lugares/`, `/passeios/`, `/bussola/`, `/atlas/`, `/escola/`, `/festas/`, `/dados/`, `/quem-ajuda/`, `/acessibilidade/`, `/agenda-2030/`, `/sobre/`, `/en/`, `/es/`.
 - 381 páginas `/cidade/<slug>/` (com território oficial SETU, NRE oficial SEED-PR, selo Mapa do Turismo 2026 quando aplicável, linhas temáticas, bloco *"Para levar a turma"*, festas da cidade, folhas A4 imprimíveis com mapa SVG + QR e link *"Sugerir correção"*).
 - 322 fichas `/lugar/<id>/`, 26 rotas imprimíveis `/passeios/<id>/`, 9 eixos `/eixo/<id>/` (com sequência geográfica leste → oeste), 18 territórios `/territorio/<slug>/`, 10 aulas `/aula/<id>/`, 5 cadernos `/quarto-ano/<slug>/`, 112 páginas `/en/` e `/es/`.
-- Índice de busca global `dist/busca.json` (`2.336 itens`, `183,9 KB gz`).
+- Índice de busca global `dist/busca.json` (`2.333 itens`, `184,4 KB gz`).
 
 ## Como testar
 

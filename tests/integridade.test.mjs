@@ -424,10 +424,10 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalObras, 1882);
-  assert.equal(acervoAcademico.totalVinculos, 2112);
+  assert.equal(acervoAcademico.totalObras, 1878);
+  assert.equal(acervoAcademico.totalVinculos, 2108);
   assert.equal(acervoAcademico.totalVinculosRecorte, 4);
-  assert.equal(acervoAcademico.totalCatalogado, 2112);
+  assert.equal(acervoAcademico.totalCatalogado, 2108);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
   assert.equal(acervoAcademico.obrasPorSituacao.restricao, 13);
   assert.equal(acervoAcademico.totalPrioridadeA, 917);
@@ -449,8 +449,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     [...LINHAS_TEMATICAS_IDS],
     'linhasTematicas de eixos-escola.json devem bater com src/lib/linhasTematicas.ts',
   );
-  assert.equal(eixosEscola.resumoContagens.obras, 1882, 'eixos-escola.json deve contabilizar 1882 obras distintas');
-  assert.equal(eixosEscola.resumoContagens.vinculos, 2112, 'eixos-escola.json deve indexar todos os 2112 vínculos obra×cidade');
+  assert.equal(eixosEscola.resumoContagens.obras, 1878, 'eixos-escola.json deve contabilizar 1878 obras distintas');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2108, 'eixos-escola.json deve indexar todos os 2108 vínculos obra×cidade');
   assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
   const nomesRedeSet = new Set(redeParana.cidades.map((c) => c.nome));
   const chavesPorCidade = Object.keys(eixosEscola.porCidade);
