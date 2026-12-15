@@ -35,7 +35,7 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | aberta |
 | T15.15 | Piloto modo B | parecer de ética e termos | bloqueada D20 |
 | T15.16 | Turismo na Escola (SETU), IGRs, NREs | rascunhos revistos | bloqueada D11 |
-| T15.17 | Coautoria completa: ler na fonte as 216 obras de periódico com uma só pessoa no crédito, completar `cr` e leituras das cidades, trocar link de agregador pela obra, registrar na errata | lista das 216 com veredito em `trabalho/qualidade/`; correções por PR em lotes de até 30; nenhuma leitura de cidade nomeia só o primeiro autor de obra com coautores | **aberta, vem antes de L6 a L9 e T4.6 a T4.9** (retificação de 15/12, noite) |
+| T15.17 | Coautoria completa: ler na fonte as 216 obras de periódico com uma só pessoa no crédito, completar `cr` e leituras das cidades, trocar link de agregador pela obra, registrar na errata | lista das 216 com veredito em `trabalho/qualidade/`; correções por PR em lotes de até 30; nenhuma leitura de cidade nomeia só o primeiro autor de obra com coautores | **feita (#161, #162, #163, #164)**: 311 obras conferidas na fonte (`trabalho/qualidade/2026-12-15/revisao-coautoria-t15-17.csv`), 98 correções (76 coautorias + 38 trocas de agregador/link antigo por endereço direto HTTPS), 43 leituras de cidades atualizadas e 4 registros em `/errata/` |
 
 ## Bloqueios
 

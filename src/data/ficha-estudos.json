@@ -549,6 +549,67 @@
       "u": "https://revistas.ufpr.br/nep/article/view/47012",
       "nc": true,
       "tx": "Reconstitui a 1ª Exposição Regional, de 1 a 9 de abril de 1916, no prédio da Câmara, aberta pelo presidente do estado Affonso Alves de Camargo e organizada pelo prefeito Francisco Killian.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação",
+      "cr": "Daniel Fernando Queiroz Martins; Adriana da Igreja; Ana Paula Bistaffa de Monlevade; Angela Maria Carrion Carracedo Ozelame; Marcos Aurélio Tarlombani da Silveira. O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação (2017). Applied Tourism (Univali), v. 2, n. 1.",
+      "u": "https://periodicos.univali.br/index.php/ijth/article/download/10908/6159/29682",
+      "nc": false,
+      "tx": "O artigo traz números do Caminho do Vinho: potencial identificado em 1998, planejamento em 1999, associação ACAVIM fundada em 18/6/2004, 52 estabelecimentos (82,7% associados), dos quais 27%…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo…",
+      "cr": "Gilberto Martins Gondro. Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo Wawel, grupo folclórico polonês de Colônia Murici (2025). Museu Municipal Atílio Rocco (seção Artigos).",
+      "u": "https://museu.sjp.pr.gov.br/dancas-folcloricas-polonez-e-krakowiak-patrimonios-imateriais-da-polonidade-apresentados-pelo-wawel-grupo-folclorico-polones-de-colonia-murici/",
+      "nc": false,
+      "tx": "Linha do tempo histórica: Colônia Murici fundada em 1878; padre Karol Dworaczek (1867-1919) como primeiro padre polonês em tempo integral; grupo fundado em 20/2/1970; trajes do Wisła…",
+      "tipo": "poder_publico",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "Presença negra em São José dos Pinhais: percurso para ensinar e aprender História",
+      "cr": "Letícia Cristina Pires. Presença negra em São José dos Pinhais: percurso para ensinar e aprender História (2022). UFPR, ProfHistória.",
+      "u": "https://educapes.capes.gov.br/bitstream/capes/737671/2/leticia.pdf",
+      "nc": false,
+      "tx": "Pires monta um percurso histórico online com seis pontos sobre a escravidão e o pós-abolição na cidade. Um dos pontos é o antigo Grupo Escolar Silveira da Motta, hoje prédio da Biblioteca…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Casa Garibaldi: primeira casa comercial de São José dos Pinhais",
+      "cr": "Manoel de Campos Almeida. Casa Garibaldi: primeira casa comercial de São José dos Pinhais (2025). Museu Municipal Atílio Rocco; Instituto Histórico e Geográfico do Paraná.",
+      "u": "https://museu.sjp.pr.gov.br/casa-garibaldi-primeira-casa-comercial-de-sao-jose-dos-pinhais/",
+      "nc": false,
+      "tx": "Pedro Chiuratto abriu a Casa Garibaldi por volta de 1890 na Rua XV, ao lado da Matriz. A família saiu de Gênova em 22/11/1888 no navio Birmânia; Pedro casou com Carolina Elisa Villatore em…",
+      "tipo": "poder_publico",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "Tradição alimentar polonesa e suas interfaces com o turismo no Distrito de Colônia Murici, São…",
+      "cr": "Marcos Roberto Pisarski Junior. Tradição alimentar polonesa e suas interfaces com o turismo no Distrito de Colônia Murici, São José dos Pinhais/PR (2019). UFPR, Programa de Pós-Graduação em Turismo.",
+      "u": "https://hdl.handle.net/1884/69111",
+      "nc": false,
+      "tx": "Pisarski Junior entrevistou quatro mulheres que guardam saberes culinários e culturais, chamadas de Guardiãs de Memórias, e cruzou os relatos com a bibliografia. Conclui que a culinária…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Propriedade particular, coletivo ou entidade viva: não divulga endereço privado; visitas e registros fotográficos dependem de acordo prévio."
+    },
+    {
+      "pt": "A identidade cultural afro-brasileira no Museu Municipal Atílio Rocco: um estudo sobre mudanças…",
+      "cr": "Luciano Chinda Doarte. A identidade cultural afro-brasileira no Museu Municipal Atílio Rocco: um estudo sobre mudanças narrativas e propostas curatoriais (2010-2020) (2022). UFPR, Programa de Pós-Graduação em História.",
+      "u": "https://hdl.handle.net/1884/83137",
+      "nc": false,
+      "tx": "A dissertação conta como o museu mudou, entre 2012 e 2020, a forma de narrar a história e a cultura afro-brasileira da cidade. Mostra a passagem para a museologia social, com processos…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
       "pertinencia": "lugar"
     },
     {
@@ -557,21 +618,19 @@
       "u": "https://hdl.handle.net/1884/83553",
       "nc": false,
       "tx": "Estuda o Caminho do Arraial, trilha colonial entre o litoral e o primeiro planalto, de Morretes até o provável antigo Arraial Grande, povoado do ouro abandonado em meados do século XIX. Faz…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Somente leitura: sítios arqueológicos, pinturas rupestres e áreas de garimpo nunca têm coordenadas divulgadas."
     },
     {
-      "pt": "O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação",
-      "cr": "Daniel Fernando Queiroz Martins; Adriana da Igreja; Ana Paula Bistaffa de Monlevade; Angela Maria Carrion Carracedo Ozelame; Marcos Aurélio Tarlombani da Silveira. O caminho do vinho em São José dos Pinhais/PR: um território turístico em (trans)formação (2017). Applied Tourism (Univali), v. 2, n. 1.",
-      "u": "https://periodicos.univali.br/index.php/ijth/article/download/10908/6159/29682",
+      "pt": "Personalidades Negras: raça, história e cultura em São José dos Pinhais: Zacarias Alves Pereira",
+      "cr": "Luciano Chinda Doarte; Nathália Selau; Vinícius Velozo de Araújo. Personalidades Negras: raça, história e cultura em São José dos Pinhais: Zacarias Alves Pereira (2023). Museu Municipal Atílio Rocco; Prefeitura de São José dos Pinhais.",
+      "u": "https://museu.sjp.pr.gov.br/publicacoes/",
       "nc": false,
-      "tx": "O artigo traz números do Caminho do Vinho: potencial identificado em 1998, planejamento em 1999, associação ACAVIM fundada em 18/6/2004, 52 estabelecimentos (82,7% associados), dos quais 27%…"
-    },
-    {
-      "pt": "Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo…",
-      "cr": "Gilberto Martins Gondro. Danças folclóricas polonez e krakowiak: patrimônios imateriais da polonidade apresentados pelo Wawel, grupo folclórico polonês de Colônia Murici (2025). Museu Municipal Atílio Rocco (seção Artigos).",
-      "u": "https://museu.sjp.pr.gov.br/dancas-folcloricas-polonez-e-krakowiak-patrimonios-imateriais-da-polonidade-apresentados-pelo-wawel-grupo-folclorico-polones-de-colonia-murici/",
-      "nc": false,
-      "tx": "Linha do tempo histórica: Colônia Murici fundada em 1878; padre Karol Dworaczek (1867-1919) como primeiro padre polonês em tempo integral; grupo fundado em 20/2/1970; trajes do Wisła emprestados…"
+      "tx": "A ficha reconstrói a vida de Zacarias Alves Pereira: batizado em 30/10/1861, escravizado até depois dos dez anos, casado em 5/9/1906 com Maria Cristina Alves e morto em 28/6/1942. Ele desenhou…",
+      "tipo": "poder_publico",
+      "cu": "Há divergência de datas ou dados entre fontes; conferir na obra original antes de citar. O link leva à página de lista do repositório — procure pelo título na relação."
     }
   ],
   "Cascavel": [
@@ -1050,10 +1109,13 @@
   "Sarandi": [
     {
       "pt": "Sarandi Velho (Km 118) e antigo Km 115",
-      "cr": "Fellipe Luiz Totoro Ognibeni. 'No dia em que chegamos': a memória dos migrantes na cidade de Sarandi-PR (2015). Ateliê de História (UEPG), v. 3, n. 2, p. 75-89.",
+      "cr": "Fellipe Luiz Totoro Ognibeni; Fernando Botton. 'No dia em que chegamos': a memória dos migrantes na cidade de Sarandi-PR (2015). Ateliê de História (UEPG), v. 3, n. 2, p. 75-89.",
       "u": "https://revistas.uepg.br/index.php/ahu/article/download/7785/5025/29969",
       "nc": false,
-      "tx": "Conta Sarandi pela memória de migrantes entrevistados. Por volta de 1939 a capela de São Bonifácio foi feita em mutirão. Nos anos 1940 surgiu, fora do plano da companhia, um povoado no Km 115 (o…",
+      "tx": "Conta Sarandi pela memória de migrantes entrevistados. Por volta de 1939 a capela de São Bonifácio foi feita em mutirão. Nos anos 1940 surgiu, fora do plano da companhia, um povoado no Km 115…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Propriedade particular: visita e fotos só com autorização."
     },
     {
@@ -1062,6 +1124,9 @@
       "u": "https://periodicos.uem.br/ojs/index.php/Percurso/article/view/58736/751375153519",
       "nc": false,
       "tx": "Professores de Geografia de Sarandi, entrevistados, dizem faltar dados e materiais sobre a realidade local; alguns alunos nunca foram a Maringá, embora muitas famílias dependam da cidade…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio."
     },
     {
@@ -1069,7 +1134,10 @@
       "cr": "Renato Leão Rego; Karin Schwabe Meneguetti. A forma urbana das cidades de médio porte e dos patrimônios fundados pela Companhia Melhoramentos Norte do Paraná (2006). Acta Scientiarum. Technology (UEM), v. 28, n. 1, p. 93-103.",
       "u": "https://www.redalyc.org/pdf/3032/303226515006.pdf",
       "nc": false,
-      "tx": "Sarandi aparece entre os cinco patrimônios analisados (com Mandaguari, Marialva, Paiçandu e Jussara), fundado pela companhia em 1948. O desenho é regular, com 40 quadras retangulares e ruas…"
+      "tx": "Sarandi aparece entre os cinco patrimônios analisados (com Mandaguari, Marialva, Paiçandu e Jussara), fundado pela companhia em 1948. O desenho é regular, com 40 quadras retangulares e ruas…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Cianorte": [
@@ -1531,14 +1599,10 @@
       "cr": "Eliane Netrebka Ramos; Elizabeth Johansen. A estação ferroviária de Wenceslau Braz/PR: um estudo sobre o direito à memória (2014). Ateliê de História (UEPG), v. 2, n. 1, p. 23-38.",
       "u": "https://revistas.uepg.br/index.php/ahu/article/download/6525/4386/24314",
       "nc": false,
-      "tx": "A origem está no Ramal do Paranapanema (km 70), aberto em 1918; a estação abriu em 01/01/1919. Em 1915, Alfredo Penteado e a esposa doaram cerca de 20 alqueires perto do km 70. O lugar se chamou…"
-    },
-    {
-      "pt": "Ramal do Paranapanema (ligação com o Eixo 2)",
-      "cr": "Eliane Netrebka Ramos. A dinâmica territorial do patrimônio da ferrovia no ramal do Paranapanema (PR) (2018). Universidade Estadual de Ponta Grossa (UEPG), PPG em Geografia.",
-      "u": "https://ri.uepg.br/items/fd1710ee-b888-4c35-84c8-8ca56655d9a3",
-      "nc": true,
-      "tx": "Estuda como a rede ferroviária do Ramal do Paranapanema se territorializou em Jaguariaíva, Arapoti e Wenceslau Braz, da implantação à privatização dos anos 1990. Trata a ferrovia como patrimônio…"
+      "tx": "A origem está no Ramal do Paranapanema (km 70), aberto em 1918; a estação abriu em 01/01/1919. Em 1915, Alfredo Penteado e a esposa doaram cerca de 20 alqueires perto do km 70. O lugar se…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Espaço Chico e antiga vila ferroviária",
@@ -1546,14 +1610,31 @@
       "u": "https://revistas.uepg.br/index.php/ahu/article/download/9902/6394/39985",
       "nc": false,
       "tx": "Foco nos ex-ferroviários de Wenceslau Braz. A antiga estação virou praça de lazer que mantém trilhos e rampa da plataforma, mas quase não conta a história da ferrovia. A concessionária ALL…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Propriedade particular: visita e fotos só com autorização."
     },
     {
-      "pt": "Antiga linha férrea de Wenceslau Braz",
-      "cr": "Gillivany Paula de Morais. Identificação de apropriações na antiga linha férrea de Wenceslau Braz: apropriações formal, informal e residual (2025). Trabalho de conclusão de curso, UFSC, Joinville.",
-      "u": "https://repositorio.ufsc.br/handle/123456789/270461",
+      "pt": "Colégio Estadual Dr. Sebastião Paraná e Espaço Chico (antiga estação)",
+      "cr": "Eliane Netrebka Ramos; Rosemeri Leane Knebel. Relato de experiência: aplicação de material didático sobre história local e educação patrimonial no 4º ano do curso Formação de Docentes (2014). Ateliê de História (UEPG), v. 2, n. 2, p. 39-50.",
+      "u": "https://revistas.uepg.br/index.php/ahu/article/download/6990/4554/25388",
       "nc": false,
-      "tx": "A pesquisa distingue três formas de uso do antigo eixo ferroviário. Compare as que receberam uma função planejada com as que surgiram da iniciativa dos moradores e com os espaços residuais."
+      "tx": "Relata a produção e a aplicação de uma cartilha de 28 páginas sobre a fundação de Wenceslau Braz e a ferrovia como elemento de identidade local, no curso de Formação de Docentes do Colégio…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Os dados da escola vêm de informação do diretor: atribua. A cartilha não está anexada ao artigo: peça às autoras antes de reproduzir."
+    },
+    {
+      "pt": "Ramal do Paranapanema (ligação com o Eixo 2)",
+      "cr": "Eliane Netrebka Ramos. A dinâmica territorial do patrimônio da ferrovia no ramal do Paranapanema (PR) (2018). Universidade Estadual de Ponta Grossa (UEPG), PPG em Geografia.",
+      "u": "https://ri.uepg.br/items/fd1710ee-b888-4c35-84c8-8ca56655d9a3",
+      "nc": true,
+      "tx": "Wenceslau Braz é um dos três municípios estudados por Ramos — junto com Jaguariaíva e Arapoti — na análise regional sobre como a rede ferroviária do Ramal do Paranapanema se territorializou, da…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Goioerê": [
@@ -2993,14 +3074,29 @@
       "u": "https://revistas.uepg.br/index.php/ahu/article/download/7108/4556/25390",
       "nc": false,
       "tx": "O artigo estuda como a geada negra de 18 de julho de 1975 afetou os trabalhadores do café em São Pedro do Ivaí. Usa depoimentos orais e os jornais Folha de Londrina e Tribuna da Cidade, de 1975…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "O artigo diz que o povoado se chamava 'Cidade do Ivaí' e mudou de nome em 1955; o IBGE registra o distrito 'Ivaí' (1951) e a troca de nome na lei de 1954. Apresente as duas versões."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Emily Carolinne de Freitas; Thamires Dias Campos; Maria Clara da Costa Isaac; Nathalia Aparecida Fernandes Ribeiro; Alessandra Barrochelli da Silva Ecker; Ana Paula Sokolowski de Lima. \"Prevalência de parasitose infantis no Centro Municipal de Educação Infantil (CMEI) de São Pedro do Ivaí, Estado do Paraná\". Research, Society and Development, v. 14, n. 6, e11714649125, 2025.",
+      "u": "https://rsdjournal.org/index.php/rsd/article/view/49125",
+      "nc": false,
+      "tx": "A pesquisa investiga a prevalência de enteroparasitoses em crianças de 1 a 3 anos matriculadas em um CMEI de São Pedro do Ivaí, detectando positividade em 53% das 19 amostras, com destaque para…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. São Pedro do Ivaí, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoivai.pdf",
       "nc": false,
-      "tx": "O histórico conta que diretores da empresa A Junqueira & Cia. instalaram uma serraria no rio Ivaí para explorar madeira. Em 1950 abriram o loteamento Patrimônio do Ivaí, que atraiu colonos e…"
+      "tx": "O histórico conta que diretores da empresa A Junqueira & Cia. instalaram uma serraria no rio Ivaí para explorar madeira. Em 1950 abriram o loteamento Patrimônio do Ivaí, que atraiu colonos e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Tamarana": [
@@ -3291,10 +3387,23 @@
   "São Jorge do Ivaí": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Ricardo Massulo Albertin; Eliene Moraes; Frederiso Fonseca da Silva; Elida de P. Moraes Corveloni; Generoso de Angelis Neto; Bruno Domingos de Angelis Neto. Proposta de ampliação do programa de coleta seletiva para o município de São Jorge do Ivaí no Estado do Paraná. Revista Agro@mbiente On-line, v. 5, n. 1, 2011.",
+      "u": "https://revista.ufrr.br/agroambiente/pt_BR/article/view/415",
+      "nc": false,
+      "tx": "O artigo diagnostica a geração diária de seis toneladas de resíduos sólidos urbanos em São Jorge do Ivaí e o programa piloto municipal de coleta seletiva, com 30% de adesão, propondo zoneamento…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Marinalva Batista. As interações dos municípios na Região Metropolitana de Maringá-PR (2022). Revista Tocantinense de Geografia, v. 11, n. 24, p. 180-197.",
       "u": "https://periodicos.ufnt.edu.br/index.php/geografia/article/view/13717",
       "nc": true,
       "tx": "O artigo estuda como os municípios pequenos se ligam a Maringá e escolhe dois deles, São Jorge do Ivaí e Floraí, que perderam população. Segundo Batista, São Jorge do Ivaí tinha 6.087…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "A página da revista indica CC BY-NC no rótulo, mas aponta para a licença CC BY 4.0; marcado como não comercial por cautela. O texto repete o número 5.517 para 2010 e para 2014."
     },
     {
@@ -3302,7 +3411,9 @@
       "cr": "IBGE. São Jorge do Ivaí (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedoivai.pdf",
       "nc": false,
-      "tx": "O documento oficial conta que, em meados de 1946, Oswaldo Barbosa e Ibrahim Rodrigues compraram terras loteadas pela Companhia de Terras Norte do Paraná e começaram a vender lotes, com…"
+      "tx": "O documento oficial conta que, em meados de 1946, Oswaldo Barbosa e Ibrahim Rodrigues compraram terras loteadas pela Companhia de Terras Norte do Paraná e começaram a vender lotes, com…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Ubiratã": [
@@ -3401,11 +3512,13 @@
   "Santa Cruz de Monte Castelo": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Emília Bandeira Perissatto. Projetos de reforma agrária no noroeste do Paraná: disparidades estruturais e impactos locais (2009). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
-      "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2009-pdfs/Dissertacao_Emilia_Bandeira_Perissatto.pdf/at_download/file",
+      "cr": "Raquel Mendes Rodrigues; Luciano Mattana Carollo da Luz; Caroline Gonçalvez Mangueira; Leonardo José Cordeiro Santos. Evolução espacial de feições erosivas urbanas no noroeste do Paraná: estudo de caso do município de Santa Cruz de Monte Castelo. Os Desafios da Geografia Física na Fronteira do Conhecimento, UNICAMP, 2017.",
+      "u": "https://ocs.ige.unicamp.br/ojs/sbgfa/pt_BR/article/view/2341",
       "nc": false,
-      "tx": "A dissertação analisa os assentamentos de reforma agrária do noroeste do Paraná e as cooperativas ligadas ao MST. O assentamento Oziel Alves Pereira, em Santa Cruz de Monte Castelo, é um dos…",
-      "cu": "Assentamentos são tema de leitura, sem ponto no mapa nem endereço. O foco principal da dissertação é Querência do Norte e a região."
+      "tx": "Por meio de imagens de satélite multitemporais, o trabalho analisa a evolução de feição erosiva linear próxima à área urbana de Santa Cruz de Monte Castelo, constatando seu avanço sobre a…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -3413,15 +3526,9 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santacruzdomontecastelo.pdf",
       "nc": false,
       "tx": "O documento conta que, até 1950, as terras eram do Governo do Estado e faziam parte de Paranavaí. Em 1951, foi criada a Companhia Comercial e Colonizadora Santa Cruz, que dividiu e vendeu os…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "O IBGE grafa o nome como \"Santa Cruz do Monte Castelo\"; o nome oficial usado em outras fontes é \"Santa Cruz de Monte Castelo\"."
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Francisco Silva Noelli, Marcos Rafael Nanni, Lúcio Tadeu Mota, Margarida Cardozo Lavado, Eurides Roque de Oliveira, Carlos Panek Jr, Ana Paula Simão, Fernando Jerónimo, Washington Castilho e João Batista da Silva. Levantamento arqueológico no noroeste do Paraná, entre a foz dos rios Paranapanema e Ivaí (2003). Revista do Museu de Arqueologia e Etnologia (USP), v. 13, p. 313-317.",
-      "u": "https://revistas.usp.br/revmae/pt_BR/article/download/109502/107977/196516",
-      "nc": false,
-      "tx": "O texto apresenta o levantamento de sítios arqueológicos, em sua maioria Guarani, feito pelo laboratório de arqueologia da UEM em sete municípios do noroeste, entre eles Santa Cruz de Monte…",
-      "cu": "Sítios arqueológicos são tema de leitura, nunca destino de visita. Não usar as tabelas de localização com os alunos. Santa Cruz aparece só em parte do levantamento regional."
     }
   ],
   "São Carlos do Ivaí": [
@@ -4146,7 +4253,10 @@
       "cr": "Luiz Gustavo de Oliveira; Claudia Monteiro. Práticas coronelísticas e Integralismo no município de Teixeira Soares - PR (1930-1937) (2012). Revista Tempo Espaço Linguagem (TEL).",
       "u": "https://revistas.uepg.br/index.php/tel/pt_BR/article/view/3087",
       "nc": false,
-      "tx": "O artigo de Oliveira e Monteiro analisa os projetos políticos em Teixeira Soares entre 1935 e 1937, período em que a estrutura coronelística presente desde a emancipação municipal de 1917…"
+      "tx": "O artigo de Oliveira e Monteiro analisa os projetos políticos em Teixeira Soares entre 1935 e 1937, período em que a estrutura coronelística presente desde a emancipação municipal de 1917…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -4154,7 +4264,19 @@
       "u": "https://bdtd.ibict.br/vufind/Record/UPF_8af143efcc1e9c4bade3424a7dc14540",
       "nc": false,
       "tx": "O estudo de Prado analisa o Projeto de Assentamento Ernesto Che Guevara, vinculado ao Movimento dos Trabalhadores Sem Terra no município de Teixeira Soares. A pesquisa relata a trajetória de…",
-      "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de ponto no mapa e sem visitação escolar livre.",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de ponto no mapa e sem visitação escolar livre."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Angela Barros; Flávia Domigues; Guilherme de Almeida Souza Tedrus; Laís Koop; Laura Emília Carlos; Márcia Karine Franquitto; Rosangela de Fátima Stankowitz Penteado; Solange Aparecida de Moraes Barros. \"Apoio técnico aos pequenos produtores de leite do município de Teixeira Soares: diagnóstico\". Artigo (Programa Universidade Sem Fronteiras/SETI), Repositório Institucional da UEPG, 2008.",
+      "u": "https://ri.uepg.br/handle/123456789/651",
+      "nc": false,
+      "tx": "Diagnóstico exploratório da produção leiteira de pequenos agricultores de Teixeira Soares (2007–2008), identificando índices elevados de mastite, precariedade estrutural e falta de gestão…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
       "pertinencia": "lugar"
     },
     {
@@ -4162,14 +4284,19 @@
       "cr": "IBGE. Teixeira Soares (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/teixeirasoares.pdf",
       "nc": false,
-      "tx": "Conforme o histórico do IBGE, o território do atual município de Teixeira Soares foi inicialmente percorrido por tropeiros rumo a Ponta Grossa, recebendo os primeiros moradores paulistas a…"
+      "tx": "Conforme o histórico do IBGE, o território do atual município de Teixeira Soares foi inicialmente percorrido por tropeiros rumo a Ponta Grossa, recebendo os primeiros moradores paulistas a…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Vinalto Graf; Márcia Marzagão Ribeiro. Ocorrência do parasitóide Labena fiorii sp.n. (Hymenoptera, Ichneumonidae) em larvas de Hedypathes betulinus (Klug), broca da erva-mate e em Chydarteres striatus (Fabricius), broca da aroeira, (Coleoptera, Cerambycidae) (1999). Revista Brasileira de Zoologia.",
       "u": "https://doi.org/10.1590/s0101-81751999000100013",
       "nc": true,
-      "tx": "O artigo de Graf e Ribeiro descreve a espécie Labena fiorii sp.n., registrada em localidades do Paraná e de Santa Catarina, com foco no controle biológico da broca da erva-mate e da broca da…"
+      "tx": "O artigo de Graf e Ribeiro descreve a espécie Labena fiorii sp.n., registrada em localidades do Paraná e de Santa Catarina, com foco no controle biológico da broca da erva-mate e da broca da…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Tupãssi": [
@@ -4693,21 +4820,39 @@
       "cr": "Márcio José de Almeida, Luzia Helena Herrmann de Oliveira, Roberta Lemos Freire, Italmar Teodorico Navarro. Aspectos sociopolíticos da epidemia de toxoplasmose em Santa Isabel do Ivaí (PR) (2011). Ciência & Saúde Coletiva.",
       "u": "https://doi.org/10.1590/s1413-81232011000700071",
       "nc": true,
-      "tx": "A pesquisa analisa a epidemia de toxoplasmose ocorrida em 2002 em Santa Isabel do Ivaí, que somou 426 pessoas com sorologia reativa (IgM) e foi considerada o maior surto já relatado no mundo,…"
+      "tx": "A pesquisa analisa a epidemia de toxoplasmose ocorrida em 2002 em Santa Isabel do Ivaí, que somou 426 pessoas com sorologia reativa (IgM) e foi considerada o maior surto já relatado no mundo,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Ana Paula Sanders; Tatiane dos Santos; Cleusa Kimie Koike Felipe; Maria Lucia Estevão; Caroni Cícero; Fernanda Evangelista; Carlos Alexandre Manrique; Angélica Sayuri Mizutani; Ana Lucia Falavigna-Guilherme. \"Ocular Lesions in Congenital Toxoplasmosis in Santa Isabel do Ivaí, Paraná, Brazil\". The Pediatric Infectious Disease Journal, v. 36, n. 9, p. 817-820, 2017.",
+      "u": "https://www.ovid.com/jnls/pidj/abstract/10.1097/inf.0000000000001614~ocular-lesions-in-congenital-toxoplasmosis-in-santa-isabel?redirectionsource=fulltextview",
+      "nc": false,
+      "tx": "O estudo avalia sequelas oculares e psicopedagógicas em adolescentes com toxoplasmose congênita e a soroprevalência em 131 gestantes de Santa Isabel do Ivaí, 13 anos após o grande surto…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Área comercial de lavoura de abacaxi em Santa Isabel do Ivaí",
       "cr": "Vicentini, Maria Elisa. Biomassa de resíduos da lavoura de abacaxi para produção de biocombustíveis no noroeste do Paraná (2024). UEL.",
       "u": "https://repositorio.uel.br/items/51d8cbc2-8148-44bd-b901-8ed654bbe45a",
       "nc": false,
-      "tx": "O experimento foi conduzido em uma área comercial de Santa Isabel do Ivaí, em solo Argissolo Vermelho distrófico de textura arenosa sob clima subtropical úmido. A pesquisa avaliou o potencial…"
+      "tx": "O experimento foi conduzido em uma área comercial de Santa Isabel do Ivaí, em solo Argissolo Vermelho distrófico de textura arenosa sob clima subtropical úmido. A pesquisa avaliou o potencial…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "Sede municipal de Santa Isabel do Ivaí (vale do Ivaí)",
       "cr": "IBGE. Santa Isabel do Ivaí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaisabeldoivai.pdf",
       "nc": false,
-      "tx": "Entre 1948 e 1950, um grupo formado por Tarquínio Marques Ferreira, Gustavo Brigadão, Pascoal Pucci e Dalmiro O. Carneiro criou a Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí para…"
+      "tx": "Entre 1948 e 1950, um grupo formado por Tarquínio Marques Ferreira, Gustavo Brigadão, Pascoal Pucci e Dalmiro O. Carneiro criou a Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí para…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "São João": [
@@ -8135,14 +8280,19 @@
       "cr": "IBGE. Histórico e formação administrativa de São João do Caiuá (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodocaiua.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE situa São João do Caiuá na região fisiográfica do Norte do Paraná, destacando a atuação da Companhia Melhoramentos Norte do Paraná no planejamento e povoamento dessa área.…"
+      "tx": "O histórico do IBGE situa São João do Caiuá na região fisiográfica do Norte do Paraná, destacando a atuação da Companhia Melhoramentos Norte do Paraná no planejamento e povoamento dessa área.…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Azevedo, Jefferson R. de. Prevalence and geographical distribution of bovine eurytrematosis in cattle slaughtered in northern Paraná, Brazil (2004). EMBRAPA.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/EMBRAPA-2_cb284b8da5f9c8bf0c5729515bbe1875",
+      "cr": "Jefferson R. de Azevedo; Renate C. Mannigel; Adriana Z. Agulhon; Thiago R. Borba; Adriana W. Barbiéri; Daniella C. L. de Oliveira; Selwyn A. Headley; Vanderly Janeiro. Prevalence and geographical distribution of bovine eurytrematosis in cattle slaughtered in northern Paraná, Brazil (2004). Pesquisa Veterinária Brasileira.",
+      "u": "https://www.scielo.br/j/pvb/a/prVSB65R3fpNjTT4VFqx4ck/?lang=en",
       "nc": false,
-      "tx": "O estudo retrospectivo avaliou registros do Serviço de Inspeção Federal sobre bovinos abatidos no norte do Paraná em 2000 para mapear a prevalência e a distribuição geográfica da euritrematose…"
+      "tx": "O estudo retrospectivo avaliou registros do Serviço de Inspeção Federal sobre bovinos abatidos no norte do Paraná em 2000 para mapear a prevalência e a distribuição geográfica da euritrematose…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Alto Piquiri": [
@@ -8392,16 +8542,21 @@
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Pereira, Jomar Rickli. O controle interno integrado na administração pública: estudo de caso no município de Reserva-PR (2013). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b90d880db99dfe2f9ec4dd6077cf45fc",
+      "u": "https://repositorio.utfpr.edu.br/items/0576043f-6ef5-4801-9b5b-42dd98d73bd4",
       "nc": false,
-      "tx": "O trabalho combina revisão bibliográfica e documental com estudo de caso aplicado ao Poder Executivo do município de Reserva, no Paraná. A pesquisa examina conceitos e metodologias do Sistema…"
+      "tx": "O trabalho combina revisão bibliográfica e documental com estudo de caso aplicado ao Poder Executivo do município de Reserva, no Paraná. A pesquisa examina conceitos e metodologias do Sistema…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Margens do Rio Tibagi e nascentes do Rio Imbaú",
       "cr": "IBGE. Histórico e formação administrativa de Reserva (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reserva.pdf",
       "nc": false,
-      "tx": "Por volta de 1840, José Mariano de Marins, vindo de Faxina (SP), estabeleceu-se com título possessório na margem esquerda do rio Tibagi, próximo às nascentes do rio Imbaú, no local chamado…"
+      "tx": "Por volta de 1840, José Mariano de Marins, vindo de Faxina (SP), estabeleceu-se com título possessório na margem esquerda do rio Tibagi, próximo às nascentes do rio Imbaú, no local chamado…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "São João do Triunfo": [
@@ -8673,24 +8828,32 @@
   "Uniflor": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Amadeo, Raíssa Martins. Avaliação da área de disposição final de resíduos sólidos urbanos do município de Uniflor - PR com base no Índice de Qualidade de Aterro de Resíduos (IQR) (2015). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_00ae56602399f0ef9ed8e5127d461544",
+      "cr": "Bianca Fernandes Guimarães Severo dos Santos e Marcia Regina Royer. \"O desenvolvimento do pensamento crítico sobre educação ambiental e meio ambiente: concepção dos alunos do ensino médio do município de Uniflor - PR\". Revista Prática Docente, 2020.",
+      "u": "https://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd/article/view/487",
       "nc": false,
-      "s": "conferir"
+      "tx": "Artigo que investiga, por meio de questionários, as concepções de estudantes do ensino médio de uma escola pública de Uniflor sobre educação ambiental e meio ambiente, apontando visão…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Ferrari, Neymar Ulysses. Controle interno municipal: análise do setor de compras do Município de Uniflor - PR (2014). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_ee7a88d406140d8009503f8dd663ba04",
+      "u": "https://repositorio.utfpr.edu.br/items/d6d19173-89ea-4948-8f1e-adac65330719",
       "nc": false,
-      "tx": "A pesquisa bibliográfica e de campo analisa o funcionamento do controle interno no setor de compras da administração municipal de Uniflor-PR. O estudo aborda as normas que regem licitações e…"
+      "tx": "A pesquisa bibliográfica e de campo analisa o funcionamento do controle interno no setor de compras da administração municipal de Uniflor-PR. O estudo aborda as normas que regem licitações e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Uniflor (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/uniflor.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE explica que Uniflor originou-se por volta de 1950, quando a Companhia de Terras Norte do Paraná subdividiu lotes no interior de Mandaguari, na região do Norte Novo. Os…"
+      "tx": "O histórico do IBGE explica que Uniflor originou-se por volta de 1950, quando a Companhia de Terras Norte do Paraná subdividiu lotes no interior de Mandaguari, na região do Norte Novo. Os…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Itaúna do Sul": [
@@ -8860,26 +9023,24 @@
   ],
   "Santa Maria do Oeste": [
     {
-      "pt": "Área de despejo de resíduo de perfuração em Santa Maria do Oeste",
-      "cr": "Andrade, André Fernão Martins de. Avaliação de estratégias para remediação de solo contaminado por chumbo e bário provenientes de resíduos de perfuração de poço de prospecção de petróleo (2010). UFRRJ.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_36a3f1b9dd9dc40ab109f17bac181866",
-      "nc": false,
-      "tx": "A pesquisa partiu de levantamento de campo em uma área aproximada de um hectare em Santa Maria do Oeste onde foram despejados cascalhos e fluidos de perfuração de poço de prospecção de…",
-      "pertinencia": "coleta"
-    },
-    {
       "pt": "Município de Santa Maria do Oeste",
       "cr": "Nervis, Ingrid Rodrigues. Viabilidade de implantação de um sistema de esgotamento sanitário no município de Santa Maria do Oeste - PR (2019). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4bafb3370d237de1a9b2df30c6b0631a",
+      "u": "https://repositorio.utfpr.edu.br/items/0c321e9f-6b9e-485e-99c6-acc06754b36d",
       "nc": false,
-      "tx": "O estudo analisa a viabilidade de implantação de um sistema de esgotamento sanitário no município de Santa Maria do Oeste, destacando a importância do saneamento para a saúde e o meio ambiente.…"
+      "tx": "O estudo analisa a viabilidade de implantação de um sistema de esgotamento sanitário no município de Santa Maria do Oeste, destacando a importância do saneamento para a saúde e o meio ambiente.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Área de descarte de resíduos de poço de petróleo em Santa Maria do Oeste",
-      "cr": "Amaral Sobrinho, Nelson Moura Brasil do. BARIUM AND LEAD LEVELS IN SITES FOR DISPOSAL OF OIL WELL WASTE (2019). UFERSA.",
+      "cr": "Nelson Moura Brasil do Amaral Sobrinho; Marcos Bacis Ceddia; Everaldo Zonta; Camila da Costa Barros de Souza; Erica Souto Abreu Lima. BARIUM AND LEAD LEVELS IN SITES FOR DISPOSAL OF OIL WELL WASTE (2019). UFERSA.",
       "u": "https://periodicos.ufersa.edu.br/index.php/caatinga/article/view/8335",
       "nc": false,
-      "tx": "O artigo avalia a variabilidade espacial de bário e chumbo em área de Latossolo Vermelho utilizada para descarte de resíduos de perfuração e prospecção de petróleo em Santa Maria do Oeste.…"
+      "tx": "O artigo avalia a variabilidade espacial de bário e chumbo em área de Latossolo Vermelho utilizada para descarte de resíduos de perfuração e prospecção de petróleo em Santa Maria do Oeste.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -8887,7 +9048,19 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santamariadooeste.pdf",
       "nc": false,
       "tx": "Segundo o levantamento do IBGE, a região onde surgiu Santa Maria do Oeste era habitada por indígenas coroados distribuídos em quatro toldos, entre eles os ligados ao capitão Atanazildo Corimba…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "Uso exclusivamente pedagógico por leitura histórica em sala de aula, sem indicação de visitação livre aos antigos territórios e toldos indígenas mencionados."
+    },
+    {
+      "pt": "Área de despejo de resíduo de perfuração em Santa Maria do Oeste",
+      "cr": "Andrade, André Fernão Martins de. Avaliação de estratégias para remediação de solo contaminado por chumbo e bário provenientes de resíduos de perfuração de poço de prospecção de petróleo (2010). UFRRJ.",
+      "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_36a3f1b9dd9dc40ab109f17bac181866",
+      "nc": false,
+      "tx": "A pesquisa partiu de levantamento de campo em uma área aproximada de um hectare em Santa Maria do Oeste onde foram despejados cascalhos e fluidos de perfuração de poço de prospecção de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     }
   ],
   "Cafeara": [
@@ -9009,17 +9182,22 @@
   "Santo Antônio do Paraíso": [
     {
       "pt": "Município de Santo Antônio do Paraíso",
-      "cr": "Fernandes, Pedro Henrique Carnevalli. O VOTO E A DECISÃO DO VOTO EM SANTO ANTÔNIO DO PARAÍSO (PR) (2020). UFMA.",
+      "cr": "Pedro Henrique Carnevalli Fernandes; Jéssica Amanda Alves Veiga. O VOTO E A DECISÃO DO VOTO EM SANTO ANTÔNIO DO PARAÍSO (PR) (2020). UFMA.",
       "u": "https://periodicoseletronicos.ufma.br/index.php/interespaco/article/view/11370",
       "nc": false,
-      "tx": "O artigo analisa a Geografia Eleitoral e os fatores que influenciam a decisão do voto em eleições municipais de Santo Antônio do Paraíso, relacionando essas escolhas ao futuro das políticas…"
+      "tx": "O artigo analisa a Geografia Eleitoral e os fatores que influenciam a decisão do voto em eleições municipais de Santo Antônio do Paraíso, relacionando essas escolhas ao futuro das políticas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Antigo patrimônio do dez / Santo Antônio do Paraíso",
       "cr": "IBGE. Histórico e formação administrativa de Santo Antônio do Paraíso (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodoparaiso.pdf",
       "nc": false,
-      "tx": "Em 1936, cinco famílias instalaram-se na região dedicando-se ao café e a cereais e formando um pequeno núcleo urbano. Em 1950, o proprietário João Gerardis mandou dividir e vender a gleba em…"
+      "tx": "Em 1936, cinco famílias instalaram-se na região dedicando-se ao café e a cereais e formando um pequeno núcleo urbano. Em 1950, o proprietário João Gerardis mandou dividir e vender a gleba em…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Área agrícola de sucessão soja-milho em Santo Antônio do Paraíso",
@@ -9027,6 +9205,8 @@
       "u": "https://repositorio.unesp.br/handle/11449/208670",
       "nc": false,
       "tx": "O estudo investigou por sensoriamento remoto a relação entre o manejo agrícola e a variabilidade temporal de CO2 atmosférico (xCO2), fluorescência da clorofila (SIF) e índice de vegetação…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
       "pertinencia": "coleta"
     }
   ],
@@ -9298,28 +9478,39 @@
       "cr": "Miranda, Ana Emanuele Utida de. E-arte: oficinas de educação ambiental e as linguagens artísticas para os anos iniciais do ensino fundamental (2023). UENP.",
       "u": "https://repositorio.uenp.edu.br/handle/123456789/438",
       "nc": false,
-      "tx": "O produto educacional, vinculado ao mestrado profissional da UENP, apresenta um roteiro de cinco oficinas semanais de Educação Ambiental com abordagem CTSA por meio das linguagens artísticas…"
+      "tx": "O produto educacional, vinculado ao mestrado profissional da UENP, apresenta um roteiro de cinco oficinas semanais de Educação Ambiental com abordagem CTSA por meio das linguagens artísticas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Patrimônio inicial e sede municipal de Santa Amélia",
       "cr": "IBGE. Histórico e formação administrativa de Santa Amélia (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaamelia.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, Santa Amélia teve origem em 1938, quando Ângelo Pavan adquiriu cerca de 2.800 alqueires no interior de Bandeirantes para formar um patrimônio com divisão e venda de lotes. Em…"
+      "tx": "Segundo o IBGE, Santa Amélia teve origem em 1938, quando Ângelo Pavan adquiriu cerca de 2.800 alqueires no interior de Bandeirantes para formar um patrimônio com divisão e venda de lotes. Em…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Escolas, APAE e UBS de Santa Amélia",
-      "cr": "Haddad, Juliana Haddad. IMPLEMENTAÇÃO DE AÇÕES EDUCATIVAS PARA PREVENÇÃO DE DOENÇAS BUCAIS EM MUNICÍPIO DE BAIXO IDH (2018). UFMG.",
+      "cr": "Juliana Haddad Haddad; Carolina Guarini Marcelino; Everson Orlandini Alves; João Lopes Toledo Neto; Daiane Suele Bravo; Aline Balandis Costa; Ana Beatriz Martins. IMPLEMENTAÇÃO DE AÇÕES EDUCATIVAS PARA PREVENÇÃO DE DOENÇAS BUCAIS EM MUNICÍPIO DE BAIXO IDH (2018). UFMG.",
       "u": "https://periodicos.ufmg.br/index.php/revistainterfaces/article/view/19044",
       "nc": false,
-      "tx": "O artigo relata ações educativas voltadas à prevenção de doenças bucais e à promoção da saúde junto à comunidade escolar de Santa Amélia, envolvendo professores e estudantes. Durante um ano,…"
+      "tx": "O artigo relata ações educativas voltadas à prevenção de doenças bucais e à promoção da saúde junto à comunidade escolar de Santa Amélia, envolvendo professores e estudantes. Durante um ano,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "OTENIO, M. H. O conhecimento da esquistossomose para pacientes positivos. (2010). EMBRAPA.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/EMBR_b6000da9e12ac29701397e00a61bfd9f",
+      "cr": "M. H. Otenio; J. A. Pereira; C. C. M. Otenio; S. C. C. S. de Melo; A. M. C. Lefèvre; F. Lefèvre. O conhecimento da esquistossomose para pacientes positivos. (2010). EMBRAPA.",
+      "u": "https://www.alice.cnptia.embrapa.br/alice/handle/doc/882561",
       "nc": false,
-      "tx": "Desenvolvida no município de Santa Amélia, a pesquisa qualitativa investigou como pacientes diagnosticados com esquistossomose compreendem e representam a doença. O estudo destaca que fatores…"
+      "tx": "Desenvolvida no município de Santa Amélia, a pesquisa qualitativa investigou como pacientes diagnosticados com esquistossomose compreendem e representam a doença. O estudo destaca que fatores…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Santana do Itararé": [
@@ -9328,22 +9519,38 @@
       "cr": "IBGE. Histórico e formação administrativa de Santana do Itararé (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santanadoitarare.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE aponta a fundação de Santana do Itararé em 1854, a partir de terras doadas a Nossa Senhora Santa Ana por Ana Barbosa, sob atuação de frei Matias de Gênova. Elevada a…"
+      "tx": "O histórico do IBGE aponta a fundação de Santana do Itararé em 1854, a partir de terras doadas a Nossa Senhora Santa Ana por Ana Barbosa, sob atuação de frei Matias de Gênova. Elevada a…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Miyakawa, Vanessa Issuzu. Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico (2009). EMBRAPA.",
+      "cr": "Hirakuri, Leila Tiyomi; Facci, Nilton. Os reflexos do ciclo eleitoral nos gastos públicos com saúde nos municípios do Norte Pioneiro do Estado do Paraná. Revista do Ministério Público de Contas do Estado do Paraná, v. 7, n. 13, 2020.",
+      "u": "https://revista.mpc.pr.gov.br/index.php/RMPCPR/article/download/12/10/52",
+      "nc": false,
+      "tx": "Estudo regional analisa os gastos públicos com saúde frente aos ciclos eleitorais (2007–2017) nos municípios do Norte Pioneiro paranaense, incluindo Santana do Itararé, constatando variação…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Vanessa Issuzu Miyakawa, Antonio Carlos Faria dos Reis e Júlio Augusto Naylor Lisbôa (UEL). \"Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico\". Pesquisa Veterinária Brasileira, v. 29, n. 11, p. 887-893, 2009.",
       "u": "https://doi.org/10.1590/s0100-736x2009001100004",
       "nc": true,
       "tx": "A pesquisa investigou aspectos epidemiológicos e clínicos da estefanofilariose, dermatite causada por nematódeo em bovinos, além de comparar os exames histopatológico e direto para diagnóstico.…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
       "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Gregory, Lilian. Ocorrência dos principais agentes bacterianos e parasitários em fezes diarreicas de bezerros búfalos nos estados de São Paulo e Paraná (2014). IBIO.",
+      "cr": "Lilian Gregory; Rodolfo Santos Rossi; João Padilha Gandara Mendes; Natalie Neuwirt; Eduardo Carvalho Marques; Priscila Anne Melville; Bruno Moura Monteiro. Ocorrência dos principais agentes bacterianos e parasitários em fezes diarreicas de bezerros búfalos nos estados de São Paulo e Paraná (2014). IBIO.",
       "u": "https://doi.org/10.1590/1808-1657001122012",
       "nc": true,
       "tx": "O trabalho avaliou agentes bacterianos e parasitários associados à diarreia em bezerros búfalos de explorações leiteiras semi-intensivas e intensivas entre março de 2010 e junho de 2011. As…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
       "pertinencia": "coleta"
     }
   ],
@@ -9462,21 +9669,39 @@
       "cr": "Hammes, Josiane Carine. Avaliação de serviços ecossistêmicos em uma unidade de conservação do oeste do Paraná, Brasil (2026). UTFPR.",
       "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_516e387d387cd170c0da798645fbe1b0",
       "nc": false,
-      "tx": "O estudo avalia o potencial de fornecimento de serviços ecossistêmicos pelo Parque Estadual Cabeça do Cachorro (PECC), localizado em São Pedro do Iguaçu. A pesquisa destaca a fragmentação da…"
+      "tx": "O estudo avalia o potencial de fornecimento de serviços ecossistêmicos pelo Parque Estadual Cabeça do Cachorro (PECC), localizado em São Pedro do Iguaçu. A pesquisa destaca a fragmentação da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Luana Patrícia Pinto; Ana Claudia Cabral; Samara Moreira Perissato; Késia Damaris de Azevedo; Jianice Pires Frigo; Elisandro Pires Frigo. \"Salubridade Ambiental do Município de São Pedro do Iguaçu - PR\". Revista Brasileira de Energias Renováveis, 2014.",
+      "u": "https://revistas.ufpr.br/rber/article/view/36916",
+      "nc": false,
+      "tx": "Artigo que mensura o Indicador de Salubridade Ambiental (ISA) de São Pedro do Iguaçu a partir de abastecimento de água, esgoto, resíduos sólidos, controle de vetores e recursos hídricos,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Barbosa, Adalberto Telesca. Desenvolvimento local e nível de organização social: estudo da disparidade entre dois municípios da região de Toledo PR (2012). UNIOESTE.",
       "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_bca86f402b1fb174eeed980a7c820a6c",
       "nc": false,
-      "tx": "A dissertação analisa a organização das sociedades locais por meio de suas entidades associativas na região administrativa de Toledo, no Oeste do Paraná. O estudo compara diretamente os…"
+      "tx": "A dissertação analisa a organização das sociedades locais por meio de suas entidades associativas na região administrativa de Toledo, no Oeste do Paraná. O estudo compara diretamente os…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de São Pedro do Iguaçu (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoiguacu.pdf",
       "nc": false,
-      "tx": "O povoamento iniciou-se em 1963 com a derrubada de 1.452 hectares de mata virgem e enfrentou graves conflitos de terra com derramamento de sangue dos pioneiros. A população reuniu mineiros,…"
+      "tx": "O povoamento iniciou-se em 1963 com a derrubada de 1.452 hectares de mata virgem e enfrentou graves conflitos de terra com derramamento de sangue dos pioneiros. A população reuniu mineiros,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Agudos do Sul": [
@@ -10255,14 +10480,19 @@
       "cr": "IBGE. Histórico e formação administrativa de Sulina (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sulina.pdf",
       "nc": false,
-      "tx": "O histórico detalha a transferência do imóvel Chopinzinho pelo governo federal à Companhia Estrada de Ferro São Paulo–Rio Grande em 1918, sua cessão à BRAVIACO em 1939 e a venda de parte da…"
+      "tx": "O histórico detalha a transferência do imóvel Chopinzinho pelo governo federal à Companhia Estrada de Ferro São Paulo–Rio Grande em 1918, sua cessão à BRAVIACO em 1939 e a venda de parte da…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Comunidade Linha Surubí em Sulina",
       "cr": "Marangon, Ricardo Junior. Desempenho de tilapias do Nilo Oreochromis niloticus suplementados com derivados da parede celular de leveduras Saccharomyces cerevisiae (2014). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_34ffa13347cec85463211d241bf3cb3c",
+      "u": "https://repositorio.utfpr.edu.br/items/b9e8d6e2-53af-440e-ae37-0d8d396c4260",
       "nc": false,
-      "tx": "O estudo avaliou a eficácia de suplementos prebióticos derivados de parede celular de leveduras na sobrevivência e no crescimento de tilápias-do-nilo (Oreochromis niloticus) como alternativa…"
+      "tx": "O estudo avaliou a eficácia de suplementos prebióticos derivados de parede celular de leveduras na sobrevivência e no crescimento de tilápias-do-nilo (Oreochromis niloticus) como alternativa…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ]
 }
