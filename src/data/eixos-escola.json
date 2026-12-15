@@ -1,14 +1,15 @@
 {
-  "versao": "Acervo de 1882 obras (2116 vínculos) em 381 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1882 obras (2112 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2116,
+    "vinculos": 2112,
+    "vinculosRecorte": 4,
     "obras": 1882,
-    "pronto": 1276,
+    "pronto": 1275,
     "restricao": 13,
-    "complementar": 629,
+    "complementar": 626,
     "conferir": 198,
-    "priA": 918,
-    "nc": 217,
+    "priA": 917,
+    "nc": 214,
     "obrasPorSituacao": {
       "pronto": 1189,
       "restricao": 13,
@@ -6919,60 +6920,6 @@
         "u": "https://e-revista.unioeste.br/index.php/temposhistoricos/article/download/8000/5908/28900",
         "nc": false,
         "tx": "Estuda a 11ª Oktoberfest, de 1997, com documentos, entrevistas e observação participante, e defende que a festa, além de lazer, é prática política de reafirmação da identidade do grupo teuto-brasileiro. Vem de dissertação defendida na Unicamp em 1999, em Educação Física.",
-        "tipo": "pesquisa"
-      }
-    ],
-    "Oeste do Paraná": [
-      {
-        "e": "Eixo 6",
-        "p": "A",
-        "l": "Patrimônio e cidade",
-        "pt": "A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda",
-        "s": "pronto",
-        "cr": "Nilva Lenz Zimmermann. A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
-        "u": "https://tede.unioeste.br/handle/tede/6761",
-        "nc": true,
-        "us": "Sem adaptações do original (ND)",
-        "tx": "Presença antiga dos Guarani no Oeste, expulsões, retorno às terras dos antigos tekoha; foco no Tekoha Vy'a Renda e nas comunidades atingidas por Itaipu; reação da sociedade local e de Itaipu. Usa observação, entrevistas, fotos e bibliografia (Borges, Colodel, Melià).",
-        "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI.",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "B",
-        "l": "Patrimônio e cidade",
-        "pt": "'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra…",
-        "s": "complementar",
-        "cr": "Jéssica de Lima da Silva. 'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra, PR (1960-2014) (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
-        "u": "https://tede.unioeste.br/handle/tede/1710",
-        "nc": true,
-        "us": "Sem adaptações do original (ND)",
-        "tx": "Família Manoel Ciríaco dos Santos, chegada a Guaíra nos anos 1960, reconhecimento como comunidade quilombola em 2006, posse coletiva da terra; fontes orais, jornais e documentos do MPF.",
-        "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio.",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "B",
-        "l": "Patrimônio e cidade",
-        "pt": "Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo)",
-        "s": "complementar",
-        "cr": "Paulo Porto. Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo) (2019). Atena Editora (livro org. por Wagner Roberto do Amaral e Elisa Yoshie Ichikawa).",
-        "u": "https://educapes.capes.gov.br/bitstream/capes/560082/1/E-book-Conflitos-e-Resistencias-para-a-Conquista-e-Demarcao-de-Terras-Indigenas-no-Oeste-do-Parana.pdf",
-        "nc": true,
-        "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI.",
-        "tipo": "pesquisa"
-      },
-      {
-        "e": "Eixo 6",
-        "p": "C",
-        "l": "Patrimônio e cidade",
-        "pt": "Colonização, terra, conflitos e religião: a atuação da congregação dos palotinos no Oeste do…",
-        "s": "complementar",
-        "cr": "Gabriela Thaís Mattia da Silva. Colonização, terra, conflitos e religião: a atuação da congregação dos palotinos no Oeste do Paraná (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
-        "u": "https://tede.unioeste.br/handle/tede/3801",
-        "nc": false,
-        "us": "Permite resumo e trecho curto com crédito",
         "tipo": "pesquisa"
       }
     ],
@@ -28406,5 +28353,70 @@
         "tipo": "pesquisa"
       }
     ]
+  },
+  "porRecorte": {
+    "Oeste do Paraná": {
+      "eixo": 6,
+      "cidadesCitadas": [
+        "Foz do Iguaçu",
+        "Guaíra",
+        "Palotina",
+        "Terra Roxa"
+      ],
+      "itens": [
+        {
+          "e": "Eixo 6",
+          "p": "A",
+          "l": "Patrimônio e cidade",
+          "pt": "A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda",
+          "s": "pronto",
+          "cr": "Nilva Lenz Zimmermann. A luta pela retomada da terra dos Avá-Guarani no Oeste do Paraná: o caso do Tekoha Vy´a Renda (2023). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
+          "u": "https://tede.unioeste.br/handle/tede/6761",
+          "nc": true,
+          "us": "Sem adaptações do original (ND)",
+          "tx": "Presença antiga dos Guarani no Oeste, expulsões, retorno às terras dos antigos tekoha; foco no Tekoha Vy'a Renda e nas comunidades atingidas por Itaipu; reação da sociedade local e de Itaipu. Usa observação, entrevistas, fotos e bibliografia (Borges, Colodel, Melià).",
+          "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI.",
+          "tipo": "pesquisa"
+        },
+        {
+          "e": "Eixo 6",
+          "p": "B",
+          "l": "Patrimônio e cidade",
+          "pt": "'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra…",
+          "s": "complementar",
+          "cr": "Jéssica de Lima da Silva. 'Nossa luta é a terra': construção de uma identidade negra quilombola no município de Guaíra, PR (1960-2014) (2015). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
+          "u": "https://tede.unioeste.br/handle/tede/1710",
+          "nc": true,
+          "us": "Sem adaptações do original (ND)",
+          "tx": "Família Manoel Ciríaco dos Santos, chegada a Guaíra nos anos 1960, reconhecimento como comunidade quilombola em 2006, posse coletiva da terra; fontes orais, jornais e documentos do MPF.",
+          "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio.",
+          "tipo": "pesquisa"
+        },
+        {
+          "e": "Eixo 6",
+          "p": "B",
+          "l": "Patrimônio e cidade",
+          "pt": "Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo)",
+          "s": "complementar",
+          "cr": "Paulo Porto. Tekoha Jevy: um breve panorama das retomadas Guarani no Oeste do Paraná (capítulo) (2019). Atena Editora (livro org. por Wagner Roberto do Amaral e Elisa Yoshie Ichikawa).",
+          "u": "https://educapes.capes.gov.br/bitstream/capes/560082/1/E-book-Conflitos-e-Resistencias-para-a-Conquista-e-Demarcao-de-Terras-Indigenas-no-Oeste-do-Parana.pdf",
+          "nc": true,
+          "cu": "Somente leitura e acervo: terras indígenas e tekohas nunca têm localização publicada nem visitação sem acordo comunitário e autorização da FUNAI.",
+          "tipo": "pesquisa"
+        },
+        {
+          "e": "Eixo 6",
+          "p": "C",
+          "l": "Patrimônio e cidade",
+          "pt": "Colonização, terra, conflitos e religião: a atuação da congregação dos palotinos no Oeste do…",
+          "s": "complementar",
+          "cr": "Gabriela Thaís Mattia da Silva. Colonização, terra, conflitos e religião: a atuação da congregação dos palotinos no Oeste do Paraná (2018). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
+          "u": "https://tede.unioeste.br/handle/tede/3801",
+          "nc": false,
+          "us": "Permite resumo e trecho curto com crédito",
+          "tipo": "pesquisa"
+        }
+      ]
+    }
   }
 }

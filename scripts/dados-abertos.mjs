@@ -181,9 +181,10 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
   });
   const bytesCidadesCsv = escreverCsv(`${dadosDir}/cidades.csv`, cabCidades, linhasCidades);
 
-  // 4. referencias.csv (100% do acervo porCidade, preservando tipo e nc: true explicitamente)
+  // 4. referencias.csv (porCidade + porRecorte, distinguindo nivel_territorial e preservando tipo e nc: true)
   const cabRefs = [
     'cidade',
+    'nivel_territorial',
     'eixo',
     'estado',
     'prioridade',
@@ -198,38 +199,38 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
     'url_cidade',
     'versao_dados',
   ];
-  const redeCidadesSet = new Set(redeParana.cidades.map((c) => c.nome));
   const regiaoPorNum = new Map(regioes.map((r) => [r.eixoNumero, r.id]));
   const linhasRefs = [];
+  const adicionarLinhaRef = (nome, nivelTerritorial, it, urlDestino) => {
+    const nc = Boolean(it.nc);
+    linhasRefs.push([
+      nome,
+      nivelTerritorial,
+      it.e || '',
+      it.s || '',
+      it.p || '',
+      it.linha || it.l || '',
+      it.escopo || '',
+      it.tipo || '',
+      it.recorte || '',
+      it.cr || '',
+      linkSeguro(it.u) ? it.u : '',
+      nc ? 'sim' : 'nao',
+      nc
+        ? 'Licença não comercial (NC) da obra original preservada — uso exclusivamente educativo'
+        : 'Metadado bibliográfico aberto (CC BY 4.0); consultar licença da obra na fonte original',
+      urlDestino,
+      versao,
+    ]);
+  };
   for (const [cidade, itens] of Object.entries(eixosEscola.porCidade || {})) {
-    const ehCidadeRede = redeCidadesSet.has(cidade);
-    for (const it of itens) {
-      let urlCid = `${SITE_URL}/cidade/${cidadeSlug(cidade)}/`;
-      if (!ehCidadeRede) {
-        const numEixo = Number(/\d+/.exec(it.e || '')?.[0] || 6);
-        const regId = regiaoPorNum.get(numEixo);
-        urlCid = regId ? `${SITE_URL}/eixo/${regId}/` : `${SITE_URL}/escola/`;
-      }
-      const nc = Boolean(it.nc);
-      linhasRefs.push([
-        cidade,
-        it.e || '',
-        it.s || '',
-        it.p || '',
-        it.l || '',
-        it.escopo || '',
-        it.tipo || '',
-        it.recorte || '',
-        it.cr || '',
-        linkSeguro(it.u) ? it.u : '',
-        nc ? 'sim' : 'nao',
-        nc
-          ? 'Licença não comercial (NC) da obra original preservada — uso exclusivamente educativo'
-          : 'Metadado bibliográfico aberto (CC BY 4.0); consultar licença da obra na fonte original',
-        urlCid,
-        versao,
-      ]);
-    }
+    const urlCid = `${SITE_URL}/cidade/${cidadeSlug(cidade)}/`;
+    for (const it of itens) adicionarLinhaRef(cidade, 'cidade', it, urlCid);
+  }
+  for (const [recorte, dadosRec] of Object.entries(eixosEscola.porRecorte || {})) {
+    const regId = regiaoPorNum.get(dadosRec?.eixo || 6);
+    const urlRec = regId ? `${SITE_URL}/eixo/${regId}/` : `${SITE_URL}/escola/`;
+    for (const it of dadosRec?.itens || []) adicionarLinhaRef(recorte, 'recorte', it, urlRec);
   }
   const bytesRefsCsv = escreverCsv(`${dadosDir}/referencias.csv`, cabRefs, linhasRefs);
 
@@ -267,7 +268,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
       formato: 'text/csv',
       bytes: bytesRefsCsv,
       linhas: linhasRefs.length,
-      descricao: `Catálogo completo de ${linhasRefs.length} vínculos (${eixosEscola.resumoContagens.obras} obras distintas, sendo ${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas) por cidade com tipo de fonte, autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
+      descricao: `Catálogo completo de ${eixosEscola.resumoContagens.vinculos} vínculos por cidade${eixosEscola.resumoContagens.vinculosRecorte ? ` + ${eixosEscola.resumoContagens.vinculosRecorte} vínculos em recortes regionais` : ''} (${eixosEscola.resumoContagens.obras} obras distintas, sendo ${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas) com nível territorial, tipo de fonte, autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
       licenca: 'CC BY 4.0 (metadados; obras nc: true preservam restrição não comercial)',
     },
   ];

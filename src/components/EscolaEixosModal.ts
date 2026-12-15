@@ -102,10 +102,17 @@ export interface TrabalhoCidadeEscola {
   tipo?: TipoObra;
 }
 
+export interface RecorteAcervoEscola {
+  eixo: number;
+  cidadesCitadas?: string[];
+  itens: TrabalhoCidadeEscola[];
+}
+
 export interface DadosEixosEscola {
   versao: string;
   resumoContagens: {
     vinculos: number;
+    vinculosRecorte?: number;
     obras: number;
     pronto: number;
     restricao: number;
@@ -127,9 +134,12 @@ export interface DadosEixosEscola {
   calendarioFestas?: FestaRegistro[];
   cidadesContagem?: Record<string, number>;
   eixoPorCidade?: Record<string, number>;
+  recortesContagem?: Record<string, number>;
+  eixoPorRecorte?: Record<string, number>;
   todasLinhas?: string[];
   todosAnos?: string[];
   porCidade: Record<string, TrabalhoCidadeEscola[]>;
+  porRecorte?: Record<string, RecorteAcervoEscola>;
 }
 
 const DADOS = eixosEscolaRaw as unknown as DadosEixosEscola;
@@ -143,17 +153,24 @@ const TEM_POR_CIDADE_EMBUTIDO = Object.keys(DADOS.porCidade || {}).length > 0;
 const CIDADES_CONTAGEM: Record<string, number> =
   DADOS.cidadesContagem ||
   Object.fromEntries(Object.entries(DADOS.porCidade || {}).map(([k, v]) => [k, v.length]));
-const TODAS_CHAVES_ACERVO = Object.keys(CIDADES_CONTAGEM).sort((a, b) => a.localeCompare(b, 'pt-BR'));
-const MUNICIPIOS_ACERVO = TODAS_CHAVES_ACERVO.filter((k) => k !== 'Oeste do Paraná');
-const TEM_RECORTE_OESTE = Boolean(CIDADES_CONTAGEM['Oeste do Paraná']);
+const RECORTES_CONTAGEM: Record<string, number> =
+  DADOS.recortesContagem ||
+  Object.fromEntries(Object.entries(DADOS.porRecorte || {}).map(([k, v]) => [k, (v?.itens || []).length]));
+const MUNICIPIOS_ACERVO = Object.keys(CIDADES_CONTAGEM).sort((a, b) => a.localeCompare(b, 'pt-BR'));
+const RECORTES_ACERVO = Object.keys(RECORTES_CONTAGEM).sort((a, b) => a.localeCompare(b, 'pt-BR'));
+const TODAS_CHAVES_ACERVO = [...MUNICIPIOS_ACERVO, ...RECORTES_ACERVO];
+const TODOS_ITENS_EMBUTIDOS = [
+  ...Object.values(DADOS.porCidade || {}).flat(),
+  ...Object.values(DADOS.porRecorte || {}).flatMap((r) => r?.itens || []),
+];
 const TODAS_LINHAS_ACERVO: string[] =
   DADOS.todasLinhas ||
-  [...new Set(Object.values(DADOS.porCidade || {}).flat().map((i) => i.l).filter(Boolean))].sort((a, b) =>
+  [...new Set(TODOS_ITENS_EMBUTIDOS.map((i) => i.l).filter(Boolean))].sort((a, b) =>
     a.localeCompare(b, 'pt-BR'),
   );
 const TODOS_ANOS_ACERVO: string[] =
   DADOS.todosAnos ||
-  [...new Set(Object.values(DADOS.porCidade || {}).flat().map((i) => extrairAnoCredito(i.cr)).filter(Boolean))].sort(
+  [...new Set(TODOS_ITENS_EMBUTIDOS.map((i) => extrairAnoCredito(i.cr)).filter(Boolean))].sort(
     (a, b) => b.localeCompare(a),
   );
 
@@ -184,13 +201,19 @@ function carregarEixoJson(numero: number): Promise<Record<string, TrabalhoCidade
 }
 
 async function obterMapaEstudosParaFiltro(filtro: string): Promise<Record<string, TrabalhoCidadeEscola[]>> {
-  if (TEM_POR_CIDADE_EMBUTIDO) return DADOS.porCidade;
+  if (TEM_POR_CIDADE_EMBUTIDO) {
+    const mapa: Record<string, TrabalhoCidadeEscola[]> = { ...DADOS.porCidade };
+    for (const [rec, dadosRec] of Object.entries(DADOS.porRecorte || {})) {
+      mapa[rec] = dadosRec?.itens || [];
+    }
+    return mapa;
+  }
   const eixoObj = DADOS.eixos.find((e) => e.id === filtro);
   if (eixoObj) {
     return carregarEixoJson(eixoObj.numero);
   }
   if (filtro !== 'todas') {
-    const num = DADOS.eixoPorCidade?.[filtro] || (/oeste/i.test(filtro) ? 6 : 1);
+    const num = DADOS.eixoPorCidade?.[filtro] || DADOS.eixoPorRecorte?.[filtro] || 1;
     return carregarEixoJson(num);
   }
   const mapas = await Promise.all(DADOS.eixos.map((e) => carregarEixoJson(e.numero)));
@@ -541,7 +564,7 @@ export class EscolaEixosModal {
       const abaSeq = ++this.renderAbaSeq;
       const todasChaves = TODAS_CHAVES_ACERVO;
       const municipios = MUNICIPIOS_ACERVO;
-      const temRecorteOeste = TEM_RECORTE_OESTE;
+      const recortes = RECORTES_ACERVO;
       const c = DADOS.resumoContagens;
       const todasLinhas = TODAS_LINHAS_ACERVO;
       const todosAnos = TODOS_ANOS_ACERVO;
@@ -550,7 +573,7 @@ export class EscolaEixosModal {
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
             <p>
-              <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas — ${(c.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade):</strong>
+              <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas — ${(c.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade${c.vinculosRecorte ? ` + ${c.vinculosRecorte} em recortes regionais` : ''}):</strong>
               ${c.pronto} vínculos prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
               Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
@@ -562,7 +585,7 @@ export class EscolaEixosModal {
             <label>
               <span>Eixo, cidade ou recorte</span>
               <select id="escola-cidade-select">
-                <option value="todas" ${this.cidadeFiltro === 'todas' ? 'selected' : ''}>Todas (${municipios.length} municípios${temRecorteOeste ? ' + recorte Oeste' : ''})</option>
+                <option value="todas" ${this.cidadeFiltro === 'todas' ? 'selected' : ''}>Todas (${municipios.length} municípios${recortes.length ? ` + ${recortes.length} recorte${recortes.length > 1 ? 's' : ''}` : ''})</option>
                 <optgroup label="Eixos do atlas">
                   ${DADOS.eixos.map((e) => `<option value="${escapeHtml(e.id)}" ${this.cidadeFiltro === e.id ? 'selected' : ''}>${escapeHtml(e.nome)}</option>`).join('')}
                 </optgroup>
@@ -575,9 +598,14 @@ export class EscolaEixosModal {
                     .join('')}
                 </optgroup>
                 ${
-                  temRecorteOeste
-                    ? `<optgroup label="Recorte regional">
-                        <option value="Oeste do Paraná" ${this.cidadeFiltro === 'Oeste do Paraná' ? 'selected' : ''}>Oeste do Paraná — estudos regionais (${CIDADES_CONTAGEM['Oeste do Paraná']})</option>
+                  recortes.length
+                    ? `<optgroup label="Recortes regionais">
+                        ${recortes
+                          .map(
+                            (rec) =>
+                              `<option value="${escapeHtml(rec)}" ${this.cidadeFiltro === rec ? 'selected' : ''}>${escapeHtml(rec)} — estudos regionais (${RECORTES_CONTAGEM[rec]})</option>`,
+                          )
+                          .join('')}
                       </optgroup>`
                     : ''
                 }

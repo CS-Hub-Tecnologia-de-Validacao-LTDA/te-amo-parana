@@ -79,16 +79,28 @@ export function chaveObraUnica(item) {
   return `u:${urlNorm}`;
 }
 
-export function contarAcervo(porCidade) {
-  const todos = Object.values(porCidade || {}).flat();
+export function itensDePorRecorte(porRecorte) {
+  if (!porRecorte || typeof porRecorte !== 'object') return [];
+  const out = [];
+  for (const val of Object.values(porRecorte)) {
+    if (Array.isArray(val)) out.push(...val);
+    else if (val && Array.isArray(val.itens)) out.push(...val.itens);
+  }
+  return out;
+}
+
+export function contarAcervo(porCidade, porRecorte = {}) {
+  const todosCidade = Object.values(porCidade || {}).flat();
+  const todosRecorte = itensDePorRecorte(porRecorte);
+  const todosObras = [...todosCidade, ...todosRecorte];
   const porObra = new Map();
-  for (const it of todos) {
+  for (const it of todosObras) {
     const chave = chaveObraUnica(it);
     if (!porObra.has(chave)) porObra.set(chave, []);
     porObra.get(chave).push(it);
   }
   const obrasPorSituacao = { pronto: 0, restricao: 0, complementar: 0, conferir: 0 };
-  const temAlgumTipo = todos.some((i) => typeof i.tipo === 'string' && i.tipo.length > 0);
+  const temAlgumTipo = todosObras.some((i) => typeof i.tipo === 'string' && i.tipo.length > 0);
   const porTipo = temAlgumTipo
     ? {
         pesquisa: 0,
@@ -118,14 +130,15 @@ export function contarAcervo(porCidade) {
     }
   }
   const resultado = {
-    vinculos: todos.length,
+    vinculos: todosCidade.length,
+    vinculosRecorte: todosRecorte.length,
     obras: porObra.size,
-    pronto: todos.filter((i) => i.s === 'pronto').length,
-    restricao: todos.filter((i) => i.s === 'restricao').length,
-    complementar: todos.filter((i) => i.s === 'complementar').length,
-    conferir: todos.filter((i) => i.s === 'conferir').length,
-    priA: todos.filter((i) => i.p === 'A').length,
-    nc: todos.filter((i) => Boolean(i.nc)).length,
+    pronto: todosCidade.filter((i) => i.s === 'pronto').length,
+    restricao: todosCidade.filter((i) => i.s === 'restricao').length,
+    complementar: todosCidade.filter((i) => i.s === 'complementar').length,
+    conferir: todosCidade.filter((i) => i.s === 'conferir').length,
+    priA: todosCidade.filter((i) => i.p === 'A').length,
+    nc: todosCidade.filter((i) => Boolean(i.nc)).length,
     obrasPorSituacao,
     obrasPriA,
     obrasNc,
@@ -522,8 +535,8 @@ export function integrarOnda({
       });
   }
 
-  // Recontar resumoContagens (obras distintas + vínculos obra×cidade) sobre todo porCidade
-  const contagens = contarAcervo(eixosEscola.porCidade);
+  // Recontar resumoContagens (obras distintas + vínculos obra×cidade + vínculos de recorte)
+  const contagens = contarAcervo(eixosEscola.porCidade, eixosEscola.porRecorte);
   eixosEscola.resumoContagens = contagens;
 
   // Reordenar rede.cidades por eixo, território e nome
@@ -547,7 +560,8 @@ export function integrarOnda({
   const dataStr = relatorio.data;
   const totalRede = redeParana.cidades.length;
   redeParana.versao = `Rede de ${totalRede} cidades · atualização de ${dataStr}`;
-  eixosEscola.versao = `Acervo de ${contagens.obras} obras (${contagens.vinculos} vínculos) em ${totalRede} cidades · atualização de ${dataStr}`;
+  const sufixoRecorte = contagens.vinculosRecorte ? ` + ${contagens.vinculosRecorte} em recortes` : '';
+  eixosEscola.versao = `Acervo de ${contagens.obras} obras (${contagens.vinculos} vínculos${sufixoRecorte}) em ${totalRede} cidades · atualização de ${dataStr}`;
 
   // Ordenar chaves de leiturasCidades alfabeticamente para diffs limpos
   const leiturasOrdenadas = {};
@@ -558,6 +572,7 @@ export function integrarOnda({
   // Atualizar acervo-academico.json
   acervoAcademico.totalObras = contagens.obras;
   acervoAcademico.totalVinculos = contagens.vinculos;
+  acervoAcademico.totalVinculosRecorte = contagens.vinculosRecorte;
   acervoAcademico.totalCatalogado = contagens.vinculos;
   delete acervoAcademico.totalPronto;
   acervoAcademico.obrasPorSituacao = contagens.obrasPorSituacao;

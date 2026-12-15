@@ -408,7 +408,11 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
     );
   }
 
-  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+  const paresEixosRegra11 = [
+    ...Object.entries(eixos.porCidade),
+    ...Object.entries(eixos.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
+  ];
+  for (const [cid, lista] of paresEixosRegra11) {
     for (const it of lista) {
       for (const [campo, val] of [['tx', it.tx], ['cu', it.cu], ['cr', it.cr]]) {
         const hits = detectarGeneroAdivinhado(val || '');
@@ -444,8 +448,8 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
     );
   }
 
-  // 2. Trabalhos pronto sem escopo: 0 em cidades novas (fora da base legada de 145 + Oeste do Paraná) e teto global <= 526
-  const cidadesLegadasSemEscopo = new Set([...eixos.eixos.flatMap((e) => e.cidades || []), 'Oeste do Paraná']);
+  // 2. Trabalhos pronto sem escopo: 0 em cidades novas (fora da base legada de 145) e teto global <= 523
+  const cidadesLegadasSemEscopo = new Set([...eixos.eixos.flatMap((e) => e.cidades || [])]);
   let totalSemEscopo = 0;
   for (const [cid, lista] of Object.entries(eixos.porCidade)) {
     const nSem = lista.filter((t) => t.s === 'pronto' && !t.escopo).length;
@@ -454,7 +458,7 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
       assert.equal(nSem, 0, `Cidade nova ${cid} não pode ter trabalho pronto sem campo escopo`);
     }
   }
-  assert.ok(totalSemEscopo <= 526, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 526)`);
+  assert.ok(totalSemEscopo <= 523, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 523)`);
 
   // 3. Links ruins em trabalhos pronto (ratchet datado 2026-12-15: 3 Museu SJP + 3 Unicentro Guarapuava)
   const EXCECOES_LINKS_RUINS_PRONTO = {

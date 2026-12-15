@@ -6,7 +6,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 |---|---:|
 | Cidades na rede (principais + regionais) | **381** (357 + 24) |
 | Referências distintas (obras) / `tipo=pesquisa` | **1882** (**1490** pesquisas) |
-| Vínculos obra×cidade em `eixos-escola.json` | **2116** |
+| Vínculos obra×cidade em `eixos-escola.json` | **2112** (4 em recortes regionais) |
 | Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
 | Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **67** (**67** sem reserva) |
 | Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **98** (**98** por `tipo=pesquisa`) |
@@ -14,7 +14,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Valores distintos de linha temática no acervo | **126** |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **490** / 33 |
 | `pronto` com `escopo: municipio` sem citar município em `cr`/`pt` (Lista 02b) | **84** |
-| Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **166** |
+| Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **163** |
 | Links a trocar ou ausentes — total / `pronto` (Lista 03) | **30** (6 `pronto`) |
 | Ocorrências de gênero adivinhado em `leituras-cidades.json` / `eixos-escola.json` (Lista 04) | **0** / **0** |
 | Leituras que abrem pelo IBGE (Lista 05) | **155** de 381 |

@@ -59,7 +59,8 @@
 
 | Coluna | Tipo | Descrição |
 |---|---|---|
-| `cidade` | string | Município associado à referência (ou o recorte regional `Oeste do Paraná` para registros de escopo supramunicipal sem cidade única). |
+| `cidade` | string | Município associado à referência (ou nome do recorte supramunicipal quando `nivel_territorial = recorte`, ex.: `Oeste do Paraná`). |
+| `nivel_territorial` | `cidade` \| `recorte` | Indica se o vínculo pertence a um município (`porCidade`) ou a um recorte supramunicipal (`porRecorte`). |
 | `eixo` | string | Eixo escolar (`Eixo 1` a `Eixo 9`). |
 | `estado` | string | Estágio de leitura (`pronto`, `restricao`, `complementar`, `conferir`). |
 | `prioridade` | `A` \| `B` \| `C` | Prioridade escolar. |

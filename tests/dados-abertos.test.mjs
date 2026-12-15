@@ -86,13 +86,22 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   const { rows: rowsCidades } = parseCsvRows(readFileSync('dist/dados/cidades.csv', 'utf8'));
   assert.equal(rowsCidades.length, rede.cidades.length, `cidades.csv deve ter ${rede.cidades.length} linhas`);
 
-  // 4. referencias.csv === eixos-escola vínculos, coluna tipo válida em 100% e preservação integral de nc: true
+  // 4. referencias.csv === eixos-escola vínculos (porCidade + porRecorte), coluna nivel_territorial e tipo válidas em 100%, preservação de nc: true
   const { header: headerRefs, rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
   assert.ok(headerRefs.includes('tipo'), 'Coluna tipo ausente em referencias.csv');
-  assert.equal(rowsRefs.length, eixos.resumoContagens.vinculos, `referencias.csv deve ter ${eixos.resumoContagens.vinculos} linhas`);
+  assert.ok(headerRefs.includes('nivel_territorial'), 'Coluna nivel_territorial ausente em referencias.csv');
+  const totalEsperadoCsv = eixos.resumoContagens.vinculos + (eixos.resumoContagens.vinculosRecorte || 0);
+  assert.equal(rowsRefs.length, totalEsperadoCsv, `referencias.csv deve ter ${totalEsperadoCsv} linhas`);
+  assert.equal(rowsRefs.filter((r) => r.nivel_territorial === 'cidade').length, eixos.resumoContagens.vinculos, 'Linhas nivel_territorial=cidade devem igualar resumoContagens.vinculos');
+  assert.equal(rowsRefs.filter((r) => r.nivel_territorial === 'recorte').length, eixos.resumoContagens.vinculosRecorte || 0, 'Linhas nivel_territorial=recorte devem igualar resumoContagens.vinculosRecorte');
+  const todosItensEixos = [
+    ...Object.values(eixos.porCidade).flat(),
+    ...Object.values(eixos.porRecorte || {}).flatMap((r) => r.itens || []),
+  ];
+  const ncEsperadoCsv = todosItensEixos.filter((it) => Boolean(it.nc)).length;
   const ncCsv = rowsRefs.filter((r) => r.uso_nao_comercial === 'sim').length;
-  assert.equal(ncCsv, eixos.resumoContagens.nc, `Contagem nc:true em referencias.csv (${ncCsv}) diverge de eixos-escola (${eixos.resumoContagens.nc})`);
-  const semEscopoEsperado = Object.values(eixos.porCidade).flat().filter((it) => !it.escopo).length;
+  assert.equal(ncCsv, ncEsperadoCsv, `Contagem nc:true em referencias.csv (${ncCsv}) diverge de eixos-escola (${ncEsperadoCsv})`);
+  const semEscopoEsperado = todosItensEixos.filter((it) => !it.escopo).length;
   const semEscopoCsv = rowsRefs.filter((r) => r.escopo === '').length;
   assert.equal(semEscopoCsv, semEscopoEsperado, `referencias.csv não deve fabricar escopo="municipio" em linhas sem escopo (${semEscopoCsv} !== ${semEscopoEsperado})`);
   const tipoInvalido = rowsRefs.find((r) => !TIPOS_OBRA.has(r.tipo));

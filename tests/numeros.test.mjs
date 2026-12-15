@@ -79,10 +79,12 @@ test('13b (guarda 1): contagens de rede-parana, eixos-escola e acervo-academico 
   assert.equal(rede.resumo.cidadesNoMapa, noMapa, 'rede-parana.resumo.cidadesNoMapa diverge');
   assert.equal(acervo.cidadesCatalogadas, rede.cidades.length, 'acervo.cidadesCatalogadas deve igualar rede.cidades.length');
 
-  const calculado = contarAcervo(eixos.porCidade);
-  assert.deepEqual(eixos.resumoContagens, calculado, 'eixos-escola.resumoContagens diverge de contarAcervo(porCidade)');
+  const calculado = contarAcervo(eixos.porCidade, eixos.porRecorte);
+  assert.deepEqual(eixos.resumoContagens, calculado, 'eixos-escola.resumoContagens diverge de contarAcervo(porCidade, porRecorte)');
+  assert.equal(eixos.resumoContagens.vinculos, Object.values(eixos.porCidade).reduce((s, l) => s + l.length, 0), 'vinculos deve ser exatamente a soma por cidade (13c P8)');
   assert.equal(acervo.totalObras, calculado.obras, 'acervo.totalObras diverge de contarAcervo');
   assert.equal(acervo.totalVinculos, calculado.vinculos, 'acervo.totalVinculos diverge de contarAcervo');
+  assert.equal(acervo.totalVinculosRecorte ?? 0, calculado.vinculosRecorte, 'acervo.totalVinculosRecorte diverge de contarAcervo');
   assert.deepEqual(acervo.obrasPorSituacao, calculado.obrasPorSituacao, 'acervo.obrasPorSituacao diverge');
   assert.deepEqual(acervo.obrasPorTipo, calculado.porTipo, 'acervo.obrasPorTipo diverge de contarAcervo.porTipo');
   const somaObrasSit = Object.values(calculado.obrasPorSituacao).reduce((a, b) => a + b, 0);
@@ -98,7 +100,11 @@ test('13b (guarda 1): contagens de rede-parana, eixos-escola e acervo-academico 
   const porObraNc = new Map();
   const porObraTipo = new Map();
   const tipoPorUrl = new Map();
-  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+  const todosPares = [
+    ...Object.entries(eixos.porCidade),
+    ...Object.entries(eixos.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
+  ];
+  for (const [cid, lista] of todosPares) {
     for (const it of lista) {
       assert.ok(!/error_pages\/captcha\.html/i.test(it.u || ''), `URL de captcha em ${cid}: ${it.u}`);
       assert.ok(it.tipo && TIPOS_OBRA.has(it.tipo), `tipo ausente ou inválido em ${cid}: ${it.tipo} (${it.cr})`);

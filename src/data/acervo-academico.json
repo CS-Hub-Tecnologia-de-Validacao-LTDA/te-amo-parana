@@ -1,7 +1,7 @@
 {
   "totalObras": 1882,
-  "totalVinculos": 2116,
-  "totalCatalogado": 2116,
+  "totalVinculos": 2112,
+  "totalCatalogado": 2112,
   "obrasPorSituacao": {
     "pronto": 1189,
     "restricao": 13,
@@ -19,12 +19,12 @@
   },
   "obrasPrioridadeA": 856,
   "obrasUsoNaoComercial": 191,
-  "totalProntoTextoBase": 1276,
-  "totalComplementar": 629,
+  "totalProntoTextoBase": 1275,
+  "totalComplementar": 626,
   "totalProntoComRestricao": 13,
   "totalConferirAntes": 198,
-  "totalPrioridadeA": 918,
-  "totalUsoNaoComercial": 217,
+  "totalPrioridadeA": 917,
+  "totalUsoNaoComercial": 214,
   "cidadesCatalogadas": 381,
   "destaques": [
     {
@@ -587,5 +587,6 @@
       "usoNaoComercial": false,
       "cuidado": ""
     }
-  ]
+  ],
+  "totalVinculosRecorte": 4
 }

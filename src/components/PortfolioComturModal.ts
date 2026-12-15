@@ -41,6 +41,7 @@ interface TrabalhoAcademico {
 const ACERVO_ACADEMICO = acervoAcademicoRaw as {
   totalObras: number;
   totalVinculos: number;
+  totalVinculosRecorte?: number;
   totalCatalogado: number;
   obrasPorSituacao?: {
     pronto: number;
@@ -430,7 +431,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Acervo de Referências (${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} obras · ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um acervo de <strong>${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências distintas (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade)</strong> (${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} vínculos texto-base, ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar, ${ACERVO_ACADEMICO.totalProntoComRestricao} com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} municípios (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) e o recorte regional Oeste do Paraná). Obras com licença não comercial (CC BY-NC / uso educacional) são exibidas exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um acervo de <strong>${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências distintas (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade${ACERVO_ACADEMICO.totalVinculosRecorte ? ` + ${ACERVO_ACADEMICO.totalVinculosRecorte} em recortes regionais` : ''})</strong> (${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} vínculos texto-base, ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar, ${ACERVO_ACADEMICO.totalProntoComRestricao} com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas} municípios (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) e recortes regionais). Obras com licença não comercial (CC BY-NC / uso educacional) são exibidas exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>

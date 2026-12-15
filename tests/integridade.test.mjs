@@ -424,11 +424,12 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
   assert.equal(acervoAcademico.totalObras, 1882);
-  assert.equal(acervoAcademico.totalVinculos, 2116);
-  assert.equal(acervoAcademico.totalCatalogado, 2116);
+  assert.equal(acervoAcademico.totalVinculos, 2112);
+  assert.equal(acervoAcademico.totalVinculosRecorte, 4);
+  assert.equal(acervoAcademico.totalCatalogado, 2112);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
   assert.equal(acervoAcademico.obrasPorSituacao.restricao, 13);
-  assert.equal(acervoAcademico.totalPrioridadeA, 918);
+  assert.equal(acervoAcademico.totalPrioridadeA, 917);
   assert.equal(acervoAcademico.cidadesCatalogadas, 381);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
@@ -439,17 +440,33 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (URLs válidas ou vazias, zero tx em conferir!)
+  // Valida eixos-escola.json (13c P8: 100% das chaves de porCidade estão em rede-parana.json; recortes ficam em porRecorte)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
   assert.equal(eixosEscola.resumoContagens.obras, 1882, 'eixos-escola.json deve contabilizar 1882 obras distintas');
-  assert.equal(eixosEscola.resumoContagens.vinculos, 2116, 'eixos-escola.json deve indexar todos os 2116 vínculos');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2112, 'eixos-escola.json deve indexar todos os 2112 vínculos obra×cidade');
+  assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
+  const nomesRedeSet = new Set(redeParana.cidades.map((c) => c.nome));
+  const chavesPorCidade = Object.keys(eixosEscola.porCidade);
+  assert.equal(chavesPorCidade.length, nomesRedeSet.size, 'porCidade deve ter exatamente o mesmo número de chaves que rede-parana.cidades');
+  for (const k of chavesPorCidade) {
+    assert.ok(nomesRedeSet.has(k), `Chave em porCidade não é cidade da rede (13c P8): ${k}`);
+  }
+  for (const [rec, dadosRec] of Object.entries(eixosEscola.porRecorte || {})) {
+    assert.ok(!nomesRedeSet.has(rec), `Chave de porRecorte colide com município da rede: ${rec}`);
+    assert.ok(dadosRec.eixo >= 1 && dadosRec.eixo <= 9, `porRecorte[${rec}] deve informar eixo 1..9`);
+    assert.ok(Array.isArray(dadosRec.itens) && dadosRec.itens.length > 0, `porRecorte[${rec}] deve conter itens`);
+  }
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.vinculos, 'resumoContagens.vinculos = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {
     assert.equal(todosItens.filter((i) => i.s === k).length, eixosEscola.resumoContagens[k], `resumoContagens.${k} confere com porCidade`);
   }
-  for (const [cid, lista] of Object.entries(eixosEscola.porCidade)) {
+  const todosComRecorte = [
+    ...Object.entries(eixosEscola.porCidade),
+    ...Object.entries(eixosEscola.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
+  ];
+  for (const [cid, lista] of todosComRecorte) {
     for (const item of lista) {
       if (item.s === 'conferir') {
         assert.ok(!item.tx, `Trabalho em conferência (${cid}) não pode publicar texto-base como fato!`);
