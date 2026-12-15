@@ -10,7 +10,20 @@ const redeParana = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'))
 test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/te-amo-parana/', () => {
   assert.ok(existsSync('dist/sitemap.xml'), 'dist/sitemap.xml ausente (execute pnpm build antes)');
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
-  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  let locs = [];
+  if (xml.includes('<sitemapindex')) {
+    const subs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+    assert.ok(subs.length >= 4, 'sitemapindex deve apontar para os sub-sitemaps por tipo');
+    for (const sub of subs) {
+      assert.ok(sub.startsWith(SITE + '/'), `Sub-sitemap fora do domínio: ${sub}`);
+      const subArq = `dist${sub.slice(SITE.length)}`;
+      assert.ok(existsSync(subArq), `Sub-sitemap ausente em disco: ${subArq}`);
+      const subXml = readFileSync(subArq, 'utf8');
+      locs.push(...[...subXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]));
+    }
+  } else {
+    locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  }
   // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
   assert.ok(locs.length <= 700, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);

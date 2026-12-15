@@ -19,6 +19,7 @@ import {
   SITE_URL,
   altFoto,
   jsonLdArtigo,
+  jsonLdCidade,
   jsonLdColecao,
   jsonLdPaginaSimples,
   rodapeInstitucionalHtml,
@@ -91,13 +92,20 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     const capa = locaisCidade.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
     const url = `${SITE_URL}/cidade/${slug}/`;
     const leituraCidade = leiturasCidades[cid.nome] || '';
+    const textoLeitura = typeof leituraCidade === 'string' ? leituraCidade : leituraCidade?.texto || '';
     const semLugar = locaisCidade.length === 0;
     const regional = ehCidadeRegional(cid);
-    const desc = regional
+    const vizinhasTerritorio = redeParana.cidades
+      .filter(c => c.territorio === cid.territorio && c.nome !== cid.nome)
+      .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    const descBase = regional
       ? `${cid.nome} (PR): o que as pesquisas sobre a região contam (${estudos.length} referências) no ${reg.nomeCurto}, território ${cid.territorio}.`
       : semLugar
         ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências acadêmicas no ${reg.nomeCurto}, território ${cid.territorio}.`
         : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
+    const desc = textoLeitura && textoLeitura.length >= 80
+      ? `${cid.nome} (PR): ${textoLeitura}`
+      : descBase;
 
     const papelLabel = regional
       ? 'Pesquisa regional (2º nível)'
@@ -139,7 +147,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       <header class="hub-cabeca">
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
-        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a> e o território turístico <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Decreto Estadual nº 10.256/2025). ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
+        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências acadêmicas catalogadas e ainda nenhum lugar no mapa.` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar mapeado' : 'lugares mapeados'}${estudos.length ? ` e ${estudos.length} referências acadêmicas catalogadas` : ''} no atlas gratuito da NCS.`}</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${semLugar ? 'no atlas' : 'no mapa'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
@@ -164,6 +173,13 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         </ul>
       </section>` : ''}
       ${blocoEstudos}
+      ${vizinhasTerritorio.length ? `<section aria-label="Outras cidades no território ${h(cid.territorio)}">
+        <h2>Outras cidades em ${h(cid.territorio)}</h2>
+        <div class="hub-rodape-links">
+          ${vizinhasTerritorio.slice(0, 16).map(v => `<a href="${BASE}/cidade/${h(cidadeSlug(v.nome))}/">${h(v.nome)}</a>`).join('')}
+          <a href="${BASE}/territorio/${h(terrSlug)}/">Ver todo o território →</a>
+        </div>
+      </section>` : ''}
       <section class="hub-impressao-rodape" data-qr-cidade aria-label="Versão para impressão e código QR">
         ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false })}</div>` : ''}
         <div class="hub-qr-bloco">
@@ -178,12 +194,12 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       ${rodapeInstitucionalHtml()}
     </main>`;
 
-    const jsonLd = jsonLdColecao({
-      titulo: `${cid.nome}, Paraná`,
-      descricao: desc,
+    const jsonLd = jsonLdCidade({
+      cid,
+      reg,
+      desc,
       url,
-      secaoPai: [reg.nomeCurto, `${SITE_URL}/eixo/${reg.id}/`],
-      itens: locaisCidade.map(a => ({ nome: a.nome, url: `${SITE_URL}/lugar/${a.id}/` })),
+      locaisCidade,
     });
     await publicar('cidade', slug, 'Cidades  /  Paraná', tituloSeoCidade(cid.nome, regional, semLugar), desc, `${cid.territorio}`, capa, {
       html,
@@ -707,11 +723,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       </header>
       <div class="hub-diptico">
         <figure>
-          <a href="${BASE}/lugar/${h(imgPr.espaco)}/"><img fetchpriority="high" src="${BASE}/${h(imgPr.arquivo)}" alt="${h(altFoto(fPr, aPr))}" /></a>
+          <a href="${BASE}/lugar/${h(imgPr.espaco)}/"><img fetchpriority="high" src="${BASE}/${h(imgPr.arquivo)}" width="${fPr.largura}" height="${fPr.altura}" alt="${h(altFoto(fPr, aPr))}" /></a>
           <figcaption><strong>${h(imgPr.cidade)} · <a href="${BASE}/lugar/${h(imgPr.espaco)}/">${h(imgPr.nome)}</a></strong><br />${h(imgPr.legenda)}<br /><a href="${h(imgPr.origem)}" target="_blank" rel="noopener">${h(imgPr.autor)}</a> · <a href="${h(imgPr.licencaUrl)}" target="_blank" rel="noopener">${h(imgPr.licenca)}</a></figcaption>
         </figure>
         <figure>
-          <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/"><img loading="lazy" src="${IRMA_URL}/${h(imgLd.arquivo)}" alt="${h(imgLd.legenda)}" /></a>
+          <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/"><img loading="lazy" src="${IRMA_URL}/${h(imgLd.arquivo)}" width="${imgLd.largura || 960}" height="${imgLd.altura || 640}" alt="${h(imgLd.legenda)}" /></a>
           <figcaption><strong>${h(imgLd.cidade)} · <a href="${IRMA_URL}/lugar/${h(imgLd.espaco)}/">${h(imgLd.nome)} ↗</a></strong><br />${h(imgLd.legenda)}<br /><a href="${h(imgLd.origem)}" target="_blank" rel="noopener">${h(imgLd.autor)}</a> · <a href="${h(imgLd.licencaUrl)}" target="_blank" rel="noopener">${h(imgLd.licenca)}</a></figcaption>
         </figure>
       </div>

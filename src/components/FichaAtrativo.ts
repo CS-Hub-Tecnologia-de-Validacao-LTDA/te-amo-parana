@@ -13,6 +13,7 @@ import {
 import { distanciaKm, formatarCoordsDms, formatarDistancia } from '../lib/geo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
 import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
+import { textoConferidoEm } from '../lib/conferidoEm';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
 import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
@@ -156,6 +157,9 @@ function renderBlocoDetalhes(d: AtrativoDetalhe, modoLeitura = false): string {
       <p>${escapeHtml(d.dicaPratica || '')}</p>
       <p class="ficha-acessibilidade ${temFonteAcess ? 'is-conferida' : 'is-nao-conferida'}">
         <strong>Acessibilidade:</strong> ${htmlAcess}
+      </p>
+      <p class="ficha-conferido-em" data-conferido-em>
+        <strong>Conferência da ficha:</strong> ${escapeHtml(textoConferidoEm(d))}
       </p>
     </section>
   `;

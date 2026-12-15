@@ -1,6 +1,6 @@
 # 10 · Velocidade, SEO e comparativo contínuo
 
-Estado: planejada. Já no ar: dados estruturados (JSON-LD) em todas as páginas geradas (`scripts/seo-jsonld.mjs`), `sitemap.xml` gerado no build, `canonical`, Open Graph e aviso ao IndexNow (`scripts/indexnow.mjs`).
+Estado: implementada (PR #60 código/SEO/velocidade + PR #61 carga real de `conferidoEm` — 15/12/2026). Medição móvel 4G registrada em `docs/planejamento/medicoes/velocidade-2026-12-15.md` (8/8 páginas com LCP < 2,5 s, CLS ≤ 0,0155 e capa inicial em 10,9 KB JS + 9,5 KB CSS gzip); teste de peso (`tests/peso-bundle.test.mjs`) e sitemap particionado acima de 300 cidades (`scripts/sitemap.mjs`) ativos no CI; JSON-LD `Place`/`City` com `containedInPlace` Paraná, ligações internas entre cidades vizinhas do território e rotas nos lugares, `conferidoEm` real sem datas inventadas e destaque do território turístico oficial no ar.
 
 ## Objetivo
 

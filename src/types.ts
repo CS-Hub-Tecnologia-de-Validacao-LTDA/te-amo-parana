@@ -113,6 +113,9 @@ export interface AtrativoDetalhe {
   acessibilidade?: string | AcessibilidadeLocal;
   acessibilidadeFonte?: string;
   situacaoConferencia?: string;
+  conferidoEm?: string;
+  conferidoRef?: string;
+  confirmadoPor?: { instituicao: string; data: string; nota?: string };
   fontes?: FonteFicha[];
   depoimento?: DepoimentoLocal;
 }
