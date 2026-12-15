@@ -25,6 +25,7 @@ Juranda,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Fernandes Pinheiro,principal,4,Terra dos Pinheirais,4,sim,não
 Iguaraçu,principal,5,Encantos dos Ipês,4,sim,não
 Turvo,principal,5,"Entre Matas, Morros e Rios",4,sim,não
+Leópolis,principal,5,Norte do Paraná,4,sim,não
 São Jerônimo da Serra,principal,5,Norte do Paraná,4,sim,não
 Andirá,principal,5,Norte Pioneiro,4,sim,não
 Japira,regional,5,Norte Pioneiro,4,sim,não
@@ -54,10 +55,10 @@ Araruna,principal,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Campina da Lagoa,regional,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Santa Fé,principal,5,Encantos dos Ipês,3,sim,não
 Nova Tebas,principal,5,"Entre Matas, Morros e Rios",3,sim,não
-Leópolis,principal,5,Norte do Paraná,3,sim,não
 Miraselva,regional,5,Norte do Paraná,3,sim,não
 Barra do Jacaré,regional,5,Norte Pioneiro,3,sim,não
 Jaboti,principal,5,Norte Pioneiro,3,sim,não
+Pinhalão,principal,5,Norte Pioneiro,3,sim,não
 Iguatu,principal,6,Riquezas do Oeste,3,sim,não
 Nova Aurora,principal,6,Riquezas do Oeste,3,sim,não
 Renascença,principal,6,Vales do Iguaçu,3,sim,não
@@ -74,7 +75,6 @@ Faxinal,principal,9,Vale do Ivaí,3,sim,não
 Kaloré,principal,9,Vale do Ivaí,3,sim,não
 Rio Bom,regional,9,Vale do Ivaí,3,sim,não
 Rosário do Ivaí,principal,9,Vale do Ivaí,3,sim,não
-Pinhalão,principal,5,Norte Pioneiro,2,sim,não
 Bom Jesus do Sul,regional,6,Vales do Iguaçu,2,sim,não
 Sulina,principal,6,Vales do Iguaçu,2,sim,não
 Quitandinha,principal,7,Rotas do Pinhão,2,sim,não
@@ -117,6 +117,7 @@ Rio Branco do Ivaí,principal,9,Vale do Ivaí,5,não,não
 Imbaú,principal,2,Campos Gerais,4,não,não
 Ivaí,principal,2,Campos Gerais,4,não,não
 São João do Triunfo,principal,2,Campos Gerais,4,não,não
+Sengés,principal,2,Campos Gerais,4,não,não
 Corumbataí do Sul,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Engenheiro Beltrão,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Janiópolis,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
@@ -143,10 +144,12 @@ Laranjal,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Santa Maria do Oeste,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Figueira,principal,5,Norte do Paraná,4,não,não
 Florestópolis,principal,5,Norte do Paraná,4,não,não
+Nova América da Colina,principal,5,Norte do Paraná,4,não,não
 Sertanópolis,principal,5,Norte do Paraná,4,não,não
 Uraí,principal,5,Norte do Paraná,4,não,não
 Conselheiro Mairinck,principal,5,Norte Pioneiro,4,não,não
 Itambaracá,principal,5,Norte Pioneiro,4,não,não
+Joaquim Távora,principal,5,Norte Pioneiro,4,não,não
 Santa Amélia,principal,5,Norte Pioneiro,4,não,não
 Santana do Itararé,regional,5,Norte Pioneiro,4,não,não
 Entre Rios do Oeste,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,não,não
@@ -178,7 +181,6 @@ Tuneiras do Oeste,principal,8,Cinturão Verde,4,não,não
 Santa Cruz de Monte Castelo,principal,8,Encontro das Águas e Biomas,4,não,não
 Lidianópolis,principal,9,Vale do Ivaí,4,não,não
 Ipiranga,principal,2,Campos Gerais,3,não,não
-Sengés,principal,2,Campos Gerais,3,não,não
 Ventania,principal,2,Campos Gerais,3,não,não
 Luiziana,principal,3,"Ecoaventuras, Histórias e Sabores",3,não,não
 Quinta do Sol,principal,3,"Ecoaventuras, Histórias e Sabores",3,não,não
@@ -196,15 +198,18 @@ Cafeara,principal,5,Norte do Paraná,3,não,não
 Centenário do Sul,regional,5,Norte do Paraná,3,não,não
 Guaraci,principal,5,Norte do Paraná,3,não,não
 Jaguapitã,principal,5,Norte do Paraná,3,não,não
-Nova América da Colina,principal,5,Norte do Paraná,3,não,não
 Nova Fátima,regional,5,Norte do Paraná,3,não,não
 Primeiro de Maio,principal,5,Norte do Paraná,3,não,não
 Sabáudia,regional,5,Norte do Paraná,3,não,não
 Santa Cecília do Pavão,principal,5,Norte do Paraná,3,não,não
 Santo Antônio do Paraíso,principal,5,Norte do Paraná,3,não,não
 São Sebastião da Amoreira,principal,5,Norte do Paraná,3,não,não
-Joaquim Távora,principal,5,Norte Pioneiro,3,não,não
+Sertaneja,principal,5,Norte do Paraná,3,não,não
+Abatiá,principal,5,Norte Pioneiro,3,não,não
 Jundiaí do Sul,principal,5,Norte Pioneiro,3,não,não
+Quatiguá,principal,5,Norte Pioneiro,3,não,não
+Ribeirão do Pinhal,principal,5,Norte Pioneiro,3,não,não
+Salto do Itararé,principal,5,Norte Pioneiro,3,não,não
 Jandaia do Sul,principal,5,Vale do Ivaí,3,não,não
 Mercedes,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,3,não,não
 Espigão Alto do Iguaçu,regional,6,Riquezas do Oeste,3,não,não
@@ -243,11 +248,6 @@ Boa Esperança,principal,3,"Ecoaventuras, Histórias e Sabores",2,não,não
 Guamiranga,principal,4,Terra dos Pinheirais,2,não,não
 Nova Santa Bárbara,regional,5,Norte do Paraná,2,não,não
 Pitangueiras,regional,5,Norte do Paraná,2,não,não
-Sertaneja,principal,5,Norte do Paraná,2,não,não
-Abatiá,principal,5,Norte Pioneiro,2,não,não
-Quatiguá,principal,5,Norte Pioneiro,2,não,não
-Ribeirão do Pinhal,principal,5,Norte Pioneiro,2,não,não
-Salto do Itararé,principal,5,Norte Pioneiro,2,não,não
 Iracema do Oeste,principal,6,Riquezas do Oeste,2,não,não
 Barracão,regional,6,Vales do Iguaçu,2,não,não
 Pérola d'Oeste,principal,6,Vales do Iguaçu,2,não,não

@@ -3953,21 +3953,39 @@
       "cr": "Camargo, Carla Roseane de Sales. Os professores aposentados da rede estadual de educação do Paraná, do município de Sengés – PR: analogias entre aposentadoria, trabalho e envelhecimento (2023). UEPG.",
       "u": "https://ri.uepg.br/items/35ed502f-618e-4f11-a90e-2c2ad9ea7bd8",
       "nc": false,
-      "tx": "A tese de Camargo investiga as relações entre aposentadoria, trabalho e envelhecimento para professores aposentados da rede estadual de educação do Paraná no município de Sengés. A pesquisa…"
+      "tx": "A tese de Camargo investiga as relações entre aposentadoria, trabalho e envelhecimento para professores aposentados da rede estadual de educação do Paraná no município de Sengés. A pesquisa…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Estação Ferroviária de Sengés e rio Jaguaricatu",
       "cr": "IBGE. Sengés (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/senges.pdf",
       "nc": false,
-      "tx": "Segundo o histórico do IBGE, os primeiros moradores do território do atual município de Sengés estabeleceram-se por volta de 1893 às margens do rio Jaguaricatu, dedicando-se inicialmente ao…"
+      "tx": "Segundo o histórico do IBGE, os primeiros moradores do território do atual município de Sengés estabeleceram-se por volta de 1893 às margens do rio Jaguaricatu, dedicando-se inicialmente ao…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Sengés (sem ponto no mapa)",
+      "cr": "Spoladore, Angelo; Cottas, Luiz Roberto. A gruta do Portão de Cima e a gruta do Portão de Baixo: duas cavernas areníticas no município de Sengés - PR (2005). Geografia (UEL), v. 14, n. 2, p. 71-84.",
+      "u": "https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/6687",
+      "nc": true,
+      "tx": "O artigo apresenta o levantamento geológico da Gruta do Portão de Baixo e da Gruta do Portão de Cima, duas cavernas areníticas interligadas por claraboias nas rochas do Grupo Itararé no…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Fiates, Alzir Rozak. Funçoes de volume para povoamentos de Pinus elliottii var. elliottii e Pinus taeda L. para regiao de Itararé (SP)e Sengés (PR) (2013). UFPR.",
       "u": "https://bdtd.ibict.br/vufind/Record/UFPR_f576ffc0206881c889d0fdfe60a89107",
       "nc": false,
-      "tx": "A pesquisa de Fiates analisa e seleciona modelos matemáticos para estimar o volume total com casca de povoamentos de Pinus elliottii e Pinus taeda em uma área regional do distrito florestal de…"
+      "tx": "A pesquisa de Fiates analisa e seleciona modelos matemáticos para estimar o volume total com casca de povoamentos de Pinus elliottii e Pinus taeda em uma área regional do distrito florestal de…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Teixeira Soares": [
@@ -4948,14 +4966,29 @@
       "cr": "ROCHA, Patricia Alves da. Proposta pedagógica para o ensino de botânica nos anos inicias do ensino fundamental. (2021). UENP.",
       "u": "https://repositorio.uenp.edu.br/handle/123456789/702",
       "nc": false,
-      "tx": "A dissertação relata o desenvolvimento e a aplicação de uma proposta pedagógica para o estudo de Botânica nos anos iniciais do ensino fundamental, voltada a estudantes do último ano do Curso de…"
+      "tx": "A dissertação relata o desenvolvimento e a aplicação de uma proposta pedagógica para o estudo de Botânica nos anos iniciais do ensino fundamental, voltada a estudantes do último ano do Curso de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Ribeirão do Pinhal (sem ponto no mapa)",
+      "cr": "Jacometi, Érica Cavalcanti. A extração de argila : uma visão aproximada da realidade desta prática no interior do Paraná (2011). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/38495",
+      "nc": false,
+      "tx": "O estudo de caso analisa os procedimentos de extração de argila na zona rural de Ribeirão do Pinhal (PR), no bairro de Triolândia, onde a economia local se liga às cerâmicas que abastecem…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Ribeirão do Pinhal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ribeiraodopinhal.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE relata que, em 1923, José Domingues Faustino partiu das margens do rio das Cinzas com familiares e companheiros, acampando perto da Fazenda Santa Rita em área primitivamente…"
+      "tx": "O histórico do IBGE relata que, em 1923, José Domingues Faustino partiu das margens do rio das Cinzas com familiares e companheiros, acampando perto da Fazenda Santa Rita em área primitivamente…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Rio Bonito do Iguaçu": [
@@ -5166,14 +5199,29 @@
       "cr": "Matsushita, Milton Satoshi. Proposição de modelo de desenvolvimento municipal sustentável com apoio de sistema de informações geográficas : o caso Pinhalão - PR (2001). UFRGS.",
       "u": "https://lume.ufrgs.br/handle/10183/1987",
       "nc": false,
-      "tx": "O estudo define um modelo referencial para obtenção e tratamento de informações técnicas, sociais, econômicas e ambientais dos principais sistemas de produção municipais com apoio de Sistema de…"
+      "tx": "O estudo define um modelo referencial para obtenção e tratamento de informações técnicas, sociais, econômicas e ambientais dos principais sistemas de produção municipais com apoio de Sistema de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Pinhalão (sem ponto no mapa)",
+      "cr": "Domingues, Weslaine Silveira. Plano de ação para diminuir a prevalência da hipertensão e do diabetes mellitus e melhorar a adesão ao tratamento (2019). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/71009",
+      "nc": false,
+      "tx": "A pesquisa-ação realizada na Unidade Básica de Saúde do Distrito da Lavrinha, em Pinhalão (PR), baseou-se em diagnóstico situacional de 2018 voltado ao risco cardiovascular entre moradores com…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Estação Ferroviária e patrimônio histórico de Pinhalão",
       "cr": "IBGE. Pinhalão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhalao.pdf",
       "nc": false,
-      "tx": "O município teve origem em um patrimônio fundado em 1923 por Geraldo Vieira da Fonseca, e em 24 de fevereiro de 1924 foi inaugurada a Estação Ferroviária de Pinhalão com a chegada dos trilhos…"
+      "tx": "O município teve origem em um patrimônio fundado em 1923 por Geraldo Vieira da Fonseca, e em 24 de fevereiro de 1924 foi inaugurada a Estação Ferroviária de Pinhalão com a chegada dos trilhos…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Alvorada do Sul": [
@@ -5416,21 +5464,39 @@
       "cr": "Sales, Ester Valquiria Pereira Furtado [UNESP]. A recepção de narrativas longas por crianças do Ensino Fundamental I (2019). UNESP.",
       "u": "https://repositorio.unesp.br/handle/11449/182098",
       "nc": false,
-      "tx": "A dissertação de mestrado foi desenvolvida em 2017 no município de Nova América da Colina (PR), com duas turmas de quinto ano do Ensino Fundamental de uma escola pública municipal. Apoiado na…"
+      "tx": "A dissertação de mestrado foi desenvolvida em 2017 no município de Nova América da Colina (PR), com duas turmas de quinto ano do Ensino Fundamental de uma escola pública municipal. Apoiado na…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Nova América da Colina (sem ponto no mapa)",
+      "cr": "Sanches, Eduardo Tadeu. A importância da extensão rural na formação das organizações rurais : um estudo de caso (s.d.). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/54535",
+      "nc": false,
+      "tx": "O estudo de caso relata a formação e a consolidação da Associação de Produtores de Frutas Nova Citrus em Nova América da Colina (PR), acompanhada por 14 anos pela extensão rural pública (EMATER…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede urbana de Nova América da Colina (antigo distrito de São Sebastião da Amoreira)",
       "cr": "IBGE. Nova América da Colina (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaamericadacolina.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, Nova América da Colina originou-se da expansão territorial, da agricultura e do povoamento liderado por pioneiros como Oberom França de Oliveira, Athaide Rosa de Lima, Eugênio…"
+      "tx": "Segundo o IBGE, Nova América da Colina originou-se da expansão territorial, da agricultura e do povoamento liderado por pioneiros como Oberom França de Oliveira, Athaide Rosa de Lima, Eugênio…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Costa, Fábio Rodrigues da. A noção de municípios periféricos : contradições e desigualdades no estado do Paraná (2013). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a",
       "nc": false,
-      "tx": "A tese analisa contradições e desigualdades na produção do espaço no Estado do Paraná e classifica os 399 municípios paranaenses em quatro grupos a partir de critérios como despovoamento,…"
+      "tx": "A tese analisa contradições e desigualdades na produção do espaço no Estado do Paraná e classifica os 399 municípios paranaenses em quatro grupos a partir de critérios como despovoamento,…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Nova Santa Bárbara": [
@@ -5495,6 +5561,9 @@
       "u": "https://ri.uepg.br/items/e13133d4-c97b-46a7-abf1-8da015e91b4b",
       "nc": false,
       "tx": "O trabalho investiga estratégias para dar sentido ao ensino da história regional do Norte Pioneiro e da história local de Salto do Itararé com estudantes do Ensino Médio. A partir de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Conteúdo trata da colonização e da invisibilidade indígena no território; utilizar apenas como leitura de contexto em sala de aula, sem indicação de visitação livre a áreas sensíveis."
     },
     {
@@ -5503,7 +5572,19 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saltodoitarare.pdf",
       "nc": false,
       "tx": "Por volta de 1900, famílias mineiras chegaram à região então ocupada por indígenas guaranis e conhecida como Balsa dos Índios, onde o primeiro proprietário, Narciso Marinho, dividiu e vendeu…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "Registro menciona ocupação anterior por indígenas guaranis (Balsa dos Índios); utilizar exclusivamente para leitura histórica de contexto, sem visitação livre."
+    },
+    {
+      "pt": "leitura de contexto — Salto do Itararé (sem ponto no mapa)",
+      "cr": "Berlanda, Julio Cesar. Diabetes Mellitus : fortalecimento da adesão ao tratamento (2021). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/74030",
+      "nc": false,
+      "tx": "O plano de intervenção propõe ações educativas e de acompanhamento na Atenção Básica de Salto do Itararé (PR) voltadas a moradores com diagnóstico de Diabetes Mellitus. Berlanda organiza…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Santa Cecília do Pavão": [
@@ -8541,21 +8622,39 @@
       "cr": "Fernandes, Pedro Henrique Carnevalli. Violência contra o docente em escola estadual de ensino médio em Leópolis, norte do Paraná (2019). UFSM.",
       "u": "https://periodicos.ufsm.br/geografia/article/view/36314",
       "nc": false,
-      "tx": "O artigo investiga a violência escolar contra docentes e as formas de enfrentamento em uma escola estadual de ensino médio de Leópolis, por meio de dados secundários do município e…"
+      "tx": "O artigo investiga a violência escolar contra docentes e as formas de enfrentamento em uma escola estadual de ensino médio de Leópolis, por meio de dados secundários do município e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Núcleo original de Leópolis",
       "cr": "IBGE. Histórico e formação administrativa de Leópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/leopolis.pdf",
       "nc": false,
-      "tx": "O território de Leópolis começou a ser penetrado em 1926 por diversos desbravadores e teve o Patrimônio fundado em 1940 pela Companhia Agrícola Barboza, em área de terra roxa então pertencente…"
+      "tx": "O território de Leópolis começou a ser penetrado em 1926 por diversos desbravadores e teve o Patrimônio fundado em 1940 pela Companhia Agrícola Barboza, em área de terra roxa então pertencente…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Leópolis (sem ponto no mapa)",
+      "cr": "Lima, R. T. de. CARACTERIZAÇÃO E DISTRIBUIÇÃO DA PRECIPITAÇÃO NO MUNICÍPIO DE LEÓPOLIS, PR (2019). Revista Brasileira de Engenharia de Biossistemas (UNESP), v. 13, n. 2, p. 178-186.",
+      "u": "https://seer.tupa.unesp.br/index.php/BIOENG/article/view/781",
+      "nc": false,
+      "tx": "O artigo caracteriza a variabilidade anual e mensal das chuvas em Leópolis (PR) a partir de uma série ininterrupta de 42 anos (1976 a 2017) obtida junto ao Instituto das Águas do Paraná. Lima…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Caldana, Nathan Felipe da Silva. ANALYSES OF WATER BALANCE AND ANNUAL, SEASONAL AND MONTHLY PLUVIOMETRIC VARIABILITY IN PIONEER NORTHERN PARANÁ STATE MESOREGION, BRAZIL (2021). ABCLIMA.",
       "u": "https://ojs.ufgd.edu.br/rbclima/article/view/14297",
       "nc": false,
-      "tx": "O estudo analisou a variabilidade das chuvas e o balanço hídrico na mesorregião do Norte Pioneiro do Paraná entre 1976 e 2018 em escalas anuais, sazonais, mensais e diárias. Identificou-se…"
+      "tx": "O estudo analisou a variabilidade das chuvas e o balanço hídrico na mesorregião do Norte Pioneiro do Paraná entre 1976 e 2018 em escalas anuais, sazonais, mensais e diárias. Identificou-se…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Nova Fátima": [
@@ -8611,14 +8710,29 @@
       "cr": "Sousa,José Américo de. Bacterial Community Associated with Fish and Water from Congonhas River, Sertaneja, Paraná, Brazil (2001). TECPAR.",
       "u": "https://oasisbr.ibict.br/vufind/Record/TECPAR-1_bfcc95a102ce66b6a0a21844718fb9c4",
       "nc": false,
-      "tx": "O estudo bacteriológico analisou peixes e amostras de água coletadas no Rio Congonhas, em Sertaneja, isolando grupos como Aeromonas (mais frequente nos peixes), Flavobacterium e Acinetobacter…"
+      "tx": "O estudo bacteriológico analisou peixes e amostras de água coletadas no Rio Congonhas, em Sertaneja, isolando grupos como Aeromonas (mais frequente nos peixes), Flavobacterium e Acinetobacter…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Núcleo colonial de Sertaneja no Sertão do Paranapanema",
       "cr": "IBGE. Histórico e formação administrativa de Sertaneja (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sertaneja.pdf",
       "nc": false,
-      "tx": "A partir de Cornélio Procópio, colonizadores oriundos sobretudo de São Paulo e Minas Gerais estabeleceram-se no Sertão do Paranapanema por meio de plano acessível de venda de terras. Iniciado…"
+      "tx": "A partir de Cornélio Procópio, colonizadores oriundos sobretudo de São Paulo e Minas Gerais estabeleceram-se no Sertão do Paranapanema por meio de plano acessível de venda de terras. Iniciado…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Sertaneja (sem ponto no mapa)",
+      "cr": "Valerio, Polyana Fernanda Belussi Ribeiro. Uso de medicamentos psicoativos sem avaliação regular em UBS uso de medicamentos psicoativos na Atenção Básica : uma experiência de promoção à saúde no município de Sertaneja/PR (2019). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/70902",
+      "nc": false,
+      "tx": "O projeto de intervenção conduzido na Unidade Básica de Saúde Doutor Waldemar Scardazzi, em Sertaneja (PR), partiu de um diagnóstico situacional sobre quadros de ansiedade, depressão e uso…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Sertanópolis": [
@@ -8658,6 +8772,9 @@
       "u": "https://repositorio.ufsc.br/handle/123456789/230566",
       "nc": false,
       "tx": "O artigo apresenta aspectos da retomada da Tekoa Ywy Porã, conhecida como Posto Velho, pelos Guarani Ñandéva no município de Abatiá. A partir de pesquisa etnográfica e genealogia em campo,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Uso exclusivamente pedagógico em sala de aula por meio de leitura e estudo do texto, sem visitação livre à terra indígena."
     },
     {
@@ -8665,7 +8782,19 @@
       "cr": "IBGE. Histórico e formação administrativa de Abatiá (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/abatia.pdf",
       "nc": false,
-      "tx": "Em 1925, pioneiros como Antonio Maria, João Carvalho, Cândido Coelho, José Vicente Ramalheiro e Manoel José Pereira estabeleceram-se com suas famílias em Lageado, às margens do Rio Laranjinhas,…"
+      "tx": "Em 1925, pioneiros como Antonio Maria, João Carvalho, Cândido Coelho, José Vicente Ramalheiro e Manoel José Pereira estabeleceram-se com suas famílias em Lageado, às margens do Rio Laranjinhas,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Abatiá (sem ponto no mapa)",
+      "cr": "Felix, Anágela Cristina Morete. Estudo dos registros de representação semiótica mediados por um objeto de aprendizagem (2014). Universidade Estadual de Londrina (UEL).",
+      "u": "https://repositorio.uel.br/items/9fbefc8d-e569-4ad9-8585-82903734be3e",
+      "nc": false,
+      "tx": "A dissertação investiga o uso do objeto de aprendizagem \"Balança Interativa\" com estudantes da Sala de Apoio à Aprendizagem de Matemática em uma escola pública do município de Abatiá (PR).…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Barra do Jacaré": [
@@ -8724,25 +8853,43 @@
   ],
   "Joaquim Távora": [
     {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Peralta, Luiza Regina. Consórcio intermunicipal para aterro sanitário no norte pioneiro do estado do Paraná - Joaquim Távora (2024). UEL.",
-      "u": "https://repositorio.uel.br/handle/123456789/14613",
-      "nc": false,
-      "tx": "A pesquisa aborda o contexto da Política Nacional de Resíduos Sólidos (PNRS), que proibiu lixões e aterros controlados e determinou a destinação de rejeitos em aterros sanitários. O estudo…"
-    },
-    {
       "pt": "Sede municipal e antiga linha férrea de Joaquim Távora",
       "cr": "IBGE. Histórico e formação administrativa de Joaquim Távora (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/joaquimtavora.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE relata que a povoação começou como Distrito de Afonso Camargo, tendo entre seus pioneiros o Capitão Miguel Dias, e progrediu com a fertilidade do solo e a passagem da…"
+      "tx": "O histórico do IBGE relata que a povoação começou como Distrito de Afonso Camargo, tendo entre seus pioneiros o Capitão Miguel Dias, e progrediu com a fertilidade do solo e a passagem da…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Joaquim Távora (sem ponto no mapa)",
+      "cr": "Parmezan, Sonia Maria Negrini. Aprendizagem na adolescência : visão dos professores (2014). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/47089",
+      "nc": false,
+      "tx": "A monografia analisa a percepção de vinte professores de diferentes disciplinas do Colégio Estadual Miguel Dias, no município de Joaquim Távora (PR), sobre a aprendizagem na adolescência. A…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Peralta, Luiza Regina. Consórcio intermunicipal para aterro sanitário no norte pioneiro do estado do Paraná - Joaquim Távora (2024). UEL.",
+      "u": "https://repositorio.uel.br/handle/123456789/14613",
+      "nc": false,
+      "tx": "A pesquisa aborda o contexto da Política Nacional de Resíduos Sólidos (PNRS), que proibiu lixões e aterros controlados e determinou a destinação de rejeitos em aterros sanitários. O estudo…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Tabelionato de notas e tabelionato de protesto de títulos de Joaquim Távora",
       "cr": "Macedo Junior, Kleber Santana. A inserção da música no ambiente de mediação extrajudicial: uma proposta de intervenção no tabelionato de notas e tabelionato de protesto de títulos de Joaquim Távora/PR (2024). UNIFOR.",
       "u": "https://uol.unifor.br/auth-sophia/exibicao/39667",
       "nc": false,
-      "tx": "O trabalho interdisciplinar relaciona música e Direito para propor alternativas extrajudiciais que ampliem a celeridade na resolução de conflitos e reduzam a demanda por processos judiciais. A…"
+      "tx": "O trabalho interdisciplinar relaciona música e Direito para propor alternativas extrajudiciais que ampliem a celeridade na resolução de conflitos e reduzam a demanda por processos judiciais. A…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Jundiaí do Sul": [
@@ -8776,14 +8923,29 @@
       "cr": "Leonelli Pires de Campos, Anna Carolina. Assessment of Physicochemical and Microbiological Parameters of Water from Springs and Artesian Wells in Quatiguá, Paraná, Brazil (2026). REAT.",
       "u": "https://www.revistabrasileirademeioambiente.com/index.php/RVBMA/article/view/2086",
       "nc": false,
-      "tx": "O artigo avaliou a qualidade da água em cinco pontos de amostragem em Quatiguá, sendo três nascentes canalizadas e dois poços artesianos, ao longo das quatro estações de 2024. Foram analisados…"
+      "tx": "O artigo avaliou a qualidade da água em cinco pontos de amostragem em Quatiguá, sendo três nascentes canalizadas e dois poços artesianos, ao longo das quatro estações de 2024. Foram analisados…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede municipal de Quatiguá",
       "cr": "IBGE. Histórico e formação administrativa de Quatiguá (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatigua.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE informa que os primeiros moradores de Quatiguá vieram de Minas Gerais e de São Paulo, quando a localidade pertencia à comarca de São José da Boa Vista e era conhecida como…"
+      "tx": "O histórico do IBGE informa que os primeiros moradores de Quatiguá vieram de Minas Gerais e de São Paulo, quando a localidade pertencia à comarca de São José da Boa Vista e era conhecida como…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Quatiguá (sem ponto no mapa)",
+      "cr": "Azevedo, Sandra Selene Pereira de. A importância de um programa de inclusão digital no município de Quatiguá (2011). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/33165",
+      "nc": false,
+      "tx": "A monografia combina pesquisa bibliográfica, observação participativa e questionários para acompanhar a recepção de um programa de inclusão digital no município de Quatiguá (PR). Motivada pelas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Santa Amélia": [
