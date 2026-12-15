@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108,
-    "trabalhos": 1878,
-    "vinculos": 2108,
-    "pronto": 1295,
-    "pesquisas": 1486,
-    "obrasPronto": 1216
+    "trabalhos": 1926,
+    "vinculos": 2157,
+    "pronto": 1344,
+    "pesquisas": 1529,
+    "obrasPronto": 1267
   },
   "eixos": [
     {
@@ -793,7 +793,7 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Campo Mourão",
@@ -927,14 +927,14 @@
       "eixo": 4,
       "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 8
+      "trabalhos": 10
     },
     {
       "nome": "Antônio Olinto",
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3,
+      "trabalhos": 4,
       "nivel": "regional"
     },
     {
@@ -956,14 +956,14 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 5
     },
     {
       "nome": "Paula Freitas",
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Paulo Frontin",
@@ -977,7 +977,7 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 5
     },
     {
       "nome": "São Mateus do Sul",
@@ -991,7 +991,7 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 12
     },
     {
       "nome": "Fernandes Pinheiro",
@@ -1075,7 +1075,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Astorga",
@@ -1089,7 +1089,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Colorado",
@@ -1103,7 +1103,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 4
     },
     {
       "nome": "Floraí",
@@ -1117,7 +1117,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Flórida",
@@ -1224,7 +1224,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Paiçandu",
@@ -1259,7 +1259,7 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Sarandi",
@@ -1287,7 +1287,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Cândido de Abreu",
@@ -1322,7 +1322,7 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 5
     },
     {
       "nome": "Mato Rico",
@@ -1684,7 +1684,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 15
     },
     {
       "nome": "Itambaracá",
@@ -1783,7 +1783,7 @@
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": false,
-      "trabalhos": 3,
+      "trabalhos": 4,
       "nivel": "regional"
     },
     {
@@ -1910,7 +1910,7 @@
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
-      "trabalhos": 2
+      "trabalhos": 4
     },
     {
       "nome": "Ramilândia",
@@ -2257,7 +2257,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
-      "trabalhos": 3
+      "trabalhos": 5
     },
     {
       "nome": "Chopinzinho",
@@ -2271,7 +2271,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
-      "trabalhos": 10
+      "trabalhos": 12
     },
     {
       "nome": "Coronel Domingos Soares",
@@ -2412,7 +2412,7 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Pranchita",
@@ -2531,7 +2531,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 4
     },
     {
       "nome": "Almirante Tamandaré",
@@ -2629,7 +2629,7 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Mandirituba",
@@ -2819,7 +2819,7 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Cafezal do Sul",
@@ -2884,7 +2884,7 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 5
     },
     {
       "nome": "Perobal",
@@ -2906,7 +2906,7 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Umuarama",
@@ -2963,14 +2963,14 @@
       "eixo": 8,
       "territorio": "Cinturão Verde",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Rondon",
       "eixo": 8,
       "territorio": "Cinturão Verde",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "São Tomé",
@@ -3012,7 +3012,7 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 16
     },
     {
       "nome": "Marilena",
@@ -3047,7 +3047,7 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Santa Isabel do Ivaí",
@@ -3097,7 +3097,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Borrazópolis",
@@ -3125,7 +3125,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Faxinal",
@@ -3225,7 +3225,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Rosário do Ivaí",
@@ -3239,7 +3239,7 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": true,
-      "trabalhos": 5
+      "trabalhos": 6
     }
   ]
 }

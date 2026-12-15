@@ -1,26 +1,26 @@
 {
-  "versao": "Acervo de 1878 obras (2108 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1926 obras (2157 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2108,
+    "vinculos": 2157,
     "vinculosRecorte": 4,
-    "obras": 1878,
-    "pronto": 1295,
-    "restricao": 11,
-    "complementar": 611,
+    "obras": 1926,
+    "pronto": 1344,
+    "restricao": 10,
+    "complementar": 612,
     "conferir": 191,
-    "priA": 917,
+    "priA": 961,
     "nc": 214,
     "obrasPorSituacao": {
-      "pronto": 1216,
-      "restricao": 11,
-      "complementar": 485,
+      "pronto": 1267,
+      "restricao": 10,
+      "complementar": 483,
       "conferir": 166
     },
-    "obrasPriA": 856,
+    "obrasPriA": 899,
     "obrasNc": 191,
     "porTipo": {
-      "pesquisa": 1486,
-      "dado_oficial": 313,
+      "pesquisa": 1529,
+      "dado_oficial": 318,
       "poder_publico": 42,
       "norma": 2,
       "registro_inpi": 12,
@@ -8409,7 +8409,8 @@
         "us": "Sem adaptações do original (ND)",
         "tx": "Monumentos e comemorações das cidades gêmeas lidos pela Guerra do Contestado (1912-1916); os caboclos, vítimas e participantes da guerra, têm pouca voz na história pública, enquanto colonizadores e imigrantes aparecem com destaque; proposta de dar mais voz aos caboclos.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 4",
@@ -8473,6 +8474,48 @@
         "tx": "Lista de lugares e festas: Estação União (antiga estação, usada para encontros); Parque Monge João Maria (romaria e lazer); Casa Cultural Anibal Khury, com a Escola de Atores Lício Ferreira; Praça da Divisa, com monumentos do conflito, inclusive o do centenário (2012); Parque Histórico Iguaçu; Semana do Contestado, anual desde 2004; Festa da Costela (CTG); Festa do Xixo e Steinhaeger (alemães, ucranianos e poloneses); as cidades receberam comandantes, hospital de feridos e estação estratégica, e se separaram em 1916.",
         "cu": "Horários, visitas e datas de eventos mudam: confirme com o local ou o órgão responsável antes de ir.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cieslak, Marcos. Representações sociais sobre desenvolvimento sustentável: uma análise da conjuntura entre políticas públicas, sentidos e ações docentes em União da Vitória - PR. Tese (Doutorado) – Universidade Estadual de Ponta Grossa, 2026.",
+        "u": "https://ri.uepg.br/handle/123456789/5909",
+        "nc": false,
+        "tx": "A tese investiga as representações sociais de docentes da rede estadual em União da Vitória, às margens do rio Iguaçu, sobre desenvolvimento sustentável, contrastando a Lei Estadual de Educação Ambiental com os desafios cotidianos da prática escolar.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Metelski, Michele. Lugar da Biologia Educacional na formação de pedagogos na Faculdade de Filosofia, Ciências e Letras de União da Vitória (1960-1989). Dissertação (Mestrado em Educação) – Universidade Estadual de Ponta Grossa, 2013.",
+        "u": "https://ri.uepg.br/handle/123456789/5472",
+        "nc": false,
+        "tx": "A dissertação reconstrói a criação da Faculdade de Filosofia, Ciências e Letras de União da Vitória (FAFI) e o papel da Biologia Educacional na formação de pedagogos entre 1960 e 1989, no contexto de interiorização do ensino superior no Paraná.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. União da Vitória (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/uniaodavitoria.pdf",
+        "nc": false,
+        "sublinha": "Formação administrativa e história local",
+        "tx": "Ficha histórica e formação administrativa de União da Vitória no IBGE, registrando a expedição de 1769 no rio Iguaçu e a formação político-administrativa do município.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
       }
     ],
     "Campo Largo": [
@@ -9555,12 +9598,13 @@
         "linha": "patrimonio-fe",
         "sublinha": "História local",
         "pt": "Ibaiti",
-        "s": "complementar",
+        "s": "pronto",
         "cr": "Fundação IBGE. Ibaiti (PR): histórico municipal ([s.d.]). Biblioteca do IBGE.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ibaiti.pdf",
         "nc": false,
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 5",
@@ -9671,6 +9715,35 @@
         "tx": "Pesquisa com quatro turmas de 6º e 9º anos (duas de cada), numa escola pública estadual e numa particular de Ibaiti, com questionário e narrativas escritas pelos alunos, para ver como a história local entra na consciência histórica (Resumo; Introdução, p. 12-18). Define 'local' como o município e seu entorno (p. 30). Traz a síntese histórica de Santos: ocupação no fim do século XIX ligada ao carvão, com o café vindo junto e atraindo migrantes de São Paulo e Minas Gerais; emancipação em 1947. Serve de modelo para uma atividade de história local com alunos da própria cidade.",
         "cu": "Dados divergentes entre fontes: Santos liga a origem da cidade ao carvão, e o histórico do IBGE fala no coronel Luiz Ferreira de Melo (1867), no Patrimônio do Café e em Barra Bonita; apresente como versões. Use só dados agregados dos alunos.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Striquer, Marilúcia dos Santos Domingos; Silva, Valdirene Rover de Jesus. A modelização dos causos contados sobre e na cidade de Ibaiti-PR. Blucher Education Proceedings, 2017.",
+        "u": "https://www.proceedings.blucher.com.br/article-details/a-modelizao-dos-causos-contados-sobre-e-na-cidade-de-ibaiti-pr-25505",
+        "nc": false,
+        "sublinha": "cultura popular e oralidade",
+        "tx": "A pesquisa aborda o \"Causo Ibaitiense\" como patrimônio da cultura popular oral em Ibaiti, propondo um modelo didático desse gênero textual à luz do Interacionismo Sociodiscursivo para subsidiar sequências didáticas no ensino de língua.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Melo, Marcia Cristina Henares de. Construção social do conceito de adolescência e suas implicações no contexto escolar. Dissertação (Mestrado em Educação) – Universidade Estadual de Ponta Grossa, 2013.",
+        "u": "https://ri.uepg.br/handle/123456789/5470",
+        "nc": false,
+        "tx": "A partir de pesquisa documental e rodas de conversa em um colégio estadual de ensino médio em Ibaiti, a dissertação analisa como docentes e estudantes constroem percepções sobre a adolescência e seus efeitos nas relações escolares e na aprendizagem.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Ibiporã": [
@@ -10183,7 +10256,8 @@
         "nc": false,
         "tx": "A colonização da Areia Branca do Tucum começou em 1947; empresas fundaram Nova Londrina, Marilena e Loanda, e São Pedro do Paraná nasceu da Fazenda São Pedro. A Colonizadora Norte do Paraná começou a colonizar a área de Loanda em 1952. Em 1951 o juiz João Alves da Rocha Loures recebeu cerca de 4 mil alqueires numa área já ocupada por colonos com títulos das colonizadoras; os colonos se revoltaram em 14/01/1964. São Pedro do Paraná se separou de Loanda em 29/11/1963. Usa documentos do Dops.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 8",
@@ -10307,6 +10381,48 @@
         "tx": "Projeto de longo prazo sobre a ocupação indígena do Noroeste, entre os rios Paraná, Piquiri, Paranapanema e Tibagi, com pelo menos 7 mil anos de ocupação. Em quatro meses (desde janeiro de 1996) localizou 50 sítios arqueológicos e 13 armadilhas de pesca indígenas chamadas 'pari'; um resgate em Altônia, na lagoa Xambrê, recolheu cerca de 15 mil fragmentos de cerâmica. Não cita Loanda.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade. Sítios arqueológicos, pinturas rupestres e áreas de garimpo não têm localização divulgada.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Renner Ricardo da. O novo Fundeb e suas implicações no financiamento da educação básica em municípios de pequeno porte: o caso de Loanda-PR. Dissertação (Mestrado em Educação) – Universidade Estadual de Maringá, 2026.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/10241",
+        "nc": false,
+        "tx": "A dissertação examina as implicações do Novo Fundeb no financiamento da educação básica da rede municipal de Loanda entre 2020 e 2024, com foco na educação infantil e nos anos iniciais do ensino fundamental em municípios de pequeno porte.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sperandio, Mariana Ataides e Silva. A compreensão de professores dos anos iniciais do ensino fundamental sobre os saberes docentes no ensino de ciências. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2020.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/727",
+        "nc": false,
+        "tx": "Com base em questionários respondidos por 37 docentes e entrevistas na rede municipal de Loanda, a pesquisa investiga como professores dos anos iniciais do ensino fundamental compreendem os saberes docentes e a formação continuada em ciências.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Loanda (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/loanda.pdf",
+        "nc": false,
+        "sublinha": "Formação administrativa e história local",
+        "tx": "Ficha histórica e formação administrativa de Loanda no IBGE, registrando a fundação em outubro de 1952 pela Empresa Colonizadora Norte do Paraná e a formação do município.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
       }
     ],
     "Paranavaí": [
@@ -14018,7 +14134,8 @@
         "us": "Sem adaptações do original (ND)",
         "tx": "Navegação a vapor de 1882 a 1953 entre Porto Caiacanga e Porto Salto; com a ferrovia, formou o \"Complexo Exportador do Paraná Tradicional\"; declínio nos anos 1950; análise do que as prefeituras de Porto Amazonas, São Mateus do Sul, União da Vitória e Porto Vitória fazem com esse patrimônio (identificação, estado de conservação e usos), num conceito amplo de patrimônio.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 4",
@@ -14039,14 +14156,15 @@
         "p": "B",
         "linha": "memoria-conflitos",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
+        "s": "pronto",
         "cr": "IBGE. Porto Amazonas: histórico (Biblioteca IBGE, série Documentação Territorial do Brasil) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portoamazonas.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O distrito de Porto Amazonas foi criado pela Lei estadual 1.483, de 12/03/1915, subordinado a Palmeira. Virou município pela Lei estadual 2, de 11/10/1947, desmembrado de Palmeira, e foi instalado em 09/11/1947. Gentílico: porto-amazonense.",
         "cu": "Data da Lei nº 2 conferida na legislação estadual do Paraná.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 4",
@@ -14086,6 +14204,34 @@
         "nc": false,
         "tx": "Analisa a política hidroenergética do Paraná nos anos 1940 e 1950, com foco na Usina Caiacanga, a primeira instalada no rio Iguaçu. Pelo Plano Hidro-Elétrico Paranaense de 1949, Caiacanga atenderia Porto Amazonas, Araucária e Lapa com 2.000 HP (1.500 kW).",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Torres, Lillian Cristina Cruvinel. Experiências e práticas de socialidade na Associação de Recicladores de Porto Amazonas/ARPA (2014-2016). Dissertação (Mestrado em História) – Universidade Estadual de Ponta Grossa, 2020.",
+        "u": "https://ri.uepg.br/handle/123456789/2684",
+        "nc": false,
+        "tx": "Baseada em história oral com catorze trabalhadores da Associação de Recicladores de Porto Amazonas (ARPA), a dissertação analisa práticas de economia solidária surgidas como alternativa à sazonalidade precária do trabalho na pomicultura local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Vriesmann, Leila Maria; Silva, Karine Sato da; Cerutti, Diolete Marcante Lati. Programas de Extensão IESOL e Museu da Computação da UEPG: Tarde de Conhecimento, Tecnologia e Reciclagem. Anais do 15º Encontro Conversando sobre a Extensão, UEPG, 2017.",
+        "u": "https://ri.uepg.br/handle/123456789/5827",
+        "nc": false,
+        "tx": "O artigo apresenta oficinas de inclusão digital, robótica educativa com sucata eletrônica e jogos sobre lixo eletrônico realizadas no Colégio Estadual Coronel Amazonas, em Porto Amazonas, com recicladores da ARPA e seus filhos.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Jaguariaíva": [
@@ -14365,7 +14511,8 @@
         "us": "Permite resumo e trecho curto com crédito",
         "tx": "A estrada foi aberta em 1842, quando a área ainda era da Província de São Paulo; Pedro Siqueira Cortes achou o vau do Iguaçu em União da Vitória naquele ano. Era um ramal do Caminho das Missões que levava o gado ao Caminho de Viamão e às feiras de Sorocaba. A freguesia virou vila em 1877, instalada em 1879; nas décadas de 1850 e 1860 muitos moradores saíram para Bela Vista de Palmas (hoje Clevelândia). A Lei provincial 17, de 14/09/1854, criou a primeira escola de meninos, que abriu em 1856 com 21 alunos; escolas noturnas para adultos em 1882; o Grupo Escolar Coronel Domingos Soares começou em 1914. Escravizados trabalhavam como tropeiros e peões. População: 7.068 (1890) e 8.503 (1900).",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 6",
@@ -14455,6 +14602,34 @@
         "u": "https://www.redalyc.org/pdf/3055/305526878008.pdf",
         "nc": false,
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "memoria-negra",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Crestani, Taiza Gabriela Zanatta. Uma grande peneira: o processo de legitimação da Tenda Espírita de Umbanda São Jorge (Clevelândia/PR). Dissertação (Mestrado) – Universidade Estadual do Oeste do Paraná, 2018.",
+        "u": "https://tede.unioeste.br/handle/tede/4102",
+        "nc": false,
+        "tx": "Por meio de etnografia e pesquisa documental, a dissertação traça a trajetória da Tenda Espírita de Umbanda São Jorge em Clevelândia entre os anos 1960 e 2017, analisando suas estratégias de reconhecimento social, diálogos religiosos e atuação local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "memoria-conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Pocai Filho, Roberto Luiz. Ecos no Vale do Chopim: memórias e pertencimento de atingidos por barragens em Nossa Senhora dos Navegantes, Paraná. Dissertação (Mestrado em História, Cultura e Identidades) – Universidade Estadual de Ponta Grossa, 2016.",
+        "u": "https://ri.uepg.br/handle/123456789/2735",
+        "nc": false,
+        "tx": "A dissertação examina memórias, pertencimento e mobilização junto ao MAB na comunidade de Nossa Senhora dos Navegantes, em Clevelândia, diante da construção de usinas hidrelétricas no Vale do Chopim e das lutas por indenização justa.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Fênix": [
@@ -14732,7 +14907,8 @@
         "nc": false,
         "tx": "A colonização da Areia Branca do Tucum começou em 1947; empresas fundaram Nova Londrina, Marilena e Loanda, e São Pedro do Paraná nasceu da Fazenda São Pedro. A Colonizadora Norte do Paraná começou a colonizar a área de Loanda em 1952. Em 1951 o juiz João Alves da Rocha Loures recebeu cerca de 4 mil alqueires numa área já ocupada por colonos com títulos das colonizadoras; os colonos se revoltaram em 14/01/1964. São Pedro do Paraná se separou de Loanda em 29/11/1963. Usa documentos do Dops.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 8",
@@ -14747,21 +14923,23 @@
         "tx": "Estuda cinco ilhas (Mutum, Japonesa, Carioca, Chapéu Velho e Bandeira) em Porto Rico, Querência do Norte e São Pedro do Paraná, dentro da APA das Ilhas e Várzeas do Rio Paraná. A ocupação das ilhas por famílias pobres cresceu a partir dos anos 1970. Um levantamento da Sucan de 2004 achou 47 ilhas na APA; Porto Rico e Querência do Norte tinham 20 cada, e as ilhas de Porto Rico abrigavam 186 pessoas em 74 famílias. Em 24 entrevistas (fevereiro a abril de 2005), metade trabalhava como caseiro de casas de veraneio e pescadores ganhavam cerca de R$ 260 por mês; 62,5% das casas foram avaliadas como ruins ou muito ruins e 58,3% não tinham o primário completo.",
         "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 8",
         "p": "B",
         "linha": "memoria-conflitos",
         "pt": "Orla do Porto São José",
-        "s": "restricao",
+        "s": "pronto",
         "cr": "Instituto Brasileiro de Geografia e Estatística. São Pedro do Paraná: histórico (Biblioteca do IBGE) (s.d.). Instituto Brasileiro de Geografia e Estatística.",
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoparana.pdf",
         "nc": false,
         "us": "Documento público (citar órgão)",
         "tx": "O município tem cerca de 18 km banhados pelo Rio Paraná; o nome anterior era Fazenda São Pedro. Foi criado pela Lei Estadual nº 4788, de 29/11/1963, desmembrado de Loanda e Porto Rico, instalado em 14/12/1964, com emancipação comemorada em 30/12/1964. Começou com dois distritos, São Pedro do Paraná e Porto São José; desde 1968 tem só o distrito sede. No início, cargas iam de carroça e pessoas a cavalo; Loanda era o principal centro de comércio.",
         "cu": "Dados divergentes entre fontes: diga de qual fonte vem cada data ou número.",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "escopo": "municipio"
       },
       {
         "e": "Eixo 8",
@@ -15645,13 +15823,12 @@
         "p": "A",
         "linha": "imigracoes-migracoes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Cleiton Costa Denez; Simone Aparecida Quiezi. Território do Ubá: conflitos e territorialidades entre os rios Ivaí e Corumbataí/PR (2018). InterEspaço (UFMA), v. 4, n. 14, p. 218-239.",
         "u": "https://periodicoseletronicos.ufma.br/index.php/interespaco/article/download/9981/5864/30058",
         "nc": false,
         "tx": "Define o 'Território do Ubá', entre os rios Ivaí e Corumbataí. Ivaiporã foi criada em 25/07/1960, desmembrada de Manoel Ribas, e é o município-mãe de Jardim Alegre (1964), São João do Ivaí (1964), Arapuã e Ariranha do Ivaí; Lunardelli e Godoy Moreira saíram de São João do Ivaí. Traz tabela de população por município e cita o papel da família Barbosa Ferraz na colonização.",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "tipo": "pesquisa"
       },
       {
         "e": "Eixo 9",
@@ -15691,6 +15868,20 @@
         "nc": false,
         "tx": "Nove municípios entre os rios Ivaí e Corumbataí, na microrregião de Ivaiporã. Até os anos 1950 a área era quase toda da Fazenda Ubá (STUL); parte de Manoel Ribas foi concedida a Edmundo José Hauer para colonização. Cerca de 15 mil pessoas (3.400 famílias) na área do Ubá nos anos 1960; migrantes de Alagoas, Bahia, Minas, São Paulo, Rio Grande do Sul e Santa Catarina. Cita o livro local de Padilha (1988), 'Ivaiporã Paraná a capital dos cereais'.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Eduardo, Dayany Carla Fróes. A cultura Maker e o ensino de língua portuguesa nas escolas públicas de São João do Ivaí-PR: desafios de uma prática (Form)ativa. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2025.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/904",
+        "nc": false,
+        "tx": "A pesquisa analisa práticas formativas da cultura Maker no ensino de língua portuguesa em cinco escolas públicas de São João do Ivaí, ouvindo docentes, pedagogos e estudantes sobre autonomia, metodologias ativas e desafios de formação docente.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Porecatu": [
@@ -15874,7 +16065,8 @@
         "nc": false,
         "tx": "A dissertação estuda a fronteira entre Capanema, no Sudoeste do Paraná, e Comandante Andresito, na Argentina, a partir de jornais e entrevistas com moradores. Retoma as disputas por terras entre os dois países, resolvidas com a Questão de Palmas ou Misiones, em 1895. Mostra que a travessia do rio Santo Antônio era feita de barco até 1993, quando foi construída uma ponte internacional, e conclui que a ponte foi um marco, mas não a protagonista da integração.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 6",
@@ -15888,6 +16080,34 @@
         "tx": "A dissertação estuda a participação das mulheres no movimento pela reabertura do Caminho do Colono, que atravessa o Parque Nacional do Iguaçu entre Serranópolis do Iguaçu e Capanema. Com entrevistas, mostra que as mulheres participaram muito do movimento, inclusive nos acampamentos ao longo do trajeto.",
         "cu": "O foco está em Serranópolis do Iguaçu e Medianeira; Capanema aparece como uma das pontas do caminho. 'Caminho do Colono' e 'Estrada do Colono' são os nomes usados na literatura para o mesmo trajeto. Tema sensível e em debate.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Bertuol, Fábio Augusto. Museu da Escola Santa Cruz: uma História em Construção. Dissertação (Mestrado Profissional em Ensino de História – ProfHistória) – Universidade Estadual do Paraná, 2024.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/565",
+        "nc": false,
+        "tx": "A dissertação relata a criação de um museu virtual com estudantes do 6º ao 9º ano da Escola Santa Cruz, em Capanema, articulando história local, educação patrimonial e catalogação de documentos escolares para subsidiar um futuro museu físico.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Capanema (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/capanema.pdf",
+        "nc": false,
+        "sublinha": "Formação administrativa e história local",
+        "tx": "Ficha histórica e formação administrativa de Capanema no IBGE, registrando o avanço da colonização no Sudoeste do Paraná e a emancipação do município.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
       }
     ],
     "Rio Negro": [
@@ -16647,7 +16867,8 @@
         "tx": "A pesquisa compara dois municípios vizinhos do Oeste com níveis diferentes de desenvolvimento. Segundo Dinca, Pato Bragado foi colonizado pela empresa Maripá, que valorizou a pequena propriedade rural e atraiu colonos do Sul do Brasil. O estudo mede o capital social pelo número de associações e conclui que a capacidade de as pessoas se organizarem em torno de objetivos comuns favorece o desenvolvimento local.",
         "cu": "Trabalho comparativo com São José das Palmeiras. Ao usar a comparação em aula, evitar juízos sobre a origem regional ou étnica das famílias; o trabalho trata de modelos de colonização.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 6",
@@ -16661,7 +16882,36 @@
         "tx": "A dissertação estuda as trocas do dia a dia entre Pato Bragado e Nueva Esperanza, no Paraguai. Segundo Kammer, depois da formação do reservatório de Itaipu, em 1982, o Rio Paraná deixou de funcionar como barreira e passou a permitir trocas diárias. Além de mercadorias, as relações entre famílias e amigos espalham costumes, culinária e crenças dos dois lados da fronteira.",
         "cu": "O trabalho descreve travessias sem controle formal dos dois países; tratar como tema de estudo, sem estimular travessias.",
         "tipo": "pesquisa",
+        "pertinencia": "lugar",
+        "escopo": "regiao"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Morsoleto, Felipe M. S. et al. Sustainable planning geotechnologies for fish farming expansion in small municipalities: a case study of Pato Bragado/PR-Brazil. Latin American Journal of Aquatic Research, v. 52, n. 4, 2024.",
+        "u": "https://lajar.cl/index.php/rlajar/article/view/vol52-issue4-fulltext-3163",
+        "nc": false,
+        "tx": "O estudo aplica geotecnologias ao mapeamento das nove microbacias hidrográficas e do uso do solo de Pato Bragado, identificando 42,99% da área ocupada por soja e 190 viveiros escavados de piscicultura (47,86 ha), quase metade na microbacia Arroio Fundo.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Pato Bragado (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/patobragado.pdf",
+        "nc": false,
+        "sublinha": "Formação administrativa e história local",
+        "tx": "Ficha histórica e formação administrativa de Pato Bragado no IBGE, documentando a colonização madeireira na década de 1950 e a emancipação político-administrativa do município.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
       }
     ],
     "Icaraíma": [
@@ -17761,7 +18011,8 @@
         "tx": "A tese mediu a biomassa das árvores, das raízes e da serapilheira de uma floresta com araucária em General Carneiro, em 20 parcelas de amostra. Também estimou os nutrientes guardados em cada parte da mata e nas espécies dominantes. O estudo fez parte de um projeto de pesquisa ecológica de longa duração sobre o bioma da Floresta de Araucária. Ajuda a explicar em sala o que uma floresta acumula e por que preservá-la.",
         "cu": "A área estudada fica em terras de uma empresa privada; use só como tema de leitura, sem ponto no mapa.",
         "tipo": "pesquisa",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 4",
@@ -17792,6 +18043,34 @@
         "tx": "O documento conta que o município surgiu com as expedições de tropeiros entre os Campos Gerais e os Campos de Palmas. A ocupação começou na vila de Passo da Galinha, antigo pouso de tropeiros, e atraiu famílias pela riqueza da floresta. O distrito de São José de Palmas foi criado em 1958 e virou o município de General Carneiro em 1961, separado de Palmas. Hoje tem os distritos de General Carneiro e Jangada do Sul.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cervi, Armando Carlos et al. Macrófitas aquáticas do Município de General Carneiro, Paraná, Brasil. Biota Neotropica, v. 9, n. 3, 2009.",
+        "u": "https://doi.org/10.1590/s1676-06032009000300022",
+        "nc": false,
+        "tx": "O levantamento florístico inventariou macrófitas aquáticas nos rios e lagoas de General Carneiro entre 2004 e 2006, registrando 117 espécies em 45 famílias, com predomínio de Cyperaceae e o primeiro registro paranaense de Lilaeopsis minor.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Melo, Claudete de Oliveira. Práticas inclusivas e desafios na educação de alunos com TEA: um estudo de caso em escola regular do município de General Carneiro-PR. Dissertação (Mestrado Profissional em Educação Inclusiva) – Universidade Estadual de Ponta Grossa, 2025.",
+        "u": "https://ri.uepg.br/handle/123456789/3600",
+        "nc": false,
+        "tx": "O estudo analisa práticas pedagógicas inclusivas, formação docente e adaptações curriculares para estudantes com TEA na Escola Municipal Professora Therezinha Kruskievicz da Rocha, em General Carneiro, a partir de entrevistas e observações.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Porto Vitória": [
@@ -17807,7 +18086,8 @@
         "tx": "A dissertação estuda o patrimônio ligado à navegação a vapor no rio Iguaçu, que funcionou de 1882 a 1953 e ajudou a formar cidades ao longo do rio, junto com a erva-mate, a madeira e a ferrovia. Porto Vitória é um dos quatro municípios analisados, ao lado de Porto Amazonas, São Mateus do Sul e União da Vitória. Segundo Guimarães, o trecho navegável ia de Porto Caiacanga até Porto Salto, localidade que deu origem a Porto Vitória. A pesquisa defende que as prefeituras cuidem dessa memória para que a população a reconheça.",
         "cu": "Guimarães usa um conceito amplo de patrimônio, que vai além dos bens tombados; não trate os bens citados como tombados.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 4",
@@ -17834,6 +18114,34 @@
         "nc": false,
         "cu": "Porto Vitória aparece como tema secundário: rota de barco no Iguaçu, filial de empresa colonizadora e moradia do pintor Hermann Schiefelbein. O artigo registra versões divergentes sobre o local da morte do pintor.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Pires, Odenir Francisco. Descolonizando a sala de aula para descolonizar o ensino de filosofia. Dissertação (Mestrado Profissional em Filosofia – PROF-FILO) – Universidade Estadual do Paraná, 2022.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/860",
+        "nc": false,
+        "tx": "A pesquisa examina uma experiência dialógica de ensino de filosofia baseada em Paulo Freire no Colégio Estadual Casimiro de Abreu, em Porto Vitória, articulando histórias familiares dos estudantes, território, relações étnico-raciais e escola pública.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Veleda, Gabriele Granada. Avaliação para a aprendizagem em Modelagem Matemática na Educação Matemática: elementos para uma teorização. Tese (Doutorado em Educação) – Universidade Estadual de Ponta Grossa, 2018.",
+        "u": "https://ri.uepg.br/handle/123456789/5526",
+        "nc": false,
+        "tx": "A tese investiga práticas avaliativas em atividades de modelagem matemática na educação básica por meio de pesquisa colaborativa com 27 estudantes e docente de uma escola pública de Porto Vitória, destacando interdisciplinaridade e participação.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Curiúva": [
@@ -18135,7 +18443,8 @@
         "tx": "O artigo estuda como os municípios pequenos se ligam a Maringá e escolhe dois deles, São Jorge do Ivaí e Floraí, que perderam população. Segundo Batista, São Jorge do Ivaí tinha 6.087 habitantes em 1991 e 5.517 em 2010, e cerca de 4% da população se desloca a Maringá para estudar ou trabalhar. Os moradores vão a Maringá sobretudo para estudo, compras e saúde especializada, e Batista conclui que a perda de população começou antes da criação da região metropolitana. Serve para aulas de geografia sobre cidade pequena, migração e região metropolitana.",
         "cu": "A página da revista indica CC BY-NC no rótulo, mas aponta para a licença CC BY 4.0; marcado como não comercial por cautela. O texto repete o número 5.517 para 2010 e para 2014.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 5",
@@ -18149,6 +18458,21 @@
         "tx": "O documento oficial conta que, em meados de 1946, Oswaldo Barbosa e Ibrahim Rodrigues compraram terras loteadas pela Companhia de Terras Norte do Paraná e começaram a vender lotes, com compradores vindos da Alta Sorocabana e da Paulista Velha, em São Paulo. O nome homenageia o padroeiro São Jorge; 'do Ivaí' foi acrescentado em 1971 (Lei estadual nº 6228) por causa do rio. O município foi criado em 1954, separado de Mandaguaçu, e tem também o distrito de Copacabana do Norte, criado em 1965.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Albertin, Ricardo Massulo et al. Proposta de ampliação do programa de coleta seletiva para o município de São Jorge do Ivaí no Estado do Paraná. Revista Agro@mbiente On-line, v. 5, n. 1, 2011.",
+        "u": "https://revista.ufrr.br/agroambiente/pt_BR/article/view/415",
+        "nc": false,
+        "sublinha": "Saneamento e resíduos sólidos",
+        "tx": "O artigo diagnostica a geração diária de seis toneladas de resíduos sólidos urbanos em São Jorge do Ivaí e o programa piloto municipal de coleta seletiva, com 30% de adesão, propondo zoneamento e bases para ampliação da reciclagem local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Ubiratã": [
@@ -18307,14 +18631,13 @@
         "p": "B",
         "linha": "memoria-conflitos",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Emília Bandeira Perissatto. Projetos de reforma agrária no noroeste do Paraná: disparidades estruturais e impactos locais (2009). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
         "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2009-pdfs/Dissertacao_Emilia_Bandeira_Perissatto.pdf/at_download/file",
         "nc": false,
         "tx": "A dissertação analisa os assentamentos de reforma agrária do noroeste do Paraná e as cooperativas ligadas ao MST. O assentamento Oziel Alves Pereira, em Santa Cruz de Monte Castelo, é um dos três estudos de caso do capítulo 2. Perissatto compara diferenças de estrutura e de desenvolvimento entre os assentamentos.",
         "cu": "Assentamentos são tema de leitura, sem ponto no mapa nem endereço. O foco principal da dissertação é Querência do Norte e a região.",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "tipo": "pesquisa"
       },
       {
         "e": "Eixo 8",
@@ -18342,6 +18665,20 @@
         "tx": "O texto apresenta o levantamento de sítios arqueológicos, em sua maioria Guarani, feito pelo laboratório de arqueologia da UEM em sete municípios do noroeste, entre eles Santa Cruz de Monte Castelo e Querência do Norte. O trabalho serviu de apoio à Área de Proteção Ambiental Federal do Noroeste do Paraná.",
         "cu": "Sítios arqueológicos são tema de leitura, nunca destino de visita. Não usar as tabelas de localização com os alunos. Santa Cruz aparece só em parte do levantamento regional.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodrigues, Raquel Mendes et al. Evolução espacial de feições erosivas urbanas no noroeste do Paraná: estudo de caso do município de Santa Cruz de Monte Castelo. Os Desafios da Geografia Física na Fronteira do Conhecimento, UNICAMP, 2017.",
+        "u": "https://ocs.ige.unicamp.br/ojs/sbgfa/pt_BR/article/view/2341",
+        "nc": false,
+        "tx": "Por meio de imagens de satélite multitemporais, o trabalho analisa a evolução de feição erosiva linear próxima à área urbana de Santa Cruz de Monte Castelo, constatando seu avanço sobre a cidade e apontando subsídios ao planejamento ambiental.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "São Carlos do Ivaí": [
@@ -18463,7 +18800,8 @@
         "tx": "O artigo estuda a ação da Companhia Byington na formação do noroeste do Paraná a partir de meados do século XX. São Jorge do Patrocínio faz parte do recorte, com Altônia, Esperança Nova, Pérola e Xambrê. Fabrini analisa a estrutura das terras e o desenho dos pequenos núcleos urbanos planejados pela companhia, com base em entrevistas, documentos de cartório e contratos de venda de terras.",
         "cu": "Fabrini discute a imagem de \"território vazio\" criada pelas companhias colonizadoras, que deixou em segundo plano posseiros, indígenas e pequenos proprietários.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 8",
@@ -18491,6 +18829,20 @@
         "tx": "O artigo revê a proteção ambiental no oeste do Paraná até a criação do Parque Nacional de Ilha Grande, em 1997. O texto cita Áreas de Proteção Ambiental municipais criadas em São Jorge do Patrocínio e Altônia no fim dos anos 1980 e início dos 1990. Os autores defendem políticas que incluam as comunidades locais.",
         "cu": "O município aparece só em parte do texto, que é regional. Licença CC BY 4.0 (sem cláusula não comercial).",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodakiewisk, Paula; Hulsmeyer, Alexander Fabbri. Análise quantitativa da cobertura florestal do município de São Jorge do Patrocínio – PR, com o uso de imagem de satélite. Akrópolis – Revista de Ciências Humanas da UNIPAR, v. 13, n. 4, 2005.",
+        "u": "https://www.revistas.unipar.br/index.php/akropolis/article/view/496",
+        "nc": false,
+        "tx": "Utilizando sensoriamento remoto e geoprocessamento, o artigo quantifica os remanescentes florestais de São Jorge do Patrocínio e de sua APA limítrofe ao Parque Nacional de Ilha Grande, indicando apenas 2% de cobertura florestal nativa restante.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Rondon": [
@@ -18523,7 +18875,8 @@
         "tx": "A dissertação estuda os trabalhadores volantes, os boias-frias, que cortam e plantam cana no noroeste do Paraná. Rondon, São Tomé e Cidade Gaúcha são os municípios estudados, cada um com capítulo próprio, por terem muita cana e unidades do setor sucroalcooleiro. Ribeiro usa entrevistas de história oral para saber de onde vêm esses trabalhadores e discute como a modernização do campo afetou a agricultura familiar.",
         "cu": "Tema sensível: condições duras de trabalho. Ribeiro usa o conceito de \"mobilidade forçada\"; apresentar como interpretação da pesquisa.",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "escopo": "regiao"
       },
       {
         "e": "Eixo 8",
@@ -18538,6 +18891,20 @@
         "cu": "O IBGE escreve o nome do marechal como \"Mariano da Silva Rondon\". Não confundir Rondon com Marechal Cândido Rondon, no oeste do estado.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Grespan, Rosana Pimentel de Castro. Educar para a diversidade sexual e de gênero: limites e possibilidades da prática docente no ensino médio público no município de Rondon-PR. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2020.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/728",
+        "nc": false,
+        "tx": "A dissertação analisa a heteronormatividade e a educação para a diversidade sexual e de gênero por meio de intervenção pedagógica de vinte aulas de Sociologia com estudantes do ensino médio em uma escola estadual de Rondon.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "São Tomé": [
@@ -19177,6 +19544,21 @@
         "tx": "O registro do IBGE informa que Atalaia foi projetada por Geraldo Brook, da Companhia de Terras Norte do Paraná, com início da colonização em janeiro de 1950 por famílias pioneiras, pertencendo inicialmente a Mandaguari e depois a Nova Esperança. O nome Atalaia foi atribuído pelo Departamento Topográfico dirigido por Wladimir Babkav em referência à posição geográfica elevada da sede, semelhante a um ponto de sentinela.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Nadyeska Bruna Copat da; Brandelli, Tais Marini. Análise comparativa dos Planos Diretores da cidade de Atalaia/PR de 2008 e 2023. Anais do SIMPURB, 2024.",
+        "u": "https://www.sisgeenco.com.br/anais/simpurb/2024/arquivos/GT12_COM_432_653_20240804191044.pdf",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "O artigo compara os Planos Diretores de Atalaia de 2008 e 2023, identificando mudanças no macrozoneamento, como Corredor Regional e Corredor Ecológico, além da incorporação de ZEIS, PEUC, EIV e EVU no planejamento urbano municipal.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Boa Esperança do Iguaçu": [
@@ -19325,6 +19707,21 @@
         "tx": "O estudo mapeou casos de leishmaniose tegumentar no Paraná entre 1993 e 1998 e utilizou imagens de sensoreamento remoto orbital para analisar 231 casos em Cianorte, Japurá, Jussara e São Tomé. Os resultados indicaram concentração no Norte e Oeste do estado e estreita relação da doença com áreas de mata nativa modificada e pequenas matas ciliares residuais.",
         "escopo": "regiao",
         "recorte": "Norte e Oeste do Paraná (municípios de Cianorte, Japurá, Jussara e São Tomé)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Souza, Jeane de Oliveira. Morfologia urbana: um estudo sobre a pequena localidade de Jussara – (PR). Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá, 2022.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/6737",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "A dissertação analisa a morfologia urbana de Jussara, fundada em 1951 com traçado planejado pela Companhia Melhoramentos Norte do Paraná, discutindo os efeitos da lógica de mercado na forma urbana e o papel do Plano Diretor na gestão do solo.",
+        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -19558,6 +19955,20 @@
         "recorte": "Centro do Estado do Paraná (municípios de Rio Branco do Ivaí e Rosário do Ivaí)",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fenner, Michael Ivan. O fator tributário no planejamento estratégico para povoamentos de Pinus taeda. Dissertação (Mestrado em Engenharia Florestal) – Universidade Federal do Paraná, 2006.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/11202?show=full",
+        "nc": false,
+        "tx": "A dissertação analisa a viabilidade econômica e tributária de povoamentos plantados de Pinus taeda em áreas da Klabin Florestal Paraná em Rio Branco do Ivaí, avaliando custos de produção, preços da madeira e alternativas de arrendamento da terra.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Sengés": [
@@ -19601,7 +20012,8 @@
         "tx": "A pesquisa de Fiates analisa e seleciona modelos matemáticos para estimar o volume total com casca de povoamentos de Pinus elliottii e Pinus taeda em uma área regional do distrito florestal de Pouso Alto. Esse recorte abrange municípios paulistas e os distritos de Capivari, Ouro Verde e Jaguariaíva nos municípios paranaenses de Sengés e Jaguariaíva. Pelo método dos mínimos quadrados, o estudo testou quatorze modelos de equações de volume por distrito e espécie, selecionando oito deles para continuidade dos testes.",
         "escopo": "regiao",
         "recorte": "região de Itararé (SP) e Sengés (PR) — distrito florestal de Pouso Alto",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       }
     ],
     "Teixeira Soares": [
@@ -19688,7 +20100,7 @@
         "tx": "A pesquisa de Primieri monitora a geração de energia elétrica e a viabilidade econômica de geradores fotovoltaicos conectados à rede em dois aviários do tipo Dark House localizados em Tupãssi, no Oeste do Paraná. O estudo analisou a geração efetiva dos sistemas sob a irradiação solar local e comparou os dados com o consumo faturado pela concessionária de energia para cálculos econômicos.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
@@ -19738,15 +20150,16 @@
       {
         "e": "Eixo 8",
         "p": "A",
-        "linha": "natureza-aguas",
-        "pt": "Distrito de Porto Figueira, Alto Paraíso",
+        "linha": "rotas-historicas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
-        "cr": "Aristeu Vieira da Silva, Alfredo Wagner Teles da Silva, Duarte Alves do Araújo, Leonardo Garcia Velásquez. SOROEPIDEMIOLOGIA DA DOENÇA DE CHAGAS NO PORTO FIGUEIRA DISTRITO DE ALTO PARAÍSO - PARANÁ (2009). Arquivos de Ciências da Saúde da UNIPAR.",
-        "u": "https://biblat.unam.mx/es/revista/arquivos-de-ciencias-da-saude-da-unipar/articulo/soroepidemiologia-da-doenca-de-chagas-no-porto-figueira-distrito-de-alto-paraiso-parana",
+        "cr": "Silva, Aristeu Vieira da et al. Soroepidemiologia da doença de Chagas no Porto Figueira, distrito de Alto Paraíso – Paraná. Arquivos de Ciências da Saúde da UNIPAR, v. 13, n. 3, 2009.",
+        "u": "https://revistas.unipar.br/index.php/saude/article/view/3201",
         "nc": false,
-        "tx": "O estudo analisou amostras de sangue e dados socioeconômicos e epidemiológicos de 100 moradores de Porto Figueira, distrito de Alto Paraíso, para identificar anticorpos contra a doença de Chagas pelos métodos IFI e ELISA. Os autores registraram positividade de 2% entre as amostras avaliadas e relacionaram o perfil dos casos à escolaridade incompleta no 1º grau.",
+        "tx": "O estudo avaliou a soroprevalência de anticorpos anti-Trypanosoma cruzi e o perfil socioeconômico de 100 moradores do distrito de Porto Figueira, em Alto Paraíso, registrando 2% de positividade e discutindo a necessidade de descartar focos locais.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 8",
@@ -19860,7 +20273,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_3f4a1414caab59f72ed2ed2eb7a91f82",
         "nc": false,
         "tx": "A dissertação realizou levantamento estrutural de fragmentos florestais e identificação de espécies arbóreas em Áreas de Preservação Permanente e Reserva Legal da bacia do ribeirão Dríades, nos municípios de Astorga e Pitangueiras. O estudo utilizou como referência a Reserva Legal da Fazenda Jaboticabal, localizada em Astorga, por sua maior extensão e melhores condições de conservação.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -19921,6 +20334,21 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "povos-originarios",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cavalcante, Thiago Leandro Vieira. O mito do São Tomé americano e a circularidade cultural na América colonial. Revista de História Regional, v. 13, n. 1, p. 65-93, 2008.",
+        "u": "https://revistas.uepg.br/index.php/rhr/pt_BR/article/download/2257/1745/0",
+        "nc": false,
+        "tx": "Artigo de recorte regional e histórico sobre a América colonial aborda contatos interculturais indígenas e destaca escavações arqueológicas de Igor Chmyz (UFPR) na região de Campina da Lagoa, associadas a povos pré-coloniais Jê da Tradição Itararé.",
+        "escopo": "regiao",
+        "recorte": "Ecoaventuras, Histórias e Sabores (recorte regional com citação a Campina da Lagoa)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Campo do Tenente": [
@@ -19936,7 +20364,7 @@
         "tx": "O estudo avaliou os danos provocados por geadas de junho de 1994 em um experimento com 40 progênies australianas e duas testemunhas locais de Eucalyptus dunnii Maiden plantado em Campo do Tenente. Higa destaca que o clima local é submontano úmido e muito úmido, com ocorrência de até 40 geadas por ano.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 7",
@@ -20194,7 +20622,7 @@
         "u": "https://ojs.revistadelos.com/ojs/index.php/delos/article/view/3665",
         "nc": true,
         "tx": "O estudo realiza a espacialização do Índice de Umidade do Solo (IUS), da Temperatura de Superfície e do NDVI nos municípios de Juranda e Luiziana em abril de 2022. Os resultados relacionam os usos da terra às variações espaciais de umidade para apoiar gestores municipais no planejamento territorial.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -20244,15 +20672,14 @@
         "p": "B",
         "linha": "patrimonio-fe",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
+        "s": "complementar",
         "cr": "Cunha, Ana Paula Aparecida. História de Mandaguari : a construção de uma narrativa acerca de seu desenvolvimento (2017). UEM.",
         "u": "https://prh.uem.br/pph/dissertacoes-e-teses/dissertacoes/ana-paula-aparecida-cunha.pdf",
         "nc": false,
         "tx": "A dissertação analisa a história de Mandaguari e sua inserção na colonização do Norte Novo pela Companhia de Terras Norte do Paraná. Ao ser emancipado de Apucarana em 1947, o município abrangia uma circunscrição de cerca de 14.000 km² que incluía o distrito de Guaíra (Mandaguaçu), além de Marialva, Maringá, Capelinha e Paranavaí.",
         "escopo": "regiao",
         "recorte": "Circunscrição histórica de Mandaguari (Norte Novo do Paraná)",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "tipo": "pesquisa"
       },
       {
         "e": "Eixo 5",
@@ -20615,7 +21042,7 @@
         "u": "https://tede.unioeste.br/handle/tede/5855",
         "nc": false,
         "tx": "A investigação analisa o conflito decorrente da demarcação de limites entre os municípios de São João e Chopinzinho, no sudoeste do Paraná, ambos em disputa judicial pela posse do território habitado pela comunidade Alto Mirim. Por meio de pesquisa qualitativa, documentos públicos e visão dos moradores, busca compreender as razões da divergência e os impactos na identidade comunitária.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -20751,6 +21178,20 @@
         "recorte": "municípios de Santa Catarina (Rio Negrinho, Mafra e São Bento do Sul) e do Paraná (Lapa, Rio Negro, Campo do Tenente e Antônio Olinto)",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Antônio Olinto (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/antonioolinto.pdf",
+        "nc": false,
+        "sublinha": "Formação administrativa e história local",
+        "tx": "Ficha histórica e formação administrativa de Antônio Olinto no IBGE, registrando o início do povoamento pelo Serviço de Colonização do Paraná e a emancipação do município.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
       }
     ],
     "Bom Sucesso do Sul": [
@@ -22109,7 +22550,7 @@
         "tx": "A pesquisa foi realizada no Colégio Estadual do Campo Patrimônio Santa Maria, em Congonhinhas, com estudantes do 6º ano do Ensino Fundamental entre 11 e 17 anos. O trabalho parte dos desafios ambientais do meio rural, como a ausência de coleta seletiva, de associações de reciclagem e de informações sobre descarte adequado em comunidades pequenas. Diante disso, analisa como uma Sequência Didática sobre gestão de resíduos sólidos pode transformar conhecimentos e atitudes dos alunos na escola do campo.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "coleta"
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -22166,7 +22607,7 @@
         "escopo": "regiao",
         "recorte": "Estado do Paraná (pomares de Congonhinhas, Cornélio Procópio e Paranavaí)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       }
     ],
     "Guaraci": [
@@ -22295,7 +22736,7 @@
         "u": "https://repositorio.uel.br/items/0397dec9-d3af-4b2a-b5d8-42e088636bb3",
         "nc": false,
         "tx": "A pesquisa discute os dois circuitos da economia urbana, com ênfase no circuito superior, nas pequenas cidades paranaenses de Centenário do Sul, Jaguapitã e Porecatu. Para compreender a realidade atual desses municípios, o trabalho recorre a registros históricos, ciclos econômicos, marcos temporais, dados econômicos e à descrição do aparato urbano.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -22354,7 +22795,7 @@
         "escopo": "regiao",
         "recorte": "região noroeste do Estado do Paraná (com menção histórica a Lupionópolis em 1957)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -22780,7 +23221,7 @@
         "u": "https://tede.unioeste.br/handle/tede/8198",
         "nc": false,
         "tx": "A dissertação avaliou a disponibilidade e o comportamento de diferentes fontes de boro (ácido bórico, ulexita e bórax) aplicadas em pré-semeadura na cultura da soja, nas doses de 1 e 1,5 kg por hectare. Na safra 2024/2025, os experimentos foram conduzidos em Assis Chateaubriand, em solo argiloso, e em Brasilândia do Sul, em solo franco-arenoso, analisando teores do nutriente no solo e na planta, componentes de rendimento e produtividade.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
       },
@@ -22810,6 +23251,21 @@
         "tx": "O registro do IBGE informa que o distrito de Brasilândia foi criado pela lei estadual nº 1, de 15 de janeiro de 1965, subordinado a Alto Piquiri. Pela lei estadual nº 9351, de 23 de agosto de 1990, foi desmembrado de Alto Piquiri e elevado à categoria de município com a denominação de Brasilândia do Sul.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Caldana, Nathan Felipe da Silva; Ferreira, Luiz Gustavo Batista; Aguiar e Silva, Marcelo Augusto de. Frequência e intensidade pluviométrica e a relação com El Niño-Oscilação Sul na Mesorregião Noroeste Paranaense, Brasil. Revista Brasileira de Geografia Física, v. 13, n. 4, p. 1537-1557, 2020.",
+        "u": "https://periodicos.ufpe.br/revistas/rbgfe/article/download/244527/36009/175147",
+        "nc": false,
+        "tx": "Estudo regional sobre a Mesorregião Noroeste Paranaense analisa a frequência e a intensidade pluviométrica e sua relação com o El Niño-Oscilação Sul entre 1976 e 2018, incluindo dados da estação meteorológica da ANA em Brasilândia do Sul.",
+        "escopo": "regiao",
+        "recorte": "Caminho das Águas (recorte regional com citação a Brasilândia do Sul)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Esperança Nova": [
@@ -23349,6 +23805,35 @@
         "tx": "Segundo o IBGE, o desbravamento da área de Doutor Camargo pela Companhia de Terras Norte do Paraná deu-se entre 1948 e 1950, em área de matas com peroba, cedro, canela, cajarana, ipês e pau-d'alho, onde pioneiros implantaram as primeiras lavouras de café. Em 1950 abriu-se a primeira estrada vicinal e começaram as vendas rurais, ocorrendo a fundação em 1951 com o início do traçado urbano em 10 de dezembro. O documento registra ainda a primeira venda de lote a Clemente Martins, que construiu a primeira residência e a Casa Avenida.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Lupion, Marcia Regina de Oliveira; Gimenez, José Carlos; Mota, Lúcio Tadeu. Doutor Camargo, médico, topônimo e a arte perdida de nomear cidades. Cordis: Revista Eletrônica de História Social da Cidade, 2024.",
+        "u": "https://revistas.pucsp.br/index.php/cordis/article/view/67889",
+        "nc": false,
+        "sublinha": "toponímia",
+        "tx": "Sob a perspectiva da História Regional, o artigo investiga como são escolhidos os nomes de cidades brasileiras a partir do topônimo de Doutor Camargo, analisando sua constituição sócio-histórica e os sentidos culturais de nomeação urbana.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "povos-originarios",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Mota, Lucio Tadeu; Macella, Marcio Augusto Uliana; Garcia, Julia Mahamut. Povos originários no município de Doutor Camargo no médio rio Ivaí: estado do Paraná. Revista Arqueologia Pública, 2024.",
+        "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/rap/article/view/8675933",
+        "nc": false,
+        "tx": "O estudo espacializa 14 sítios arqueológicos identificados entre 1968 e 2022 em Doutor Camargo, no médio rio Ivaí, evidenciando ocupações de caçadores-coletores há cerca de 6.500 anos AP e de povos ceramistas Guarani há cerca de 1.490 anos AP.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Floraí": [
@@ -23522,7 +24007,7 @@
         "tx": "O estudo conduziu uma análise produtiva e econômica de quatro clones de seringueira (PB235, IAN873, GT1 e RRIM600) com 12 anos de produção em experimento instalado no município de Indianópolis. Foram testadas sangrias em meia espiral a cada três, quatro e cinco dias ao longo de duas safras (2009/2010 e 2010/2011), com dez repetições por tratamento. As seis avaliações realizadas registraram a produtividade natural de látex coagulado nas tigelas de coleta.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 8",
@@ -23564,7 +24049,7 @@
         "tx": "A pesquisa de Vianna (2013) comparou dois métodos de sincronização de estro em 150 vacas da raça Nelore no município de Janiópolis, Paraná, entre junho de 2007 e janeiro de 2008. O experimento avaliou dois protocolos distintos no período pós-parto envolvendo dispositivos vaginais com progesterona, aplicação de gonadotrofina coriônica equina (eCG) e separação temporária dos bezerros por 48 horas. No segundo grupo, o protocolo incluiu ainda a aplicação de benzoato de estradiol no retorno dos bezerros para observação e inseminação artificial.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       }
     ],
     "Lobato": [
@@ -23651,7 +24136,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_f64c6f8d7a5e652577a83152a55af06a",
         "nc": false,
         "tx": "A tese de Asalin (2015) analisou a gênese e a dinâmica funcional de três cidades — Paranavaí, Nova Esperança e Nova Aliança do Ivaí — no contexto da rede urbana de Maringá. O estudo buscou compreender os processos de transformação dessas cidades em diferentes momentos e como elas alteraram suas características e sua inserção na rede urbana regional. A pesquisa interpreta essas mudanças como reflexo da divisão territorial do trabalho e das trajetórias particulares que conferem singularidades a cada centro urbano.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -23679,7 +24164,8 @@
         "nc": false,
         "tx": "O trabalho de Santos Neto (2008) apresenta um estudo de caso sobre o ensino de literatura a partir das preferências de leitura de um grupo de catorze estudantes do primeiro ano do ensino médio de uma escola particular em Nova Esperança, PR. A investigação buscou analisar o gosto dos leitores e suas respostas às práticas de ensino da disciplina por meio do estímulo à predisposição interna pelos textos literários. A análise quantitativa e qualitativa partiu da valorização do contexto histórico, social e cultural na formação do horizonte estético dos jovens.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -23722,6 +24208,21 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fiirst, Clóvis et al. Evidências sobre a previsão orçamentária da receita pública nos municípios do estado do Paraná: um estudo com a aplicação do Modelo de Koyck. Estudos do CEPE, n. 47, p. 145-160, 2018.",
+        "u": "https://seer.unisc.br/index.php/cepe/article/download/12407/7562",
+        "nc": false,
+        "tx": "Artigo regional sobre finanças públicas municipais no Paraná (2002–2013) compara previsões orçamentárias locais ao modelo estatístico Koyck com dados do TCE-PR, analisando especificamente as receitas de Ourizona entre os municípios avaliados.",
+        "escopo": "regiao",
+        "recorte": "Encantos dos Ipês (recorte regional com citação a Ourizona)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Paranacity": [
@@ -24083,7 +24584,7 @@
         "u": "https://tede.unioeste.br/handle/tede/5855",
         "nc": false,
         "tx": "A pesquisa analisa o conflito judicial de demarcação de limites entre os municípios de São João e Chopinzinho, no sudoeste do Paraná, e seus efeitos sobre a identidade dos moradores da comunidade Alto Mirim. Utiliza abordagem qualitativa com revisão bibliográfica, análise documental de órgãos públicos e escuta de indivíduos da comunidade afetada.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -24724,7 +25225,7 @@
         "tx": "O estudo avalia o efeito da densidade de plantio sobre aspectos produtivos e de qualidade de cinco cultivares de morangueiro em sistema semi-hidropônico. O experimento foi conduzido em Saudade do Iguaçu, no Sudoeste do Paraná, em ambiente protegido, testando as cultivares BRS DC25 Fênix, Fronteras, San Andreas, Monterey e Portola.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
@@ -24752,7 +25253,8 @@
         "nc": false,
         "tx": "A pesquisa busca resgatar e valorizar o patrimônio histórico e propor estratégias para o uso público do Museu Municipal de Serranópolis do Iguaçu (PR), examinando os objetos de seu acervo e suas relações simbólicas com a comunidade. Além de um apanhado histórico do município e da criação do museu, o estudo coletou depoimentos comunitários via formulário on-line sobre episódios históricos e discutiu políticas públicas de preservação cultural.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 6",
@@ -24766,7 +25268,7 @@
         "tx": "O trabalho desenvolve e analisa a aplicação da programação linear como ferramenta de apoio à tomada de decisão no setor produtivo de uma pequena propriedade rural em Serranópolis do Iguaçu (PR). Por meio de entrevistas e coleta de dados da unidade agropecuária, o modelo matemático propõe alternativas de desenvolvimento voltadas a resultados técnicos, econômicos e financeiros para a realidade local.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
@@ -24936,7 +25438,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8",
         "nc": false,
         "tx": "O estudo descreve e analisa a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Fundamentada na Dialetologia Pluridimensional e Relacional e aplicada por meio de questionário metalinguístico, a pesquisa examina por que grupos que se autodenominam bilíngues usam pouco a língua minoritária no cotidiano. A partir do grau de bilinguismo observado, o trabalho traça o perfil identitário dos informantes dessas localidades.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -25201,7 +25703,7 @@
         "tx": "O estudo desenvolveu e avaliou experimentalmente um sistema de bombeamento acionado por uma roda d'água flutuante que utiliza exclusivamente a energia hidrocinética de um curso d'água natural, pensado para áreas rurais sem rede elétrica. O protótipo foi construído, instalado e testado em um trecho do rio Tormenta, em Catanduvas, onde operou continuamente enquanto eram medidas vazão bombeada, altura manométrica, torque, rotação e velocidade da corrente. Com os dados experimentais, foram determinadas as potências hidráulica, mecânica e de bombeamento, bem como as eficiências do sistema.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
@@ -25928,6 +26430,20 @@
         "recorte": "Território Cantuquiriguaçu",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Kunrath, Mirian Maria. A proposta pedagógica da casa familiar rural de Porto Barreiro e o ensino na área de linguagens. Analecta, v. 13, n. 1, p. 49-65, 2012/2014.",
+        "u": "https://revistas.unicentro.br/index.php/analecta/article/download/3281/2338",
+        "nc": false,
+        "tx": "O artigo analisa o histórico, os fundamentos pedagógicos e os documentos escolares da Casa Familiar Rural de Porto Barreiro, enfocando o regime de alternância e a organização do ensino na área de Linguagens com análise documental e questionários.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Pranchita": [
@@ -26145,7 +26661,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f1f2b56a31cf2160b96c4014fd600eb9",
         "nc": true,
         "tx": "A dissertação analisa comparativamente a trajetória histórica de desenvolvimento de Pato Bragado e São José das Palmeiras entre 1945 e 2010, no Oeste paranaense (região administrativa de Toledo). Adotando o método de estudo de caso com caráter descritivo e exploratório, Dinca mostra que os dois municípios apresentam níveis desiguais de desenvolvimento apesar da proximidade geográfica. O trabalho relaciona essas diferenças à trajetória histórica, ao modelo de colonização, à etnicidade e à quantidade de organizações associativas.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -26304,7 +26820,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8",
         "nc": false,
         "tx": "A dissertação descreve e analisa a percepção dos moradores sobre a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Com base na Dialetologia Pluridimensional e Relacional e em questionário metalinguístico, o estudo investiga o grau de bilinguismo e o perfil identitário de comunidades que se autodenominam bilíngues, mesmo utilizando pouco a língua minoritária no cotidiano social.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -26476,6 +26992,21 @@
         "tx": "Segundo o IBGE, Itaperuçu foi elevado à categoria de município pela lei estadual nº 9437, de 9 de novembro de 1990, desmembrado do município de Rio Branco do Sul. Constituído pelo distrito sede, o município foi instalado oficialmente em 1º de janeiro de 1993.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Almeida, Ana Carolina Pedroso de et al. Serviço Social, território e desastres naturais: caso de Itaperuçu-PR. Congresso Internacional de Política Social e Serviço Social, UEL, v. 3, n. 1, 2019.",
+        "u": "https://anais.uel.br/portal/index.php/conserdigeo/article/view/3218",
+        "nc": false,
+        "sublinha": "Saúde coletiva, proteção social e território",
+        "tx": "O estudo de caso analisa o tornado que atingiu Itaperuçu e a atuação do Serviço Social em desastres naturais, destacando o papel desses profissionais na garantia de direitos das famílias afetadas por perdas materiais, físicas e emocionais.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Laranjal": [
@@ -26595,7 +27126,7 @@
         "nc": false,
         "tx": "O trabalho examina como as territorialidades se manifestam em acampamentos do Movimento dos Trabalhadores Rurais Sem Terra (MST), compreendendo-os como territórios multidimensionais que articulam relações de poder com dimensões simbólicas, identitárias e cotidianas. Para a análise, foram obtidas informações sobre dois acampamentos no Sudeste do Paraná: o acampamento Reduto de Caraguatá, no município de Paula Freitas, e o acampamento Vitória do Contestado. A pesquisa aborda esses espaços como pontos iniciais da territorialização camponesa.",
         "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre aos acampamentos estudados.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -26612,6 +27143,20 @@
         "tx": "Segundo o IBGE, no final do século XIX a região era conhecida como Porto dos Estácios, às margens do rio Iguaçu, onde Manoel Estácio de Paula se instalou em 1871 na margem esquerda do rio Macacos. Com a construção da Estrada de Ferro São Paulo-Rio Grande, foi inaugurada em 26 de fevereiro de 1905 a estação ferroviária de Paula Freitas, em homenagem ao engenheiro civil Antônio de Paula Freitas. A partir da década de 1920, a região recebeu um fluxo heterogêneo de famílias pioneiras que consolidaram o povoado.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Aysslan José Alves da; Krupek, Rogério Antonio. Samambaias epífitas em trilhas do Parque Guairacá, município de Paula Freitas, Paraná. Semina: Ciências Biológicas e da Saúde, 2020.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/seminabio/article/view/36987",
+        "nc": false,
+        "tx": "O estudo avalia a riqueza florística de samambaias epífitas em trilhas do Parque Municipal Guairacá, em Paula Freitas, registrando dez espécies em oito gêneros e quatro famílias na Floresta Ombrófila Mista, com predominância de Polypodiaceae.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Piên": [
@@ -27306,7 +27851,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_6750aba764b82836f911fc7833a7d946",
         "nc": false,
         "tx": "A pesquisa avaliou a estratificação ambiental, o controle genético e a heterose para maturação e produtividade de milho safrinha no oeste e centro-oeste do Paraná. Híbridos comerciais e experimentais foram plantados em Mariluz, representando o arenito Caiuá, além de outros municípios paranaenses nas safras de 2014 e 2015.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
       },
@@ -27322,6 +27867,35 @@
         "tx": "Em 1953, Francisco Antônio da Silva abriu picada na floresta da região de Mariluz e, em 1954, organizou com José Alfredo de Almeida a colonizadora que vendeu lotes a paulistas vindos de Marília para cultivar café. O povoado foi elevado a distrito administrativo em 1958 e a município autônomo em 1963, recebendo o nome em homenagem aos primeiros moradores vindos de Marília.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Trevisan, Maria Aparecida de Almeida. Ribeirão da Jacutinga, Mariluz, Paraná, Brasil: bases para recuperação das matas ciliares. Dissertação (Mestrado em Ciências Ambientais) – Universidade Estadual de Maringá, 2019.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/8460",
+        "nc": false,
+        "tx": "A pesquisa mapeia a vegetação ripária e analisa a qualidade da água do ribeirão da Jacutinga, em Mariluz, manancial de abastecimento público afetado por degradação e assoreamento, propondo ações de recuperação das matas ciliares com espécies nativas.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Basaglia, Rosemeire. Avaliação do programa: se-pa-re o lixo: recicle suas ideias do Município de Mariluz/PR. Dissertação (Mestrado em Ciências Ambientais) – Universidade Estadual de Maringá, 2019.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/8453",
+        "nc": false,
+        "sublinha": "Saneamento e resíduos sólidos",
+        "tx": "A dissertação avalia o gerenciamento de resíduos sólidos urbanos e o programa municipal de coleta seletiva em Mariluz, acompanhando o aterro sanitário, secretarias locais, a associação de recicladores AREMA e famílias de estudantes da rede pública.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Perobal": [
@@ -27336,7 +27910,7 @@
         "u": "https://saber.unioeste.br/index.php/gepec/article/view/25282",
         "nc": true,
         "tx": "O artigo analisa as mudanças na estrutura produtiva e no mercado de trabalho formal de Perobal e Engenheiro Beltrão após a falência de uma agroindústria canavieira, no período de 2007 a 2016. Os indicadores regionais mostram processos de diversificação e reestruturação econômica, com deslocamento de trabalhadores formais em Perobal para outros setores, como a administração pública.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -27746,6 +28320,22 @@
         "tx": "O histórico relata que a primeira povoação de Ângulo foi formada na década de 1940 por três desbravadores de origem russa — Basílio Pertesew, Dimitri Novikov e George Felmanas —, que adquiriram terras da Companhia de Terras Norte do Paraná para cultivar café. A localidade recebeu inicialmente o nome de Fazenda Dois Irmãos, tendo os pioneiros separado trinta alqueires para formar a área urbana.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodrigues, Ana Lúcia; Cordovil, Fabíola Castelo de Souza. Planos Diretores para pequenos municípios paranaenses: alternativas ao Estatuto da Cidade. IX Colóquio Internacional de Geocrítica, UFRGS / Universidade de Barcelona, 2007.",
+        "u": "https://www.ub.edu/geocrit/9porto/cordovil.htm",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "Estudo regional na Região Metropolitana de Maringá analisa a elaboração de Planos Diretores Participativos em três pequenos municípios agrícolas — Ângulo, Doutor Camargo e Presidente Castelo Branco —, propondo alternativas ao Estatuto da Cidade.",
+        "escopo": "regiao",
+        "recorte": "Encantos dos Ipês (recorte regional com citação a Ângulo)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Floresta": [
@@ -27787,6 +28377,21 @@
         "tx": "O registro do IBGE informa que a área rural de Floresta foi colonizada pela Companhia de Terras Norte do Paraná junto ao vale do rio Ivaí, quando pioneiros fundaram o patrimônio denominado Km 12 à margem da rodovia entre Mandaguari, Maringá e Campo Mourão. A partir de 1951, o loteamento urbano foi promovido por Fukumatsu Kimura e passou a chamar-se Floresta em homenagem a uma fazenda localizada em São Paulo.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Masut, José Fernando; Silva, Beatriz Fleury e. Repercussões da expansão urbana em municípios de pequeno porte: um estudo sobre Floresta-PR (2006-2023). Anais do 19º Seminário de História da Cidade e do Urbanismo, UEL, 2026.",
+        "u": "https://anais.uel.br/portal/index.php/shcu/article/download/6682/5457",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "O trabalho investiga a expansão urbana de Floresta entre 2006 e 2023, examinando impactos da produção habitacional do PMCMV, a flexibilização dos Planos Diretores e o crescimento fragmentado associado a segregação socioespacial e problemas ambientais.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Itambé": [
@@ -28029,6 +28634,22 @@
         "tx": "O registro do IBGE informa que Campina do Simão foi criada como distrito do município de Guarapuava pela lei estadual n.º 4838, de 26 de fevereiro de 1964. Em 16 de novembro de 1995 foi elevada à categoria de município pela lei estadual n.º 11180, sendo instalada em 1.º de janeiro de 1997.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Schmoeller, Milene Gabrieli Viana dos Santos; Chiusoli, Cláudio Luiz. Indicadores do Ranking Connected Smart Cities de Campina do Simão e Guamiranga: caminho para cidades inteligentes. Revista Tópicos, 2026.",
+        "u": "https://revistatopicos.com.br/artigos/indicadores-do-ranking-connected-smart-cities-de-campina-do-simao-e-guamiranga-caminho-para-cidades-inteligentes",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "Pesquisa comparativa entre dois pequenos municípios paranaenses — Campina do Simão e Guamiranga — avalia indicadores de sustentabilidade urbana ligados ao ODS 11, destacando Campina do Simão em cobertura educacional, áreas verdes e participação feminina.",
+        "escopo": "regiao",
+        "recorte": "Entre Matas, Morros e Rios (recorte regional com citação a Campina do Simão)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Goioxim": [
@@ -28100,7 +28721,8 @@
         "nc": false,
         "tx": "A pesquisa avalia o uso de isolados de Trichoderma sp. como alternativa de controle biológico e indução de resistência contra a antracnose e o crestamento bacteriano comum no feijoeiro. Entre os experimentos de campo conduzidos, o estudo analisa cultivos realizados em Marquinho-PR sobre solo caracterizado e clima subtropical úmido mesotérmico.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -28114,7 +28736,7 @@
         "tx": "O trabalho investiga o efeito de isolados de Trichoderma sp. na redução da severidade do crestamento bacteriano comum e no aumento de produtividade do feijão-comum em diferentes substratos. Os ensaios em campo nas safras 2015/2016 e 2016/2017 contemplaram Marquinho-PR, associado ao Neossolo Regolítico Eutrófico.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 5",
@@ -28128,6 +28750,35 @@
         "tx": "O histórico do IBGE relata que a história de Marquinho começou com a demarcação das terras pelo índio Francisco Tororó entre o cemitério e o Rio Bonito, sendo o local habitado em 1899 na área de Marquinho Velho pela família Ribeiro e atendido por missas celebradas pelo padre Gino, vindo a cavalo de Virmond. Em 1942 foi fundada a atual sede do município, com a chegada de novos moradores.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Vestena, Carla Luciane Blum; Guérios, Ettiène. Práticas educativas integradoras e transformadoras em tempo de pandemia: a experiência do projeto \"Mundo mágico do CMEI na trilha de descobertas\". Revista Diálogo Educacional, v. 22, n. 72, 2022.",
+        "u": "https://educa.fcc.org.br/scielo.php?script=sci_arttext&pid=S1981-416x2022000100103",
+        "nc": false,
+        "tx": "O artigo analisa a experiência formativa e pedagógica de professoras de um Centro Municipal de Educação Infantil (CMEI) de Marquinho no retorno presencial durante a pandemia, a partir de um projeto criativo ecoformador.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "memoria-conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Zorzanello, Liamar Bonatti; Silva, Márcia da. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná. Geosul, v. 31, n. 61, p. 181-202, 2016.",
+        "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181",
+        "nc": false,
+        "tx": "Estudo regional sobre dois municípios emancipados após 1988 no Centro-Sul do Paraná — Goioxim e Marquinho — analisa, com entrevistas e questionários, as transformações socioeconômicas e o acesso a saúde e educação após a emancipação.",
+        "escopo": "regiao",
+        "recorte": "Entre Matas, Morros e Rios (recorte regional com citação a Marquinho)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Santa Maria do Oeste": [
@@ -28692,8 +29343,9 @@
         "u": "https://repositorio.uel.br/handle/123456789/14613",
         "nc": false,
         "tx": "A pesquisa aborda o contexto da Política Nacional de Resíduos Sólidos (PNRS), que proibiu lixões e aterros controlados e determinou a destinação de rejeitos em aterros sanitários. O estudo destaca o desafio dos altos custos para municípios de pequeno porte e analisa a alternativa dos consórcios intermunicipais no Norte Pioneiro, com foco em Joaquim Távora e na importância da coleta seletiva e dos catadores de material reciclável.",
-        "escopo": "municipio",
-        "tipo": "pesquisa"
+        "escopo": "regiao",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 5",
@@ -28897,6 +29549,21 @@
         "escopo": "regiao",
         "recorte": "Estados de São Paulo e Paraná (incluindo Santana do Itararé/PR)",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "memoria-conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Hirakuri, Leila Tiyomi; Facci, Nilton. Os reflexos do ciclo eleitoral nos gastos públicos com saúde nos municípios do Norte Pioneiro do Estado do Paraná. Revista do Ministério Público de Contas do Estado do Paraná, v. 7, n. 13, 2020.",
+        "u": "https://revista.mpc.pr.gov.br/index.php/RMPCPR/article/download/12/10/52",
+        "nc": false,
+        "tx": "Estudo regional analisa os gastos públicos com saúde frente aos ciclos eleitorais (2007–2017) nos municípios do Norte Pioneiro paranaense, incluindo Santana do Itararé, constatando variação desordenada sem padrão uniforme.",
+        "escopo": "regiao",
+        "recorte": "Norte Pioneiro (recorte regional com citação a Santana do Itararé)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Boa Vista da Aparecida": [
@@ -28912,7 +29579,7 @@
         "tx": "O experimento foi conduzido no lago da usina hidrelétrica de Salto Caxias, no rio Jacutinga, em Boa Vista da Aparecida, em área experimental da UNIOESTE. Foram avaliados juvenis de tilápia-do-nilo mantidos em tanques-rede por 60 dias, testando quatro níveis de inclusão do prebiótico mananoligossacarídeo (MOS) na dieta quanto ao desempenho e à morfologia intestinal.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",
@@ -29080,8 +29747,9 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_bca86f402b1fb174eeed980a7c820a6c",
         "nc": false,
         "tx": "A dissertação analisa a organização das sociedades locais por meio de suas entidades associativas na região administrativa de Toledo, no Oeste do Paraná. O estudo compara diretamente os municípios de Maripá e São Pedro do Iguaçu, que apresentam semelhanças territoriais e populacionais, mas forte discrepância nos níveis de desenvolvimento ligados ao processo de colonização, solos e distribuição de terras.",
-        "escopo": "municipio",
-        "tipo": "pesquisa"
+        "escopo": "regiao",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 6",
@@ -29109,7 +29777,8 @@
         "nc": false,
         "tx": "Tese de doutorado defendida no Programa de Pós-Graduação em Engenharia Civil da Universidade Federal de Santa Catarina (UFSC), registrada em 2012. A pesquisa analisa a aplicação do Índice de Desenvolvimento Humano (IDH) como instrumento de subsídio ao planejamento urbano em municípios de pequeno porte, tomando como estudo de caso Agudos do Sul (PR).",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 7",
@@ -29123,6 +29792,36 @@
         "tx": "A povoação formou-se a partir da exploração da erva-mate e da fixação das famílias Fagundes, Alves e Cuba, tendo como fundador o coronel da Guarda Nacional José João Machado Fagundes. Em 1903 tornou-se distrito de São José dos Pinhais e recebeu o nome de Agudos devido a um cerro no local, passando temporariamente a Carijos em 1943 para evitar troca de correspondências com Agudos (SP).",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Costa Junior, Hamilton. Proposta de metodologia para o planejamento urbano de municípios. Labor e Engenho, v. 4, n. 4, 2010.",
+        "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/labore/article/view/123",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "O artigo propõe uma metodologia de planejamento urbano para municípios com menos de 20 mil habitantes a partir do caso de Agudos do Sul, na Região Metropolitana de Curitiba, cruzando indicadores de renda, educação e longevidade para o Plano Diretor.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ramos, Nayra Jaciana Teixeira. A fiscalização dos contratos administrativos no Município de Agudos do Sul-PR. Trabalho de Conclusão de Curso (Especialização em Gestão Pública) – Universidade Federal do Paraná, 2019.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/60558",
+        "nc": false,
+        "sublinha": "História urbana, planejamento e gestão municipal",
+        "tx": "Estudo de especialização analisa a fiscalização e a execução de contratos administrativos na gestão municipal de Agudos do Sul à luz da Lei nº 8.666/1993, propondo diagnóstico local, plano de implantação e medidas preventivas de controle.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Contenda": [
@@ -29294,7 +29993,8 @@
         "nc": false,
         "tx": "O trabalho avaliou fontes de produção de sedimentos e elaborou um mapa de capacidade de uso da terra em propriedade representativa da bacia do Rio do Atalho, em Cruz Machado (PR). Em relevo íngreme e sistema de agricultura familiar com uso de ferramentas manuais e tração animal, foram monitoradas perdas de solo com pinos de erosão em cultivos de milho, erva-mate, pastagem e estradas rurais.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       },
       {
         "e": "Eixo 4",
@@ -29335,8 +30035,9 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf",
         "nc": false,
         "tx": "A pesquisa avalia parâmetros físico-químicos e reológicos de farinhas obtidas de variedades de trigo cultivadas no Paraná para orientar suas aplicações industriais. Foram analisadas amostras de trigo provenientes de Arapoti, Paulo Frontin e Ponta Grossa quanto ao peso hectolítrico, peso de mil grãos, moagem experimental e rendimento de extração.",
-        "escopo": "municipio",
-        "tipo": "pesquisa"
+        "escopo": "regiao",
+        "tipo": "pesquisa",
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 4",
@@ -29470,6 +30171,20 @@
         "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo, onde viviam esses animais. A maioria dos primeiros moradores era católica e transferiu para o povoado a capela de Nossa Senhora do Rosário, que se tornou paróquia e padroeira após a emancipação.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
+        "linha": "imigracoes-migracoes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Mazuco, Fernanda; Skavronski, Maria. Ao ritual da Divina Liturgia Pascal entre os descendentes de ucranianos de Ariranha do Ivaí-PR: permanências e ressignificações religiosas (2003-2013). Ateliê de História UEPG, v. 2, n. 1, 2014.",
+        "u": "https://revistas.uepg.br/index.php/ahu/pt_BR/article/view/6749",
+        "nc": false,
+        "tx": "A pesquisa examina permanências e ressignificações da Divina Liturgia Pascal entre descendentes de ucranianos em Ariranha do Ivaí, colonizada entre 1940 e 1960, acompanhando o rito bizantino na Capela São Miguel Arcanjo e sua tradução ao português.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Borrazópolis": [
@@ -29597,6 +30312,22 @@
         "tx": "O município teve como denominações anteriores Mamoré, de origem indígena, Pau Lascado, pelas casas de madeira lascada, e Jardim Florida, devido ao café, às matas e às flores, recebendo o nome Cruzmaltina em homenagem aos padres malteses. O documento também registra a construção da primeira capela em 1956 e o início do ensino escolar em um cômodo cedido por Dionísio Lopes, com as professoras Julieta e Dona Maria.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Salles, Vanuza Vieira Marini. O SUAS e os municípios de pequeno porte I: uma reflexão crítica. Dissertação (Mestrado em Serviço Social e Política Social) – Universidade Estadual de Londrina, 2008.",
+        "u": "https://repositorio.uel.br/bitstreams/73ea5abb-6006-4187-9c81-427deb31a18b/download",
+        "nc": false,
+        "sublinha": "Saúde coletiva, proteção social e território",
+        "tx": "Dissertação de recorte regional sobre a implantação do Sistema Único de Assistência Social (SUAS) em nove municípios de pequeno porte I do Escritório Regional de Ivaiporã, incluindo Cruzmaltina, com análise de indicadores e gestão local.",
+        "escopo": "regiao",
+        "recorte": "Vale do Ivaí (recorte regional com citação a Cruzmaltina)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Faxinal": [
@@ -30217,7 +30948,7 @@
         "tx": "A dissertação apresenta uma pesquisa qualitativa sobre uma Sequência de Ensino Investigativa voltada ao ensino de Energia e Conservação da Energia Mecânica com metodologias ativas e simulação online PhET Colorado. A sequência foi desenvolvida em seis aulas presenciais com 32 estudantes do 1º ano do ensino médio de uma instituição pública localizada em Pinhal de São Bento.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "coleta"
       },
       {
         "e": "Eixo 6",

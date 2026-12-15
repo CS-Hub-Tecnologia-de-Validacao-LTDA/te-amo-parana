@@ -424,13 +424,13 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalObras, 1878);
-  assert.equal(acervoAcademico.totalVinculos, 2108);
+  assert.equal(acervoAcademico.totalObras, 1926);
+  assert.equal(acervoAcademico.totalVinculos, 2157);
   assert.equal(acervoAcademico.totalVinculosRecorte, 4);
-  assert.equal(acervoAcademico.totalCatalogado, 2108);
+  assert.equal(acervoAcademico.totalCatalogado, 2157);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
-  assert.equal(acervoAcademico.obrasPorSituacao.restricao, 11);
-  assert.equal(acervoAcademico.totalPrioridadeA, 917);
+  assert.equal(acervoAcademico.obrasPorSituacao.restricao, 10);
+  assert.equal(acervoAcademico.totalPrioridadeA, 961);
   assert.equal(acervoAcademico.cidadesCatalogadas, 381);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
@@ -449,8 +449,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     [...LINHAS_TEMATICAS_IDS],
     'linhasTematicas de eixos-escola.json devem bater com src/lib/linhasTematicas.ts',
   );
-  assert.equal(eixosEscola.resumoContagens.obras, 1878, 'eixos-escola.json deve contabilizar 1878 obras distintas');
-  assert.equal(eixosEscola.resumoContagens.vinculos, 2108, 'eixos-escola.json deve indexar todos os 2108 vínculos obra×cidade');
+  assert.equal(eixosEscola.resumoContagens.obras, 1926, 'eixos-escola.json deve contabilizar 1926 obras distintas');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2157, 'eixos-escola.json deve indexar todos os 2157 vínculos obra×cidade');
   assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
   const nomesRedeSet = new Set(redeParana.cidades.map((c) => c.nome));
   const chavesPorCidade = Object.keys(eixosEscola.porCidade);
@@ -473,7 +473,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     ...Object.entries(eixosEscola.porRecorte || {}).map(([k, v]) => [k, v.itens || []]),
   ];
   // 13c P3 (D13): todo vínculo pesquisa pronto tem pertinencia em {lugar, coleta}, com teto decrescente para dúvidas bloqueadas
-  const MAX_PESQUISA_PRONTO_SEM_PERTINENCIA = 49;
+  const MAX_PESQUISA_PRONTO_SEM_PERTINENCIA = 38;
   let pesquisaProntoSemPertinencia = 0;
   for (const [cid, lista] of todosComRecorte) {
     for (const item of lista) {
