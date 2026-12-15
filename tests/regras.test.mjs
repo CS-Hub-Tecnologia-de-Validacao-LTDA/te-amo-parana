@@ -457,7 +457,7 @@ test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regr
       assert.equal(nSem, 0, `Cidade nova ${cid} não pode ter trabalho pronto sem campo escopo`);
     }
   }
-  assert.ok(totalSemEscopo <= 5, `Total de trabalhos pronto sem escopo subiu acima do teto (${totalSemEscopo} > 5)`);
+  assert.equal(totalSemEscopo, 0, `Total de trabalhos pronto sem escopo deve ser 0 (encontrados ${totalSemEscopo})`);
 
   // 3. Links ruins em trabalhos pronto: ZERADO no PR P10a (15/12/2026) — zero exceções permitidas
   const EXCECOES_LINKS_RUINS_PRONTO = {};

@@ -1,16 +1,16 @@
 {
-  "versao": "Rede de 381 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 377 cidades · atualização de 15/12/2026",
   "resumo": {
-    "cidades": 357,
-    "cidadesRegionais": 24,
+    "cidades": 329,
+    "cidadesRegionais": 48,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 108,
-    "trabalhos": 1969,
-    "vinculos": 2200,
-    "pronto": 1387,
-    "pesquisas": 1572,
-    "obrasPronto": 1310
+    "trabalhos": 1959,
+    "vinculos": 2190,
+    "pronto": 1376,
+    "pesquisas": 1566,
+    "obrasPronto": 1301
   },
   "eixos": [
     {
@@ -164,7 +164,6 @@
         "Tapejara",
         "Cidade Gaúcha",
         "Guaporema",
-        "Indianópolis",
         "Japurá"
       ]
     },
@@ -180,7 +179,6 @@
         "Barbosa Ferraz",
         "Boa Esperança",
         "Engenheiro Beltrão",
-        "Quarto Centenário",
         "Ubiratã",
         "Araruna",
         "Campina da Lagoa",
@@ -221,7 +219,6 @@
         "Doutor Camargo",
         "Floraí",
         "Flórida",
-        "Lobato",
         "Nova Esperança",
         "Ourizona",
         "Paranacity",
@@ -321,7 +318,6 @@
         "Florestópolis",
         "Leópolis",
         "Nova Fátima",
-        "Prado Ferreira",
         "Santo Antônio do Paraíso",
         "Sertaneja",
         "Sertanópolis"
@@ -793,7 +789,8 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Campo Mourão",
@@ -887,13 +884,6 @@
       "trabalhos": 13
     },
     {
-      "nome": "Quarto Centenário",
-      "eixo": 3,
-      "territorio": "Ecoaventuras, Histórias e Sabores",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Quinta do Sol",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
@@ -934,8 +924,7 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 4,
-      "nivel": "regional"
+      "trabalhos": 4
     },
     {
       "nome": "Bituruna",
@@ -1075,7 +1064,8 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Astorga",
@@ -1163,13 +1153,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Lobato",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Mandaguaçu",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
@@ -1224,7 +1207,8 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Paiçandu",
@@ -1287,7 +1271,8 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Cândido de Abreu",
@@ -1407,7 +1392,8 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Congonhinhas",
@@ -1477,7 +1463,8 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "Miraselva",
@@ -1499,21 +1486,24 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Nova Santa Bárbara",
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "Pitangueiras",
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "Porecatu",
@@ -1521,14 +1511,6 @@
       "territorio": "Norte do Paraná",
       "noMapa": true,
       "trabalhos": 3
-    },
-    {
-      "nome": "Prado Ferreira",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 4,
-      "nivel": "regional"
     },
     {
       "nome": "Primeiro de Maio",
@@ -2008,7 +1990,8 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Cafelândia",
@@ -2191,7 +2174,8 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Vera Cruz do Oeste",
@@ -2212,7 +2196,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "Bela Vista da Caroba",
@@ -2235,7 +2220,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "Bom Sucesso do Sul",
@@ -2377,7 +2363,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Nova Prata do Iguaçu",
@@ -2405,7 +2392,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Porto Barreiro",
@@ -2573,7 +2561,8 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Campo Magro",
@@ -2727,21 +2716,24 @@
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "Mirador",
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Nova Aliança do Ivaí",
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Paraíso do Norte",
@@ -2769,7 +2761,8 @@
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 2,
+      "nivel": "regional"
     },
     {
       "nome": "São João do Caiuá",
@@ -2819,7 +2812,8 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Cafezal do Sul",
@@ -2945,13 +2939,6 @@
       "trabalhos": 3
     },
     {
-      "nome": "Indianópolis",
-      "eixo": 8,
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Japurá",
       "eixo": 8,
       "territorio": "Cinturão Verde",
@@ -3019,7 +3006,8 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": true,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "Nova Londrina",
@@ -3076,7 +3064,8 @@
       "eixo": 9,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
-      "trabalhos": 10
+      "trabalhos": 10,
+      "nivel": "regional"
     },
     {
       "nome": "Pitanga",
@@ -3111,7 +3100,8 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Cambira",
@@ -3125,7 +3115,8 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Faxinal",
@@ -3210,7 +3201,8 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Rio Bom",
