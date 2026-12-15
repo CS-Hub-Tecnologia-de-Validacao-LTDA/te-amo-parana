@@ -102,7 +102,7 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   }
 });
 
-test('sitemap-imagens.xml cobre 100% das 159 fotos abertas com licença e URL canônica', () => {
+test('sitemap-imagens.xml cobre 100% das 171 fotos abertas com licença e URL canônica', () => {
   const xml = readFileSync('dist/sitemap-imagens.xml', 'utf8');
   const locs = [...xml.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(m => m[1]);
   assert.equal(locs.length, fotos.length, `Esperado ${fotos.length} fotos no sitemap-imagens.xml, encontrado ${locs.length}`);

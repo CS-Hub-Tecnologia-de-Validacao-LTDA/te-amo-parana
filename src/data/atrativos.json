@@ -1665,7 +1665,8 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "pg-igreja-polacos-2020-menegati"
   },
   {
     "id": "pg-clube-13-de-maio",
@@ -2639,7 +2640,8 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "foz-matriz-sao-joao-2012-samirnosteb"
   },
   {
     "id": "foz-mercado-barrageiro",
@@ -6727,7 +6729,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "apu-catedral-lourdes-2017-wrldprincess"
   },
   {
     "id": "arc-parque-cachoeira",
@@ -6825,7 +6828,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "piq-casarao-memoria-2025-glandovsky"
   },
   {
     "id": "pvi-museu-historico",
@@ -7144,7 +7148,8 @@
       "ODS15"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "pnh-parque-das-aguas-2026-matt9019"
   },
   {
     "id": "fbl-museu-da-colonizacao",
@@ -7195,7 +7200,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "atm-antiga-prefeitura-2008-setti"
   },
   {
     "id": "prc-museu-jose-jabur",
@@ -7423,7 +7429,8 @@
       "ODS11",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "pis-santuario-brotas-2017-oliveira"
   },
   {
     "id": "ptl-pontal-do-sul-embarque",
@@ -7502,7 +7509,8 @@
       "ODS8",
       "ODS12"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "mtn-mercado-peixes-2007-magalhaes"
   },
   {
     "id": "gtb-igreja-matriz-bom-sucesso",
@@ -7529,7 +7537,8 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "gtb-matriz-bom-sucesso-2017-santos"
   },
   {
     "id": "mlt-parque-dos-imigrantes",
@@ -7729,7 +7738,8 @@
       "ODS4",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "cvv-cratera-vista-alegre-2023-artkiil"
   },
   {
     "id": "itp-balneario-jacutinga",
@@ -7938,7 +7948,8 @@
       "ODS11",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "icr-porto-camargo-2006-miranda"
   },
   {
     "id": "trc-morro-tres-irmaos",
@@ -8263,7 +8274,8 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "tb-matriz-fatima-2019-menegati"
   },
   {
     "id": "tb-praca-horacio-klabin",
