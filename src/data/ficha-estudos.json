@@ -8229,25 +8229,43 @@
   ],
   "Itambé": [
     {
+      "pt": "leitura de contexto — Itambé (sem ponto no mapa)",
+      "cr": "Borges, Roselania Francisconi. Reforma psiquiátrica brasileira e atenção básica à saúde: desafios e possibilidades (2012). Universidade Estadual Paulista (UNESP).",
+      "u": "https://repositorio.unesp.br/entities/publication/8b724062-c728-4795-8fc0-955b9082386d",
+      "nc": false,
+      "tx": "A tese de doutorado analisa a implantação da Política Nacional de Saúde Mental e a construção do modelo de atenção psicossocial na Atenção Básica do município de Itambé (PR), a partir de um…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Meirelles, Eliza Maria Teixeira Monteiro. Comparative analysis of the riparian reforestation program in two municipalities the northwest of state of Parana - DOI: 10.4025/actasciagron.v26i2.1886 (2008). UEM.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UEM-5_b3199659650f14c16ab24e57064d700f",
       "nc": false,
-      "tx": "O estudo analisa a execução do Programa Florestas Municipais por meio de entrevistas com proprietários rurais participantes em Astorga e Itambé, no noroeste do Paraná. Os resultados destacam…"
+      "tx": "O estudo analisa a execução do Programa Florestas Municipais por meio de entrevistas com proprietários rurais participantes em Astorga e Itambé, no noroeste do Paraná. Os resultados destacam…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "ROMEIRO, MAIARA ROMAGNOLI. PREVALÊNCIA DE MALOCLUSÃO E AUTOPERCEPÇÃO EM ESCOLARES DE 10 A 16 ANOS DE IDADE EM ITAMBÉ, PARANÁ, BRASIL (2017). UNINGA.",
       "u": "https://revista.uninga.br/uningareviews/article/view/1932",
       "nc": false,
-      "tx": "A pesquisa teve como objetivo avaliar a prevalência de maloclusões e a autopercepção de alunos entre 10 e 16 anos de idade no município de Itambé, no Paraná. O mapeamento oclusal busca orientar…"
+      "tx": "A pesquisa teve como objetivo avaliar a prevalência de maloclusões e a autopercepção de alunos entre 10 e 16 anos de idade no município de Itambé, no Paraná. O mapeamento oclusal busca orientar…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Itambé (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itambe.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, a colonização de Itambé foi conduzida pela Companhia de Terras Norte do Paraná a partir do fim de 1946 e início de 1947, mediante pedido do pioneiro João Cortez Capel para…"
+      "tx": "Segundo o IBGE, a colonização de Itambé foi conduzida pela Companhia de Terras Norte do Paraná a partir do fim de 1946 e início de 1947, mediante pedido do pioneiro João Cortez Capel para…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Munhoz de Melo": [
@@ -8391,24 +8409,52 @@
   "Marquinho": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Henkemeier, Nicanor Pilarski. Associação entre feijoeiro e isolados de Trichoderma sp. no desenvolvimento, produtividade e severidade de antracnose e crestamento bacteriano comum (2015). UNIOESTE.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c9d038474d6a50ee143c756e591cc64d",
+      "cr": "Vestena, Carla Luciane Blum; Guérios, Ettiène. Práticas educativas integradoras e transformadoras em tempo de pandemia: a experiência do projeto \"Mundo mágico do CMEI na trilha de descobertas\". Revista Diálogo Educacional, v. 22, n. 72, 2022.",
+      "u": "https://educa.fcc.org.br/scielo.php?script=sci_arttext&pid=S1981-416x2022000100103",
       "nc": false,
-      "tx": "A pesquisa avalia o uso de isolados de Trichoderma sp. como alternativa de controle biológico e indução de resistência contra a antracnose e o crestamento bacteriano comum no feijoeiro. Entre…"
+      "tx": "O artigo analisa a experiência formativa e pedagógica de professoras de um Centro Municipal de Educação Infantil (CMEI) de Marquinho no retorno presencial durante a pandemia, a partir de um…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Henkemeier, Nicanor Pilarski. Interação Trichoderma-feijoeiro em diferentes condições edafoclimáticas e seu efeito na severidade de crestamento bacteriano comum (2018). UNIOESTE.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7b710f7a667ebccb18a70715d5d31845",
+      "cr": "Zorzanello, Liamar Bonatti; Silva, Márcia da. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná. Geosul, v. 31, n. 61, p. 181-202, 2016.",
+      "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181",
       "nc": false,
-      "tx": "O trabalho investiga o efeito de isolados de Trichoderma sp. na redução da severidade do crestamento bacteriano comum e no aumento de produtividade do feijão-comum em diferentes substratos. Os…"
+      "tx": "Estudo regional sobre dois municípios emancipados após 1988 no Centro-Sul do Paraná — Goioxim e Marquinho — analisa, com entrevistas e questionários, as transformações socioeconômicas e o…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Henkemeier, Nicanor Pilarski. Associação entre feijoeiro e isolados de Trichoderma sp. no desenvolvimento, produtividade e severidade de antracnose e crestamento bacteriano comum (2015). UNIOESTE.",
+      "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_c9d038474d6a50ee143c756e591cc64d",
+      "nc": false,
+      "tx": "A pesquisa avalia o uso de isolados de Trichoderma sp. como alternativa de controle biológico e indução de resistência contra a antracnose e o crestamento bacteriano comum no feijoeiro. Entre…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Marquinho (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marquinho.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE relata que a história de Marquinho começou com a demarcação das terras pelo índio Francisco Tororó entre o cemitério e o Rio Bonito, sendo o local habitado em 1899 na área…"
+      "tx": "O histórico do IBGE relata que a história de Marquinho começou com a demarcação das terras pelo índio Francisco Tororó entre o cemitério e o Rio Bonito, sendo o local habitado em 1899 na área…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Henkemeier, Nicanor Pilarski. Interação Trichoderma-feijoeiro em diferentes condições edafoclimáticas e seu efeito na severidade de crestamento bacteriano comum (2018). UNIOESTE.",
+      "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_7b710f7a667ebccb18a70715d5d31845",
+      "nc": false,
+      "tx": "O trabalho investiga o efeito de isolados de Trichoderma sp. na redução da severidade do crestamento bacteriano comum e no aumento de produtividade do feijão-comum em diferentes substratos. Os…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Santa Maria do Oeste": [
