@@ -52,6 +52,7 @@ test('Frente 04: preferências do sistema (reduced-motion e prefers-contrast), b
   assert.ok(a11yCss.includes('.sr-only'), 'Regra .sr-only deve estar em src/styles/acessibilidade.css para chegar a todas as páginas SSG');
   assert.ok(/^\.pular-conteudo\s*\{/m.test(a11yCss) && a11yCss.includes('.pular-conteudo:focus'), 'Regras de tela .pular-conteudo devem estar em src/styles/acessibilidade.css');
   assert.ok(a11yCss.includes('html.a11y-contraste .hub-ncs h1') && a11yCss.includes('html.a11y-contraste .rt-foto'), 'Alto contraste deve cobrir títulos de hubs e superfícies claras');
+  assert.ok(a11yCss.includes('--linho: #000000;') && a11yCss.includes('html.a11y-contraste .retrato .rt-capa') && a11yCss.includes('html.a11y-contraste .rt-proximo'), 'Alto contraste deve manter fundo escuro (#000000) em --linho, .rt-capa e .rt-proximo');
   assert.ok(a11yCss.includes('html.a11y-fonte-1') && a11yCss.includes('html.a11y-fonte-2'), 'Escalas A+/A++ ausentes');
 
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
