@@ -1,0 +1,445 @@
+[
+  {
+    "cidade": "Quatro Pontes",
+    "leitura_cidade": "A trajetória de Quatro Pontes reúne estudos sobre sua colonização no oeste paranaense e sobre práticas recentes de sustentabilidade rural e escolar. As pesquisas de Ademir Luis Kinzler (2013) e do IBGE (s.d.) mostram a atuação da colonizadora Maripá e da Igreja Católica na ocupação da região a partir da década de 1950 por colonos vindos do Rio Grande do Sul e de Santa Catarina. Já os trabalhos de Cleiton Rodrigo Hansel (2024), Paulo César Feyh (2019) e Paula Cristina Boufleuher Vergutz (2025) analisam a sustentabilidade da agricultura familiar, a participação no programa Cultivando Água Boa e o uso de horta orgânica escolar na educação infantil.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a colonização do oeste paranaense e as práticas atuais de sustentabilidade agrícola e escolar dialogam na história de Quatro Pontes?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Kinzler, Ademir Luis. Fé na fronteira: colonização no oeste do Paraná e construção de uma hegemonia católica o caso de Quatro Pontes (PR) (2013). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a atuação conjunta da empresa Madeireira Colonizadora Rio Paraná S.A. (Maripá) e da Igreja Católica no processo de nacionalização da fronteira, ocupação e colonização do atual município de Quatro Pontes. No contexto da chamada Marcha para o Oeste iniciada no governo de Getúlio Vargas, o discurso religioso e a formação cristã ajudaram a divulgar o oeste do Paraná como terra promissora, influenciando a vinda de imigrantes em busca de melhores condições de vida.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_105f8b3a3d8aa3e99513227661ad0be5"
+      },
+      {
+        "cr": "Hansel, Cleiton Rodrigo. Índice de sustentabilidade das propriedades rurais da agricultura familiar no município de Quatro Pontes - PR (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa avaliou o índice de sustentabilidade de 24 propriedades rurais da agricultura familiar em Quatro Pontes utilizando a metodologia MADERUS, com 33 variáveis nas dimensões econômica, social e ambiental. As propriedades representam atividades locais como grãos, suinocultura, bovinocultura de leite, piscicultura, avicultura de corte e cadeias curtas de comercialização, que apresentaram pontuações mais altas nas dimensões social e econômica ao lado da suinocultura.",
+        "u": "https://tede.unioeste.br/handle/tede/7938"
+      },
+      {
+        "cr": "Feyh, Paulo César. Motivações para a sustentabilidade: o caso de três famílias de agricultores familiares, participantes do programa Cultivando Água Boa no município de Quatro Pontes (2019). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação investiga as motivações de famílias de agricultores familiares de Quatro Pontes para participar do programa de sustentabilidade Cultivando Água Boa. A análise discute a relação entre o ser humano e o ambiente, articulando contribuições de Aristóteles sobre a esfera comunitária e de Maslow sobre os mecanismos da motivação humana.",
+        "u": "https://tede.unioeste.br/handle/tede/6051"
+      },
+      {
+        "cr": "Vergutz, Paula Cristina Boufleuher. A sustentabilidade e boas práticas alimentares na educação infantil no CMEI professora Clarice Maria Breem do município de Quatro Pontes-PR (2025). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "CMEI Professora Clarice Maria Bremm",
+        "s": "pronto",
+        "tx": "A dissertação investiga a implantação de uma horta escolar orgânica no CMEI Professora Clarice Maria Bremm, com crianças de 2 a 3 anos em Quatro Pontes, voltada à educação ambiental e ao desenvolvimento rural sustentável. Com base na pesquisa-ação de Michel Thiollent e na teoria dialógica de Mikhail Bakhtin, relatos de crianças e responsáveis indicaram que a horta favoreceu o acesso a alimentos orgânicos frescos e o estímulo a práticas alimentares saudáveis.",
+        "u": "https://tede.unioeste.br/handle/tede/8224"
+      },
+      {
+        "cr": "IBGE. Quatro Pontes (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que Quatro Pontes surgiu na década de 1950 por meio da colonização organizada pela companhia Maripá, sediada em Toledo, que adquiriu terras da Madeira del Alto Paraná em 1945. A partir de 1951 fixaram-se os primeiros colonos vindos do Rio Grande do Sul e de Santa Catarina, sobretudo de origem alemã e italiana, sendo a extração de madeira uma das principais atividades econômicas iniciais da vila.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quatropontes.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Rancho Alegre D'Oeste",
+    "leitura_cidade": "O registro histórico do IBGE (s.d.) apresenta Rancho Alegre D'Oeste como um município do noroeste paranaense formado no processo moderno de colonização das bacias dos rios Tibagi, Ivaí e Piquiri, com início da ocupação às margens do rio Barreiro em 1962 por Manoel Medina Martins. Como há apenas uma fonte disponível sobre o município, a cidade ainda necessita de novas buscas acadêmicas para completar o mínimo de duas pesquisas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE), abaixo do mínimo de 2 trabalhos necessários para o nível principal ou regional."
+    ],
+    "pergunta_estudo": "De que forma a chegada dos primeiros moradores às margens do rio Barreiro e as primeiras casas comerciais moldaram a formação de Rancho Alegre D'Oeste?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Rancho Alegre D'Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo a documentação do IBGE, Rancho Alegre D'Oeste integra o processo de colonização do noroeste do Paraná, na região abrangida pelas bacias do Tibagi, Ivaí e Piquiri. Em 1962, Manoel Medina Martins estabeleceu-se às margens do rio Barreiro no lote 04, seguindo-se a chegada de Rodolpho Dabetto, Manoel Francisco de Mello e Manoel Brito Novaes, responsáveis pela primeira casa comercial e pelo primeiro estabelecimento de beneficiamento de arroz.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ranchoalegredoeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Ribeirão do Pinhal",
+    "leitura_cidade": "A memória e a educação em Ribeirão do Pinhal aparecem documentadas em duas fontes complementares sobre o município. O histórico do IBGE (s.d.) narra a chegada de caravanas a partir de 1923 nas proximidades da Fazenda Santa Rita, região originalmente habitada por indígenas coroados, até a formação do município cujo nome remete ao ribeirão cercado de pinheiros. Já a dissertação de Patricia Alves da Rocha (2021) apresenta uma proposta pedagógica para o ensino de botânica aplicada na formação de docentes de um colégio estadual da cidade.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a história da ocupação próxima ao ribeirão e as práticas de ensino de botânica nas escolas de Ribeirão do Pinhal ajudam a entender a relação local com a natureza?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "ROCHA, Patricia Alves da. Proposta pedagógica para o ensino de botânica nos anos inicias do ensino fundamental. (2021). UENP.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação relata o desenvolvimento e a aplicação de uma proposta pedagógica para o estudo de Botânica nos anos iniciais do ensino fundamental, voltada a estudantes do último ano do Curso de Formação de Docentes em Nível Médio de um colégio estadual de Ribeirão do Pinhal. Aplicada na disciplina de Metodologia do Ensino de Ciências, a pesquisa qualitativa utilizou avaliações diagnóstica e final analisadas por Análise Textual Discursiva.",
+        "u": "https://repositorio.uenp.edu.br/handle/123456789/702"
+      },
+      {
+        "cr": "IBGE. Ribeirão do Pinhal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que, em 1923, José Domingues Faustino partiu das margens do rio das Cinzas com familiares e companheiros, acampando perto da Fazenda Santa Rita em área primitivamente habitada por indígenas coroados. Antes denominado Espírito Santo do Pinhal e depois distrito de Pinhal (1938) e Laranjinha (1943) em Santo Antônio da Platina, o território tornou-se município de Ribeirão do Pinhal em referência ao ribeirão onde havia grande quantidade de pinheiros.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ribeiraodopinhal.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Rio Bonito do Iguaçu",
+    "leitura_cidade": "Rio Bonito do Iguaçu conta com pesquisas sobre sua formação histórica e sobre os processos agrários, agroecológicos e educacionais do meio rural. O histórico do IBGE (s.d.) registra a presença anterior de povos indígenas possivelmente kaingang, a abertura de picadões ligando ao rio Iguaçu e o início do ensino escolar na década de 1940. No campo acadêmico, Elemar do Nascimento Cezimbra (2021), Jessica Aparecida de Avila Follmann (2019), Lisane Carvalho (2017) e Cilmara Cristina dos Santos (2013) estudam a participação política em acampamentos, a juventude camponesa, a agroecologia em assentamentos e a pedagogia da alternância na Casa Familiar Rural.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a organização rural, a agroecologia e a pedagogia da alternância participam da vida das famílias do campo em Rio Bonito do Iguaçu?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Cezimbra , Elemar do Nascimento. O MST e a participação política dos camponeses sem terra : o caso do acampamento herdeiros da terra de Primeiro de Maio em Rio Bonito do Iguaçu/PR (2021). UNIOESTE.",
+        "cu": "Tema sensível (acampamento rural e conflito agrário): utilizar apenas como leitura de contexto em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a participação política de camponeses ligados ao MST no acampamento Herdeiros da Terra de Primeiro de Maio, em Rio Bonito do Iguaçu, formado em 1º de maio de 2014 na área de Pinhal Ralo pertencente à empresa Araupel. O estudo de metodologia participativa e interdisciplinar aplicou questionários a 70 camponeses e realizou entrevistas semiabertas com 27 participantes.",
+        "u": "https://tede.unioeste.br/handle/tede/5400"
+      },
+      {
+        "cr": "Follmann, Jessica Aparecida de Avila. As contradições do processo de reprodução socioterritorial da juventude camponesa nos espaços de luta pela reforma agrária nos municípios de Laranjeiras do Sul e Rio Bonito do Iguaçu/PR (2019). UNIOESTE.",
+        "cu": "Tema sensível (assentamentos e acampamentos rurais): utilizar apenas como leitura de contexto em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O trabalho investiga as possibilidades e contradições vivenciadas pela juventude camponesa para sua permanência e reprodução socioterritorial em áreas de reforma agrária de Rio Bonito do Iguaçu e Laranjeiras do Sul. No município, são citados os assentamentos Ireno Alves dos Santos, Marcos Freire e Dez de Maio, além do acampamento Herdeiros da Terra de 1º de Maio.",
+        "u": "https://tede.unioeste.br/handle/tede/4420"
+      },
+      {
+        "cr": "Carvalho, Lisane. Agroecologia – um território em construção: considerações acerca das experiências agroecológicas nos Assentamentos Ireno Alves dos Santos e Marcos Freire no Município de Rio Bonito do Iguaçu/PR (2017). UFFS.",
+        "cu": "Tema sensível (assentamentos rurais): utilizar apenas como leitura de contexto em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa processos de reterritorialização de camponeses assentados por meio de práticas agroecológicas nos assentamentos Ireno Alves dos Santos e Marcos Freire, em Rio Bonito do Iguaçu. A autora contrasta os efeitos expropriadores da Revolução Verde e da modernização agrícola convencional com as transformações territoriais promovidas pela agroecologia.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/1652"
+      },
+      {
+        "cr": "Santos, Cilmara Cristina dos. A relação família e escola na pedagogia da alternância: um estudo nas casas familiares rurais de Candói e Rio Bonito do Iguaçu (2013). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação compara a relação entre família e escola na Pedagogia da Alternância nas Casas Familiares Rurais de Candói e de Rio Bonito do Iguaçu, no território Cantuquiriguaçu. Por meio de pesquisa social qualitativa com observações, entrevistas e visitas a propriedades, o estudo examinou a participação familiar no processo de ensino e aprendizagem dos estudantes.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/860"
+      },
+      {
+        "cr": "IBGE. Rio Bonito do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE descreve a região originalmente coberta por mata de pinheiros e habitada por indígenas possivelmente kaingang, até a abertura de picadões liderada por José Nogueira do Amaral e seus descendentes entre o rio Iguaçu e a antiga estrada de Foz do Iguaçu. Entre 1900 e 1910, parte das terras passou a Horácio Pio e a novos moradores dedicados à agricultura de subsistência, surgindo em 1945 o ensino em casa escolar particular.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobonitodoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Sabáudia",
+    "leitura_cidade": "Segundo o histórico do IBGE (s.d.), Sabáudia nasceu como patrimônio planejado pela Companhia Melhoramentos Norte do Paraná, cujo nome homenageia uma cidade da Itália para atrair colonos italianos, alcançando autonomia em 1954. Segundo a pesquisa de Robson Rogério Rego (2024), a região de que Sabáudia faz parte — a Mesorregião Norte Central paranaense — teve os nomes de seus acidentes físico-geográficos marcados pelo ambiente físico e por ciclos econômicos do estado, especialmente o ciclo do café. Além disso, o estudo agronômico de Acácio Antonio Miotto (2013) registra experimentos com milho-pipoca realizados no norte do Paraná em Maringá e Sabáudia.",
+    "pendencias": [
+      "Segundo nível (regional): apenas 1 trabalho tem escopo municipal (IBGE) e 2 trabalhos têm escopo regional.",
+      "Prova Rego (2024): \"Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente\"",
+      "Prova Miotto (2013): \"The topcrosses evaluation occurred in the season 2012/2013, in Maringa and Sabáudia, located in northern of Paraná state, using three experiments at each location, one experiment for each topcrosses group related to each tester.\""
+    ],
+    "pergunta_estudo": "Como o planejamento da Companhia Melhoramentos Norte do Paraná e o ciclo do café na Mesorregião Norte Central ajudam a explicar a origem e os nomes ligados a Sabáudia?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Sabáudia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE aponta que Sabáudia foi o primeiro povoado formado no interior de Arapongas, originado do patrimônio fundado pela Companhia Melhoramentos Norte do Paraná. O nome Sabáudia, inspirado em cidade italiana, buscou atrair colonos italianos, consolidando-se o povoado como distrito em 1947 e como município autônomo em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sabaudia.pdf"
+      },
+      {
+        "cr": "Rego, Robson Rogério. Estudos toponímicos do norte central paranaense : em busca do café (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Este trabalho priorizou a catalogação, a classificação taxionômica, a descrição e a análise dos nomes dos acidentes físico-geográficos de 2 municípios paranaenses, localizados na Mesorregião Norte Central: Mandaguari, Marialva, Maringá, Paiçandu, Sarandi, Apucarana, Arapongas, Califórnia, Cambira, Jandaia do Sul, Marilândia do Sul, Mauá da Serra, Novo Itacolomi, Sabáudia, Cambé, Ibiporã, Londrina, Pitangueiras, Rolândia e Tamarana, os quais compõem as Microrregiões 9, 1 e 11, de Apucarana, de Maringá e de Londrina, respectivamente",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Mesorregião Norte Central paranaense (Microrregiões de Apucarana, Maringá e Londrina)",
+        "s": "pronto",
+        "tx": "A tese cataloga, classifica e analisa os nomes de acidentes físico-geográficos de municípios da Mesorregião Norte Central do Paraná, entre os quais Sabáudia é citada. Na análise da motivação toponímica regional, o estudo considera influências do ambiente físico e de ciclos econômicos marcantes, com destaque para o ciclo do café.",
+        "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e"
+      },
+      {
+        "cr": "Miotto, Acácio Antonio. Avaliação de famílias S3 de milho-pipoca via topcrosses (2013). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "The topcrosses evaluation occurred in the season 2012/2013, in Maringa and Sabáudia, located in northern of Paraná state, using three experiments at each location, one experiment for each topcrosses group related to each tester.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Norte do Paraná (experimentos em Maringá e Sabáudia)",
+        "s": "pronto",
+        "tx": "O trabalho avalia a eficiência de seleção de 38 famílias S3 de milho-pipoca derivadas do híbrido IAC-125 por meio de cruzamentos com três testadores. Os experimentos em campo ocorreram na safra 2012/2013 em Maringá e Sabáudia, no norte do Paraná, avaliando rendimento de grãos e capacidade de expansão.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_569046b359f42b5a78afd17296f7e9c6"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Amélia",
+    "leitura_cidade": "O histórico do IBGE (s.d.) registra que Santa Amélia originou-se da compra de terras por Ângelo Pavan em 1938 no município de Bandeirantes e da fundação do povoado de Galdinópolis em 1940, emancipado como Santa Amélia em 1951. Por haver apenas essa fonte disponível na seleção atual, o município não alcançou o mínimo de duas pesquisas para estudo completo.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE), abaixo do mínimo de 2 trabalhos necessários."
+    ],
+    "pergunta_estudo": "Como a passagem de Galdinópolis a município de Santa Amélia em 1951 se reflete na memória dos primeiros moradores e equipamentos locais?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santa Amélia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Em 1938, Ângelo Pavan adquiriu cerca de 2.800 alqueires de terras em Bandeirantes e, em 1939, uma caravana demarcou os lotes que deram origem ao patrimônio originalmente chamado Galdinópolis. Inaugurado em 1940 com igreja, escola, campo de futebol e luz elétrica, além de serraria, comércios, sítios e farmácia, o povoado foi elevado diretamente a município em 1951 com o nome de Santa Amélia.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaamelia.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Santo Antônio do Caiuá",
+    "leitura_cidade": "O registro do IBGE (s.d.) documenta que o povoado de Santo Antônio do Caiuá começou a ser implantado em dezembro de 1951 pela Companhia Melhoramentos Norte do Paraná, inicialmente sob administração de Mandaguari, alcançando emancipação em 1961 a partir de São João do Caiuá, e explica a origem guarani do nome Caiuá. Como há apenas esse trabalho disponível entre os candidatos, o município ainda não fechou pesquisa suficiente.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE), abaixo do mínimo de 2 trabalhos necessários."
+    ],
+    "pergunta_estudo": "O que o nome guarani Caiuá e a planta urbana desenhada em 1951 revelam sobre o surgimento de Santo Antônio do Caiuá?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Santo Antônio do Caiuá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A Companhia Melhoramentos Norte do Paraná iniciou a implantação do povoado de Santo Antônio do Caiuá em 13 de dezembro de 1951, então vinculado administrativamente a Mandaguari, e posteriormente emancipado de São João do Caiuá em janeiro de 1961. O documento também aponta que o termo Caiuá provém do guarani \"cai guara\", que significa o que habita os montes.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santoantoniodocaiua.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São João do Caiuá",
+    "leitura_cidade": "O documento do IBGE (s.d.) explica que São João do Caiuá surgiu em 1951 como um patrimônio planejado pela Companhia Melhoramentos Norte do Paraná, que demarcou as terras e abriu estrada até o rio Paranapanema antes da chegada dos primeiros moradores. Contando apenas com essa fonte histórica no momento, o município não fechou o mínimo de duas pesquisas necessárias.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE), abaixo do mínimo de 2 trabalhos necessários."
+    ],
+    "pergunta_estudo": "Por que a abertura da estrada até o rio Paranapanema e a demarcação de 1951 foram importantes para os primeiros moradores de São João do Caiuá?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. São João do Caiuá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, São João do Caiuá originou-se em 1951 de um patrimônio planejado e demarcado pela Companhia Melhoramentos Norte do Paraná, que determinou a derrubada de matas e a abertura de estrada até o rio Paranapanema, distante 25 quilômetros da sede. Logo após a demarcação do perímetro urbano chegaram os primeiros moradores, entre eles Pedro Adolfo Bruning, Domingos Beraldi e Justo Moya.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodocaiua.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São João do Triunfo",
+    "leitura_cidade": "O histórico do IBGE (s.d.) registra que São João do Triunfo teve origem em 1864 com a propriedade rural de João Nunes de Souza e Antonio Dotes, tornando-se freguesia de Rio da Várzea em 1871 e município em 1890, desmembrado de Palmeira. Há também o trabalho de Fernanda de Arruda Paes (2024) sobre patrimônio biocultural e agroindústria de derivados do milho crioulo no município, mas seu resumo fornecido está incompleto e exige conferência posterior.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente com trabalhos prontos: além do histórico do IBGE (pronto), a dissertação de Paes (2024) está marcada para conferir porque o resumo fornecido termina antes de descrever o caso de São João do Triunfo e a URL aponta apenas para a página inicial do repositório (https://ri.uepg.br/)."
+    ],
+    "pergunta_estudo": "Como a formação rural iniciada no século XIX em Rio da Várzea se relaciona hoje com a preservação do milho crioulo em São João do Triunfo?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "IBGE. São João do Triunfo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que João Nunes de Souza e Antonio Dotes iniciaram em 1864 uma propriedade rural que deu origem ao povoado de Rio da Várzea. Criada a freguesia de São João do Triunfo em 1871 no município de Palmeira, a localidade foi elevada à categoria de vila e município em 1890, com topônimo de origem religiosa.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoaodotriunfo.pdf"
+      },
+      {
+        "cr": "Paes , Fernanda de Arruda. “Um mais um é sempre mais que dois”: Redes sociotécnicas, patrimônio biocultural e a experiência da agroindústria de derivados do milho crioulo no município de São João do Triunfo, Paraná. (2024). UEPG.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "O título da pesquisa aborda redes sociotécnicas, patrimônio biocultural e a agroindústria de derivados do milho crioulo em São João do Triunfo. O trecho disponível do resumo discute como a uniformização dos sistemas agroalimentares hegemônicos fragiliza produções locais, apaga saberes de agricultores familiares de base ecológica e agrava a erosão genética, ficando interrompido antes do detalhamento municipal.",
+        "u": "https://ri.uepg.br/"
+      }
+    ]
+  },
+  {
+    "cidade": "São José da Boa Vista",
+    "leitura_cidade": "O histórico do IBGE (s.d.) narra que São José da Boa Vista teve início em 1848, quando o sertanista mineiro Domiciano Corrêa Machado subiu o rio Itararé em canoas, auxiliado por seus filhos, pessoas escravizadas e indígenas guaranis, doando terras entre os rios Pescaria e Jaguariaíva para o patrimônio de São José do Cristianismo. Como há somente essa fonte disponível no levantamento atual, a cidade não atingiu o mínimo de duas pesquisas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: há apenas 1 trabalho aproveitável (histórico do IBGE), abaixo do mínimo de 2 trabalhos necessários."
+    ],
+    "pergunta_estudo": "Qual foi o papel das rotas fluviais pelo rio Itararé e dos povos que acompanharam a expedição de 1848 na formação de São José da Boa Vista?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. São José da Boa Vista (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, em 1848 o mineiro Domiciano Corrêa Machado partiu de São Caetano da Vargem Grande com sua esposa, filhos e pessoas escravizadas rumo à 5ª comarca de Curitiba e Paranaguá. Auxiliado pelos filhos, por escravizados e por indígenas guaranis, subiu de canoa o rio Itararé até a posse entre os rios Pescaria e Jaguariaíva, doando terras para constituir o patrimônio de São José do Cristianismo.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedaboavista.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Sertanópolis",
+    "leitura_cidade": "O histórico do IBGE (s.d.) conta que Sertanópolis começou a ser povoada em 1923 por famílias vindas de São Paulo atraídas pela terra fértil para o café, que chamaram inicialmente o local de Cidade Sertão. Há ainda duas dissertações da UEL — de Cristiane do Rocio Krüger (2009) sobre agronegócio e de Mariza Cleonice Pissinati (2024) sobre sustentabilidade no bairro rural Água das Sete Ilhas — cujos resumos fornecidos estão cortados antes de detalhar os resultados locais, exigindo conferência.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente com trabalhos prontos: apenas o histórico do IBGE tem resumo completo; as dissertações de Krüger (2009) e Pissinati (2024) citam Sertanópolis no título, porém os resumos disponíveis estão interrompidos antes da análise local (necessitam conferência dos resumos completos)."
+    ],
+    "pergunta_estudo": "Como a passagem da cafeicultura pioneira para a agricultura tecnificada transformou a paisagem e os bairros rurais de Sertanópolis?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Sertanópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que o território de Sertanópolis começou a ser povoado em 1923 por famílias paulistas sob regime oficial de colonização, atraídas pela fertilidade da terra para a cultura do café e chegando pela Colônia de Primeiro de Maio. Os pioneiros denominaram o patrimônio de Cidade Sertão diante das florestas locais, alcançando a condição de município em 1929 e restaurando sua autonomia em 1934.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/sertanopolis.pdf"
+      },
+      {
+        "cr": "Krüger, Cristiane do Rocio. Tecnificação e agronegócio : o caso de Sertanópolis/PR (2009). UEL.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "A dissertação tem como título o estudo de caso da tecnificação e do agronegócio em Sertanópolis e analisa transformações na produção agrícola e na dinâmica econômica de cidades agrícolas. O trecho disponível do resumo apresenta a agricultura brasileira, a colonização do Paraná e a Revolução Verde, mas é interrompido no capítulo sobre impactos locais da especialização produtiva.",
+        "u": "https://repositorio.uel.br/items/4199fc8c-3f91-47e6-9d99-8113046ac7f2"
+      },
+      {
+        "cr": "Pissinati, Mariza Cleonice. Água, solo e vegetação nativa : sustentabilidade ambiental para o bairro rural Água das Sete Ilhas - Sertanópolis/PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "O título do trabalho volta-se à sustentabilidade ambiental de água, solo e vegetação nativa no bairro rural Água das Sete Ilhas, em Sertanópolis. No resumo fornecido, o texto discute a substituição da vegetação nativa, o assoreamento de rios, o desaparecimento de nascentes e a erosão do solo frente à legislação ambiental, sendo cortado antes de detalhar o bairro estudado.",
+        "u": "https://repositorio.uel.br/items/cd39ef22-de2b-424e-ab7a-103c9fc8e479"
+      }
+    ]
+  },
+  {
+    "cidade": "Tamboara",
+    "leitura_cidade": "Tamboara possui duas pesquisas prontas sobre o próprio município e uma dissertação em conferência. O histórico do IBGE (s.d.) registra a colonização iniciada em 1947 pela Sociedade Técnica e Colonizadora Engenheiro Beltrão, com forte afluência de lavradores voltados ao café, até a emancipação em 1954. Já o estudo em saúde coletiva de Cláudia Alexandra Pontes Ivantes (2010) investigou a prevalência e os riscos associados à hepatite C na população tamboarense, enquanto Vitor Hugo Ribeiro (2016) aborda migrantes no título, com resumo ainda incompleto.",
+    "pendencias": [
+      "O trabalho de Ribeiro (2016) permanece para conferir porque o resumo fornecido está cortado antes de mencionar Tamboara-PR."
+    ],
+    "pergunta_estudo": "Como o histórico de colonização agrícola de Tamboara e os estudos sobre saúde pública ajudam a compreender os desafios sociais da cidade?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "Ivantes, Cláudia Alexandra Pontes. Prevalência e riscos associados a hepatite C no Município de Tamboara, Estado do Paraná (2010). UFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo transversal estimou a prevalência de anticorpos para hepatite C (anti-VHC) em Tamboara, município do noroeste do Paraná com elevada taxa acumulada de detecção do vírus. Foram testados 816 moradores (17,87% da população), encontrando-se prevalência de 4,28%, com média de idade mais elevada entre os casos positivos e associação estatística com história familiar de hepatite.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_0792d2c68dc02d2dad4a600687ae6f52"
+      },
+      {
+        "cr": "IBGE. Tamboara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Tamboara começou a ser colonizada em abril de 1947 pela Sociedade Técnica e Colonizadora Engenheiro Beltrão Ltda., no então distrito de Paranavaí, atraindo colonos paulistas, mineiros, baianos e catarinenses voltados sobretudo à cafeicultura. O povoado passou a distrito em 1953 e tornou-se município autônomo em 1954, recebendo denominação de origem tupi.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tamboara.pdf"
+      },
+      {
+        "cr": "Ribeiro, Vitor Hugo. Os \"cassacos\" migrantes de Tamboara-PR : a mobilidade forçada e as resistências no processo de produção do espaço geográfico de Jardim-CE (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "O título trata dos migrantes associados a Tamboara-PR e a Jardim-CE em contextos de mobilidade forçada e resistência. O resumo disponível discute a precarização do trabalho e a mobilidade forçada de jovens adultos ligados ao setor canavieiro no Brasil, sendo interrompido antes de detalhar o recorte municipal.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_b7d18352480eff932ad4e2ec23f6b420"
+      }
+    ]
+  }
+]

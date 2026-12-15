@@ -1,0 +1,155 @@
+[
+  {
+    "cidade": "Tunas do Paraná",
+    "leitura_cidade": "As pesquisas de Lígia Mieko Abe (2012) e Rafaela Novaski Morges (2020), somadas ao histórico do IBGE (s.d.), mostram Tunas do Paraná a partir da conservação da Floresta de Araucária, da agricultura familiar e da formação territorial ligada à antiga Pedra Preta. Enquanto Abe analisa o hábitat do papagaio-de-peito-roxo na bacia do rio Tarumã, Morges investiga experiências de tecnologia social junto à Associação dos Produtores Rurais de Tunas do Paraná (APROTUNAS). Na escala regional, Icaro Augusto Pacheco (2024) estuda uma reserva de barita no Vale do Ribeira próxima ao município.",
+    "pendencias": [
+      "Trabalho de escopo regional (Pacheco, 2024): \"O alvo é a reserva de barita de Campo Chato- Roseira, situada no Vale do Ribeira próximo ao município de Tunas do Paraná-PR.\""
+    ],
+    "pergunta_estudo": "De que modo a conservação da Floresta de Araucária na bacia do rio Tarumã e a organização da agricultura familiar na APROTUNAS se relacionam com a história territorial de Tunas do Paraná?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Abe, Lígia Mieko. Caracterizaçao do hábitat do papagaio-de-peito-roxo Amazona Vinacea (KUHL, 1820) no Município de Tunas do Paraná, Regiao Metropolitana de Curitiba, Paraná (2012). UFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia do rio Tarumã (localidade de Pacas) e Floresta de Araucária",
+        "s": "pronto",
+        "tx": "O estudo caracteriza o hábitat do papagaio-de-peito-roxo (Amazona vinacea), espécie ameaçada de extinção associada à Floresta de Araucária (Floresta Ombrófila Mista), no município de Tunas do Paraná. A pesquisa concentra-se em uma área da bacia do rio Tarumã, na localidade de Pacas, onde há um dos dormitórios coletivos da ave. Por meio de Sistema de Informação Geográfica (SIG) e interpretação de fotografias aéreas da década de 1980, a autora gerou mapas temáticos de relevo, solo e vegetação e analisou suas correlações.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_1c05434d07b570dd532249bec36cbd97"
+      },
+      {
+        "cr": "Morges, Rafaela Novaski. Experiências de tecnologia social e agricultura familiar: no contexto do município de Tunas do Paraná (PR) (2020). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Associação dos Produtores Rurais de Tunas do Paraná (APROTUNAS)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa experiências de Tecnologia Social e Adequação Sociotécnica voltadas aos desafios da agricultura familiar no município de Tunas do Paraná. O estudo foca a atuação da Associação dos Produtores Rurais de Tunas do Paraná (APROTUNAS), com mediação da Incubadora Tecnológica de Cooperativas Populares da UFPR (ITCP-UFPR). A autora discute as relações entre tecnologia, sociedade, incubadoras de cooperativas populares e trabalho na agricultura familiar.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/5101"
+      },
+      {
+        "cr": "Pacheco, Icaro Augusto. Investigações geofísicas em apoio à elaboração de plano de lavra em mina de barita no Vale do Ribeira, região de Tunas do Paraná-PR (2024). USP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "O alvo é a reserva de barita de Campo Chato- Roseira, situada no Vale do Ribeira próximo ao município de Tunas do Paraná-PR.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Vale do Ribeira, próximo ao município de Tunas do Paraná-PR",
+        "s": "pronto",
+        "tx": "O trabalho investiga a reserva de barita de Campo Chato-Roseira, depósito de pequeno porte situado no Vale do Ribeira próximo ao município de Tunas do Paraná-PR. Para apoiar um plano de lavra, o autor utilizou dados de aeromagnetometria da CPRM, Resistividade Capacitiva e Georadar (GPR), visando identificar áreas suscetíveis à barita e modelar cavas operacionais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_9fd85edf181aba32cf29cc15e518668c"
+      },
+      {
+        "cr": "IBGE. Tunas do Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Sede municipal e formação histórico-administrativa de Tunas do Paraná",
+        "s": "pronto",
+        "tx": "O registro do IBGE informa que o atual município chamava-se anteriormente Pedra Preta, devido ao afloramento da rocha conhecida comercialmente como granito tunas (identificada pela geologia como cianito), e que o nome Tunas vem de uma planta cactácea abundante na região. Também aponta que a sede abrigou o acantonamento do antigo 5º Batalhão de Sapadores do Exército. Administrativamente, o distrito de Tunas foi criado em 1943 em Imbuial, transferido para Bocaiúva do Sul em 1947 e elevado a município pela lei estadual nº 9236, de 30 de abril de 1990.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tunasdoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Tuneiras do Oeste",
+    "leitura_cidade": "A pesquisa de Cláudia Chies (2007) e o histórico do IBGE (s.d.) permitem compreender Tuneiras do Oeste desde sua emancipação de Cruzeiro do Oeste em 1960 e a criação de seus distritos até as transformações do trabalho rural no bairro Concórdia entre o auge cafeeiro e sua substituição a partir da década de 1980. Em complemento, o estudo regional de Rodrigo Diorio Souza Dias (2011) analisa sistemas familiares de produção de leite na microrregião Amerios, conjunto de dez municípios do noroeste paranaense do qual Tuneiras do Oeste faz parte.",
+    "pendencias": [
+      "Trabalho de escopo regional (Dias, 2011): \"The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.\""
+    ],
+    "pergunta_estudo": "Como a substituição da cafeicultura a partir da década de 1980 transformou as relações de trabalho e a organização espacial do bairro Concórdia em Tuneiras do Oeste?",
+    "territorio_conferido": "Cinturão Verde",
+    "trabalhos": [
+      {
+        "cr": "Chies, Cláudia. Ciclo econômico e espaço transformado : os trabalhadores do café no bairro Concórdia em Tuneiras do Oeste - PR (2007). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Bairro Concórdia em Tuneiras do Oeste",
+        "s": "pronto",
+        "tx": "A dissertação analisa o bairro Concórdia, em Tuneiras do Oeste, demonstrando como a cafeicultura condicionou a organização do trabalho e os processos populacionais e espaciais entre 1950 e 1980. O estudo investiga também as consequências sociais, a transformação das relações de trabalho e as mudanças no espaço geográfico decorrentes da substituição da cultura do café a partir da década de 1980. A autora destaca que, no período analisado, o café chegou a ser a principal atividade econômica em quase todas as propriedades rurais do bairro.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_d3b8fc69510e4c885b0941021cd1cbb6"
+      },
+      {
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião Amerios (noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "O estudo constrói uma tipologia de sistemas de produção de leite de base familiar para orientar ações de assistência técnica na microrregião Amerios, no noroeste do Paraná, abrangendo dez municípios, entre eles Tuneiras do Oeste. Foram selecionadas 33 propriedades rurais nas quais o leite constituía fonte importante de renda e trabalho familiar, analisadas por meio de questionários semiestruturados com 30 variáveis climáticas, estruturais, educacionais e de manejo.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d"
+      },
+      {
+        "cr": "IBGE. Tuneiras do Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Sede municipal e distritos de Tuneiras do Oeste, Aparecida d'Oeste e Marabá",
+        "s": "pronto",
+        "tx": "O levantamento do IBGE registra que Tuneiras foi criado como distrito de Cruzeiro do Oeste em 24 de abril de 1955 e elevado a município de Tuneiras do Oeste pela lei estadual nº 4245, de 25 de julho de 1960, com instalação em 15 de novembro de 1961. Posteriormente, foram criados e anexados ao município os distritos de Aparecida d'Oeste (1961) e Marabá (1962), formando a divisão em três distritos registrada até 2007.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tuneirasdooeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Xambrê",
+    "leitura_cidade": "Segundo a pesquisa de Flávio Fabrini (2014), a região de que Xambrê faz parte — na microrregião de Umuarama, no Noroeste do Paraná — teve sua ocupação a partir de 1950 impulsionada pela Companhia Colonizadora Byington e pela cafeicultura, processo que também aparece no histórico municipal do IBGE (s.d.) sobre o povoado formado em 1950, a emancipação em 1960 e a homenagem ao cacique caingang Jambrê. Segundo a pesquisa de Eder Silva Cordeiro (2018), a região da bacia do Rio Xambrê apresenta experiências de inserção da agricultura familiar em diferentes mercados e discussões sobre desenvolvimento rural sustentável e questões ambientais.",
+    "pendencias": [
+      "Cidade classificada no segundo nível (regional): possui 1 síntese municipal (IBGE, s.d.) e 2 trabalhos acadêmicos de escopo regional/bacia (Cordeiro, 2018; Fabrini, 2014).",
+      "Trabalho de escopo regional (Cordeiro, 2018): \"Thus, the objective of this research is to understand the insertion of family farmers in family farming markets in the Xambrê River Basin, Paraná.\"",
+      "Trabalho de escopo regional (Fabrini, 2014): \"This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.\""
+    ],
+    "pergunta_estudo": "Como a atuação da Companhia Colonizadora Byington a partir de 1950 e a agricultura familiar na bacia do Rio Xambrê ajudam a explicar a formação histórica e rural da região de Xambrê?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "Cordeiro, Eder Silva. Agricultura familiar e sua inserção nos mercados na bacia do Rio Xambrê-PR (2018). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Thus, the objective of this research is to understand the insertion of family farmers in family farming markets in the Xambrê River Basin, Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Bacia do Rio Xambrê (Paraná)",
+        "s": "pronto",
+        "tx": "O trabalho analisa a inserção de agricultores familiares nos mercados na bacia do Rio Xambrê, no Paraná, em três artigos articulados. O estudo examina as estratégias e os instrumentos da agricultura familiar voltados ao desenvolvimento rural sustentável, identifica os tipos de mercados acessados pelos agricultores e reflete sobre a relação entre esse acesso aos mercados e as questões ambientais.",
+        "u": "https://tede.unioeste.br/handle/tede/5864"
+      },
+      {
+        "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "This study have like objective to analyze the process of formation social - spatial, through of the action of the Byington Company, in the region of the Northwest of the State of the Paraná, in the micro region of the city of the Umuarama (Paraná - Brazil) and as from 1950, the Company focalized the process of the formation of the space where they are the municipal districts of the Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio and Xambrê.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná, microrregião de Umuarama (Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a formação socioespacial do Noroeste do Paraná, na microrregião de Umuarama, a partir da atuação da Companhia Colonizadora Byington desde 1950 na área onde se situam Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê. O autor aponta que a base econômica da ocupação regional foi a cafeicultura, responsável por atrair migrantes de diversas partes do país.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa"
+      },
+      {
+        "cr": "IBGE. Xambrê (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Sede municipal e formação histórica de Xambrê",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que, até 1629, a região de Xambrê integrava a redução espanhola de Ciudad Real del Guira, destruída por bandeirantes paulistas sob comando de Antônio Raposo Tavares. Por volta de 1950, a companhia Byington de colonização Ltda. adquiriu as terras e iniciou a venda de lotes, formando o povoado de Xambrê, elevado a distrito em 1955 e a município autônomo em 1960; o nome homenageia o cacique caingang Jambrê, influente no Vale do Piquiri.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/xambre.pdf"
+      }
+    ]
+  }
+]

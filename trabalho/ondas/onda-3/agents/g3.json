@@ -1,0 +1,564 @@
+[
+  {
+    "cidade": "Tijucas do Sul",
+    "leitura_cidade": "Segundo o levantamento histórico do IBGE (s.d.), Tijucas do Sul originou-se de antigos arraiais de mineradores nos Campos Gerais de Curitiba, ligados a Arraial Grande e à Freguesia de Nossa Senhora das Dores de Ambrósios (1882), tendo sido palco de acampamento do 8º Batalhão de Cavalaria durante a Revolução Federalista em outubro de 1893. No campo acadêmico, a pesquisa de Mariane Angélica Pommerening Finger e colaboradores (2013) investigou enfermidades respiratórias em cavalos de tração de pequenos proprietários rurais na região de que Tijucas do Sul faz parte.",
+    "pendencias": [
+      "A pesquisa acadêmica de Finger et al. (2013) menciona 'na região de Tijucas do Sul, Paraná' e tem foco clínico-veterinário, sendo enquadrada em escopo regional; a leitura histórica do município apoia-se no documento do IBGE (s.d.)."
+    ],
+    "pergunta_estudo": "Como a história de Arraial Grande, da Freguesia de Ambrósios e da Revolução Federalista de 1893 ajuda a compreender a formação rural de Tijucas do Sul?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Mariane Angélica Pommerening Finger; Selene Círio Leite; Lilian Pamela Tapia Carreño Dornbusch; Ivan Deconto. AVALIAÇÃO CLÍNICA E CITOLÓGICA DE CAVALOS DE TRAÇÃO, ACOMETIDOS POR DOENÇAS RESPIRATÓRIAS DAS VIAS AÉREAS INFERIORES NO PARANÁ (2013). Archives of Veterinary Science.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "O objetivo deste estudo é comparar o padrão citológico de BAL de cavalos saudáveis com animais de pequenos proprietários rurais na região de Tijucas do Sul, Paraná e também verificar as enfermidades respiratórias do trato respiratório inferior mais freqüentes nestes cavalos.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região de Tijucas do Sul, Paraná",
+        "s": "pronto",
+        "tx": "O estudo comparou o padrão citológico do lavado broncoalveolar de cavalos saudáveis e de animais de pequenos proprietários rurais na região de Tijucas do Sul, Paraná. Foram avaliados trinta cavalos, sendo vinte acometidos por pneumonia, broncopneumonia e doença inflamatória recorrente das vias aéreas, além de dez animais saudáveis. A pesquisa buscou identificar métodos diagnósticos mais rápidos e eficientes para as enfermidades respiratórias mais frequentes nesses equinos de tração.",
+        "u": "https://revistas.ufpr.br/veterinary/article/view/28469"
+      },
+      {
+        "cr": "IBGE. Tijucas do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento registra que Tijucas do Sul pertenceu à região dos Campos Gerais de Curitiba, originada a partir de arraiais de mineradores da segunda metade do século XVII, como Arraial Grande. Em 1882 foi criada no local a Freguesia sob a invocação de Nossa Senhora das Dores, com a denominação de Ambrósios, então parte de São José dos Pinhais. O texto destaca ainda que, em outubro de 1893, durante a Revolução Federalista, o 8º Batalhão de Cavalaria acampou na povoação em defesa dos legalistas.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tijucasdosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Turvo",
+    "leitura_cidade": "As pesquisas de Bruna Eduarda Kubliski Folmer (2023), Elizete Besagio Calegari (2012) e Tatiane Leal Bastos (2014), somadas ao histórico do IBGE (s.d.), mostram múltiplas dimensões da história e da paisagem de Turvo. Folmer (2023) analisa a geografia histórica dos Kaingang na Terra Indígena Marrecas desde as expedições de 1770 até a configuração atual, enquanto Calegari (2012) inventaria a geodiversidade e o potencial geoturístico das formações Serra Geral, Botucatu e Rio do Rastro no município. Já Bastos (2014) examina o cooperativismo, a agricultura familiar, o sistema faxinal e a recuperação de remanescentes florestais de araucárias.",
+    "pendencias": [
+      "Descartado o candidato de Araujo, Renato Braz de [UNESP] (2008) por tratar do rio Turvo na bacia do rio Grande, em São Paulo (homônimo de outro estado)."
+    ],
+    "pergunta_estudo": "Como a presença histórica Kaingang, o sistema faxinal e as formações geológicas estudadas em Turvo revelam diferentes modos de relação com a paisagem e as florestas de araucária?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "FOLMER, Bruna Eduarda Kubliski. A geografia histórica dos Kaingang da terra indígena Marrecas - Turvo - Paraná (2023). UNICENTRO.",
+        "cu": "Material indicado exclusivamente para leitura escolar e contextualização histórica; não orientar visitação livre à Terra Indígena Marrecas nem à Aldeia Kaingang.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investiga a formação histórico-geográfica e as espacialidades indígenas da Aldeia Kaingang na Terra Indígena Marrecas, em Turvo (PR), com base na Geografia Histórica. A autora propõe uma periodização em três momentos: as expedições exploratórias de 1770 nos campos de Guarapuava, o processo de incorporação pelos colonizadores nas décadas de 1800 e as transformações desde 1900 até a configuração socioespacial atual. A pesquisa utiliza levantamento documental e bibliográfico para compreender o remodelamento dos espaços e paisagens.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/163081"
+      },
+      {
+        "cr": "Calegari, Elizete Besagio. Análise geoambiental da paisagem e potencial geoturistico do município de Turvo-PR (2012). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Formações geológicas Serra Geral, Botucatu e Rio do Rastro em Turvo",
+        "s": "pronto",
+        "tx": "A dissertação analisa toda a área do município de Turvo, na região central do Paraná, destacando sua paisagem diversificada com feições geomorfológicas ligadas às formações Serra Geral, Botucatu e Rio do Rastro. O trabalho avalia o potencial da geodiversidade local para o ecoturismo, o turismo de aventura, o geoturismo e o turismo de paisagem. Para isso, busca inventariar e classificar locais de interesse geoturístico e distinguir as diferentes unidades da paisagem.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_cbc9ae549859f3e8cb12a81cb077355e"
+      },
+      {
+        "cr": "Bastos, Tatiane Leal. O cooperativismo como base de apoio à agricultura familiar no município de Turvo - PR (2014). UEM.",
+        "cu": "Material indicado apenas para leitura e estudo escolar sobre agricultura familiar, cooperativismo e sistema faxinal; não realizar visitação livre às áreas de faxinal.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo aborda o município de Turvo, no Centro-Sul do Paraná, destacando seus remanescentes de floresta com araucárias e a agricultura desenvolvida desde a chegada de imigrantes europeus. A autora ressalta o modelo produtivo social e cultural representado pelo sistema faxinal, ligado a processos sustentáveis, diante da redução das matas nativas pela extração de madeira e modernização agrícola. Nesse contexto, analisa a atuação do Instituto Agroflorestal Bernardo Hakvoort na recuperação e preservação dos remanescentes florestais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_12f66b1788a754520f61601c4c6e3990"
+      },
+      {
+        "cr": "IBGE. Turvo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE aponta que, embora escassas as referências iniciais, os primeiros moradores dedicaram-se à agricultura e à pecuária, impulsionando o povoado então ligado a Guarapuava. O topônimo deriva do rio Turvo, situado próximo ao município. Turvo foi criado como distrito em 1980, elevado à categoria de município pela lei estadual nº 7576 de 12-05-1982 e instalado em 01-02-1983.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/turvo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Alto Paraná",
+    "leitura_cidade": "Na seleção aberta analisada, não houve pesquisa acadêmica aproveitável sobre o município paranaense de Alto Paraná, contando-se apenas com o documento histórico do IBGE (s.d.). Segundo o IBGE, o povoado surgiu em agosto de 1948 por empreendimento da Imobiliária Ypiranga em terras adquiridas da Companhia de Terras Norte do Paraná, atraindo cerca de 400 sitiantes em 1949 e alcançando autonomia político-administrativa em 1953.",
+    "pendencias": [
+      "Não fechou pesquisa acadêmica suficiente: todos os 4 candidatos acadêmicos (Díaz 2023 na BDTD e no OpenAlex, Cardozo 2022 e Baller 2014) foram descartados por tratarem do Departamento de Alto Paraná no Paraguai (e da bacia do Paraná III / Alto Paraná no Paraguai), sendo homônimos fora do município paranaense. Resta apenas 1 fonte documental aproveitável (IBGE)."
+    ],
+    "pergunta_estudo": "Como o loteamento promovido pela Imobiliária Ypiranga em 1948 e a chegada dos primeiros sitiantes moldaram a ocupação inicial de Alto Paraná?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Alto Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento relata que a fundação de Alto Paraná, no espigão divisor das águas dos rios Ivaí e Paraná, foi empreendimento da Imobiliária Ypiranga, de Boralli & Held, em 150.000 alqueires adquiridos da Companhia de Terras Norte do Paraná. O povoado surgiu em agosto de 1948 com a divisão da área em lotes urbanos, datas e chácaras, atraindo cerca de 400 sitiantes em 1949 e recebendo sua primeira serraria no mesmo ano. Elevado a distrito em 1951, o município conquistou autonomia político-administrativa em 1953.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Antônio Olinto",
+    "leitura_cidade": "A pesquisa de Mariana Antunes Sampaio (2023) estuda o projeto de restauração da Igreja da Imaculada Conceição de Nossa Senhora, construída em Antônio Olinto por imigrantes ucranianos em 1913. Em escala mais ampla, segundo a pesquisa de Darlan Damasceno (2024) e o estudo de Fabrício Antônio Biernaski, Antônio Rioyei Higa e Luciana Duque Silva (2012), a região de que Antônio Olinto faz parte vivenciou a transformação do meio ambiente ligada à religiosidade de imigrantes ucranianos no centro-sul paranaense (1890-1915) e integra levantamentos sobre a variabilidade genética de matrizes de Cedrela fissilis entre o Paraná e Santa Catarina.",
+    "pendencias": [
+      "Município classificado no segundo nível (regional): possui 1 trabalho de escopo municipal (Sampaio 2023) e 2 trabalhos de escopo regional com menção ao município. O registro OpenAlex em inglês de Mariana Antunes Sampaio (2023) foi descartado por ser duplicata exata da mesma dissertação e URL da BDTD. Trecho de prova de Damasceno (2024): \"Para isso, utilizamos, como fontes, relatos dos imigrantes que se estabeleceram nos núcleos coloniais localizados nos atuais municípios de Mallet, Prudentópolis e Antonio Olinto\". Trecho de prova de Biernaski et al. (2012): \"Instalou-se um teste de progênies, em viveiro, a partir de sementes de 48 matrizes amostradas nos Municípios de Rio Negrinho, Mafra e São Bento do Sul, no Estado de Santa Catarina; e em Lapa, Rio Negro, Campo do Tenente e Antonio Olinto, no Estado do Paraná.\""
+    ],
+    "pergunta_estudo": "O que a arquitetura da Igreja da Imaculada Conceição de Nossa Senhora (1913) e os relatos de imigrantes ucranianos na região revelam sobre a história cultural e ambiental de Antônio Olinto?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Sampaio, Mariana Antunes. Projeto de restauração: Igreja da Imaculada Conceição de Nossa Senhora, Antônio Olinto / PR (2023). UFBA.",
+        "escopo": "municipio",
+        "l": "Fé e patrimônio",
+        "nc": false,
+        "p": "A",
+        "pt": "Igreja da Imaculada Conceição de Nossa Senhora (Antônio Olinto)",
+        "s": "pronto",
+        "tx": "O trabalho apresenta uma proposta de restauração da Igreja da Imaculada Conceição de Nossa Senhora, edificada por imigrantes ucranianos em Antônio Olinto no ano de 1913. A pesquisa divide-se em identificação histórica, iconográfica, cadastral e fotográfica; diagnóstico do estado de conservação e das alterações provocadas por intervenções ao longo do tempo; e projeto de ações para restauração, valorização do monumento e adequação ao uso contemporâneo com conforto e segurança.",
+        "u": "https://repositorio.ufba.br/handle/ri/39018"
+      },
+      {
+        "cr": "Damasceno, Darlan. Religiosidade e natureza : imigrantes ucranianos e a transformação do meio ambiente (1890-1915) (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "prova": "Para isso, utilizamos, como fontes, relatos dos imigrantes que se estabeleceram nos núcleos coloniais localizados nos atuais municípios de Mallet, Prudentópolis e Antonio Olinto",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região centro-sul do Estado do Paraná (Mallet, Prudentópolis e Antônio Olinto)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa como a religiosidade de imigrantes ucranianos atuou na ressignificação e transformação do meio ambiente na região centro-sul do Paraná entre o final do século XIX e 1915. O autor examina relatos de chegada às colônias hoje situadas em Mallet, Prudentópolis e Antônio Olinto, mostrando como fatores culturais e representações sociais moldaram a percepção da natureza desconhecida pelos colonos.",
+        "u": "https://repositorio.uel.br/items/21975c3d-cdbd-4171-a464-257dcb34be73"
+      },
+      {
+        "cr": "Fabrício Antônio Biernaski; Antônio Rioyei Higa; Luciana Duque Silva. Variabilidade genética para caracteres juvenis de progênies de Cedrela fissilis Vell.: subsídio para definição de zonas de coleta e uso de sementes (2012). Revista Árvore.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": true,
+        "p": "B",
+        "prova": "Instalou-se um teste de progênies, em viveiro, a partir de sementes de 48 matrizes amostradas nos Municípios de Rio Negrinho, Mafra e São Bento do Sul, no Estado de Santa Catarina; e em Lapa, Rio Negro, Campo do Tenente e Antonio Olinto, no Estado do Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "municípios de Santa Catarina (Rio Negrinho, Mafra e São Bento do Sul) e do Paraná (Lapa, Rio Negro, Campo do Tenente e Antônio Olinto)",
+        "s": "pronto",
+        "tx": "O artigo avalia diferenças genéticas em mudas de Cedrela fissilis a partir de sementes coletadas em 48 matrizes distribuídas em municípios de Santa Catarina e do Paraná, incluindo Antônio Olinto. O estudo busca subsidiar a definição de zonas de coleta e uso de sementes com base em variáveis como emergência, diâmetro do colo e altura das mudas.",
+        "u": "https://doi.org/10.1590/s0100-67622012000100006"
+      }
+    ]
+  },
+  {
+    "cidade": "Bom Sucesso",
+    "leitura_cidade": "Segundo o documento histórico do IBGE (s.d.), Bom Sucesso surgiu como um patrimônio fundado pela Companhia de Terras Norte do Paraná com grande afluência de colonos vindos de São Paulo e Minas Gerais, conquistando autonomia municipal em 1954. No plano regional, segundo a pesquisa de Alessandro Arzani (2015), a região de que Bom Sucesso faz parte — abrangendo também Cambira e Marumbi — recebeu ações de extensão universitária voltadas à história local e ao patrimônio cultural e ambiental.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para nível principal nem regional: restou apenas 1 trabalho acadêmico regional (Arzani 2015) e 1 documento histórico do IBGE (s.d.). Os 3 candidatos da BDTD (Stanqueviski 2022, Zanella 2019 e Dartora 2021) foram descartados por tratarem de Bom Sucesso do Sul (NRE Pato Branco / sudoeste do PR), e não de Bom Sucesso (Vale do Ivaí / NRE Apucarana). Trecho de prova de Arzani (2015): \"Starting from the extension project “História Local: a Educação Patrimonial e o Exercício da Cidadania” launched in 2008 with the support of Ministry of Science, Technology and Higher Education (SETI), it was possible to develop within the local community of Cambira, Bom Sucesso and Marumbi (Paraná), numerous competencies applied to the local history, and to the cultural and environmental heritage.\""
+    ],
+    "pergunta_estudo": "De que forma a colonização pela Companhia de Terras Norte do Paraná e a memória paroquial e patrimonial da região do Vale do Ivaí ajudam a contar a história de Bom Sucesso?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Alessandro Arzani. Os desafios da valorização da memória e história local em Cambira (PR) a partir do estudo das interações sociais nos limites paroquiais (2015). História & Ensino.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Starting from the extension project “História Local: a Educação Patrimonial e o Exercício da Cidadania” launched in 2008 with the support of Ministry of Science, Technology and Higher Education (SETI), it was possible to develop within the local community of Cambira, Bom Sucesso and Marumbi (Paraná), numerous competencies applied to the local history, and to the cultural and environmental heritage.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Cambira, Bom Sucesso e Marumbi (Paraná)",
+        "s": "pronto",
+        "tx": "O artigo relata ações do projeto de extensão em Educação Patrimonial desenvolvido nas comunidades de Cambira, Bom Sucesso e Marumbi, no Paraná, voltado à história local e ao patrimônio cultural e ambiental. Embora o estudo de caso aprofunde levantamentos documentais e de história oral sobre Cambira e suas interações paroquiais, ele situa Bom Sucesso no mesmo circuito regional de memória e educação patrimonial.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/histensino/article/view/21677"
+      },
+      {
+        "cr": "IBGE. Bom Sucesso (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O levantamento do IBGE registra que Bom Sucesso foi fundada pela Companhia de Terras Norte do Paraná na zona do Norte Novo, em área então pertencente a Jandaia do Sul, iniciando-se como patrimônio com divisão em lotes, datas e fazendas. O povoamento cresceu rapidamente com a chegada de colonos de São Paulo e Minas Gerais, motivo que originou o topônimo Bom Sucesso. O núcleo tornou-se distrito em 1951 e alcançou autonomia como município em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bomsucesso.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Bom Sucesso do Sul",
+    "leitura_cidade": "Segundo a pesquisa de Rodrigo Zanella (2019) e de Cleci Maria Dartora (2021), a região de que Bom Sucesso do Sul faz parte — no sudoeste do Paraná e entre pequenos municípios baseados na agricultura familiar — apresenta estudos sobre o manejo de adubação em aveia preta e soja e sobre o impacto dos benefícios previdenciários rurais no comércio local. No plano histórico municipal, o documento do IBGE (s.d.) registra a chegada de pioneiros em 1924 a Mundo Novo e a localização da fonte mineral Lambedor por José da Silva em 1929, próximo aos rios Piracicaba e Vitorino.",
+    "pendencias": [
+      "Município classificado no segundo nível (regional): conta com 2 estudos acadêmicos regionais (Zanella 2019 e Dartora 2021) e 1 documento histórico do IBGE (s.d.). Trecho de prova de Zanella (2019): \"The experiment s were conducted in the municipalities of Bom Sucesso do Sul and Itapejara d 'Oeste, both located in the southwestern region of Paraná State\". Trecho de prova de Dartora (2021): \"Thus, the general objective of this research was to analyze the impacts on the local economy in relation to the contributions of benefits from the National Social Security Institute, exclusively to family farmers, in the municipalities of Bom Sucesso do Sul an\"."
+    ],
+    "pergunta_estudo": "Como os primeiros assentamentos de 1924 e a histórica fonte Lambedor convivem hoje com a economia da agricultura familiar e dos pequenos municípios do sudoeste paranaense?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Zanella, Rodrigo. Efeito residual da antecipação da adubação, aplicada na cultura da aveia, sobre o desempenho agronômico da soja (2019). UTFPR.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The experiment s were conducted in the municipalities of Bom Sucesso do Sul and Itapejara d 'Oeste, both located in the southwestern region of Paraná State",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região sudoeste do Paraná (Bom Sucesso do Sul e Itapejara d'Oeste)",
+        "s": "pronto",
+        "tx": "A dissertação avalia diferentes níveis e manejos de adubação aplicados na cultura de aveia preta antecedente e seus efeitos residuais sobre a produtividade da soja. Os experimentos de campo foram conduzidos nos municípios de Bom Sucesso do Sul e Itapejara d'Oeste, na região sudoeste do Paraná, analisando a disponibilidade de nutrientes e o desempenho da cultura de verão.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/4096"
+      },
+      {
+        "cr": "Dartora, Cleci Maria. A relação dos benefícios previdenciários com o comércio local de pequenos municípios (2021). UTFPR.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Thus, the general objective of this research was to analyze the impacts on the local economy in relation to the contributions of benefits from the National Social Security Institute, exclusively to family farmers, in the municipalities of Bom Sucesso do Sul an",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "pequenos municípios (incluindo Bom Sucesso do Sul)",
+        "s": "pronto",
+        "tx": "O trabalho investiga o papel econômico dos benefícios previdenciários pagos pelo INSS a agricultores familiares em pequenos municípios com economia baseada na agricultura familiar e no comércio varejista local. Entre os municípios analisados encontra-se Bom Sucesso do Sul, observando-se como a renda da aposentadoria rural se articula com o movimento do comércio local.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/26436"
+      },
+      {
+        "cr": "IBGE. Bom Sucesso do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE narra que por volta de 1924 chegaram à região pioneiros vindos de Campo da Várzea e arredores (Renascença), construindo habitações em Mundo Novo enquanto muitas famílias se refugiavam das guerras de Prestes. Em 1929, José da Silva localizou uma fonte de água mineral medicinal conhecida como Lambedor, próxima aos rios Piracicaba e Vitorino, que atraiu muitos enfermos em busca de cura pela água e por ervas medicinais.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bomsucessodosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cambira",
+    "leitura_cidade": "A partir das pesquisas de Thiago César Frediani Sant'ana (2011) e de Dênis Cereja dos Santos, Cleverson Alexsander Reolon e Ângela Maria Endlich (2022), além do registro do IBGE (s.d.), compreende-se Cambira desde sua formação pela Companhia de Terras Norte do Paraná em 1942 até suas dinâmicas espaciais contemporâneas. Sant'ana (2011) utiliza a cartografia para mapear o território municipal e propor um zoneamento, enquanto Santos, Reolon e Endlich (2022) analisam as interações espaciais de Cambira na rede urbana, o transporte intermunicipal e os deslocamentos pendulares para trabalho e estudo.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o loteamento de 1942 e os deslocamentos atuais para estudo e trabalho na rede urbana moldam o espaço de Cambira hoje?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "Sant'ana, Thiago César Frediani. A cartografia nos estudos das dinâmicas espaciais do município de Cambira-PR (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Território e zoneamento municipal de Cambira",
+        "s": "pronto",
+        "tx": "A dissertação emprega a cartografia e a semiologia gráfica para analisar os aspectos físicos e as dinâmicas espaciais do território de Cambira, visando propor um Zoneamento Municipal. O pesquisador combinou dados primários, secundários, trabalho de campo e imagens de satélite para elaborar cartas de análise e de síntese, fornecendo subsídios para o conhecimento e ordenamento do território pelo município.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_7f3cc8966b162f04638044c4428046cb"
+      },
+      {
+        "cr": "Dênis Cereja dos Santos; Cleverson Alexsander Reolon; Ângela Maria Endlich. INTERAÇÕES ESPACIAIS E PEQUENAS CIDADES: (2022). Caderno de Geografia.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": true,
+        "p": "A",
+        "pt": "Rede urbana e deslocamentos pendulares em Cambira",
+        "s": "pronto",
+        "tx": "O artigo analisa as interações espaciais das pequenas cidades na rede urbana tendo Cambira, no norte do Paraná, como foco principal. Com base em dados dos censos demográficos de 2000 e 2010 e no levantamento de linhas de ônibus intermunicipais, os autores investigam os deslocamentos pendulares para trabalho e estudo, indicando que a localização geográfica ajudou a frear a perda populacional do município.",
+        "u": "https://periodicos.pucminas.br/geografia/article/view/28900"
+      },
+      {
+        "cr": "IBGE. Cambira (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a ocupação definitiva iniciou-se por volta de 1942 com o loteamento da Companhia de Terras Norte do Paraná e a abertura de picadões a partir de Apucarana. Os pioneiros Cecílio Nakad, Geraldo Marcato e Júlio Sapatini adquiriram terras para a futura vila de Cambira, nome originário de um cipó abundante na região. Em 1953 foi criado o distrito de São José do Cambira, subordinado a Apucarana.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cambira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cândido de Abreu",
+    "leitura_cidade": "Cândido de Abreu reúne pesquisas que percorrem desde a pré-história geológica até os conflitos agrários e a língua falada no município. John Lenonn Alves Pereira (2017) descreve um novo gênero e espécie de anfíbio fóssil (Temnospondyli) encontrado na Formação Rio do Rasto em Cândido de Abreu; Tiago João da Cruz e Fábio Luiz Zeneratti (2025) analisam os impactos do agronegócio e do latifúndio sobre a agricultura camponesa na Comunidade Rural Saltinho; Alessandra Babler Gusmão e Ismael Pontes (2001) investigam a fala popular local; e o IBGE (s.d.) resgata a origem ligada à Colônia Tereza (1847) e à colonização polonesa, ucraniana e alemã.",
+    "pendencias": [
+      "Descartada a dissertação de Rizzi, Suzelle (2004) por tratar das obras do engenheiro e arquiteto Cândido de Abreu em Curitiba, e não do município de Cândido de Abreu."
+    ],
+    "pergunta_estudo": "O que os vestígios fósseis da Formação Rio do Rasto, a história da Colônia Tereza e a resistência camponesa na Comunidade Saltinho revelam sobre as diferentes camadas de tempo em Cândido de Abreu?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Pereira, John Lenonn Alves. Um novo Temnospondyli da Formação Rio do Rasto (Permiano da Bacia do Paraná) de Cândido de Abreu (Paraná, Brasil) (2017). UFRGS.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa estuda um conjunto de ossos resgatado de um afloramento da Formação Rio do Rasto (Permiano da Bacia do Paraná) no município de Cândido de Abreu. O achado representa o primeiro registro de tetrápode nessa localidade e compõe o holótipo de um novo gênero e espécie de anfíbio Temnospondyli, permitindo inferir a morfologia larga e alta de seu crânio a partir de dentes labirintodontes e da mandíbula preservada.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_ba7fe164693e75aaf712e8d1c0e9c639"
+      },
+      {
+        "cr": "Tiago João da Cruz; Fábio Luiz Zeneratti. LATIFÚNDIO E AGRONEGÓCIO: IMPACTOS NA COMUNIDADE RURAL SALTINHO, EM CÂNDIDO DE ABREU, PARANÁ (2025). OKARA Geografia em debate.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade Rural Saltinho (Cândido de Abreu)",
+        "s": "pronto",
+        "tx": "O artigo analisa os impactos da expansão do latifúndio e do agronegócio na Comunidade Rural Saltinho, em Cândido de Abreu, por meio de pesquisa bibliográfica, trabalho de campo e entrevistas semiestruturadas. Os autores identificam o avanço sobre terras da agricultura camponesa e a substituição de alimentos tradicionais, como feijão, milho e arroz, por cultivos comerciais.",
+        "u": "https://periodicos.ufpb.br/index.php/okara/pt_BR/article/view/69318"
+      },
+      {
+        "cr": "Alessandra Babler Gusmão; Ismael Pontes. As vibrantes múltiplas na fala popular de Cândido de Abreu-Pr: uma abordagem geo-variacionista (2001). Signum Estudos da Linguagem.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo investiga o uso das consoantes vibrantes múltiplas na fala popular do município de Cândido de Abreu, situado na porção central do Paraná. Os autores analisam essa área geográfica de transição nas realizações do arquifonema /R/, observando condicionantes linguísticos, sociais e sua distribuição diatópica.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/signum/article/view/4412"
+      },
+      {
+        "cr": "IBGE. Cândido de Abreu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento relata que a origem de Cândido de Abreu remonta à fundação da Colônia Tereza em 1847 pelo médico francês João Maurício Faivre, sob os auspícios da Imperatriz Dona Tereza Cristina, com 87 imigrantes franceses. Após o fracasso inicial dessa colônia, imigrantes poloneses, ucranianos, alemães e brasileiros instalaram-se na região e fundaram a Colônia Cândido de Abreu. Integrado a Reserva em 1921, o município foi criado em 26 de novembro de 1954, em homenagem a Cândido Ferreira de Abreu.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/candidodeabreu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cantagalo",
+    "leitura_cidade": "Em Cantagalo, a pesquisa de Sônia Bratifich Savaris (2022) analisa os impactos da Prova Paraná nas escolas das redes municipal e estadual de educação básica do município, enquanto o levantamento histórico do IBGE (s.d.) registra a presença anterior de indígenas Kaingang e Guarani e a formação do povoado a partir de pouso de tropeiros por volta de 1910. Outras duas dissertações encontradas na BDTD — de Glauber Luciano Kitor (2016) e de Noeli Maria Pereira (2022) — tratam de feiras de conhecimento e da formação docente no Colégio Estadual Olavo Bilac, mas não trazem resumo completo nos metadados fornecidos.",
+    "pendencias": [
+      "Os candidatos Kitor (2016) e Pereira (2022) constam apenas com informação de programa de pós-graduação no campo resumo (sem texto de resumo da pesquisa), sendo classificados para conferir; portanto, apenas Savaris (2022) e o documento do IBGE (s.d.) possuem resumo completo utilizável."
+    ],
+    "pergunta_estudo": "Como a trajetória das pousadas tropeiras no início do século XX se conecta hoje com os desafios educacionais das escolas públicas de Cantagalo?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Savaris, Sônia Bratifich. OS IMPACTOS DA PROVA PARANÁ EM ESCOLAS DAS REDES MUNICIPAL E ESTADUAL DE EDUCAÇÃO BÁSICA (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas municipais e estaduais de educação básica de Cantagalo",
+        "s": "pronto",
+        "tx": "A dissertação analisa os impactos da Prova Paraná, avaliação diagnóstica em larga escala criada pela SEED em 2019, em escolas das redes municipal e estadual de Cantagalo. Apoiada em pesquisa documental, bibliográfica e de campo com questionários aplicados a professores e equipes gestoras, a autora investiga o papel dessa avaliação na construção da qualidade da educação no município.",
+        "u": "https://tede.unioeste.br/handle/tede/6259"
+      },
+      {
+        "cr": "KITOR, Glauber Luciano. Feiras de conhecimento na educação básica : estudo de caso do município de Cantagalo - PR (2016). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Escolas de educação básica em Cantagalo",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/154384"
+      },
+      {
+        "cr": "Pereira, Noeli Maria. Formação docente em nível médio na modalidade normal : um estudo sobre as influências educativas do curso normal nas trajetórias profissionais de egressos do Colégio Estadual Olavo Bilac - Cantagalo PR (2022). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Colégio Estadual Olavo Bilac (Cantagalo)",
+        "s": "conferir",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156145"
+      },
+      {
+        "cr": "IBGE. Cantagalo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Caminho das Tropas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O texto do IBGE indica que os primeiros habitantes da região foram os povos caingangues e guaranis, expulsos dos campos de Guarapuava pelos desbravadores do Fortim Atalaia. Por volta de 1910, tropeiros que conduziam gado bovino e equino rumo a Ponta Grossa faziam pousadas no trajeto, dando origem ao nome Cantagalo pelo canto de um galo que os acordava. Criado como distrito de Guarapuava em 1951, o local conquistou emancipação em 12 de maio de 1982.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cantagalo.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Conselheiro Mairinck",
+    "leitura_cidade": "A pesquisa de Érica Siqueira Rodrigues (2024) investiga a importância ambiental e urbana do Ribeirão Vermelho em Conselheiro Mairinck por meio de ações educativas com estudantes da Escola Estadual Dona Macária, articulando o curso d'água ao histórico do município descrito pelo IBGE (s.d.) desde a chegada de Maria Souza na década de 1920. Em escala regional, segundo a pesquisa de Fernando Emmanuel Gonçalves Vieira (2024), a região norte do Paraná de que Conselheiro Mairinck faz parte foi estudada quanto à ocorrência de helmintos em frangos criados em sistema colonial/caipira.",
+    "pendencias": [
+      "Conselheiro Mairinck possui 1 pesquisa acadêmica municipal (Rodrigues 2024), 1 documento histórico municipal (IBGE s.d.) e 1 pesquisa acadêmica regional (Vieira 2024). Trecho de prova de Vieira (2024): \"A pesquisa helmintológica foi realizada em quatorze propriedades rurais localizadas nos municípios de Jacarezinho, Santo Antônio da Platina, Cambará, Barra do Jacaré, Cornélio Procópio, Santa Mariana, Apucarana e Conselheiro Mairinck\"."
+    ],
+    "pergunta_estudo": "Por que a preservação do Ribeirão Vermelho é fundamental para a memória urbana e o cotidiano escolar em Conselheiro Mairinck?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "Rodrigues, Érica Siqueira. Metodologia da problematização aplicada no estudo do Ribeirão Vermelho, na área urbana de Conselheiro Mairinck - PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Ribeirão Vermelho e Escola Estadual Dona Macária (Conselheiro Mairinck)",
+        "s": "pronto",
+        "tx": "Fundamentada na Metodologia da Problematização e no Arco de Maguerez, a dissertação desenvolveu ações educativas sobre a importância do Ribeirão Vermelho para a população de Conselheiro Mairinck. Diante do desconhecimento inicial dos estudantes da Escola Estadual Dona Macária sobre o curso urbano do ribeirão e o desenvolvimento da cidade, o trabalho resgatou a história local e promoveu atividades para incentivar a responsabilidade de proteger o ribeirão.",
+        "u": "https://repositorio.uel.br/items/1517dadd-14cf-4b81-bbeb-83ad753ec4d4"
+      },
+      {
+        "cr": "Vieira, Fernando Emmanuel Gonçalves. Helmintofauna em frangos (Gallus gallus domesticus Linnaeus, 1758) criados em sistema colonial/caipira na região norte do estado do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "A pesquisa helmintológica foi realizada em quatorze propriedades rurais localizadas nos municípios de Jacarezinho, Santo Antônio da Platina, Cambará, Barra do Jacaré, Cornélio Procópio, Santa Mariana, Apucarana e Conselheiro Mairinck",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "região norte do Estado do Paraná",
+        "s": "pronto",
+        "tx": "O estudo avaliou a ocorrência de helmintos em 262 frangos criados em sistema colonial ou caipira na região norte do Paraná. As coletas ocorreram em quatorze propriedades rurais de oito municípios, entre eles Conselheiro Mairinck, com análises parasitológicas realizadas em laboratório da UEL.",
+        "u": "https://repositorio.uel.br/items/8a4d53be-d9de-4095-be50-4feb745ef3c7"
+      },
+      {
+        "cr": "IBGE. Conselheiro Mairinck (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o IBGE, o município originou-se na década de 1920 em torno do patrimônio da primeira moradora, Maria Souza, que chegou com seu filho João de Souza a terras de propriedade do Conselheiro Francisco de Paula Mairinck. A povoação situada à margem esquerda de um pequeno riacho chamou-se Ribeirão do Patrimônio antes de receber o nome atual, crescendo com a chegada de diversas famílias pioneiras. O distrito foi criado em 1951 (então subordinado a Japira) e depois transferido para constituir Jaboti em 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/conselheiromairinck.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Corumbataí do Sul",
+    "leitura_cidade": "As pesquisas de Tiago Morello Morales (2024) e de Tiago Martins da Silva (2013) retratam o protagonismo da agricultura familiar e do cooperativismo no desenvolvimento de Corumbataí do Sul. Morales (2024) identifica os desafios enfrentados por fruticultores familiares na última década, enquanto Silva (2013) demonstra como a cooperativa COAPROCOR fortalece o capital social, a confiança dos trabalhadores rurais e a renda local, em um município criado em 1987 segundo o registro administrativo do IBGE (s.d.).",
+    "pendencias": [
+      "A dissertação de Tierling (2016) apresenta no campo resumo apenas uma introdução geral sobre agricultura familiar no Brasil (sem o trecho específico sobre a Associação de Produtores de Corumbataí do Sul), sendo registrada como complementar; o documento do IBGE (s.d.) contém apenas datas de formação administrativa."
+    ],
+    "pergunta_estudo": "De que maneira o cooperativismo na COAPROCOR e a fruticultura em pequenas propriedades fortalecem a permanência das famílias no campo em Corumbataí do Sul?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Morales, Tiago Morello. Desafios da fruticultura na agricultura familiar em Corumbataí do Sul – PR (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Propriedades rurais de fruticultura familiar em Corumbataí do Sul",
+        "s": "pronto",
+        "tx": "A pesquisa analisa as características físicas e econômicas do meio rural de Corumbataí do Sul para identificar os principais desafios da fruticultura na agricultura familiar. Por meio de pesquisa exploratória e descritiva junto a produtores com atividade nos últimos dez anos, o estudo destaca a importância da fruticultura na geração de renda, no desenvolvimento sustentável e na permanência das famílias no campo.",
+        "u": "https://tede.unioeste.br/handle/tede/7415"
+      },
+      {
+        "cr": "Silva, Tiago Martins da. Cooperativismo, capital social e desenvolvimento local: o caso da COAPROCOR de Corumbataí do Sul e região (2013). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "COAPROCOR e desenvolvimento local em Corumbataí do Sul",
+        "s": "pronto",
+        "tx": "O estudo analisa a importância da organização cooperativa agrícola no fortalecimento do capital social e no desenvolvimento sustentável de Corumbataí do Sul. A partir de pesquisa bibliográfica e trabalho de campo com associados da COAPROCOR, o autor mostra que a cooperativa contribui tanto na dimensão econômica, pela melhoria da renda, quanto na social, pela promoção do conhecimento, bem-estar e laços de confiança entre trabalhadores rurais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_d68e64af44ee209aa9cbf3395a29713b"
+      },
+      {
+        "cr": "Tierling, Isielli Mayara Barzotto Martins. Ação coletiva no contexto da agricultura familiar: um estudo na Associação de Produtores de Corumbataí do Sul (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Associação de Produtores de Corumbataí do Sul",
+        "s": "complementar",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_a60cc6b7e789343d816fde2418024c82"
+      },
+      {
+        "cr": "IBGE. Corumbataí do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/corumbataidosul.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Diamante D'Oeste",
+    "leitura_cidade": "Diamante D'Oeste possui um conjunto expressivo de pesquisas sobre diversidade cultural, reforma agrária e agricultura familiar no oeste paranaense. Sônia Cristina Poltronieri Mendonça (2019) analisa o bilinguismo e as atitudes linguísticas entre guarani e português na aldeia Tekoha Añetete; André Luiz de Souza (2017) e Caroline Maria Maffini (2025) estudam as práticas agroecológicas, as condições de vida e os desafios de comercialização de famílias do Assentamento Ander Rodolfo Henrique; e Giovana Riva Maggi (2016) avalia a viabilidade do turismo rural como alternativa de renda em propriedades de agricultura familiar do município.",
+    "pendencias": [
+      "O documento do IBGE (s.d.) traz apenas dados de formação administrativa e retificação de grafia, sendo classificado como complementar. Os estudos sobre o Assentamento Ander Rodolfo Henrique (Souza 2017; Maffini 2025) e a Aldeia Guarani Tekoha Añetete (Mendonça 2019) referem-se a temas sensíveis e têm uso orientado apenas para leitura escolar sem visitação livre."
+    ],
+    "pergunta_estudo": "De que forma a preservação da língua guarani na aldeia Tekoha Añetete e os desafios da agricultura familiar nos assentamentos e propriedades rurais expressam a diversidade social de Diamante D'Oeste?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Souza, André Luiz de. Experiências agroecológicas na agricultura familiar em assentamentos de reforma agrária do MST: entre o ideal e o concreto/estudo de caso do assentamento Ander Rodolfo Henrique – Diamante D’Oeste, Paraná (2017). UNIOESTE.",
+        "cu": "Material exclusivo para leitura escolar e debate sobre reforma agrária e agroecologia; não realizar visitação livre ao Assentamento Ander Rodolfo Henrique.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa os processos de ruptura e descontinuidade de práticas agroecológicas em assentamentos rurais de reforma agrária vinculados ao MST. O estudo de caso foi realizado no Assentamento Ander Rodolfo Henrique, em Diamante D'Oeste, onde vivem 108 famílias assentadas em uma área de 3.097,69 hectares, examinando a trajetória camponesa e os desafios concretos da agroecologia.",
+        "u": "https://tede.unioeste.br/handle/tede/2942"
+      },
+      {
+        "cr": "Maffini, Caroline Maria. Caracterização dos assentados de Diamante D'Oeste e sua relação com os mercados (2025). UTFPR.",
+        "cu": "Material exclusivo para leitura escolar sobre agricultura familiar e comercialização em assentamento; não realizar visitação livre ao Assentamento Ander Rodolfo Henrique.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga como se estruturam os mercados e as estratégias de comercialização entre famílias assentadas da reforma agrária em Diamante D'Oeste. Por meio de questionários aplicados a 80 famílias residentes no Assentamento Ander Rodolfo Henrique, o trabalho caracterizou o perfil produtivo e comercial e identificou dificuldades como falta de acesso à água potável, entraves no crédito rural e fragilidade organizativa coletiva.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/38849"
+      },
+      {
+        "cr": "Maggi, Giovana Riva. Estudo da viabilidade do projeto de turismo rural como alternativa de renda para a agricultura familiar no Município de Diamante D'Oeste PR (2016). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Propriedades de agricultura familiar com interesse em turismo rural em Diamante D'Oeste",
+        "s": "pronto",
+        "tx": "A dissertação estuda a viabilidade de implantação do turismo rural como alternativa ou complemento de renda para a agricultura familiar em Diamante D'Oeste, envolvendo 11 propriedades interessadas. O trabalho combina revisão teórica de estudos recentes com pesquisa de campo e etapas de diagnóstico, prognóstico, pesquisa de mercado e formatação de produto turístico rural.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_70e4ea710ae2f51df89690deb3419919"
+      },
+      {
+        "cr": "Mendonça, Sônia Cristina Poltronieri. Crenças e Atitudes Linguísticas: Estudo na aldeia Guarani Tekoha Añetete em Diamante d’Oeste/PR (2019). UNIOESTE.",
+        "cu": "Material exclusivamente para leitura escolar sobre bilinguismo e preservação da língua guarani; não realizar visitação livre à aldeia Guarani Tekoha Añetete.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A tese investiga crenças e atitudes linguísticas em relação ao guarani e ao português brasileiro entre falantes bilíngues da aldeia indígena Guarani Tekoha Añetete, em Diamante d'Oeste, no contexto multiétnico do oeste paranaense próximo à Tríplice Fronteira. A pesquisa analisa a situação do guarani como língua materna da comunidade e os desafios de valorização linguística frente ao português.",
+        "u": "https://tede.unioeste.br/handle/tede/4758"
+      },
+      {
+        "cr": "IBGE. Diamante D'Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/diamantedoeste.pdf"
+      }
+    ]
+  }
+]

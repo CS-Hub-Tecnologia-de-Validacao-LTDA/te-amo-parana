@@ -1,0 +1,491 @@
+[
+  {
+    "cidade": "Enéas Marques",
+    "leitura_cidade": "Em Enéas Marques, o histórico do IBGE mostra que o município nasceu da Marcha para o Oeste, ligada à Colônia Agrícola General Osório (CANGO) e à atuação do Getsop na legalização das terras de posseiros, passando a distrito de Jaracatiá em 1961 e a município em 1964. A pesquisa de Silva (2015) analisa como a aplicação do Código Florestal de 1965 transformou o espaço geográfico dos estabelecimentos de agricultura familiar, enquanto Nurmberg (2017) reconstitui a história das escolas rurais à nuclearização entre 1960 e 1992. Complementam esse retrato os estudos de Cattâneo (2024), sobre a rede municipal de proteção às mulheres, e de Ebert (2025), que investigou a insegurança alimentar na microrregião formada por Enéas Marques, Marmeleiro e Salgado Filho.",
+    "pendencias": [
+      "Ebert (2025) — escopo regional (três municípios do Sudoeste do Paraná): \"This study aimed to investigate the prevalence of food insecurity and its association with sociodemographic factors and quality of life in three municipalities in southwestern Paraná: Enéas Marques, Marmeleiro, and Salgado Filho.\""
+    ],
+    "pergunta_estudo": "Como a colonização agrícola, a legislação florestal e a organização das escolas rurais moldaram a história e a vida cotidiana em Enéas Marques?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Silva, Sidiana Ruaro da. Legislação ambiental: um estudo da aplicação do código florestal de 1965 nos estabelecimentos de agricultura familiar em Enéas Marques/Paraná (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a aplicação do Código Florestal de 1965 em estabelecimentos de agricultura familiar de Enéas Marques e as transformações provocadas no espaço geográfico. Com base no conceito de espaço geográfico de Milton Santos, o estudo considera o Estado como agente ordenador por meio de normas ambientais aplicadas até 2012.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_19dad8c7803def746276add48111ee5b"
+      },
+      {
+        "cr": "Nurmberg, Maricélia Aparecida. História da educação do município de Enéas Marques – 1960 a 1992: das escolas rurais à nuclearização (2017). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas rurais e Vila Jaracatiá, Enéas Marques",
+        "s": "pronto",
+        "tx": "A pesquisa resgata a história da educação em Enéas Marques entre 1960 e 1992, acompanhando a criação e o fechamento de instituições escolares e sua função social. O recorte parte de 1960, às vésperas da elevação da Vila Jaracatiá a distrito administrativo em 1961, identificando escolas do passado, mentores, professores, estudantes e instituições ainda em funcionamento.",
+        "u": "https://tede.unioeste.br/handle/tede/3012"
+      },
+      {
+        "cr": "Cattâneo, Jussandra Cardoso Moreira. Dispositivos e subjetivação: representações sobre violência doméstica da rede de proteção às mulheres no município de Enéas Marques. (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Realizada no Programa de Pós-Graduação em Educação da UNIOESTE, a pesquisa analisa representações sobre violência doméstica contra mulheres presentes nas falas de profissionais da rede de proteção e atendimento de Enéas Marques. O trabalho identifica as dinâmicas dos serviços prestados pela rede local e as representações de gênero de quem nela atua.",
+        "u": "https://tede.unioeste.br/handle/tede/7648"
+      },
+      {
+        "cr": "Ebert, Fábio Marcelo. Insegurança alimentar e qualidade de vida em municípios do Sudoeste do Paraná: um estudo transversal (2025). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "This study aimed to investigate the prevalence of food insecurity and its association with sociodemographic factors and quality of life in three municipalities in southwestern Paraná: Enéas Marques, Marmeleiro, and Salgado Filho.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Municípios do Sudoeste do Paraná (Enéas Marques, Marmeleiro e Salgado Filho)",
+        "s": "pronto",
+        "tx": "O estudo transversal avaliou 369 moradores de três municípios do Sudoeste do Paraná — Enéas Marques, Marmeleiro e Salgado Filho — aplicando a Escala Brasileira de Insegurança Alimentar (EBIA) e o WHOQOL-BREF. Os resultados indicam prevalência geral de 16,48% de insegurança alimentar no conjunto pesquisado e sua associação com fatores sociodemográficos e domínios de qualidade de vida.",
+        "u": "https://tede.unioeste.br/handle/tede/8054"
+      },
+      {
+        "cr": "IBGE. Enéas Marques (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede de Enéas Marques e córrego Jaracatiá",
+        "s": "pronto",
+        "tx": "O histórico do IBGE relata que Enéas Marques surgiu da campanha Marcha para o Oeste, com a criação da Colônia Agrícola General Osório (CANGO) e a posterior legalização de terras pelo Getsop. O povoado foi elevado a distrito de Jaracatiá em 1961, nome inspirado em um córrego e nas árvores de suas margens, e tornou-se município em 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/eneasmarques.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Farol",
+    "leitura_cidade": "Para Farol, apenas o histórico do IBGE trata do município, registrando a chegada de famílias vindas do Sul do Paraná em 1942 e a formação do antigo patrimônio de Pinhalão d'Oeste em 1948, elevado a distrito de Farol em 1955. O nome atual remete ao cruzamento de estradas conhecido pelos pioneiros como Encruzo do Farol e Farol do Oeste. Como ainda falta pesquisa acadêmica específica sobre a cidade, o município segue em busca de novas fontes.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos aproveitáveis: restou apenas o registro histórico do IBGE. O candidato da UFMG (\"Faróis da educação e os desafios da formação de leitores no Maranhão\", de Cristiane Dias Martins da Costa, 2013) foi descartado por ser homônimo que trata de bibliotecas escolares no Maranhão inspiradas nos Faróis do Saber de Curitiba, sem relação com o município de Farol (PR)."
+    ],
+    "pergunta_estudo": "Como o cruzamento de estradas em Pinhalão d'Oeste deu origem ao nome e ao povoado de Farol a partir de 1942?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Farol (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Encruzo do Farol (cruzamento histórico) e sede de Farol",
+        "s": "pronto",
+        "tx": "O povoado que originou Farol começou em 1942 com famílias vindas do Sul do Paraná, sendo elevado em 1948 a patrimônio com o nome de Pinhalão d'Oeste. Em 1955 tornou-se distrito administrativo ligado a Campo Mourão, adotando o nome de Farol por causa do cruzamento das antigas estradas que ligavam a região.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/farol.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Guairaçá",
+    "leitura_cidade": "O registro do IBGE informa que Guairaçá teve sua colonização iniciada em 1946 para o plantio de café e cereais, reunindo migrantes e grupos de origem italiana, japonesa, alemã, espanhola e portuguesa, e recebeu seu nome em homenagem ao Rio Guaíra e à figura do índio Guairaçá. Segundo a pesquisa de Domingues (2024), as regiões Norte e Noroeste do Paraná, das quais Guairaçá faz parte, apresentam condições edafoclimáticas distintas estudadas em pomares experimentais de laranja Valência implantados em Rancho Alegre e em Guairaçá. Como apenas um trabalho tem foco municipal e outro tem recorte regional, a cidade ainda necessita de mais pesquisas locais.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos municipais ou 2 trabalhos regionais: há 1 trabalho municipal (IBGE) e 1 regional (Domingues, 2024). Os candidatos de Figueroa Eche (2008) e Moreira (2008) foram descartados porque os resumos tratam apenas dos rios Corvo e Guairacá como tributários do reservatório de Rosana/Paranapanema, sem mencionar o município de Guairaçá.",
+      "Domingues (2024) — escopo regional (Norte e Noroeste do Paraná): \"Os pomares foram implantados em abril de 213 em duas regiões com características edafoclimáticas distintas, Rancho alegre no Norte do Paraná com solo predominantemente argiloso, e em Guaíraça no Noroeste, s\""
+    ],
+    "pergunta_estudo": "De que maneira as condições de solo do Noroeste paranaense influenciaram a transição histórica do café para outras culturas agrícolas na região de Guairaçá?",
+    "territorio_conferido": "Águas do Arenito Caiuá",
+    "trabalhos": [
+      {
+        "cr": "Domingues, Allan Ricardo. Porta-enxertos híbridos de Trifoliata para laranja Valência nas regiões Norte e Noroeste do Paraná (2024). UEL.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Os pomares foram implantados em abril de 213 em duas regiões com características edafoclimáticas distintas, Rancho alegre no Norte do Paraná com solo predominantemente argiloso, e em Guaíraça no Noroeste, s",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Regiões Norte e Noroeste do Paraná",
+        "s": "pronto",
+        "tx": "O estudo avalia o crescimento vegetativo, a produção e a qualidade de frutos da laranja Valência sobre porta-enxertos híbridos de Trifoliata nas regiões Norte e Noroeste do Paraná. Para comparar ambientes edafoclimáticos distintos, os pomares experimentais foram implantados em Rancho Alegre, no Norte, e em Guairaçá, no Noroeste.",
+        "u": "https://repositorio.uel.br/items/cabe2230-905f-473b-82df-aa347cbdef50"
+      },
+      {
+        "cr": "IBGE. Guairaçá (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede de Guairaçá",
+        "s": "pronto",
+        "tx": "O histórico do IBGE destaca que Guairaçá recebeu o nome em homenagem ao Rio Guaíra e à figura do índio Guairaçá. Sua colonização iniciou-se em 1946 com lavouras de café e cereais e presença de grupos italianos, japoneses, alemães, espanhóis e portugueses, tornando-se distrito de Paranavaí em 1953.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guairaca.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Ipiranga",
+    "leitura_cidade": "Em Ipiranga, o histórico do IBGE registra que a ocupação começou por volta de 1850 com uma expedição guiada por indígenas no local chamado Guarda Velho, recebendo em 1866 o português Joaquim Teixeira Duarte, a construção da capela dedicada a Nossa Senhora da Imaculada Conceição e uma primeira leva de imigrantes poloneses, alemães e holandeses. A história escolar local é aprofundada por Moretto (2020), que reconstrói a criação em 1914 do Grupo Escolar Dr. Claudino dos Santos, a primeira escola pública estadual do município. Já Silva (2023) investiga os saberes e os desafios da aprendizagem da docência de professoras da Educação Infantil que atuam nas escolas do campo de Ipiranga.",
+    "pendencias": [],
+    "pergunta_estudo": "O que mudou entre a criação do primeiro grupo escolar urbano de Ipiranga em 1914 e o trabalho das professoras nas escolas do campo atuais?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Silva, Flávia Aparecida dos Santos. A aprendizagem da docência: narrativas autobiográficas de professoras de crianças em escolas no campo do município de Ipiranga/PR (2023). UEPG.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas do campo do município de Ipiranga",
+        "s": "pronto",
+        "tx": "A pesquisa investiga a aprendizagem da docência de professoras que atuam com crianças na Educação Infantil em escolas localizadas na área rural de Ipiranga. Por meio de narrativas autobiográficas, o estudo caracteriza os percursos formativos, as condições de trabalho e os desafios enfrentados pelas docentes no município.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_3fbd266f2d5908eaeb5edebdb7999671"
+      },
+      {
+        "cr": "Moretto, Luciana Nair. Implantação da Instituição Escolar Pública em Ipiranga PR: a criação do Grupo Escolar Dr. Claudino dos Santos (1914) (2020). UEPG.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Grupo Escolar Dr. Claudino dos Santos, Ipiranga",
+        "s": "pronto",
+        "tx": "A dissertação reconstrói a história da criação do Grupo Escolar Dr. Claudino dos Santos, em Ipiranga, contextualizando o projeto republicano de implantação de grupos escolares no Brasil e no Paraná. A instituição foi a primeira escola pública estadual do município e permaneceu como a única escola pública estadual de sua sede após cem anos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_089f8cb62155db4a6ac24750d94c5d40"
+      },
+      {
+        "cr": "IBGE. Ipiranga (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede de Ipiranga e Capela Nossa Senhora da Imaculada Conceição",
+        "s": "pronto",
+        "tx": "Por volta de 1850, uma expedição guiada por indígenas estabeleceu o povoado de Guarda Velho na região dos Campos Gerais, posteriormente refundado como Ipiranga em 1866 por Joaquim Teixeira Duarte. Em 1867 iniciou-se a construção da primeira capela dedicada a Nossa Senhora da Imaculada Conceição, e o local recebeu cerca de 519 imigrantes poloneses, alemães e holandeses.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ipiranga.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Itaguajé",
+    "leitura_cidade": "O histórico do IBGE aponta que o território de Itaguajé integra uma faixa do vale do Paranapanema marcada no século XVII pela Província de Guaíra, pelas reduções jesuíticas espanholas e pelos ataques bandeirantes de 1629, com ocupação moderna a partir da concessão de terras obtida por Manuel Firmino de Almeida em 1924. Segundo a pesquisa de Almeida (2007), a região da AMUSEP de que Itaguajé faz parte apresenta potencial para o turismo rural, agroturismo e turismo de aventura, embora enfrente entraves de organização local. Já a pesquisa de Castilhos (2025) mostra que a região noroeste do estado, onde se situam Jardim Olinda e Itaguajé, exige vigilância entomológica diante da expansão do vetor da leishmaniose visceral.",
+    "pendencias": [
+      "Almeida (2007) — escopo regional (região da AMUSEP): \"The present search is characterized as an explotationary study and it has, as the main purpose, to analyse the tourism as an alternative of endogenous development, in the Amusep region, through three studies of situation: in Santo Inácio, Itaguajé and Munhoz de Mello-PR`s cities.\"",
+      "Castilhos (2025) — escopo regional (região noroeste do Paraná, municípios limítrofes a São Paulo): \"No Paraná, era registrada a presença de Lu. longipalpis em apenas três municípios localizados na região oeste do estado, contudo, verificou-se, uma expansão na dispersão desse vetor na região noroeste do estado, onde situam-se Jardim Olinda e Itaguajé, fato que demonstrou a necessidade de intensificação das atividades de vigilância entomológica nesta área.\""
+    ],
+    "pergunta_estudo": "Que heranças históricas do vale do Paranapanema e quais potenciais do turismo rural aparecem na região em que Itaguajé está inserida?",
+    "territorio_conferido": "Encantos dos Ipês",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Itaguajé (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O registro do IBGE situa as origens históricas da área de Itaguajé na bacia do Paranapanema, onde jesuítas espanhóis fundaram reduções na Província de Guaíra em 1610, destruídas pelos bandeirantes de Antônio Raposo Tavares em 1629. Após um longo período de retorno ao domínio indígena e posterior abandono, a ocupação contemporânea começou em 1924 com a concessão de terras ao engenheiro Manuel Firmino de Almeida.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaguaje.pdf"
+      },
+      {
+        "cr": "Almeida, André Martins de. O turismo como alternativa de desenvolvimento regional endógeno na região da AMUSEP (2007). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "The present search is characterized as an explotationary study and it has, as the main purpose, to analyse the tourism as an alternative of endogenous development, in the Amusep region, through three studies of situation: in Santo Inácio, Itaguajé and Munhoz de Mello-PR`s cities.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região da AMUSEP (Santo Inácio, Itaguajé e Munhoz de Mello)",
+        "s": "pronto",
+        "tx": "A dissertação analisa o turismo como alternativa de desenvolvimento endógeno na região da AMUSEP por meio de estudos em Santo Inácio, Itaguajé e Munhoz de Mello. O trabalho identifica potencial para turismo rural, agroturismo e turismo de aventura na região, mas aponta limitações ligadas à falta de organização da sociedade civil e de conhecimento sobre a atividade turística.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_efc0ad7846d15b2dacf092c7ddc23408"
+      },
+      {
+        "cr": "Castilhos, Marília de Melo Santos de. Caracterização do risco de transmissão de Leishmania (Leishmania) infantum em dois municípios do Paraná limítrofes a São Paulo (2025). FIOCRUZ.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "No Paraná, era registrada a presença de Lu. longipalpis em apenas três municípios localizados na região oeste do estado, contudo, verificou-se, uma expansão na dispersão desse vetor na região noroeste do estado, onde situam-se Jardim Olinda e Itaguajé, fato que demonstrou a necessidade de intensificação das atividades de vigilância entomológica nesta área.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região noroeste do Paraná, municípios limítrofes a São Paulo (Jardim Olinda e Itaguajé)",
+        "s": "pronto",
+        "tx": "O estudo da FIOCRUZ realizou levantamento entomológico e detecção de DNA de Leishmania nos municípios de Jardim Olinda e Itaguajé, no noroeste do Paraná. A pesquisa acompanha a expansão da dispersão do flebotomíneo Lutzomyia longipalpis nessa área de fronteira com São Paulo para subsidiar a vigilância em saúde.",
+        "u": "https://arca.fiocruz.br/handle/icict/74608"
+      }
+    ]
+  },
+  {
+    "cidade": "Jataizinho",
+    "leitura_cidade": "Em Jataizinho, o histórico do IBGE narra a origem ligada à picada aberta em 1850 até o Porto do Jataí, no Rio Tibagi, e à criação da Colônia Militar em 1855, com a atuação do sertanista Joaquim Francisco Lopes, evoluindo até o nome atual em 1943 e a restauração municipal em 1947. A pesquisa de Sousa (2017) analisa as variáveis determinantes das inundações no baixo curso do Rio Tibagi na cidade e examina a influência da Usina Hidrelétrica de Capivara. Somam-se os estudos de Massi (2022) sobre educação ambiental na rede municipal, de Silva (2024) sobre erliquiose canina na cidade e de Bortolo (2015) sobre espaços públicos de lazer na Aglomeração Urbana de Londrina.",
+    "pendencias": [
+      "Bortolo (2015) — escopo regional (Aglomeração Urbana de Londrina): \"Our objectives were guided by an analysis of the production of public spaces in their singularities and the whole of the cities that make up this urban agglomeration, composed of Londrina, Jataizinho, Ibiporã, Cambé and Rolândia.\"",
+      "Os resumos disponibilizados de Massi (2022) e Silva (2024) são trechos iniciais que apresentam o referencial teórico e não chegam aos resultados locais em Jataizinho; ambos foram mantidos para conferência complementar."
+    ],
+    "pergunta_estudo": "Que relação existe entre a localização de Jataizinho às margens do Rio Tibagi, sua antiga Colônia Militar e as enchentes estudadas perto da Represa de Capivara?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Sousa, Rodrigo Vitor Barbosa [UNESP]. Ocorrências de inundações no baixo curso do Rio Tibagi, município de Jataizinho – PR: variáveis determinantes (2017). UNESP.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Baixo curso do Rio Tibagi em Jataizinho",
+        "s": "pronto",
+        "tx": "A pesquisa investiga as variáveis determinantes das inundações no baixo curso do Rio Tibagi especificamente na cidade de Jataizinho. O trabalho avalia o regime hidrológico do Rio Tibagi e do Rio Paranapanema para verificar se o controle da Usina Hidrelétrica de Capivara e o remanso de sua represa influenciam a ocorrência de cheias no município.",
+        "u": "https://repositorio.unesp.br/handle/11449/152901"
+      },
+      {
+        "cr": "IBGE. Jataizinho (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Porto do Jataí e antiga Colônia Militar de Jataizinho",
+        "s": "pronto",
+        "tx": "Em 1850, por iniciativa do Barão de Antonina, abriu-se uma picada até o Porto do Jataí, no Rio Tibagi, onde foi fundada em 1855 uma Colônia Militar com participação do sertanista Joaquim Francisco Lopes. O povoado tornou-se freguesia em 1872, passou a chamar-se Jataizinho em 1943 — derivação do vocábulo indígena Jataí — e firmou sua autonomia municipal em 1947.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jataizinho.pdf"
+      },
+      {
+        "cr": "Bortolo, Carlos Alexandre de. A dinâmica dos espeços públicos de lazer em cidades da aglomeração urbana de Londrina - PR (2015). UEM.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Our objectives were guided by an analysis of the production of public spaces in their singularities and the whole of the cities that make up this urban agglomeration, composed of Londrina, Jataizinho, Ibiporã, Cambé and Rolândia.",
+        "pt": "Espaços públicos de lazer na Aglomeração Urbana de Londrina",
+        "recorte": "Aglomeração Urbana de Londrina - PR (Londrina, Jataizinho, Ibiporã, Cambé e Rolândia)",
+        "s": "pronto",
+        "tx": "A tese analisa a produção e a apropriação de espaços públicos de lazer na Aglomeração Urbana de Londrina, formada por Londrina, Jataizinho, Ibiporã, Cambé e Rolândia. O estudo observa como relações socioespaciais cotidianas produzem semelhanças e diferenças entre os espaços públicos dessas cidades de diferentes portes.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_40c962c86484282061f8190969e8dc65"
+      },
+      {
+        "cr": "Massi, Clarissa Gaspar. Os desafios na realização do curso de formação em educação ambiental crítica para a rede municipal da educação de Jataizinho - PR (2022). UEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "C",
+        "pt": "Rede municipal de educação de Jataizinho",
+        "s": "complementar",
+        "tx": "O estudo discute o cenário histórico e as políticas públicas de Educação Ambiental, como a Base Nacional Comum Curricular, analisando os desafios da formação docente nas escolas. O trecho de resumo disponível concentra-se na contextualização crítica da Educação Ambiental antes de apresentar os dados específicos do curso realizado na rede municipal de Jataizinho.",
+        "u": "https://repositorio.uel.br/items/86ed7e67-86e7-4757-b6ad-abef0029aff9"
+      },
+      {
+        "cr": "Silva, Gislaine Cristina Ferreira da. Ocorrência de Ehrlichia canis e Anaplasma platys em cães domiciliados da cidade de Jataizinho, Paraná (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "tx": "A dissertação trata da erliquiose canina causada por bactérias dos gêneros Ehrlichia e Anaplasma e transmitida pelo carrapato Rhipicephalus sanguineus, destacando sua relevância como zoonose. O trecho de resumo disponível apresenta a caracterização clínica e biológica da enfermidade sem alcançar ainda os dados de ocorrência nos cães domiciliados de Jataizinho.",
+        "u": "https://repositorio.uel.br/items/c2a755cf-3c63-41da-a0dd-e68236357f94"
+      }
+    ]
+  },
+  {
+    "cidade": "Joaquim Távora",
+    "leitura_cidade": "Em Joaquim Távora, o histórico do IBGE mostra que o antigo patrimônio de Barra Grande (1915) e Distrito de Afonso Camargo cresceu impulsionado pela fertilidade do solo, pela extração de madeira, pela cultura do café e pela passagem da Estrada de Ferro da Rede de Viação Paraná–Santa Catarina. Há também a dissertação de Peralta (2024) sobre consórcio intermunicipal para aterro sanitário no Norte Pioneiro vinculada a Joaquim Távora, cujo trecho de resumo disponível ainda se limita ao contexto geral da política de resíduos sólidos. Assim, apenas um trabalho tem análise municipal detalhada no resumo disponível.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos com análise municipal completa no resumo: o IBGE está completo, mas o resumo disponível de Peralta (2024) é truncado na introdução sobre a Política Nacional de Resíduos Sólidos e consórcios intermunicipais no Norte Pioneiro, sem apresentar ainda os dados específicos de Joaquim Távora."
+    ],
+    "pergunta_estudo": "Qual foi o papel da ferrovia e das serrarias de Barra Grande na formação econômica e urbana de Joaquim Távora?",
+    "territorio_conferido": "Norte Pioneiro",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Joaquim Távora (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "A",
+        "pt": "Antigo patrimônio de Barra Grande e estação ferroviária em Joaquim Távora",
+        "s": "pronto",
+        "tx": "O histórico do IBGE aponta que a povoação originária de Barra Grande e do antigo Distrito de Afonso Camargo desenvolveu-se com a fertilidade do solo, a cultura do café, as serrarias e a passagem da Estrada de Ferro da Rede de Viação Paraná–Santa Catarina. Criado como distrito em 1920 sob Santo Antônio da Platina, recebeu depois o nome de Joaquim Távora.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/joaquimtavora.pdf"
+      },
+      {
+        "cr": "Peralta, Luiza Regina. Consórcio intermunicipal para aterro sanitário no norte pioneiro do estado do Paraná - Joaquim Távora (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "tx": "A dissertação aborda a Política Nacional de Resíduos Sólidos, as dificuldades de pequenos municípios para manter aterros sanitários, a coleta seletiva com catadores e a alternativa dos consórcios intermunicipais. O recorte de resumo disponível interrompe-se nessa contextualização regional, exigindo conferência do texto integral sobre o caso de Joaquim Távora.",
+        "u": "https://repositorio.uel.br/items/8de45b4c-319e-4098-9fef-1ab648d1fb5c"
+      }
+    ]
+  },
+  {
+    "cidade": "Marumbi",
+    "leitura_cidade": "Para Marumbi, apenas o histórico do IBGE trata efetivamente do município no Vale do Ivaí, registrando que o patrimônio foi demarcado por volta de 1942 pela Companhia de Terras Norte do Paraná e recebeu o nome do rio local, tornando-se distrito de Jandaia do Sul em 1951 e município instalado em 1961. As duas teses acadêmicas listadas inicialmente tratavam de homônimos no Paraná e foram descartadas. Por isso, o município ainda carece de uma segunda fonte aproveitável.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos aproveitáveis: restou apenas o registro histórico do IBGE. Os candidatos de Brunelo (2006, \"a operação Marumbi em 1975 no Paraná\", sobre operação policial da ditadura militar no estado) e de Lautert (2010, \"bacias costeiras dos rios Nhundiaquara e Marumbi, no litoral do Paraná\") foram descartados por serem homônimos que tratam de outros contextos e lugares, sem relação com o município de Marumbi no Vale do Ivaí."
+    ],
+    "pergunta_estudo": "Como a atuação da Companhia de Terras Norte do Paraná em 1942 deu origem ao povoado de Marumbi até sua emancipação de Jandaia do Sul?",
+    "territorio_conferido": "Vale do Ivaí",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Marumbi (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede de Marumbi (loteamento da Companhia de Terras Norte do Paraná)",
+        "s": "pronto",
+        "tx": "Por volta de 1942, a Companhia de Terras Norte do Paraná demarcou e vendeu lotes no local que deu origem ao povoado de Marumbi, nomeado a partir do rio homônimo. Em 1951 passou a distrito de Jandaia do Sul, sendo elevado a município em 1960 e instalado em 1961.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marumbi.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Moreira Sales",
+    "leitura_cidade": "Em Moreira Sales, o histórico do IBGE registra a criação do distrito em 1953 sob Goioerê e a elevação a município em 1960, instalado em 1961 com os distritos de Moreira Sales e Paraná d'Oeste. A pesquisa de Lima (1993) analisa as transformações agrárias do município e explica como os pequenos sítios rurais conseguiram sobreviver por meio de rearranjos internos diante da concentração de terras e do êxodo rural. Complementa esse quadro o levantamento regional de Pires (2007) sobre a ocorrência de nematoide em lavouras de algodão do Noroeste do Paraná, com coletas em Moreira Sales e cidades vizinhas.",
+    "pendencias": [
+      "Pires (2007) — escopo regional (Noroeste do Paraná): \"A survey was carried out in order to know the distribution of M. incognita in cotton areas at the northwest of Paraná State. Cotton plants showing galls on the root system were sampled in infested areas from the cities of Altônia, Iporã, Moreira Sales, Mar\""
+    ],
+    "pergunta_estudo": "Quais estratégias internas permitiram a sobrevivência dos pequenos sítios rurais em Moreira Sales diante das mudanças agrárias estudadas em 1993?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "Lima, Maria das Graças de. Sobrevivência dos sítios rurais em Moreira Sales, PR (1993). USP.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Zona rural e sítios de Moreira Sales",
+        "s": "pronto",
+        "tx": "A dissertação estuda as transformações agrárias em Moreira Sales, marcadas pela comercialização e incorporação de terras e por processos de expropriação e êxodo rural. Apoiada também em referenciais da organização camponesa como Alexander Chayanov, a pesquisa explica como grande quantidade de sítios rurais sobreviveu no município mediante rearranjos internos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_6eeac229f8a80c24a51e6295fabe7633"
+      },
+      {
+        "cr": "IBGE. Moreira Sales (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Distritos de Moreira Sales e Paraná d'Oeste",
+        "s": "pronto",
+        "tx": "O documento do IBGE informa que o distrito de Moreira Sales foi criado em 1953, subordinado a Goioerê. Em 1960 foi elevado à categoria de município e instalado em 1961 com dois distritos: Moreira Sales e Paraná d'Oeste.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/moreirasales.pdf"
+      },
+      {
+        "cr": "Pires, Ely. Levantamento de Meloidogyne incognita em lavouras de algodão no noroeste do Paraná e seleção de genótipos de algodoeiro com resistência a Meloidogyne incognita raça 3 (2007). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "A survey was carried out in order to know the distribution of M. incognita in cotton areas at the northwest of Paraná State. Cotton plants showing galls on the root system were sampled in infested areas from the cities of Altônia, Iporã, Moreira Sales, Mar",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Noroeste do Paraná (lavouras de algodão em Altônia, Iporã, Moreira Sales e região)",
+        "s": "pronto",
+        "tx": "A pesquisa mapeou a distribuição do nematoide Meloidogyne incognita em áreas algodoeiras do Noroeste do Paraná e avaliou fontes de resistência em genótipos de algodoeiro. O levantamento incluiu amostragem de raízes infestadas em municípios da região, entre eles Altônia, Iporã e Moreira Sales.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_115a279f04e27004e83bdd16296eb4b1"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Cantu",
+    "leitura_cidade": "Para Nova Cantu, conta-se apenas com o histórico do IBGE, que relata a chegada dos primeiros colonizadores vindos do sul do Paraná entre 1948 e 1955 para abrir lavouras em solo fértil. O documento registra ainda a passagem do povoado por Campo Mourão e Roncador antes da criação do município em 1963 e instalação em 1964, com o distrito de Santo Rei criado em 1965. Como há somente essa fonte disponível, falta pesquisa acadêmica para fechar o estudo escolar.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos aproveitáveis: apenas o documento histórico do IBGE foi fornecido entre os candidatos, sem estudos acadêmicos locais ou regionais para o município."
+    ],
+    "pergunta_estudo": "Como a chegada de famílias do sul do Paraná entre 1948 e 1955 e o vínculo inicial com Campo Mourão e Roncador moldaram Nova Cantu?",
+    "territorio_conferido": "Ecoaventuras, Histórias e Sabores",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Nova Cantu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede de Nova Cantu e distrito de Santo Rei",
+        "s": "pronto",
+        "tx": "Entre 1948 e 1955, colonizadores vindos do sul do Paraná desbravaram a área de Nova Cantu para implantação de lavouras. Depois de pertencer a Campo Mourão e a Roncador, o distrito criado em 1961 foi elevado a município em 1963 e instalado em 1964, recebendo em 1965 o distrito de Santo Rei.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novacantu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Perobal",
+    "leitura_cidade": "Em Perobal, o histórico do IBGE explica que o nome vem da abundância de madeira de lei peroba na chegada dos primeiros colonizadores por volta de 1950, reunindo migrantes de vários estados brasileiros e descendentes de imigrantes, antes da emancipação de Umuarama em 1993. Segundo a pesquisa de Clein (2021), o setor canavieiro do Estado do Paraná passou por falências agroindustriais estudadas no PIB de cinco cidades paranaenses, entre elas Perobal, onde operava a unidade da Sabarálcool. Por reunir apenas um trabalho municipal e um regional, o município ainda precisa de mais pesquisas locais.",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar 2 trabalhos municipais ou 2 trabalhos regionais: há 1 trabalho municipal (IBGE) e 1 trabalho estadual/regional (Clein, 2021).",
+      "Clein (2021) — escopo regional (Estado do Paraná, cinco municípios com agroindústrias canavieiras): \"The dynamic panel data model sought to verify how the GDP of five cities in Paraná (Cambará – operated the Casquel plant; Engenheiro Beltrão – Sabarálcool/Headquarters; Perobal – Sabarálcool\""
+    ],
+    "pergunta_estudo": "Como a passagem da extração da peroba nos anos 1950 ao ciclo da agroindústria canavieira marcou a economia de Perobal?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Perobal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede de Perobal",
+        "s": "pronto",
+        "tx": "O nome Perobal remete à grande quantidade de madeira peroba encontrada quando os primeiros colonizadores chegaram à mata fechada por volta de 1950. Formado por migrantes de diversas regiões do Brasil e descendentes de italianos, japoneses e espanhóis, o local foi distrito de Umuarama desde 1961 até tornar-se município em 1993 e ser instalado em 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/perobal.pdf"
+      },
+      {
+        "cr": "Clein, Claudelir. Motivos e consequências da falência de agroindústrias canavieiras no Estado do Paraná (2021). UTFPR.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "The dynamic panel data model sought to verify how the GDP of five cities in Paraná (Cambará – operated the Casquel plant; Engenheiro Beltrão – Sabarálcool/Headquarters; Perobal – Sabarálcool",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Estado do Paraná (cinco municípios com agroindústrias canavieiras falidas)",
+        "s": "pronto",
+        "tx": "A dissertação analisa os motivos e as consequências da crise e falência de agroindústrias canavieiras no Estado do Paraná com métodos quantitativos e qualitativos. O modelo econométrico examinou o impacto sobre o PIB de cinco municípios paranaenses com usinas afetadas, incluindo Perobal e a unidade Sabarálcool.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/28977"
+      }
+    ]
+  },
+  {
+    "cidade": "Primeiro de Maio",
+    "leitura_cidade": "Em Primeiro de Maio, o histórico do IBGE relata a chegada dos primeiros moradores às margens do Rio Paranapanema em 1º de maio de 1915, o recuo provocado por um surto de malária na barra do Tibagi após 1922 até a sede atual e a emancipação em 1951. A dissertação de Cantero (2024) analisa o regime hidrológico da Represa Capivara entre 1995 e 2015 e suas implicações socioambientais no município, após o represamento de 1975 ter transformado a paisagem e submerso terras agricultáveis. Já Silvério (2024) pesquisou o uso de histórias em quadrinhos de Maurício de Sousa como gênero literário e material pedagógico com docentes e estudantes de três escolas de Ensino Fundamental da cidade.",
+    "pendencias": [
+      "O candidato de Cezimbra (2021, \"O MST e a participação política dos camponeses sem terra : o caso do acampamento herdeiros da terra de Primeiro de Maio em Rio Bonito do Iguaçu/PR\") foi descartado porque trata de um acampamento em Rio Bonito do Iguaçu/PR, não do município de Primeiro de Maio no Norte do Paraná."
+    ],
+    "pergunta_estudo": "Como a formação da Represa Capivara em 1975 transformou a paisagem ribeirinha e o cotidiano escolar e rural de Primeiro de Maio?",
+    "territorio_conferido": "Norte do Paraná",
+    "trabalhos": [
+      {
+        "cr": "Cantero, Rodrigo Aguilar. Avaliação do regime hidrológico da represa Capivara entre 1995 e 2015 e implicações socioambientais no município de Primeiro de Maio - PR (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Represa Capivara e margens do Rio Paranapanema em Primeiro de Maio",
+        "s": "pronto",
+        "tx": "A pesquisa avalia o comportamento do regime hidrológico da Represa Capivara entre 1995 e 2015 e suas implicações socioambientais para o município de Primeiro de Maio. O estudo contextualiza a construção da Usina Hidrelétrica de Capivara em 1975, que provocou perda de terras agricultáveis, impactos à fauna e à flora e sofre mais recentemente com irregularidades de chuva e vazão.",
+        "u": "https://repositorio.uel.br/items/3b57884f-35cd-446c-b9d2-3cdf95c406d0"
+      },
+      {
+        "cr": "Silvério, Luciana Begatini Ramos. Histórias em quadrinhos : gênero literário e material pedagógico : Maurício de Souza em foco (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escolas de Ensino Fundamental do município de Primeiro de Maio",
+        "s": "pronto",
+        "tx": "O estudo analisa as contribuições das histórias em quadrinhos e da obra de Maurício de Sousa como gênero literário e recurso pedagógico na formação de leitores. A coleta de dados foi realizada por meio de questionários com dez professores de Língua Portuguesa de três escolas do Ensino Fundamental de Primeiro de Maio e 58 alunos do 6º ao 9º ano.",
+        "u": "https://repositorio.uel.br/items/8b847830-ec1a-42b3-b527-c178c7b517f6"
+      },
+      {
+        "cr": "IBGE. Primeiro de Maio (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Margem do Paranapanema, barra do Tibagi e sede de Primeiro de Maio",
+        "s": "pronto",
+        "tx": "O município originou-se da chegada de pioneiros às margens do Rio Paranapanema em 1º de maio de 1915, formando depois em 1922 um núcleo colonial na barra do Tibagi com o Paranapanema. Atingidos por um surto de malária, os moradores recuaram para o ponto onde hoje está a sede municipal, alcançando autonomia política em 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/primeirodemaio.pdf"
+      }
+    ]
+  }
+]

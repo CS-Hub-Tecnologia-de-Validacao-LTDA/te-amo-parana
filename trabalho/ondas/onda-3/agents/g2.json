@@ -1,0 +1,492 @@
+[
+  {
+    "cidade": "Mariluz",
+    "leitura_cidade": "De acordo com o levantamento histórico do IBGE, a ocupação recente de Mariluz começou em 1953 com a abertura de picadas na floresta por Francisco Antônio da Silva e a organização da colonizadora em 1954 para o plantio de café por moradores vindos de Marília (SP), alcançando emancipação política em 1963. Segundo a pesquisa de Rodrigo Diorio Souza Dias (2011), a microrregião Amerios, da qual Mariluz faz parte no noroeste do Paraná, reúne sistemas de produção de leite de base familiar analisados para orientar ações de assistência técnica.",
+    "pendencias": [
+      "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+      "Pesquisa insuficiente para o nível principal municipal: há apenas 1 trabalho de escopo municipal (IBGE, s.d.) e 1 trabalho regional que cita o município entre dez cidades da microrregião Amerios (Dias, 2011)."
+    ],
+    "pergunta_estudo": "Como a transição da colonização cafeeira descrita pelo IBGE para a pecuária leiteira familiar estudada na região por Dias (2011) moldou a paisagem rural de Mariluz?",
+    "territorio_conferido": "Caminho das Águas",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Mariluz (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Mariluz (antigo patrimônio colonizado por paulistas de Marília)",
+        "s": "pronto",
+        "tx": "Em 1953, Francisco Antônio da Silva instalou-se na área de floresta densa onde hoje está Mariluz e, no ano seguinte, organizou com José Alfredo de Almeida a colonizadora que vendeu lotes a migrantes de Marília (SP) para o cultivo de café. O povoado tornou-se distrito de Goio-Erê em 1958 e foi elevado a município autônomo em 1963, instalado em 1964, com nome em homenagem aos primeiros moradores vindos de Marília.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mariluz.pdf"
+      },
+      {
+        "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "The properties were located in the microregion Amerios, northwest of Paraná State, comprising the municipalities of Tapejara, Cruzeiro do Oeste, Rondon, Guaporema, Cidade Gaucha, Maria Helena, Nova Olimpia, Tuneiras do Oeste, Mariluz and Tapira.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião Amerios (noroeste do Paraná)",
+        "s": "pronto",
+        "tx": "O estudo analisa sistemas de produção de leite de base familiar para construir tipologias voltadas a ações de assistência técnica na microrregião Amerios, no noroeste paranaense. Foram selecionadas 33 propriedades representativas em dez municípios da região, incluindo Mariluz, avaliando 30 variáveis climáticas, edáficas, familiares e de manejo alimentar e forrageiro.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Aurora",
+    "leitura_cidade": "As pesquisas de Elizabete Satsuki Sekine (2011), Marcos Adriani Ferrari de Campos (2014) e o histórico do IBGE mostram múltiplas camadas de Nova Aurora, desde a ocupação agrícola em Encruzilhada Tapejara em 1948 até os conflitos políticos de 1970 e a produção apícola atual. Enquanto o IBGE registra a substituição das matas por lavouras de café, milho e feijão e o batismo do povoado pelo padre Luiz Bernardes, Sekine investiga a flora apícola local e Campos analisa a atuação e a repressão contra o comando territorial da VAR-Palmares no município.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as lavouras, fragmentos florestais e pastagens que sucedem a colonização de Nova Aurora sustentam hoje a flora apícola e o mel estudados por Sekine (2011)?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Sekine, Elizabete Satsuki. Flora apícola, caracterização fisico-quimica e polínica de amostras de mel de Apis mellifera L., 1758 em apiários nos municípios de Ubiratã e Nova Aurora (PR) (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Apiários, fragmentos florestais, pastagens e lavouras de Nova Aurora",
+        "s": "pronto",
+        "tx": "A pesquisa investiga plantas de interesse apícola e realiza análise polínica e físico-química de amostras mensais de mel de Apis mellifera em apiários de Nova Aurora e Ubiratã. Para identificar a origem floral e o atendimento às normas brasileiras, foram coletadas amostras botânicas em fragmentos florestais, pastagens e áreas agrícolas ao longo do ano.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_3408549ce216fa3b168bb7ed1d67d80a"
+      },
+      {
+        "cr": "Campos, Marcos Adriani Ferrari de. Resistência e repressão no oeste paranaense : o caso da VAR--Palmares em Nova Aurora em 1970 (2014). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa a resistência à ditadura militar e a repressão no oeste do Paraná a partir do comando territorial da VAR-Palmares formado em 1969 em Nova Aurora, envolvendo militantes ligados a grupo revolucionário do Rio Grande do Sul e camponeses locais. As lideranças também atuavam como professores, articulando trabalho e magistério, e todo o grupo foi preso e torturado em maio de 1970.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_e3786e0c65de13c80484371816e1c6f0"
+      },
+      {
+        "cr": "IBGE. Nova Aurora (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Antiga Encruzilhada Tapejara e sede urbana de Nova Aurora",
+        "s": "pronto",
+        "tx": "Em 1948, as famílias Essar, Cristòvão Morais Filho e Bazanella instalaram-se na localidade de Encruzilhada Tapejara atraídas pela fertilidade das terras para o café, substituindo as florestas por lavouras de café, milho e feijão. O nome Nova Aurora surgiu após um sermão do padre Luiz Bernardes, sendo o distrito criado em 1961 (subordinado a Cascavel) e elevado a município em 1967.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaaurora.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Nova Tebas",
+    "leitura_cidade": "As pesquisas de Marcos Antonio Queiroz (2011), Maria Otavia Battaglin Loureiro (2016) e o registro do IBGE retratam Nova Tebas como um pequeno município do centro paranaense que busca alternativas econômicas diante do despovoamento. Queiroz analisa o perfil geoeconômico e a emancipação ocorrida em 1987 (antigo distrito de Bela Vista, segundo o IBGE), enquanto Loureiro acompanha o cotidiano, a religiosidade e a organização de agricultores de frutas orgânicas da cooperativa Cooperatvama na comunidade de Alvorada.",
+    "pendencias": [],
+    "pergunta_estudo": "De que maneira a organização em cooperativa de frutas orgânicas estudada por Loureiro (2016) responde aos desafios econômicos e de despovoamento apontados por Queiroz (2011) em Nova Tebas?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "Queiroz, Marcos Antonio. Desafios socioespaciais na região Central do Paraná e as iniciativas locais em Nova Tebas : alcances e limites (2011). UEM.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação examina o desenvolvimento local em pequenos municípios da região Central do Paraná, articulando dados históricos e regionais da Emater ao estudo específico de Nova Tebas. O trabalho traça o perfil geoeconômico da cidade e analisa os aspectos econômicos, sociais e políticos de sua emancipação para compreender o processo de despovoamento rural e urbano.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_dc91e37c07b25e3e1bd4d54c2203f993"
+      },
+      {
+        "cr": "Loureiro, Maria Otavia Battaglin. Alvorada de mineiros, capixabas e potiguaras: modos de vida e organização de um grupo de pequenos produtores de frutas orgânicas no interior do Paraná (2016). UFRRJ.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Comunidade Alvorada (sítios e lavouras ligados à Cooperatvama)",
+        "s": "pronto",
+        "tx": "Por meio de estudo etnográfico realizado em 2015 nos sítios, lavouras, casas e cozinhas de Alvorada, em Nova Tebas, a pesquisa acompanha famílias ligadas à Cooperatvama, cooperativa de pequenos produtores de frutas orgânicas. As narrativas mostram como os modos de vida e práticas cotidianas dos cooperados articulam religiosidade, cuidado e produção orgânica.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_6b04b570c79e667f368c1180e9f4c561"
+      },
+      {
+        "cr": "IBGE. Nova Tebas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Distritos de Nova Tebas (antiga Bela Vista), Poema e Catuporanga",
+        "s": "pronto",
+        "tx": "Originalmente criado como distrito de Bela Vista em 1957, subordinado a Pitanga, o território foi elevado à categoria de município com o nome de Nova Tebas pela lei estadual nº 8624, de 1987, e instalado em 1989. Em sua formação administrativa posterior, o município passou a ser constituído pelos distritos de Nova Tebas, Catuporanga e Poema.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novatebas.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Ortigueira",
+    "leitura_cidade": "As pesquisas de Matheus Henrique Antoniazzi (2024), Camilla Pastore Anizelli (2022) e o histórico do IBGE evidenciam tanto a diversidade natural quanto as raízes sertanejas e a produção apícola de Ortigueira. Enquanto o IBGE narra a chegada de pioneiros vindos de Castro por volta de 1900 ao povoado de Queimadas — renomeado Ortigueira em 1943 —, Antoniazzi cataloga a flora rara sobre afloramentos rochosos na Serra Pelada e Anizelli desenvolve técnica elétrica para autenticar a origem dos méis produzidos no município.",
+    "pendencias": [],
+    "pergunta_estudo": "Que relação existe entre a conservação de ambientes campestres nativos como a Serra Pelada, estudada por Antoniazzi (2024), e a qualidade e autenticidade dos méis de Ortigueira analisados por Anizelli (2022)?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "Antoniazzi, Matheus Henrique. Flora de angiospermas do afloramento diabásico Serra Pelada, Ortigueira, Paraná, Brasil, incluindo duas novas ocorrências para o estado paranaense (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Afloramento diabásico Serra Pelada (Segundo Planalto Paranaense)",
+        "s": "pronto",
+        "tx": "O trabalho catalogou espécies da vegetação xeromórfica que recobre os afloramentos diabásicos na Serra Pelada, na subunidade de Ortigueira do Segundo Planalto Paranaense. Frente à devastação de formações campestres sobre rochas na Mata Atlântica, o levantamento fornece base para ações de manejo e conservação e registra duas novas ocorrências para o Paraná.",
+        "u": "https://repositorio.uel.br/items/445cc110-48a6-462c-b4bc-ba2bb0970f97"
+      },
+      {
+        "cr": "Anizelli, Camilla Pastore. Autenticação de origem de méis de Ortigueira - PR usando voltametria cíclica e eletrodos de carbono modificados (2022). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Produção apícola de Ortigueira",
+        "s": "pronto",
+        "tx": "O estudo aplicou voltametria cíclica com eletrodos modificados e métodos quimiométricos de classificação para autenticar a origem geográfica de amostras de mel de Ortigueira. A técnica é apresentada como alternativa analítica rápida, simples e de baixo custo frente a análises geográficas convencionais mais demoradas.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/29737"
+      },
+      {
+        "cr": "IBGE. Ortigueira (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Outeiro Monjolinho e antiga povoação de Queimadas (sede de Ortigueira)",
+        "s": "pronto",
+        "tx": "Por volta de 1900, sertanejos vindos de Socavão (Castro/PR) instalaram-se no outeiro Monjolinho, então em Tibagi, queimando um espesso taquaral e originando o povoado de Queimadas. Elevado a distrito judiciário em 1921, teve o nome alterado para Ortigueira em 1943 por haver outra Queimadas na Bahia, tornando-se município em 1951 com terras de Tibagi e Reserva.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ortigueira.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Quedas do Iguaçu",
+    "leitura_cidade": "Os estudos de Juscelino Martins Costa Junior (2024), Sueli Amalia de Andrade Pinto (2013) e o histórico do IBGE iluminam a formação e os desafios rurais de Quedas do Iguaçu. O IBGE descreve a fundação da Colônia Jagoda entre 1930 e 1932 por imigrantes poloneses em meio a pinheiros gigantes, enquanto Pinto analisa plantios de araucária voltados à produção de sementes e Costa Junior investiga avanços e contradições da agroecologia entre jovens do assentamento Celso Furtado.",
+    "pendencias": [],
+    "pergunta_estudo": "Como a presença histórica dos pinheiros na fundação da Colônia Jagoda, relatada pelo IBGE, dialoga hoje com a conservação de sementes de araucária estudada por Pinto (2013) e com a agroecologia juvenil pesquisada por Costa Junior (2024)?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Costa Junior, Juscelino Martins. Juventude e agroecologia no assentamento Celso Furtado em Quedas do Iguaçu – PR: resistências e contradições (2024). UNIOESTE.",
+        "cu": "Uso apenas para leitura escolar e contextualização em sala de aula, sem visitação livre ao assentamento.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga como a juventude do assentamento Celso Furtado, em Quedas do Iguaçu, reproduz princípios e práticas agroecológicas de forma desigual, marcada por avanços e fortes limitações. O estudo baseou-se em pesquisa de campo de 20 dias, com 40 questionários, 20 entrevistas, diário de campo e conversas com representantes de entidades públicas e privadas.",
+        "u": "https://tede.unioeste.br/handle/tede/7433"
+      },
+      {
+        "cr": "Pinto, Sueli Amalia De Andrade. Influencia da Dioicia no diâmetro e na altura de Araucaria angustifolia (Bert.)O. Ktze, e suas implicaçoes na formaçao de áreas de produçao de sementes na regiao de Quedas do Iguaçu - Estado do Paraná (2013). UFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "pt": "Plantio experimental de Araucaria angustifolia em Quedas do Iguaçu",
+        "s": "pronto",
+        "tx": "Conduzida em um plantio já desbastado de 26 anos de Araucaria angustifolia em Quedas do Iguaçu destinado à produção de sementes, a pesquisa avaliou se o sexo das árvores influencia o crescimento em diâmetro e altura e testou a proporção sexual após o desbaste. Os testes estatísticos constataram que não há diferença significativa de diâmetro e altura entre indivíduos masculinos e femininos.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFPR_175cb407ca326bd5e68759de27c53a84"
+      },
+      {
+        "cr": "IBGE. Quedas do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "C",
+        "pt": "Antiga Colônia Jagoda (sede de Quedas do Iguaçu)",
+        "s": "pronto",
+        "tx": "Entre 1930 e 1932, um convênio com representantes do governo polonês levou a Companhia Mercantil Paranaense S/A a implantar a Colônia Jagoda às margens do rio Iguaçu, recebendo imigrantes poloneses vindos do Rio Grande do Sul. Os primeiros colonos, liderados pelo pioneiro José Obara e um grupo inicial de 80 famílias, derrubaram grandes pinheiros e instalaram farmácia, granja, armazém, matadouro, serraria e escola.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quedasdoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Reserva",
+    "leitura_cidade": "Até o momento, a única fonte aproveitável sobre o município de Reserva é o histórico territorial do IBGE, pois os demais candidatos acadêmicos tratavam de homônimos em outros municípios ou estados. Segundo o IBGE, o povoamento não indígena começou por volta de 1840 às margens dos rios Tibagi e Imbaú, e o nome Reserva surgiu por volta de 1845 em referência às terras preservadas dos indígenas Kaingang chamadas na época de \"Reserva dos Silvícolas\".",
+    "pendencias": [
+      "Pesquisa insuficiente para fechar o município: dos cinco candidatos recebidos, quatro foram descartados por tratarem de outras localidades homônimas (Reserva Extrativista Auatí-Paraná no Amazonas, Reserva Indígena do Ocoy em São Miguel do Iguaçu e Reserva Natural Salto Morato em Guaraqueçaba), restando apenas 1 trabalho aproveitável (IBGE, s.d.)."
+    ],
+    "pergunta_estudo": "De que maneira a existência de terras dos indígenas Kaingang mencionadas pelo IBGE deu origem ao próprio nome do município de Reserva?",
+    "territorio_conferido": "Campos Gerais",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Reserva (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "cu": "Uso apenas para leitura escolar e contextualização histórica sobre a presença indígena Kaingang, sem visitação livre a áreas indígenas.",
+        "escopo": "municipio",
+        "l": "Povos indígenas",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Por volta de 1840, José Mariano de Marins e, depois, José Florentino de Sá Bittencourt estabeleceram-se em terras às margens do rio Tibagi e nas nascentes do rio Imbaú. Em 1845, ao saber que terras vizinhas intocadas pertenciam aos indígenas Kaingang — chamadas então de Reserva dos Silvícolas —, originou-se o nome da localidade, elevada a distrito em 1906 e a município em 1921.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reserva.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Reserva do Iguaçu",
+    "leitura_cidade": "Segundo o histórico do IBGE, Reserva do Iguaçu formou-se entre matas e campos desmembrados de Pinhão e Guarapuava, em meio a confrontos com grupos indígenas que motivaram a construção de casas de pedra e à devoção ligada à capela de Nossa Senhora Aparecida fundada por um tropeiro em 1875. Já a pesquisa de Vitor Hugo Zanette e colaboradores (2017) analisa seis regiões de Floresta Ombrófila Mista do Paraná, das quais Reserva do Iguaçu faz parte, para estimar a biomassa aérea e os estoques de carbono em florestas em regeneração; há ainda registro da dissertação de Marilene Aparecida Soares Uchak Raimondo (2017) sobre resistência quilombola no espaço escolar municipal, cujo resumo disponível requer complementação.",
+    "pendencias": [
+      "Estas áreas estão localizadas nos municípios de Araucária, Boa Ventura de São Roque, Castro, Coronel Vivida, General Carneiro e Reserva do Iguaçu.",
+      "Pesquisa insuficiente com resumos completos: apenas 1 trabalho possui escopo municipal e resumo completo (IBGE, s.d.), 1 trabalho é regional/estadual (Zanette et al., 2017) e 1 trabalho municipal (Raimondo, 2017) traz apenas a identificação institucional no campo resumo, exigindo consulta ao texto integral."
+    ],
+    "pergunta_estudo": "O que as antigas casas de pedra e a história do tropeiro junto ao rio Reserva registradas pelo IBGE revelam sobre o passado tropeiro e os conflitos territoriais na região de Reserva do Iguaçu?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Reserva do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Caminho das Tropas",
+        "nc": false,
+        "p": "A",
+        "pt": "Margens do Rio Reserva (cachoeira de 25 metros e antigas casas de pedra)",
+        "s": "pronto",
+        "tx": "Desmembrado de Pinhão e Guarapuava, o território de Reserva do Iguaçu teve ocupação marcada por lutas contínuas entre desbravadores e povos indígenas, levando à construção de casas de pedra com paredes de quase um metro de espessura para defesa. Em 1875, um tropeiro vindo do Rio Grande do Sul salvou-se de um acidente na travessia do rio Reserva próximo a uma cachoeira de 25 metros e doou recursos para erguer uma capela dedicada a Nossa Senhora Aparecida.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reservadoiguacu.pdf"
+      },
+      {
+        "cr": "Vitor Hugo Zanette, Sonia Maria Kurchaidt, Letícia Camargo, Luciano Farinha Watzlawick. AJUSTE DE MODELOS DE REGRESSÃO PARA A ESTIMATIVA DA BIOMASSA AÉREA PARA SEIS REGIÕES DO ESTADO DO PARANÁ (2017). Enciclopédia Biosfera.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Estas áreas estão localizadas nos municípios de Araucária, Boa Ventura de São Roque, Castro, Coronel Vivida, General Carneiro e Reserva do Iguaçu.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Seis regiões do Estado do Paraná (Floresta Ombrófila Mista)",
+        "s": "pronto",
+        "tx": "O artigo ajusta e seleciona modelos matemáticos para estimar a biomassa aérea e compreender estoques de carbono em fragmentos de Floresta Ombrófila Mista em processo de regeneração após diferentes manejos. A amostragem utilizou 382 árvores distribuídas por seis municípios paranaenses, entre eles Reserva do Iguaçu.",
+        "u": "https://doi.org/10.18677/encibio_2017b3"
+      },
+      {
+        "cr": "Raimondo, Marilene Aparecida Soares Uchak. As implicações do processo de resistência quilombola no espaço escolar no município de Reserva do Iguaçu (2017). UNICENTRO.",
+        "cu": "Uso apenas para leitura escolar e contextualização histórica sem visitação livre a comunidades quilombolas.",
+        "escopo": "municipio",
+        "l": "Memória negra",
+        "nc": false,
+        "p": "C",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156258"
+      }
+    ]
+  },
+  {
+    "cidade": "Rio Branco do Sul",
+    "leitura_cidade": "As pesquisas de Talita Ketlyn Costa Cabral (2018), Alberto Pio Fiori (1992) e o histórico do IBGE permitem olhar Rio Branco do Sul desde suas origens mineradoras até desafios educacionais e formações geológicas. Enquanto o IBGE relata o surgimento do povoado em arraiais auríferos por volta de 1790 como Nossa Senhora do Amparo de Vutuverava, Cabral investiga a situação escolar e familiar de adolescentes em medidas socioeducativas no município, e Fiori estuda a tectônica e a estratigrafia do Grupo Açungui na região de Rio Branco do Sul.",
+    "pendencias": [
+      "This paper brings to light the results obtained through new geological studies of the Açungui Group in the Rio Branco do Sul region, State of Paraná.",
+      "O candidato de Antonio Dunaiski e colaboradores (2014) apresenta apenas o título repetido no campo resumo, motivo pelo qual foram priorizados os três trabalhos com resumo descritivo completo."
+    ],
+    "pergunta_estudo": "Como a história de ocupação iniciada nos garimpos de ouro descrita pelo IBGE se conecta às rochas do Grupo Açungui estudadas na região por Fiori (1992)?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Cabral, Talita Ketlyn Costa. Adolescentes em conflito com a lei: um olhar sobre o processo de execução de medida socioeducativa no município de Rio Branco do Sul - Paraná (2018). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa questões de gênero e educacionais na execução de medidas socioeducativas em meio aberto para adolescentes no município de Rio Branco do Sul. O estudo mapeia infrações, identifica a situação escolar dos jovens à época do ato infracional, avalia medidas protetivas e examina a participação de familiares como responsáveis legais.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/3322"
+      },
+      {
+        "cr": "IBGE. Rio Branco do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Antiga Freguesia de Nossa Senhora do Amparo de Vutuverava (sede municipal)",
+        "s": "pronto",
+        "tx": "A origem de Rio Branco do Sul remonta a arraiais de mineração de ouro formados durante o povoamento dos Campos Gerais de Curitiba por bandeirantes, vicentistas e portugueses por volta de 1660. O povoado surgiu efetivamente cerca de 1790 como Nossa Senhora do Amparo de Vutuverava, tornando-se freguesia em Curitiba após 1853 e tendo sua sede transferida em 1861.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobrancodosul.pdf"
+      },
+      {
+        "cr": "Alberto Pio Fiori. Tectônica e estratigrafia do Grupo Açungui, PR (1992). Boletim IG-USP Série Científica.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "C",
+        "prova": "This paper brings to light the results obtained through new geological studies of the Açungui Group in the Rio Branco do Sul region, State of Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região de Rio Branco do Sul (Grupo Açungui, PR)",
+        "s": "pronto",
+        "tx": "O artigo apresenta estudos geológicos sobre o Grupo Açungui na região de Rio Branco do Sul, reconhecendo três sistemas de deformação: Cavalgamento Açungui, Dobramento Apiaí e Transcorrente da Lancinha. Mostra ainda que o Grupo Açungui compõe-se de conjuntos litológicos delimitados por falhas de cavalgamento com organização interna própria.",
+        "u": "https://revistas.usp.br/bigsc/pt_BR/article/view/45114"
+      }
+    ]
+  },
+  {
+    "cidade": "Roncador",
+    "leitura_cidade": "De acordo com o histórico do IBGE, Roncador originou-se por volta de 1920 em um acampamento da comissão que demarcou a estrada entre o Paraná e o Mato Grosso, recebendo famílias pioneiras a partir de 1923 e contando com as primeiras escolas em 1944 e 1952 (esta aberta por irmãs descendentes de ucranianos). Já a pesquisa agronômica de João Tavares Bueno (1986) avaliou ensaios regionais do estado do Paraná com cultivares de algodoeiro em seis municípios, conjunto do qual Roncador fez parte na safra 1983/84.",
+    "pendencias": [
+      "Sementes de 5 cultivares (IAC-17, IAC-19, IAC-20, PR 349.79 e Paraná-1), produzidas em 6 municípios do Estado do Paraná (Assai, Cambará, Colorado, Ibiporã, Londrina e Roncador), safra 1983/84, foram submetidas ao teste do papel de filtro para determinação da porcentagem de fungos associados.",
+      "Pesquisa insuficiente para fechar o nível principal ou regional: há apenas 1 trabalho de escopo municipal (IBGE, s.d.) e 1 trabalho estadual/regional que cita Roncador entre seis municípios de ensaios de algodão (Bueno, 1986)."
+    ],
+    "pergunta_estudo": "Qual foi o papel da abertura da estrada Paraná-Mato Grosso e da mobilização comunitária pela escola na formação inicial de Roncador descrita pelo IBGE?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Roncador (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal de Roncador (antigo acampamento da estrada Paraná-Mato Grosso)",
+        "s": "pronto",
+        "tx": "Formado a partir de um acampamento de 1920 para demarcar a estrada entre Paraná e Mato Grosso, Roncador começou a ser colonizado em 1923 com as famílias de João Mariano e Jorge Rodrigues Monteiro, recebendo depois famílias como Mendes, Kovalek e Vogivoda. Após a estrada de carroças de 1927 e a nomeação dos primeiros professores Paulo Schner e Verônica Zola (1944), as Irmãs Servas da Imaculada Virgem Maria (descendentes de ucranianos de Prudentópolis) abriram uma escola em 1952 com ajuda da população.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/roncador.pdf"
+      },
+      {
+        "cr": "Bueno, João Tavares. Influência de genótipo e local de produção na incidência de fungos em sementes de algodoeiro (Gossypium hirsutum) no Estado do Paraná (1986). USP.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Sementes de 5 cultivares (IAC-17, IAC-19, IAC-20, PR 349.79 e Paraná-1), produzidas em 6 municípios do Estado do Paraná (Assai, Cambará, Colorado, Ibiporã, Londrina e Roncador), safra 1983/84, foram submetidas ao teste do papel de filtro para determinação da porcentagem de fungos associados.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Seis municípios produtores de algodão em Ensaios Regionais no Estado do Paraná",
+        "s": "pronto",
+        "tx": "O estudo determinou a incidência de fungos em sementes de cinco cultivares de algodoeiro oriundas de Ensaios Regionais do Instituto Agronômico do Paraná nas safras 1983/84 e 1984/85 em seis municípios paranaenses, incluindo Roncador. Foram identificados fungos como Alternaria tenuis, Colletotrichum gossypii, Fusarium spp. e Penicillium spp., com variações significativas entre cultivares e locais.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_71b668b21b38943f9f7f207d384db923"
+      }
+    ]
+  },
+  {
+    "cidade": "Salgado Filho",
+    "leitura_cidade": "As pesquisas de Ketlyn Lucyani Olenka (2015) e o histórico do IBGE mostram Salgado Filho desde sua colonização pela firma Erechim — cujo gerente Adolfo Spessato propôs o nome em homenagem ao senador Salgado Filho — até seu destaque no sudoeste paranaense na produção de vinhos tintos de mesa. Complementarmente, segundo a pesquisa de Fábio Marcelo Ebert (2025), o conjunto formado por Enéas Marques, Marmeleiro e Salgado Filho, no sudoeste do Paraná, registrou 16,48% de prevalência de insegurança alimentar associada a fatores socioeconômicos e de qualidade de vida.",
+    "pendencias": [
+      "This study aimed to investigate the prevalence of food insecurity and its association with sociodemographic factors and quality of life in three municipalities in southwestern Paraná: Enéas Marques, Marmeleiro, and Salgado Filho."
+    ],
+    "pergunta_estudo": "Como a herança da colonização vinda do Rio Grande do Sul registrada pelo IBGE se relaciona com a produção de vinhos tintos de mesa que destaca Salgado Filho no sudoeste do Paraná segundo Olenka (2015)?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Olenka, Ketlyn Lucyani. Perfil descritivo otimizado, aceitação e parâmetros físico-químicos de vinhos tintos de mesa (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Agroindústria vinícola de Salgado Filho",
+        "s": "pronto",
+        "tx": "A pesquisa aponta Salgado Filho como a cidade que se destaca no sudoeste do Paraná na produção de vinhos tintos de mesa, ressaltando a escassez de estudos prévios sobre suas características. O trabalho aplica o Perfil Descritivo Otimizado e análises físico-químicas e sensoriais para qualificar os processos de fabricação e fortalecer o desenvolvimento agroindustrial.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_412385cbf8f4dd48a358b1bf3ce485b3"
+      },
+      {
+        "cr": "IBGE. Salgado Filho (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Sede de Salgado Filho e antigos distritos desmembrados de Barracão",
+        "s": "pronto",
+        "tx": "O desenvolvimento de Salgado Filho foi impulsionado pela firma colonizadora Erechim, com atuação de Adolfo Spessato, que homenageou o senador gaúcho Salgado Filho na escolha do nome. Criado como distrito de Barracão em 1955, tornou-se município em 1963 (instalado em 1964) com os distritos de Salgado Filho, São Sebastião da Bela Vista e Tiradentes, recebendo depois Flor da Serra.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/salgadofilho.pdf"
+      },
+      {
+        "cr": "Ebert, Fábio Marcelo. Insegurança alimentar e qualidade de vida em municípios do Sudoeste do Paraná: um estudo transversal (2025). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "C",
+        "prova": "This study aimed to investigate the prevalence of food insecurity and its association with sociodemographic factors and quality of life in three municipalities in southwestern Paraná: Enéas Marques, Marmeleiro, and Salgado Filho.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Três municípios do Sudoeste do Paraná (Enéas Marques, Marmeleiro e Salgado Filho)",
+        "s": "pronto",
+        "tx": "O estudo transversal entrevistou 369 pessoas em três municípios do sudoeste paranaense — Enéas Marques, Marmeleiro e Salgado Filho — usando a Escala Brasileira de Insegurança Alimentar e o WHOQOL-BREF. Encontrou prevalência de 16,48% de insegurança alimentar, associada a gênero feminino, baixa renda, saneamento inadequado, histórico de depressão e menor qualidade de vida.",
+        "u": "https://tede.unioeste.br/handle/tede/8054"
+      }
+    ]
+  },
+  {
+    "cidade": "Santa Isabel do Ivaí",
+    "leitura_cidade": "Os estudos de Márcio José de Almeida e colaboradores (2011), Maria Elisa Vicentini (2024) e o histórico do IBGE revelam diferentes facetas de Santa Isabel do Ivaí no vale do Ivaí. Enquanto o IBGE registra a fundação do município pela Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí entre 1948 e 1954, Almeida et al. analisam a epidemia de toxoplasmose de 2002 ligada à contaminação de um reservatório de água, e Vicentini estuda em área comercial do município o aproveitamento de resíduos da lavoura de abacaxi para etanol.",
+    "pendencias": [],
+    "pergunta_estudo": "O que o grande surto de toxoplasmose em 2002 analisado por Almeida e colaboradores (2011) ensina sobre os cuidados sanitários com reservatórios de água e políticas públicas em Santa Isabel do Ivaí?",
+    "territorio_conferido": "Encontro das Águas e Biomas",
+    "trabalhos": [
+      {
+        "cr": "Márcio José de Almeida, Luzia Helena Herrmann de Oliveira, Roberta Lemos Freire, Italmar Teodorico Navarro. Aspectos sociopolíticos da epidemia de toxoplasmose em Santa Isabel do Ivaí (PR) (2011). Ciência & Saúde Coletiva.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": true,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa a epidemia de toxoplasmose ocorrida em 2002 em Santa Isabel do Ivaí, que somou 426 pessoas com sorologia reativa (IgM) e foi considerada o maior surto já relatado no mundo, causado pela contaminação de um reservatório de água. Com base em documentos e entrevistas, o estudo identifica ações sanitárias adotadas e conflitos políticos durante e após a crise.",
+        "u": "https://doi.org/10.1590/s1413-81232011000700071"
+      },
+      {
+        "cr": "Vicentini, Maria Elisa. Biomassa de resíduos da lavoura de abacaxi para produção de biocombustíveis no noroeste do Paraná (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Área comercial de lavoura de abacaxi em Santa Isabel do Ivaí",
+        "s": "pronto",
+        "tx": "O experimento foi conduzido em uma área comercial de Santa Isabel do Ivaí, em solo Argissolo Vermelho distrófico de textura arenosa sob clima subtropical úmido. A pesquisa avaliou o potencial de biomassa residual da lavoura de abacaxi sob diferentes doses de adubação com nitrogênio e potássio como matéria-prima alternativa para produção de etanol.",
+        "u": "https://repositorio.uel.br/items/51d8cbc2-8148-44bd-b901-8ed654bbe45a"
+      },
+      {
+        "cr": "IBGE. Santa Isabel do Ivaí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Sede municipal de Santa Isabel do Ivaí (vale do Ivaí)",
+        "s": "pronto",
+        "tx": "Entre 1948 e 1950, um grupo formado por Tarquínio Marques Ferreira, Gustavo Brigadão, Pascoal Pucci e Dalmiro O. Carneiro criou a Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí para povoar o vale do Ivaí, impulsionada pelo crescimento de Paranavaí. O povoado tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 253, de 1954.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santaisabeldoivai.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São João",
+    "leitura_cidade": "As pesquisas de Roseli Teresinha Lorenzett Faria (2022), Deniz Maria Batistus (2024) e o histórico do IBGE abordam a formação, as disputas de divisas e a educação do campo em São João. O IBGE relata que os primeiros povoadores abriram estrada para Chopinzinho em 1925 e que o município foi desmembrado de Chopinzinho em 1960; Faria investiga o litígio territorial entre os dois municípios sobre a comunidade Alto Mirim, enquanto Batistus analisa o ensino remoto na Escola Estadual do Campo Dois Irmãos durante a pandemia.",
+    "pendencias": [
+      "Dois candidatos acadêmicos foram descartados por tratarem de outros lugares e temas: Oliveira (2024) aborda a Catedral São João Bosco em Ji-Paraná (RO) e Eurich (2019) trata do monge São João Maria e dos Kaingang na Vila da Pitanga (PR)."
+    ],
+    "pergunta_estudo": "Como a antiga ligação histórica com Chopinzinho descrita pelo IBGE ajuda a entender o litígio territorial pela comunidade Alto Mirim estudado por Faria (2022) em São João?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Faria , Roseli Teresinha Lorenzett. Litígio territorial entre os municípios de São João e Chopinzinho, sudoeste do Paraná (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade Alto Mirim (área de litígio entre São João e Chopinzinho)",
+        "s": "pronto",
+        "tx": "A investigação analisa o conflito decorrente da demarcação de limites entre os municípios de São João e Chopinzinho, no sudoeste do Paraná, ambos em disputa judicial pela posse do território habitado pela comunidade Alto Mirim. Por meio de pesquisa qualitativa, documentos públicos e visão dos moradores, busca compreender as razões da divergência e os impactos na identidade comunitária.",
+        "u": "https://tede.unioeste.br/handle/tede/5855"
+      },
+      {
+        "cr": "Deniz Maria Batistus. The offer of remote teaching and the presence/absence of teacher mediation: a study on State Field High School Professor Celly Tereza Grezzana - Chopinzinho/Pr and State Field Junior High Dois Irmãos - São João/Pr - (2020 -2021) (2024). Biblioteca Digital de Teses e Dissertações da UNIOESTE (Universidade Estadual do Oeste do Paraná).",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": true,
+        "p": "B",
+        "pt": "Colégio Estadual do Campo Dois Irmãos (distrito de Dois Irmãos, São João)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a oferta do ensino remoto durante o período pandêmico (2020-2021) e a ausência e necessidade da mediação docente nos processos de ensino-aprendizagem por meio de atividades impressas e recursos on-line. O estudo foca escolas públicas do campo da rede estadual, entre elas o Colégio Estadual do Campo Dois Irmãos, em São João/PR, além de uma unidade em Chopinzinho/PR.",
+        "u": "https://tede.unioeste.br/handle/tede/7625"
+      },
+      {
+        "cr": "IBGE. São João (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "C",
+        "pt": "Rio São João e distritos de São João, Dois Irmãos, Nova Lourdes e Vila Paraíso",
+        "s": "pronto",
+        "tx": "Em 1925, os primeiros povoadores João Vieira dos Santos, Francisco Felix e Fabrício Marcondes abriram estrada ligando a localidade a Chopinzinho, construindo as primeiras casas de pau a pique ou madeira lascada em meio à mata virgem. Elevado a município em 1960 (instalado em 1961) com nome herdado do rio São João, o território desmembrou-se de Chopinzinho e passou a reunir os distritos de São João, Dois Irmãos, Nova Lourdes e Vila Paraíso.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoao.pdf"
+      }
+    ]
+  }
+]

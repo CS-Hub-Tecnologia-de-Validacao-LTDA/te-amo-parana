@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Quatro Pontes",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "Rancho Alegre D'Oeste",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Goioerê"
+  },
+  {
+    "cidade": "Ribeirão do Pinhal",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Jacarezinho"
+  },
+  {
+    "cidade": "Rio Bonito do Iguaçu",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Sabáudia",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Santa Amélia",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Cornélio Procópio"
+  },
+  {
+    "cidade": "Santo Antônio do Caiuá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "São João do Caiuá",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "São João do Triunfo",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Ponta Grossa"
+  },
+  {
+    "cidade": "São José da Boa Vista",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Wenceslau Braz"
+  },
+  {
+    "cidade": "Sertanópolis",
+    "eixo": 5,
+    "territorio": "Norte do Paraná",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Londrina"
+  },
+  {
+    "cidade": "Tamboara",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  }
+]

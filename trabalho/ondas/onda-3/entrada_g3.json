@@ -1,0 +1,98 @@
+[
+  {
+    "cidade": "Tijucas do Sul",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": true,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Turvo",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": true,
+    "nre": "Guarapuava"
+  },
+  {
+    "cidade": "Alto Paraná",
+    "eixo": 8,
+    "territorio": "Águas do Arenito Caiuá",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Paranavaí"
+  },
+  {
+    "cidade": "Antônio Olinto",
+    "eixo": 4,
+    "territorio": "Sul do Paraná",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "União da Vitória"
+  },
+  {
+    "cidade": "Bom Sucesso",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Bom Sucesso do Sul",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Pato Branco"
+  },
+  {
+    "cidade": "Cambira",
+    "eixo": 9,
+    "territorio": "Vale do Ivaí",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Apucarana"
+  },
+  {
+    "cidade": "Cândido de Abreu",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ivaiporã"
+  },
+  {
+    "cidade": "Cantagalo",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Conselheiro Mairinck",
+    "eixo": 5,
+    "territorio": "Norte Pioneiro",
+    "regiao_intermediaria_ibge": "Londrina",
+    "mapa_turismo_2026": false,
+    "nre": "Ibaiti"
+  },
+  {
+    "cidade": "Corumbataí do Sul",
+    "eixo": 3,
+    "territorio": "Ecoaventuras, Histórias e Sabores",
+    "regiao_intermediaria_ibge": "Maringá",
+    "mapa_turismo_2026": false,
+    "nre": "Campo Mourão"
+  },
+  {
+    "cidade": "Diamante D'Oeste",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "NRE Toledo"
+  }
+]
