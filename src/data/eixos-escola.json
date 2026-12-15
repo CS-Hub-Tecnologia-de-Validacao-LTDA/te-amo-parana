@@ -17092,7 +17092,8 @@
         "cu": "Trata de conflitos de moradia e da saída de ribeirinhos das ilhas: tema sensível, apresentar com cuidado.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 8",
@@ -17437,7 +17438,7 @@
       {
         "e": "Eixo 8",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Museu de Paleontologia",
         "s": "pronto",
         "cr": "Everton Fernando Alves; Vinícius Silva Guizellini; Ana Paula Vidotti. Aspectos históricos dos achados do Bone bed de pterossauros do Grupo Caiuá, neocretáceo da bacia Bauru, em Cruzeiro do Oeste – Paraná (2019). Revista Geomae (UNESPAR, Campo Mourão), v. 10, n. 2, p. 49-62.",
@@ -17460,7 +17461,8 @@
         "nc": false,
         "tx": "O trabalho propõe o projeto de um novo museu que reúna a história da cidade e os fósseis locais. Registra que o Museu Dr. Carlos dos Anjos, conhecido como Velha Casa, e o Museu Paleontológico têm pouco espaço, e que o museu paleontológico funciona no antigo prédio do Fórum. Também resume a história do município, instalado em 17 de novembro de 1955, depois de se separar de Campo Mourão.",
         "cu": "Trabalho de graduação: é um anteprojeto, não um museu construído.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       }
     ],
     "Diamante do Norte": [
@@ -17509,7 +17511,8 @@
         "cu": "Trabalho de graduação. A origem do nome é informada por Oliveira e Silva, sem fonte documental indicada no trecho lido.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "s": "pronto",
@@ -17538,7 +17541,8 @@
         "tx": "O documento registra que o distrito de Arapuã foi criado pela lei estadual nº 5528, de 20 de fevereiro de 1967, dentro de Ivaiporã. Pela lei estadual nº 11219, de 8 de dezembro de 1995, virou município, instalado em 1º de janeiro de 1997. O gentílico é arapuense.",
         "cu": "O documento não conta a origem do povoado. Grafa a sede antiga como 'Arapuá', diferente do nome do município.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -17728,7 +17732,8 @@
         "tx": "O documento registra que Godoy Moreira foi criado como distrito pela lei estadual nº 6915, de 1977. Em 1989 foi desmembrado de São João do Ivaí e elevado a município, instalado em 1º de janeiro de 1990. O gentílico é godoense.",
         "cu": "O documento não conta a origem do povoado nem do nome. Também grafa o município de origem de dois jeitos ('São João do Avaí' e 'São João do Ivaí').",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -17833,7 +17838,8 @@
         "nc": false,
         "tx": "O histórico conta que os irmãos Barbosa Ferraz compraram a Fazenda Ubá em 1929, entre os rios Ivaí e Corumbataí. Em 1950, José Caetano Marques comprou terras da sociedade Ubá e fundou o povoado, com o nome de sua mãe, Lídia Marques. O distrito foi criado como Ubá do Sul em 1962, recebeu o nome Lidianópolis em 1979 e virou município em 1990, com instalação em 1993.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -18813,7 +18819,8 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Rede urbana de Maringá (Paranavaí, Nova Esperança e Nova Aliança do Ivaí)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 8",
@@ -18839,7 +18846,8 @@
         "nc": false,
         "tx": "O documento conta que as primeiras famílias chegaram em 1947. O povoado se chamou Suruquá, por ficar às margens do rio de mesmo nome, e depois Guaritã, pela madeira abundante com esse nome. Foi distrito de Paraíso do Norte em 1956, virou município em 1960 e foi instalado em 1961.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Querência do Norte": [
@@ -18898,7 +18906,8 @@
         "nc": false,
         "tx": "O documento conta que, em meados de 1950, a Companhia Colonizadora Brasil-Paraná Loteamentos começou a vender lotes e formou o povoado. Os primeiros moradores vieram sobretudo do Rio Grande do Sul, e \"querência\" é gíria gaúcha para lugar querido. Querência do Norte virou distrito de Paranavaí em 1953 e município em 1954. Hoje tem os distritos de Icatu e Porto Brasílio.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Santa Cruz de Monte Castelo": [
@@ -18927,7 +18936,8 @@
         "tx": "O documento conta que, até 1950, as terras eram do Governo do Estado e faziam parte de Paranavaí. Em 1951, foi criada a Companhia Comercial e Colonizadora Santa Cruz, que dividiu e vendeu os lotes. As primeiras famílias chegaram em dezembro de 1951 e construíram casas de madeira. O núcleo virou município em 1954 e tem também o distrito de Santa Esmeralda, criado em 1980.",
         "cu": "O IBGE grafa o nome como \"Santa Cruz do Monte Castelo\"; o nome oficial usado em outras fontes é \"Santa Cruz de Monte Castelo\".",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -18986,7 +18996,8 @@
         "tx": "O documento conta que, em 1944, o engenheiro Silas Pioli recebeu do Estado 2.000 hectares às margens do rio Ivaí para a Fazenda São Carlos do Ivaí, que depois loteou. Por volta de 1950 chegaram os compradores de lotes, junto com antigos posseiros, e em 1951 foram abertas a primeira rua e cerca de seis casas de madeira. São Carlos do Ivaí virou município em 1956 e ganhou o distrito de Porto São Carlos em 1964.",
         "cu": "O próprio texto do IBGE traz duas datas diferentes para a criação do distrito (1953, ligado a Paranavaí, e 1954, ligado a Tamboara).",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Altônia": [
@@ -19062,7 +19073,8 @@
         "tx": "O documento conta que o povoado surgiu em 1953, por iniciativa da Companhia Byington de Colonização, com moradores vindos de Minas Gerais e do Nordeste. A venda de lotes rurais de até 10 alqueires por família ajudou o empreendimento. Altônia foi criada como distrito de Xambrê em 1964 e elevada a município em 1966. Em 1981, o distrito de São Jorge se separou e virou o município de São Jorge do Patrocínio.",
         "cu": "O IBGE informa que o texto se baseia no site da prefeitura, consultado em 2013.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "São Jorge do Patrocínio": [
@@ -19122,7 +19134,8 @@
         "tx": "O documento conta que os primeiros moradores chegaram no início dos anos 1960, vindos de regiões cafeeiras do Paraná e de outros estados. A área foi loteada pela companhia Byington em pequenos lotes rurais às margens do rio Paraná. Os pioneiros eram cafeicultores, e hoje muitos diversificam com a sericicultura. Um trabalho comunitário ligado à paróquia Imaculada Conceição levou à emancipação de Altônia em 1981.",
         "cu": "O IBGE escreve \"Byngton\"; outras fontes usam \"Byington\".",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -19181,7 +19194,8 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Noroeste do Paraná (Cianorte, Rondon e São Tomé)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 8",
@@ -19212,7 +19226,8 @@
         "tx": "O documento conta que Rondon foi fundada por Leôncio de Oliveira Cunha, proprietário de uma gleba, com os primeiros alicerces em 1945. O nome homenageia o marechal Rondon, de quem o fundador foi soldado e amigo. O povoado virou município em 1954, desmembrado de Peabiru, sem passar antes por distrito. Cidade Gaúcha, Guaporema e Indianópolis nasceram de distritos de Rondon.",
         "cu": "O IBGE escreve o nome do marechal como \"Mariano da Silva Rondon\". Não confundir Rondon com Marechal Cândido Rondon, no oeste do estado.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "São Tomé": [
@@ -19292,7 +19307,8 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "recorte": "Noroeste do Paraná (Cianorte, Rondon e São Tomé)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 8",
@@ -20087,7 +20103,8 @@
         "nc": false,
         "tx": "O registro do IBGE destaca que Jussara foi um dos patrimônios fundados pela Companhia de Terras Norte do Paraná, passando de distrito criado em abril de 1955 a município autônomo já em julho do mesmo ano, desmembrado de Engenheiro Beltrão. O topônimo surgiu em 1952 como homenagem dos fundadores à miss Brasil Jussara Marques.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -20379,7 +20396,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que Rio Branco do Ivaí foi elevado à categoria de município pela lei estadual nº 11.258, de 21 de dezembro de 1995, desmembrado de Grandes Rios e Rosário do Ivaí. O município foi instalado em 1º de janeiro de 1997 e permanece constituído apenas pelo distrito sede.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -20658,7 +20676,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "recorte": "Anahy e Alto Paraíso (PR)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 8",
@@ -20671,7 +20690,8 @@
         "nc": false,
         "tx": "O documento do IBGE narra que a ocupação da antiga Vila Alta começou por volta de 1960 com a colonização da Gleba Vila Alta pela COBRINCO, impulsionada pela cultura do café e pelo extrativismo madeireiro antes da expansão da pecuária bovina. Desmembrado de Umuarama em 1990 e instalado em 1993, o município teve sua denominação alterada de Vila Alta para Alto Paraíso em 2004.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Araruna": [
@@ -21596,7 +21616,8 @@
         "nc": false,
         "tx": "Entre 1948 e 1950, um grupo formado por Tarquínio Marques Ferreira, Gustavo Brigadão, Pascoal Pucci e Dalmiro O. Carneiro criou a Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí para povoar o vale do Ivaí, impulsionada pelo crescimento de Paranavaí. O povoado tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 253, de 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -21839,7 +21860,8 @@
         "tx": "A dissertação emprega a cartografia e a semiologia gráfica para analisar os aspectos físicos e as dinâmicas espaciais do território de Cambira, visando propor um Zoneamento Municipal. Sant'ana combinou dados primários, secundários, trabalho de campo e imagens de satélite para elaborar cartas de análise e de síntese, fornecendo subsídios para o conhecimento e ordenamento do território pelo município.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 9",
@@ -21853,7 +21875,8 @@
         "tx": "O artigo analisa as interações espaciais das pequenas cidades na rede urbana tendo Cambira, no norte do Paraná, como foco principal. Com base em dados dos censos demográficos de 2000 e 2010 e no levantamento de linhas de ônibus intermunicipais, os autores investigam os deslocamentos pendulares para trabalho e estudo, indicando que a localização geográfica ajudou a frear a perda populacional do município.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 9",
@@ -21866,7 +21889,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, a ocupação definitiva iniciou-se por volta de 1942 com o loteamento da Companhia de Terras Norte do Paraná e a abertura de picadões a partir de Apucarana. Os pioneiros Cecílio Nakad, Geraldo Marcato e Júlio Sapatini adquiriram terras para a futura vila de Cambira, nome originário de um cipó abundante na região. Em 1953 foi criado o distrito de São José do Cambira, subordinado a Apucarana.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Cândido de Abreu": [
@@ -22771,7 +22795,8 @@
         "tx": "O estudo transversal estimou a prevalência de anticorpos para hepatite C (anti-VHC) em Tamboara, município do noroeste do Paraná com elevada taxa acumulada de detecção do vírus. Foram testados 816 moradores (17,87% da população), encontrando-se prevalência de 4,28%, com média de idade mais elevada entre os casos positivos e associação estatística com história familiar de hepatite.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 8",
@@ -22784,7 +22809,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, Tamboara começou a ser colonizada em abril de 1947 pela Sociedade Técnica e Colonizadora Engenheiro Beltrão Ltda., no então distrito de Paranavaí, atraindo colonos paulistas, mineiros, baianos e catarinenses voltados sobretudo à cafeicultura. O povoado passou a distrito em 1953 e tornou-se município autônomo em 1954, recebendo denominação de origem tupi.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -22876,7 +22902,7 @@
       {
         "e": "Eixo 8",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Bairro Concórdia em Tuneiras do Oeste",
         "s": "pronto",
         "cr": "Chies, Cláudia. Ciclo econômico e espaço transformado : os trabalhadores do café no bairro Concórdia em Tuneiras do Oeste - PR (2007). UEM.",
@@ -22913,7 +22939,8 @@
         "nc": false,
         "tx": "O levantamento do IBGE registra que Tuneiras foi criado como distrito de Cruzeiro do Oeste em 24 de abril de 1955 e elevado a município de Tuneiras do Oeste pela lei estadual nº 4245, de 25 de julho de 1960, com instalação em 15 de novembro de 1961. Posteriormente, foram criados e anexados ao município os distritos de Aparecida d'Oeste (1961) e Marabá (1962), formando a divisão em três distritos registrada até 2007.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -22959,7 +22986,8 @@
         "escopo": "regiao",
         "recorte": "Noroeste do Paraná, microrregião de Umuarama (Altônia, Esperança Nova, Pérola, São Jorge do Patrocínio e Xambrê)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -22972,7 +23000,8 @@
         "nc": false,
         "tx": "O documento do IBGE relata que, até 1629, a região de Xambrê integrava a redução espanhola de Ciudad Real del Guira, destruída por bandeirantes paulistas sob comando de Antônio Raposo Tavares. Por volta de 1950, a companhia Byington de colonização Ltda. adquiriu as terras e iniciou a venda de lotes, formando o povoado de Xambrê, elevado a distrito em 1955 e a município autônomo em 1960; o nome homenageia o cacique caingang Jambrê, influente no Vale do Piquiri.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Andirá": [
@@ -23558,7 +23587,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, no antigo território de Araruva formou-se por volta de 1928 o Bairro dos Mirandas, seguido pelo núcleo de Lagoa Bonita em 1930 e, na área da atual sede, pela localidade de Munhoz da Rocha, com o pioneiro Donato José dos Santos e os primeiros comerciantes. Em 1954, o colonizador Jamil Assad Jamus lançou no local o empreendimento imobiliário Cidade Mauá.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -23588,7 +23618,8 @@
         "escopo": "regiao",
         "recorte": "Mesorregião Norte Central do Paraná",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -23727,7 +23758,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Vale do Ivaí (recorte regional com citação a Novo Itacolomi)"
+        "recorte": "Vale do Ivaí (recorte regional com citação a Novo Itacolomi)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 9",
@@ -23740,7 +23772,8 @@
         "nc": false,
         "tx": "O histórico relata que Adelino de Mello Franco soube das terras da região por um marinheiro polonês e, a partir de maio de 1947, articulou a vinda de compradores de Bom Jardim de Minas, que adquiriram lotes por indicação obtida em Mandaguari. Em agosto de 1947 chegou Cabral Ribeiro Franco e, no ano seguinte, novas terras foram compradas em sociedade, radicando-se inicialmente a família de Francisco Ribeiro Franco. Em 1952, os moradores ergueram um cruzeiro e construíram uma igreja no ponto onde se encontra a atual Matriz de Novo Itacolomi.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -23755,7 +23788,8 @@
         "escopo": "regiao",
         "recorte": "Mesorregião Norte Central Paranaense (Microrregiões de Apucarana, Maringá e Londrina)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Pitangueiras": [
@@ -24021,7 +24055,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que o distrito de Brasilândia foi criado pela lei estadual nº 1, de 15 de janeiro de 1965, subordinado a Alto Piquiri. Pela lei estadual nº 9351, de 23 de agosto de 1990, foi desmembrado de Alto Piquiri e elevado à categoria de município com a denominação de Brasilândia do Sul.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24080,7 +24115,8 @@
         "nc": false,
         "tx": "De acordo com o IBGE, o distrito foi criado com o nome de Boa Esperança pela lei estadual nº 5903, de 3 de janeiro de 1969, subordinado a Pérola. A elevação à categoria de município, já com o nome de Esperança Nova, ocorreu pela lei estadual nº 11259, de 21 de dezembro de 1995, com instalação em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24110,7 +24146,8 @@
         "nc": false,
         "tx": "O IBGE narra que por volta de 1952 pioneiros abriram picadas na mata ao longo da estrada entre Maringá e Guaíra, instalando serraria cuja madeira era escoada pelo rio Piquiri e cultivando feijão e café. O nome do município homenageia o cantor Francisco Alves, por pedido de Silvio Caldas, razão pela qual o violão figura como símbolo municipal.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24215,7 +24252,8 @@
         "nc": false,
         "tx": "O documento do IBGE relata que a gleba Atlântida, onde está a sede municipal de Iporã, foi planejada e colonizada pela Sociedade Imobiliária Noroeste do Paraná Ltda., com os colonizadores Enio Pipino e João Pedro Moreira de Carvalho. O nome Iporã tem origem indígena e significa \"Água Boa\", em referência à qualidade das águas de seus rios e riachos, tendo sido elevado a município em 25 de julho de 1960 e instalado em 15 de novembro de 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24515,7 +24553,8 @@
         "nc": false,
         "tx": "O histórico do IBGE narra que a Companhia Imobiliária Tapejara, de Adísio Figueiredo dos Santos e Luiz Mattos, iniciou o desbravamento da área entre 1949 e 1950, com povoamento iniciado em 1952 por meio de cabanas rústicas de lona e palhoça. Registra a chegada de migrantes de diversas partes do Paraná e do Brasil, além de imigrantes europeus e asiáticos, relatos dos pioneiros Joaquim Ananias e Antônio Moser sobre a vegetação e fauna locais, e a posterior implantação de loteamentos urbanos e rurais a partir da Gleba São Vicente.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24573,7 +24612,8 @@
         "nc": false,
         "tx": "O documento do IBGE registra a trajetória administrativa de Cidade Gaúcha, criada como distrito subordinado a Rondon em 1955 com terras desmembradas do distrito de Ararauna. Em 1960 foi elevada a município, desmembrada de Rondon e Cruzeiro do Oeste, e instalada em 1961; posteriormente incorporou o distrito de Tapira entre 1962 e 1967, passando a ser constituída apenas pelo distrito sede.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Colorado": [
@@ -24664,7 +24704,8 @@
         "nc": false,
         "tx": "O histórico do IBGE relata que, em junho de 1952, a Companhia Melhoramentos Norte do Paraná iniciou a divisão em datas de terras para formar o patrimônio que originou Cruzeiro do Sul, com os primeiros moradores Alípio Gomes de Azevedo, Antonio Sarrão e Manoel Garrote. O povoado foi elevado a distrito administrativo de Nova Esperança em 1954 e obteve autonomia como município pela lei estadual nº 2548, de 26 de dezembro de 1955. A denominação foi escolhida pela companhia colonizadora para diferenciar o lugar de Cruzeiro do Oeste.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Doutor Camargo": [
@@ -24869,7 +24910,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, entre 1946 e 1948 pioneiros vindos do Rio Grande do Sul e de São Paulo ocuparam as terras férteis próximas ao rio Ivaí visando à expansão da cafeicultura. O texto recolhe duas versões para o nome Guaporema: uma lenda sobre um indígena chamado Guapo, que remava canoas para indígenas e jesuítas na região atribuída a uma antiga missão em Mirador, e outra ligada a colonos oriundos de Guaporé (RS). O documento também menciona povos Botocudos, Kaingang (grafados Caiangangues) e Xetás na memória regional.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -24901,7 +24943,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Águas do Arenito Caiuá (recorte regional com citação a Inajá)"
+        "recorte": "Águas do Arenito Caiuá (recorte regional com citação a Inajá)",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 8",
@@ -24914,7 +24957,8 @@
         "nc": false,
         "tx": "Conforme o IBGE, a Companhia Melhoramentos Norte do Paraná mandou medir e demarcar em junho de 1952 a área que deu origem ao patrimônio planejado de Inajá. Os primeiros moradores, muitos vindos do Nordeste brasileiro, batizaram o lugar por encontrarem ali uma palmeira conhecida como inajá em sua região de origem, implantando pensão, farmácia, escola e a igreja dedicada a São Pedro. Um loteamento de chácaras ao redor da cidade, dirigido por Oswaldo Rehder Ferreira e Walter Pereira Dias, contribuiu para fixar a população rural em pequenos lotes.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Janiópolis": [
@@ -25239,7 +25283,8 @@
         "nc": false,
         "tx": "O histórico do IBGE descreve o início do desbravamento em 1951, na Fazenda Tarumba, com a chegada de famílias sobretudo nordestinas em sistema de mutirão para o plantio de café e cereais, e o loteamento urbano entre 1951 e 1952. A instalação da Serraria Santa Mônica em 1956 impulsionou o crescimento local e deu nome à cidade, em homenagem à filha de um dos proprietários.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28490,7 +28535,8 @@
         "nc": false,
         "tx": "As terras da atual sede de Amaporã pertenciam ao Estado e foram adquiridas em 1948 por lavradores para o plantio de café, destacando-se os primeiros colonos Justino Rodrigues de Souza, Mariano Viana, José Viana e Gustavo Marques de Oliveira. Outros moradores desenvolveram cultivos de milho, algodão e feijão, além da criação de gado zebu trazido de São Paulo e Mato Grosso, originando o povoado de Jurema, elevado a distrito de Paranavaí em 1955 e a município em 1960.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28548,7 +28594,8 @@
         "nc": false,
         "tx": "Guairaçá recebeu esse nome em homenagem ao Rio Guaíra e à figura lendária do índio Guairaçá, situando-se na região noroeste do Paraná. Sua colonização começou em 1946 com agricultores que adquiriram lotes urbanos e rurais para formar lavouras de café e cereais, com predominância de grupos étnicos italiano, japonês, alemão, espanhol e português, além de desbravadores como Cândido Berthier Fortes e Rodrigues Ayres de Oliveira.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28562,7 +28609,8 @@
         "tx": "O artigo realizou um estudo transversal de base populacional com 360 moradores de Guairaçá-PR, entre 20 e 80 anos, de ambos os sexos e diferentes níveis sociais, para levantar a prevalência da automedicação no município. Os resultados apontaram a prática de automedicação em 74,72% da população entrevistada, distribuída igualmente entre os sexos, buscando subsidiar diagnósticos regionais e programas de prevenção na saúde pública.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 8",
@@ -28591,7 +28639,8 @@
         "nc": false,
         "tx": "Os primeiros moradores da região de Mirador chegaram por volta de 1951 atraídos pela fertilidade das terras para o café, contando em 1954 com casas comerciais de Eleutério Ghenon e Sney Natsuga. O nome do município deriva de sua localização em terreno alto, de onde se avistam outras localidades, tendo sido criado como distrito subordinado a Paraíso do Norte em 1955.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28651,7 +28700,8 @@
         "nc": false,
         "tx": "Em fins de 1949, o engenheiro civil Leôncio de Oliveira Cunha adquiriu terras da Gleba Pacheco, na região de Paranavaí, realizando o levantamento topográfico e fundando o Patrimônio de Paraíso do Norte. Entre os primeiros moradores estavam José Gonçalves da Silva, Alcides Fernandes Godói e José Tomaz, surgindo em 1951 a primeira casa comercial e uma farmácia, com rápido crescimento até a criação do distrito em 1953 e a autonomia municipal em 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28665,7 +28715,8 @@
         "tx": "A dissertação aborda o planejamento estratégico no setor público e propõe o uso da metodologia do balanced scorecard para o gerenciamento administrativo no Poder Judiciário brasileiro. Como recorte empírico, os indicadores estratégicos foram desenvolvidos especificamente para a vara criminal da comarca de Paraíso do Norte-PR, vinculada ao Tribunal de Justiça do Paraná.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 8",
@@ -28695,7 +28746,8 @@
         "nc": false,
         "tx": "A área onde se situa a sede de Paranapoema pertencia à firma Irmãos Victorelli, tendo a Vila de Paranapoema sido fundada em 1952 por pioneiros como José Cordeiro de Souza, Justo Domingos Sierra, Pedro Paiva, Olímpio Ferreira Pinto, José Estevan de Freitas e Julio José da Silva. A planta da cidade foi elaborada pelo engenheiro Dr. Kleper Gonçalves Palhano, e a localidade foi criada como distrito subordinado a Paranacity em novembro de 1954 antes de alcançar a categoria de município.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28737,7 +28789,8 @@
         "tx": "A pesquisa propõe uma metodologia baseada no cruzamento de dados de entidades oficiais para estimar a arrecadação potencial do Imposto Territorial Rural (ITR) pelos municípios e evitar a evasão fiscal. No estudo de caso realizado em Paranapoema, os resultados mostraram que a arrecadação potencial referente a 2018 seria 318% maior do que a efetivamente recebida.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "São João do Caiuá": [
@@ -28752,7 +28805,8 @@
         "nc": false,
         "tx": "O histórico do IBGE situa São João do Caiuá na região fisiográfica do Norte do Paraná, destacando a atuação da Companhia Melhoramentos Norte do Paraná no planejamento e povoamento dessa área. Em 1951, após adquirir vasta área de terras do governo estadual, a companhia mandou medir e demarcar a área onde surgiu o patrimônio São João, procedendo à derrubada das matas.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28782,7 +28836,8 @@
         "nc": false,
         "tx": "O povoamento das terras de Alto Piquiri iniciou-se em 1952, quando pioneiros vieram atraídos pela fertilidade do solo e pelo clima favorável à agricultura para implantar os primeiros cafezais e casas comerciais. Entre os primeiros moradores destacaram-se diversas famílias pioneiras que enfrentaram obstáculos de acesso, abrindo picadas para alcançar e demarcar suas posses no território municipal.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28839,7 +28894,8 @@
         "nc": false,
         "tx": "A colonização de Cafezal do Sul iniciou-se em 1952 pela Colonizadora Cafezal, que adquiriu 18.000 alqueires do Estado do Paraná e promoveu a abertura de estradas e a derrubada das matas. O desbravamento contou com a vinda de pessoas principalmente de origem nordestina, que enfrentavam dificuldades de acesso partindo de São Paulo de ônibus até Umuarama e seguindo a pé, a cavalo ou de jipe até a localidade.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28882,7 +28938,8 @@
         "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul. Com entrevistas e visitas de campo, a pesquisa identificou os fatores de acesso e os serviços que tornam essas paradas mais adequadas ao público rodoviário.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 8",
@@ -28912,7 +28969,8 @@
         "nc": false,
         "tx": "No início de 1951, Antônio Lustosa de Freitas e Mariano Rodrigues partiram de Guarapuava rumo ao povoado de Cruzeiro do Oeste e seguiram por picadão até a margem esquerda do rio Ivaí, encontrando uma região de densa floresta habitada por indígenas da tribo Xetá, com quem mantiveram bom relacionamento. Em junho de 1951 fixaram residência com suas famílias e 20 peões, e em fins de 1954 a área passou a integrar o território do novo município de Cruzeiro do Oeste.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -28956,7 +29014,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "recorte": "Estado do Paraná (municípios paranaenses)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 8",
@@ -28985,7 +29044,8 @@
         "nc": false,
         "tx": "Atraída pelas terras roxas e pela expansão cafeeira das décadas de 1940 e 1950, a frente migratória atingiu a região de Umuarama e o atual território de Ivaté por volta de 1955. A ocupação foi promovida pela Cobrinco (Companhia Brasileira de Imigração e Colonização), que efetuou o levantamento topográfico, dividiu a gleba em lotes rurais e reservou área para o patrimônio, recebendo famílias vindas do Norte do Paraná.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -29045,7 +29105,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "recorte": "Mesorregião Noroeste Paranaense (Mariluz e Tuneiras do Oeste)",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 8",
@@ -29190,7 +29251,8 @@
         "escopo": "regiao",
         "recorte": "Noroeste do Paraná (microrregião de Umuarama)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -29845,7 +29907,8 @@
         "nc": false,
         "tx": "O registro do IBGE informa que Itaúna do Sul foi fundada pela imobiliária Ferreira e Toledo Piza Ltda, subdividindo terras férteis em pequenos lotes para formar o patrimônio de Itaúna, palavra tupi-guarani que significa pedra dura. O povoado foi elevado a distrito de Nova Londrina em 1958 e conquistou sua autonomia político-administrativa em 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 8",
@@ -31692,7 +31755,8 @@
         "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204",
         "nc": false,
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Borrazópolis": [
@@ -31708,7 +31772,8 @@
         "tx": "Estudo descritivo e exploratório realizado entre junho e julho de 2018 com 15 cuidadores familiares de idosos no município de Borrazópolis (PR). A análise das entrevistas identificou quatro categorias temáticas: apoio da equipe de enfermagem, dependência gerada pela imobilização, peculiaridades do cuidado após fraturas e fortalecimento cotidiano pela religiosidade e espiritualidade.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 9",
@@ -31749,7 +31814,8 @@
         "nc": false,
         "tx": "A história do município vincula-se à Colonizadora Rio Bom, do Banco do Rio Grande do Sul S/A, que em 1948 derrubou a mata, abriu estradas e demarcou datas no Vale do Rio Ivaí para a cultura cafeeira. Denominado inicialmente Catugi, o povoado ligou-se a Apucarana e depois a Rio Bom em 1951, alcançando autonomia municipal em 1953.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Califórnia": [
@@ -31766,7 +31832,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Vale do Ivaí (recorte regional com citação a Califórnia)"
+        "recorte": "Vale do Ivaí (recorte regional com citação a Califórnia)",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 9",
@@ -31779,7 +31846,8 @@
         "nc": false,
         "tx": "Califórnia foi fundada pelo engenheiro civil francês Alberto L. V. Duplessés e pelo topógrafo Minotti Bolinelli em área de mata virgem, com colonos vindos de Minas Gerais a partir de 1942. O povoado tornou-se Distrito Judiciário de Araruva (atual Marilândia do Sul) em 1948 e foi elevado à categoria de município em 1954.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -31791,7 +31859,8 @@
         "u": "https://hdl.handle.net/1884/60546",
         "nc": false,
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Gestão pública e políticas sociais"
       }
     ],
     "Cruzmaltina": [
@@ -31821,7 +31890,8 @@
         "nc": false,
         "tx": "O município teve como denominações anteriores Mamoré, de origem indígena, Pau Lascado, pelas casas de madeira lascada, e Jardim Florida, devido ao café, às matas e às flores, recebendo o nome Cruzmaltina em homenagem aos padres malteses. O documento também registra a construção da primeira capela em 1956 e o início do ensino escolar em um cômodo cedido por Dionísio Lopes, com as professoras Julieta e Dona Maria.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 9",
@@ -31866,7 +31936,8 @@
         "nc": false,
         "tx": "O registro relata que o povoado surgiu em terras roxas férteis cobertas por florestas virgens, atraindo colonizadores a partir de 1920, entre eles Cecílio Caetano dos Santos, João Vacheski, Evaldo Vekerkin e Francisco Leocádio dos Santos. O Distrito Policial de Faxinal de São Sebastião foi criado pelo Decreto Estadual nº 85, em 27 de janeiro de 1926.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -31924,7 +31995,8 @@
         "nc": false,
         "tx": "O histórico aponta que a área pertencia ao Quinhão VIII da Gleba I da Fazenda Ribeirão Bonito, com registros fundiários na comarca de Tibagi em 1856, 1892 e 1923. Em 30 de julho de 1951, Olympio Nogueira Monteiro e Irene do Nascimento Monteiro adquiriram as terras e organizaram a imobiliária responsável pelo loteamento e colonização.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -31955,7 +32027,8 @@
         "tx": "A pesquisa qualitativa entrevistou crianças de Jardim Alegre (PR) para discutir o lazer como direito de crianças e adolescentes por meio de jogos e brincadeiras na praça da cidade. Os resultados mostraram que elas apreciam o espaço público onde brincam, mas reivindicam locais com melhor qualidade e equipamentos de recreação, apontando a necessidade de participação infantil nas decisões urbanas.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 9",
@@ -31983,7 +32056,8 @@
         "nc": false,
         "tx": "A colonização começou em 1952 com a família Machado e Acincino Aires Vidal, proprietários da Fazenda Rancho Alegre, cuja placa na estrada entre Ivaiporã e Faxinal originou o nome Placa Rancho Alegre. Posteriormente, o povoado passou a ser chamado de Patrimônio Três Machado antes da adoção do nome Jardim Alegre.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Kaloré": [
@@ -32013,7 +32087,8 @@
         "tx": "A pesquisa realizou uma análise descritiva da população idosa hipertensa atendida na rede pública de saúde de Kaloré (PR), a partir de fichas familiares e entrevistas domiciliares. Identificou-se que 59,40% dos idosos eram hipertensos e 99,30% faziam tratamento, com predominância de controle alimentar e baixo tabagismo, apontando bom suporte do município à saúde dos idosos.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       },
       {
         "e": "Eixo 9",
@@ -32026,7 +32101,8 @@
         "nc": false,
         "tx": "O documento descreve a colonização da gleba Kaloré pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, atraída pela fertilidade da terra para a cafeicultura. O mineiro Heleno Justino da Silva, conhecido como Gato Preto, iniciou o desbravamento das matas em 1948 como funcionário das companhias loteadoras.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Marilândia do Sul": [
@@ -32069,7 +32145,8 @@
         "nc": false,
         "tx": "O registro relata a formação do povoado no Norte Novo do Paraná a partir da atuação de Santiago Lopes, José e João Pedro Juliano, recebendo o nome Marilândia em referência a \"terra de Marília\". O distrito foi criado em 1938 no município de Londrina e transferido para o município de Apucarana em dezembro de 1943.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Marumbi": [
@@ -32098,7 +32175,8 @@
         "nc": false,
         "tx": "O povoado originou-se em meados de 1942 a partir da demarcação e venda de lotes pela Companhia de Terras Norte do Paraná, recebendo o nome do rio Marumbi. Elevado a distrito de Jandaia do Sul em 1951, conquistou autonomia municipal em 1960 e foi instalado em 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "s": "pronto",
@@ -32157,7 +32235,8 @@
         "nc": false,
         "tx": "O documento registra a criação do distrito de Rio Bom em 1947, subordinado a Apucarana, e sua primeira elevação a município em 1951. Em 1953 a sede foi transferida para o distrito de Catugi e, em 1954, o distrito de Rio Bom passou a integrar o município de Araruva antes de recuperar sua autonomia municipal.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Barracão": [
