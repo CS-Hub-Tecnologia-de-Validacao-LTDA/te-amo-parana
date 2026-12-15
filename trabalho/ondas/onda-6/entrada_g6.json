@@ -1,0 +1,74 @@
+[
+  {
+    "cidade": "Planalto",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Porto Barreiro",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Pranchita",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Ramilândia",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Foz do Iguaçu"
+  },
+  {
+    "cidade": "São Jorge d'Oeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Dois Vizinhos"
+  },
+  {
+    "cidade": "São José das Palmeiras",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "São Pedro do Iguaçu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "Três Barras do Paraná",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Vitorino",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Pato Branco"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "cidade": "Diamante do Sul",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Entre Rios do Oeste",
+    "eixo": 6,
+    "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Toledo"
+  },
+  {
+    "cidade": "Espigão Alto do Iguaçu",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Laranjeiras do Sul"
+  },
+  {
+    "cidade": "Flor da Serra do Sul",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Francisco Beltrão"
+  },
+  {
+    "cidade": "Formosa do Oeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Assis Chateaubriand"
+  },
+  {
+    "cidade": "Ibema",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  },
+  {
+    "cidade": "Iracema do Oeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Assis Chateaubriand"
+  },
+  {
+    "cidade": "Itapejara d'Oeste",
+    "eixo": 6,
+    "territorio": "Vales do Iguaçu",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "NRE Pato Branco"
+  },
+  {
+    "cidade": "Jesuítas",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Assis Chateaubriand"
+  },
+  {
+    "cidade": "Lindoeste",
+    "eixo": 6,
+    "territorio": "Riquezas do Oeste",
+    "regiao_intermediaria_ibge": "Cascavel",
+    "mapa_turismo_2026": false,
+    "nre": "Cascavel"
+  }
+]

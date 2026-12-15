@@ -1,0 +1,428 @@
+[
+  {
+    "cidade": "Planalto",
+    "leitura_cidade": "Segundo o registro histórico do IBGE, a ocupação de Planalto ganhou força a partir de 1950 com a chegada de famílias vindas de Santa Catarina e do Rio Grande do Sul em busca de terras e matas próximas aos rios Uruguai e Santo Antônio, na divisa com a Argentina. Antes de conquistar sua emancipação política, a localidade mantinha forte vínculo com Capanema, para onde os primeiros moradores abriram picadas no sertão, erguendo paradas improvisadas como um pequeno hotel cercado com palmito. Por haver apenas um trabalho aproveitável no conjunto analisado, a cidade ainda demanda novas pesquisas escolares para ampliar seu repertório acadêmico.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: apenas 1 trabalho aproveitável (histórico do IBGE), pois o outro candidato listado tratava do planalto de Canoinhas, em Santa Catarina, sendo descartado por ser homônimo de outro estado."
+    ],
+    "pergunta_estudo": "Como a abertura de picadas e o vínculo inicial com Capanema influenciaram o povoamento e a emancipação política de Planalto?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Planalto (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que, a partir de 1950, famílias oriundas principalmente de Santa Catarina entraram na região próxima aos rios Uruguai e Santo Antônio em busca de matas e terras para ocupar, abrindo picadas até Capanema. Antes da emancipação política, o território pertencia a Capanema e contava com paradas de viagem, como um pequeno hotel cercado com palmito, além de restrições ao desdobramento mecanizado de madeira. Os relatos registram também que o primeiro desmatamento local ocorreu na linha B.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/planalto.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Porto Barreiro",
+    "leitura_cidade": "Porto Barreiro reúne estudos que articulam sua trajetória administrativa às práticas educacionais e ao contexto rural regional. O levantamento do IBGE mostra que o município teve origem no antigo distrito de Porto Santana, criado em 1953 em Laranjeiras do Sul e emancipado pela lei estadual de dezembro de 1995, enquanto a pesquisa de Carbone Bruno Schmidt Krug (2015) investigou o ensino da divisão de números racionais com estudantes do ensino médio de uma escola estadual local. Em escala territorial mais ampla, estudos de Janayson Rodrigues dos Santos (2020) e Luis Claudio Krajevski (2018) inserem o município nas análises sobre agricultura familiar, políticas públicas e desenvolvimento no Território Cantuquiriguaçu.",
+    "pendencias": [
+      "O candidato de CAVALHEIRO, Lucas dos Anjos (2024) trouxe apenas o vínculo institucional no campo resumo, sem descrição dos resultados da dissertação sobre Porto Santana, motivo pelo qual não foi contabilizado como pronto.",
+      "Trecho regional de Santos (2020): \"Quatro municípios do Território da Bacia Leiteira em Alagoas: Belo Monte, Cacimbinhas, Major Isidoro e Pão de Açúcar e quatro municípios do Território da Cantuquiriguaçu no Paraná: Laranjeiras do Sul, Nova Laranjeiras, Porto Barreiro e Rio Bonito do Iguaçu.\"",
+      "Trecho regional de Krajevski (2018): \"O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.\""
+    ],
+    "pergunta_estudo": "Como a passagem de distrito de Porto Santana à emancipação de Porto Barreiro dialoga com os desafios atuais da educação e da agricultura familiar no município?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Krug, Carbone Bruno Schmidt. Ensino dos números racionais comparando medidas de unidade (2015). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investigou o ensino e a aprendizagem da divisão de números racionais por meio de tarefas orientadas na interpretação de medidas, utilizando a Engenharia Didática e uma sequência didática no Ensino Médio. Participaram das sessões doze estudantes de uma escola estadual do município de Porto Barreiro, no Paraná. Os resultados apontaram que as atividades fortaleceram a compreensão sobre divisão de números racionais fracionários, além de conceitos associados como ordem, equivalência e densidade.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/1697"
+      },
+      {
+        "cr": "IBGE. Porto Barreiro (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o histórico do IBGE, Porto Barreiro originou-se do distrito de Porto Santana, criado pela lei municipal nº 19, de 31-11-1953, subordinado a Laranjeiras do Sul. O território foi elevado à categoria de município com a denominação de Porto Barreiro pela lei estadual nº 11.248, de 13 de dezembro de 1995, desmembrando-se de Laranjeiras do Sul. Sua instalação oficial ocorreu em 1º de janeiro de 1997, permanecendo constituído apenas pelo distrito sede nas divisões territoriais de 2001 e 2007.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portobarreiro.pdf"
+      },
+      {
+        "cr": "Santos, Janayson Rodrigues dos. Agricultura familiar e políticas públicas: um estudo em municípios dos territórios da cidadania Cantuquiriguaçu Paranaense e Bacia Leiteira Alagoana (2020). UFFS.",
+        "escopo": "regiao",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "prova": "Quatro municípios do Território da Bacia Leiteira em Alagoas: Belo Monte, Cacimbinhas, Major Isidoro e Pão de Açúcar e quatro municípios do Território da Cantuquiriguaçu no Paraná: Laranjeiras do Sul, Nova Laranjeiras, Porto Barreiro e Rio Bonito do Iguaçu.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Território da Cantuquiriguaçu no Paraná",
+        "s": "pronto",
+        "tx": "A pesquisa analisou a relação entre agricultura familiar e políticas públicas (PRONAF, PNAE, PAA e Programa Bolsa Família) em oito municípios distribuídos entre a Bacia Leiteira Alagoana e o Território da Cantuquiriguaçu no Paraná. Porto Barreiro compõe o grupo dos quatro municípios paranaenses onde o estudo realizou levantamento de dados e pesquisa de campo com entrevistas.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3914"
+      },
+      {
+        "cr": "Krajevski, Luis Claudio. A importância da UFFS/campus Laranjeiras do Sul (PR) e o desenvolvimento do território Cantuquiriguaçu (2018). UFFS.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "prova": "O Território é composto por vinte municípios: Campo Bonito, Candói, Cantagalo, Catanduvas, Diamante do Sul, Espigão Alto do Iguaçu, Foz do Jordão, Goioxim, Guaraniaçu, Ibema, Laranjeiras do Sul, Marquinho, Nova Laranjeiras, Pinhão, Porto Barreiro, Quedas do Iguaçu, Reserva do Iguaçu, Rio Bonito do Iguaçu, Três Barras do Paraná e Virmond.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Território Cantuquiriguaçu",
+        "s": "pronto",
+        "tx": "O estudo analisa o Território Cantuquiriguaçu, incluído no Programa Territórios da Cidadania em 2009 por apresentar baixos indicadores de desenvolvimento no Paraná, e o papel do campus da UFFS de Laranjeiras do Sul. A pesquisa lista Porto Barreiro entre os vinte municípios integrantes desse território e discute como parte da população ainda permanece à margem das ações de desenvolvimento regional.",
+        "u": "https://rd.uffs.edu.br/handle/prefix/3722"
+      }
+    ]
+  },
+  {
+    "cidade": "Pranchita",
+    "leitura_cidade": "As pesquisas sobre Pranchita destacam a formação histórica de fronteira, a diversidade linguística e a organização produtiva no campo. O registro do IBGE aponta que os primeiros moradores da região foram dois paraguaios em 1902 na extração de erva-mate — dando origem ao nome do município a partir da filha de Dom Lucca Ferreira —, seguidos entre 1920 e 1951 por famílias majoritariamente de origem italiana vindas do Rio Grande do Sul. Esse encontro cultural reflete-se no estudo de Greize Alves da Silva-Poreli (2024) sobre português, espanhol fronteiriço e variedades étnicas locais, enquanto Renata Borges Kempf (2017) analisa uma agroindústria rural familiar gerida por sete mulheres e Raquel Biz Biral (2011) aborda a educação ambiental nas escolas da microrregião de Capanema.",
+    "pendencias": [
+      "Trecho regional de Biral (2011): \"This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.\""
+    ],
+    "pergunta_estudo": "De que maneira a presença de ervateiros paraguaios, famílias vindas do Rio Grande do Sul e a proximidade com a Argentina moldaram as falas e os modos de vida em Pranchita?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Silva-Poreli, Greize Alves da. Crenças e atitudes linguísticas na cidade de Pranchita-PR : um estudo da relação do português com línguas em contato (2024). UEL.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa as crenças e atitudes linguísticas de falantes de Pranchita, no sudoeste do Paraná, a partir de entrevistas presenciais com questionários baseados na sociolinguística e na psicologia social. O estudo descreve como a população se posiciona diante da língua portuguesa e das variedades étnicas presentes na localidade, associadas a italianos, alemães, poloneses e espanhóis. Também investiga as percepções dos moradores sobre a Argentina, país fronteiriço, especialmente no que se refere à língua espanhola.",
+        "u": "https://repositorio.uel.br/items/336eab17-9022-4e86-9503-9babe2568094"
+      },
+      {
+        "cr": "Kempf, Renata Borges. A fábrica das sete mulheres: gênero e diversificação dos meios de vida na agricultura familiar (2017). UTFPR.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa as relações de gênero no meio rural e como a organização social e econômica transforma relações de poder nos espaços doméstico e público. Por meio de estudo de caso em uma associação de sete mulheres que forma uma Agroindústria Rural Familiar em Pranchita-PR, o trabalho adota procedimentos qualitativos e quantitativos e referenciais de meios de vida e feminismo decolonial. O foco recai sobre as estratégias de diversificação e formas de resistência construídas pelas trabalhadoras rurais.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/2371"
+      },
+      {
+        "cr": "IBGE. Pranchita (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Conforme o histórico do IBGE, os primeiros habitantes da região de Pranchita e Santo Antônio do Sudoeste foram dois paraguaios, Dom Lucca Ferreira e João Romero, chegados em 1902 para extrair erva-mate, derivando o nome Pranchita de uma das filhas de Dom Lucca. Entre 1920 e 1951 estabeleceram-se famílias vindas em sua maioria do Rio Grande do Sul e de origem italiana, como Colla, Canzi, Giongo, Guareschi, Magnani, Roveda, Malacarne e Hubner, além de Ferreira. Júlio Giongo, chegado em 1938, transportou em lombo de burro máquinas para montar a primeira serraria da localidade.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pranchita.pdf"
+      },
+      {
+        "cr": "Biral, Raquel Biz. Diagnóstico da educação Ambiental nas escolas da microrregião de Capanema - PR: que práxis é esta? (2011). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "prova": "This research is a study based on the reality of Environment Education accomplished in schools of southeast of Paraná couties: Santa Izabel do Oeste, Realeza, Capanema, Planalto, Pérola do Oeste, Pranchita, Bela Vista da Caroba e Ampére, these counties belong to Núcleo Regional de Educação de Francisco Beltrão.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Microrregião de Capanema - PR (Núcleo Regional de Educação de Francisco Beltrão)",
+        "s": "pronto",
+        "tx": "O estudo elabora um diagnóstico da prática docente e do apoio público à Educação Ambiental nas escolas pertencentes ao Núcleo Regional de Educação de Francisco Beltrão, em oito municípios da microrregião de Capanema, entre eles Pranchita. A pesquisa contou com 228 participantes, sendo 186 estudantes do 3º ano do ensino médio e 42 professores, discutindo a relação entre escola e sociedade com base em Gramsci.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_4a16b82c1690bb634d02ef2ac4563849"
+      }
+    ]
+  },
+  {
+    "cidade": "Ramilândia",
+    "leitura_cidade": "As pesquisas sobre Ramilândia permitem acompanhar tanto a origem rural e comercial do município quanto as lutas pela terra no Oeste paranaense. O histórico do IBGE explica que a vila cresceu em torno de três grandes fazendas — destacando-se a Fazenda Rami, dedicada ao cultivo de rami e depois ao café, antes da emancipação de Matelândia em 1991 —, enquanto Daiani Stahl (2024) examina estratégias competitivas de pequenos mercados locais. Já Leandro Daneluz Gonçalves (2013) estuda o trabalho camponês no Assentamento 16 de Maio, e os estudos regionais de Jonhey Nazario Lucizani (2021) e Tatiana Marli de Azeredo (2023) situam Ramilândia no planejamento econômico do Oeste do Paraná e na 9ª Região de Saúde.",
+    "pendencias": [
+      "Trecho regional de Lucizani (2021): \"The second region (REG02) comprises 16 municipali-ties - Boa Vista da Aparecida, Capitão Leônidas Marques, Céu Azul, Diamante D'Oeste, Itaipulândia, Lindoeste, Matelândia, Medianeira, Missal, Ramilândia, Santa Helena, Santa Lúc\"",
+      "Trecho regional de Azeredo (2023): \"Este estudio, de carácter transversal con enfoque cuantitativo, tuvo como objetivo analizar la financiación, las acciones de contención y la mortalidad por Covid-19 en los nueve municipios que forman parte de la 9a Región de Salud de Paraná (Foz do Iguaçu, Medianeira, Matelândia, Missal, Itaipulândia, Ramilândia, Santa Terezinha de Itaipu, São Miguel do Iguaçu y Serranópolis do Iguaçu).\""
+    ],
+    "pergunta_estudo": "Como a história das grandes fazendas de rami e café e a conquista do Assentamento 16 de Maio ajudam a entender o trabalho e o comércio atual em Ramilândia?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Stahl, Daiani. Estratégias competitivas para pequenos mercados de Ramilândia -PR (2024). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo propôs estratégias competitivas para três mercados locais (identificados como A, B e C) de Ramilândia-PR diante das incertezzas do varejo de bens de consumo. Utilizando abordagem qualitativa, exploratória e descritiva com entrevistas semiestruturadas junto aos proprietários, observações e análise de conteúdo, a pesquisa constatou que os estabelecimentos enfrentam dificuldades semelhantes apesar das diferenças de público e estrutura. Como conclusão, indica ações estratégicas específicas para superar desafios e fortalecer a competitividade dessas pequenas empresas.",
+        "u": "https://tede.unioeste.br/handle/tede/7481"
+      },
+      {
+        "cr": "Gonçalves, Leandro Daneluz. O trabalho dos camponeses e a produção não-capitalista no assentamento \" 16 de Maio \" Ramilândia/PR (2013). UNIOESTE.",
+        "cu": "Tema sensível (assentamento rural): utilizar apenas para leitura e estudo em sala de aula, sem indicação de visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa analisa o trabalho camponês no Assentamento 16 de Maio, situado em Ramilândia/PR, resultado de lutas e resistências empreendidas por trabalhadores sem-terra pela conquista e consolidação do território. O estudo examina as relações de trabalho na produção familiar dentro do assentamento, destacando como os moradores constroem e reconstroem sua condição camponesa. Argumenta ainda que, embora subordinado ao capital, esse trabalho preserva características próprias que o diferenciam do trabalho assalariado fabril e de formas precarizadas típicas da acumulação flexível.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_10231514eef4e24e38173f7bd11bcc95"
+      },
+      {
+        "cr": "IBGE. Ramilândia (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, a vila que deu origem a Ramilândia surgiu em torno de três grandes fazendas: Rami, Padroeira do Brasil e Água Cristalina, devendo seu nome à Fazenda Rami e à cultura do rami inicialmente explorada. O histórico cita a chegada de pioneiros em 1960 e 1965, como as famílias de João Gonçalves da Fonte (vinda de Alvorada do Sul) e Sebastião Dino Dias (natural de Brazópolis/MG), além de 1.550 famílias trabalhadoras atraídas posteriormente pela cafeicultura. Subordinado a Matelândia como distrito desde 1973 (ratificado em 1979), Ramilândia emancipou-se pela lei estadual nº 9.562, de 30 de janeiro de 1991.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ramilandia.pdf"
+      },
+      {
+        "cr": "Lucizani, Jonhey Nazario. Regionalização e planejamento do desenvolvimento regional: o caso do Oeste do Paraná (2021). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "The second region (REG02) comprises 16 municipali-ties - Boa Vista da Aparecida, Capitão Leônidas Marques, Céu Azul, Diamante D'Oeste, Itaipulândia, Lindoeste, Matelândia, Medianeira, Missal, Ramilândia, Santa Helena, Santa Lúc",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Oeste do Paraná (Programa Oeste em Desenvolvimento)",
+        "s": "pronto",
+        "tx": "A pesquisa propõe uma regionalização para a área de abrangência do Programa Oeste em Desenvolvimento (POD), no Oeste do Paraná, por meio dos procedimentos SKATER e Quociente Locacional. Ramilândia integra o recorte espacial REG02, composto por dezesseis municípios analisados para orientar a priorização de estratégias de desenvolvimento econômico.",
+        "u": "https://tede.unioeste.br/handle/tede/5571"
+      },
+      {
+        "cr": "Azeredo, Tatiana Marli de. Financiamento, medidas de enfrentamento e mortalidade por Covid-19 em municípios de fronteira internacional do Paraná (2023). UNIOESTE.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Este estudio, de carácter transversal con enfoque cuantitativo, tuvo como objetivo analizar la financiación, las acciones de contención y la mortalidad por Covid-19 en los nueve municipios que forman parte de la 9a Región de Salud de Paraná (Foz do Iguaçu, Medianeira, Matelândia, Missal, Itaipulândia, Ramilândia, Santa Terezinha de Itaipu, São Miguel do Iguaçu y Serranópolis do Iguaçu).",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "9ª Região de Saúde do Paraná",
+        "s": "pronto",
+        "tx": "O estudo transversal quantitativo analisa o financiamento, as ações de contenção e a mortalidade por Covid-19 nos nove municípios que compõem a 9ª Região de Saúde do Paraná, localizada na faixa de fronteira internacional. Ramilândia integra o grupo de municípios avaliados por meio de dados dos sistemas de informação em saúde.",
+        "u": "https://tede.unioeste.br/handle/tede/6949"
+      }
+    ]
+  },
+  {
+    "cidade": "São Jorge d'Oeste",
+    "leitura_cidade": "As fontes sobre São Jorge d'Oeste conectam sua formação fundiária aos usos atuais da terra, das águas e da educação rural. O histórico do IBGE narra que a colonização iniciou-se a partir de uma dívida pela entrega de dormentes do coronel Henrique José Rupp à Estrada de Ferro São Paulo–Rio Grande, quitada pela União em terras das glebas Missões e Chopim com atuação de Antônio da Conceição Paranhos. Na área ambiental e escolar, Danielli Batistella Saquet (2009) mapeou a retração de áreas arborizadas na bacia hidrográfica do rio Faca entre 2000 e 2008, e Edenilson Funez (2017) desenvolveu situações-problema de agroecologia e matemática com alunos da Casa Familiar Rural de São Jorge d'Oeste.",
+    "pendencias": [],
+    "pergunta_estudo": "Como o pagamento de dormentes ferroviários com terras e a ocupação agrícola recente da bacia do rio Faca ajudam a explicar a paisagem rural de São Jorge d'Oeste?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Saquet, Danielli Batistella. O uso do geoprocessamento no estudo ambiental da bacia hidrográfica do rio Faca São Jorge D' Oeste, PR (2009). UFSM.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia hidrográfica do rio Faca",
+        "s": "pronto",
+        "tx": "O trabalho realizou um estudo ambiental da bacia hidrográfica do rio Faca, em São Jorge d'Oeste (PR), combinando geotecnologias e pesquisa de campo para integrar dados socioeconômicos, agrícolas e ambientais. A análise evidenciou conflitos entre a preservação e o avanço da produção agrícola na bacia. Entre 2000 e 2008, foi constatada uma redução de 17,1% nas áreas arborizadas, equivalente à perda de 103,6 hectares de cobertura arbórea em um total de 1.694,3 hectares.",
+        "u": "https://repositorio.ufsm.br/handle/1/9529"
+      },
+      {
+        "cr": "Funez, Edenilson. Proposta de uma metodologia de ensino sobre aplicações da função afim a partir de situações problemas relacionados à agroecologia (2017). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Casa Familiar Rural de São Jorge d'Oeste",
+        "s": "pronto",
+        "tx": "A pesquisa investigou uma proposta de ensino de função afim baseada em situações-problema ligadas à agroecologia, fundamentada na Teoria das Situações Didáticas de Guy Brousseau e na metodologia de Artigue. A sequência foi aplicada a uma turma do 1º ano do Ensino Médio da Casa Familiar Rural de São Jorge d'Oeste, em regime de alternância e vinculada ao Colégio Estadual Padre José de Anchieta. Os registros dos estudantes indicaram desenvolvimento na capacidade de se expressar matematicamente.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/2611"
+      },
+      {
+        "cr": "IBGE. São Jorge d'Oeste (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Trabalho e ferrovia",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O levantamento do IBGE remonta as origens de São Jorge d'Oeste ao fornecimento de material e dormentes pelo coronel Henrique José Rupp e sua equipe para a Companhia Estrada de Ferro São Paulo–Rio Grande, serviço cujo pagamento permaneceu pendente desde 1920. Após a incorporação da ferrovia pelo governo federal em novembro de 1950, a família Rupp cobrou judicialmente a dívida e firmou acordo com a União para receber terras nas glebas Missões e Chopim, no Paraná. O advogado Dr. Antônio da Conceição Paranhos atuou diretamente na condução do processo de colonização no local.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedoeste.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São José das Palmeiras",
+    "leitura_cidade": "As pesquisas sobre São José das Palmeiras retratam a transição dos ciclos agrícolas, a preservação camponesa e o papel das políticas públicas na agricultura familiar. O histórico do IBGE registra que o município surgiu no fim da década de 1960 impulsionado pelo café, passando após a geada de 1975 à monocultura do algodão e a mudanças na estrutura fundiária, trajetória comparada por Tatiane Dinca (2012) com o desenvolvimento local de Pato Bragado. Em escala comunitária e produtiva, Márcio Alexandre Portz (2010) analisa a conservação de solo, água e biodiversidade por famílias da comunidade Serrinha, e Vanessa Cristina Zamban (2019) avalia os efeitos do PAA e do PNAE para 48 famílias agricultoras do município.",
+    "pendencias": [],
+    "pergunta_estudo": "De que forma a passagem do café e do algodão para a agricultura familiar atual se reflete na preservação ambiental da comunidade Serrinha e nas entregas para a alimentação escolar?",
+    "territorio_conferido": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+    "trabalhos": [
+      {
+        "cr": "Zamban, Vanessa Cristina. Contribuições dos programas governamentais de aquisição de alimentos para a agricultura familiar em São José das Palmeiras-Paraná (2019). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo avaliou as contribuições dos mercados institucionais — Programa de Aquisição de Alimentos (PAA) e Programa Nacional de Alimentação Escolar (PNAE) — na vida de 48 famílias agricultoras de São José das Palmeiras (PR). Por meio de estudo de caso com questionário semiestruturado e indicadores de sustentabilidade de agroecossistemas, a pesquisa analisou a execução e o alcance dessas políticas públicas no município. Foram avaliados aspectos de sustentabilidade econômica e social das famílias, bem como a sanidade das culturas e a qualidade dos solos agrícolas.",
+        "u": "https://tede.unioeste.br/handle/tede/4577"
+      },
+      {
+        "cr": "Portz, Márcio Alexandre. A preservação ambiental das propriedades camponesas na comunidade Serrinha em São José das Palmeiras - PR (2010). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade Serrinha",
+        "s": "pronto",
+        "tx": "O trabalho investiga a preservação ambiental realizada pelas famílias camponesas da comunidade rural Serrinha, em São José das Palmeiras (PR). Segundo a pesquisa, a proteção da natureza decorre do modo de vida camponês, apoiado em práticas de conservação do solo, da água e da biodiversidade voltadas à subsistência familiar. O texto articula a preservação local dos recursos naturais à compreensão mais ampla dos processos ambientais globais e à organização produtiva comunitária.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_3c6f8e4bc5c613d7b896facf1b5d1ef0"
+      },
+      {
+        "cr": "Dinca, Tatiane. Desenvolvimento local: estudo dos municípios de Pato Bragado e São José das Palmeiras no Oeste paranaense (1945-2010) (2012). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa comparativamente a trajetória histórica de desenvolvimento de Pato Bragado e São José das Palmeiras entre 1945 e 2010, no Oeste paranaense (região administrativa de Toledo). Adotando o método de estudo de caso com caráter descritivo e exploratório, a autora mostra que os dois municípios apresentam níveis desiguais de desenvolvimento apesar da proximidade geográfica. O trabalho relaciona essas diferenças à trajetória histórica, ao modelo de colonização, à etnicidade e à quantidade de organizações associativas.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f1f2b56a31cf2160b96c4014fd600eb9"
+      },
+      {
+        "cr": "IBGE. São José das Palmeiras (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "De acordo com o documento do IBGE, São José das Palmeiras iniciou sua ocupação no final da década de 1960 com colonizadores vindos do norte do Paraná e de outros estados, atraídos por terras férteis e baratas para o plantio de café e também de hortelã. Após a geada de 1975, que quase dizimou os cafezais, a região migrou intensamente para a monocultura do algodão, que chegou a ocupar mais de metade da área total do município e absorveu a mão de obra disponível. Posteriormente, o relevo acentuado e os baixos preços da terra passaram a impulsionar alterações na estrutura fundiária.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojosedaspalmeiras.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "São Pedro do Iguaçu",
+    "leitura_cidade": "Segundo o registro histórico do IBGE, o povoamento de São Pedro do Iguaçu começou em 1963 com a derrubada de 1.452 hectares de mata virgem, em um processo marcado por graves conflitos de terra, ciclo inicial da madeira e extração de palmito, antes de se consolidar na agropecuária. A localidade recebeu migrantes mineiros, nordestinos e descendentes de teuto-germânicos e italianos vindos do Rio Grande do Sul e de Santa Catarina, e seu nome homenageia o santo do dia em que o pioneiro Donato ergueu a primeira casa, em 29 de junho de 1963. Por contar apenas com o documento do IBGE no levantamento recebido, o município ainda precisa de novas pesquisas acadêmicas para completar o estudo escolar.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente: apenas 1 trabalho aproveitável (histórico do IBGE), sem dissertações, teses ou artigos municipais ou regionais adicionais disponíveis no conjunto de candidatos."
+    ],
+    "pergunta_estudo": "Que fatores explicam os conflitos de terra e a transição da extração de madeira e palmito para a agropecuária nos primeiros anos de São Pedro do Iguaçu?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "IBGE. São Pedro do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que São Pedro do Iguaçu teve seu povoamento iniciado em 1963, em área de mata virgem e hidrografia abundante, com derrubada inicial de 1.452 hectares para formar o povoado. Os primeiros tempos foram marcados por sérios conflitos de terra, com derramamento de sangue entre os pioneiros, e por uma população formada inicialmente por mineiros e nordestinos, além de vestígios de grupos teuto-germânicos e italianos vindos do Sul. Após uma primeira década ligada ao ciclo da madeira e à extração de palmito, a agropecuária consolidou-se como base econômica, e o nome do local surgiu da primeira casa construída por Donato em 29 de junho de 1963, dia de São Pedro.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoiguacu.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Três Barras do Paraná",
+    "leitura_cidade": "A produção acadêmica e documental sobre Três Barras do Paraná evidencia a relação direta entre disputas fundiárias, memória social e história da escolarização. O documento do IBGE situa a emancipação de Catanduvas em 13 de maio de 1980 — batizada a partir de três nascentes formadoras do rio Três Barras — e lembra as lutas sangrentas envolvendo grilheiros e pistoleiros, tema aprofundado por Mayara da Fontoura das Chagas (2015) ao analisar as narrativas orais de colonos e posseiros sobre a revolta de 1964. No campo educacional, Eliza Bortolanza (2022) reconstitui a criação das primeiras escolas e a chegada da Pedagogia Histórico-Crítica no município, enquanto Inédia Adriani Bortolanza (2020) examina os impactos das políticas compensatórias e do Programa Saúde na Escola.",
+    "pendencias": [],
+    "pergunta_estudo": "Como as lembranças da revolta de 1964 e dos conflitos de terra ajudam a compreender a criação das primeiras escolas e a história de Três Barras do Paraná?",
+    "territorio_conferido": "Riquezas do Oeste",
+    "trabalhos": [
+      {
+        "cr": "Bortolanza, Eliza. A História do Município e da Educação de Três Barras do Paraná (2022). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga a história do município e da educação em Três Barras do Paraná por meio de bibliografia, documentos e entrevistas. Em um primeiro momento, examina as lutas pela ocupação territorial, as disputas pela posse da terra e as transformações políticas até a emancipação municipal. Em seguida, acompanha a trajetória da escolarização local — desde a criação e posterior extinção da maioria das primeiras escolas até métodos de ensino, currículo e a introdução da Pedagogia Histórico-Crítica.",
+        "u": "https://tede.unioeste.br/handle/tede/6470"
+      },
+      {
+        "cr": "Bortolanza, Inédia Adriani. As políticas compensatórias e seus impactos na educação: o caso de Três Barras do Paraná (2020). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A dissertação analisa a função social da escola e o papel da educação diante da inserção de políticas compensatórias e do trabalho intersetorial nas instituições de ensino de Três Barras do Paraná, com foco no Programa Saúde na Escola. O objetivo foi identificar como essas políticas e a proposta de atendimento setorial compartilhado interferem na qualidade educacional. Para isso, o estudo percorre a história da educação em diálogo com as transformações produtivas e contrapõe tais políticas à Pedagogia Histórico-Crítica.",
+        "u": "https://tede.unioeste.br/handle/tede/5237"
+      },
+      {
+        "cr": "Chagas, Mayara da Fontoura das. Narrativas de colonos e posseiros na luta pela terra: a (re)criação da memória da revolta de Três Barras do Paraná, 1964-2014 (2015). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo analisa como as memórias da revolta de Três Barras de 1964 são narradas e reinterpretadas por moradores que vivenciaram o conflito ou o conheceram pela tradição oral. Por meio de entrevistas sobre experiências de vida, a pesquisa confronta essas narrativas orais com versões registradas em livro local e no processo criminal 147/64, mostrando diferentes construções da memória social. O trabalho também contextualiza a colonização do Paraná após a década de 1930 e os conflitos agrários que antecederam e envolveram o levante.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_97aafb7bcd90bc5e03b574cb18a05499"
+      },
+      {
+        "cr": "IBGE. Três Barras do Paraná (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, antigo distrito de Catanduvas, Três Barras do Paraná emancipou-se em 13 de maio de 1980, recebendo esse nome por causa de três nascentes na extensão da Rua Mato Grosso (Vila Alta) que formam o rio Três Barras, afluente do Guarani e do Iguaçu. Os primeiros habitantes chegaram do sul do país entre o fim dos anos 1940 e a década de 1950, destacando-se as famílias Prestes e Moreschi. O histórico registra ainda um passado marcado por lutas violentas envolvendo grilheiros, pistoleiros e disputas eleitorais acirradas antes da consolidação socioeconômica atual.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tresbarrasdoparana.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Vitorino",
+    "leitura_cidade": "Os estudos acadêmicos sobre Vitorino abordam temas ambientais, educacionais e de saúde coletiva no cotidiano municipal. Fernanda Tomassoni (2024) analisou a educação em tempo integral na Escola Municipal José Bonifácio sob a perspectiva da educação ambiental para propor uma matriz curricular nos anos iniciais, enquanto Marciano Vottri (2018) utilizou geoprocessamento e modelagem hidrológica para diagnosticar processos erosivos e perda de solo na Bacia Hidrográfica do Rio Vitorino. Complementarmente, Raquel Tieko Tanaka Yamada (2012) investigou as representações sociais sobre saúde bucal entre usuários do sistema público de saúde de Vitorino-PR.",
+    "pendencias": [
+      "O trecho disponível do resumo de Yamada (2012) detalha a fundamentação conceitual sobre saúde bucal e a Teoria das Representações Sociais de Moscovici (1961), sem apresentar os resultados empíricos coletados junto aos usuários de Vitorino."
+    ],
+    "pergunta_estudo": "Como o cuidado ambiental na Bacia do Rio Vitorino pode ser integrado ao currículo em tempo integral das escolas municipais de Vitorino?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Tomassoni, Fernanda. Educação em tempo integral nas escolas municipais de Vitorino/PR: uma análise da educação ambiental no ensino fundamental (2024). UTFPR.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "A",
+        "pt": "Escola Municipal José Bonifácio",
+        "s": "pronto",
+        "tx": "O estudo foi realizado na Escola Municipal José Bonifácio, em Vitorino/PR, com o objetivo de analisar a educação em tempo integral sob a ótica da educação ambiental. A partir de diretrizes educacionais nacionais, projetos ambientais, do Projeto Político-Pedagógico da escola, de levantamento bibliográfico e da aplicação de questionário aos participantes, a autora investigou os saberes presentes no ambiente escolar. Como resultado, propôs uma Matriz Curricular Modelo para os Anos Iniciais do Ensino Fundamental que integra a temática ambiental e as potencialidades do município.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/35383"
+      },
+      {
+        "cr": "Vottri, Marciano. Geoprocessamento integrado à modelagem hidrológica para o diagnóstico ambiental e a qualificação de cenários de uso e perda de solo na bacia hidrográfica do Rio Vitorino - PR (2018). UTFPR.",
+        "escopo": "municipio",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "A",
+        "pt": "Bacia Hidrográfica do Rio Vitorino",
+        "s": "pronto",
+        "tx": "A pesquisa elaborou o diagnóstico socioambiental da Bacia Hidrográfica do Rio Vitorino (PR), analisando como as variações no uso e ocupação do solo influenciam os processos de erosão e perda de solo por ação da água. O estudo destaca que o manejo inadequado agrava o assoreamento dos cursos d'água e gera impactos ambientais, sociais e econômicos. Para isso, integrou indicadores de degradação por erosão a técnicas de geoprocessamento e modelagem hidrológica expressas em mapas temáticos.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/3591"
+      },
+      {
+        "cr": "Yamada, Raquel Tieko Tanaka. Representação social de saúde bucal de usuários do sistema público de saúde de Vitorino - PR (2012). UTFPR.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "A pesquisa investiga a representação social da saúde bucal entre usuários do sistema público de saúde de Vitorino-PR, partindo da ideia de que o conceito varia conforme cada contexto social, ciclo de vida e necessidade cotidiana. Apoiada na Teoria das Representações Sociais proposta por Serge Moscovici em 1961, a autora busca compreender significados construídos no senso comum para além da ausência de cáries ou da oclusão dentária. O estudo adota referenciais éticos e científicos para captar ideias, valores e práticas presentes na vida diária do grupo estudado.",
+        "u": "https://repositorio.utfpr.edu.br/handle/1/416"
+      }
+    ]
+  }
+]
