@@ -6,11 +6,11 @@
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 1970,
-    "vinculos": 2201,
-    "pronto": 1369,
-    "pesquisas": 1577,
-    "obrasPronto": 1295
+    "trabalhos": 1979,
+    "vinculos": 2210,
+    "pronto": 1379,
+    "pesquisas": 1586,
+    "obrasPronto": 1305
   },
   "eixos": [
     {
@@ -1892,7 +1892,7 @@
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Ramilândia",
@@ -1941,7 +1941,7 @@
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
-      "trabalhos": 5
+      "trabalhos": 6
     },
     {
       "nome": "Terra Roxa",
@@ -1969,7 +1969,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Assis Chateaubriand",
@@ -1983,7 +1983,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Braganey",
@@ -2005,7 +2005,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 5
     },
     {
       "nome": "Capitão Leônidas Marques",
@@ -2026,7 +2026,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4
     },
     {
       "nome": "Corbélia",
@@ -2069,14 +2069,14 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Iguatu",
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Iracema do Oeste",
@@ -2097,7 +2097,7 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 2
+      "trabalhos": 3
     },
     {
       "nome": "Maripá",

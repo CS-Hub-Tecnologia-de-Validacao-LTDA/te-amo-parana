@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1970 obras (2201 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1979 obras (2210 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2201,
+    "vinculos": 2210,
     "vinculosRecorte": 4,
-    "obras": 1970,
-    "pronto": 1369,
+    "obras": 1979,
+    "pronto": 1379,
     "restricao": 10,
-    "complementar": 613,
+    "complementar": 612,
     "conferir": 209,
     "priA": 1000,
-    "nc": 226,
+    "nc": 231,
     "obrasPorSituacao": {
-      "pronto": 1295,
+      "pronto": 1305,
       "restricao": 10,
-      "complementar": 483,
+      "complementar": 482,
       "conferir": 182
     },
     "obrasPriA": 938,
-    "obrasNc": 203,
+    "obrasNc": 208,
     "porTipo": {
-      "pesquisa": 1577,
+      "pesquisa": 1586,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -16944,6 +16944,20 @@
         "tx": "Ficha histórica e formação administrativa de Pato Bragado no IBGE, documentando a colonização madeireira na década de 1950 e a emancipação político-administrativa do município.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": true,
+        "cr": "Kátia Janaína Frichs Cotica. Destinação final de resíduos sólidos em propriedades rurais: estudo de caso do município de Pato Bragado-PR (2021). Universidade Estadual do Oeste do Paraná (UNIOESTE), Dissertação (Mestrado em Desenvolvimento Rural Sustentável).",
+        "u": "https://tede.unioeste.br/handle/tede/5588",
+        "tx": "A dissertação investiga o descarte de resíduos sólidos nas propriedades rurais de Pato Bragado por meio de 106 entrevistas com moradores rurais (39), docentes da Escola Municipal Marechal Deodoro (25), integrantes da Associação Bragadense de Catadores (8) e representantes do Executivo (12) e Legislativo (14). Aponta que o plástico é o resíduo reciclável predominante e que 51% dos moradores avaliam a coleta seletiva rural como insatisfatória."
       }
     ],
     "Icaraíma": [
@@ -25786,16 +25800,31 @@
       },
       {
         "e": "Eixo 6",
-        "p": "C",
-        "linha": "educacao-escola",
+        "p": "B",
+        "linha": "imigracoes-migracoes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "complementar",
+        "s": "pronto",
         "cr": "Marsaro, Leonardo João. Êxodo rural de jovens no município de Serranópolis do Iguaçu (Paraná): causas da evasão (2023). UNILA.",
         "u": "https://dspace.unila.edu.br/items/2a7f99c7-50da-4bd1-8d98-0c07b09bf3d2",
         "nc": false,
-        "tx": "O registro apresenta apenas a nota institucional da dissertação defendida no Programa de Pós-Graduação em Políticas Públicas e Desenvolvimento da UNILA sobre o êxodo rural de jovens em Serranópolis do Iguaçu (PR), sem disponibilizar resumo dos achados na base.",
+        "tx": "A dissertação analisa as causas do êxodo rural juvenil em Serranópolis do Iguaçu a partir de questionários aplicados a 32 jovens que deixaram o campo entre 2010 e 2022 — 87,5% mulheres, entre 24 e 28 anos e 84% com ensino superior completo. Mostra que falta de remuneração, menor autonomia decisória e desigualdades de gênero impulsionam a saída, embora muitos cogitem retornar caso tenham acesso à terra e autonomia produtiva.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "sabores-saberes",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": true,
+        "cr": "Armin Feiden; Cleverson Aldrin Marques; Crislaine Trevisan da Rocha Ribeiro Ferrari; Daniela Marcelino; Jonas Felipe Recalcatti; Márcia Hanzen; Wilson João Zonin. Turismo rural integrado a agricultura familiar: experiência da propriedade D’mary Morangos de Serranópolis do Iguaçu – PR (2023). Revista de Gestão e Secretariado (GeSec), v. 14, n. 3, p. 4012-4021.",
+        "u": "https://ojs.revistagesec.org.br/secretariado/article/view/1866",
+        "tx": "O artigo examina a pluriatividade e o Turismo Rural na Agricultura Familiar (TRAF) na propriedade da família Rustich (D’mary Morangos), em Serranópolis do Iguaçu, dedicada ao cultivo orgânico de morangos. Mostra como a integração entre produção sem agrotóxicos e recepção de visitantes gera renda complementar e valoriza práticas de preservação ambiental no município."
       }
     ],
     "Vera Cruz do Oeste": [
@@ -26000,6 +26029,21 @@
         "tx": "O documento do IBGE associa a origem de Anahy à cultura cafeeira e à colonização conduzida pela Cobrinco, registrando que o povoado recebeu primeiro o nome de Pingo de Ouro em 1959, depois alterado em homenagem à filha de um gerente da companhia. A ocupação reuniu frentes sulista e nortista, com destaque para a chegada de Ricardo Pfeffer e Matilde Hake Pfeffer em 1950 e, em 1955, de famílias vindas de Minas Gerais e São Paulo. Em 1959 surgiram as primeiras casas de comércio, em um ano marcado por forte seca que prejudicou a agricultura local.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto — Anahy (sem ponto no mapa)",
+        "nc": true,
+        "cr": "Jonathan Renan Zanchin. Abortos e malformações congênitas em filhos de mulheres residentes em áreas de exposição a agrotóxicos na região oeste do Paraná Brasil (2019). Universidade Estadual do Oeste do Paraná (UNIOESTE), Dissertação (Mestrado em Biociências e Saúde).",
+        "u": "https://tede.unioeste.br/handle/tede/5141",
+        "tx": "Desenvolvida exclusivamente no município de Anahy, a dissertação combina inquérito domiciliar com 256 famílias (495 moradores) e série do SINASC entre 1995 e 2015 (9 casos de aborto espontâneo e 9 de malformações congênitas). O estudo documenta a exposição crônica da população rural local aos agrotóxicos e seus impactos sobre a saúde materno-infantil."
       }
     ],
     "Braganey": [
@@ -26191,6 +26235,20 @@
         "recorte": "Território Cantuquiriguaçu",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "memoria-conflitos",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Geni Rosa Duarte; Paulo José Koling. Memórias e violência na luta pela terra em Campo Bonito, PR (1991-2008): tempo passado, desafio do presente (2009). Revista Cadernos do Ceom (Unochapecó), v. 22, n. 31, p. 121-144.",
+        "u": "https://bell.unochapeco.edu.br/revistas/index.php/rcc/article/view/538",
+        "tx": "Com levantamento bibliográfico e história oral, o artigo reconstrói a luta pela terra em Campo Bonito entre 1991 e 2008, a partir da ocupação de um latifúndio extrativista em agosto de 1991. O texto parte do monumento dedicado a Teixeirinha, trabalhador sem-terra morto por policiais do grupo especial no acampamento, para discutir memória, resistência e disputas pela terra no município."
       }
     ],
     "Catanduvas": [
@@ -26235,6 +26293,20 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "educacao-escola",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Edimar Rodrigo Rossetto; Marli Terezinha Szumilo Schlosser. A luta por educação do campo no Colégio Estadual do Reassentamento São Marcos – município de Catanduvas/PR (2018). In: DAVID, C.; CANCELIER, J. W. (orgs.). Reflexões e práticas na formação de educadores. Rio de Janeiro: EdUERJ / SciELO Livros, p. 215-234.",
+        "u": "https://books.scielo.org/id/spd6r/pdf/david-9788575114759-15.pdf",
+        "tx": "Baseado em dissertação da Unioeste (2015), entrevistas e 22 questionários no Ensino Médio, o capítulo analisa a mobilização da Comissão Regional dos Atingidos por Barragens da Bacia do Rio Iguaçu (Crabi) e de famílias reassentadas pela Usina Hidrelétrica de Salto Caxias pela criação e manutenção do Colégio Estadual do Reassentamento São Marcos, em Catanduvas, e examina o projeto político-pedagógico da escola na perspectiva da Educação do Campo."
       }
     ],
     "Diamante do Sul": [
@@ -26495,6 +26567,21 @@
         "tx": "Segundo o histórico do IBGE, o distrito de Ibema foi criado pela lei estadual nº 5358, de 24 de junho de 1966, subordinado ao município de Catanduvas. Elevado à categoria de município pela lei estadual nº 9007, de 12 de junho de 1989, foi desmembrado de Catanduvas e instalado em 1º de janeiro de 1990.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Diana Sabrina Tres. Avaliação sobre o descarte correto de medicamentos entre os usuários da farmácia básica do município de Ibema – PR (2022). Universidade Estadual de Maringá (UEM), Dissertação (Mestrado em Assistência Farmacêutica).",
+        "u": "https://repositorio.uem.br/jspui/handle/1/8332",
+        "tx": "A dissertação avalia o conhecimento sobre o descarte de medicamentos entre usuários da Farmácia Básica de Ibema em duas etapas — antes e 60 dias após ações de educação em saúde e implantação de pontos de coleta. Mostra que a maioria descartava medicamentos no lixo comum, evidencia o acúmulo domiciliar de remédios vencidos e aponta melhoria significativa no descarte após as orientações."
       }
     ],
     "Iracema do Oeste": [
@@ -26623,6 +26710,20 @@
         "tx": "Conforme a documentação territorial do IBGE, o distrito de Lindoeste foi criado pela lei estadual nº 6851, de 13 de dezembro de 1976, no município de Cascavel. Foi elevado à categoria de município pela lei estadual nº 9006, de 12 de junho de 1989, desmembrado de Cascavel e instalado em 1º de janeiro de 1990.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": true,
+        "cr": "Claudio Webber; Loreni Teresinha Brandalise. A coleta seletiva e reaproveitamento do lixo domiciliar: Estudo e aplicação prática em Lindoeste Paraná (2020). Revista Competitividade e Sustentabilidade (Unioeste), v. 7, n. 1, p. 214-224.",
+        "u": "https://e-revista.unioeste.br/index.php/comsus/article/view/20716",
+        "tx": "O estudo analisa como implantar de forma efetiva a coleta seletiva e o reaproveitamento de resíduos sólidos domiciliares em Lindoeste, apoiado em legislação, literatura e relatórios técnicos disponibilizados pelo município. Conclui que a combinação de educação ambiental, parcerias locais e planejamento da gestão municipal sustenta a destinação adequada dos resíduos."
       }
     ],
     "Manfrinópolis": [
@@ -30214,6 +30315,20 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": true,
+        "cr": "Rafaela Ganzala; Loreni Teresinha Brandalise. Elaboração do Plano Municipal de Saneamento Básico de Boa Vista Da Aparecida e as ações da Lei Federal de Saneamento Básico n.º 11.445/07 (2020). Revista Competitividade e Sustentabilidade (Unioeste), v. 7, n. 1, p. 13-23.",
+        "u": "https://e-revista.unioeste.br/index.php/comsus/article/view/20622",
+        "tx": "O relato técnico analisa o termo de referência para revisão do Plano Municipal de Saneamento Básico (PMSB) de Boa Vista da Aparecida frente às exigências da Lei Federal nº 11.445/2007 e compara a primeira versão do plano municipal com outro plano semelhante. Conclui que o termo de referência atende às normas vigentes de saneamento e habilita o município à captação de recursos públicos."
       }
     ],
     "Formosa do Oeste": [
@@ -30298,6 +30413,20 @@
         "tx": "O registro do IBGE aponta que as primeiras referências de Iguatu datam de 1958, quando a empresa Comércio e Indústria Vale do Rio Bom Ltda., formada pelos irmãos Pântano e Artêmio Zancanaro, adquiriu a gleba nº 9 no município de Corbélia. A partir de 1962, a gleba foi loteada em pequenas propriedades de menos de 10 alqueires, atraindo famílias pioneiras e iniciando a construção da cidade.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "povos-originarios",
+        "e": "Eixo 6",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Jardel Stenio de Araujo Barbosa; Paula Rocha Marino de Araujo; Ânderson Marcelo Schmitt. Aspectos da indústria pré-colonial do Oeste paranaense: uma análise do material do Sítio Sapucaia 4 (Iguatu, PR, Brasil) (2024). Revista Ibero-Americana de Humanidades, Ciências e Educação (REASE), v. 10, n. 10, p. 2577-2595.",
+        "u": "https://periodicorease.pro.br/rease/article/view/16110",
+        "tx": "O artigo analisa 373 peças líticas — de lascas a ferramentas, encontradas em sua maioria em superfície — resgatadas no Sítio Arqueológico Sapucaia 4, localizado em Iguatu na divisa com Braganey e Corbélia. A análise estilística relaciona o acervo à ocupação humana pré-colonial do Oeste do Paraná e indica possíveis reocupações por grupos distintos ou uso específico do sítio."
       }
     ],
     "Jesuítas": [
