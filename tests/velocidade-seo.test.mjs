@@ -171,9 +171,9 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
   assert.equal(resumo.cidadesRede, 377);
   assert.equal(resumo.nresDistintosLimpos, 32);
   assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 27);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 60);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 50);
   assert.equal(resumo.cidadesFinasSemReservaRegional, 21);
-  assert.equal(resumo.obras, 1987);
+  assert.equal(resumo.obras, 1997);
 
   const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-qual-'));
   try {

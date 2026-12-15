@@ -3318,10 +3318,33 @@
   "São Jorge do Patrocínio": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Rodakiewisk, Paula; Hulsmeyer, Alexander Fabbri. Análise quantitativa da cobertura florestal do município de São Jorge do Patrocínio – PR, com o uso de imagem de satélite. Akrópolis – Revista de Ciências Humanas da UNIPAR, v. 13, n. 4, 2005.",
+      "u": "https://www.revistas.unipar.br/index.php/akropolis/article/view/496",
+      "nc": false,
+      "tx": "Utilizando sensoriamento remoto e geoprocessamento, o artigo quantifica os remanescentes florestais de São Jorge do Patrocínio e de sua APA limítrofe ao Parque Nacional de Ilha Grande,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — São Jorge do Patrocínio (sem ponto no mapa)",
+      "cr": "Dalto, Helena Alves. Educação infantil, pobreza e desigualdade social na perspectiva do CMEI do município de São Jorge do Patrocínio (2016). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/53888",
+      "nc": false,
+      "tx": "A pesquisa qualitativa e documental examina como a pobreza, a diversidade e a desigualdade aparecem no Plano Municipal de Educação, no Projeto Político Pedagógico do CMEI, no material didático…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Flavio Fabrini. Formação socioespacial do noroeste do Paraná e a ação da Companhia Byington (2015). Revista Produção Acadêmica, Núcleo de Estudos Urbanos Regionais e Agrários (NURBA/UFT), n. 2, p. 66-86.",
       "u": "https://sistemas.uft.edu.br/periodicos/index.php/producaoacademica/article/download/1998/8642",
       "nc": false,
       "tx": "O artigo estuda a ação da Companhia Byington na formação do noroeste do Paraná a partir de meados do século XX. São Jorge do Patrocínio faz parte do recorte, com Altônia, Esperança Nova, Pérola…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Fabrini discute a imagem de \"território vazio\" criada pelas companhias colonizadoras, que deixou em segundo plano posseiros, indígenas e pequenos proprietários."
     },
     {
@@ -3330,24 +3353,41 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedopatrocinio.pdf",
       "nc": false,
       "tx": "O documento conta que os primeiros moradores chegaram no início dos anos 1960, vindos de regiões cafeeiras do Paraná e de outros estados. A área foi loteada pela companhia Byington em pequenos…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "O IBGE escreve \"Byngton\"; outras fontes usam \"Byington\"."
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Fernando Augusto Montai y Lopes, Máriam Trierveiler Pereira e Samuel Ronobo Soares. Perfil da proteção ambiental conferido ao oeste paranaense: do Parque Nacional de Sete Quedas ao Parque Nacional de Ilha Grande (2021). Research, Society and Development, v. 10, n. 6, e47010616112.",
-      "u": "https://rsdjournal.org/index.php/rsd/article/download/16112/14310",
-      "nc": false,
-      "tx": "O artigo revê a proteção ambiental no oeste do Paraná até a criação do Parque Nacional de Ilha Grande, em 1997. O texto cita Áreas de Proteção Ambiental municipais criadas em São Jorge do…",
-      "cu": "O município aparece só em parte do texto, que é regional. Licença CC BY 4.0 (sem cláusula não comercial)."
     }
   ],
   "Rondon": [
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Grespan, Rosana Pimentel de Castro. Educar para a diversidade sexual e de gênero: limites e possibilidades da prática docente no ensino médio público no município de Rondon-PR. Dissertação (Mestrado) – Universidade Estadual do Paraná, 2020.",
+      "u": "https://repositorio.unespar.edu.br/handle/123456789/728",
+      "nc": false,
+      "tx": "A dissertação analisa a heteronormatividade e a educação para a diversidade sexual e de gênero por meio de intervenção pedagógica de vinte aulas de Sociologia com estudantes do ensino médio em…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Rondon (sem ponto no mapa)",
+      "cr": "Grespan, Rosana Pimentel de Castro; Ramos, Antoneli da Silva; Stentzler, Márcia Marlene. História de vida de professora primária: a experiência de Antonia Linares Franchini no município de Rondon, Paraná (1964 – 2006) (2020). Revista Cocar (UEPA), v. 14, n. 30, p. 1-21.",
+      "u": "https://periodicos.uepa.br/index.php/cocar/article/view/3252",
+      "nc": false,
+      "tx": "O artigo reconstitui a trajetória de 42 anos de docência de Antonia Linares Franchini em Rondon (PR), entre 1964 e 2006, com base em entrevista de história oral, diplomas e fotografias de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Tomás Antonio Moreira e Maria Inês Terbeck. Planos diretores municipais de pequeno porte no Paraná: Cianorte, Rondon e São Tomé (2015). urbe. Revista Brasileira de Gestão Urbana, v. 7, n. 2, p. 227-236.",
       "u": "https://www.redalyc.org/pdf/1931/193138485007.pdf",
       "nc": false,
       "tx": "O artigo avalia como municípios pequenos do noroeste do Paraná aplicam seus Planos Diretores Municipais. Rondon é um dos três estudos de caso, ao lado de Cianorte e São Tomé. Os autores…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "A página indica licença Creative Commons sem dizer a versão; conferir antes de reproduzir trechos."
     },
     {
@@ -3355,7 +3395,10 @@
       "cr": "Vitor Hugo Ribeiro. Mobilidade forçada e exploração da força de trabalho: um olhar para os trabalhadores da cana-de-açúcar do Noroeste Paranaense (2011). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
       "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2011-pdfs/VitorHugoRibeiro.pdf",
       "nc": false,
-      "tx": "A dissertação estuda os trabalhadores volantes, os boias-frias, que cortam e plantam cana no noroeste do Paraná. Rondon, São Tomé e Cidade Gaúcha são os municípios estudados, cada um com…",
+      "tx": "Rondon tem capítulo próprio na dissertação regional de Ribeiro sobre os trabalhadores volantes — os boias-frias — que cortam e plantam cana-de-açúcar no noroeste do Paraná, ao lado de São Tomé…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Tema sensível: condições duras de trabalho. Ribeiro usa o conceito de \"mobilidade forçada\"; apresentar como interpretação da pesquisa."
     },
     {
@@ -3364,6 +3407,8 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rondon.pdf",
       "nc": false,
       "tx": "O documento conta que Rondon foi fundada por Leôncio de Oliveira Cunha, proprietário de uma gleba, com os primeiros alicerces em 1945. O nome homenageia o marechal Rondon, de quem o fundador…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "O IBGE escreve o nome do marechal como \"Mariano da Silva Rondon\". Não confundir Rondon com Marechal Cândido Rondon, no oeste do estado."
     }
   ],
@@ -3374,14 +3419,30 @@
       "u": "https://revista.fct.unesp.br/index.php/pegada/article/download/2087/2133/6995",
       "nc": false,
       "tx": "O artigo analisa os efeitos sociais e ambientais da expansão da cana-de-açúcar para etanol em São Tomé. Discute a pressão sobre a produção de alimentos e a vida dos trabalhadores que cortam…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Texto crítico sobre o setor sucroalcooleiro; apresentar como interpretação de Ribeiro (2013) e ouvir outras visões."
+    },
+    {
+      "pt": "leitura de contexto — São Tomé (sem ponto no mapa)",
+      "cr": "Silva, Otavio Henrique da; Locastro, João Karlos; Sanches, Suely da Penha; De Angelis Neto, Generoso; De Angelis, Bruno Luiz Domingos; Caxambu, Marcelo Galeazzi. Avaliação da arborização viária da cidade de São Tomé, Paraná (2019). Ciência Florestal (UFSM), v. 29, n. 1, p. 371-384.",
+      "u": "https://periodicos.ufsm.br/cienciaflorestal/article/view/24889",
+      "nc": false,
+      "tx": "O estudo realizou um censo completo das árvores acima de 1 metro nas vias públicas de São Tomé, registrando 3.085 exemplares de 63 espécies vegetais, com predomínio de oiti (Licania tomentosa,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Vitor Hugo Ribeiro. Mobilidade forçada e exploração da força de trabalho: um olhar para os trabalhadores da cana-de-açúcar do Noroeste Paranaense (2011). Dissertação (Mestrado em Geografia), Universidade Estadual de Maringá, Programa de Pós-Graduação em Geografia.",
       "u": "https://sites.uem.br/pge/documentos-para-publicacao/dissertacoes-1/defesas-2011-pdfs/VitorHugoRibeiro.pdf",
       "nc": false,
-      "tx": "A dissertação estuda os trabalhadores volantes, os boias-frias, que cortam e plantam cana no noroeste do Paraná. Rondon, São Tomé e Cidade Gaúcha são os municípios estudados, cada um com…",
+      "tx": "Em escala regional no noroeste do Paraná, a dissertação de Ribeiro dedica um capítulo próprio a São Tomé — assim como a Rondon e Cidade Gaúcha — por terem muita cana e unidades do setor…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Tema sensível: condições duras de trabalho. Ribeiro usa o conceito de \"mobilidade forçada\"; apresentar como interpretação da pesquisa."
     },
     {
@@ -3389,7 +3450,31 @@
       "cr": "Adevanilde Cristina Bueno Castelar Romão e Marta Luzia de Souza. Análise do uso e ocupação do solo na bacia do Ribeirão São Tomé, noroeste do Paraná – PR (1985 e 2008) (2011). Ra'e Ga: o Espaço Geográfico em Análise (UFPR), v. 21.",
       "u": "https://revistas.ufpr.br/raega/article/view/16657",
       "nc": false,
-      "tx": "O estudo compara mapas de uso do solo de 1985 e 2008 na bacia do Ribeirão São Tomé, que abrange os municípios de Cianorte e São Tomé. As lavouras temporárias passaram de 75,3% para 81,2% da…"
+      "tx": "O estudo compara mapas de uso do solo de 1985 e 2008 na bacia do Ribeirão São Tomé, que abrange os municípios de Cianorte e São Tomé. As lavouras temporárias passaram de 75,3% para 81,2% da…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Tomás Antonio Moreira e Maria Inês Terbeck. Planos diretores municipais de pequeno porte no Paraná: Cianorte, Rondon e São Tomé (2015). urbe. Revista Brasileira de Gestão Urbana, v. 7, n. 2, p. 227-236.",
+      "u": "https://www.redalyc.org/pdf/1931/193138485007.pdf",
+      "nc": false,
+      "tx": "O artigo avalia como municípios pequenos do noroeste do Paraná aplicam seus Planos Diretores Municipais. São Tomé é um dos três estudos de caso, com Cianorte e Rondon. Os autores concluem que…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
+      "cu": "A página indica licença Creative Commons sem dizer a versão."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "IBGE. São Tomé, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/soatome.pdf",
+      "nc": false,
+      "tx": "O documento conta que São Tomé surgiu como um dos núcleos da companhia de terras do norte do Paraná, a mesma de Londrina, Maringá e Cianorte. As florestas de peroba e jacarandá deram lugar a…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
+      "cu": "O IBGE tem duas fichas para São Tomé; a outra (saotome.pdf) traz só a formação administrativa. O texto não explica a história do Caminho de São Tomé; buscar outra fonte antes de aprofundar."
     }
   ],
   "Maripá": [
@@ -3676,31 +3761,62 @@
   "Jussara": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Souza, Jeane de Oliveira. Morfologia urbana: um estudo sobre a pequena localidade de Jussara – (PR). Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá, 2022.",
+      "u": "https://repositorio.uem.br/jspui/handle/1/6737",
+      "nc": false,
+      "tx": "A dissertação analisa a morfologia urbana de Jussara, fundada em 1951 com traçado planejado pela Companhia Melhoramentos Norte do Paraná, discutindo os efeitos da lógica de mercado na forma…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Jussara (sem ponto no mapa)",
+      "cr": "Balassa, Dobleday Lima. Metodologia no ensino e aprendizagem da sociologia no 1º ano do ensino médio (2014). Universidade Tecnológica Federal do Paraná (UTFPR).",
+      "u": "https://repositorio.utfpr.edu.br/items/f7f09680-d01c-42b4-8a55-a2797dc6a59e",
+      "nc": false,
+      "tx": "A monografia analisa as metodologias de ensino e aprendizagem de Sociologia no 1º ano do Ensino Médio do Colégio Estadual Senador Moraes de Barros, no município de Jussara (PR). Com…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Ueslei Teodoro; Eunice Aparecida Bianchi Galati; João Balduíno Kühl; Ana Leuch Lozovei. Controle de flebotomíneos com DDT, em àrea endêmica de leishmaniose tegumentar no estado do Paraná, sul do Brasil (1998). Brazilian Archives of Biology and Technology.",
       "u": "https://doi.org/10.1590/s1516-89131998000300014",
       "nc": true,
-      "tx": "O artigo avaliou o uso do inseticida DDT no controle de flebotomíneos em residências, um chiqueiro e uma árvore na Fazenda Jussara, no município de Jussara (PR), entre 1992 e 1993. Antes da…"
+      "tx": "O artigo avaliou o uso do inseticida DDT no controle de flebotomíneos em residências, um chiqueiro e uma árvore na Fazenda Jussara, no município de Jussara (PR), entre 1992 e 1993. Antes da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "Sede municipal de Jussara",
       "cr": "IBGE. Jussara (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jussara.pdf",
       "nc": false,
-      "tx": "O registro do IBGE destaca que Jussara foi um dos patrimônios fundados pela Companhia de Terras Norte do Paraná, passando de distrito criado em abril de 1955 a município autônomo já em julho do…"
+      "tx": "O registro do IBGE destaca que Jussara foi um dos patrimônios fundados pela Companhia de Terras Norte do Paraná, passando de distrito criado em abril de 1955 a município autônomo já em julho do…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Thaís Gomes Verzignassi Silveira; Ueslei Teodoro; Maria Valdrinez Campana Lonardoni; Max Jean Ornelas Toledo. Investigação sorológica em cães de área endêmica de leishmaniose tegumentar, no Estado do Paraná, Sul do Brasil (1996). Cadernos de Saúde Pública.",
       "u": "https://doi.org/10.1590/s0102-311x1996000100020",
       "nc": true,
-      "tx": "O artigo investigou 132 cães em seis propriedades agrícolas da Companhia Melhoramentos Norte do Paraná localizadas nos municípios de Jussara e Terra Boa, no Noroeste paranaense. Pela técnica de…"
+      "tx": "O artigo investigou 132 cães em seis propriedades agrícolas da Companhia Melhoramentos Norte do Paraná localizadas nos municípios de Jussara e Terra Boa, no Noroeste paranaense. Pela técnica de…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Airton Pereira de Lima; Lorivaldo Minelli; Ueslei Teodoro; Éder Comunello. Distribuição da leishmaniose tegumentar por imagens de sensoreamento remoto orbital, no Estado do Paraná, Brasil (2002). Anais Brasileiros de Dermatologia.",
       "u": "https://doi.org/10.1590/s0365-05962002000600005",
       "nc": true,
-      "tx": "O estudo mapeou casos de leishmaniose tegumentar no Paraná entre 1993 e 1998 e utilizou imagens de sensoreamento remoto orbital para analisar 231 casos em Cianorte, Japurá, Jussara e São Tomé.…"
+      "tx": "O estudo mapeou casos de leishmaniose tegumentar no Paraná entre 1993 e 1998 e utilizou imagens de sensoreamento remoto orbital para analisar 231 casos em Cianorte, Japurá, Jussara e São Tomé.…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Nossa Senhora das Graças": [
@@ -3918,25 +4034,43 @@
   ],
   "Alto Paraíso": [
     {
-      "pt": "Distrito de Porto Figueira, Alto Paraíso",
-      "cr": "Aristeu Vieira da Silva, Alfredo Wagner Teles da Silva, Duarte Alves do Araújo, Leonardo Garcia Velásquez. SOROEPIDEMIOLOGIA DA DOENÇA DE CHAGAS NO PORTO FIGUEIRA DISTRITO DE ALTO PARAÍSO - PARANÁ (2009). Arquivos de Ciências da Saúde da UNIPAR.",
-      "u": "https://biblat.unam.mx/es/revista/arquivos-de-ciencias-da-saude-da-unipar/articulo/soroepidemiologia-da-doenca-de-chagas-no-porto-figueira-distrito-de-alto-paraiso-parana",
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Silva, Aristeu Vieira da et al. Soroepidemiologia da doença de Chagas no Porto Figueira, distrito de Alto Paraíso – Paraná. Arquivos de Ciências da Saúde da UNIPAR, v. 13, n. 3, 2009.",
+      "u": "https://revistas.unipar.br/index.php/saude/article/view/3201",
       "nc": false,
-      "tx": "O estudo analisou amostras de sangue e dados socioeconômicos e epidemiológicos de 100 moradores de Porto Figueira, distrito de Alto Paraíso, para identificar anticorpos contra a doença de…"
+      "tx": "O estudo avaliou a soroprevalência de anticorpos anti-Trypanosoma cruzi e o perfil socioeconômico de 100 moradores do distrito de Porto Figueira, em Alto Paraíso, registrando 2% de positividade…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Alto Paraíso (sem ponto no mapa)",
+      "cr": "Cavichioli, Leticia. Diagnótico do plano de gerenciamento de resíduos sólidos urbano no município de Alto Paraíso (2015). Universidade Tecnológica Federal do Paraná (UTFPR).",
+      "u": "https://repositorio.utfpr.edu.br/items/fb13979b-c94e-4149-8687-839ff30c2184",
+      "nc": false,
+      "tx": "A monografia analisa o gerenciamento de resíduos sólidos urbanos implantado a partir de 2010 em Alto Paraíso (PR), levantando as técnicas adotadas e as dificuldades operacionais enfrentadas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Rubens Griep, Lucas Zanella Tonin. GASTOS COM ATENÇÃO BÁSICA EM SAÚDE E SUA RELAÇÃO COM A MELHORIA DE INDICADORES DE SAÚDE EM DOIS MUNICÍPIOS DE PEQUENO PORTE NO PARANÁ (2015). Revista Thêma et Scientia.",
       "u": "https://themaetscientia.fag.edu.br/index.php/RTES/article/view/751",
       "nc": false,
-      "tx": "A pesquisa comparou o investimento em atenção básica à saúde e dados epidemiológicos de dois municípios paranaenses de pequeno porte, Anahy e Alto Paraíso, com base em registros do Ministério…"
+      "tx": "A pesquisa comparou o investimento em atenção básica à saúde e dados epidemiológicos de dois municípios paranaenses de pequeno porte, Anahy e Alto Paraíso, com base em registros do Ministério…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Alto Paraíso (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altoparaiso.pdf",
       "nc": false,
-      "tx": "O documento do IBGE narra que a ocupação da antiga Vila Alta começou por volta de 1960 com a colonização da Gleba Vila Alta pela COBRINCO, impulsionada pela cultura do café e pelo extrativismo…"
+      "tx": "O documento do IBGE narra que a ocupação da antiga Vila Alta começou por volta de 1960 com a colonização da Gleba Vila Alta pela COBRINCO, impulsionada pela cultura do café e pelo extrativismo…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Araruna": [
@@ -5463,21 +5597,39 @@
       "cr": "Ribeiro, Simone Cristina Palota. Uma proposta de trabalho com a concordância de número em textos de alunos do Ensino Fundamental II (2020). UNIOESTE.",
       "u": "https://tede.unioeste.br/handle/tede/4954",
       "nc": false,
-      "tx": "A dissertação investigou a concordância nominal e verbal de número em textos de estudantes do Ensino Fundamental II de uma escola estadual em Esperança Nova. Apoiada na Sociolinguística…"
+      "tx": "A dissertação investigou a concordância nominal e verbal de número em textos de estudantes do Ensino Fundamental II de uma escola estadual em Esperança Nova. Apoiada na Sociolinguística…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Esperança Nova (sem ponto no mapa)",
+      "cr": "Penasso, Danielle da Silva. Ações educativas sobre puericultura : a importância do acompanhamento no crescimento e desenvolvimento infantil (2021). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/72895",
+      "nc": false,
+      "tx": "O projeto de intervenção relata uma pesquisa-ação conduzida no último trimestre de 2020 na Unidade Básica de Saúde de Esperança Nova, onde a puericultura se concentra no Posto de Saúde Central.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede municipal de Esperança Nova",
       "cr": "IBGE. Esperança Nova (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/esperancanova.pdf",
       "nc": false,
-      "tx": "De acordo com o IBGE, o distrito foi criado com o nome de Boa Esperança pela lei estadual nº 5903, de 3 de janeiro de 1969, subordinado a Pérola. A elevação à categoria de município, já com o…"
+      "tx": "De acordo com o IBGE, o distrito foi criado com o nome de Boa Esperança pela lei estadual nº 5903, de 3 de janeiro de 1969, subordinado a Pérola. A elevação à categoria de município, já com o…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Fabrini, Flávio. Formação socioespacial do Noroeste do Paraná e a ação da Companhia Colonizadora Byington (2014). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_e8c5961c02120b653d90715c6b6263aa",
       "nc": false,
-      "tx": "O estudo examina a formação socioespacial do Noroeste do Paraná a partir da ação da Companhia Colonizadora Byington na microrregião de Umuarama desde 1950, espaço que abrange Altônia, Esperança…"
+      "tx": "O estudo examina a formação socioespacial do Noroeste do Paraná a partir da ação da Companhia Colonizadora Byington na microrregião de Umuarama desde 1950, espaço que abrange Altônia, Esperança…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Francisco Alves": [
@@ -5795,21 +5947,39 @@
       "cr": "Ferreira, William Henrique Kurunczi. Geotecnologias aplicadas à fragilidade ambiental: da análise regional ao estudo local de voçoroca com drone no Noroeste do Paraná (2026). UEL.",
       "u": "https://repositorio.uel.br/items/6f0d5499-8467-4015-a7cf-d7e6ac1ae7c8",
       "nc": false,
-      "tx": "A dissertação articula a análise regional da fragilidade ambiental na Região Imediata de Cianorte com o estudo local dos mecanismos de gênese e evolução de uma voçoroca situada em Guaporema,…"
+      "tx": "A dissertação articula a análise regional da fragilidade ambiental na Região Imediata de Cianorte com o estudo local dos mecanismos de gênese e evolução de uma voçoroca situada em Guaporema,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Guaporema (sem ponto no mapa)",
+      "cr": "Almeida, Valkiria Trindade; Rocha, Márcio Mendes. Um olhar sobre as potencialidades produtivas locais para o desenvolvimento: as artesãs do município de Guaporema (2010). Revista Latino-Americana de Geografia e Gênero (UEPG), v. 1, n. 2, p. 280-294.",
+      "u": "https://revistas.uepg.br/index.php/rlagg/article/view/1074",
+      "nc": false,
+      "tx": "O artigo adota Guaporema como estudo de caso para propor uma metodologia de diagnóstico de potencialidades produtivas voltada à pré-incubação de empreendimentos econômicos solidários. Diante…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede municipal de Guaporema",
       "cr": "IBGE. Guaporema (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guaporema.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, entre 1946 e 1948 pioneiros vindos do Rio Grande do Sul e de São Paulo ocuparam as terras férteis próximas ao rio Ivaí visando à expansão da cafeicultura. O texto recolhe duas…"
+      "tx": "Segundo o IBGE, entre 1946 e 1948 pioneiros vindos do Rio Grande do Sul e de São Paulo ocuparam as terras férteis próximas ao rio Ivaí visando à expansão da cafeicultura. O texto recolhe duas…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Dias, Rodrigo Diorio Souza. Tipologia de sistemas de produção de leite de base familiar como ferramenta para orientar ações de assistência técnica (2011). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_6412ced0808c29c6e9caabb660ffc30d",
       "nc": false,
-      "tx": "O estudo analisa sistemas familiares de produção de leite na microrregião Amerios, no noroeste do Paraná, abrangendo propriedades em dez municípios, entre eles Guaporema. Foram selecionadas 33…"
+      "tx": "O estudo analisa sistemas familiares de produção de leite na microrregião Amerios, no noroeste do Paraná, abrangendo propriedades em dez municípios, entre eles Guaporema. Foram selecionadas 33…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Inajá": [
@@ -5987,25 +6157,53 @@
   ],
   "Terra Boa": [
     {
-      "pt": "Políticas de defesa civil em Terra Boa (2011–2014)",
-      "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
-      "nc": false,
-      "tx": "O trabalho desenvolve um estudo comparativo sobre a evolução e a implementação das políticas públicas de defesa civil no Brasil, no Estado do Paraná e em quatro municípios paranaenses —…"
-    },
-    {
       "pt": "Patrimônio de Terra Boa e formação do município",
       "cr": "IBGE. Terra Boa (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/terraboa.pdf",
       "nc": false,
-      "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa…"
+      "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Paulo Sergio Gusmão. \"Centro e centralidade na produção do espaço urbano da pequena cidade de Terra Boa-PR\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
+      "u": "https://repositorio.unespar.edu.br/handle/123456789/267",
+      "nc": false,
+      "tx": "Dissertação que mapeia o uso do solo e a centralidade urbana de Terra Boa a partir da Avenida Brasil, destacando o papel regional dos serviços médico-hospitalares, das indústrias têxteis,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Terra Boa (sem ponto no mapa)",
+      "cr": "Santos, Liriani de Lima. Das escolas rurais às escolas do campo: um estudo de caso no município de Terra Boa-Paraná (2018). Revista de Ensino de Geografia (UFU), v. 9, n. 17, p. 145-154.",
+      "u": "https://seer.ufu.br/index.php/revistadeensinodegeografia/article/view/76788",
+      "nc": false,
+      "tx": "O artigo reconstitui a trajetória da educação rural em Terra Boa em três momentos: a abertura de escolas durante a colonização privada, o fechamento de unidades com o esvaziamento do campo e a…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Políticas de defesa civil em Terra Boa (2011–2014)",
+      "cr": "Silva, Jorge Inácio da. Políticas públicas de defesa civil no Estado do Paraná : um estudo comparativo entre os municípios de Maringá, Colorado, Querência do Norte e Terra Boa, entre os anos de 2011 e 2014 (2016). UEM.",
+      "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
+      "nc": false,
+      "tx": "O trabalho desenvolve um estudo comparativo sobre a evolução e a implementação das políticas públicas de defesa civil no Brasil, no Estado do Paraná e em quatro municípios paranaenses —…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Souza, Anderson Wesley de Lima. Evolução do uso da terra na bacia do Rio Claro, Paraná : 1985-2015 (2017). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_1c43d1355a098fe1bc25c8b999680bc7",
       "nc": false,
-      "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O…"
+      "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Ampére": [
@@ -7659,28 +7857,49 @@
       "cr": "IBGE. Histórico e formação administrativa de Cafezal do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafezaldosul.pdf",
       "nc": false,
-      "tx": "A colonização de Cafezal do Sul iniciou-se em 1952 pela Colonizadora Cafezal, que adquiriu 18.000 alqueires do Estado do Paraná e promoveu a abertura de estradas e a derrubada das matas. O…"
+      "tx": "A colonização de Cafezal do Sul iniciou-se em 1952 pela Colonizadora Cafezal, que adquiriu 18.000 alqueires do Estado do Paraná e promoveu a abertura de estradas e a derrubada das matas. O…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto — Cafezal do Sul (sem ponto no mapa)",
+      "cr": "Pãoeagua, Taimara Camilo; Moritz, Jaqueline. DESTINAÇÃO DOS RESÍDUOS SÓLIDOS NA COMUNIDADE RURAL DO DISTRITO DE JANGADA, CAFEZAL DO SUL/PR E A IMPORTÂNCIA DA EDUCAÇÃO AMBIENTAL (2021). Revista Mundi Meio Ambiente e Agrárias (IFPR), v. 6, n. 2, p. 1-1–1-19.",
+      "u": "https://revistas.ifpr.edu.br/index.php/mundimaa/article/view/652",
+      "nc": false,
+      "tx": "A pesquisa-ação investigou o descarte de resíduos sólidos em 45 domicílios da comunidade rural do Distrito de Jangada, em Cafezal do Sul (PR), apontando que 55% dos entrevistados queimam…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Leal, Aguinaldo José Freitas. Viabilidade econômica do cultivo de abacaxi no arenito Caiuá, região noroeste do estado do Paraná (2009). UNESP.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_876dd13d88f6cb00921567d7b0394616",
       "nc": false,
-      "tx": "Diante da busca por alternativas agrícolas rentáveis para o arenito Caiuá, o estudo avaliou a viabilidade econômica do cultivo de abacaxi na região noroeste do Paraná visitando três produtores…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Yamada Danilussi, Bruno. WEED MANAGEMENT IN CORN INTERCROPPED WITH Urochloa ruziziensis (2025). UEMS.",
-      "u": "https://periodicosonline.uems.br/index.php/agrineo/article/view/8701",
-      "nc": false,
-      "tx": "O estudo buscou alternativas de controle químico de plantas daninhas no cultivo de milho consorciado com Urochloa ruziziensis, visando reduzir infestações comuns em monocultivos. Foram…"
+      "tx": "Diante da busca por alternativas agrícolas rentáveis para o arenito Caiuá, o estudo avaliou a viabilidade econômica do cultivo de abacaxi na região noroeste do Paraná visitando três produtores…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Rodovia PR-323 (trecho Maringá – Cafezal do Sul)",
       "cr": "Garbin, Estevão Pastori. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb",
       "nc": false,
-      "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul.…"
+      "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Yamada Danilussi, Bruno. WEED MANAGEMENT IN CORN INTERCROPPED WITH Urochloa ruziziensis (2025). UEMS.",
+      "u": "https://periodicosonline.uems.br/index.php/agrineo/article/view/8701",
+      "nc": false,
+      "tx": "O estudo buscou alternativas de controle químico de plantas daninhas no cultivo de milho consorciado com Urochloa ruziziensis, visando reduzir infestações comuns em monocultivos. Foram…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Douradina": [
@@ -7768,32 +7987,43 @@
   ],
   "Perobal": [
     {
+      "pt": "leitura de contexto — Perobal (sem ponto no mapa)",
+      "cr": "Barradas, Lana Karla de Alvarenga. Agricultura familiar : identidade e cultura no municipio de Perobal-PR (2014). Universidade Federal do Paraná (UFPR).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/50348",
+      "nc": false,
+      "tx": "O estudo de caso analisa as relações sociais, econômicas e culturais da agricultura familiar em Perobal, articulando dados da Feira Municipal e de uma turma do 4º ano da Escola Municipal Dimas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Bechlin, André Ricardo. ALTERAÇÕES NA ESTRUTURA PRODUTIVA E NO MERCADO DE TRABALHO FORMAL DECORRENTES DA FALÊNCIA DE UMA AGROINDÚSTRIA CANAVIEIRA EM ENGENHEIRO BELTRÃO E PEROBAL (PR)/Changes in the productive structure and formal labor market resulting from the bankruptcy of a sugarcane agroindustry in Engenheiro Beltrão and Perobal (PR) (2020). UNIOESTE.",
       "u": "https://saber.unioeste.br/index.php/gepec/article/view/25282",
       "nc": true,
-      "tx": "O artigo analisa as mudanças na estrutura produtiva e no mercado de trabalho formal de Perobal e Engenheiro Beltrão após a falência de uma agroindústria canavieira, no período de 2007 a 2016.…"
+      "tx": "O artigo analisa as mudanças na estrutura produtiva e no mercado de trabalho formal de Perobal e Engenheiro Beltrão após a falência de uma agroindústria canavieira, no período de 2007 a 2016.…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Comunidade rural de Perobal",
       "cr": "João Emanuel Granato. Projeto de intervenção para cuidados com a saúde mental de usuários idosos em uma comunidade rural do município de Perobal/PR (2024). UFMG.",
       "u": "https://hdl.handle.net/1843/821",
       "nc": false,
-      "tx": "O trabalho propõe uma intervenção voltada a idosos em isolamento social e sofrimento psíquico em uma comunidade rural de Perobal, no noroeste do Paraná. A proposta prevê triagem com a escala…"
-    },
-    {
-      "pt": "Propriedade Monte Belo (Perobal)",
-      "cr": "MARTINEZ, Claudio Victor Ortiz. GESTÃO DA PROPRIEDADE COMO EMPRESA RURAL E VIABILIDADE REAL DAS ATIVIDADES AGRÍCOLAS – CASO PROPRIEDADE MONTE BELO (PEROBAL - PR) (2009). UniCesumar.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_bf213850e3bfe581d8d428dbc369dcbe",
-      "nc": false,
-      "s": "conferir"
+      "tx": "O trabalho propõe uma intervenção voltada a idosos em isolamento social e sofrimento psíquico em uma comunidade rural de Perobal, no noroeste do Paraná. A proposta prevê triagem com a escala…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Perobal (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/perobal.pdf",
       "nc": false,
-      "tx": "Por volta de 1950, a área de Perobal era coberta por mata fechada com grande presença de peroba, origem do nome do município criado como distrito de Umuarama em 1961. A população local…"
+      "tx": "Por volta de 1950, a área de Perobal era coberta por mata fechada com grande presença de peroba, origem do nome do município criado como distrito de Umuarama em 1961. A população local…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Pérola": [

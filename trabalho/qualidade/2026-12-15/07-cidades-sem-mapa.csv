@@ -14,8 +14,10 @@ Ampére,principal,6,Vales do Iguaçu,5,sim,não
 Realeza,principal,6,Vales do Iguaçu,5,sim,não
 Salto do Lontra,principal,6,Vales do Iguaçu,5,sim,não
 Altônia,principal,8,Caminho das Águas,5,sim,não
+Cafezal do Sul,principal,8,Caminho das Águas,5,sim,não
 Douradina,principal,8,Caminho das Águas,5,sim,não
 Mariluz,principal,8,Caminho das Águas,5,sim,não
+São Jorge do Patrocínio,principal,8,Caminho das Águas,5,sim,não
 Reserva,principal,2,Campos Gerais,4,sim,não
 Altamira do Paraná,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
 Barbosa Ferraz,principal,3,"Ecoaventuras, Histórias e Sabores",4,sim,não
@@ -37,9 +39,9 @@ Nova Prata do Iguaçu,principal,6,Vales do Iguaçu,4,sim,não
 Santa Izabel do Oeste,principal,6,Vales do Iguaçu,4,sim,não
 Verê,principal,6,Vales do Iguaçu,4,sim,não
 Campina Grande do Sul,principal,7,Rotas do Pinhão,4,sim,não
+Alto Paraíso,principal,8,Caminho das Águas,4,sim,não
 Brasilândia do Sul,regional,8,Caminho das Águas,4,sim,não
-Cafezal do Sul,principal,8,Caminho das Águas,4,sim,não
-São Jorge do Patrocínio,principal,8,Caminho das Águas,4,sim,não
+Esperança Nova,principal,8,Caminho das Águas,4,sim,não
 Tapejara,principal,8,Cinturão Verde,4,sim,não
 Querência do Norte,principal,8,Encontro das Águas e Biomas,4,sim,não
 Santa Isabel do Ivaí,principal,8,Encontro das Águas e Biomas,4,sim,não
@@ -65,8 +67,6 @@ Saudade do Iguaçu,principal,6,Vales do Iguaçu,3,sim,não
 Balsa Nova,principal,7,Rotas do Pinhão,3,sim,não
 Campo do Tenente,regional,7,Rotas do Pinhão,3,sim,não
 Rio Branco do Sul,principal,7,Rotas do Pinhão,3,sim,não
-Alto Paraíso,principal,8,Caminho das Águas,3,sim,não
-Esperança Nova,principal,8,Caminho das Águas,3,sim,não
 Francisco Alves,regional,8,Caminho das Águas,3,sim,não
 Iporã,regional,8,Caminho das Águas,3,sim,não
 Califórnia,regional,9,Vale do Ivaí,3,sim,não
@@ -82,6 +82,9 @@ Pérola,regional,8,Caminho das Águas,2,sim,não
 Rebouças,principal,4,Terra dos Pinheirais,6,não,não
 Teixeira Soares,principal,4,Terra dos Pinheirais,6,não,não
 Jataizinho,principal,5,Norte do Paraná,6,não,não
+Jussara,principal,8,Cinturão Verde,6,não,não
+São Tomé,principal,8,Cinturão Verde,6,não,não
+Terra Boa,principal,3,"Ecoaventuras, Histórias e Sabores",5,não,não
 Porto Vitória,principal,4,Sul do Paraná,5,não,não
 Inácio Martins,principal,4,Terra dos Pinheirais,5,não,não
 Rio Azul,principal,4,Terra dos Pinheirais,5,não,não
@@ -106,8 +109,8 @@ Itapejara d'Oeste,principal,6,Vales do Iguaçu,5,não,não
 Porto Barreiro,principal,6,Vales do Iguaçu,5,não,não
 Rio Bonito do Iguaçu,principal,6,Vales do Iguaçu,5,não,não
 Doutor Ulysses,principal,7,Rotas do Pinhão,5,não,não
-Jussara,principal,8,Cinturão Verde,5,não,não
-São Tomé,principal,8,Cinturão Verde,5,não,não
+Perobal,principal,8,Caminho das Águas,5,não,não
+Rondon,principal,8,Cinturão Verde,5,não,não
 Ariranha do Ivaí,principal,9,Vale do Ivaí,5,não,não
 Mauá da Serra,regional,9,Vale do Ivaí,5,não,não
 Rio Branco do Ivaí,principal,9,Vale do Ivaí,5,não,não
@@ -119,7 +122,6 @@ Engenheiro Beltrão,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Janiópolis,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Moreira Sales,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Nova Cantu,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
-Terra Boa,principal,3,"Ecoaventuras, Histórias e Sabores",4,não,não
 Antônio Olinto,principal,4,Sul do Paraná,4,não,não
 Cruz Machado,principal,4,Sul do Paraná,4,não,não
 Paula Freitas,principal,4,Sul do Paraná,4,não,não
@@ -169,9 +171,8 @@ Paranapoema,principal,8,Águas do Arenito Caiuá,4,não,não
 Tamboara,principal,8,Águas do Arenito Caiuá,4,não,não
 Alto Piquiri,principal,8,Caminho das Águas,4,não,não
 Ivaté,principal,8,Caminho das Águas,4,não,não
-Perobal,principal,8,Caminho das Águas,4,não,não
+Guaporema,principal,8,Cinturão Verde,4,não,não
 Japurá,principal,8,Cinturão Verde,4,não,não
-Rondon,principal,8,Cinturão Verde,4,não,não
 Tuneiras do Oeste,principal,8,Cinturão Verde,4,não,não
 Santa Cruz de Monte Castelo,principal,8,Encontro das Águas e Biomas,4,não,não
 Lidianópolis,principal,9,Vale do Ivaí,4,não,não
@@ -229,7 +230,6 @@ Nova Aliança do Ivaí,regional,8,Águas do Arenito Caiuá,3,não,não
 Paraíso do Norte,principal,8,Águas do Arenito Caiuá,3,não,não
 Xambrê,regional,8,Caminho das Águas,3,não,não
 Cidade Gaúcha,principal,8,Cinturão Verde,3,não,não
-Guaporema,principal,8,Cinturão Verde,3,não,não
 Itaúna do Sul,principal,8,Encontro das Águas e Biomas,3,não,não
 Santa Mônica,regional,8,Encontro das Águas e Biomas,3,não,não
 Cambira,principal,9,Vale do Ivaí,3,não,não
