@@ -5,6 +5,7 @@ import { gzipSync } from 'node:zlib';
 import { cidadeSlug } from './bussola.mjs';
 import { BASE } from './seo-jsonld.mjs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
 
 export const LIMITE_GZIP_BYTES = 280 * 1024;
 
@@ -96,7 +97,7 @@ export function montarIndiceBusca({ ler }) {
       titulo: tituloCurto,
       cidade: chave,
       url,
-      termos: normalizarTermo(`${chave} ${it.linha || it.l || ''} ${it.sublinha || ''} ${it.pt || ''} ${it.cr}`),
+      termos: normalizarTermo(`${chave} ${nomeLinhaTematica(it.linha, 'pt')} ${it.sublinha || ''} ${it.pt || ''} ${it.cr}`),
     });
   };
   for (const [cid, lista] of Object.entries(eixosEscola.porCidade || {})) {

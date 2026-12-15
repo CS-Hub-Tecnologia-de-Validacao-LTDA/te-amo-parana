@@ -146,24 +146,24 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
           cidade: 'Abatiá',
           leitura_cidade: 'Segundo o IBGE, o município foi emancipado em 1947.',
           trabalhos: [
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Abatiá (s.d.).', u: 'https://biblioteca.ibge.gov.br/1.pdf', nc: false, tx: 'Resumo IBGE 1.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Censo Abatiá (2022).', u: 'https://cidades.ibge.gov.br/2', nc: false, tx: 'Resumo IBGE 2.' },
+            { p: 'C', linha: 'patrimonio-fe', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Abatiá (s.d.).', u: 'https://biblioteca.ibge.gov.br/1.pdf', nc: false, tx: 'Resumo IBGE 1.' },
+            { p: 'C', linha: 'patrimonio-fe', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE. Censo Abatiá (2022).', u: 'https://cidades.ibge.gov.br/2', nc: false, tx: 'Resumo IBGE 2.' },
           ],
         },
         {
           cidade: 'Agudos do Sul',
           leitura_cidade: 'Estudo com auditoria da prefeitura local.',
           trabalhos: [
-            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'pesquisa', cr: 'Autor X (2020). UFPR.', u: 'https://ufpr.br/1', nc: false, tx: 'Texto.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/1', nc: false, tx: 'Texto.' },
+            { p: 'A', linha: 'patrimonio-fe', s: 'pronto', tipo: 'pesquisa', cr: 'Autor X (2020). UFPR.', u: 'https://ufpr.br/1', nc: false, tx: 'Texto.' },
+            { p: 'C', linha: 'patrimonio-fe', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/1', nc: false, tx: 'Texto.' },
           ],
         },
         {
           cidade: 'Ampére',
           leitura_cidade: 'Segundo Autor Y, a cidade cresceu no sudoeste.',
           trabalhos: [
-            { p: 'A', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'pesquisa', cr: 'Autor Y (2021).', u: 'https://www.parana.pr.gov.br/proibido', nc: false, tx: 'Texto.' },
-            { p: 'C', l: 'Patrimônio e cidade', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/2', nc: false, tx: 'Texto.' },
+            { p: 'A', linha: 'patrimonio-fe', s: 'pronto', tipo: 'pesquisa', cr: 'Autor Y (2021).', u: 'https://www.parana.pr.gov.br/proibido', nc: false, tx: 'Texto.' },
+            { p: 'C', linha: 'patrimonio-fe', s: 'pronto', tipo: 'dado_oficial', cr: 'IBGE (s.d.).', u: 'https://ibge.gov.br/2', nc: false, tx: 'Texto.' },
           ],
         },
       ],
@@ -182,7 +182,8 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
           trabalhos: [
             {
               p: 'A',
-              l: 'Trabalho e ferrovia',
+              linha: 'rotas-historicas',
+              sublinha: 'Trabalho e ferrovia',
               s: 'pronto',
               tipo: 'pesquisa',
               escopo: 'regiao',
@@ -195,7 +196,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
             },
             {
               p: 'B',
-              l: 'Patrimônio e cidade',
+              linha: 'patrimonio-fe',
               s: 'pronto',
               tipo: 'pesquisa',
               escopo: 'regiao',
@@ -208,7 +209,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
             },
             {
               p: 'C',
-              l: 'Patrimônio e cidade',
+              linha: 'patrimonio-fe',
               s: 'conferir',
               tipo: 'pesquisa',
               cr: 'Outro registro em conferência (2018).',
@@ -240,7 +241,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
           trabalhos: [
             {
               p: 'A',
-              l: 'Patrimônio e cidade',
+              linha: 'educacao-escola',
               s: 'pronto',
               tipo: 'pesquisa',
               escopo: 'municipio',
@@ -251,7 +252,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
             },
             {
               p: 'C',
-              l: 'Patrimônio e cidade',
+              linha: 'patrimonio-fe',
               s: 'pronto',
               tipo: 'dado_oficial',
               escopo: 'municipio',
@@ -281,7 +282,8 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
   const okTipo = normalizarTrabalho(
     {
       p: 'A',
-      l: 'Patrimônio e cidade',
+      linha: 'patrimonio-fe',
+      sublinha: 'História local',
       s: 'pronto',
       escopo: 'municipio',
       tipo: 'pesquisa',
@@ -294,11 +296,31 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
   );
   assert.equal(okTipo.ok, true);
   assert.equal(okTipo.item.tipo, 'pesquisa');
+  assert.equal(okTipo.item.linha, 'patrimonio-fe');
+  assert.equal(okTipo.item.sublinha, 'História local');
+
+  // 13c P6: recusa linha temática livre ou ausente
+  const badLinha = normalizarTrabalho(
+    {
+      p: 'A',
+      l: 'Patrimônio e cidade',
+      s: 'pronto',
+      escopo: 'municipio',
+      tipo: 'pesquisa',
+      cr: 'Autor W (2024).',
+      u: 'https://example.org/w',
+      nc: false,
+      tx: 'Resumo.',
+    },
+    1,
+  );
+  assert.equal(badLinha.ok, false);
+  assert.ok(badLinha.erros.some((e) => e.includes('linha temática')));
 
   const badTipo = normalizarTrabalho(
     {
       p: 'A',
-      l: 'Patrimônio e cidade',
+      linha: 'patrimonio-fe',
       s: 'pronto',
       tipo: 'blog_aleatorio',
       cr: 'Autor Y (2024).',
@@ -314,7 +336,7 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
   const semTipo = normalizarTrabalho(
     {
       p: 'A',
-      l: 'Patrimônio e cidade',
+      linha: 'patrimonio-fe',
       s: 'pronto',
       cr: 'Autor Z (2024).',
       u: 'https://example.org/z',
@@ -353,7 +375,7 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
           trabalhos: [
             {
               p: 'C',
-              l: 'Patrimônio e cidade',
+              linha: 'patrimonio-fe',
               s: 'pronto',
               escopo: 'municipio',
               tipo: 'dado_oficial',
@@ -364,7 +386,7 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
             },
             {
               p: 'B',
-              l: 'Patrimônio e cidade',
+              linha: 'patrimonio-fe',
               s: 'pronto',
               escopo: 'regiao',
               recorte: 'Norte Pioneiro do Paraná',

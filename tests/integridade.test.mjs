@@ -4,6 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
+import { LINHAS_TEMATICAS_IDS } from '../src/lib/linhasTematicas.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -440,9 +441,14 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     assert.ok(/^https:\/\//.test(t.url), `URL acadêmica inválida: ${t.url}`);
   }
 
-  // Valida eixos-escola.json (13c P8: 100% das chaves de porCidade estão em rede-parana.json; recortes ficam em porRecorte)
+  // Valida eixos-escola.json (13c P8 + P6: 100% porCidade na rede, 9 linhas canônicas fechadas, zero campo legado l)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
-  assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
+  assert.equal(eixosEscola.linhasTematicas.length, 9, 'eixos-escola.json deve conter as 9 linhas temáticas canônicas');
+  assert.deepEqual(
+    eixosEscola.linhasTematicas.map((x) => x.id),
+    [...LINHAS_TEMATICAS_IDS],
+    'linhasTematicas de eixos-escola.json devem bater com src/lib/linhasTematicas.ts',
+  );
   assert.equal(eixosEscola.resumoContagens.obras, 1882, 'eixos-escola.json deve contabilizar 1882 obras distintas');
   assert.equal(eixosEscola.resumoContagens.vinculos, 2112, 'eixos-escola.json deve indexar todos os 2112 vínculos obra×cidade');
   assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
@@ -468,6 +474,11 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   ];
   for (const [cid, lista] of todosComRecorte) {
     for (const item of lista) {
+      assert.ok(!Object.hasOwn(item, 'l'), `Campo legado l ainda presente em ${cid} (13c P6)`);
+      assert.ok(
+        item.linha && LINHAS_TEMATICAS_IDS.has(item.linha),
+        `Linha temática inválida ou ausente em ${cid}: ${item.linha}`,
+      );
       if (item.s === 'conferir') {
         assert.ok(!item.tx, `Trabalho em conferência (${cid}) não pode publicar texto-base como fato!`);
       }

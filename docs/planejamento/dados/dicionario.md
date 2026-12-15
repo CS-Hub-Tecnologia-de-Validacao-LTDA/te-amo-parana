@@ -64,7 +64,8 @@
 | `eixo` | string | Eixo escolar (`Eixo 1` a `Eixo 9`). |
 | `estado` | string | Estágio de leitura (`pronto`, `restricao`, `complementar`, `conferir`). |
 | `prioridade` | `A` \| `B` \| `C` | Prioridade escolar. |
-| `linha_tematica` | string | Linha temática transversal. |
+| `linha_tematica` | ID canônico (9 valores) | Linha temática canônica (`povos-originarios`, `memoria-negra`, `rotas-historicas`, `imigracoes-migracoes`, `natureza-aguas`, `sabores-saberes`, `patrimonio-fe`, `educacao-escola`, `memoria-conflitos`). |
+| `sublinha` | string ou vazio | Especificação temática complementar preservada do levantamento original (ex.: `Indicações Geográficas`, `Guerra do Contestado`, `Sistema faxinal`). |
 | `escopo` | `municipio` \| `regiao` \| vazio | Escopo do estudo quando classificado (`municipio` ou `regiao`); vazio quando o escopo ainda não foi revisado (nunca assumido como `municipio`). |
 | `tipo` | `pesquisa` \| `dado_oficial` \| `poder_publico` \| `registro_inpi` \| `noticia` \| `editorial_institucional` \| `norma` | Classificação revisada da natureza da fonte (taxonomia fechada de 7 valores). |
 | `recorte` | string ou vazio | Nome da região estudada quando `escopo = regiao`. |

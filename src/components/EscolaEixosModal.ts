@@ -12,6 +12,7 @@ import {
 } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
 import { ORDEM_TIPOS_OBRA, ROTULO_TIPO_OBRA, type TipoObra } from '../lib/tipoObra';
+import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica, type LinhaTematicaId } from '../lib/linhasTematicas';
 import type { RegiaoId } from '../types';
 
 import { renderAula, type EscolhaAula } from './Aulas';
@@ -88,7 +89,8 @@ export type { TipoObra };
 export interface TrabalhoCidadeEscola {
   e: string; // Eixo
   p: string; // Prioridade A/B/C
-  l: string; // Linha temática
+  linha: LinhaTematicaId; // Linha temática canônica
+  sublinha?: string; // Detalhe preservado da linha temática
   pt: string; // Ponto
   s: 'pronto' | 'restricao' | 'complementar' | 'conferir';
   cr: string; // Linha de crédito
@@ -163,11 +165,10 @@ const TODOS_ITENS_EMBUTIDOS = [
   ...Object.values(DADOS.porCidade || {}).flat(),
   ...Object.values(DADOS.porRecorte || {}).flatMap((r) => r?.itens || []),
 ];
-const TODAS_LINHAS_ACERVO: string[] =
-  DADOS.todasLinhas ||
-  [...new Set(TODOS_ITENS_EMBUTIDOS.map((i) => i.l).filter(Boolean))].sort((a, b) =>
-    a.localeCompare(b, 'pt-BR'),
-  );
+const TODAS_LINHAS_ACERVO: string[] = ORDEM_LINHAS_TEMATICAS.filter((id) => {
+  if (DADOS.todasLinhas?.length) return DADOS.todasLinhas.includes(id);
+  return TODOS_ITENS_EMBUTIDOS.some((i) => i.linha === id);
+});
 const TODOS_ANOS_ACERVO: string[] =
   DADOS.todosAnos ||
   [...new Set(TODOS_ITENS_EMBUTIDOS.map((i) => extrairAnoCredito(i.cr)).filter(Boolean))].sort(
@@ -254,7 +255,7 @@ const INDICE_BUSCA_ACERVO = new WeakMap<TrabalhoCidadeEscola, string>();
 function obterIndiceBuscaItem(cid: string, item: TrabalhoCidadeEscola): string {
   let cached = INDICE_BUSCA_ACERVO.get(item);
   if (cached === undefined) {
-    cached = normalizarBusca(`${cid} ${item.pt} ${item.l} ${item.cr} ${item.tx || ''}`);
+    cached = normalizarBusca(`${cid} ${item.pt} ${nomeLinhaTematica(item.linha)} ${item.sublinha || ''} ${item.cr} ${item.tx || ''}`);
     INDICE_BUSCA_ACERVO.set(item, cached);
   }
   return cached;
@@ -623,8 +624,8 @@ export class EscolaEixosModal {
             <label>
               <span>Linha temática</span>
               <select id="escola-linha-select">
-                <option value="todas" ${this.linhaFiltro === 'todas' ? 'selected' : ''}>Todas as linhas</option>
-                ${todasLinhas.map((l) => `<option value="${escapeHtml(l)}" ${this.linhaFiltro === l ? 'selected' : ''}>${escapeHtml(l)}</option>`).join('')}
+                <option value="todas" ${this.linhaFiltro === 'todas' ? 'selected' : ''}>Todas as linhas (${todasLinhas.length})</option>
+                ${todasLinhas.map((id) => `<option value="${escapeHtml(id)}" ${this.linhaFiltro === id ? 'selected' : ''}>${escapeHtml(nomeLinhaTematica(id))}</option>`).join('')}
               </select>
             </label>
             <label>
@@ -677,7 +678,7 @@ export class EscolaEixosModal {
                 if (this.situacaoFiltro === 'prontos' && item.s !== 'pronto' && item.s !== 'restricao') continue;
                 if (this.situacaoFiltro === 'complementar' && item.s !== 'complementar') continue;
                 if (this.situacaoFiltro === 'conferir' && item.s !== 'conferir') continue;
-                if (this.linhaFiltro !== 'todas' && item.l !== this.linhaFiltro) continue;
+                if (this.linhaFiltro !== 'todas' && item.linha !== this.linhaFiltro) continue;
                 if (this.tipoFiltro !== 'todos' && item.tipo !== this.tipoFiltro) continue;
                 if (this.anoFiltro !== 'todos' && extrairAnoCredito(item.cr) !== this.anoFiltro) continue;
                 if (!termos.every((t) => obterIndiceBuscaItem(cid, item).includes(t))) continue;
@@ -717,11 +718,11 @@ export class EscolaEixosModal {
                     <article class="escola-trabalho-card">
                       <div class="escola-trabalho-meta">
                         <span class="escola-cidade-pill">${escapeHtml(cidade)}</span>
-                        <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(item.l)}${item.tipo ? ` · ${escapeHtml(ROTULO_TIPO_OBRA[item.tipo])}` : ''}</span>
+                        <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(nomeLinhaTematica(item.linha))}${item.tipo ? ` · ${escapeHtml(ROTULO_TIPO_OBRA[item.tipo])}` : ''}</span>
                         ${badgeSit(item.s)}
                         ${item.nc ? '<span class="escola-badge is-nc">Uso não comercial</span>' : ''}
                       </div>
-                      ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)} · <em>${escapeHtml(item.l)}</em></p>` : ''}
+                      ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)}${item.sublinha ? ` · <em>${escapeHtml(item.sublinha)}</em>` : ''}</p>` : ''}
                       ${
                         item.s === 'conferir'
                           ? `<p class="escola-aviso-conferir"><em>Em conferência:</em> consulte o original antes de usar nomes, datas e números.</p>`

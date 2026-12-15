@@ -4,8 +4,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TIPOS_OBRA } from '../../src/lib/tipoObra.ts';
+import { LINHAS_TEMATICAS_IDS } from '../../src/lib/linhasTematicas.ts';
 
-export { TIPOS_OBRA };
+export { TIPOS_OBRA, LINHAS_TEMATICAS_IDS };
 
 export const PALAVRAS_PROIBIDAS = [
   /\bauditori[ao]s?\b/i,
@@ -197,7 +198,8 @@ export function normalizarTrabalho(raw, eixoNumero) {
 
   const s = String(raw.s || '').trim();
   const p = String(raw.p || '').trim();
-  const l = String(raw.l || '').trim();
+  const linha = String(raw.linha || '').trim();
+  const sublinha = typeof raw.sublinha === 'string' && raw.sublinha.trim() ? raw.sublinha.trim() : undefined;
   const cr = String(raw.cr || '').trim();
   const pt = String(raw.pt || 'leitura de contexto (sem ponto no mapa)').trim();
   const escopo = raw.escopo === 'regiao' ? 'regiao' : raw.escopo === 'municipio' ? 'municipio' : undefined;
@@ -207,7 +209,9 @@ export function normalizarTrabalho(raw, eixoNumero) {
   if (!ESTADOS_VALIDOS.has(s)) erros.push(`estado inválido: ${s}`);
   if (!PRIORIDADES_VALIDAS.has(p)) erros.push(`prioridade inválida: ${p}`);
   if (!tipo || !TIPOS_OBRA.has(tipo)) erros.push(`tipo inválido ou ausente: ${tipo || '(vazio)'}`);
-  if (!l) erros.push('linha temática (l) obrigatória');
+  if (!linha || !LINHAS_TEMATICAS_IDS.has(linha)) {
+    erros.push(`linha temática (linha) inválida ou ausente: ${linha || '(vazia)'}`);
+  }
   if (!cr) erros.push('crédito (cr) obrigatório');
 
   const urlRes = validarUrlFonte(raw.u || '');
@@ -225,7 +229,15 @@ export function normalizarTrabalho(raw, eixoNumero) {
     erros.push('trabalho com escopo regiao exige campo recorte');
   }
 
-  for (const [campo, valor] of [['cr', cr], ['tx', tx], ['cu', cu], ['pt', pt], ['recorte', recorte || '']]) {
+  for (const [campo, valor] of [
+    ['cr', cr],
+    ['tx', tx],
+    ['cu', cu],
+    ['pt', pt],
+    ['recorte', recorte || ''],
+    ['linha', linha],
+    ['sublinha', sublinha || ''],
+  ]) {
     const proibida = contemPalavraProibida(valor);
     if (proibida) erros.push(`palavra proibida "${proibida}" em ${campo}`);
   }
@@ -235,13 +247,14 @@ export function normalizarTrabalho(raw, eixoNumero) {
   const item = {
     e: `Eixo ${eixoNumero}`,
     p,
-    l,
+    linha,
     pt,
     s,
     cr,
     u: urlRes.url,
     nc: Boolean(raw.nc),
   };
+  if (sublinha) item.sublinha = sublinha;
   if (tx) item.tx = tx;
   if (cu) item.cu = cu;
   if (escopo) item.escopo = escopo;

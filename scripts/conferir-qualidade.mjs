@@ -360,7 +360,8 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   const acervo = ler('acervo-academico');
   const regioes = ler('regioes');
   const camposLegados = {
-    trabalhosComF: todosTrabalhos.filter((w) => Object.hasOwn(w, 'f')).length,
+    trabalhosComF: todosComRecorte.filter((w) => Object.hasOwn(w, 'f')).length,
+    trabalhosComL: todosComRecorte.filter((w) => Object.hasOwn(w, 'l')).length,
     eixosComFase: (eixos.eixos || []).filter((e) => Object.hasOwn(e, 'fase')).length,
     cidadesComPapel: cidadesRede.filter((c) => Object.hasOwn(c, 'papel')).length,
     cidadesComFase: cidadesRede.filter((c) => Object.hasOwn(c, 'fase')).length,
@@ -497,7 +498,7 @@ export function executarConferenciaQualidade({
       `| Linhas com resumo \`tx\` repetido — total / mesma cidade (Lista 06) | **${resumo.resumosRepetidosLinhas}** (${resumo.resumosRepetidosMesmaCidade} na mesma cidade) |`,
       `| Cidades da rede sem lugar no mapa (Lista 07) | **${resumo.cidadesSemMapa}** |`,
       `| NREs distintos brutos / limpos / com prefixo \`NRE \` | **${resumo.nresDistintosBrutos}** / **${resumo.nresDistintosLimpos}** / **${resumo.nresComPrefixo}** |`,
-      `| Campos legados (\`f\` / \`eixos.fase\` / \`papel\` / \`cidade.fase\` / \`papeis\` / \`destaques.fase\` / \`faseLabel\`) | ${leg.trabalhosComF} / ${leg.eixosComFase} / ${leg.cidadesComPapel} / ${leg.cidadesComFase} / ${leg.redeComPapeis} / ${leg.destaquesComFase} / ${leg.regioesComFaseLabel} |`,
+      `| Campos legados (\`f\` / \`l\` / \`eixos.fase\` / \`papel\` / \`cidade.fase\` / \`papeis\` / \`destaques.fase\` / \`faseLabel\`) | ${leg.trabalhosComF} / ${leg.trabalhosComL} / ${leg.eixosComFase} / ${leg.cidadesComPapel} / ${leg.cidadesComFase} / ${leg.redeComPapeis} / ${leg.destaquesComFase} / ${leg.regioesComFaseLabel} |`,
       '',
     ].join('\n');
     fs.writeFileSync(outMedicaoPath, md, 'utf8');

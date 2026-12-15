@@ -104,10 +104,9 @@ function otimizarPayloadsCliente(): Plugin {
         const linhasSet = new Set<string>();
         const anosSet = new Set<string>();
 
-        const coletarFacets = (lista: Array<{ l?: string; linha?: string; cr?: string }>) => {
+        const coletarFacets = (lista: Array<{ linha?: string; cr?: string }>) => {
           for (const it of lista) {
-            const lin = it.linha || it.l;
-            if (lin) linhasSet.add(lin);
+            if (it.linha) linhasSet.add(it.linha);
             const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(it.cr || '');
             if (m) anosSet.add(m[1]);
           }

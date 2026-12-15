@@ -33,6 +33,14 @@ test('Frente 08: índice cobre 100% das cidades da rede, lugares e rotas, abaixo
     assert.equal(itens.filter((i) => i.tipo === 'lugar').length, atrativos.length);
     assert.equal(itens.filter((i) => i.tipo === 'rota').length, roteiros.length);
     assert.equal(payload.municipios.length, 399);
+    assert.ok(
+      itens.every((i) => !/\bundefined\b/i.test(i.termos || '')),
+      'busca.json não pode conter "undefined" nos termos indexados (13c P6)',
+    );
+    assert.ok(
+      itens.some((i) => i.cidade === 'Oeste do Paraná' && i.url.includes('/eixo/eixo-6-oeste-fronteira/')),
+      'Recorte Oeste do Paraná deve seguir indexado em busca.json apontando para o Eixo 6 (13c P8)',
+    );
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }
