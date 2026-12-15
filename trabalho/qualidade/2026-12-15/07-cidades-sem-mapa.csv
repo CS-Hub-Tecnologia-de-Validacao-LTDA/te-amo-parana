@@ -6,6 +6,7 @@ General Carneiro,principal,4,Sul do Paraná,5,sim,não
 Mandaguaçu,regional,5,Encantos dos Ipês,5,sim,não
 Tamarana,principal,5,Norte do Paraná,5,sim,não
 Matelândia,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,sim,não
+Boa Vista da Aparecida,principal,6,Riquezas do Oeste,5,sim,não
 Capitão Leônidas Marques,principal,6,Riquezas do Oeste,5,sim,não
 Corbélia,principal,6,Riquezas do Oeste,5,sim,não
 Nova Santa Rosa,principal,6,Riquezas do Oeste,5,sim,não
@@ -28,7 +29,6 @@ Japira,regional,5,Norte Pioneiro,4,sim,não
 São Pedro do Ivaí,principal,5,Vale do Ivaí,4,sim,não
 Santa Tereza do Oeste,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,sim,não
 Santa Terezinha de Itaipu,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,sim,não
-Boa Vista da Aparecida,principal,6,Riquezas do Oeste,4,sim,não
 Maripá,principal,6,Riquezas do Oeste,4,sim,não
 Quedas do Iguaçu,principal,6,Riquezas do Oeste,4,sim,não
 Vera Cruz do Oeste,principal,6,Riquezas do Oeste,4,sim,não
@@ -54,6 +54,7 @@ Leópolis,principal,5,Norte do Paraná,3,sim,não
 Miraselva,regional,5,Norte do Paraná,3,sim,não
 Barra do Jacaré,regional,5,Norte Pioneiro,3,sim,não
 Jaboti,principal,5,Norte Pioneiro,3,sim,não
+Iguatu,principal,6,Riquezas do Oeste,3,sim,não
 Nova Aurora,principal,6,Riquezas do Oeste,3,sim,não
 Renascença,principal,6,Vales do Iguaçu,3,sim,não
 Salgado Filho,principal,6,Vales do Iguaçu,3,sim,não
@@ -72,7 +73,6 @@ Grandes Rios,principal,9,Vale do Ivaí,3,sim,não
 Kaloré,principal,9,Vale do Ivaí,3,sim,não
 Rio Bom,regional,9,Vale do Ivaí,3,sim,não
 Pinhalão,principal,5,Norte Pioneiro,2,sim,não
-Iguatu,principal,6,Riquezas do Oeste,2,sim,não
 Bom Jesus do Sul,regional,6,Vales do Iguaçu,2,sim,não
 Sulina,principal,6,Vales do Iguaçu,2,sim,não
 Quitandinha,principal,7,Rotas do Pinhão,2,sim,não
@@ -97,6 +97,7 @@ Ramilândia,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,não,
 Terra Roxa,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,5,não,não
 Nova Laranjeiras,principal,6,"Entre Matas, Morros e Rios",5,não,não
 Cafelândia,principal,6,Riquezas do Oeste,5,não,não
+Campo Bonito,principal,6,Riquezas do Oeste,5,não,não
 Quatro Pontes,principal,6,Riquezas do Oeste,5,não,não
 Candói,principal,6,Vales do Iguaçu,5,não,não
 Enéas Marques,principal,6,Vales do Iguaçu,5,não,não
@@ -144,8 +145,9 @@ Santa Amélia,principal,5,Norte Pioneiro,4,não,não
 Santana do Itararé,regional,5,Norte Pioneiro,4,não,não
 Entre Rios do Oeste,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,não,não
 São José das Palmeiras,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,4,não,não
+Anahy,principal,6,Riquezas do Oeste,4,não,não
 Braganey,regional,6,Riquezas do Oeste,4,não,não
-Campo Bonito,principal,6,Riquezas do Oeste,4,não,não
+Catanduvas,principal,6,Riquezas do Oeste,4,não,não
 Diamante do Sul,principal,6,Riquezas do Oeste,4,não,não
 Formosa do Oeste,principal,6,Riquezas do Oeste,4,não,não
 São Pedro do Iguaçu,principal,6,Riquezas do Oeste,4,não,não
@@ -204,10 +206,10 @@ Joaquim Távora,principal,5,Norte Pioneiro,3,não,não
 Jundiaí do Sul,principal,5,Norte Pioneiro,3,não,não
 Jandaia do Sul,principal,5,Vale do Ivaí,3,não,não
 Mercedes,principal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,3,não,não
-Anahy,principal,6,Riquezas do Oeste,3,não,não
-Catanduvas,principal,6,Riquezas do Oeste,3,não,não
 Espigão Alto do Iguaçu,regional,6,Riquezas do Oeste,3,não,não
+Ibema,principal,6,Riquezas do Oeste,3,não,não
 Jesuítas,principal,6,Riquezas do Oeste,3,não,não
+Lindoeste,principal,6,Riquezas do Oeste,3,não,não
 Ouro Verde do Oeste,principal,6,Riquezas do Oeste,3,não,não
 Bela Vista da Caroba,regional,6,Vales do Iguaçu,3,não,não
 Boa Esperança do Iguaçu,regional,6,Vales do Iguaçu,3,não,não
@@ -245,9 +247,7 @@ Abatiá,principal,5,Norte Pioneiro,2,não,não
 Quatiguá,principal,5,Norte Pioneiro,2,não,não
 Ribeirão do Pinhal,principal,5,Norte Pioneiro,2,não,não
 Salto do Itararé,principal,5,Norte Pioneiro,2,não,não
-Ibema,principal,6,Riquezas do Oeste,2,não,não
 Iracema do Oeste,principal,6,Riquezas do Oeste,2,não,não
-Lindoeste,principal,6,Riquezas do Oeste,2,não,não
 Barracão,regional,6,Vales do Iguaçu,2,não,não
 Pérola d'Oeste,principal,6,Vales do Iguaçu,2,não,não
 Cruzeiro do Sul,principal,8,Águas do Arenito Caiuá,2,não,não
