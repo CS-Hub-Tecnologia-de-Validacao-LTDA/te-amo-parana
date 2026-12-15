@@ -33,7 +33,7 @@ Medição gerada por `pnpm qualidade:check` (`scripts/conferir-qualidade.mjs`) s
 | Item | Valor |
 |---|---|
 | Cidades principais com só 1 trabalho `pronto` próprio que não é do IBGE | **98** |
-| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **487** / 33 |
+| Trabalhos `pronto` sem `escopo` (não-IBGE / IBGE) | **487** / 0 |
 | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **84** |
 | Vínculos em URL usada em ≥ 3 cidades | **155** |
 | Créditos com link que não leva ao trabalho, ou sem link (total / `pronto`) | **7** (**0** `pronto` — zerado em P10a) |

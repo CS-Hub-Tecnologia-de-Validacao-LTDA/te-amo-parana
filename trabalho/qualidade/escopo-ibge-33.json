@@ -1,0 +1,299 @@
+[
+  {
+    "municipio": "Arapongas",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "Instituto Brasileiro de Geografia e Estatística. Arapongas (PR): histórico ([s.d.]). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapongas.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Arapuã",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Arapuã, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapua.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Bela Vista do Paraíso",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Bela Vista do Paraíso, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/belavistadoparaiso.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Figueira",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Figueira, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/figueira.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Godoy Moreira",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Godoy Moreira, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/godoymoreira.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Jandaia do Sul",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Jandaia do Sul, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jandaiadosul.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Lidianópolis",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Lidianópolis, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lidianopolis.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Rosário do Ivaí",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Rosário do Ivaí, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rosariodoivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Jerônimo da Serra",
+    "indice": 3,
+    "escopo": "municipio",
+    "credito": "IBGE. São Jerônimo da Serra, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojeronimodaserra.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Pedro do Ivaí",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. São Pedro do Ivaí, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saopedrodoivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Tamarana",
+    "indice": 3,
+    "escopo": "municipio",
+    "credito": "IBGE. Tamarana, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/tamarana.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Balsa Nova",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Balsa Nova: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/balsanova.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Bocaiúva do Sul",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Bocaiúva do Sul: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/bocaiuvadosul.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Campina Grande do Sul",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Campina Grande do Sul: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinagrandedosul.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "General Carneiro",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. General Carneiro: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/generalcarneiro.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Porto Vitória",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Porto Vitória: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portovitoria.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Curiúva",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Curiúva: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/curiuva.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Imbituva",
+    "indice": 3,
+    "escopo": "municipio",
+    "credito": "IBGE. Imbituva: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/imbituva.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Ivaí",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Ivaí: histórico e formação administrativa (s.d.). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Barbosa Ferraz",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Barbosa Ferraz (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/barbosaferraz.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Boa Esperança",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Boa Esperança (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaesperanca.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Engenheiro Beltrão",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Engenheiro Beltrão (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/engenheirobeltrao.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Quarto Centenário",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Quarto Centenário (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quartocentenario.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Jorge do Ivaí",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. São Jorge do Ivaí (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedoivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Ubiratã",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Ubiratã (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ubirata.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Nova Aliança do Ivaí",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Nova Aliança do Ivaí, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaaliancadoivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Querência do Norte",
+    "indice": 3,
+    "escopo": "municipio",
+    "credito": "IBGE. Querência do Norte, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/querenciadonorte.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Santa Cruz de Monte Castelo",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. Santa Cruz do Monte Castelo, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/santacruzdomontecastelo.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Carlos do Ivaí",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. São Carlos do Ivaí, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saocarlosdoivai.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Altônia",
+    "indice": 4,
+    "escopo": "municipio",
+    "credito": "IBGE. Altônia, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altonia.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Jorge do Patrocínio",
+    "indice": 1,
+    "escopo": "municipio",
+    "credito": "IBGE. São Jorge do Patrocínio, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojorgedopatrocinio.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "Rondon",
+    "indice": 2,
+    "escopo": "municipio",
+    "credito": "IBGE. Rondon, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rondon.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  },
+  {
+    "municipio": "São Tomé",
+    "indice": 4,
+    "escopo": "municipio",
+    "credito": "IBGE. São Tomé, Paraná: histórico e formação administrativa (sem data). Biblioteca do IBGE, Divisão Territorial Brasileira.",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/soatome.pdf",
+    "justificativa": "Monografia municipal individual do IBGE (Biblioteca IBGE — DTB Paraná)",
+    "data": "2026-12-15"
+  }
+]
