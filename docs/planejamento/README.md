@@ -29,7 +29,8 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 | 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
 | 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **passos técnicos concluídos (1, 2, 10, 13–15b: PRs #92–#101); passos editoriais B/C/D/F contínuos** | #81, #88, #92–#101 |
 | 13b | Números do site: um número para cada coisa (obras, vínculos, cidades, rótulos, Erros 1–5) | [13b-numeros-do-site.md](13b-numeros-do-site.md) | **concluída (Erros 1 a 5 resolvidos e travados no CI)** | #91–#99, #101 |
-| 13c | Plano depois da avaliação de 15/12/2026: tipo nas contagens, rótulo da aula, pertinência, linhas temáticas, aviso regional, recorte Oeste e números da capa | [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md) | **planejada** | este PR |
+| 13c | Plano depois da avaliação de 15/12/2026: tipo nas contagens, rótulo da aula, pertinência, linhas temáticas, aviso regional, recorte Oeste e números da capa | [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md) | **executada (lotes 1 a 7, PRs #104 a #124)** | #102, #103, #104–#124 |
+| 14 | Profundidade e prova: segunda pesquisa nas 87 cidades no mínimo, rastro em todo PR, classificação completa e leituras que cruzam pesquisas | [14-profundidade-e-prova.md](14-profundidade-e-prova.md) | **planejada (próximo Norte)** | este PR |
 | — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10 e D12 decididas; D11 em formalização jurídica** | #53, #83, #101 |
 | — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais (15/12/2026)** | #77, #101 |
 | — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54, #101 |
