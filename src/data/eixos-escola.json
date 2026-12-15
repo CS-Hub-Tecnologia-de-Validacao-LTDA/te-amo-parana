@@ -1,12 +1,12 @@
 {
-  "versao": "Acervo de 1835 referências em 291 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1870 referências em 302 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "total": 1835,
-    "pronto": 1004,
+    "total": 1870,
+    "pronto": 1036,
     "restricao": 13,
-    "complementar": 627,
-    "conferir": 191,
-    "priA": 773,
+    "complementar": 628,
+    "conferir": 193,
+    "priA": 789,
     "nc": 212
   },
   "regrasPublicacao": [
@@ -192,7 +192,9 @@
         "Nova Esperança",
         "Ourizona",
         "Paranacity",
-        "Virmond"
+        "Virmond",
+        "Laranjal",
+        "Mato Rico"
       ]
     },
     {
@@ -272,7 +274,9 @@
       "cidadesRede": [
         "Sengés",
         "Ortigueira",
-        "Ipiranga"
+        "Ipiranga",
+        "Imbaú",
+        "Ventania"
       ]
     },
     {
@@ -513,7 +517,10 @@
         "Campo do Tenente",
         "Campo Magro",
         "Rio Branco do Sul",
-        "Tunas do Paraná"
+        "Tunas do Paraná",
+        "Quitandinha",
+        "Itaperuçu",
+        "Piên"
       ]
     },
     {
@@ -735,7 +742,8 @@
         "São Jorge d'Oeste",
         "São José das Palmeiras",
         "Três Barras do Paraná",
-        "Vitorino"
+        "Vitorino",
+        "Candói"
       ]
     },
     {
@@ -810,7 +818,10 @@
         "Rebouças",
         "Teixeira Soares",
         "Fernandes Pinheiro",
-        "Antônio Olinto"
+        "Antônio Olinto",
+        "Guamiranga",
+        "Paula Freitas",
+        "Rio Azul"
       ]
     },
     {
@@ -24426,6 +24437,491 @@
         "nc": false,
         "tx": "A pesquisa investiga a representação social da saúde bucal entre usuários do sistema público de saúde de Vitorino-PR, partindo da ideia de que o conceito varia conforme cada contexto social, ciclo de vida e necessidade cotidiana. Apoiada na Teoria das Representações Sociais proposta por Serge Moscovici em 1961, a autora busca compreender significados construídos no senso comum para além da ausência de cáries ou da oclusão dentária. O estudo adota referenciais éticos e científicos para captar ideias, valores e práticas presentes na vida diária do grupo estudado.",
         "escopo": "municipio"
+      }
+    ],
+    "Quitandinha": [
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "Área rural e agricultura familiar de Quitandinha",
+        "s": "pronto",
+        "cr": "Siqueira, Juliana Margarida. A agricultura familiar e a permanência da população no campo no município de Quitandinha região metropolitana de Curitiba (2016). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0d33ca1d870d24e765864f3e4ff6ec3b",
+        "nc": false,
+        "tx": "O estudo investiga a agricultura familiar e a permanência da população no campo no município de Quitandinha, na Região Metropolitana de Curitiba. Segundo o resumo, a modernização da agricultura acentuada após os anos 1970 no Paraná provocou movimentos de migração do campo para a cidade e processos de recepção e expulsão populacional na região metropolitana, impulsionados pela industrialização da capital. Apesar do crescimento industrial e de serviços, municípios próximos mantêm baixo grau de urbanização e marcada dependência da agricultura familiar.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Areia Branca e margens do Rio da Várzea",
+        "s": "pronto",
+        "cr": "IBGE. Quitandinha (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quitandinha.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE registra que os relatos locais apontam a família Pretos, incluindo Carolina Preto, subindo o Rio da Várzea em canoas para se fixar até o Arroio da Campina, seguida pela família Branco até o Arroio do Turvo. Posteriormente, Bento Dias de Morais adquiriu uma área desocupada entre os dois arroios, onde hoje fica a sede municipal, totalizando 560 alqueires entre o Rio Várzea e o Rio Caí, na divisa com Mandirituba. A localidade era originalmente conhecida como Areia Branca.",
+        "escopo": "municipio"
+      }
+    ],
+    "Candói": [
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Imigrações",
+        "pt": "Comunidade bilíngue português-ucraniano de Candói",
+        "s": "pronto",
+        "cr": "Scholtz, Adriana de Jesus. Identidade e comportamento linguístico nas comunidades de Virmond e Candói, no Paraná (2014). UFFS.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8",
+        "nc": false,
+        "tx": "A dissertação descreve e analisa a percepção dos moradores sobre a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Com base na Dialetologia Pluridimensional e Relacional e em questionário metalinguístico, o estudo investiga o grau de bilinguismo e o perfil identitário de comunidades que se autodenominam bilíngues, mesmo utilizando pouco a língua minoritária no cotidiano social.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ramos, Juliana Paula. Caracterização geoeconômica dos assentamentos rurais do município de Candói - PR (2013). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ff484fcd7cda7f95c76cf924a36820cd",
+        "nc": false,
+        "tx": "O estudo examina os assentamentos rurais de Candói, município localizado no centro-sul do Paraná onde a estrutura fundiária de grandes extensões e o perfil rural contribuíram para a concentração de assentamentos na mesorregião. Segundo dados do INCRA de 2010 citados no resumo, Candói reúne seis projetos de assentamentos rurais, distribuindo 242 famílias em 3.681,41 hectares, destacando-se pela diversidade de origens entre projetos federais, estaduais, do Programa Cédula da Terra e de colonização.",
+        "cu": "Tema sensível (assentamentos rurais): usar apenas para leitura escolar e contextualização territorial, sem visitação livre.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "Formação administrativa de Candói",
+        "s": "pronto",
+        "cr": "IBGE. Candói (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/candoi.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, Candói figurava como distrito de Guarapuava nas divisões territoriais de 1936, 1944-1948 e 1960. Foi elevado à categoria de município pela lei estadual nº 9353, de 27 de agosto de 1990, desmembrado de Guarapuava e constituído inicialmente pelos distritos de Candói e Paz, com instalação em 1º de janeiro de 1993. Em divisão territorial de 1999 e 2007, aparece constituído apenas pelo distrito sede.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Educação e escola",
+        "pt": "Atividades educativas do NASF em Candói",
+        "s": "pronto",
+        "cr": "Lefchak, Fernando Juraski. Estado nutricional, risco cardiovascular e a presença de comorbidades em participantes das ações do NASF do município de Candói, Paraná, Brasil (2020). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/5122",
+        "nc": false,
+        "tx": "O estudo quantitativo transversal avaliou a frequência de obesidade geral e abdominal e a presença de comorbidades em participantes de reuniões e atividades educativas do Núcleo de Apoio à Saúde da Família (NASF) em Candói. A pesquisa utilizou questionário sobre comorbidades e medidas antropométricas de peso, altura e circunferência da cintura para calcular o índice de massa corporal e a relação cintura-estatura.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 6",
+        "p": "B",
+        "l": "Memória negra",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "cr": "Barbosa, Mônica Matos. Processos educativos das mulheres Quilombolas de Candói, Paraná (2023). UNICENTRO.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156163",
+        "nc": false,
+        "cu": "Tema sensível (comunidade quilombola): utilizar exclusivamente para leitura escolar e respeito à memória negra, sem visitação livre.",
+        "escopo": "municipio"
+      }
+    ],
+    "Guamiranga": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Tabarro, Cristiane. Tramas e dramas da sucessão na agricultura familiar: percepção dos jovens no território Centro-Sul do Paraná (2018). UNIOESTE.",
+        "u": "https://tede.unioeste.br/handle/tede/4064",
+        "nc": false,
+        "tx": "A pesquisa investiga os dilemas e trajetórias da juventude rural no sul do Paraná, tendo como foco o município de Guamiranga e suas conexões com os atores do território. O estudo analisa as percepções dos jovens diante da sucessão geracional na agricultura familiar e da permanência no meio rural. Por meio de abordagem qualitativa baseada na análise documental de Karl Mannheim, o trabalho examina essas relações em sintonia com a diversificação das áreas cultivadas com tabaco.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Guamiranga (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/guamiranga.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o território figurava nas divisões de 1936 e 1937 como distrito de Natal, subordinado ao município de Imbituva. Pelo decreto-lei estadual nº 199, de 30 de dezembro de 1943, passou a denominar-se Guamiranga. Foi elevado à categoria de município pela lei estadual nº 11203, de 16 de novembro de 1995, desmembrado de Imbituva, e instalado em 1º de janeiro de 1997.",
+        "escopo": "municipio"
+      }
+    ],
+    "Imbaú": [
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cruz, Mailane Junkes Raizer da. À sombra dos eucaliptos : impactos socioambientais e dinâmicas sociais no município de Imbaú, Paraná (2016). UFRGS.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_7cfa36e7897d5328a46084c92d717ddc",
+        "nc": false,
+        "tx": "O estudo analisa os impactos socioambientais e as mudanças nas dinâmicas sociais locais gerados pela expansão da produção industrial de madeira em Imbaú, onde mais da metade da superfície municipal é ocupada por plantações florestais. A pesquisa qualitativa busca compreender essa realidade pela perspectiva dos sujeitos envolvidos ou afetados pela atividade, dialogando com estudos sobre conflitos socioambientais. O trabalho mostra como a ocupação em larga escala modifica paisagens, ecossistemas e modos de vida locais.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Bacia Hidrográfica do Rio São Pedro (Imbaú)",
+        "s": "pronto",
+        "cr": "Saballo, Heitor de Lima [UNESP]. Estratégias land sharing e land sparing no planejamento territorial da Bacia Hidrográfica do Rio São Pedro - Imbaú/PR (2021). UNESP.",
+        "u": "https://repositorio.unesp.br/handle/11449/215091",
+        "nc": false,
+        "tx": "A pesquisa discute critérios e objetivos para o planejamento da paisagem diante das alterações antrópicas e da competição pelo uso do solo. Por meio de revisão bibliográfica e de um estudo de caso na Bacia Hidrográfica do Rio São Pedro, em Imbaú, utilizando técnicas de geoprocessamento, o autor avalia as estratégias de uso do solo land sharing e land sparing. O objetivo é verificar em que medida cada estratégia contribui para conciliar produção agrícola e redução de impactos ambientais no planejamento territorial.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Pimenta, Paula Martins. [UNESP]. O Planejamento Estratégico Situacional como instrumento de gestão: uma análise do Programa de Apoio à Gestão Pública desenvolvido nas Secretarias Municipais de Assistência Social de Imbaú e Telêmaco Borba-PR. (2025). UNESP.",
+        "u": "https://repositorio.unesp.br/handle/11449/312067",
+        "nc": false,
+        "tx": "A pesquisa aborda o conceito de Planejamento Estratégico Situacional (PES) aplicado à gestão pública e suas diferenças em relação ao planejamento tradicional. O trabalho analisa as experiências desenvolvidas nas Secretarias Municipais de Assistência Social de Imbaú e Telêmaco Borba, no Paraná, com assessoria da consultoria Interação Urbana LTDA. O estudo destaca o papel do planejamento estruturado na eficácia das políticas públicas e na capacidade institucional de governança.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Imbaú (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/imbau.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o distrito de Imbaú foi criado pela lei municipal nº 58, de 16 de agosto de 1966, subordinado ao município de Telêmaco Borba. Elevado à categoria de município pela lei estadual nº 11220, de 8 de dezembro de 1995, foi desmembrado de Telêmaco Borba e instalado em 1º de janeiro de 1997.",
+        "escopo": "municipio"
+      }
+    ],
+    "Itaperuçu": [
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Costa, Ana Carolina Ricardo da. Valorização energética dos resíduos sólidos urbanos via coprocessamento: estudo de caso: unidade de preparação de resíduos Itaperuçu - Paraná (2026). FGV.",
+        "u": "https://repositorio.fgv.br/handle/10438/38722",
+        "nc": false,
+        "tx": "O trabalho investiga os fatores que viabilizam a valorização energética de resíduos sólidos urbanos pelo coprocessamento em fornos de cimento, considerando as perspectivas dos geradores de resíduos e da indústria cimenteira. Diante da baixa taxa de reaproveitamento e da disposição inadequada de resíduos no Brasil, o estudo apresenta o coprocessamento como alternativa tecnológica para substituir combustíveis fósseis e reduzir impactos ambientais. A pesquisa utiliza abordagem qualitativa com estudo de caso único na unidade de preparação de resíduos da Verdera, vinculada à Votorantim Cimentos, conforme indicado no título para Itaperuçu.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Itaperuçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/itaperucu.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, Itaperuçu foi elevado à categoria de município pela lei estadual nº 9437, de 9 de novembro de 1990, desmembrado do município de Rio Branco do Sul. Constituído pelo distrito sede, o município foi instalado oficialmente em 1º de janeiro de 1993.",
+        "escopo": "municipio"
+      }
+    ],
+    "Laranjal": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Loesch, Marcio Giovani. Indicadores de desenvolvimento rural : desafios e perspectivas para a sustentabilidade do setor no Município de Laranjal - PR (2014). UNIOESTE.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_8c9ce3f4507535d298dd602bdb4eb279",
+        "nc": false,
+        "tx": "O estudo destaca o papel da agricultura familiar na produção de alimentos básicos no Brasil e tem como objetivo diagnosticar o modelo adotado no município de Laranjal-PR. Para avaliar o sistema de produção local e promover o desenvolvimento rural sustentável, o autor aplicou entrevistas com base no questionário do Ministério do Desenvolvimento Agrário. A partir de uma matriz de descritores, foram construídos indicadores de sustentabilidade contemplando dimensões como a econômica e a social.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Laranjal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/laranjal.pdf",
+        "nc": false,
+        "tx": "Conforme o IBGE, o distrito de Laranjal foi criado pela lei estadual nº 5492, de 31 de janeiro de 1967, subordinado ao município de Palmital. Foi elevado à categoria de município pela lei estadual nº 9533, de 9 de janeiro de 1991, desmembrado de Palmital, e instalado oficialmente em 1º de janeiro de 1993.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Paz, Douglas. Nível de desenvolvimento sócio econômico dos municípios paranaenses em 2010: análise fatorial (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/4f26fce6-4029-4744-9e4c-8a69f056a36e",
+        "nc": false,
+        "tx": "A pesquisa analisa o nível de desenvolvimento socioeconômico dos 399 municípios do Paraná em 2010 por meio de análise fatorial com 21 variáveis reunidas em quatro fatores. Enquanto municípios maiores e industriais lideraram o ranking estadual, o grupo das últimas posições reuniu pequenos municípios como Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná.",
+        "escopo": "regiao",
+        "recorte": "Estado do Paraná (399 municípios)"
+      }
+    ],
+    "Mato Rico": [
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Mato Rico (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/matorico.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o histórico local registra a implantação do cemitério por volta de 1942, a construção da primeira escola por volta de 1945 e a chegada da família Dal Santo em 1952 para criação de suínos. A igreja católica foi erguida na década de 1950 e, em 1968, Luiz Bini adquiriu o armazém local junto à estrada principal, onde casas de madeira eram construídas sem delimitação formal de lotes. Por volta de 1975, a prefeitura de Pitanga contratou um agrimensor para elaborar o projeto de loteamento em chácaras ao longo da estrada principal.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Paz, Douglas. Nível de desenvolvimento sócio econômico dos municípios paranaenses em 2010: análise fatorial (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/4f26fce6-4029-4744-9e4c-8a69f056a36e",
+        "nc": false,
+        "tx": "O estudo calcula um índice de desenvolvimento socioeconômico para os 399 municípios do Paraná em 2010, utilizando análise fatorial sobre 21 variáveis agrupadas em quatro fatores que explicam 84,7% da variância total. No ranking estadual elaborado, pequenos municípios como Nova Tebas, Mato Rico, Laranjal e Altamira do Paraná figuraram nas últimas posições.",
+        "escopo": "regiao",
+        "recorte": "Estado do Paraná (399 municípios)"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 5",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Costa, Fábio Rodrigues da. A noção de municípios periféricos : contradições e desigualdades no estado do Paraná (2013). UEM.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_9a7b0b55d082b29c972c469ac5d9861a",
+        "nc": false,
+        "tx": "A tese de doutorado analisa a produção do espaço e as desigualdades regionais no estado do Paraná, propondo a noção de municípios periféricos com base em despovoamento, dependência econômica, subordinação territorial e indicadores sociais críticos. Após classificar os 399 municípios paranaenses em quatro grupos, o autor selecionou sete municípios periféricos com menos de cinco mil habitantes para coleta de dados empíricos, incluindo Mato Rico.",
+        "escopo": "regiao",
+        "recorte": "Estado do Paraná (municípios periféricos)"
+      }
+    ],
+    "Paula Freitas": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fonseca, Silas Rafael da. Latifúndio (im)produtivo e impasses à recriação camponesa no sudeste paranaense (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/1ab9339b-d2ec-41f2-b360-621873bbe696",
+        "nc": false,
+        "tx": "A tese analisa a permanência do latifúndio e seus impasses diante da agricultura camponesa no Sudeste paranaense, concentrando a investigação em General Carneiro, Bituruna e Paula Freitas. O objetivo é compreender os impactos da silvicultura e do descumprimento da função social da terra a partir de suas repercussões territoriais. O estudo apoia-se em trabalhos de campo e entrevistas com camponeses, assentados e acampados da reforma agrária, destacando o papel do monopólio da terra na formação territorial do Paraná.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre, por abordar assentamentos e acampamentos da reforma agrária.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Baskoski, Hudson Cleiton Ressai. Territorialidades nos acampamentos do Movimento dos Trabalhadores Rurais Sem Terra na região Sudeste do Paraná (2005-2025) (2026). UEPG.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_a343a158b867da66c161d19a6388435b",
+        "nc": false,
+        "tx": "O trabalho examina como as territorialidades se manifestam em acampamentos do Movimento dos Trabalhadores Rurais Sem Terra (MST), compreendendo-os como territórios multidimensionais que articulam relações de poder com dimensões simbólicas, identitárias e cotidianas. Para a análise, foram obtidas informações sobre dois acampamentos no Sudeste do Paraná: o acampamento Reduto de Caraguatá, no município de Paula Freitas, e o acampamento Vitória do Contestado. A pesquisa aborda esses espaços como pontos iniciais da territorialização camponesa.",
+        "cu": "Uso apenas de leitura escolar em sala de aula, sem visitação livre aos acampamentos estudados.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "B",
+        "l": "Trabalho e ferrovia",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Paula Freitas (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paulafreitas.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, no final do século XIX a região era conhecida como Porto dos Estácios, às margens do rio Iguaçu, onde Manoel Estácio de Paula se instalou em 1871 na margem esquerda do rio Macacos. Com a construção da Estrada de Ferro São Paulo-Rio Grande, foi inaugurada em 26 de fevereiro de 1905 a estação ferroviária de Paula Freitas, em homenagem ao engenheiro civil Antônio de Paula Freitas. A partir da década de 1920, a região recebeu um fluxo heterogêneo de famílias pioneiras que consolidaram o povoado.",
+        "escopo": "municipio"
+      }
+    ],
+    "Piên": [
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Complexo de Piên (maciço máfico-ultramáfico)",
+        "s": "pronto",
+        "cr": "Schevciw, Flavia Goulart Pucci. Alteração intempérica dos termos ultramáficos do Complexo de Pien (PR) : estudo mineralógico-geoquímico. (1980). USP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_c0d9f9dec2d6a3de98f0f3be82e6eb27",
+        "nc": false,
+        "tx": "A dissertação resulta de pesquisa realizada na região de Piên, sul do Paraná, no âmbito do Projeto Níquel-Ultrabásicas da USP. O estudo analisa a alteração superficial de termos ultramáficos do Complexo de Piên, buscando definir a distribuição mineralógica e geoquímica nos perfis de alteração. Trata-se da localidade mais meridional estudada no projeto para compreender a gênese de acumulações econômicas de níquel em diferentes situações morfoclimáticas.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "B",
+        "l": "Natureza e águas",
+        "pt": "Zona de Cisalhamento Piên e Suíte Rio Piên",
+        "s": "pronto",
+        "cr": "Harara, Ossama Mohamed. Análise estrutural, petrológica e geocronológica dos litotipos da região da Pien (PR) e adjacências (1996). USP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_ab9316c4e3d22bb3980864ee80cf907c",
+        "nc": false,
+        "tx": "O trabalho analisa a compartimentação geológico-estrutural, petrológica e geocronológica da região de Piên e adjacências, dividida pela Zona de Cisalhamento Piên (ZCP). Ao norte ocorre a Suíte Granito-Milonítica Rio Piên, de idade neoproterozoica, e ao sul predominam gnaisses anfibolito-granulíticos paleoproterozoicos, além de rochas máfico-ultramáficas em Campina dos Crispins e Campina dos Maias. A região estudada também faz contato com o Maciço Granítico Agudos do Sul a leste, a Bacia de Campo Alegre a sudeste e a Bacia do Paraná a oeste.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Machiavelli, Adilson. Granitoides deformados da região de Pien (PR): um provável arco magmático do Proterozoico superior (1991). USP.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_4f23a733b518cab0593e9787a7d7ee0f",
+        "nc": false,
+        "tx": "A pesquisa estuda uma área a cerca de 100 km ao sul de Curitiba, na região de Piên, caracterizada por dois domínios litológicos principais: um domínio meridional de rochas granulíticas e um setentrional de rochas granitoides cálcio-alcalinas deformadas. Também são registradas rochas ultrabásicas a básicas, um corpo granitoide isótropo, formações vulcanossedimentares da Bacia de Campo Alegre, sequências sedimentares da Bacia do Paraná e depósitos aluvionares recentes. Os granitoides deformados apresentam dois corpos principais, denominados informalmente de Granitos Sudeste e Noroeste.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 7",
+        "p": "C",
+        "l": "Patrimônio e cidade",
+        "pt": "Sede municipal de Piên (histórico e formação)",
+        "s": "pronto",
+        "cr": "IBGE. Piên (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pien.pdf",
+        "nc": false,
+        "tx": "O histórico relata a abertura de caminhos por mutirão ligando Piên a povoados vizinhos como Gramado, Lageado, Agudos do Sul e São Bento do Sul, além da instalação da segunda casa de comércio em 1913 pela família Mendes. Em fevereiro de 1917 surgiu a primeira escola pública do povoado, que em 1943 passou a funcionar no local da atual prefeitura, e em 1937 foi construída nova igreja em louvor a Nossa Senhora das Graças. O texto registra duas versões para a origem do nome Piên — o piar do gavião ou termo tupi-guarani para coração — e informa que o distrito integrou Rio Negro antes da elevação a município.",
+        "escopo": "municipio"
+      }
+    ],
+    "Rio Azul": [
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "A",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Andrea Aparecida Inacio da. PARA COMPREENDER A TRANSFORMAÇÃO DO PATRIMÔNIO COGNITIVO AGRÍCOLA E ECOLÓGICO NO FAXINAL TAQUARI DOS RIBEIROS, RIO AZUL, PARANÁ: ABORDAGENS ETNOCIENTÍFICA E GEOGRÁFICA (2012). UEPG.",
+        "u": "https://ri.uepg.br/",
+        "nc": false,
+        "tx": "A pesquisa investiga o patrimônio cognitivo agrícola e ecológico nas terras comunitárias de plantio do Faxinal Taquari dos Ribeiros, em Rio Azul, no Paraná. O sistema faxinalense é analisado como interação complexa entre natureza e comunidades rurais tradicionais, que elaboram saberes e representações geográficas por meio da territorialidade. O estudo compara esse patrimônio cognitivo antes e depois da expansão das plantações de tabaco no mercado da região Centro-Sul do Paraná.",
+        "cu": "Uso exclusivamente pedagógico em sala de aula, por leitura de contexto, sem indicação de visitação livre à comunidade tradicional do faxinal.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "B",
+        "l": "Trabalho e ferrovia",
+        "pt": "Estação Ferroviária de Roxo Roiz e Colônia Rio Azul",
+        "s": "pronto",
+        "cr": "IBGE. Rio Azul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rioazul.pdf",
+        "nc": false,
+        "tx": "Segundo o IBGE, o território atual de Rio Azul começou a ser povoado por volta de 1885 por pioneiros de tradição portuguesa que fundaram o povoado de Roxo Roiz. A inauguração da estação ferroviária da Estrada de Ferro São Paulo-Rio Grande do Sul, em dezembro de 1902, impulsionou a agricultura, a pecuária e as indústrias extrativas da madeira e da erva-mate. Em 1907 foi criado o Distrito Policial de Cachoeira no município de Irati e, por volta de 1908, colonos poloneses e ucranianos fundaram a Colônia Rio Azul.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Memória e conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "Silva, Cleide Ferreira da. \"Tradição e renda\" : o trabalho infantil na fumicultura no município de Rio Azul, Estado do Paraná nas décadas de 1950 a 2015 (2016). UNICENTRO.",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155728",
+        "nc": false,
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 4",
+        "p": "C",
+        "l": "Sabores e saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "conferir",
+        "cr": "Monteiro, Rodrigo Rocha. Transformações sócio-espaciais do sistema faxinal: um estudo a partir da comunidade de Taquari dos Ribeiros em Rio Azul-PR (2012). UFSC.",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/92967",
+        "nc": false,
+        "cu": "Uso exclusivamente pedagógico em sala de aula, por leitura de contexto, sem indicação de visitação livre à comunidade tradicional do faxinal.",
+        "escopo": "municipio"
+      }
+    ],
+    "Ventania": [
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "A",
+        "l": "Natureza e águas",
+        "pt": "Porção média da bacia do rio Tibagi em Ventania",
+        "s": "pronto",
+        "cr": "Estevan, Daniela Aparecida. A vegetação no município de Ventania (Paraná, Brasil) (2024). UEL.",
+        "u": "https://repositorio.uel.br/items/b62d3e99-3e31-40ea-aea1-8d467c98f5d2",
+        "nc": false,
+        "tx": "O trabalho apresenta o levantamento florístico do município de Ventania, situado na porção média da bacia do rio Tibagi, área com floresta estacional semidecidual, floresta ombrófila mista, áreas ribeirinhas, campos e savanas. A pesquisa destaca o papel da altitude e da proximidade aos cursos d'água na composição florística e na estrutura da vegetação. Além do inventário municipal, o estudo quantifica mudanças na estrutura fitossociológica de um fragmento ao longo de gradiente altitudinal e em relação à água.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "B",
+        "l": "Patrimônio e cidade",
+        "pt": "Invernada da Ventania e Fazenda Fortaleza (formação histórica)",
+        "s": "pronto",
+        "cr": "IBGE. Ventania (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ventania.pdf",
+        "nc": false,
+        "tx": "O histórico do IBGE contextualiza a ocupação da área a partir da colonização do Jataí, em 1855, e da instalação da Fazenda Fortaleza nas cercanias do atual município de Ventania. Por volta de 1870, um violento tufão destruiu parte da mata virgem da fazenda, cujas terras foram em seguida queimadas pelos empregados para plantio de milho, feijão e arroz, dando origem ao nome Invernada da Ventania. O texto também registra a compra de terras pelo castrense Francisco Pinheiro das Chagas em 1892.",
+        "escopo": "municipio"
+      },
+      {
+        "f": "Depois",
+        "e": "Eixo 2",
+        "p": "C",
+        "l": "Natureza e águas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Myszynski Junior, Lucinei José. CARACTERIZAÇÃO PALEOAMBIENTAL E CORRELAÇÃO ESTRATIGRÁFICA DE AFLORAMENTOS DEVONIANOS DA REGIÃO NORDESTE DO ESTADO DO PARANÁ, BRASIL (2018). UEPG.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_67f818e3f0c057e9e89f4643b0729662",
+        "nc": false,
+        "tx": "Em escala regional, o estudo realiza correlação estratigráfica e interpretação paleoambiental de concentrações fossilíferas devonianas na porção nordeste da Bacia Sedimentar do Paraná. No recorte entre os municípios de Arapoti, Jaguariaíva, Piraí do Sul e Ventania, foram identificados mais de 42 afloramentos rochosos com coleta sistemática de material fóssil. A análise tafonômica em campo observou o posicionamento dos fósseis nos estratos, o grau de articulação, a fragmentação e as estruturas sedimentares.",
+        "cu": "Leitura de contexto regional sobre afloramentos fossilíferos devonianos, sem indicação de visitação livre ou coleta em campo.",
+        "escopo": "regiao",
+        "recorte": "Região nordeste da Bacia Sedimentar do Paraná (Arapoti, Jaguariaíva, Piraí do Sul e Ventania)"
       }
     ]
   }

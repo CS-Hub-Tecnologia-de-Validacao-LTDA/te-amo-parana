@@ -1,0 +1,34 @@
+[
+  {
+    "cidade": "Piên",
+    "eixo": 7,
+    "territorio": "Rotas do Pinhão",
+    "regiao_intermediaria_ibge": "Curitiba",
+    "mapa_turismo_2026": false,
+    "nre": "Área Metropolitana Sul"
+  },
+  {
+    "cidade": "Rio Azul",
+    "eixo": 4,
+    "territorio": "Terra dos Pinheirais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Irati"
+  },
+  {
+    "cidade": "Santa Maria do Oeste",
+    "eixo": 5,
+    "territorio": "Entre Matas, Morros e Rios",
+    "regiao_intermediaria_ibge": "Guarapuava",
+    "mapa_turismo_2026": false,
+    "nre": "Pitanga"
+  },
+  {
+    "cidade": "Ventania",
+    "eixo": 2,
+    "territorio": "Campos Gerais",
+    "regiao_intermediaria_ibge": "Ponta Grossa",
+    "mapa_turismo_2026": false,
+    "nre": "Telêmaco Borba"
+  }
+]

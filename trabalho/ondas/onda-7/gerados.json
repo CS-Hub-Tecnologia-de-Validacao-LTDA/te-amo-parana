@@ -1,0 +1,143 @@
+{
+  "data": "15/12/2026",
+  "dryRun": false,
+  "entradasPrincipais": [
+    {
+      "cidade": "Quitandinha",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Candói",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "trabalhos": 5
+    },
+    {
+      "cidade": "Guamiranga",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Imbaú",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Itaperuçu",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 2
+    },
+    {
+      "cidade": "Laranjal",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Paula Freitas",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "trabalhos": 3
+    },
+    {
+      "cidade": "Piên",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Rio Azul",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "trabalhos": 4
+    },
+    {
+      "cidade": "Ventania",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "trabalhos": 3
+    }
+  ],
+  "entradasRegionais": [
+    {
+      "cidade": "Mato Rico",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "trabalhos": 3
+    }
+  ],
+  "promovidas": [],
+  "recusadas": [
+    {
+      "cidade": "Boa Ventura de São Roque",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Pinhão",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Agudos do Sul",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Campina do Simão",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Contenda",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Cruz Machado",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Doutor Ulysses",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Foz do Jordão",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Goioxim",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Inácio Martins",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Palmital",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    },
+    {
+      "cidade": "Paulo Frontin",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=1 (naoIBGE=1))"
+    },
+    {
+      "cidade": "Santa Maria do Oeste",
+      "motivo": "não fechou critério de entrada (prontos(municipio)=1 (naoIBGE=0); prontos(regiao c/ prova)=0 (naoIBGE=0))"
+    }
+  ],
+  "trabalhosExcluidos": [],
+  "totaisFinais": {
+    "cidadesPrincipais": 287,
+    "cidadesRegionais": 15,
+    "cidadesNoMapa": 108,
+    "totalRede": 302,
+    "total": 1870,
+    "pronto": 1036,
+    "restricao": 13,
+    "complementar": 628,
+    "conferir": 193,
+    "priA": 789,
+    "nc": 212
+  }
+}

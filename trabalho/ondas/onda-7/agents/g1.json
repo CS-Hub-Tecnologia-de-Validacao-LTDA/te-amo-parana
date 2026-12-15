@@ -1,0 +1,392 @@
+[
+  {
+    "cidade": "Boa Ventura de São Roque",
+    "leitura_cidade": "Segundo o histórico do IBGE, a colonização da região de Boa Ventura de São Roque iniciou-se por volta de 1847 com a Colônia Tereza, organizada pelo médico francês Jean Maurice Faivre. Devido a doenças, famílias como os Cailott deixaram a colônia, cruzaram o Rio Ivaí e deram origem à localidade, posteriormente povoada por famílias como as de José Martiniano de Freitas, João Elias do Nascimento, Quintino Jesus dos Santos e Frederico Foreke. O município conta apenas com esse documento histórico no conjunto fornecido, não atingindo o mínimo de duas pesquisas concluídas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): foi fornecido apenas 1 trabalho aproveitável (IBGE), sendo necessário localizar ao menos mais 1 estudo acadêmico com resumo sobre Boa Ventura de São Roque."
+    ],
+    "pergunta_estudo": "Como a travessia do Rio Ivaí pelas famílias egressas da Colônia Tereza marcou o povoamento e o nome de Boa Ventura de São Roque?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Boa Ventura de São Roque (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Rio Ivaí e formação histórica de Boa Ventura de São Roque",
+        "s": "pronto",
+        "tx": "O histórico do IBGE narra que a ocupação da área remonta a cerca de 1847, quando o médico francês Jean Maurice Faivre fundou a Colônia Tereza, hoje pertencente a Cândido de Abreu. Após enfrentarem doenças, famílias como os Cailott deixaram a colônia, atravessaram o Rio Ivaí e chegaram ao atual município, batizado em referência à aventura de transpor corredeiras e mata fechada. Por volta de 1850 fixaram-se José Martiniano de Freitas e João Elias do Nascimento na Colônia dos Freitas, seguidos por moradores como Quintino Jesus dos Santos e, em 1926, pela família de Frederico Foreke.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaventuradesaoroque.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Pinhão",
+    "leitura_cidade": "Segundo o histórico do IBGE, os antigos Campos de Pinhão eram habitados por indígenas antes da formação do povoado de Vila Nova do Pinhão em torno do imóvel doado por Silvério de Oliveira e Antônia Maria de Jesus em 1844, tendo o município sido emancipado de Guarapuava em 1964. A dissertação de Reginaldo de Lima Correia (2015) aborda os conflitos territoriais no Faxinal dos Ribeiros em Pinhão, porém o registro fornecido traz apenas dados de catálogo sem resumo completo. Como os demais candidatos tratavam apenas da semente pinhão ou de pinhão-manso fora do contexto municipal, a pesquisa local não atingiu dois trabalhos prontos.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): apenas 1 trabalho (IBGE) possui resumo completo pronto sobre o município.",
+      "Três candidatos foram descartados por tratarem da semente de araucária (Bittencourt, 2013; Herrera, 2024) ou de pinhão-manso em Pato Bragado (Frandoloso, 2013), sem tratar do município de Pinhão.",
+      "O trabalho de Reginaldo de Lima Correia (2015) sobre o Faxinal dos Ribeiros foi classificado como complementar porque o registro fornecido contém apenas a referência do programa de pós-graduação, sem texto de resumo."
+    ],
+    "pergunta_estudo": "O que o histórico da antiga Vila Nova do Pinhão e os registros sobre o Faxinal dos Ribeiros revelam sobre as disputas pela terra no município?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Pinhão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que os primeiros habitantes da área de Pinhão eram povos indígenas com aldeias nos Campos de Pinhão, onde surgiu o povoado de Vila Nova do Pinhão após a doação de um imóvel homônimo por Silvério de Oliveira e Antônia Maria de Jesus em 1844. Em meio a conflitos com os indígenas, os primeiros povoadores ergueram uma casa de pedra e, mais tarde, outros moradores construíram a capela do Divino Espírito Santo. Distrito de Guarapuava entre 1937 e 1960, Pinhão foi elevado a município pela lei estadual nº 4823, de 18 de fevereiro de 1964.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhao.pdf"
+      },
+      {
+        "cr": "CORREIA, Reginaldo de Lima. Conflitos territoriais e r-existências no Faxinal dos Ribeiros - Pinhão/Paraná (2015). UNICENTRO.",
+        "cu": "Tema sensível (faxinal): utilizar exclusivamente para leitura escolar e contextualização territorial, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155055"
+      }
+    ]
+  },
+  {
+    "cidade": "Quitandinha",
+    "leitura_cidade": "Segundo o histórico do IBGE, a antiga Areia Branca (atual Quitandinha) teve sua ocupação inicial associada às famílias Pretos e Branco ao longo do Rio da Várzea e a Bento Dias de Morais, que adquiriu 560 alqueires entre os rios Várzea e Caí. A dissertação de Juliana Margarida Siqueira (2016) analisa a agricultura familiar e a permanência da população no campo em Quitandinha no contexto das transformações agrícolas paranaenses após a década de 1970 e da industrialização da Região Metropolitana de Curitiba. As duas fontes permitem articular a formação fundiária ribeirinha e o perfil rural contemporâneo do município.",
+    "pendencias": [
+      "O resumo de Juliana Margarida Siqueira (2016) na base consultada está truncado ao final da introdução ao recorte municipal, recomendando-se consulta ao texto integral na UEM para detalhamento específico dos dados de Quitandinha."
+    ],
+    "pergunta_estudo": "Como a ocupação histórica às margens do Rio da Várzea se relaciona com a permanência da agricultura familiar em Quitandinha?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "Siqueira, Juliana Margarida. A agricultura familiar e a permanência da população no campo no município de Quitandinha região metropolitana de Curitiba (2016). UEM.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "A",
+        "pt": "Área rural e agricultura familiar de Quitandinha",
+        "s": "pronto",
+        "tx": "O estudo investiga a agricultura familiar e a permanência da população no campo no município de Quitandinha, na Região Metropolitana de Curitiba. Segundo o resumo, a modernização da agricultura acentuada após os anos 1970 no Paraná provocou movimentos de migração do campo para a cidade e processos de recepção e expulsão populacional na região metropolitana, impulsionados pela industrialização da capital. Apesar do crescimento industrial e de serviços, municípios próximos mantêm baixo grau de urbanização e marcada dependência da agricultura familiar.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_0d33ca1d870d24e765864f3e4ff6ec3b"
+      },
+      {
+        "cr": "IBGE. Quitandinha (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Areia Branca e margens do Rio da Várzea",
+        "s": "pronto",
+        "tx": "O histórico do IBGE registra que os relatos locais apontam a família Pretos, incluindo Carolina Preto, subindo o Rio da Várzea em canoas para se fixar até o Arroio da Campina, seguida pela família Branco até o Arroio do Turvo. Posteriormente, Bento Dias de Morais adquiriu uma área desocupada entre os dois arroios, onde hoje fica a sede municipal, totalizando 560 alqueires entre o Rio Várzea e o Rio Caí, na divisa com Mandirituba. A localidade era originalmente conhecida como Areia Branca.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quitandinha.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Agudos do Sul",
+    "leitura_cidade": "O documento do IBGE relata que o povoado de Agudos do Sul surgiu incentivado pelos extensos ervais e pela atuação do coronel José João Machado Fagundes, recebendo posteriormente famílias polonesas dedicadas à erva-mate, madeira e culturas anuais. Segundo a pesquisa de Ossama Mohamed Harara (1996), a região de Piên (PR) e adjacências, de que Agudos do Sul faz parte na porção leste com o Maciço Granítico Agudos do Sul, apresenta dois segmentos crustais distintos separados pela Zona de Cisalhamento Piên. A tese de Hamilton Costa Junior (2012) sobre o índice de desenvolvimento humano no município aparece apenas como registro de catálogo, sem resumo disponível.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente de escopo municipal para o Nível Principal (vai para sem-pesquisa-suficiente.csv): possui apenas 1 trabalho pronto de escopo municipal (IBGE) e 1 trabalho pronto de escopo regional (Harara, 1996), enquanto a tese de Costa Junior (2012) veio sem resumo no repositório.",
+      "Prova textual do trabalho regional (Harara, 1996): \"Na parte leste da região estudada ocorre, a porção meridional do Maciçõ Granítico Agudos do Sul, a sudeste é coberta por rochas vulcanossedimentares da Bacia de Campo Alegre e a oeste por sequências sedimentares da Bacia do Paraná.\""
+    ],
+    "pergunta_estudo": "Como a economia da erva-mate e a imigração polonesa moldaram Agudos do Sul, e qual característica geológica a região compartilha com Piên?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Agudos do Sul (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Sede municipal e antigos ervais de Agudos do Sul",
+        "s": "pronto",
+        "tx": "O IBGE informa que o povoado formou-se pela presença de extensos ervais com a fixação das famílias Fagundes, Alves e Cuba, tendo como fundador o coronel José João Machado Fagundes. Elevado a distrito e vila de São José dos Pinhais em 1903 com o nome de Agudos, passou brevemente a se chamar Carijos em 1943 para evitar confusão postal com Agudos (SP), adotando Agudos do Sul em 1944 e integrando Tijucas do Sul em 1951. Mais tarde, famílias polonesas vindas de outras áreas do Paraná e de Santa Catarina passaram a predominar no meio rural com produção de erva-mate, madeira e culturas anuais.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/agudosdosul.pdf"
+      },
+      {
+        "cr": "Harara, Ossama Mohamed. Análise estrutural, petrológica e geocronológica dos litotipos da região da Pien (PR) e adjacências (1996). USP.",
+        "escopo": "regiao",
+        "l": "Natureza e águas",
+        "nc": false,
+        "p": "B",
+        "prova": "Na parte leste da região estudada ocorre, a porção meridional do Maciçõ Granítico Agudos do Sul, a sudeste é coberta por rochas vulcanossedimentares da Bacia de Campo Alegre e a oeste por sequências sedimentares da Bacia do Paraná.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Região de Piên (PR) e adjacências",
+        "s": "pronto",
+        "tx": "A pesquisa geológica analisa a região de Piên e arredores, destacando dois segmentos crustais de composições e idades distintas separados pela Zona de Cisalhamento Piên, com granitoides miloníticos neoproterozoicos a norte e gnaisses paleoproterozoicos a sul. Na porção leste da área regional estudada situa-se a parte meridional do Maciço Granítico Agudos do Sul, ao lado de coberturas vulcanossedimentares da Bacia de Campo Alegre e sedimentares da Bacia do Paraná.",
+        "u": "https://bdtd.ibict.br/vufind/Record/USP_ab9316c4e3d22bb3980864ee80cf907c"
+      },
+      {
+        "cr": "Costa Junior, Hamilton. O índice de desenvolvimento humano como subsídio ao planejamento urbano em municípios de pequeno porte: caso de Agudos do Sul - PR (2012). UFSC.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Planejamento urbano de Agudos do Sul",
+        "s": "complementar",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/92409"
+      }
+    ]
+  },
+  {
+    "cidade": "Campina do Simão",
+    "leitura_cidade": "Segundo o histórico administrativo do IBGE, Campina do Simão foi criada como distrito de Guarapuava em 1964 e emancipada como município em 1995, sendo instalada em 1997. Foram localizadas duas dissertações da UNICENTRO diretamente voltadas ao município — de Maria Lediana Bock (2018), sobre a Cooperativa Cresol na agricultura familiar, e de Daniel Mazurek (2020), sobre educação ambiental crítica nas escolas públicas —, mas ambas constam sem resumo no registro fornecido, impedindo o fechamento de duas pesquisas prontas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): apenas o documento do IBGE possui resumo completo (1 trabalho pronto).",
+      "As dissertações de Maria Lediana Bock (2018) e Daniel Mazurek (2020) têm o município no título, porém seus registros na base fornecida contêm apenas a identificação do programa de pós-graduação na UNICENTRO, sem resumo, ficando classificadas como complementar."
+    ],
+    "pergunta_estudo": "Qual foi o processo administrativo que levou à emancipação de Campina do Simão a partir de Guarapuava na década de 1990?",
+    "territorio_conferido": "Entre Matas, Morros e Rios",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Campina do Simão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de Campina do Simão",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que o distrito de Campina do Simão foi criado no município de Guarapuava pela lei estadual nº 4838, de 26 de fevereiro de 1964. Permaneceu nessa condição nas divisões territoriais até 1995, quando foi elevado à categoria de município pela lei estadual nº 11180, de 16 de novembro de 1995, desmembrado de Guarapuava. O município foi instalado em 1º de janeiro de 1997 e manteve-se constituído apenas pelo distrito sede até a divisão territorial de 2007.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/campinadosimao.pdf"
+      },
+      {
+        "cr": "BOCK, Maria Lediana. A influência da Cooperativa Cresol na agricultura familiar do município de Campina do Simão - PR (2018). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Sabores e saberes",
+        "nc": false,
+        "p": "B",
+        "pt": "Agricultura familiar em Campina do Simão",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/163042"
+      },
+      {
+        "cr": "Mazurek, Daniel. Pensamento Complexo e Educação Ambiental Crítica na formação de professores nas escolas públicas do município de Campina do Simão (2020). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Escolas públicas de Campina do Simão",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/154424"
+      }
+    ]
+  },
+  {
+    "cidade": "Candói",
+    "leitura_cidade": "As pesquisas lidas mostram diferentes dimensões da realidade de Candói, emancipado de Guarapuava em 1990 segundo o registro do IBGE. Adriana de Jesus Scholtz (2014) analisa a identidade linguística de comunidades bilíngues português-ucraniano no município, enquanto Juliana Paula Ramos (2013) caracteriza seis projetos de assentamentos rurais em Candói e Fernando Juraski Lefchak (2020) investiga indicadores nutricionais e de saúde de participantes do NASF local. Há ainda uma dissertação de Mônica Matos Barbosa (2023) sobre mulheres quilombolas em Candói, registrada sem resumo na base consultada.",
+    "pendencias": [
+      "O trabalho de Mônica Matos Barbosa (2023) sobre mulheres quilombolas em Candói foi marcado como complementar por trazer apenas a referência de pós-graduação na UNICENTRO, sem texto de resumo; mesmo assim, o município fecha Nível Principal com 4 trabalhos prontos de escopo municipal."
+    ],
+    "pergunta_estudo": "Como a formação rural de Candói, marcada pela diversidade de assentamentos rurais e pela presença de comunidades bilíngues e quilombolas, se reflete na identidade do município?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "Scholtz, Adriana de Jesus. Identidade e comportamento linguístico nas comunidades de Virmond e Candói, no Paraná (2014). UFFS.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Comunidade bilíngue português-ucraniano de Candói",
+        "s": "pronto",
+        "tx": "A dissertação descreve e analisa a percepção dos moradores sobre a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Com base na Dialetologia Pluridimensional e Relacional e em questionário metalinguístico, o estudo investiga o grau de bilinguismo e o perfil identitário de comunidades que se autodenominam bilíngues, mesmo utilizando pouco a língua minoritária no cotidiano social.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8"
+      },
+      {
+        "cr": "Ramos, Juliana Paula. Caracterização geoeconômica dos assentamentos rurais do município de Candói - PR (2013). UEM.",
+        "cu": "Tema sensível (assentamentos rurais): usar apenas para leitura escolar e contextualização territorial, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória e conflitos",
+        "nc": false,
+        "p": "A",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "tx": "O estudo examina os assentamentos rurais de Candói, município localizado no centro-sul do Paraná onde a estrutura fundiária de grandes extensões e o perfil rural contribuíram para a concentração de assentamentos na mesorregião. Segundo dados do INCRA de 2010 citados no resumo, Candói reúne seis projetos de assentamentos rurais, distribuindo 242 famílias em 3.681,41 hectares, destacando-se pela diversidade de origens entre projetos federais, estaduais, do Programa Cédula da Terra e de colonização.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_ff484fcd7cda7f95c76cf924a36820cd"
+      },
+      {
+        "cr": "Lefchak, Fernando Juraski. Estado nutricional, risco cardiovascular e a presença de comorbidades em participantes das ações do NASF do município de Candói, Paraná, Brasil (2020). UNIOESTE.",
+        "escopo": "municipio",
+        "l": "Educação e escola",
+        "nc": false,
+        "p": "B",
+        "pt": "Atividades educativas do NASF em Candói",
+        "s": "pronto",
+        "tx": "O estudo quantitativo transversal avaliou a frequência de obesidade geral e abdominal e a presença de comorbidades em participantes de reuniões e atividades educativas do Núcleo de Apoio à Saúde da Família (NASF) em Candói. A pesquisa utilizou questionário sobre comorbidades e medidas antropométricas de peso, altura e circunferência da cintura para calcular o índice de massa corporal e a relação cintura-estatura.",
+        "u": "https://tede.unioeste.br/handle/tede/5122"
+      },
+      {
+        "cr": "IBGE. Candói (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de Candói",
+        "s": "pronto",
+        "tx": "Segundo o IBGE, Candói figurava como distrito de Guarapuava nas divisões territoriais de 1936, 1944-1948 e 1960. Foi elevado à categoria de município pela lei estadual nº 9353, de 27 de agosto de 1990, desmembrado de Guarapuava e constituído inicialmente pelos distritos de Candói e Paz, com instalação em 1º de janeiro de 1993. Em divisão territorial de 1999 e 2007, aparece constituído apenas pelo distrito sede.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/candoi.pdf"
+      },
+      {
+        "cr": "Barbosa, Mônica Matos. Processos educativos das mulheres Quilombolas de Candói, Paraná (2023). UNICENTRO.",
+        "cu": "Tema sensível (comunidade quilombola): utilizar exclusivamente para leitura escolar e respeito à memória negra, sem visitação livre.",
+        "escopo": "municipio",
+        "l": "Memória negra",
+        "nc": false,
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156163"
+      }
+    ]
+  },
+  {
+    "cidade": "Contenda",
+    "leitura_cidade": "Segundo o histórico do IBGE, Contenda originou-se por volta de 1895 com a chegada de imigrantes poloneses encaminhados a leste da Lapa, próximos ao Rio Iguaçu, cujo topônimo remete aos conflitos pela posse da terra enfrentados com posseiros locais. Após a resolução das disputas, os colonos impulsionaram a agricultura e o povoado alcançou autonomia municipal em 1951. Como o outro candidato listado tratava apenas da palavra \"contenda\" em crônicas sobre Ponta Grossa, o município permanece com apenas um trabalho aproveitável.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): foi aproveitado apenas 1 trabalho (IBGE).",
+      "A dissertação de Alvicio Vicente da Rocha (2019), \"Contenda estulta: as crônicas de Raul Gomes e as representações de Ponta Grossa - PR no Jornal O Progresso (1912)\", foi descartada por não tratar do município de Contenda, mas sim do substantivo \"contenda\" (disputa) em textos sobre Ponta Grossa e Paranaguá."
+    ],
+    "pergunta_estudo": "Por que as disputas iniciais entre imigrantes poloneses e posseiros deram origem ao nome e à organização agrícola de Contenda?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Contenda (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo colonial polonês e sede de Contenda junto ao Rio Iguaçu",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que, por volta de 1895, imigrantes poloneses foram encaminhados a leste da Lapa, nas proximidades do Rio Iguaçu, encontrando posseiros no local e vivendo acirrados combates pela posse das terras, episódio que originou o topônimo Contenda. Resolvidas as questões fundiárias, os colonos fundaram o povoado e desenvolveram a agricultura. Contenda tornou-se Distrito Judiciário da Lapa pela Lei Estadual nº 1776, de 3 de abril de 1918, e foi emancipada pela lei estadual nº 790, de 14 de novembro de 1951.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/contenda.pdf"
+      }
+    ]
+  },
+  {
+    "cidade": "Cruz Machado",
+    "leitura_cidade": "Segundo o histórico do IBGE, Cruz Machado originou-se do Núcleo Colonial Federal fundado em 1910 com apoio do governo federal para colonização agrícola por imigrantes europeus, especialmente poloneses, alcançando autonomia em 1951. Embora existam quatro dissertações da UNICENTRO dedicadas à língua polonesa, aos sons róticos e ao Plano Plurianual do município (Niewiadomski, 2019; Zakseski, 2021; Michalowski, 2024; Kaspczak, 2025), todas constam sem resumo na base fornecida, deixando apenas o texto do IBGE como trabalho pronto.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): apenas 1 trabalho (IBGE) possui resumo completo pronto.",
+      "As quatro dissertações da UNICENTRO (Niewiadomski, 2019; Zakseski, 2021; Michalowski, 2024; kaspczak, 2025) têm Cruz Machado como objeto no título, mas foram classificadas como complementar porque seus registros trazem somente a referência do curso, sem resumo disponível."
+    ],
+    "pergunta_estudo": "Como a criação do Núcleo Colonial Federal Cruz Machado em 1910 influenciou a presença e a preservação da língua polonesa no município?",
+    "territorio_conferido": "Sul do Paraná",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Cruz Machado (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "A",
+        "pt": "Núcleo Colonial Federal Cruz Machado",
+        "s": "pronto",
+        "tx": "O histórico do IBGE informa que, após a chegada de imigrantes poloneses ao Paraná a partir de 1870, o governo federal fundou em 19 de dezembro de 1910 o Núcleo Colonial Federal Cruz Machado para povoamento agrícola. Elevado a Distrito Judiciário de União da Vitória pela Lei Estadual nº 1735, de 22 de fevereiro de 1918, o núcleo alcançou autonomia municipal em 1951. O nome homenageia o senador do Império Antônio Cândido da Cruz Machado, que apoiou a emancipação da Província do Paraná em 1854.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cruzmachado.pdf"
+      },
+      {
+        "cr": "Michalowski, Leticia. Análise dos sons róticos no Município de Cruz Machado, Paraná (2024). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Fala e sons róticos em Cruz Machado",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156454"
+      },
+      {
+        "cr": "Niewiadomski, Sônia Eliane. Aspectos sonoros da língua polonesa falada em Cruz Machado no Paraná (2019). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "Língua polonesa falada em Cruz Machado",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156343"
+      },
+      {
+        "cr": "kaspczak, Jaíne Cecília. Crenças e atitudes de descendentes de poloneses em relação à salvaguarda da língua e da cultura polonesa no município de Cruz Machado, Paraná (2025). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Imigrações",
+        "nc": false,
+        "p": "B",
+        "pt": "Salvaguarda da língua e cultura polonesa em Cruz Machado",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/156473"
+      },
+      {
+        "cr": "Zakseski, Francieli Aparecida. Políticas públicas, federalismo e dimensões jurídico-políticas da justiça social : análise do Plano Plurianual 2014-2017 do Munícipio de Cruz Machado - Paraná (2021). UNICENTRO.",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "pt": "Políticas públicas em Cruz Machado",
+        "s": "complementar",
+        "u": "https://biblioteca.sophia.com.br/terminalri/9566/acervo/detalhe/155868"
+      }
+    ]
+  },
+  {
+    "cidade": "Doutor Ulysses",
+    "leitura_cidade": "O documento histórico do IBGE registra que Doutor Ulysses originou-se do antigo distrito de Varzeão, pertencente a Cerro Azul, sendo elevado a município com o nome de Vila Branca em 1990 e renomeado em 1992. Segundo a pesquisa de Andriéli Gmach (2025), a região do Vale do Ribeira / Microrregião de Cerro Azul, de que Doutor Ulysses faz parte, tem seu processo de desenvolvimento analisado entre a segunda metade do século XIX e o início do século XXI a partir da implantação de sistemas de engenharia, em especial as rodovias.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente de escopo municipal para o Nível Principal nem duas pesquisas regionais (vai para sem-pesquisa-suficiente.csv): conta com 1 trabalho pronto de escopo municipal (IBGE) e 1 trabalho pronto de escopo regional (Gmach, 2025).",
+      "Prova textual do trabalho regional (Gmach, 2025): \"Finally, it analyzes the development process of the Cerro Azul micro-region, the municipalities of Cerro Azul and Doutor Ulysses between the second half of the 19th century and the first decades of the 21st century.\""
+    ],
+    "pergunta_estudo": "De que maneira a emancipação a partir de Cerro Azul e a implantação de rodovias na microrregião influenciaram o desenvolvimento de Doutor Ulysses?",
+    "territorio_conferido": "Rotas do Pinhão",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Doutor Ulysses (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de Doutor Ulysses (ex-Varzeão e Vila Branca)",
+        "s": "pronto",
+        "tx": "O documento do IBGE relata que a área correspondia ao antigo distrito de Varzeão, no município de Cerro Azul, que em 1943 cedeu parte de seu território para a criação de Sengés. Em 20 de novembro de 1990, pela lei estadual nº 9443, foi elevado a município com o nome de Vila Branca, instalado em 1º de janeiro de 1993. Pouco antes da instalação, a lei estadual nº 10164, de 7 de dezembro de 1992, alterou a denominação municipal para Doutor Ulysses (grafado no registro como Doutor Wlysses).",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doutorulysses.pdf"
+      },
+      {
+        "cr": "Gmach, Andriéli. Os Sistemas de Engenharia na Constituição do processo de Desenvolvimento Regional do Vale do Ribeira / Microrregião de Cerro Azul, entre a segunda metade do século XIX e início do século XXI (2025). UEPG.",
+        "escopo": "regiao",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "B",
+        "prova": "Finally, it analyzes the development process of the Cerro Azul micro-region, the municipalities of Cerro Azul and Doutor Ulysses between the second half of the 19th century and the first decades of the 21st century.",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "recorte": "Vale do Ribeira / Microrregião de Cerro Azul",
+        "s": "pronto",
+        "tx": "A dissertação analisa como sistemas de engenharia, em especial as rodovias, moldam o desenvolvimento regional no Vale do Ribeira / Microrregião de Cerro Azul, no Paraná. O estudo delimita as características geográficas da microrregião para compreender a influência do espaço na organização social e investiga o desenvolvimento da microrregião e dos municípios de Cerro Azul e Doutor Ulysses entre a segunda metade do século XIX e as primeiras décadas do século XXI.",
+        "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_571b1e688e0c6ba1b49f4ee3853ea9f5"
+      }
+    ]
+  },
+  {
+    "cidade": "Foz do Jordão",
+    "leitura_cidade": "Segundo o histórico administrativo do IBGE, Foz do Jordão foi elevado à categoria de município pela lei estadual nº 11250, de 15 de dezembro de 1995, desmembrado de Candói, tendo como sede o antigo povoado de Vila Segredo e instalação oficial em 1º de janeiro de 1997. Como esse registro administrativo é o único trabalho fornecido para o município, a cidade não atingiu o mínimo de duas pesquisas prontas.",
+    "pendencias": [
+      "Não fechou pesquisa suficiente para o Nível Principal (vai para sem-pesquisa-suficiente.csv): foi fornecido apenas 1 trabalho aproveitável (IBGE), sendo necessário localizar ao menos mais 1 estudo acadêmico sobre Foz do Jordão."
+    ],
+    "pergunta_estudo": "Quais transformações locais acompanharam a passagem do antigo povoado de Vila Segredo à condição de município de Foz do Jordão em 1995?",
+    "territorio_conferido": "Vales do Iguaçu",
+    "trabalhos": [
+      {
+        "cr": "IBGE. Foz do Jordão (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
+        "escopo": "municipio",
+        "l": "Patrimônio e cidade",
+        "nc": false,
+        "p": "A",
+        "pt": "Formação administrativa de Foz do Jordão (antiga Vila Segredo)",
+        "s": "pronto",
+        "tx": "O documento do IBGE registra que Foz do Jordão foi elevado à categoria de município pela lei estadual nº 11250, de 15 de dezembro de 1995, desmembrado de Candói. A sede municipal foi estabelecida no antigo povoado de Vila Segredo, permanecendo o município constituído apenas pelo distrito sede. Sua instalação administrativa ocorreu em 1º de janeiro de 1997.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fozdojordao.pdf"
+      }
+    ]
+  }
+]
