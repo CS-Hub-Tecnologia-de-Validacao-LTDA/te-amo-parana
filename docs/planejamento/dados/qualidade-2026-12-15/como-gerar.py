@@ -58,6 +58,7 @@ for n,ws in e.items():
         elif 'unicentro.br/ppgh/dissertacoes' in u: m='lista de dissertações, não o trabalho'
         elif 'books.google' in u: m='Google Livros'
         elif re.search(r'/(search|busca|Search)\b|[?&](q|query|lookfor)=',u): m='página de busca'
+        elif re.match(r'^https?://[^/]+/?$',u): m='raiz do site, não o trabalho'
         if m: rows.append([n,i,w['s'],m,w['cr'][:180],u])
 W('03-links-a-trocar.csv',['municipio','indice','status','problema','credito','url'],rows)
 # 4 genero

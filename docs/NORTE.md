@@ -26,6 +26,8 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
 
+A série Higiene H1 a H8 (PRs #78 a #87), conduzida por ele e concluída em 15/12/2026, é a referência para o código, os testes, o CI e o saneamento estrutural dos dados. Onde ela e um plano tratarem do mesmo ponto, vale a higiene, e o plano se ajusta no mesmo PR que notar a diferença. Todo PR novo roda `pnpm check` e não afrouxa as guardas que ela criou.
+
 ## Palavras com um sentido só
 
 Os números de cada palavra mudam a cada onda e ficam só em [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md) e no [placar](planejamento/placar.md).
@@ -50,7 +52,7 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 
 | Dizia | Onde aparecia | Vale agora |
 |---|---|---|
-| "Implantação por fases": Fase 1 nos Eixos 5 e 2, Fases 2 a 4 nos outros | README antigo; no site, painel "Para a escola", portfólio para COMTURs, selo das páginas de eixo e campo `fase` nos dados | A rede cresce por ondas de pesquisa em todos os eixos (frente 01). Os textos do site foram tratados na [frente 11](planejamento/11-pendencias-herdadas.md), item 18. Em 15/12/2026 ainda restavam os campos `fase` e `papel` em `rede-parana.json` e o campo `f` ("Fase 1" a "Depois") nos trabalhos, exibido no painel da escola; a retirada está na [frente 13](planejamento/13-qualidade-dos-dados.md), passos 13 e 14 |
+| "Implantação por fases": Fase 1 nos Eixos 5 e 2, Fases 2 a 4 nos outros | README antigo; no site, painel "Para a escola", portfólio para COMTURs, selo das páginas de eixo e campo `fase` nos dados | A rede cresce por ondas de pesquisa em todos os eixos (frente 01). Os textos do site foram tratados na [frente 11](planejamento/11-pendencias-herdadas.md), item 18. A Higiene H6 tirou "Fase 1" e "Fase 2" dos textos de lugares, rotas e traduções, e a H7 barra a volta no CI. Ainda restam os campos `fase` e `papel` em `rede-parana.json` e o campo `f` ("Fase 1" a "Depois") nos trabalhos, exibido no painel da escola; a retirada está na [frente 13](planejamento/13-qualidade-dos-dados.md), passos 13 e 14 |
 | "As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas" | No site, painel "Para a escola" | Cada município entra pelas próprias pesquisas ou pelas da região |
 | Cidade nova entra "com um lugar de leitura por cidade" | README antigo ("Rede ampliada") | Lugar no mapa é extra; a cidade entra pela pesquisa |
 | "Domínio oficial: teamoparana.com.br" | README antigo | `https://ncs.org.br/te-amo-parana/` |

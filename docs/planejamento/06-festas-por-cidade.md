@@ -1,6 +1,6 @@
 # 06 · Festas por cidade
 
-Estado: concluída (PR #66 — 15/12/2026): `src/data/festas.json` publicado com **318 festas fixas em 165 cidades** (migrando as 12 entradas anteriores em 1 festa por cidade + extração de 181 páginas municipais e 29 notícias oficiais do Viaje Paraná/SETU abertas ao vivo em 15/12/2026, com 75 festas ligadas a pesquisas do acervo), bloco `"Festas da cidade"` nas páginas `/cidade/<slug>/`, painel escolar lendo `festas.json`, página `/festas/` filtrável por busca, mês, eixo e território (com URL sincronizada e indexada em `busca.json`) e teste `tests/festas.test.mjs` que falha o build se houver `edicao.fim` vencida.
+Estado: concluída (PR #66 — 15/12/2026): `src/data/festas.json` publicado com **318 festas fixas em 165 cidades** (migrando as 12 entradas anteriores em 1 festa por cidade + extração de 181 páginas municipais e 29 notícias oficiais do Viaje Paraná/SETU abertas ao vivo em 15/12/2026, com 75 festas ligadas a pesquisas do acervo; a Higiene H6, PR #85, manteve as 21 ligações que tratam da festa e tirou as outras 54), bloco `"Festas da cidade"` nas páginas `/cidade/<slug>/`, painel escolar lendo `festas.json`, página `/festas/` filtrável por busca, mês, eixo e território (com URL sincronizada e indexada em `busca.json`) e teste `tests/festas.test.mjs` que falha o build se houver `edicao.fim` vencida.
 
 ## Objetivo
 

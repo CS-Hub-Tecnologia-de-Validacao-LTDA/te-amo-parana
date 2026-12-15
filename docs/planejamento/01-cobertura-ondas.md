@@ -1,7 +1,7 @@
 # 01 · Cobertura pelas pesquisas até as 399 cidades
 
 Estado: **concluída em 15/12/2026** — Ondas 1 a 8 (2ª passada + 2º nível regional) integradas e mescladas via PRs #46, #67, #68, #69, #70, #71, #72 e #74.
-- **Cobertura alcançada:** **381 de 399 municípios do Paraná (95,5%)**, superando a meta de 380: **357 cidades no nível principal** (`resumo.cidades`) e **24 cidades no segundo nível regional** (`resumo.cidadesRegionais`), totalizando **2.117 referências acadêmicas** (`1.276 pronto`).
+- **Cobertura alcançada:** **381 de 399 municípios do Paraná (95,5%)**, superando a meta de 380: **357 cidades no nível principal** (`resumo.cidades`) e **24 cidades no segundo nível regional** (`resumo.cidadesRegionais`), totalizando **2.117 referências (2.116 depois da Higiene H6) acadêmicas** (`1.276 pronto`).
 - **Transparência dos 18 restantes:** os 18 municípios que não fecharam 2 trabalhos `pronto` com ao menos 1 não-IBGE após revisão independente 100% estão registrados em [dados/sem-pesquisa-suficiente.csv](dados/sem-pesquisa-suficiente.csv) para priorização na Frente 03 (rede de gente).
 - **Relatórios das ondas:** gravados em `docs/planejamento/ondas/onda-2.md` a `onda-8.md`.
 

@@ -1,6 +1,6 @@
 # 13 · Qualidade dos dados depois das ondas
 
-Estado: planejada em 15/12/2026, a partir da leitura dos dados na `main` (commit `99622f8`). Nada desta frente foi implementado.
+Estado: planejada em 15/12/2026, a partir da leitura dos dados na `main` (commit `99622f8`), e alinhada às 9h45 à série Higiene H1 a H8 (PRs #78 a #87, concluída). Nenhum passo desta frente foi executado; o que a higiene já resolveu está em "O que a série Higiene já resolveu", abaixo.
 
 Pedido do Guilherme, 15/12/2026: *"na perspectiva dos dados, Quais os próximos passos?"* e, em seguida, *"Construa o planejamento detalhado em cima de tudo que você identificou"*.
 
@@ -23,7 +23,7 @@ Nenhum desses pontos derruba o site hoje. Juntos, eles são o que separa "muitas
 
 Cada cidade da rede apoiada por trabalhos que são de fato sobre ela, cada crédito levando ao próprio trabalho, cada texto nomeando sem adivinhar e sem fórmula, e os dados livres das narrativas superadas.
 
-## Ponto de partida (15/12/2026)
+## Ponto de partida (15/12/2026, depois da Higiene H8)
 
 As listas estão em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/), geradas por `como-gerar.py` na mesma pasta (roda só leitura sobre `src/data/` e os dados oficiais desta pasta). São listas **para conferir**, não para mudar em massa: as regras que as geram erram para os dois lados.
 
@@ -32,16 +32,16 @@ As listas estão em [dados/qualidade-2026-12-15/](dados/qualidade-2026-12-15/), 
 | 1 | Cidades principais com só **1** trabalho `pronto` próprio que não é do IBGE | **98** (67 delas sem nenhum `pronto` regional de reserva; 27 estão no Mapa do Turismo 2026) | `01-cidades-principais-finas.csv` |
 | 2a | Trabalhos `pronto` (fora o IBGE) sem `escopo` | **493**, em 146 cidades | `02a-prontos-sem-escopo.csv` |
 | 2b | `pronto` com `escopo: municipio` cujo crédito e ponto não citam o município | **87**, em 69 cidades | `02b-escopo-municipal-suspeito.csv` |
-| 2c | Mesmo link usado em 3 ou mais cidades | **146** entradas | `02c-mesmo-trabalho-em-varias-cidades.csv` |
-| 3 | Créditos com link que não leva ao trabalho, ou sem link | **23** (12 para a lista de dissertações da Unicentro, 2 Google Livros, 1 página de busca, 8 sem link) | `03-links-a-trocar.csv` |
+| 2c | Mesmo link usado em 3 ou mais cidades | **142** entradas (eram 146 antes da Higiene H6) | `02c-mesmo-trabalho-em-varias-cidades.csv` |
+| 3 | Créditos com link que não leva ao trabalho, ou sem link | **24** (12 para a lista de dissertações da Unicentro, 2 Google Livros, 1 página de busca, 1 raiz de site, 8 sem link) | `03-links-a-trocar.csv` |
 | 3b | Links quebrados (`404`/`410`) | **36** de 2.489 (1,45%) | `../medicoes/links-2026-12-15.md` |
 | 4 | Frases de leitura com "a autora", "o autor" e afins sem o gênero declarado | **24** frases em 23 cidades | `04-leituras-genero.csv` |
 | 5 | Leituras que abrem com "Conforme/Segundo o IBGE" | **115** de 381 (30%) | `05-leituras-abertura-ibge.csv` |
-| 6 | Resumos (`tx`) iguais em cidades diferentes | **40** resumos, 89 entradas | `06-resumos-repetidos.csv` |
+| 6 | Resumos (`tx`) iguais em cidades diferentes | **39** resumos, 87 entradas (eram 40 e 89 antes da Higiene H6) | `06-resumos-repetidos.csv` |
 | 7 | Cidades da rede sem lugar no mapa | **273** (93 no Mapa do Turismo 2026) | `07-cidades-sem-mapa.csv` |
 | 8 | Cidades do segundo nível | **24** | `08-cidades-regionais.csv` |
-| 8b | Nomes de NRE com prefixo "NRE " em `dados/nre-municipios.json` | **10** municípios; 40 nomes para 32 núcleos | — |
-| 9 | Restos das narrativas superadas nos dados | `fase` e `papel` em todas as 381 cidades de `rede-parana.json`; campo `f` ("Fase 1" a "Fase 4", "Depois") nos 2.117 trabalhos, exibido no painel da escola; `eixos[].cidades` vazio nos 9 eixos | — |
+| 8b | Nomes de NRE com prefixo "NRE " em `src/data/nre-municipios.json` | **10** municípios; 40 nomes para 32 núcleos | — |
+| 9 | Restos das narrativas superadas nos dados | `fase` e `papel` em todas as 381 cidades de `rede-parana.json`; campo `f` ("Fase 1" a "Fase 4", "Depois") nos 2.116 trabalhos, exibido no painel da escola (a Higiene H6 já tirou "Fase 1" e "Fase 2" dos textos de lugares, rotas e traduções); `eixos[].cidades` vazio nos 9 eixos | — |
 
 Exemplos concretos, para calibrar quem executa:
 
@@ -50,6 +50,17 @@ Exemplos concretos, para calibrar quem executa:
 - **Iguaraçu** entra no nível principal com um estudo agronômico regional sobre lima ácida Tahiti.
 - **Cambará**: "Como tema de leitura histórica, o autor examina…" — o texto deve usar o nome de quem pesquisou.
 - **Tropeirismo e geodiversidade no Paraná** (Liccardo e Piekarz) aparece como `pronto` em Castro e Lapa e como `conferir` em Carambeí: o mesmo livro com papéis diferentes.
+
+## O que a série Higiene já resolveu
+
+A série Higiene H1 a H8 (PRs #78 a #87) foi conduzida pelo Guilherme em 15/12/2026 e é a referência para o código, os testes, o CI e o saneamento estrutural dos dados. Onde ela e esta frente tratam do mesmo ponto, vale a higiene. O que ela já fez e esta frente não repete:
+
+- **H6 (#85):** tirou a entrada duplicada de Mandirituba (o acervo passou de 2.117 para 2.116), trocou 4 links de raiz da UEPG pelo item de cada trabalho, levou os estudos de "Oeste do Paraná" para a página do eixo 6, acertou `municipiosNaPagina` com os territórios oficiais (soma 399), cortou 54 ligações entre festas e pesquisas que não tratavam da festa (ficaram 21) e tirou "Fase 1" e "Fase 2" dos textos de lugares, rotas e traduções.
+- **H7 (#86):** passou a barrar no CI o mesmo trabalho duas vezes na mesma cidade, territórios cuja soma não dê 399, menção a fases nos textos de lugares, rotas e traduções, palavras proibidas nas três línguas e links internos que não abrem; e tornou `scripts/conferir-links.mjs` testável.
+- **H8 (#87):** levou `nre-municipios.json`, `territorios-oficiais.json` e `mapa-turismo-2026.json` para `src/data/`, criou `pnpm check` e `pnpm links:check` e passou o repositório a fim de linha LF.
+- **H4 e H5 (#82, #84):** contagens do site lidas dos dados, sem número fixo no texto.
+
+O que continua só nesta frente: a revisão das 98 cidades finas, o `escopo` dos 493 `pronto`, as listas 2b e 2c, os 24 links que não levam ao trabalho, o gênero e a abertura das leituras, os resumos repetidos, os campos `fase`, `papel` e `f`, os 10 nomes de NRE com prefixo e o mapa.
 
 ## Critério de pronto da frente
 
@@ -65,18 +76,18 @@ Exemplos concretos, para calibrar quem executa:
 
 ## Passos executáveis
 
-Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/data/` seguem a regra 20 (um PR por arquivo de dados por vez) e o integrador da frente 12. Os que mexem em código esperam a higiene do código em curso (PRs #78 e #79) terminar.
+Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/data/` seguem a regra 20 (um PR por arquivo de dados por vez) e o integrador da frente 12. Os que mexem em código podiam começar depois da série Higiene, concluída com o PR #87; cada um começa lendo o que a série mudou no mesmo arquivo e roda `pnpm check` antes do PR.
 
 ### A. Medir e travar
 
-1. **Transformar as listas em checagem do repositório.** Levar a lógica de `como-gerar.py` para `scripts/conferir-qualidade.mjs`, que grava os CSVs em `trabalho/qualidade/AAAA-MM-DD/` e um resumo em `docs/planejamento/medicoes/`. *Código: depois da higiene.*
+1. **Transformar as listas em checagem do repositório.** Levar a lógica de `como-gerar.py` para `scripts/conferir-qualidade.mjs`, que grava os CSVs em `trabalho/qualidade/AAAA-MM-DD/` e um resumo em `docs/planejamento/medicoes/`. *Código.*
 2. **Guardas no CI**, em `tests/regras.test.mjs`, que barram regressão em dado novo:
    - leitura com "a autora", "o autor", "a pesquisadora", "o pesquisador", "da autora", "do autor", "pela autora", "pelo autor";
    - `pronto` sem `escopo`;
-   - `pronto` com link para `unicentro.br/ppgh/dissertacoes/`, `books.google`, ou com `search`, `busca`, `?q=` no endereço;
+   - `pronto` com link para `unicentro.br/ppgh/dissertacoes/`, `books.google`, só para a raiz de um site, ou com `search`, `busca`, `?q=` no endereço;
    - campo `f`, `fase` ou `papel` em dado novo.
 
-   Os casos de hoje entram numa lista de exceções com data, que só pode diminuir. A guarda pega o que entrar de novo, e as exceções somem à medida que os passos B a E andam.
+   Ficam de fora as checagens que a Higiene H7 já pôs no CI (duplicata na mesma cidade, soma dos territórios, fases nos textos, palavras proibidas). Os casos de hoje entram numa lista de exceções com data, que só pode diminuir. A guarda pega o que entrar de novo, e as exceções somem à medida que os passos B a E andam.
 
 ### B. A base de cada cidade
 
@@ -94,7 +105,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 
    Documento de prefeitura entra como `complementar`, nunca como pesquisa. O que for achado entra pelo integrador, como numa onda.
 5. **Escopo dos 493 `pronto` antigos (lista 2a).** Classificar cada um como `municipio` ou `regiao` pela regra de [01b](01b-segundo-nivel.md): é `municipio` quando o objeto é a cidade, e `regiao` quando o objeto é uma área maior que cita a cidade pelo nome no texto. Lotes por eixo, de 50 a 80 trabalhos, com o mesmo registro do passo 3.
-6. **Vereditos das listas 2b e 2c.** A lista 2b tem 87 entradas e a 2c tem 146, sem sobreposição. Livro ou estudo estadual usado em várias cidades vira `regiao` onde cita a cidade no texto, e `complementar` onde não cita. Estudo feito na cidade, mas cujo título não a nomeia, continua `municipio`, depois de conferido no trabalho. Começar pelas cidades da lista 1, onde um veredito errado muda o nível da cidade.
+6. **Vereditos das listas 2b e 2c.** A lista 2b tem 87 entradas e a 2c tem 142, sem sobreposição. Livro ou estudo estadual usado em várias cidades vira `regiao` onde cita a cidade no texto, e `complementar` onde não cita. Estudo feito na cidade, mas cujo título não a nomeia, continua `municipio`, depois de conferido no trabalho. Começar pelas cidades da lista 1, onde um veredito errado muda o nível da cidade.
 7. **Aplicar a consequência por cidade.** Depois dos passos 3 a 6, rodar de novo os critérios do integrador (`scripts/onda/integrar.mjs`, linhas 304 a 320) em todas as cidades. A cidade que deixar de fechar o nível principal segue a **D12, decidida em 15/12/2026** (*"Segundo nível ou sai"*): passa ao segundo nível se fechar o critério de [01b](01b-segundo-nivel.md); se não fechar, sai da rede e entra em `dados/sem-pesquisa-suficiente.csv`, com o motivo, até uma onda nova achar pesquisa. Registrar cada mudança em `trabalho/qualidade/consequencias.csv` (cidade, nível antes, nível depois, motivo, data) e aplicar num PR de dados só para isso, depois que os passos 3 e 4 tiverem rodado para a cidade: ninguém sai da rede antes da busca do segundo trabalho.
 
 ### C. Links
@@ -110,11 +121,11 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 
 10. **As 24 frases com gênero adivinhado (lista 4).** Reescrever usando o nome de quem pesquisou ("Fulano de Tal examina…"); com mais de uma autoria, "a pesquisa de Fulano e Beltrano". Antes de mudar, abrir o perfil profissional público da pessoa: se o pronome estiver declarado ali, pode ficar.
 11. **As 115 aberturas com o IBGE (lista 5).** A leitura passa a abrir pela pesquisa, que é o diferencial do site; o fato do IBGE vai para a segunda frase, ainda atribuído (regra 5). Lotes de 20 a 30 textos. Quem reescreve não inventa fato: cada frase continua com a mesma fonte. Meta: no máximo 38 leituras (10%) abrindo com o IBGE.
-12. **Os 40 resumos repetidos (lista 6).** Para cada cidade, o resumo diz o que o trabalho diz **sobre aquela cidade**. Se o trabalho só trata da região, o resumo usa a forma do segundo nível ("A pesquisa trata de…, região que inclui…") e o escopo vira `regiao` (passo 6).
+12. **Os 39 resumos repetidos (lista 6).** Para cada cidade, o resumo diz o que o trabalho diz **sobre aquela cidade**. Se o trabalho só trata da região, o resumo usa a forma do segundo nível ("A pesquisa trata de…, região que inclui…") e o escopo vira `regiao` (passo 6).
 
 ### E. Restos das narrativas superadas
 
-*Código e dados num mesmo PR, depois da higiene.*
+*Código e dados num mesmo PR.*
 
 13. **Tirar `fase` e `papel`** de `rede-parana.json`. Trocar a ordenação por `papel` em `scripts/onda/integrar.mjs` (linha 414) por eixo e território. Conferir quem mais lê esses campos (`PortfolioComturModal.ts` lê `fase`).
 14. **Tirar o campo `f`** dos trabalhos em `eixos-escola.json`. O painel da escola (`EscolaEixosModal.ts`, linhas 65 e 594) passa a mostrar só o eixo e a linha temática.
@@ -140,7 +151,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 1. Passos 3, 4 e 8, em paralelo: só leitura e pesquisa, nada que mexa em código.
 2. Passos 5, 6, 10, 11 e 12, um PR de dados por vez (regra 20).
 3. Passo 7 (D12 decidida em 15/12/2026).
-4. Passos 1, 2, 13, 14, 15 e 15b, depois da higiene do código.
+4. Passos 1, 2, 13, 14, 15 e 15b (a série Higiene já terminou).
 5. Passos 17 a 19.
 6. Passos 20 e 21, sempre.
 
@@ -149,7 +160,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 - **A revisão pode tirar cidades da rede.** Das 98 cidades, 67 não têm reserva regional: se o único trabalho próprio cair, elas não fecham nem o segundo nível. A D12 aceita esse custo: quem não fecha nenhum nível sai da rede. Por isso o passo 4 roda junto com o passo 3, e nenhuma cidade sai antes da busca do segundo trabalho.
 - **Confirmar sem ler.** O registro exige o trecho ou a página lida, e um em cada três vereditos passa por um segundo agente.
 - **Reescrita que muda fato.** Cada frase reescrita mantém a mesma fonte; quem revisa o PR compara frase a frase (modelo [checklist-pr.md](modelos/checklist-pr.md)).
-- **Conflito com a higiene do código.** Os passos de código esperam. Os de dados seguem a regra 20.
+- **Desfazer a higiene sem querer.** Cada PR desta frente lê o que a série Higiene mudou no mesmo arquivo, roda `pnpm check` e não afrouxa nenhum teste que ela criou (regra 14).
 - **As listas erram.** A lista 2b deixa de fora trabalhos que citam a cidade só no corpo, e a 2c inclui trabalhos regionais legítimos. Elas dizem onde olhar, nunca o que mudar.
 
 ## Dependências
@@ -157,7 +168,7 @@ Cada passo cabe num PR ou numa tarefa de agente. Os passos que mexem em `src/dat
 - Frente 12: o integrador, as guardas e a medição de links.
 - Frente 01b: a regra do que é região.
 - Decisão D12 (decidida em 15/12/2026), para o passo 7.
-- Fim da higiene do código, para os passos 1, 2, 13, 14 e 15.
+- Série Higiene H1 a H8 (concluída, PR #87): base para os passos 1, 2, 13, 14, 15 e 15b.
 
 ## Como conferir no ar
 
