@@ -3122,24 +3122,6 @@
       "tx": "O documento oficial conta que a Sociedade Técnica e Colonizadora Engenheiro Beltrão comprou terras entre os rios Mourão e Ivaí e fundou um povoado na estrada Campo Mourão–Maringá, com o nome do…"
     }
   ],
-  "Quarto Centenário": [
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Adalberto Dias de Souza. Emancipações distritais e criação de municípios no Brasil após a Constituição Federal de 1988 (2015). Revista GEOMAE – Geografia, Meio Ambiente e Ensino (Unespar, Campo Mourão), v. 6, n. 1, p. 50-72.",
-      "u": "https://periodicos.unespar.edu.br/geomae/article/download/5828/3852/16103",
-      "nc": false,
-      "tx": "O artigo estuda a emancipação de quatro municípios da mesorregião Centro-Ocidental do Paraná: Farol, Luiziana, Quarto Centenário e Rancho Alegre d'Oeste. Em Quarto Centenário e Farol foram…",
-      "cu": "O artigo traz poucos dados próprios de Quarto Centenário; as conclusões valem para os quatro municípios juntos."
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "IBGE. Quarto Centenário (PR): histórico e formação administrativa (s.d.). Biblioteca do IBGE, Documentação Territorial do Brasil.",
-      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quartocentenario.pdf",
-      "nc": false,
-      "tx": "O documento oficial conta que o lugar se chamou Barro Branco, pelo tipo de solo, e depois Gato Preto, nome do dono do primeiro botequim, antes de virar IV Centenário. Casemiro Gonçalves Moleiro…",
-      "cu": "O histórico grafa o nome de formas diferentes (Quarto, Quatro e IV Centenário) e explica a homenagem como ligada ao centenário do Estado de São Paulo; confira antes de usar essa explicação em aula."
-    }
-  ],
   "São Jorge do Ivaí": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -5780,22 +5762,6 @@
       "tx": "Conforme o IBGE, a Companhia Melhoramentos Norte do Paraná mandou medir e demarcar em junho de 1952 a área que deu origem ao patrimônio planejado de Inajá. Os primeiros moradores, muitos vindos…"
     }
   ],
-  "Indianópolis": [
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Corredato, Roberto Aparecido. Análise produtiva e econômica de clones de seringueira submetidos a diferentes frequências de sangrias (2011). UNIOESTE.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_54fb4deb2c07022c2b3fca690a0a2a55",
-      "nc": false,
-      "tx": "O estudo conduziu uma análise produtiva e econômica de quatro clones de seringueira (PB235, IAN873, GT1 e RRIM600) com 12 anos de produção em experimento instalado no município de Indianópolis.…"
-    },
-    {
-      "pt": "Sede municipal de Indianópolis",
-      "cr": "IBGE. Indianópolis (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
-      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/indianopolis.pdf",
-      "nc": false,
-      "tx": "Segundo o IBGE, Indianópolis foi fundada e colonizada pela Companhia Melhoramentos Norte do Paraná, com povoamento iniciado em 1955 pelas primeiras famílias imigrantes citadas no registro. O…"
-    }
-  ],
   "Janiópolis": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -5810,22 +5776,6 @@
       "u": "https://bdtd.ibict.br/vufind/Record/UFPR_917b51dd07803e1ee102976b7e2e8509",
       "nc": false,
       "tx": "A pesquisa de Vianna (2013) comparou dois métodos de sincronização de estro em 150 vacas da raça Nelore no município de Janiópolis, Paraná, entre junho de 2007 e janeiro de 2008. O experimento…"
-    }
-  ],
-  "Lobato": [
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "IBGE. Lobato (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
-      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lobato.pdf",
-      "nc": false,
-      "tx": "O registro do IBGE relata que o município de Lobato está situado em área de terras roxas do norte paranaense, onde o ciclo cafeeiro atraiu migrantes de várias partes do país. Os primeiros…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Oliveira, Roney Berti de. Avaliação de atributos dos solos a partir da análise das suas respostas espectrais (2011). UEM.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_8d362931bd8e0207ceacff604722ae06",
-      "nc": false,
-      "tx": "A pesquisa de Oliveira (2011) utilizou a resposta espectral de solos para caracterizar, discriminar e quantificar seus atributos em uma área agrícola situada no município de Lobato, no noroeste…"
     }
   ],
   "Luiziana": [
@@ -8265,29 +8215,6 @@
       "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d",
       "nc": false,
       "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná por meio de ferramenta computacional numérica e cálculo de parâmetros de Weibull, energia anual entregue e fator de…"
-    }
-  ],
-  "Prado Ferreira": [
-    {
-      "pt": "Unidade Básica de Saúde de Prado Ferreira",
-      "cr": "Santos, Adriana Pereira dos. Efetividade de uma cartilha para incentivo à atividade física, aplicada por abordagens autoinstrucional e orientada, sobre variáveis comportamentais, de saúde e aptidão física de pessoas idosas da atenção primária à saúde (2025). UEL.",
-      "u": "https://repositorio.uel.br/handle/123456789/19068",
-      "nc": false,
-      "tx": "A dissertação avaliou, em ensaio clínico randomizado, o uso de uma cartilha educativa de incentivo à atividade física aplicada com abordagem autoinstrucional e orientada na atenção primária à…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Fuentes, Ana Cristina Góis. Proteção social no SUAS: uma análise a partir da intersetorialidade e suas particularidades nos municípios de pequeno porte I, com até 10 mil habitantes da região da AMEPAR (2024). UEL.",
-      "u": "https://repositorio.uel.br/handle/123456789/18011",
-      "nc": false,
-      "tx": "O estudo investiga como a intersetorialidade do Sistema Único da Assistência Social (SUAS) se efetiva em municípios de pequeno porte I, com até 10 mil habitantes, na região da AMEPAR. A…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Belentani, Jessica. Inteligência de negócios para elaboração de painés interativos em contribuição ao monitoramento de pandemia: estudo de caso da COVID-19 (2023). UEM.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a7290974fd0489e9fa1e9539b5f6c20",
-      "nc": false,
-      "tx": "A pesquisa construiu painéis interativos em Power BI para monitoramento de dados abertos da pandemia de COVID-19 no Brasil, nos estados e nos municípios. No recorte referente ao Paraná, o…"
     }
   ],
   "Santo Antônio do Paraíso": [

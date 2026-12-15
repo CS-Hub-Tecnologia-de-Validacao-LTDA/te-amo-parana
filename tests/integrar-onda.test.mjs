@@ -515,7 +515,10 @@ test('13c Lote 5 (P1.4, P3.4-5, D12): Opção A rejeita INPI/coleta, rebaixa pes
       resD12.promovidasPrincipal.length +
       resD12.rebaixadasRegional.length +
       resD12.removidasRede.length;
-    assert.equal(totalAval, 381);
+    assert.equal(totalAval, 377);
+    assert.equal(resD12.promovidasPrincipal.length, 0);
+    assert.equal(resD12.rebaixadasRegional.length, 0);
+    assert.equal(resD12.removidasRede.length, 0);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
