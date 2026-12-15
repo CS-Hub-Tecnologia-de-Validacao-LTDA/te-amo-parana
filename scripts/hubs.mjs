@@ -1,6 +1,8 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { renderSVG } from 'uqr';
 import { cidadeSlug } from './bussola.mjs';
+import { mapaRotaSvg } from './mapa-svg.mjs';
 import {
   avisoSegundoNivelTexto,
   ehCidadeRegional,
@@ -142,6 +144,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${semLugar ? 'no atlas' : 'no mapa'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
           <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
+          <button type="button" class="hub-btn-sec" data-imprimir-cidade>Imprimir ou salvar PDF</button>
         </div>
       </header>
       ${blocoLondrina}
@@ -161,6 +164,17 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         </ul>
       </section>` : ''}
       ${blocoEstudos}
+      <section class="hub-impressao-rodape" data-qr-cidade aria-label="Versão para impressão e código QR">
+        ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false })}</div>` : ''}
+        <div class="hub-qr-bloco">
+          <div>
+            <strong>Te Amo Paraná · ${h(cid.nome)}</strong><br />
+            <span>${h(url.slice(8))}</span><br />
+            <span>Atualizado em ${h(new Date().toLocaleDateString('pt-BR'))} · Confirme horários e condições de acesso antes de ir.</span>
+          </div>
+          <div class="hub-qr-svg" role="img" aria-label="Código QR para abrir ${h(cid.nome)} no Te Amo Paraná">${renderSVG(url, { border: 4 })}</div>
+        </div>
+      </section>
       ${rodapeInstitucionalHtml()}
     </main>`;
 

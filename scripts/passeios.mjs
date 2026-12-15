@@ -1,4 +1,5 @@
 import { preparar } from './lugares.mjs';
+import { mapaRotaSvg } from './mapa-svg.mjs';
 import assert from 'node:assert/strict';
 import { renderSVG } from 'uqr';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
@@ -60,7 +61,17 @@ export async function passeios(ctx) {
   const cidade = ld ? 'Paraná' : 'Londrina';
   const ponte = IRMA_URL;
   const rotas = new Map(ler('roteiros').map(r => [r.id, r]));
+  const detalhes = ld ? {} : ler('atrativos-detalhes');
+  const estudosCidade = ld ? {} : ler('ficha-estudos');
   const escolhas = ler('passeios');
+  const dataGeracao = new Date().toLocaleDateString('pt-BR');
+  const pesquisaParada = (a) => {
+    const lista = estudosCidade[a.cidade] || [];
+    if (!lista.length) return '';
+    const direto = lista.find((it) => it.pt && a.nomeCurto && it.pt.toLowerCase().includes(a.nomeCurto.toLowerCase().slice(0, 8)));
+    const escolhido = direto || lista[0];
+    return escolhido?.cr ? escolhido.cr.split(/\.\s+/)[0] + (escolhido.cr.match(/\(\d{4}\)/)?.[0] ? ' ' + escolhido.cr.match(/\(\d{4}\)/)[0] : '') : '';
+  };
   assert.deepEqual(new Set(escolhas.map(x => x.id)), new Set(rotas.keys()));
   const grupos = [...new Set(escolhas.map(x => x.grupo))];
   const cabeca = (lista = false) => `<header class="bil-topo">
@@ -140,7 +151,11 @@ export async function passeios(ctx) {
               <label><input type="checkbox" aria-controls="paradas"> Álbum ilustrado</label>
             </div>
             <ol id="paradas" aria-label="${estudo ? 'Lugares de estudo' : 'Paradas do passeio'}">
-              ${pontos.map((a, k) => `<li data-ponto="${h(a.id)}" data-nome="${h(a.nomeCurto)}">
+              ${pontos.map((a, k) => {
+                const det = detalhes[a.id] || {};
+                const pesq = pesquisaParada(a);
+                const horarioTxt = estudo ? 'Somente leitura e pesquisa' : (a.horarios || 'Confirmar horários com a prefeitura antes de ir');
+                return `<li data-ponto="${h(a.id)}" data-nome="${h(a.nomeCurto)}">
                 <a href="${BASE}/lugar/${h(a.id)}/?passeio=${chave}">
                   <span class="bil-seq">${numero(k + 1)}</span>
                   <span>${a.cidade ? `<small>${h(a.cidade)}</small>` : ''}${h(a.nome)}
@@ -149,12 +164,22 @@ export async function passeios(ctx) {
                   <span class="bil-seta" aria-hidden="true">${seta}</span>
                 </a>
                 ${postais.get(a.id)}
-              </li>`).join('')}
+                <div class="bil-ficha-print">
+                  ${det.porQueVisitar ? `<p><strong>O que observar:</strong> ${h(det.porQueVisitar)}</p>` : ''}
+                  <p><strong>Horários:</strong> ${h(horarioTxt)}. Confirme horários antes de ir.</p>
+                  ${pesq ? `<p><strong>Pesquisa relacionada:</strong> ${h(pesq)}</p>` : ''}
+                </div>
+              </li>`;
+              }).join('')}
             </ol>
           </div>
         </section>
+        <figure class="bil-mapa-print" data-mapa-impressao>
+          ${mapaRotaSvg(pontos, { titulo: x.titulo, somenteLeitura: estudo })}
+          <figcaption>${estudo ? 'Leituras em ordem sugerida (sem pontos de acesso no mapa).' : `Mapa simplificado das ${pontos.length} paradas no Paraná. Gerado em ${dataGeracao}; confirme horários antes de ir.`}</figcaption>
+        </figure>
         <aside class="bil-linhas"><span>${h(x.pergunta)}</span></aside>
-        <footer class="bil-papel"><div>Te Amo ${local} · ${r.paradas.length} ${estudo ? 'leituras' : 'paradas'} · NCS<br>${dominio.slice(8) + pathRel}</div>
+        <footer class="bil-papel"><div>Te Amo ${local} · ${r.paradas.length} ${estudo ? 'leituras' : 'paradas'} · NCS · impresso de ${dominio.slice(8) + pathRel}<br>Confirme horários e condições de acesso antes de ir.</div>
           <div role="img" aria-label="Abrir este passeio">${renderSVG(dominio + pathRel, { border: 4 })}</div>
         </footer>
       </article>

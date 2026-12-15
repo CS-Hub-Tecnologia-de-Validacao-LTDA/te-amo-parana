@@ -82,6 +82,13 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
   document.getElementById('app')?.remove();
   const retomada = document.querySelector<HTMLElement>('.retomada');
   if (retomada) montarRetomada(retomada);
+  const btnImprimirCidade = document.querySelector<HTMLButtonElement>('[data-imprimir-cidade]');
+  if (btnImprimirCidade) {
+    btnImprimirCidade.addEventListener('click', () => {
+      registrarUsoNcs('plano_aula_impresso', caminhoAtual);
+      window.print();
+    });
+  }
   const imprimir = document.getElementById('imprimir-ano');
   if (imprimir) {
     imprimir.hidden = false;
