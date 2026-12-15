@@ -24,7 +24,7 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 ## Fase atual: profundidade e prova
 
-Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias lidas, a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md). A regra de entrada do item 3 não muda; subir a régua é decisão do Guilherme.
+Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias lidas, a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md). A execução, com escopo, ordem, quadro de tarefas e o pronto de cada PR, começa em [planejamento/14-execucao/README.md](planejamento/14-execucao/README.md). A regra de entrada do item 3 não muda; subir a régua é decisão do Guilherme.
 
 ## O que ainda é do Guilherme
 

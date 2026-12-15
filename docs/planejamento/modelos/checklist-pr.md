@@ -16,6 +16,8 @@ Cole no corpo do PR e marque cada item.
 
 ## Corpo do PR
 
+PR que mexe em `src/data/` usa o modelo [pr-dados.md](pr-dados.md) (regra 24). Para os outros, basta o que segue.
+
 - **Antes:** o que a pessoa via no site.
 - **Depois:** o que passa a ver.
 - **Como:** os arquivos tocados e o script usado.
