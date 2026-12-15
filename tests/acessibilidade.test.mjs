@@ -74,7 +74,7 @@ test('Frente 04: preferências do sistema (reduced-motion e prefers-contrast), b
 test('Frente 04: campo acessibilidade estruturado nos registros com fonte e sem perda de dados', () => {
   const det = JSON.parse(fs.readFileSync(path.join(root, 'src/data/atrativos-detalhes.json'), 'utf8'));
   const comFonte = Object.entries(det).filter(([, d]) => temInfoAcessibilidadeComFonte(d));
-  assert.ok(comFonte.length >= 8, `Esperados >= 8 registros com acessibilidade por fonte, encontrados ${comFonte.length}`);
+  assert.ok(comFonte.length >= 17, `Esperados >= 17 registros com acessibilidade por fonte, encontrados ${comFonte.length}`);
 
   for (const [id, d] of comFonte) {
     assert.equal(typeof d.acessibilidade, 'object', `${id} deve usar objeto estruturado de acessibilidade`);

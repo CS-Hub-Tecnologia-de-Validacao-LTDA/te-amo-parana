@@ -3,7 +3,6 @@
     "porQueVisitar": "Reúne espécies da Floresta Atlântica na estufa climatizada, o Jardim das Sensações (trilha tátil vendada) e uma vista direta da paisagem urbana da capital.",
     "voceSabia": "Inaugurado em outubro de 1991, leva o nome da urbanista Francisca Maria Garfunkel Rischbieter, figura-chave do planejamento urbano de Curitiba.",
     "dicaPratica": "Chegue cedo ou no fim da tarde para evitar filas na entrada da estufa. O posto de informações turísticas fica junto ao acesso principal.",
-    "acessibilidade": "Confirme condições atualizadas de acessibilidade (rampas, banheiros adaptados e pisos) no portal oficial do espaço antes da visita.",
     "fontes": [
       {
         "label": "Prefeitura de Curitiba — Jardim Botânico Municipal Francisca Maria Garfunkel Rischbieter",
@@ -15,13 +14,25 @@
     "porQueVisitar": "Recebe exposições de arte contemporânea, arquitetura, design e arte asiática; acolheu temporariamente parte do acervo do MAC-PR (salas 8 e 9) durante obras no museu vizinho — confirme a programação vigente no site oficial.",
     "voceSabia": "O edifício principal retangular foi desenhado por Niemeyer em 1967 para o Instituto de Educação e reaberto em 2002 com o anexo do \"Olho\" (Museu Oscar Niemeyer).",
     "dicaPratica": "Às quartas-feiras a entrada costuma ser gratuita (confirme no site oficial antes da visita). Combine a caminhada com o Bosque do Papa logo atrás.",
-    "acessibilidade": "Confirme condições atualizadas de acessibilidade (rampas, banheiros adaptados e pisos) no portal oficial do espaço antes da visita.",
+    "acessibilidade": {
+      "rampa": "Elevadores ligam todos os pavimentos e espaços expositivos. O próprio museu orienta cadeirantes a usarem o elevador, pois as rampas internas do prédio principal têm inclinação acentuada.",
+      "banheiro": "Banheiros acessíveis com trocadores na bilheteria/loja/café, no 1º andar (próximo à Sala 2), no subsolo (próximo ao Miniauditório) e no 3º andar da Torre do Olho.",
+      "estacionamento": "Vagas exclusivas para pessoas com deficiência, idosos, gestantes e pessoas com crianças de colo nos estacionamentos 1 (Rua Marechal Hermes) e 2 (Rua Manoel Eufrásio).",
+      "observacao": "Empréstimo gratuito de cadeira de rodas na recepção (por ordem de chegada, uso interno), Sala de Acomodação Sensorial, maquete tátil, braile, audioguia e recursos em Libras.",
+      "fonte": "Museu Oscar Niemeyer (portal oficial — Acessibilidade)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Museu Oscar Niemeyer (MON) — institucional",
         "url": "https://www.museuoscarniemeyer.org.br/"
+      },
+      {
+        "label": "Museu Oscar Niemeyer — Acessibilidade",
+        "url": "https://www.museuoscarniemeyer.org.br/sobre/acessibilidade"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-15"
   },
   "cwb-opera-de-arame": {
     "porQueVisitar": "Integra o complexo do Parque das Pedreiras (ao lado da Pedreira Paulo Leminski), unindo arquitetura leve, paredões de pedra e palco cultural.",
@@ -93,8 +104,20 @@
       {
         "label": "Museu Paranaense (MUPA) — Governo do Paraná",
         "url": "https://www.museuparanaense.pr.gov.br/"
+      },
+      {
+        "label": "Museu Paranaense (MUPA) — Acessibilidade",
+        "url": "https://www.museuparanaense.pr.gov.br/Pagina/Acessibilidade"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "Rampas de acesso e elevadores para todas as áreas expositivas e dependências internas.",
+      "banheiro": "Banheiros adaptados disponíveis na sede.",
+      "observacao": "Exposições com etiquetas em braile, tablets e fones com audioguia e interpretação em Libras, folders com QR para leitores de tela e atendimento educativo adaptado sob agendamento (pessoas cegas, surdas, TEA e TDAH).",
+      "fonte": "Museu Paranaense — MUPA (portal oficial — Acessibilidade)",
+      "data": "2026-12-15"
+    },
+    "conferidoEm": "2026-12-15"
   },
   "cwb-igreja-rosario": {
     "porQueVisitar": "Marco da presença negra na história de Curitiba (Mendonça, 2016 — Unioeste), visitado também por caminhadas mediadas autônomas como a Rota Afro Curitibana (SMIR/CREAFRO) e a Linha Preta (Centro Cultural Humaitá), que não possuem vínculo formal com o Te Amo Paraná.",
@@ -161,7 +184,6 @@
     "porQueVisitar": "Combina lazer cotidiano, observação de fauna urbana, pistas planas de caminhada e o Museu do Automóvel no entorno.",
     "voceSabia": "Criado em 1972 para conter cheias do Rio Barigui, o parque é citado em pesquisas locais como o segundo símbolo mais lembrado pelos curitibanos.",
     "dicaPratica": "Mantenha distância segura das capivaras (animais silvestres — não alimente nem toque). Fins de semana têm grande movimento pela manhã.",
-    "acessibilidade": "Confirme condições atualizadas de acessibilidade (rampas, banheiros adaptados e pisos) no portal oficial do espaço antes da visita.",
     "fontes": [
       {
         "label": "Prefeitura de Curitiba — Parques e Bosques (Parque Barigui)"
@@ -536,25 +558,47 @@
     "porQueVisitar": "Oferece trilhas estruturadas pelos Arenitos (como a Taça), Furnas e Lagoa Dourada na paisagem da Escarpa Devoniana.",
     "voceSabia": "Os arenitos foram moldados durante o período Carbonífero/Permiano sob antigos mares glaciais e esculpidos pela erosão de ventos e chuvas ao longo de milhões de anos.",
     "dicaPratica": "Chegue até as 13h para percorrer os três atrativos com calma (a bilheteria encerra às 15h). Fechado às terças-feiras; grupos a partir de 15 pessoas precisam agendar.",
-    "acessibilidade": "Transporte interno em ônibus do parque e passarelas adaptadas em trechos dos Arenitos e Lagoa Dourada.",
+    "acessibilidade": {
+      "banheiro": "Sanitários no Centro de Visitantes (com fraldário) e nas entradas das Furnas e da Lagoa Dourada.",
+      "piso": "Deslocamento entre o Centro de Visitantes e as áreas de visitação (Arenitos, Furnas e Lagoa Dourada) por ônibus interno do parque, com percursos autoguiados nos atrativos.",
+      "observacao": "O portal do parque informa o selo Empresa Amiga do Autista (parquevilavelha.com.br/estrutura/). Confirmar na bilheteria as condições atualizadas de rampas e passarelas antes da visita.",
+      "fonte": "Instituto Água e Terra / Parque Estadual de Vila Velha (portal oficial)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Parque Estadual de Vila Velha — IAT / gestão concessionária",
         "url": "https://parquevilavelha.com.br/"
+      },
+      {
+        "label": "IAT — Parque Estadual de Vila Velha",
+        "url": "https://www.iat.pr.gov.br/Pagina/Parque-Estadual-de-Vila-Velha-PEVV"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-15"
   },
   "pg-buraco-do-padre": {
     "porQueVisitar": "Combina trilha acessível de 880 metros em passarela suspensa, formações de arenito da Escarpa Devoniana e mirantes no topo da fenda.",
     "voceSabia": "O nome remete aos padres jesuítas que, no século XVIII, usavam o local como espaço de meditação próximo à Fazenda Pitangui.",
     "dicaPratica": "Estrada asfaltada até a portaria; confirme horários de abertura e valor de ingresso no portal oficial do parque antes do passeio (costuma fechar às segundas e terças).",
-    "acessibilidade": "Trilha principal com cerca de 880 m em passarela adaptada até a entrada da furna.",
+    "acessibilidade": {
+      "banheiro": "Sanitário exclusivo PCD e trocador na Área de Convivência.",
+      "piso": "Trilha principal de 880 m até a Furna Buraco do Padre com passarelas em áreas de pedra e água, adaptada a cadeirantes, idosos e carrinhos de bebê.",
+      "observacao": "Gratuidade no ingresso básico para pessoas com deficiência elegíveis mediante documento comprobatório e meia-entrada para um acompanhante, conforme política publicada pelo parque.",
+      "fonte": "Parque de Natureza Buraco do Padre (portal oficial — Furna Buraco do Padre)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Parque de Natureza Buraco do Padre — informações oficiais",
         "url": "https://buracodopadre.com.br/"
+      },
+      {
+        "label": "Buraco do Padre — Furna Buraco do Padre (acessibilidade)",
+        "url": "https://buracodopadre.com.br/atracao/furna-buraco-do-padre/"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-15"
   },
   "pg-cachoeira-mariquinha": {
     "porQueVisitar": "Completa o trio geoturístico de Ponta Grossa ao lado de Vila Velha e do Buraco do Padre, com trilha curta e paisagem preservada.",
@@ -898,31 +942,59 @@
     "porQueVisitar": "A trilha panorâmica leva até a passarela sobre a Garganta do Diabo em meio à Floresta Estacional Semidecidual do Parque Nacional do Iguaçu (ICMBio).",
     "voceSabia": "O Parque Nacional do Iguaçu foi criado em 1939 e inscrito pela UNESCO na lista do Patrimônio Natural Mundial, integrando conservação ambiental e visitação ordenada.",
     "dicaPratica": "O pino do mapa leva ao Centro de Visitantes na BR-469 km 18 (entrada oficial; carros particulares não entram na área interna do parque). Compre ingressos online em cataratasdoiguacu.com.br e combine a pé com o Parque das Aves (300 m).",
-    "acessibilidade": "Ônibus panorâmico interno adaptado e elevador panorâmico na chegada à passarela da Garganta do Diabo.",
+    "acessibilidade": {
+      "rampa": "Ônibus internos adaptados e elevador panorâmico na estação Porto Canoas para acesso à passarela das quedas.",
+      "piso": "Para cadeirantes ou pessoas com dificuldade de locomoção, o parque recomenda descer na última estação (Porto Canoas) ou no mirante inicial em frente ao hotel; a trilha de 1 km não é recomendada por conter escadarias.",
+      "observacao": "Empréstimo gratuito de cadeiras de rodas convencionais mediante solicitação no Centro de Visitantes.",
+      "fonte": "Parque Nacional do Iguaçu / Urbia Cataratas (portal oficial — Acessibilidade)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Parque Nacional do Iguaçu — Cataratas do Iguaçu S.A. / ICMBio",
         "url": "https://cataratasdoiguacu.com.br/"
+      },
+      {
+        "label": "Cataratas do Iguaçu — Acessibilidade",
+        "url": "https://cataratasdoiguacu.com.br/ajuda-e-cuidados/acessibilidade/"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-15"
   },
   "foz-parque-das-aves": {
     "porQueVisitar": "Permite caminhar dentro de viveiros cercados por araras, tucanos, flamingos e espécies ameaçadas de extinção, apoiando programas científicos de resgate e reprodução.",
     "voceSabia": "Mais da metade das aves mantidas no parque chegou por resgate de tráfico ilegal ou maus-tratos em parceria com órgãos ambientais.",
     "dicaPratica": "Reserve de 2h a 2h30 antes ou depois das Cataratas do Iguaçu — a distância entre as duas portarias é de apenas 300 metros a pé.",
-    "acessibilidade": "Trilha de 1,5 km totalmente pavimentada, plana e acessível a cadeiras de rodas e carrinhos.",
+    "acessibilidade": {
+      "banheiro": "Banheiros adaptados e fraldários distribuídos em áreas estratégicas do parque.",
+      "piso": "Trilha autoguiada acessível de 2 km em meio à Mata Atlântica, com bancos de descanso ao longo do trajeto.",
+      "observacao": "Cadeiras de rodas gratuitas para visitantes com dificuldade de locomoção e bebedouros gratuitos ao longo do percurso.",
+      "fonte": "Parque das Aves (portal oficial — Acessibilidade)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Parque das Aves — conservação da Mata Atlântica em Foz do Iguaçu",
         "url": "https://www.parquedasaves.com.br/"
+      },
+      {
+        "label": "Parque das Aves — Acessibilidade",
+        "url": "https://www.parquedasaves.com.br/acessibilidade/"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-15"
   },
   "foz-usina-itaipu": {
     "porQueVisitar": "Permite compreender não apenas a geração de energia limpa, mas a transformação demográfica e territorial de Foz do Iguaçu, que passou de cerca de 34 mil para 136 mil habitantes nas décadas de 1970 e 1980, durante a construção da usina (Rádio Cultura Foz).",
     "voceSabia": "A formação do lago de cerca de 1.350 km² em 1982 submergiu as antigas Sete Quedas de Guaíra e reconfigurou toda a margem oeste paranaense — história debatida no Ecomuseu.",
     "dicaPratica": "Reserve ingressos pelo portal oficial Turismo Itaipu; a Iluminação da Barragem ocorre às sextas e sábados às 19h (confirmar valores atualizados).",
-    "acessibilidade": "Centro de Recepção e ônibus turísticos adaptados.",
+    "acessibilidade": {
+      "rampa": "Rampas e elevadores nos pontos de parada da Itaipu Panorâmica e ônibus turísticos adaptados com rampas ou elevadores.",
+      "estacionamento": "Vagas exclusivas próximas às entradas e saídas principais.",
+      "observacao": "Dispõe de intérpretes virtuais de Libras e audioguias para visitantes com deficiência visual.",
+      "fonte": "Turismo Itaipu (portal oficial — Acessibilidade)",
+      "data": "2026-12-15"
+    },
     "fontes": [
       {
         "label": "Turismo Itaipu — Usina Hidrelétrica Itaipu Binacional",
@@ -931,9 +1003,13 @@
       {
         "label": "Rádio Cultura Foz. 40 anos de história: Itaipu transforma Foz em um dos maiores municípios do Paraná (17/05/2014).",
         "url": "https://www.radioculturafoz.com.br/2014/05/17/40-anos-de-historia-itaipu-transforma-foz-em-um-dos-maiores-municipios-do-parana"
+      },
+      {
+        "label": "Turismo Itaipu — Acessibilidade",
+        "url": "https://turismoitaipu.com.br/planeje-sua-visita/acessibilidade/"
       }
     ],
-    "conferidoEm": "2026-12-13",
+    "conferidoEm": "2026-12-15",
     "conferidoRef": "PR #26"
   },
   "foz-marco-tres-fronteiras": {
@@ -944,8 +1020,18 @@
       {
         "label": "Marco das Três Fronteiras — Foz do Iguaçu",
         "url": "https://marcodastresfronteiras.com.br/"
+      },
+      {
+        "label": "Marco das Três Fronteiras — Kit Sensorial e acessibilidade",
+        "url": "https://marcodastresfronteiras.com.br/blog/kit-sensorial-marco-das-tres-fronteiras-acessibilidade-inclusao/"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "observacao": "Empréstimo gratuito de Kit Sensorial com abafadores de ruído para visitantes neurodivergentes (TEA, TPS, TDAH) na bilheteria, reconhecimento do cordão de girassol e equipe de embaixadores capacitada. Confirmar condições de piso e sanitários antes da visita.",
+      "fonte": "Marco das Três Fronteiras (portal oficial — Kit Sensorial e inclusão)",
+      "data": "2026-12-15"
+    },
+    "conferidoEm": "2026-12-15"
   },
   "foz-mesquita-omar": {
     "porQueVisitar": "Oferece visita guiada explicando os fundamentos do Islã e a presença histórica da imigração libanesa e árabe na fronteira (confirme agendamento no site oficial).",
@@ -1523,8 +1609,20 @@
       {
         "label": "Fúlvio Vinícius Arnt. As pinturas rupestres como testemunho de ocupação pré-contato em Tibagi, Paraná (2002). Unisinos / IAP",
         "url": "https://www.anchietano.unisinos.br/publicacoes/diversas/arnt-2002.pdf"
+      },
+      {
+        "label": "IAT — Parque Estadual do Guartelá",
+        "url": "https://www.iat.pr.gov.br/Pagina/Parque-Estadual-do-Guartela-PEG"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "estacionamento": "Estacionamento, sanitários, água potável e recursos audiovisuais no Centro de Visitantes.",
+      "piso": "A Trilha Básica autoguiada tem cerca de 5 km (ida e volta) e grau de dificuldade médio; em dias chuvosos o acesso às trilhas é suspenso pelo parque.",
+      "observacao": "Confirmar com a gestão do parque (IAT) as condições de acesso para cadeirantes e pessoas com mobilidade reduzida na área do Centro de Visitantes.",
+      "fonte": "Instituto Água e Terra — IAT (portal oficial)",
+      "data": "2026-12-15"
+    },
+    "conferidoEm": "2026-12-15"
   },
   "tbg-museu-historico": {
     "porQueVisitar": "Permite ler a história geológica e social do Rio Tibagi em espaço público educativo, sem divulgar áreas de garimpo em atividade.",
