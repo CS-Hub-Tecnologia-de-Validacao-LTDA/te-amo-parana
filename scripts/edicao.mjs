@@ -20,6 +20,7 @@ import {
   scriptJsonLd,
 } from './seo-jsonld.mjs';
 import { cidadeSlug } from './bussola.mjs';
+import { ehCidadeRegional, resumoCidadesRedeTexto } from '../src/lib/segundoNivel.ts';
 import assert from 'node:assert/strict';
 
 // Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo.
@@ -191,7 +192,7 @@ writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidades} cidades, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e 1.328 referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} referências acadêmicas para a escola. Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/
@@ -228,8 +229,8 @@ Contato institucional: contato@ncs.org.br
 ## Agenda 2030 (ODS)
 ${ods.map(o => `- ODS ${o.numero} — ${o.titulo}: ${o.descricaoCurta}`).join('\n')}
 
-## ${redeParana.resumo.cidades} Cidades da Rede
-${redeParana.cidades.map(c => `- ${c.nome} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
+## Cidades da Rede (${resumoCidadesRedeTexto(redeParana.resumo)})
+${redeParana.cidades.map(c => `- ${c.nome}${ehCidadeRegional(c) ? ' [pesquisa regional]' : ''} (Eixo ${c.eixo} · ${c.territorio}): ${dominio}/cidade/${cidadeSlug(c.nome)}/`).join('\n')}
 
 ## 21 Roteiros
 ${roteiros.map(r => `- ${r.nome} (${r.duracao}, ${r.paradas.length} paradas): ${r.subtitulo} — ${dominio}/passeios/${r.id}/`).join('\n')}

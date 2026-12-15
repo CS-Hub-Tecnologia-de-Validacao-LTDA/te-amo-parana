@@ -3,6 +3,7 @@ import eixosEscolaRaw from '../data/eixos-escola.json';
 import redeParanaRaw from '../data/rede-parana.json';
 import { ROTEIROS_POR_ID } from '../data/catalogo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
+import { ehCidadeRegional, resumoCidadesRedeTexto } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
 import type { RegiaoId } from '../types';
 
@@ -64,6 +65,8 @@ export interface TrabalhoCidadeEscola {
   us?: string; // Nota especial de uso (quando difere da regra padrão)
   tx?: string; // Texto-base (pronto, complementar e restricao; nunca em conferir)
   cu?: string; // Cuidados de uso e ética (somente avisos públicos)
+  escopo?: 'municipio' | 'regiao';
+  recorte?: string;
 }
 
 export interface DadosEixosEscola {
@@ -94,11 +97,12 @@ interface CidadeRede {
   territorio: string;
   noMapa: boolean;
   trabalhos: number;
+  nivel?: 'principal' | 'regional';
 }
 
 interface DadosRedeParana {
   versao: string;
-  resumo: { cidades: number; eixos: number; territorios: number; cidadesNoMapa: number };
+  resumo: { cidades: number; cidadesRegionais?: number; eixos: number; territorios: number; cidadesNoMapa: number };
   papeis: Record<'porta' | 'trecho' | 'parada', string>;
   eixos: Array<{ numero: number; nome: string }>;
   fonteTerritorios: { titulo: string; url: string; norma: string; consultadoEm: string; nota: string };
@@ -664,16 +668,16 @@ export class EscolaEixosModal {
     const porEixo = REDE.eixos.map((e) => ({ ...e, cidades: REDE.cidades.filter((c) => c.eixo === e.numero) }));
     const cartaoCidade = (c: CidadeRede) => `
       <li>
-        <strong>${escapeHtml(c.nome)}</strong>
-        <span class="mono-inline">${c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
-        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : 'acervo de pesquisas; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
+        <strong>${escapeHtml(c.nome)}${ehCidadeRegional(c) ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</strong>
+        <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
+        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : ehCidadeRegional(c) ? 'acervo regional com citação no texto' : 'acervo de pesquisas; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
         ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver pesquisas</button>` : ''}
       </li>`;
 
     body.innerHTML = `
       <section class="comtur-secao">
         <p class="comtur-lead">
-          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+          A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
           <li><strong>Nível principal:</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>

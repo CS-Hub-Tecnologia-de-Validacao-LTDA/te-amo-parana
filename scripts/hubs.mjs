@@ -2,6 +2,14 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { cidadeSlug } from './bussola.mjs';
 import {
+  avisoSegundoNivelTexto,
+  ehCidadeRegional,
+  resumoCidadesRedeTexto,
+  tituloSecaoPesquisas,
+  tituloSeoCidade,
+  urlSugerirPesquisaCidade,
+} from '../src/lib/segundoNivel.ts';
+import {
   BASE,
   IRMA_URL,
   L2D_URL,
@@ -82,11 +90,18 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     const url = `${SITE_URL}/cidade/${slug}/`;
     const leituraCidade = leiturasCidades[cid.nome] || '';
     const semLugar = locaisCidade.length === 0;
-    const desc = semLugar
-      ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências acadêmicas no ${reg.nomeCurto}, território ${cid.territorio}.`
-      : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
+    const regional = ehCidadeRegional(cid);
+    const desc = regional
+      ? `${cid.nome} (PR): o que as pesquisas sobre a região contam (${estudos.length} referências) no ${reg.nomeCurto}, território ${cid.territorio}.`
+      : semLugar
+        ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências acadêmicas no ${reg.nomeCurto}, território ${cid.territorio}.`
+        : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
 
-    const papelLabel = cid.noMapa ? 'Mapa e pesquisas' : 'Entrada pelas pesquisas';
+    const papelLabel = regional
+      ? 'Pesquisa regional (2º nível)'
+      : cid.noMapa
+        ? 'Mapa e pesquisas'
+        : 'Entrada pelas pesquisas';
 
     const blocoLondrina = cid.nome === 'Londrina'
       ? `<section aria-label="Guias dedicados a Londrina">
@@ -105,7 +120,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
           <p>Seleção catalogada para uso exclusivamente educativo e não comercial, sem venda, anúncio ou patrocinador. Itens em conferência exibem apenas a referência bibliográfica até a conclusão da leitura.</p>
           <ul class="hub-lista">
             ${estudosPublicaveis.slice(0, 12).map(it => `<li>
-              <strong>${h(it.pt || it.l)}</strong>
+              <strong>${h(it.pt || it.l)}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}</strong>
               <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener">Consultar fonte ↗</a>` : ''}</span>
             </li>`).join('')}
             ${estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao').slice(0, 8).map(it => `<li>
@@ -130,9 +145,10 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         </div>
       </header>
       ${blocoLondrina}
-      ${leituraCidade ? `<section aria-label="O que as pesquisas contam sobre ${h(cid.nome)}">
-        <h2>O que as pesquisas contam sobre ${h(cid.nome)}</h2>
-        <p>${h(leituraCidade)}</p>
+      ${leituraCidade || regional ? `<section aria-label="${h(tituloSecaoPesquisas(cid.nome, regional))}">
+        <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
+        ${regional ? `<p class="hub-aviso" role="note">${h(avisoSegundoNivelTexto(cid.nome))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
+        ${leituraCidade ? `<p>${h(typeof leituraCidade === 'string' ? leituraCidade : leituraCidade.texto)}</p>` : ''}
       </section>` : ''}
       ${semLugar ? '' : `<section aria-label="Lugares em ${h(cid.nome)}">
         <h2>Lugares em ${h(cid.nome)} (${locaisCidade.length})</h2>
@@ -155,7 +171,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       secaoPai: [reg.nomeCurto, `${SITE_URL}/eixo/${reg.id}/`],
       itens: locaisCidade.map(a => ({ nome: a.nome, url: `${SITE_URL}/lugar/${a.id}/` })),
     });
-    await publicar('cidade', slug, 'Cidades  /  Paraná', semLugar ? `${cid.nome}: pesquisas e leitura escolar no PR` : `${cid.nome}: lugares e roteiros no PR`, desc, `${cid.territorio}`, capa, {
+    await publicar('cidade', slug, 'Cidades  /  Paraná', tituloSeoCidade(cid.nome, regional, semLugar), desc, `${cid.territorio}`, capa, {
       html,
       estilo,
       jsonLd,
@@ -337,9 +353,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
         </ul>
       </section>
       <section aria-label="1328 trabalhos acadêmicos por cidade">
-        <h2>Explorar o acervo por cidade (145 cidades da rede)</h2>
+        <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <div class="hub-rodape-links">
-          ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
+          ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${ehCidadeRegional(c) ? ' (pesquisa regional)' : ''}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
         </div>
       </section>
       ${rodapeInstitucionalHtml()}
@@ -421,7 +437,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em 9 eixos, 18 territórios turísticos oficiais (SETU), 145 cidades na rede (108 com lugares no mapa), 322 lugares, 159 fotografias sob licença aberta e 1.328 trabalhos acadêmicos para a escola.</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.total.toLocaleString('pt-BR')} trabalhos acadêmicos para a escola.</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>

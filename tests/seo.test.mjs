@@ -113,4 +113,12 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
 
   const headers = readFileSync('dist/_headers', 'utf8');
   assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));
+
+  // Cidades no segundo nível (pesquisa regional) exibem aviso obrigatório e título próprio
+  for (const c of redeParana.cidades.filter((x) => x.nivel === 'regional')) {
+    const slug = c.nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
+    const html = readFileSync(`dist/cidade/${slug}/index.html`, 'utf8');
+    assert.ok(html.includes('a região nas pesquisas'), `Título regional ausente em ${c.nome}`);
+    assert.ok(html.includes(`Ainda não encontramos uma pesquisa feita só sobre ${c.nome}`), `Aviso regional ausente em ${c.nome}`);
+  }
 });
