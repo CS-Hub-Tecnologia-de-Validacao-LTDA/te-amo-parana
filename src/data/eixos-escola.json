@@ -1926,7 +1926,8 @@
         "tx": "Alemães do Volga: 3.809 chegaram ao Paraná em 1877-1878 e 2.381 ficaram em Ponta Grossa (colônia Octavio, 17 núcleos); Clube Germânia fundado em 1896; poloneses desde cerca de 1878 e colônias Eurídice, Taquara e Guaraúna (por volta de 1892); Pe. Antonio Rymar chega em 1896 e a igreja do Sagrado Coração de Jesus ('Igreja dos Polacos') é erguida no lugar de uma capela de São João Batista; verbitas assumem em 1906; conflito de 1908 com o Pe. Paulo Dziwisz.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 2",
@@ -1969,7 +1970,8 @@
         "tx": "Antigo Largo da Igreja Matriz, primeira praça e ponto de partida da cidade; nome atual pela Lei Municipal nº 3, de 23/01/1897; obelisco de cerca de 4 m dos anos 1930 em honra aos fundadores, deslocado em 1973 para o monumento '150' do sesquicentenário com cápsula do tempo; coreto, pérgola, monumento à Bíblia; demolição da antiga Catedral em 1978 apesar de protestos. Produto: jogo da memória dos monumentos e jogo de tabuleiro 'Corrida para a cápsula do tempo', feitos com alunos do Ensino Fundamental II.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 2",
@@ -2013,7 +2015,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Memórias e identidades étnico-religiosas dos descendentes de ucranianos em Ponta Grossa-PR",
         "s": "complementar",
         "cr": "Jeanine Campos Ressetti. Memórias e identidades étnico-religiosas dos descendentes de ucranianos em Ponta Grossa-PR (2015). UEPG, Programa de Pós-Graduação em História.",
@@ -2025,7 +2027,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Ferrovia: patrimônio cultural. Estudo sobre a ferrovia brasileira a partir da região dos Campos…",
         "s": "complementar",
         "cr": "Leonel Brizolla Monastirsky. Ferrovia: patrimônio cultural. Estudo sobre a ferrovia brasileira a partir da região dos Campos Gerais (PR) (2006). UFSC, Doutorado em Geografia (registro no repositório da UEPG).",
@@ -2063,7 +2065,7 @@
       {
         "e": "Eixo 2",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "As particularidades da reprodução do patrimônio cultural da comunidade quilombola de Palmital…",
         "s": "complementar",
         "cr": "Maximillian Ferreira Clarindo; Nicolas Floriani. As particularidades da reprodução do patrimônio cultural da comunidade quilombola de Palmital dos Pretos, Campo Largo – PR (2014). Terr@Plural (UEPG), v. 8, n. 2.",
@@ -2076,7 +2078,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Rota regional R2 — Tropeiros do Sul",
         "s": "complementar",
         "cr": "Dieniffer Taline Schnell. O Projeto Regional Rota dos Tropeiros: uma análise de Palmeira – Paraná (2013). UEPG, Mestrado em Gestão do Território.",
@@ -2110,7 +2112,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Gruta da Pedra-Ume: aspectos gerais de um patrimônio histórico/cultural do Parque Estadual do…",
         "s": "complementar",
         "cr": "Henrique Simão Pontes; Gilson Burigo Guimarães; Laís Luana Massuqueto; João Carlos Flügel Filho; Rafael Köene; Heder Leandro Rocha; Nair Fernanda Mochiutti; Karin Linete Hornes. Gruta da Pedra-Ume: aspectos gerais de um patrimônio histórico/cultural do Parque Estadual do Guartelá (c. 2011). GUPE/UEPG, publicado no portal do IAT.",
@@ -2127,7 +2129,8 @@
         "cr": "Jeferson Osni de Souza Junior. Edifício Manente: um retrato da memória urbana e seu significado como patrimônio cultural da cidade de Ponta Grossa/PR (2024). Epígrafe (USP), v. 13, n. 2.",
         "u": "https://revistas.usp.br/epigrafe/article/download/221883/212779/750109",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
@@ -2138,12 +2141,13 @@
         "cr": "Josélia Maria Loyola de Oliveira Gomes. Significações e ressignificações do patrimônio cultural: as fazendas históricas e o turismo nos Campos Gerais do Paraná (2007). UEPG, Programa de Pós-Graduação em Ciências Sociais Aplicadas.",
         "u": "https://ri.uepg.br/handle/123456789/5059",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Imigração e educação dos poloneses em Ponta Grossa, PR",
         "s": "complementar",
         "cr": "Luciana Kubaski. Imigração e educação dos poloneses em Ponta Grossa, PR (2015). UEPG, Programa de Pós-Graduação em Educação.",
@@ -2160,7 +2164,8 @@
         "cr": "Maiara Garbuio. A conservação da Mansão Vila Hilda, do Colégio Regente Feijó e da Estação Paraná: um princípio fundamentado pela sociedade (2018). Revista Perspectiva Geográfica (Unioeste), v. 13, n. 18.",
         "u": "https://saber.unioeste.br/index.php/pgeografica/article/download/19341/12576/70558",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
@@ -2171,12 +2176,13 @@
         "cr": "Niltonci Batista Chaves. Percursos de um historiador: história local, imprensa e intelectuais (Hugo Reis 1908/1924) (2019). UEPG, Departamento de História.",
         "u": "https://www2.uepg.br/museu/wp-content/uploads/sites/31/2021/06/Percursos-de-um-historiador-historia-local-imprensa-e-intelectuais-Hugo-Reis-1908-1924.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Rio e ferrovia: a produção social do espaço urbano em Ponta Grossa – PR",
         "s": "complementar",
         "cr": "Nisiane Madalozzo. Rio e ferrovia: a produção social do espaço urbano em Ponta Grossa – PR (2019). UEPG, Doutorado em Geografia.",
@@ -2194,7 +2200,8 @@
         "cr": "Mariana Lemos Cavalcanti Gomes Soares; Gabriela Kratsch Sgarbossa. Memórias da arquitetura perdida: análise das características das edificações ecléticas demolidas em Ponta Grossa – PR (s.d.). Anais da XI Mostra Interna de Trabalhos de Iniciação Científica, UniCesumar.",
         "u": "https://www.unicesumar.edu.br/wp-content/uploads/2023/03/346.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
@@ -2205,7 +2212,8 @@
         "cr": "Ana Beatriz Rovani Ferreira; Gabriela Kratsch Sgarbossa. Análise arquitetônica da Capela Santa Bárbara do Pitangui em Ponta Grossa, PR (2021). Anais Eletrônico do XII EPCC, UniCesumar.",
         "u": "https://www.unicesumar.edu.br/anais-epcc-2021/wp-content/uploads/sites/236/2021/11/31.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Fé e patrimônio"
       },
       {
         "e": "Eixo 2",
@@ -2220,7 +2228,8 @@
         "cu": "Horários, visitas e datas de eventos mudam: confirme com o local ou o órgão responsável antes de ir.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
@@ -2246,12 +2255,13 @@
         "cr": "Maiara Garbuio. Percepções da sociedade sobre o patrimônio cultural edificado de Ponta Grossa/PR: Colégio Estadual Regente Feijó, Estação Paraná e Vila Hilda (2019). UEPG, Mestrado em Gestão do Território.",
         "u": "https://ri.uepg.br/bitstreams/62e1749d-ebbd-4cd8-8553-3923fd15f2a4/download",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Memória social e cidade contemporânea: o velho centro ferroviário de Ponta Grossa – PR",
         "s": "conferir",
         "cr": "Nisiane Madalozzo. Memória social e cidade contemporânea: o velho centro ferroviário de Ponta Grossa – PR (2015). UEPG, Mestrado em Gestão do Território.",
@@ -2262,7 +2272,7 @@
       {
         "e": "Eixo 2",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Geoturismo no Parque Estadual de Vila Velha: nas trilhas da dissolução",
         "s": "conferir",
         "cr": "Ricardo Letenski; Mário Sérgio de Melo; Gilson Burigo Guimarães; Gil Francisco Piekarz. Geoturismo no Parque Estadual de Vila Velha: nas trilhas da dissolução (c. 2009). Publicado no portal do IAT (Instituto Água e Terra).",
@@ -2273,7 +2283,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "A implantação do projeto turístico Rota dos Tropeiros (PR): políticas públicas e governança",
         "s": "complementar",
         "cr": "Alessandra Sahaidak. A implantação do projeto turístico Rota dos Tropeiros (PR): políticas públicas e governança (2013). UEPG, Mestrado em Gestão do Território.",
@@ -2286,7 +2296,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Geoturismo e interpretação ambiental",
         "s": "complementar",
         "cr": "Jasmine Cardozo Moreira. Geoturismo e interpretação ambiental (2014). Editora UEPG / SciELO Livros.",
@@ -2298,7 +2308,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "Patrimônio geológico em unidades de conservação: atividades interpretativas, educativas e…",
         "s": "complementar",
         "cr": "Jasmine Cardozo Moreira. Patrimônio geológico em unidades de conservação: atividades interpretativas, educativas e geoturísticas (2008). UFSC (registro no repositório da UEPG).",
@@ -2316,7 +2326,8 @@
         "cr": "Marianne Oliveira; Samara Moleta Alessi; Ricardo Marins Gomes; Antonio Liccardo. Geodiversidade na análise histórica do centro antigo de Ponta Grossa (2015). IX Simpósio Sul-Brasileiro de Geologia e II Workshop de Recursos Minerais da Região Sul, Florianópolis.",
         "u": "https://ead.uepg.br/geocultura/200001357-e8a30e99d9/GEODIVERSIDADE%20NA%20ANaLISE%20HISTORICA%20DO%20CENTRO%20ANTIGO%20DE.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Arquitetura e patrimônio cultural"
       },
       {
         "e": "Eixo 2",
@@ -2332,7 +2343,7 @@
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Memória social e cidade contemporânea: o velho centro ferroviário de Ponta Grossa – PR",
         "s": "conferir",
         "cr": "Nisiane Madalozzo; Leonel Brizolla Monastirsky. Memória social e cidade contemporânea: o velho centro ferroviário de Ponta Grossa – PR (2016). Patrimônio e Memória (Unesp), v. 12, n. 2.",
@@ -7702,7 +7713,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Memórias suábicas: o processo de colonização em Entre Rios - PR",
         "s": "pronto",
         "cr": "Juliana Carolina Teixeira. Memórias suábicas: o processo de colonização em Entre Rios - PR (2010). Revista Percurso (NEMO/UEM), v. 2, n. 1, p. 3-24.",
@@ -7716,7 +7727,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Entre a antiga e a nova pátria: narrativas de três gerações de uma família imigrante (Colônia…",
         "s": "pronto",
         "cr": "Méri Frotscher; Marcos Nestor Stein. Entre a antiga e a nova pátria: narrativas de três gerações de uma família imigrante (Colônia de Entre Rios, Guarapuava - PR) (2018). Revista Tempo e Argumento (UDESC), v. 10, n. 24, p. 378-409.",
@@ -7730,7 +7741,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "Extrativismo do pinhão e o saber ambiental em comunidades rurais: estudo de caso da comunidade…",
         "s": "pronto",
         "cr": "Daniela Aparecida Hort. Extrativismo do pinhão e o saber ambiental em comunidades rurais: estudo de caso da comunidade Monte Alvão - Guarapuava - PR (2015). Unicentro, PPGG (orientação: Marquiana de Freitas Vilas Boas Gomes).",
@@ -7744,7 +7755,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Análise histórica do processo de territorialização da área de terras da Comunidade Quilombola…",
         "s": "pronto",
         "cr": "Elizabete Nizer Sell. Análise histórica do processo de territorialização da área de terras da Comunidade Quilombola Invernada Paiol de Telha (2020). Unicentro, PPGH (orientação: José Miguel Arias Neto).",
@@ -7760,7 +7771,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Da invernada ao paiol: disputas pela terra de todos dita terra de ninguém",
         "s": "pronto",
         "cr": "Guilherme Traiano. Da invernada ao paiol: disputas pela terra de todos dita terra de ninguém (2023). Unicentro, PPGH (orientação: Odinei Fabiano Ramos).",
@@ -7776,7 +7787,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Alguns elementos para a construção de uma história ambiental do processo de \"europeização\" da…",
         "s": "pronto",
         "cr": "Monique Gärtner. Alguns elementos para a construção de uma história ambiental do processo de \"europeização\" da paisagem do Distrito de Entre Rios, Guarapuava, Paraná (2014). Unicentro, PPGH (orientação: Jó Klanovicz).",
@@ -7791,7 +7802,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "A-cerca do pertencimento: percursos da comunidade Invernada Paiol de Telha em um contexto de…",
         "s": "pronto",
         "cr": "Rafael Palermo Buti. A-cerca do pertencimento: percursos da comunidade Invernada Paiol de Telha em um contexto de reivindicação de terras (2009). UFSC, PPGAS.",
@@ -7807,7 +7818,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "A geografia histórica dos Kaingang da Terra Indígena Marrecas - Turvo - Paraná",
         "s": "complementar",
         "cr": "Bruna Eduarda Kubliski Folmer. A geografia histórica dos Kaingang da Terra Indígena Marrecas - Turvo - Paraná (2023). Unicentro, PPGG (orientação: Cecília Hauresko).",
@@ -7820,7 +7831,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885)",
         "s": "complementar",
         "cr": "Ana Paula Galvão de Meira. Cotidiano e conflito de indígenas nos Campos de Tibagi e Guarapuava (1855-1885) (2015). Unicentro, PPGH (orientação: Jaisson Teixeira Lino).",
@@ -7839,12 +7850,13 @@
         "u": "https://periodicos.ufmg.br/index.php/temporalidades/article/view/5552",
         "nc": false,
         "us": "Sem adaptações do original (ND)",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Concepção de história local presente no ensino de história do município de Guarapuava-PR: uma…",
         "s": "complementar",
         "cr": "Helen Karine Czarnieski. Concepção de história local presente no ensino de história do município de Guarapuava-PR: uma análise na perspectiva da educação histórica (2019). Unicentro, PPGH (orientação: Geyso Dongley Germinari).",
@@ -7856,7 +7868,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Escravos e libertos: ações de liberdade em Guarapuava entre (1860-1888)",
         "s": "complementar",
         "cr": "Marcelo Alberto Pinto. Escravos e libertos: ações de liberdade em Guarapuava entre (1860-1888) (2018). Unicentro, PPGH (orientação: Ana Maria Rufino Gillies).",
@@ -7868,7 +7880,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "A apropriação econômica do território pela Cooperativa Agrária Agroindustrial, em Entre Rios /…",
         "s": "complementar",
         "cr": "Marisa Pereira Kaminski. A apropriação econômica do território pela Cooperativa Agrária Agroindustrial, em Entre Rios / Guarapuava (PR) (2012). Unicentro, PPGG (orientação: Sérgio Fajardo).",
@@ -7879,7 +7891,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Escravidão e tensões sociais na região de Guarapuava, Paraná (século XIX)",
         "s": "complementar",
         "cr": "Neide dos Santos Rodrigues. Escravidão e tensões sociais na região de Guarapuava, Paraná (século XIX) (2015). Unicentro, PPGH (orientação: Oséias de Oliveira).",
@@ -7891,7 +7903,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Da Lei de Terras aos percursos da posse: análise do livro de registros paroquiais da Vila de…",
         "s": "complementar",
         "cr": "Robson Luiz de Bastos Silvestri. Da Lei de Terras aos percursos da posse: análise do livro de registros paroquiais da Vila de Guarapuava - PR (2016). Unicentro, PPGH (orientação: Márcia Maria Menendes Motta).",
@@ -7903,7 +7915,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "Discursos sobre imigração no jornal Folha do Oeste - Guarapuava, Paraná (1946-1960)",
         "s": "complementar",
         "cr": "Rodrigo dos Santos. Discursos sobre imigração no jornal Folha do Oeste - Guarapuava, Paraná (1946-1960) (2015). Unicentro, PPGH (orientação: Fernando Franco Netto).",
@@ -7915,7 +7927,7 @@
       {
         "e": "Eixo 4",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-negra",
         "pt": "Algumas considerações sobre a estrutura de posse de cativos e a hipótese do ciclo de vida…",
         "s": "complementar",
         "cr": "Fernando Franco Netto. Algumas considerações sobre a estrutura de posse de cativos e a hipótese do ciclo de vida - Guarapuava - século XIX (2003). V Congresso Brasileiro de História Econômica (ABPHE).",
@@ -7932,7 +7944,8 @@
         "cr": "José Rafael de Oliveira; Marquiana de Freitas Vilas Boas Gomes. Mapeamento dos equipamentos urbanos e comunitários em Guarapuava-PR: elementos para subsidiar o projeto Nós Propomos! (2021). Geographia Meridionalis (UFPel), v. 6, n. 1, p. 49-65.",
         "u": "https://periodicos.ufpel.edu.br/index.php/Geographis/article/view/20792",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 4",
@@ -7944,12 +7957,13 @@
         "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/80634",
         "nc": false,
         "us": "Permite resumo e trecho curto com crédito",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 4",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "memoria-conflitos",
         "pt": "Poder e posse da terra: uma abordagem para Guarapuava - PR",
         "s": "complementar",
         "cr": "Paula Cristiane Saldan. Poder e posse da terra: uma abordagem para Guarapuava - PR (2017). Unicentro, PPGG (orientação: Márcia da Silva).",
@@ -7960,7 +7974,7 @@
       {
         "e": "Eixo 4",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "povos-originarios",
         "pt": "The insurrectionary captaincy: the declaration of war against the Southern Gê by D. João VI's…",
         "s": "complementar",
         "cr": "Lucio Tadeu Mota. The insurrectionary captaincy: the declaration of war against the Southern Gê by D. João VI's Court and the preparation of the Royal Expedition of Conquest of their territories in the Koran-bang-rê - Campos de Guarapuava (1774-1810) (2023). Revista de História Regional (UEPG), v. 28.",
@@ -8797,7 +8811,8 @@
         "cu": "Visita, imagens ou depoimentos dependem de autorização ou acordo prévio.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
@@ -8823,7 +8838,8 @@
         "cr": "Ana Flávia Braun Vieira; Miguel Archanjo de Freitas Junior. Fica o que significa: história e memória de Telêmaco Borba (PR) e a produção de sentidos a partir do jornal O Tibagi (2017). Fronteiras - estudos midiáticos (Unisinos), v. 19, n. 2, p. 160-171.",
         "u": "https://revistas.unisinos.br/index.php/fronteiras/article/download/fem.2017.192.02/6207/54361",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
@@ -8835,7 +8851,8 @@
         "u": "https://dialnet.unirioja.es/descarga/articulo/8088982.pdf",
         "nc": false,
         "tx": "Fábrica em 1934; mais de 14 mil pessoas em Monte Alegre em 1947; três grupos sociais na fazenda; monopólios da Klabin sobre serviços; Getúlio Vargas citado como incentivador do projeto.",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
@@ -8846,12 +8863,13 @@
         "cr": "Ana Flávia Braun Vieira; Miguel Archanjo de Freitas Junior. A influência do jornalismo na constituição dos fundos sociais de conhecimento: o caso de Monte Alegre - PR (2021). Perspectivas em Diálogo (UFMS), v. 8, n. 17, p. 345-364.",
         "u": "https://periodicos.ufms.br/index.php/persdia/article/download/12697/9142",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "educacao-escola",
         "pt": "Colégio Estadual Manoel Ribas (só como referência)",
         "s": "complementar",
         "cr": "Cirlei Francisca Gomes Carneiro; Maria Augusta Pereira Jorge. O processo educacional em Telêmaco Borba: meio século de história e memória, 1946-2000 (s.d.). HISTEDBR (Unicamp), texto em anais.",
@@ -8868,7 +8886,8 @@
         "cr": "Heloísa de Puppi e Silva; Christian Luiz da Silva; Cleverson V. Andreoli. Atividade econômica de celulose e papel e desenvolvimento local: a história da Klabin e do município de Telêmaco Borba, PR (2011). Interações (UCDB, Campo Grande), v. 12, n. 2, p. 137-148.",
         "u": "https://interacoes.ucdb.br/interacoes/article/download/322/374/590",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
@@ -8879,7 +8898,8 @@
         "cr": "Ana Flávia Braun Vieira; Miguel Archanjo de Freitas Junior. Para além do papel: memória e identidade do cidadão telemacoborbense pelas páginas do jornal O Tibagi (s.d.). ANPUH.",
         "u": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548874925_f8595850d5bd234b2ae87324bdf5ad19.pdf",
         "nc": false,
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "sublinha": "Memória coletiva e cultura popular"
       },
       {
         "e": "Eixo 2",
@@ -16247,7 +16267,8 @@
         "tx": "Segundo o histórico do IBGE, o povoado se formou em torno da capela do Senhor Menino Deus e se chamava Lança. A freguesia foi criada em 1872 e a vila em 1881, desmembrada de Castro. O nome atual, Piraí do Sul, é de 1947.",
         "cu": "Documento sem autoria e sem data. O texto diz que 'Pirahy' seria nome de origem indígena com o sentido de 'Rio do Peixe': é a versão do documento.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Pontal do Paraná": [
@@ -16263,7 +16284,8 @@
         "tx": "O artigo mostra como o turismo de segunda residência e o setor imobiliário guiaram a urbanização de Pontal do Paraná, mesmo antes da emancipação, em 1995. Corbari e Azevedo usaram documentos, jornais e entrevistas com moradores e lideranças. Concluem que parte da população arcou com os custos desse modelo. Cita Pontal do Sul, Praia de Leste e o terminal de embarque para a Ilha do Mel.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 1",
@@ -16401,7 +16423,8 @@
         "cu": "Tema social sensível: trate moradia como direito e evite expor famílias ou endereços do bairro estudado. A página não informa o ano de publicação; o ano citado é o da defesa (28/02/2019, Matinhos).",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História urbana e planejamento"
       },
       {
         "e": "Eixo 1",
@@ -18167,7 +18190,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "rotas-historicas",
         "pt": "Memória da navegação no rio Iguaçu",
         "s": "pronto",
         "cr": "Simone Koniski Guimarães. Estado e patrimônio cultural: a memória da hidrovia do Rio Iguaçu (PR) (2017). Universidade Estadual de Ponta Grossa, Mestrado em Gestão do Território (dissertação).",
@@ -18262,7 +18285,8 @@
         "tx": "O documento conta que Antonio Cunha e Fortunato Rodrigues Jardim fundaram o povoado de Caetê, que virou distrito policial de Tibagi em 1912. O distrito passou por São Jerônimo e Congonhinhas, mudou de nome para Curiúva em 1943 e virou município em 1947. O texto explica que o nome é de origem indígena e quer dizer árvore da pinha, ou pinheiro. Do território de Curiúva saíram os municípios de Sapopema (1960) e Figueira (1982).",
         "cu": "O próprio texto do IBGE traz duas datas para o decreto de 1938.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Imbituva": [
@@ -18412,7 +18436,8 @@
         "tx": "O documento oficial diz que o engenheiro Joaquim Vicente de Castro, primeiro prefeito de Londrina, adquiriu do Estado a área do município, e que a Imobiliária Paraná Ltda., de Londrina, vendeu os lotes da cidade a partir de 1948. O nome homenagearia o major Antônio Barbosa Ferraz Júnior, colonizador do norte do Paraná; o próprio texto apresenta isso como hipótese. Barbosa Ferraz virou município em 1960 (Lei estadual nº 4245), e Corumbataí do Sul, antes seu distrito, se emancipou em 1987.",
         "cu": "O histórico tem datas fora de ordem e cita povos indígenas de forma genérica; use com cuidado e compare com outras fontes.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -18470,7 +18495,8 @@
         "tx": "O documento oficial conta que o lugar se chamava Barreiro do Oeste e era uma vila do município de Campo Mourão nos anos 1950. Os moradores achavam a localização ruim e as estradas fracas para levar a colheita, mas a terra era fértil; organizaram-se pela emancipação e, no início de 1964, trocaram o nome para Boa Esperança. O município foi criado pela Lei estadual nº 4844, de 1964, e instalado em 14 de dezembro de 1964.",
         "cu": "O próprio histórico se contradiz: diz que o lugar virou município sem ter sido distrito, mas a parte administrativa fala em município e distrito criados juntos em 1964.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Engenheiro Beltrão": [
@@ -18517,7 +18543,8 @@
         "nc": false,
         "tx": "O documento oficial conta que a Sociedade Técnica e Colonizadora Engenheiro Beltrão comprou terras entre os rios Mourão e Ivaí e fundou um povoado na estrada Campo Mourão–Maringá, com o nome do diretor Duílio Trevisan Beltrão. O lugar virou distrito em 1951 (Lei estadual nº 790) e município em 1954 (Lei estadual nº 253). Na divisão territorial de 2007, o município tinha seis distritos: Engenheiro Beltrão, Figueira do Oeste, Ivailândia, Sertãozinho, Sussuí e Triângulo.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -18624,7 +18651,8 @@
         "tx": "O documento oficial diz que o município se originou da Sociedade Imobiliária Noroeste do Paraná Ltda. (Sinop Terras Ltda.). O nome vem do tupi-guarani e se refere às matas densas da região. Ubiratã virou distrito de Campo Mourão em 1957 (Lei estadual nº 3344) e município em 1960 (Lei estadual nº 4245), instalado em 1961; o distrito de Yolanda foi criado em 1963.",
         "cu": "O histórico cita povos indígenas, entre eles um grupo Kaingang junto ao rio Carajá, que viviam na região antes da colonização. Trate o tema com cuidado e sem ponto no mapa.",
         "tipo": "dado_oficial",
-        "escopo": "municipio"
+        "escopo": "municipio",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Nova Aliança do Ivaí": [
@@ -20017,7 +20045,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Franco, Renata Brasileiro. O trabalho das mulheres camponesas e a desigualdade de gênero nos faxinais Marmeleiro de Baixo e Linha Paraná Anta Gorda, nos municípios de Rebouças e Prudentópolis/PR (2018). UNIOESTE.",
@@ -20028,7 +20056,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Terra dos Pinheirais (recorte regional com citação a Rebouças)"
+        "recorte": "Terra dos Pinheirais (recorte regional com citação a Rebouças)",
+        "sublinha": "Sistema faxinal"
       },
       {
         "e": "Eixo 4",
@@ -20536,7 +20565,8 @@
         "nc": false,
         "tx": "O documento do IBGE situa Campina da Lagoa no centro-oeste do Paraná, ao longo do Vale do Rio Piquiri, e recua às origens históricas da região oeste paranaense. O texto menciona o domínio espanhol na Província Del Guairá no século XVII, a resistência indígena e a passagem da área para o domínio português com o Tratado de Madri em 1750.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -20713,7 +20743,8 @@
         "nc": false,
         "tx": "O documento do IBGE registra que Fernandes Pinheiro figurou como distrito de Teixeira Soares em divisões territoriais de 1936 a 1960. O município foi criado pela lei estadual nº 11.266, de 21 de dezembro de 1995, desmembrado de Teixeira Soares e instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 4",
@@ -20864,7 +20895,7 @@
       {
         "e": "Eixo 3",
         "p": "B",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Amadei, Daysa Ione Braga. Avaliação de blocos de concreto para pavimentação com resíduos de construção e demolição do Município de Juranda/PR (2011). UEM.",
@@ -20886,7 +20917,8 @@
         "nc": false,
         "tx": "O levantamento histórico do IBGE apresenta os antecedentes da região de Campo Mourão onde se insere Juranda, desde a fundação de Villa Rica Del Espírito Santo em 1576 junto aos caminhos do Peabiru. O texto aborda as reduções jesuíticas da Província Del Guairá no século XVII, os ataques bandeirantes e a reabertura da colonização no início do século XX.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -21104,7 +21136,8 @@
         "nc": false,
         "tx": "Por volta de 1900, sertanejos vindos de Socavão (Castro/PR) instalaram-se no outeiro Monjolinho, então em Tibagi, queimando um espesso taquaral e originando o povoado de Queimadas. Elevado a distrito judiciário em 1921, teve o nome alterado para Ortigueira em 1943 por haver outra Queimadas na Bahia, tornando-se município em 1951 com terras de Tibagi e Reserva.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Quedas do Iguaçu": [
@@ -21783,7 +21816,8 @@
         "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/corumbataidosul.pdf",
         "nc": false,
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Diamante D'Oeste": [
@@ -21971,7 +22005,8 @@
         "nc": false,
         "tx": "Por volta de 1850, uma expedição guiada por indígenas estabeleceu o povoado de Guarda Velho na região dos Campos Gerais, posteriormente refundado como Ipiranga em 1866 por Joaquim Teixeira Duarte. Em 1867 iniciou-se a construção da primeira capela dedicada a Nossa Senhora da Imaculada Conceição, e o local recebeu cerca de 519 imigrantes poloneses, alemães e holandeses.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Itaguajé": [
@@ -22130,7 +22165,8 @@
         "nc": false,
         "tx": "O documento do IBGE informa que o distrito de Moreira Sales foi criado em 1953, subordinado a Goioerê. Em 1960 foi elevado à categoria de município e instalado em 1961 com dois distritos: Moreira Sales e Paraná d'Oeste.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -23876,7 +23912,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o distrito de Iretama foi criado em 3 de novembro de 1955, subordinado a Campo Mourão, e elevado a município pela lei estadual nº 4245, de 25 de julho de 1960, com instalação em 10 de novembro de 1961. O município passou a ser constituído pelos distritos de Iretama, Marilu (criado em 1966) e Águas de Jurema.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -23904,7 +23941,8 @@
         "tx": "O estudo epidemiológico retrospectivo analisou a frequência de Candidíase Vulvovaginal detectada em exames colpocitológicos realizados em Unidades Básicas de Saúde do SUS em Iretama e Luiziana durante 2006. Em Iretama, a incidência observada foi de 12%, representando o primeiro relato epidemiológico dessa ocorrência para a região analisada.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Saúde coletiva e território"
       }
     ],
     "Ivatuba": [
@@ -24491,7 +24529,8 @@
         "nc": false,
         "tx": "O documento do IBGE descreve que o antigo povoado de Pinhalzinho foi elevado a distrito em dezembro de 1960, subordinado a Campo Mourão. Pela lei estadual nº 4450, de 20 de outubro de 1961, passou à categoria de município com a denominação de Janiópolis, desmembrado de Campo Mourão, Moreira Sales e Goio-Erê, sendo instalado em novembro de 1962. Na formação administrativa, o município contou inicialmente com os distritos de Janiópolis e Barreirinho d'Oeste, este último renomeado Arapuan em 1967.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -24560,7 +24599,8 @@
         "nc": false,
         "tx": "Segundo a documentação territorial do IBGE, o distrito de Luiziana foi criado pela lei estadual nº 5162, de 21 de fevereiro de 1965, permanecendo subordinado ao município de Campo Mourão até a década de 1980. A elevação à categoria de município ocorreu pela lei estadual nº 8549, de 25 de setembro de 1987, com desmembramento de Campo Mourão. Constituído apenas pelo distrito sede, o município foi oficialmente instalado em 1º de janeiro de 1989.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -24779,7 +24819,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, a ocupação iniciou-se por volta de 1949 no vale do Ivaí, atraindo famílias em sua maioria de origem portuguesa e consolidando uma produção inicial expressiva de hortelã e rami. O nome remete a um povoado português homônimo ou à tradição popular do reaparecimento do sol em uma quinta-feira, tendo sido o distrito criado em 29 de outubro de 1956 sob subordinação a Campo Mourão.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Santa Mônica": [
@@ -24841,7 +24882,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Ecoaventuras, Histórias e Sabores (recorte regional com citação a Terra Boa)"
+        "recorte": "Ecoaventuras, Histórias e Sabores (recorte regional com citação a Terra Boa)",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 3",
@@ -24854,7 +24896,8 @@
         "nc": false,
         "tx": "O documento do IBGE relata que o Patrimônio de Terra Boa foi criado em 1951 pela Companhia de Terras Norte do Paraná entre os rios Piquiri e Ivaí, em referência à pujança do solo de terra roxa propício ao café e aos cereais. Sem passar pela etapa de distrito, a localidade foi elevada diretamente a município pela lei estadual nº 2411, de 13 de julho de 1955, desmembrada de Engenheiro Beltrão.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -27526,7 +27569,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o território figurava nas divisões de 1936 e 1937 como distrito de Natal, subordinado ao município de Imbituva. Pelo decreto-lei estadual nº 199, de 30 de dezembro de 1943, passou a denominar-se Guamiranga. Foi elevado à categoria de município pela lei estadual nº 11203, de 16 de novembro de 1995, desmembrado de Imbituva, e instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Imbaú": [
@@ -27570,7 +27614,8 @@
         "tx": "A pesquisa aborda o conceito de Planejamento Estratégico Situacional (PES) aplicado à gestão pública e suas diferenças em relação ao planejamento tradicional. O trabalho analisa as experiências desenvolvidas nas Secretarias Municipais de Assistência Social de Imbaú e Telêmaco Borba, no Paraná, com assessoria da consultoria Interação Urbana LTDA. O estudo destaca o papel do planejamento estruturado na eficácia das políticas públicas e na capacidade institucional de governança.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 2",
@@ -27583,7 +27628,8 @@
         "nc": false,
         "tx": "Segundo o IBGE, o distrito de Imbaú foi criado pela lei municipal nº 58, de 16 de agosto de 1966, subordinado ao município de Telêmaco Borba. Elevado à categoria de município pela lei estadual nº 11220, de 8 de dezembro de 1995, foi desmembrado de Telêmaco Borba e instalado em 1º de janeiro de 1997.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Itaperuçu": [
@@ -27933,7 +27979,8 @@
         "nc": false,
         "tx": "O histórico do IBGE contextualiza a ocupação da área a partir da colonização do Jataí, em 1855, e da instalação da Fazenda Fortaleza nas cercanias do atual município de Ventania. Por volta de 1870, um violento tufão destruiu parte da mata virgem da fazenda, cujas terras foram em seguida queimadas pelos empregados para plantio de milho, feijão e arroz, dando origem ao nome Invernada da Ventania. O texto também registra a compra de terras pelo castrense Francisco Pinheiro das Chagas em 1892.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 2",
@@ -28666,7 +28713,8 @@
         "tx": "O trabalho combina revisão bibliográfica e documental com estudo de caso aplicado ao Poder Executivo do município de Reserva, no Paraná. A pesquisa examina conceitos e metodologias do Sistema de Controle Interno municipal para avaliar se sua implantação segue as referências disponíveis.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Gestão pública e políticas sociais"
       },
       {
         "e": "Eixo 2",
@@ -28684,7 +28732,7 @@
       {
         "e": "Eixo 2",
         "p": "C",
-        "linha": "patrimonio-fe",
+        "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "conferir",
         "cr": "Rodrigues, Fernando José Krause. A gestão dos resíduos sólidos urbanos e suas implicações no município de Reserva - PR (2025). UNICENTRO.",
@@ -28858,7 +28906,8 @@
         "nc": false,
         "tx": "Originalmente inserido nos Campos de Guarapuava, onde moradores esparsos viviam do extrativismo vegetal, o povoado já apresentava crescimento em 1941 e passou ao município de Pitanga em 1943. A partir de 1962, a companhia de colonização e desenvolvimento rural Codal instalou-se na área para promover a colonização.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -28925,7 +28974,8 @@
         "nc": false,
         "tx": "Entre 1948 e 1955, colonizadores vindos do sul do Paraná iniciaram plantações no solo fértil da região de Nova Cantu. A localidade funcionou como distrito de Campo Mourão entre 1958 e 1960 e passou a integrar o município de Roncador em 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Rancho Alegre D'Oeste": [
@@ -28942,7 +28992,8 @@
         "escopo": "regiao",
         "recorte": "Mesorregião Centro-Ocidental do Paraná (microrregião de Goioerê)",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "História local e formação municipal"
       },
       {
         "e": "Eixo 3",
@@ -30871,7 +30922,7 @@
       {
         "e": "Eixo 4",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Lima, Lucélia Santos de. A dinâmica das territorialidades na Comunidade de Faxinal do Posto Inácio Martins-PR (2011). UNICENTRO.",
@@ -30881,7 +30932,8 @@
         "cu": "Usar apenas como material de leitura em sala de aula, sem indicação de visitação livre à comunidade de faxinal.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "sublinha": "Sistema faxinal"
       },
       {
         "e": "Eixo 4",
@@ -30939,7 +30991,8 @@
         "nc": false,
         "tx": "Nas divisões territoriais entre 1936 e 1960, a localidade figurava como o distrito de Guarapuavinha no município de Guarapuava. Pela Lei Estadual nº 4245, de 25 de julho de 1960, foi desmembrada de Guarapuava e elevada a município com o nome de Inácio Martins, sendo instalada em 25 de novembro de 1961.",
         "escopo": "municipio",
-        "tipo": "dado_oficial"
+        "tipo": "dado_oficial",
+        "sublinha": "História local e formação municipal"
       }
     ],
     "Ariranha do Ivaí": [
