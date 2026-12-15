@@ -10,7 +10,7 @@ Com o critério da [frente 01](01-cobertura-ondas.md) (2 pesquisas lidas sobre o
 
 | | Nível principal | Segundo nível (regional) |
 |---|---|---|
-| Entra quando | 2 ou mais trabalhos `pronto` cujo objeto é o município, pelo menos 1 que não seja o IBGE | Não fecha o nível principal, mas tem 2 ou mais trabalhos `pronto` sobre a região que **citam o município pelo nome no texto** (não só no título ou na lista de municípios da região) |
+| Entra quando | 2 ou mais trabalhos `pronto` com `escopo: "municipio"`, sendo pelo menos 1 com `tipo: "pesquisa"` e `pertinencia: "lugar"` e o segundo outra `pesquisa` (`municipio`/`lugar`) ou ficha oficial do IBGE (`tipo: "dado_oficial"`). `registro_inpi`, `poder_publico`, `noticia`, `editorial_institucional`, `norma` e pesquisas `coleta` ficam no acervo, mas não contam para fechar o nível | Não fecha o nível principal, mas tem pelo menos 1 `pesquisa` `pronto` com `escopo: "regiao"` e `pertinencia: "lugar"` que **cita o município pelo nome no texto** (não só na lista da região), somando ao menos 2 trabalhos `pronto` válidos com outra pesquisa ou ficha oficial do IBGE |
 | O que é "região" | — | microrregião ou região imediata do IBGE, bacia hidrográfica, território turístico oficial, área de um NRE, ou um recorte que o próprio trabalho define (por exemplo, "os municípios do Vale do Ivaí") |
 | O que a página diz | "O que as pesquisas contam" | "O que as pesquisas sobre a região contam", com o aviso abaixo |
 | Texto da cidade | o que as pesquisas dizem da cidade | só o que as pesquisas dizem da região e, quando houver, o trecho que fala do município, atribuído a quem escreveu |

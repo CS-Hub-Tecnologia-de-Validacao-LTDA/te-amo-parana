@@ -6,9 +6,11 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import {
   TIPOS_OBRA,
+  classificarNivelCidade,
   contarAcervo,
   integrarOnda,
   normalizarTrabalho,
+  reavaliarNiveisD12,
 } from '../scripts/onda/integrar.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -186,19 +188,21 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               sublinha: 'Trabalho e ferrovia',
               s: 'pronto',
               tipo: 'pesquisa',
+              pertinencia: 'lugar',
               escopo: 'regiao',
               recorte: 'Norte Pioneiro do Paraná',
               cr: 'Silva. Cafeicultura no Norte Pioneiro (2020). UEL.',
               u: 'https://repositorio.uel.br/exemplo',
               nc: false,
               tx: 'A dissertação analisa a cafeicultura no Norte Pioneiro e cita Abatiá entre os municípios cafeeiros.',
-              prova: 'No capítulo 2, a autora cita Abatiá entre os municípios que expandiram a lavoura nos anos 1950.',
+              prova: 'No capítulo 2, o estudo cita Abatiá entre os municípios que expandiram a lavoura nos anos 1950.',
             },
             {
               p: 'B',
               linha: 'patrimonio-fe',
               s: 'pronto',
               tipo: 'pesquisa',
+              pertinencia: 'lugar',
               escopo: 'regiao',
               recorte: 'Microrregião de Cornélio Procópio',
               cr: 'Souza. Formação urbana no Norte Pioneiro (2019). UENP.',
@@ -244,6 +248,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               linha: 'educacao-escola',
               s: 'pronto',
               tipo: 'pesquisa',
+              pertinencia: 'lugar',
               escopo: 'municipio',
               cr: 'Oliveira. História escolar de Abatiá (2023). UEL.',
               u: 'https://repositorio.uel.br/abatia',
@@ -287,6 +292,7 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
       s: 'pronto',
       escopo: 'municipio',
       tipo: 'pesquisa',
+      pertinencia: 'lugar',
       cr: 'Autor X. Estudo sobre o município (2024). UFPR.',
       u: 'https://hdl.handle.net/1884/999999',
       nc: false,
@@ -391,6 +397,7 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
               escopo: 'regiao',
               recorte: 'Norte Pioneiro do Paraná',
               tipo: 'pesquisa',
+              pertinencia: 'lugar',
               cr: 'Souza. Rede urbana do Norte Pioneiro (2022). UEL.',
               u: 'https://repositorio.uel.br/items/exemplo-norte-pioneiro',
               nc: false,
@@ -403,6 +410,112 @@ test('M6a: integrar.mjs valida taxonomia fechada tipo (7 valores), calcula porTi
     });
     assert.equal(rel.entradasRegionais.length, 1);
     assert.equal(rel.recusadas.length, 0);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('13c Lote 5 (P1.4, P3.4-5, D12): Opção A rejeita INPI/coleta, rebaixa pesquisa sem pertinência a conferir e reavalia D12', () => {
+  // 1. 1 pesquisa lugar + 1 registro_inpi NÃO fecha principal (13c P1)
+  const rInpi = classificarNivelCidade([
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
+    { s: 'pronto', tipo: 'registro_inpi', escopo: 'municipio', cr: 'INPI IG', u: 'https://gov.br/inpi/1' },
+  ]);
+  assert.equal(rInpi.nivel, 'fora');
+
+  // 2. 1 pesquisa lugar + 1 pesquisa coleta NÃO fecha principal (13c P3)
+  const rColeta = classificarNivelCidade([
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'coleta', cr: 'Ensaio B', u: 'https://ufpr.br/b' },
+  ]);
+  assert.equal(rColeta.nivel, 'fora');
+
+  // 3. 1 pesquisa lugar + 1 IBGE municipal fecha principal (Opção A); 2 pesquisas lugar também fecham
+  const rOptA = classificarNivelCidade([
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
+    { s: 'pronto', tipo: 'dado_oficial', escopo: 'municipio', cr: 'IBGE Histórico', u: 'https://biblioteca.ibge.gov.br/x.pdf' },
+  ]);
+  assert.equal(rOptA.nivel, 'principal');
+  const r2Pesq = classificarNivelCidade([
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo B', u: 'https://ufpr.br/b' },
+  ]);
+  assert.equal(r2Pesq.nivel, 'principal');
+
+  // 4. 13c P3 passo 5: vínculo novo de pesquisa sem pertinencia entra só como conferir (sem tx)
+  const semPert = normalizarTrabalho(
+    {
+      p: 'A',
+      linha: 'educacao-escola',
+      s: 'pronto',
+      escopo: 'municipio',
+      tipo: 'pesquisa',
+      cr: 'Silva. Estudo escolar (2024). UEL.',
+      u: 'https://repositorio.uel.br/items/1234',
+      nc: false,
+      tx: 'Texto que não pode ser publicado antes da triagem de pertinência.',
+    },
+    5,
+    { exigirEscopo: true },
+  );
+  assert.equal(semPert.ok, true);
+  assert.equal(semPert.rebaixadoSemPertinencia, true);
+  assert.equal(semPert.item.s, 'conferir');
+  assert.equal(semPert.item.tx, undefined);
+
+  // 5. Rejeita link ruim em pronto e gênero adivinhado (Regra 11)
+  const linkRuim = normalizarTrabalho(
+    {
+      p: 'A',
+      linha: 'educacao-escola',
+      s: 'pronto',
+      escopo: 'municipio',
+      tipo: 'pesquisa',
+      pertinencia: 'lugar',
+      cr: 'Silva (2024).',
+      u: 'https://books.google.com.br/books?id=123',
+      nc: false,
+      tx: 'Resumo válido.',
+    },
+    5,
+    { exigirEscopo: true },
+  );
+  assert.equal(linkRuim.ok, false);
+  assert.ok(linkRuim.erros.some((e) => e.includes('link inválido')));
+
+  const genRuim = normalizarTrabalho(
+    {
+      p: 'A',
+      linha: 'educacao-escola',
+      s: 'pronto',
+      escopo: 'municipio',
+      tipo: 'pesquisa',
+      pertinencia: 'lugar',
+      cr: 'Silva (2024).',
+      u: 'https://repositorio.uel.br/items/5678',
+      nc: false,
+      tx: 'Como a autora aponta no estudo local.',
+    },
+    5,
+    { exigirEscopo: true },
+  );
+  assert.equal(genRuim.ok, false);
+  assert.ok(genRuim.erros.some((e) => e.includes('gênero adivinhado')));
+
+  // 6. reavaliarNiveisD12 gera consequencias.csv determinístico sem mutar quando aplicar=false
+  const { tmpDir } = clonarDadosSemCidades([]);
+  try {
+    const csvOut = path.join(tmpDir, 'consequencias.csv');
+    const resD12 = reavaliarNiveisD12({ dataDir: tmpDir, aplicar: false, outCsvPath: csvOut });
+    assert.ok(fs.existsSync(csvOut), 'consequencias.csv deve ser gerado');
+    assert.ok(resD12.mantidasPrincipais.length >= 300);
+    const totalAval =
+      resD12.mantidasPrincipais.length +
+      resD12.mantidasRegionais.length +
+      resD12.promovidasPrincipal.length +
+      resD12.rebaixadasRegional.length +
+      resD12.removidasRede.length;
+    assert.equal(totalAval, 381);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

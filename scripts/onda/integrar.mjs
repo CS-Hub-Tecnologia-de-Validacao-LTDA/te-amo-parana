@@ -176,10 +176,117 @@ export function contemPalavraProibida(texto) {
   return null;
 }
 
+export const RAIZ_SITE_PERMITIDA = new Set([
+  'https://dostracos.wordpress.com',
+]);
+
+const RE_GENERO_ADIVINHADO =
+  /\b(a\s+mesma\s+autora|o\s+mesmo\s+autor|da\s+mesma\s+autora|do\s+mesmo\s+autor|a\s+autora|o\s+autor|da\s+autora|do\s+autor|pela\s+autora|pelo\s+autor|à\s+autora|ao\s+autor|a\s+pesquisadora|o\s+pesquisador|da\s+pesquisadora|do\s+pesquisador|pela\s+pesquisadora|pelo\s+pesquisador|as\s+autoras|das\s+autoras|pelas\s+autoras|às\s+autoras)\b/gi;
+
+export function classificarLinkRuim(u, us = '') {
+  const raw = String(u || '').trim();
+  if (!raw) {
+    if (/livro impresso,\s*sem vers[ãa]o aberta/i.test(String(us || ''))) return null;
+    return 'sem link';
+  }
+  const semHash = raw.replace(/#.*$/, '');
+  const semBarra = semHash.replace(/\/+$/, '');
+  if (/unicentro\.br\/ppgh\/dissertacoes(?:\/|$)/i.test(semHash)) {
+    return 'lista de dissertações, não o trabalho';
+  }
+  if (/museu\.sjp\.pr\.gov\.br\/publicacoes\/?$/i.test(semHash)) {
+    return 'lista de publicações, não o trabalho';
+  }
+  if (/pge\.uem\.br\/(?:dissertacoes|teses)\/\d{4}(?:-\d+)?\/?$/i.test(semHash)) {
+    return 'lista do programa, não o trabalho';
+  }
+  if (/escavador\.com\/sobre\//i.test(semHash)) {
+    return 'perfil de pesquisador, não o trabalho';
+  }
+  if (/books\.google\./i.test(semHash)) {
+    return 'Google Livros';
+  }
+  if (
+    (/\/(?:search|busca)(?!\/(?:download|record)\b)\b/i.test(semHash) || /[?&](?:q|query|lookfor)=/i.test(semHash)) &&
+    !/\/search\/record\//i.test(semHash)
+  ) {
+    return 'página de busca';
+  }
+  if (/^https?:\/\/[^/]+$/i.test(semBarra) && !RAIZ_SITE_PERMITIDA.has(semBarra.toLowerCase())) {
+    return 'raiz do site, não o trabalho';
+  }
+  return null;
+}
+
+export function detectarGeneroAdivinhado(texto) {
+  const txt = String(texto || '');
+  const achados = [];
+  for (const m of txt.matchAll(RE_GENERO_ADIVINHADO)) {
+    achados.push(m[0]);
+  }
+  return achados;
+}
+
 export function ehIbge(trabalho) {
   const cr = String(trabalho.cr || '');
   const u = String(trabalho.u || '');
   return /\bibge\b/i.test(cr) || /ibge\.gov\.br/i.test(u);
+}
+
+export function ehPesquisaPertinente(trabalho) {
+  return Boolean(trabalho && trabalho.s === 'pronto' && trabalho.tipo === 'pesquisa' && trabalho.pertinencia === 'lugar');
+}
+
+export function ehIbgeMunicipalPronto(trabalho) {
+  return Boolean(
+    trabalho &&
+      trabalho.s === 'pronto' &&
+      trabalho.tipo === 'dado_oficial' &&
+      ehIbge(trabalho) &&
+      trabalho.escopo !== 'regiao',
+  );
+}
+
+export function classificarNivelCidade(
+  lista,
+  { exigirProvaRegional = false, provasPorIndex = null, pendencias = null, permitirRegional = true } = {},
+) {
+  const itens = Array.isArray(lista) ? lista : [];
+  let munPesqLugar = 0;
+  let munIbge = 0;
+  let regPesqLugar = 0;
+  let munPesqColeta = 0;
+  let munPesqSemPert = 0;
+
+  itens.forEach((t, idx) => {
+    if (!t || t.s !== 'pronto') return;
+    if (ehIbgeMunicipalPronto(t)) {
+      munIbge++;
+      return;
+    }
+    if (t.tipo !== 'pesquisa') return;
+    if (t.escopo === 'regiao') {
+      if (t.pertinencia !== 'lugar') return;
+      if (exigirProvaRegional && !temProvaRegional(t, provasPorIndex?.get(idx), pendencias)) return;
+      regPesqLugar++;
+      return;
+    }
+    if (t.pertinencia === 'lugar') munPesqLugar++;
+    else if (t.pertinencia === 'coleta') munPesqColeta++;
+    else munPesqSemPert++;
+  });
+
+  // Opção A (01b + 13c P1.4 + P3.4 D13):
+  // Principal: >= 1 pesquisa pronto municipio/lugar + (>= 2 entre pesquisa municipio/lugar e IBGE dado_oficial municipal).
+  // Regional: não fecha principal, mas tem >= 1 pesquisa pronto regiao/lugar + (>= 2 somando pesquisa regiao/lugar, pesquisa municipio/lugar e IBGE municipal).
+  let nivel = 'fora';
+  if (munPesqLugar >= 1 && munPesqLugar + munIbge >= 2) {
+    nivel = 'principal';
+  } else if (permitirRegional && regPesqLugar >= 1 && regPesqLugar + munPesqLugar + munIbge >= 2) {
+    nivel = 'regional';
+  }
+
+  return { nivel, munPesqLugar, munIbge, regPesqLugar, munPesqColeta, munPesqSemPert };
 }
 
 export function truncarResumoFicha(tx, limite = 195) {
@@ -188,14 +295,14 @@ export function truncarResumoFicha(tx, limite = 195) {
   return limpo.slice(0, limite - 1).replace(/\s+\S*$/, '') + '…';
 }
 
-export function normalizarTrabalho(raw, eixoNumero) {
+export function normalizarTrabalho(raw, eixoNumero, { exigirEscopo = false } = {}) {
   const erros = [];
   if (!raw || typeof raw !== 'object') return { ok: false, erros: ['item não é objeto'] };
   if (raw.excluir) {
     return { ok: false, excluido: true, erros: [raw.motivoExclusao || 'marcado para exclusão escolar'] };
   }
 
-  const s = String(raw.s || '').trim();
+  let s = String(raw.s || '').trim();
   const p = String(raw.p || '').trim();
   const linha = String(raw.linha || '').trim();
   const sublinha = typeof raw.sublinha === 'string' && raw.sublinha.trim() ? raw.sublinha.trim() : undefined;
@@ -221,6 +328,21 @@ export function normalizarTrabalho(raw, eixoNumero) {
   const urlRes = validarUrlFonte(raw.u || '');
   if (!urlRes.ok) erros.push(urlRes.motivo);
 
+  // 13c P3 passo 5: vínculo novo de pesquisa sem pertinencia entra só como conferir, nunca como pronto
+  let rebaixadoSemPertinencia = false;
+  if (s === 'pronto' && tipo === 'pesquisa' && !pertinencia) {
+    s = 'conferir';
+    rebaixadoSemPertinencia = true;
+  }
+
+  if (s === 'pronto') {
+    const linkRuim = classificarLinkRuim(urlRes.url, raw.us);
+    if (linkRuim) erros.push(`link inválido em trabalho pronto (${linkRuim}): ${urlRes.url || '(vazio)'}`);
+    if (exigirEscopo && !escopo) {
+      erros.push('trabalho pronto exige campo escopo (municipio ou regiao)');
+    }
+  }
+
   let tx = typeof raw.tx === 'string' ? raw.tx.trim() : '';
   if (s === 'pronto' && !tx) erros.push('trabalho pronto sem texto-base (tx)');
   if (s === 'conferir') tx = '';
@@ -245,6 +367,10 @@ export function normalizarTrabalho(raw, eixoNumero) {
     const proibida = contemPalavraProibida(valor);
     if (proibida) erros.push(`palavra proibida "${proibida}" em ${campo}`);
   }
+  if (tx) {
+    const gen = detectarGeneroAdivinhado(tx);
+    if (gen.length > 0) erros.push(`gênero adivinhado (Regra 11) em tx: ${gen.join(', ')}`);
+  }
 
   if (erros.length > 0) return { ok: false, erros };
 
@@ -266,7 +392,7 @@ export function normalizarTrabalho(raw, eixoNumero) {
   if (tipo) item.tipo = tipo;
   if (pertinencia) item.pertinencia = pertinencia;
 
-  return { ok: true, item, prova: typeof raw.prova === 'string' ? raw.prova.trim() : '' };
+  return { ok: true, item, rebaixadoSemPertinencia, prova: typeof raw.prova === 'string' ? raw.prova.trim() : '' };
 }
 
 export function ordenarTrabalhos(lista) {
@@ -278,6 +404,9 @@ export function ordenarTrabalhos(lista) {
     // Trabalhos do próprio município vêm antes dos regionais como contexto
     const de = (a.escopo === 'regiao' ? 1 : 0) - (b.escopo === 'regiao' ? 1 : 0);
     if (de !== 0) return de;
+    // Entre trabalhos de mesma prioridade e escopo, pesquisa pertinente (lugar) vem antes de coleta
+    const dpert = (a.pertinencia === 'coleta' ? 1 : 0) - (b.pertinencia === 'coleta' ? 1 : 0);
+    if (dpert !== 0) return dpert;
     return 0;
   });
 }
@@ -423,6 +552,11 @@ export function integrarOnda({
       relatorio.recusadas.push({ cidade, motivo: `palavra proibida "${proibidaLeitura}" em leitura_cidade` });
       continue;
     }
+    const genLeitura = detectarGeneroAdivinhado(leituraTexto);
+    if (genLeitura.length > 0) {
+      relatorio.recusadas.push({ cidade, motivo: `gênero adivinhado (Regra 11) em leitura_cidade: ${genLeitura.join(', ')}` });
+      continue;
+    }
     if (/\b(NÃO|TODO|TBD|RASCUNHO|PREENCHER)\b/.test(leituraTexto)) {
       relatorio.recusadas.push({ cidade, motivo: 'marca de rascunho encontrada em leitura_cidade' });
       continue;
@@ -436,7 +570,7 @@ export function integrarOnda({
     const normUrlLote = (u) => String(u || '').trim().toLowerCase().replace(/\/+$/, '');
 
     for (const raw of brutos) {
-      const res = normalizarTrabalho(raw, eixoNum);
+      const res = normalizarTrabalho(raw, eixoNum, { exigirEscopo: true });
       if (res.excluido) {
         relatorio.trabalhosExcluidos.push({ cidade, cr: raw.cr || '(sem crédito)', motivo: res.erros.join('; ') });
         continue;
@@ -459,25 +593,18 @@ export function integrarOnda({
       provasPorIndex.set(idx, res.prova);
     }
 
-    const prontosMunicipio = trabalhosAceitos.filter((t) => t.s === 'pronto' && t.escopo !== 'regiao');
-    const prontosMunicipioNaoIbge = prontosMunicipio.filter((t) => !ehIbge(t));
-
-    const prontosRegiaoComProva = trabalhosAceitos.filter((t, idx) => {
-      if (t.s !== 'pronto' || t.escopo !== 'regiao') return false;
-      return temProvaRegional(t, provasPorIndex.get(idx), registro.pendencias);
+    const aval = classificarNivelCidade(trabalhosAceitos, {
+      exigirProvaRegional: true,
+      provasPorIndex,
+      pendencias: registro.pendencias,
+      permitirRegional: !podePromover,
     });
-    const prontosRegiaoNaoIbge = prontosRegiaoComProva.filter((t) => !ehIbge(t));
-
-    const prontosTotalRegional = prontosMunicipio.length + prontosRegiaoComProva.length;
-    let nivelEscolhido = null;
-    if (prontosMunicipio.length >= 2 && prontosMunicipioNaoIbge.length >= 1) {
-      nivelEscolhido = 'principal';
-    } else if (!podePromover && prontosTotalRegional >= 2 && prontosRegiaoNaoIbge.length >= 1) {
-      nivelEscolhido = 'regional';
-    } else {
+    const nivelEscolhido = aval.nivel === 'fora' ? null : aval.nivel;
+    if (!nivelEscolhido) {
       const detalhes = [
-        `prontos(municipio)=${prontosMunicipio.length} (naoIBGE=${prontosMunicipioNaoIbge.length})`,
-        `prontos(regiao c/ prova)=${prontosRegiaoComProva.length} (naoIBGE=${prontosRegiaoNaoIbge.length})`,
+        `pesquisa_mun_lugar=${aval.munPesqLugar}`,
+        `ibge_mun=${aval.munIbge}`,
+        `pesquisa_reg_lugar_c_prova=${aval.regPesqLugar}`,
       ];
       if (motivosRejeicaoTrabalhos.length) detalhes.push(`rejeitados: ${motivosRejeicaoTrabalhos.join(' | ')}`);
       relatorio.recusadas.push({ cidade, motivo: `não fechou critério de entrada (${detalhes.join('; ')})` });
@@ -548,6 +675,9 @@ export function integrarOnda({
           nc: t.nc,
           tx: truncarResumoFicha(t.tx),
         };
+        if (t.tipo) resumo.tipo = t.tipo;
+        if (t.escopo) resumo.escopo = t.escopo;
+        if (t.pertinencia) resumo.pertinencia = t.pertinencia;
         if (t.cu) resumo.cu = t.cu;
         return resumo;
       });
@@ -625,6 +755,177 @@ export function integrarOnda({
   }
 
   return relatorio;
+}
+
+function csvCellD12(v) {
+  const s = String(v ?? '').replace(/\r?\n/g, ' ').trim();
+  return /[",]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
+}
+
+// Decisão D12 / Frente 13 passo 7: reavalia todas as cidades da rede sob a Opção A + D13.
+export function reavaliarNiveisD12({
+  dataDir = 'src/data',
+  aplicar = false,
+  outCsvPath = null,
+  dataReferencia = '',
+} = {}) {
+  const ler = (nome) => JSON.parse(fs.readFileSync(path.join(dataDir, nome), 'utf8'));
+  const salvar = (nome, obj) => {
+    fs.writeFileSync(path.join(dataDir, nome), JSON.stringify(obj, null, 2) + '\n', 'utf8');
+  };
+
+  const eixosEscola = ler('eixos-escola.json');
+  const redeParana = ler('rede-parana.json');
+  const leiturasCidades = ler('leituras-cidades.json');
+  const acervoAcademico = ler('acervo-academico.json');
+  const fichaEstudos = ler('ficha-estudos.json');
+
+  const linhasCsv = [];
+  const resumo = {
+    mantidasPrincipais: [],
+    mantidasRegionais: [],
+    promovidasPrincipal: [],
+    rebaixadasRegional: [],
+    removidasRede: [],
+  };
+
+  const novasCidades = [];
+  const removidasSet = new Set();
+
+  for (const cid of redeParana.cidades) {
+    const nivelAtual = cid.nivel === 'regional' ? 'regional' : 'principal';
+    const lista = eixosEscola.porCidade[cid.nome] || [];
+    const aval = classificarNivelCidade(lista, { exigirProvaRegional: false, permitirRegional: true });
+    const nivelNovo = aval.nivel;
+    let acao = 'manter';
+    let motivo = 'mantém critério atual';
+
+    if (nivelAtual === 'principal' && nivelNovo === 'principal') {
+      resumo.mantidasPrincipais.push(cid.nome);
+    } else if (nivelAtual === 'regional' && nivelNovo === 'regional') {
+      resumo.mantidasRegionais.push(cid.nome);
+    } else if (nivelAtual === 'regional' && nivelNovo === 'principal') {
+      acao = 'promover_principal';
+      motivo = `fechou critério principal (${aval.munPesqLugar} pesquisa mun/lugar + ${aval.munIbge} IBGE)`;
+      resumo.promovidasPrincipal.push({ municipio: cid.nome, ...aval });
+    } else if (nivelAtual === 'principal' && nivelNovo === 'regional') {
+      acao = 'mover_regional';
+      motivo = `sem pesquisa municipal suficiente (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE); fecha segundo nível (${aval.regPesqLugar} reg/lugar)`;
+      resumo.rebaixadasRegional.push({ municipio: cid.nome, ...aval });
+    } else {
+      acao = 'sair_rede';
+      motivo = `não fecha principal nem regional (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE, ${aval.regPesqLugar} reg/lugar, ${aval.munPesqColeta} coleta, ${aval.munPesqSemPert} sem pertinência)`;
+      resumo.removidasRede.push({ municipio: cid.nome, eixo: cid.eixo, territorio: cid.territorio, ...aval });
+      removidasSet.add(cid.nome);
+    }
+
+    linhasCsv.push([
+      cid.nome,
+      cid.eixo,
+      cid.territorio,
+      nivelAtual,
+      nivelNovo,
+      acao,
+      aval.munPesqLugar,
+      aval.munIbge,
+      aval.regPesqLugar,
+      motivo,
+    ]);
+
+    if (acao !== 'sair_rede') {
+      const copia = { ...cid };
+      if (nivelNovo === 'regional') copia.nivel = 'regional';
+      else delete copia.nivel;
+      novasCidades.push(copia);
+    }
+  }
+
+  if (outCsvPath) {
+    const cab = [
+      'municipio',
+      'eixo',
+      'territorio',
+      'nivel_atual',
+      'nivel_novo',
+      'acao',
+      'mun_pesq_lugar',
+      'mun_ibge',
+      'reg_pesq_lugar',
+      'motivo',
+    ];
+    fs.mkdirSync(path.dirname(outCsvPath), { recursive: true });
+    const csvTxt = [cab.map(csvCellD12).join(','), ...linhasCsv.map((l) => l.map(csvCellD12).join(','))].join('\n') + '\n';
+    fs.writeFileSync(outCsvPath, csvTxt, 'utf8');
+  }
+
+  if (aplicar) {
+    redeParana.cidades = novasCidades;
+    for (const t of redeParana.territorios) {
+      t.cidadesDaRede = (t.cidadesDaRede || []).filter((n) => !removidasSet.has(n));
+    }
+    for (const cidRem of removidasSet) {
+      delete eixosEscola.porCidade[cidRem];
+      delete leiturasCidades[cidRem];
+      delete fichaEstudos[cidRem];
+    }
+    for (const e of eixosEscola.eixos) {
+      if (Array.isArray(e.cidades)) e.cidades = e.cidades.filter((n) => !removidasSet.has(n));
+      if (Array.isArray(e.cidadesRede)) e.cidadesRede = e.cidadesRede.filter((n) => !removidasSet.has(n));
+    }
+    for (const c of redeParana.cidades) {
+      if (c.nome !== 'Londrina' && eixosEscola.porCidade[c.nome]) {
+        c.trabalhos = eixosEscola.porCidade[c.nome].length;
+        if (Object.hasOwn(c, 'pronto')) {
+          c.pronto = eixosEscola.porCidade[c.nome].filter((x) => x.s === 'pronto').length;
+        }
+      }
+    }
+
+    const contagens = contarAcervo(eixosEscola.porCidade, eixosEscola.porRecorte);
+    eixosEscola.resumoContagens = contagens;
+    const principais = redeParana.cidades.filter((c) => c.nivel !== 'regional').length;
+    const regionais = redeParana.cidades.filter((c) => c.nivel === 'regional').length;
+    const noMapa = redeParana.cidades.filter((c) => c.noMapa).length;
+    const totalRede = redeParana.cidades.length;
+    const dataStr = formatarDataBr(dataReferencia);
+
+    redeParana.resumo.cidades = principais;
+    redeParana.resumo.cidadesRegionais = regionais;
+    redeParana.resumo.cidadesNoMapa = noMapa;
+    redeParana.resumo.trabalhos = contagens.obras;
+    redeParana.resumo.vinculos = contagens.vinculos;
+    redeParana.resumo.pronto = contagens.pronto;
+    redeParana.resumo.obrasPronto = contagens.obrasPorSituacao.pronto;
+    redeParana.resumo.pesquisas = contagens.porTipo.pesquisa;
+    redeParana.versao = `Rede de ${totalRede} cidades · atualização de ${dataStr}`;
+
+    const sufixoRecorte = contagens.vinculosRecorte ? ` + ${contagens.vinculosRecorte} em recortes` : '';
+    eixosEscola.versao = `Acervo de ${contagens.obras} obras (${contagens.vinculos} vínculos${sufixoRecorte}) em ${totalRede} cidades · atualização de ${dataStr}`;
+
+    acervoAcademico.totalObras = contagens.obras;
+    acervoAcademico.totalVinculos = contagens.vinculos;
+    acervoAcademico.totalVinculosRecorte = contagens.vinculosRecorte;
+    acervoAcademico.totalCatalogado = contagens.vinculos;
+    acervoAcademico.obrasPorSituacao = contagens.obrasPorSituacao;
+    acervoAcademico.obrasPorTipo = contagens.porTipo;
+    acervoAcademico.obrasPrioridadeA = contagens.obrasPriA;
+    acervoAcademico.obrasUsoNaoComercial = contagens.obrasNc;
+    acervoAcademico.totalProntoTextoBase = contagens.pronto;
+    acervoAcademico.totalComplementar = contagens.complementar;
+    acervoAcademico.totalProntoComRestricao = contagens.restricao;
+    acervoAcademico.totalConferirAntes = contagens.conferir;
+    acervoAcademico.totalPrioridadeA = contagens.priA;
+    acervoAcademico.totalUsoNaoComercial = contagens.nc;
+    acervoAcademico.cidadesCatalogadas = totalRede;
+
+    salvar('eixos-escola.json', eixosEscola);
+    salvar('rede-parana.json', redeParana);
+    salvar('leituras-cidades.json', leiturasCidades);
+    salvar('acervo-academico.json', acervoAcademico);
+    salvar('ficha-estudos.json', fichaEstudos);
+  }
+
+  return resumo;
 }
 
 function carregarListaJson(arquivos) {
