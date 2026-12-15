@@ -1603,18 +1603,18 @@
   ],
   "Quatro Barras": [
     {
-      "pt": "Parque Estadual da Serra da Baitaca: base do Morro do Anhangava",
-      "cr": "Instituto Ambiental do Paraná. Plano de manejo do Parque Estadual da Serra da Baitaca: encarte I (contextualização) (s.d. (figuras de 2015 e 2016)). Instituto Ambiental do Paraná, hoje Instituto Água e Terra (IAT).",
-      "u": "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-07/pe_serra_baitaca_item_01_encarte_01.pdf",
-      "nc": false,
-      "tx": "O Parque Estadual da Serra da Baitaca foi criado pelo Decreto 5.765/2002, tem 3.053,21 ha em Piraquara e Quatro Barras e protege 495,2 ha de floresta em Piraquara. Inclui os morros do…"
-    },
-    {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Glória Estevinho; Luciana Podlasek; Vanderléia Canha. As famílias do poder executivo em Quatro Barras – PR (2024). Revista NEP – Núcleo de Estudos Paranaenses (UFPR), v. 10, n. 1, p. 61-81.",
       "u": "https://revistas.ufpr.br/nep/article/view/95760",
       "nc": false,
       "tx": "O artigo do Núcleo de Estudos Paranaenses (UFPR) analisa a formação política e as famílias ligadas ao poder executivo de Quatro Barras desde sua emancipação pela Lei nº 4.338/1961,…"
+    },
+    {
+      "pt": "Cantaria na Borda do Campo",
+      "cr": "Juliana Rodrigues de Araujo. Saberes matemáticos presentes nas práticas socioculturais da cantaria do distrito de Borda do Campo (2022). Dissertação de mestrado em Educação em Ciências e em Matemática, UFPR.",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/80432?show=full",
+      "nc": false,
+      "tx": "A pesquisa investiga a matemática praticada por quem trabalha a pedra. Examine como medidas, formas e decisões sobre o corte se relacionam com o ofício de canteiro."
     }
   ],
   "Porto Amazonas": [
