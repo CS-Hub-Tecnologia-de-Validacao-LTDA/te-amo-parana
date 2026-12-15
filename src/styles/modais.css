@@ -868,7 +868,7 @@
   }
 }
 
-/* === Modal Para a Escola (7 Eixos, Sequências Didáticas & Acervo 570 — 100% lazy) === */
+/* === Modal Para a Escola (9 Eixos, Sequências Didáticas & Acervo — 100% lazy) === */
 .escola-eixos-pills {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -1224,7 +1224,7 @@
   margin: 0 0 6px;
 }
 
-/* Rede de 145 cidades & 18 territórios (aba Rede) */
+/* Rede estadual de cidades & 18 territórios (aba Rede) */
 .escola-vazio {
   margin: 8px 0;
   padding: 10px 12px;

@@ -215,7 +215,7 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
         it.s || '',
         it.p || '',
         it.l || '',
-        it.escopo || 'municipio',
+        it.escopo || '',
         it.recorte || '',
         it.cr || '',
         linkSeguro(it.u) ? it.u : '',

@@ -93,11 +93,7 @@ test('13b (guarda 1): contagens de rede-parana, eixos-escola e acervo-academico 
 test('13b (guarda 2): proíbe números escritos à mão de obras/trabalhos e "145 cidades" em código, templates e fontes', () => {
   // Exceções datadas do estado inicial (15/12/2026) — só podem diminuir até zerarem nos PRs M2–M8.
   const EXCECOES_NUMEROS_MANUAIS = {
-    'index.html': { max: 1, data: '2026-12-15', motivo: 'L281 Para a Escola (2117 estudos) — removida no PR M2' },
     'README.md': { max: 1, data: '2026-12-15', motivo: 'L21 2.116 registros — atualizada nos PRs M4/M8' },
-    'src/data/fontes.json': { max: 3, data: '2026-12-15', motivo: 'L69/L71 1199, 1328 e 145 cidades — removidos no PR M2' },
-    'src/styles/modais.css': { max: 1, data: '2026-12-15', motivo: 'L1227 comentário Rede de 145 cidades — removido no PR M2' },
-    'scripts/idiomas.mjs': { max: 2, data: '2026-12-15', motivo: 'L48/L117 strings mortas 2,100/2.100 — removidas no PR M2' },
   };
 
   const RE_NUM_MANUAL =
@@ -127,7 +123,7 @@ test('13b (guarda 3): proíbe rótulos "referências universitárias" / "trabalh
     'scripts/dados-abertos.mjs': { max: 2, data: '2026-12-15', motivo: 'referências acadêmicas — PR M6c' },
     'scripts/edicao.mjs': { max: 1, data: '2026-12-15', motivo: 'llms.txt referências acadêmicas — PR M6c' },
     'scripts/hubs.mjs': { max: 10, data: '2026-12-15', motivo: 'hubs cidades/escola/sobre — PR M6c' },
-    'scripts/idiomas.mjs': { max: 7, data: '2026-12-15', motivo: 'EN/ES academic references e estudios universitarios — PRs M2/M6c' },
+    'scripts/idiomas.mjs': { max: 5, data: '2026-12-15', motivo: 'EN/ES academic references e estudios universitarios — PR M6c' },
     'scripts/seo-jsonld.mjs': { max: 2, data: '2026-12-15', motivo: 'JSON-LD EN/ES — PR M6c' },
   };
 
@@ -152,13 +148,8 @@ test('13b (guarda 3): proíbe rótulos "referências universitárias" / "trabalh
 });
 
 test('13b (guarda 4): proíbe "fps" sem medição em texto público e nota caduca "a ser implementado em 2025"', () => {
-  // Exceções datadas (15/12/2026) — zeradas no PR M2.
-  const EXCECOES_FPS_E_2025 = {
-    'README.md': { max: 1, data: '2026-12-15', motivo: 'L25 60 fps em GPU — PR M2' },
-    'src/data/fontes.json': { max: 2, data: '2026-12-15', motivo: 'L31 60 fps + L78 2025 — PR M2' },
-    'src/components/PortfolioComturModal.ts': { max: 1, data: '2026-12-15', motivo: 'L205 60 fps em GPU — PR M2' },
-    'src/data/rede-parana.json': { max: 1, data: '2026-12-15', motivo: 'L58 a ser implementado em 2025 — PR M2' },
-  };
+  // Zerado no PR M2 (15/12/2026): nenhuma exceção permitida.
+  const EXCECOES_FPS_E_2025 = {};
 
   const RE_FPS_2025 = /\bfps\b|a\s+ser\s+implementado\s+em\s+2025/gi;
   const alvos = [

@@ -4,7 +4,7 @@
     "categoria": "material-parceria",
     "titulo": "Metodologia de Educação Patrimonial e Roteiros Culturais",
     "autoria": "Prof.ª Eliane Aparecida Candoti (parceira fundamental) · NCS · Simprax",
-    "descricao": "Matriz metodológica nascida em Londrina (Conhecer Londrina Digital e Caminhos da Memória) e expandida para o Paraná como ferramenta educativa e cultural aberta: Simprax (tecnologia), NCS — Nossa Comunidade Sustentável (uso público gratuito e editais) e curadoria com fontes nomeadas, licenças livres conferidas e privacidade zero-cookie (LGPD). Papéis institucionais e termos escritos entre parceiros encontram-se em formalização.",
+    "descricao": "Matriz metodológica nascida em Londrina (Conhecer Londrina Digital e Caminhos da Memória) e expandida para o Paraná como ferramenta educativa e cultural aberta: Simprax (tecnologia), NCS — Nossa Comunidade Sustentável (uso público gratuito e editais) e curadoria com fontes nomeadas, licenças livres conferidas e privacidade zero-cookie (LGPD). Papéis institucionais e termos escritos entre Simprax e NCS encontram-se em formalização.",
     "url": "https://www.ncs.org.br"
   },
   {
@@ -28,7 +28,7 @@
     "categoria": "base-aberta",
     "titulo": "OpenStreetMap (ODbL) & OpenFreeMap Positron Vector Tiles",
     "autoria": "Contribuidores OpenStreetMap · OpenFreeMap",
-    "descricao": "Mapa vetorial interativo de alta velocidade (60 fps em GPU), coordenadas conferidas via Nominatim/OSM e camada 2D automática com tiles públicos OpenStreetMap para dispositivos sem WebGL.",
+    "descricao": "Mapa vetorial interativo via MapLibre GL e OpenFreeMap, coordenadas conferidas via Nominatim/OSM e camada 2D automática com tiles públicos OpenStreetMap para dispositivos sem WebGL.",
     "url": "https://www.openstreetmap.org/copyright"
   },
   {
@@ -36,7 +36,7 @@
     "categoria": "referencia-cartografica",
     "titulo": "Hidrografia Principal do Paraná (Rios Iguaçu, Tibagi, Piquiri, Paraná, Paranapanema e Ivaí)",
     "autoria": "OpenStreetMap (ODbL) · Natural Earth 10m Rivers (Domínio Público)",
-    "descricao": "Camada vetorial leve e opcional (~12 KB) destacando os seis grandes rios que estruturam a geografia do Paraná — incluindo o curso completo do Rio Iguaçu da RMC até Foz.",
+    "descricao": "Camada vetorial leve e opcional (~11 KB) destacando os seis grandes rios que estruturam a geografia do Paraná — incluindo o curso completo do Rio Iguaçu da RMC até Foz.",
     "url": "https://www.naturalearthdata.com/"
   },
   {
@@ -44,7 +44,7 @@
     "categoria": "camada-satelite",
     "titulo": "Esri World Imagery & Sobreposição Vetorial OpenFreeMap (Visão de Satélite)",
     "autoria": "Esri, Maxar, Earthstar Geographics · OpenFreeMap",
-    "descricao": "Ortofotos de satélite ativáveis em um clique sobrepostas por rótulos vetoriais de rodovias, rios e cidades do OpenFreeMap.",
+    "descricao": "Ortofotos de satélite ativáveis pelo menu Mais opções do mapa, sobrepostas por rótulos vetoriais de rodovias, rios e cidades do OpenFreeMap.",
     "url": "https://www.esri.com/"
   },
   {
@@ -52,7 +52,7 @@
     "categoria": "base-aberta",
     "titulo": "Acervo Fotográfico de Licença Livre (159 fotografias WebP)",
     "autoria": "Autores individuais no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY e CC BY-SA)",
-    "descricao": "As 159 fotografias do guia vêm do Wikimedia Commons, com autor, licença, data padronizada e link direto à página original (padrão TASL). A conferência das legendas e das licenças é contínua: em 12/12/2026 uma foto saiu do acervo por trazer aviso de direitos reservados na imagem e uma legenda foi corrigida. Viu algo errado? Use o formulário de correção.",
+    "descricao": "As 159 fotografias do guia vêm do Wikimedia Commons, com autor, licença, data padronizada e link direto à página original (padrão TASL). A conferência das legendas e das licenças é contínua: em 12/12/2026 uma foto saiu do acervo por trazer aviso de direitos reservados na imagem e uma legenda foi corrigida. Viu algo errado? Use o link 'Sugerir correção' por e-mail em qualquer ficha ou página de cidade.",
     "url": "https://commons.wikimedia.org/"
   },
   {
@@ -66,16 +66,16 @@
   {
     "id": "rede-academica-pr",
     "categoria": "bibliografia",
-    "titulo": "Levantamento de 1199 Trabalhos Catalogados (Universidades, INPI e arquivos públicos)",
-    "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), além de registros do INPI",
-    "descricao": "Levantamento de 1328 registros de pesquisa e recortes catalogados nas 145 cidades da rede e no recorte regional Oeste do Paraná: 1130 prontos para uso (511 texto-base + 619 leitura complementar), 13 prontos com ressalva de dados divergentes entre fontes e 185 marcados em conferência (cujos dados não são publicados como fato). Londrina tem base própria no Te Amo Londrina. Acessíveis diretamente na aba \"Para a escola\"."
+    "titulo": "Acervo de Referências Catalogadas para a Escola (Universidades, IBGE, INPI e Fontes Públicas)",
+    "autoria": "Universidades públicas e privadas do Paraná (incluindo UEL, UEM, UEPG, UNICENTRO, UNIOESTE, UENP, UNESPAR, UFPR, UTFPR, UNILA, UFFS, IFPR e PUCPR) e de outros estados (como Unesp, USP, Unicamp, UFSC, UDESC, UFRGS, UFMS), institutos científicos, IBGE, INPI, órgãos públicos, normas legais e imprensa local",
+    "descricao": "Catálogo de referências que fundamentam as páginas das cidades da rede e os 9 eixos escolares, reunindo pesquisas universitárias e de institutos científicos junto a dados oficiais do IBGE, registros do INPI, documentos de órgãos públicos, normas legais, notícias e publicações editoriais. Os totais atualizados de obras distintas e vínculos por cidade são gerados automaticamente em /escola/ e /dados/. Londrina mantém base municipal própria no Te Amo Londrina."
   },
   {
     "id": "territorios-turismo-pr",
     "categoria": "bibliografia",
     "titulo": "Territórios do Turismo do Paraná (Decreto Estadual nº 10.256/2025)",
     "autoria": "Secretaria de Estado do Turismo do Paraná (SETU)",
-    "descricao": "Página oficial que estabelece 18 territórios turísticos e lista os municípios de cada um; base da aba Rede & Territórios. O Sul do Paraná aparece como território a ser implementado em 2025. Consultada em 11/12/2026.",
+    "descricao": "Página oficial que lista os 18 territórios turísticos (Decreto Estadual nº 10.256/2025) e os municípios de cada um; base da aba Rede & Territórios. O Sul do Paraná consta na lista sem registro público posterior sobre implantação. Consultada em 15/12/2026.",
     "url": "https://www.turismo.pr.gov.br/Pagina/Territorios-do-Turismo-do-Parana"
   },
   {

@@ -202,7 +202,7 @@ export class PortfolioComturModal {
             <article class="parceiro-card">
               <span class="parceiro-tag">Tecnologia &amp; Cartografia Aberta</span>
               <h4>Simprax</h4>
-              <p>Plataforma tecnológica (razão social <em>CS Hub Tecnologia de Validação Ltda.</em> — forma jurídica em atualização), motor cartográfico vetorial 60 fps em GPU (OpenStreetMap), visão de satélite com ruas e camada 2D automática.</p>
+              <p>Plataforma tecnológica (razão social <em>CS Hub Tecnologia de Validação Ltda.</em> — forma jurídica em atualização), motor cartográfico vetorial via MapLibre GL (OpenStreetMap), visão de satélite com ruas e camada 2D automática.</p>
               <a href="https://www.simprax.ai" target="_blank" rel="noopener noreferrer">simprax.ai ${uiIconSvg('external', 13)}</a>
             </article>
             <article class="parceiro-card">
