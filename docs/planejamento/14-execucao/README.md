@@ -60,7 +60,7 @@ Atualize a coluna "Estado" no mesmo PR que fechar a tarefa: `aberta`, `em PR #N`
 | T1.2 | Guarda no CI para a descrição de PR que mexe em `src/data/` | `.github/workflows/` | T1.1 | feita (#129) |
 | T1.3 | Descrição dos PRs #117, #118 e #119 por comentário | GitHub (comentário no próprio repositório) | T1.1 | feita (comentários em #117, #118 e #119) |
 | T1.4 | Conferência 1 em 3 das 43 pesquisas do P4b | `trabalho/qualidade/` | — | aberta |
-| T1.5 | Conferência 1 em 3 das 31 mudanças de nível da D12 | `trabalho/qualidade/` | — | aberta |
+| T1.5 | Conferência 1 em 3 das 31 mudanças de nível da D12 | `trabalho/qualidade/` | — | feita (#131) |
 | T2.1 | Medir principais por número de pesquisas próprias e travar no teste | `scripts/conferir-qualidade.mjs`, `tests/numeros.test.mjs` | — | feita (#130) |
 | T2.2 a T2.10 | Lotes L1 a L9 da segunda pesquisa | `src/data/eixos-escola.json`, `acervo-academico.json` | T2.1, T3.1 | aberta |
 | T3.1 | 37 pesquisas sem pertinência | `src/data/eixos-escola.json` | — | aberta |
