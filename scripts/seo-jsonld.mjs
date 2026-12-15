@@ -410,6 +410,45 @@ export function jsonLdPaginaSimples({ titulo, descricao, url, tipo = 'WebPage', 
   };
 }
 
+export function jsonLdDataset({ titulo, descricao, url, versao, licencaUrl, arquivos }) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      ...entidadesBase(),
+      {
+        '@type': 'Dataset',
+        '@id': `${url}#dataset`,
+        name: titulo,
+        description: normalizarDescricao(descricao),
+        url,
+        version: versao,
+        dateModified: versao,
+        inLanguage: 'pt-BR',
+        license: licencaUrl,
+        isAccessibleForFree: true,
+        creator: { '@id': SIMPRAX_ID },
+        publisher: { '@id': NCS_ID },
+        spatialCoverage: {
+          '@type': 'Place',
+          name: 'Paraná, Brasil',
+        },
+        distribution: (arquivos || []).map((arq) => ({
+          '@type': 'DataDownload',
+          name: arq.nome,
+          encodingFormat: arq.formato,
+          contentUrl: `${SITE_URL}${arq.caminho}`,
+          contentSize: `${(arq.bytes / 1024).toFixed(1)} KB`,
+        })),
+      },
+      breadcrumb([
+        ['NCS', NCS_URL],
+        ['Te Amo Paraná', SITE_URL + '/'],
+        ['Dados abertos', url],
+      ]),
+    ],
+  };
+}
+
 export function rodapeInstitucionalHtml(escuro = false) {
   const tag = escuro ? 'div' : 'footer';
   const cls = escuro ? 'rt-ncs-rodape' : 'hub-rodape';
@@ -417,6 +456,7 @@ export function rodapeInstitucionalHtml(escuro = false) {
     <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40), com metodologia editorial de Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
     <div class="hub-rodape-links">
       <a href="${BASE}/sobre/">Sobre o Atlas</a>
+      <a href="${BASE}/dados/">Dados abertos</a>
       <a href="${BASE}/quem-ajuda/">Quem ajuda</a>
       <a href="${BASE}/acessibilidade/">Acessibilidade</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030 (ODS)</a>
