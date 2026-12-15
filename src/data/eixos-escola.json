@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1969 obras (2200 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1970 obras (2201 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2200,
+    "vinculos": 2201,
     "vinculosRecorte": 4,
-    "obras": 1969,
-    "pronto": 1368,
+    "obras": 1970,
+    "pronto": 1369,
     "restricao": 10,
     "complementar": 613,
     "conferir": 209,
-    "priA": 999,
+    "priA": 1000,
     "nc": 226,
     "obrasPorSituacao": {
-      "pronto": 1294,
+      "pronto": 1295,
       "restricao": 10,
       "complementar": 483,
       "conferir": 182
     },
-    "obrasPriA": 937,
+    "obrasPriA": 938,
     "obrasNc": 203,
     "porTipo": {
-      "pesquisa": 1576,
+      "pesquisa": 1577,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -27903,9 +27903,10 @@
         "u": "https://oasisbr.ibict.br/vufind/Record/UNIFEI_5c7a604335a3628e484da5014738c73c",
         "nc": false,
         "tx": "O trabalho investigou a presença de Trypanosoma cruzi em triatomíneos e moradores de domicílios rurais em quatro municípios do Norte e Centro-Oeste do Paraná, após notificações feitas pelos moradores. As análises parasitológicas, sorológicas e moleculares em 27 insetos e cinco moradores indicaram que o único exemplar adulto de Panstrongylus geniculatus capturado no intradomicílio em Amaporã testou negativo.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "recorte": "Quatro municípios do Norte e Centro-Oeste do Paraná (incluindo Amaporã, Janiópolis e Paiçandu)"
       }
     ],
     "Guairaçá": [
@@ -29068,7 +29069,7 @@
         "tipo": "dado_oficial"
       },
       {
-        "cr": "Laiza Geovana Andreotti, Thalia Alves Ferreira, Gustavo Henrique Andrade da Cruz e Hélio Silveira (UEM). \"Análise da cobertura pedológica da cabeceira de drenagem do Córrego Água Suíça, município de Munhoz de Melo, Paraná, Brasil\". Geoingá: Revista do Programa de Pós-Graduação em Geografia (PGE/UEM), v. 15, n. 2, 2023.",
+        "cr": "Laiza Geovana Andreotti, Thalia Alves Ferreira, Gustavo Henrique Andrade da Cruz, Hélio Silveira e Francieli Sant'Ana Marcatto (UEM). \"Análise da cobertura pedológica da cabeceira de drenagem do Córrego Água Suíça, município de Munhoz de Melo, Paraná, Brasil\". Geoingá: Revista do Programa de Pós-Graduação em Geografia (PGE/UEM), v. 15, n. 2, p. 446-472, 2023.",
         "u": "https://doi.org/10.4025/geoinga.v15i2.68929",
         "s": "pronto",
         "tx": "Estudo pedológico e geomorfológico de Andreotti et al. (2023) na cabeceira de drenagem do Córrego Água Suíça, em Munhoz de Melo, analisa a sequência Latossolo–Argissolo–Planossolo e sua relação com o relevo e processos erosivos. Os resultados indicam concentração de erosão sobre Argissolo e Planossolo e recomendam ampliar a Área de Preservação Permanente além do raio mínimo de 50 metros da nascente para proteger solo e água.",
@@ -30118,7 +30119,7 @@
         "linha": "sabores-saberes",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
-        "cr": "Miyakawa, Vanessa Issuzu. Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico (2009). EMBRAPA.",
+        "cr": "Vanessa Issuzu Miyakawa, Antonio Carlos Faria dos Reis e Júlio Augusto Naylor Lisbôa (UEL). \"Aspectos epidemiológicos e clínicos da estefanofilariose em vacas leiteiras e comparação entre métodos de diagnóstico\". Pesquisa Veterinária Brasileira, v. 29, n. 11, p. 887-893, 2009.",
         "u": "https://doi.org/10.1590/s0100-736x2009001100004",
         "nc": true,
         "tx": "A pesquisa investigou aspectos epidemiológicos e clínicos da estefanofilariose, dermatite causada por nematódeo em bovinos, além de comparar os exames histopatológico e direto para diagnóstico. Entre janeiro de 2006 e agosto de 2008, o estudo acompanhou 58 vacas leiteiras de sete rebanhos nos municípios de Santana do Itararé (PR) e Itaberá (SP).",
@@ -30525,12 +30526,13 @@
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
         "cr": "Santos, Carolina Krzyzanoski dos. Empoderamento de mulheres através da revisão de planos diretores participativos de municípios com IDH baixo no estado do Paraná (2024). UEPG.",
-        "u": "https://oasisbr.ibict.br/vufind/Record/UEPG-25_0a89b6a905abe16a6ca4fe39be7aa369",
+        "u": "https://ri.uepg.br/handle/123456789/1542",
         "nc": false,
         "tx": "O estudo investiga o empoderamento de mulheres na construção de projetos de desenvolvimento por meio da revisão dos Planos Diretores Participativos em Cerro Azul e Doutor Ulysses, os dois municípios com menor IDH do Paraná. A pesquisa destaca a vulnerabilidade institucional local e evidencia que a precariedade de serviços públicos e equipamentos urbanos afeta mais diretamente as mulheres, associadas ao trabalho doméstico e de cuidado.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "recorte": "Municípios de Cerro Azul e Doutor Ulysses (Vale do Ribeira, PR)"
       },
       {
         "e": "Eixo 7",
@@ -30559,6 +30561,21 @@
         "tx": "Entre 1936 e 1988, a localidade figurou como o distrito de Varzeão no município de Cerro Azul, tendo cedido parte de seu território em 1943 para a criação de Sengés. Em novembro de 1990 foi emancipado como Vila Branca, sendo instalado em janeiro de 1993 já após a alteração legislativa de dezembro de 1992.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "memoria-negra",
+        "sublinha": "Comunidades quilombolas e etnobotânica",
+        "pt": "leitura de contexto — Doutor Ulysses (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Claudemira Vieira Gusmão Lopes. \"O conhecimento etnobotânico da comunidade quilombola do Varzeão, Dr. Ulysses (PR): no contexto do desenvolvimento rural sustentável\". Tese (Doutorado em Agronomia), Setor de Ciências Agrárias, Universidade Federal do Paraná (UFPR), 2010.",
+        "u": "https://acervodigital.ufpr.br/handle/1884/24247",
+        "nc": false,
+        "tx": "Tese de doutorado de Lopes (2010) na UFPR analisa o conhecimento etnobotânico da Comunidade Quilombola do Varzeão, em Doutor Ulysses (Vale do Ribeira), mediante consentimento prévio e trabalho de campo participativo. O levantamento identificou usos diversos de vegetais — com destaque para 85 espécies medicinais em 81 gêneros e 46 famílias botânicas — para diagnosticar potencialidades e desafios ao desenvolvimento rural sustentável local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Tijucas do Sul": [
