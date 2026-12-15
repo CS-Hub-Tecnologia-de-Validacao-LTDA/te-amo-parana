@@ -151,3 +151,24 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
     );
   }
 });
+
+test('Norte único (Frente 11, item 18): site e geradores sem narrativa superada de fases ou "10 maiores cidades"', () => {
+  const arquivosUi = [
+    'src/components/EscolaEixosModal.ts',
+    'src/components/PortfolioComturModal.ts',
+    'scripts/hubs.mjs',
+  ];
+  const proibidosNorte = [
+    /implanta[çc][ãa]o\s+por\s+fases/i,
+    /\bFase\s+[1-4]\b/,
+    /As\s+10\s+maiores\s+cidades\s+s[ãa]o\s+as\s+portas\s+de\s+entrada/i,
+    /r\.faseLabel/,
+  ];
+  for (const rel of arquivosUi) {
+    const txt = fs.readFileSync(path.join(root, rel), 'utf8');
+    for (const re of proibidosNorte) {
+      assert.doesNotMatch(txt, re, `Narrativa superada (${re}) encontrada em ${rel}`);
+    }
+  }
+});
+

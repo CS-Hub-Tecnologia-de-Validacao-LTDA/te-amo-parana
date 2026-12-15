@@ -86,7 +86,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       ? `O que estudar sobre ${cid.nome} (PR): ${estudos.length} referências acadêmicas no ${reg.nomeCurto}, território ${cid.territorio}.`
       : `O que ver e estudar em ${cid.nome} (PR): ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar' : 'lugares'} no ${reg.nomeCurto}, território ${cid.territorio}${estudos.length ? ` e ${estudos.length} referências acadêmicas` : ''}.`;
 
-    const papelLabel = cid.papel === 'porta' ? 'Porta de entrada' : cid.papel === 'trecho' ? 'Trecho conferido' : 'Parada da rede';
+    const papelLabel = cid.noMapa ? 'Mapa e pesquisas' : 'Entrada pelas pesquisas';
 
     const blocoLondrina = cid.nome === 'Londrina'
       ? `<section aria-label="Guias dedicados a Londrina">
@@ -176,7 +176,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
-        <span class="hub-selo">Eixo ${r.eixoNumero} · ${h(r.faseLabel)} · ${cidadesEixo.length} cidades · ${locaisEixo.length} lugares</span>
+        <span class="hub-selo">Eixo ${r.eixoNumero}${r.modoLeitura ? ' · Modo leitura' : ''} · ${cidadesEixo.length} cidades · ${locaisEixo.length} lugares</span>
         <h1>${h(r.nome)}</h1>
         <p class="hub-lead">${h(r.resumo)}</p>
         <div class="hub-acoes">

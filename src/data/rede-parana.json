@@ -7,9 +7,9 @@
     "cidadesNoMapa": 108
   },
   "papeis": {
-    "porta": "Porta de entrada: uma das 10 maiores cidades, com aeroporto ou rodoviária e hotéis; os roteiros dos eixos começam e terminam nelas.",
-    "trecho": "Trecho: cidade com fontes e pontos conferidos, ligada a um eixo e a uma linha temática.",
-    "parada": "Parada: cidade que entra em um roteiro de eixo, como leitura e acervo, até ter parceiro local e mais fontes."
+    "porta": "Cidade-polo regional com acervo de pesquisas e lugares conferidos no mapa.",
+    "trecho": "Cidade com pesquisas e lugares conferidos, ligada a um eixo e às linhas temáticas.",
+    "parada": "Cidade da rede que entra pelas pesquisas (nível principal ou segundo nível regional), com ou sem lugar no mapa."
   },
   "eixos": [
     {

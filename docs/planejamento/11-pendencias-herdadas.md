@@ -1,72 +1,78 @@
 # 11 · Pendências herdadas das rodadas anteriores
 
-Estado: aberta. Lista do que ficou para trás até 14/12/2026 e que não está coberto por outra frente.
+Estado: concluída em 14/12/2026 (PR #55 — todos os itens classificados com desfecho explícito e narrativa antiga removida do site).
 
 ## Objetivo
 
-Fechar ou registrar como "não dá" cada pendência, para que nenhuma fique esquecida.
+Fechar ou registrar como "não dá" cada pendência herdada até 14/12/2026 (incluindo os documentos da pasta do Drive de 11/12/2026), para que nenhuma fique esquecida.
 
 ## Critério de pronto
 
 Cada item abaixo tem um destes desfechos anotado ao lado: "no ar (PR #N)", "fora, por …" ou "movido para a frente …".
 
-## Lista
+## Lista com desfechos
 
 ### Cidades que já têm pesquisa e esperam só a decisão de entrar
 
-1. **Céu Azul e Barracão**: 2 trabalhos `pronto` cada; ficaram de fora por falta de lugar com ponto. Pelo critério novo da frente 01, entram pelas pesquisas. Primeira coisa da onda 2.
+1. **Céu Azul e Barracão**: 2 trabalhos `pronto` cada; ficaram de fora por falta de lugar com ponto. — **movido para a frente 01 (Onda 2, lote inicial)**.
 
 ### Lugares sem ponto confiável no OpenStreetMap
 
-Pesquisados, com fonte, mas sem ponto cujo nome bata com a fonte (regra 6). Tentar de novo a cada trimestre; se o OpenStreetMap ganhar o ponto, entram.
+Pesquisados, com fonte, mas sem ponto cujo nome bata com a fonte (regra 6). Reavaliados trimestralmente:
 
-2. Maripá: Portal Turístico.
-3. São Jorge do Ivaí: Museu Municipal.
-4. São Pedro do Ivaí: Bosque Municipal e Paróquia.
-5. Rancho Alegre: Igreja Matriz (a cidade ainda está fora da rede; ver onda 2).
-6. Céu Azul: Gruta Nossa Senhora de Lourdes.
-7. Barracão: Marco das Três Fronteiras, Igreja Histórica de São José, Gruta de Santa Emília de Rodat.
-8. Diamante do Norte: Parque Xibiu e Matriz São José.
-9. Candidatos de rodadas anteriores: museu de Palmas; monumento e Casa da Cultura de Irati; museu e Danziger Hof de Cambé; antiga prefeitura e Oratório de Almirante Tamandaré; área de lazer de Tomazina; capela de Fênix; museu de Pitanga; memorial de Dois Vizinhos; Santa Bárbara de Bituruna; Trópico de Arapongas; santuários de Ibaiti e de Jacarezinho.
+2. Maripá: Portal Turístico. — **movido para a frente 01 (passo 10, mapa depois — revisão trimestral OSM)**.
+3. São Jorge do Ivaí: Museu Municipal. — **movido para a frente 01 (passo 10, mapa depois — revisão trimestral OSM)**.
+4. São Pedro do Ivaí: Bosque Municipal e Paróquia. — **movido para a frente 01 (passo 10, mapa depois — revisão trimestral OSM)**.
+5. Rancho Alegre: Igreja Matriz. — **movido para a frente 01 (Onda 2 para pesquisas; passo 10 para mapa)**.
+6. Céu Azul: Gruta Nossa Senhora de Lourdes. — **movido para a frente 01 (passo 10, mapa depois — revisão trimestral OSM)**.
+7. Barracão: Marco das Três Fronteiras, Igreja Histórica de São José, Gruta de Santa Emília de Rodat. — **movido para a frente 01 (passo 10, mapa depois — revisão trimestral OSM)**.
+8. Diamante do Norte: Parque Xibiu e Matriz São José. — **movido para a frente 02 (passo 10, segundo lugar em cidades com 1 lugar — sujeito a ponto OSM)**.
+9. Candidatos de rodadas anteriores (museu de Palmas; monumento e Casa da Cultura de Irati; museu e Danziger Hof de Cambé; antiga prefeitura e Oratório de Almirante Tamandaré; área de lazer de Tomazina; capela de Fênix; museu de Pitanga; memorial de Dois Vizinhos; Santa Bárbara de Bituruna; Trópico de Arapongas; santuários de Ibaiti e de Jacarezinho). — **movido para a frente 02 (passo 10 / revisão trimestral OSM)**.
 
 ### Lugares que só entram como leitura
 
-10. Altônia, Lagoa Xambrê: perto de sítios arqueológicos; fica só como leitura (regra 7).
+10. Altônia, Lagoa Xambrê: perto de sítios arqueológicos; fica só como leitura (regra 7). — **fora do mapa, por proteção de sítios arqueológicos (regra 7); mantido apenas como leitura em Altônia**.
 
 ### Respostas de prefeituras e lugares
 
-11. Pedidos de endereço e acesso enviados em 14/12/2026 a Palmas, Piraquara, Loanda, Bituruna, Arapongas, Almirante Tamandaré e Ibaiti. Sem monitoramento ativo ("Apenas deixe registrado", Guilherme). Quando uma resposta chegar e o Guilherme pedir, aplicar como foi feito com o Museu do Milênio, o Parque da Serra da Baitaca, a Colônia Cecília, Jaguariaíva e o parque de Ibiporã.
-12. Cambé, Fênix e Irati sem e-mail público achado; Pitanga só com telefone. Vão para a frente 03.
+11. Pedidos de endereço e acesso enviados em 14/12/2026 a Palmas, Piraquara, Loanda, Bituruna, Arapongas, Almirante Tamandaré e Ibaiti (sem monitoramento ativo, conforme decisão do Guilherme). — **movido para a frente 03 (passo 12, registro de respostas quando houver retorno)**.
+12. Cambé, Fênix e Irati sem e-mail público achado; Pitanga só com telefone. — **movido para a frente 03 (passo 1, lista interna de contatos institucionais)**.
 
 ### Horários e acessibilidade
 
-13. Levantamento de horários e acessibilidade das fichas foi interrompido em 14/12/2026 e movido para o roteiro (frente 02, passo 11, e frente 04, passo 8).
+13. Levantamento de horários e acessibilidade das fichas interrompido em 14/12/2026. — **movido para a frente 02 (passo 11) e frente 04 (passo 8, estruturação de `acessibilidade`)**.
 
 ### Fotos
 
-14. Fotos do Museu Histórico de Londrina recebidas por link de transferência em 14/12/2026 (o link expira em 17/12/2026). Nas palavras do Guilherme: "a gente vai mexer com isso depois". Ele salva no Drive primeiro; depois, entram com o crédito do museu (frente 02, passo 12).
+14. Fotos do Museu Histórico de Londrina recebidas por link de transferência em 14/12/2026 (expira em 17/12/2026; Guilherme salva no Drive primeiro). — **movido para a frente 02 (passo 12, aguarda arquivamento no Drive pelo Guilherme)**.
 
 ### Medições que não puderam ser feitas
 
-15. Velocidade (PageSpeed sem cota em 14/12/2026): frente 10, passo 1.
-16. Portais que não abriram no comparativo: frente 10, passo 12.
+15. Velocidade (PageSpeed sem cota em 14/12/2026). — **movido para a frente 10 (passo 1, medição das 8 páginas-tipo)**.
+16. Portais que não abriram no comparativo (Turismo de Curitiba e Patrimônio Cultural do Paraná). — **movido para a frente 10 (passo 12, comparativo trimestral)**.
 
-### Documentos de pendência no Drive
+### Documentos de pendência no Drive (relidos em 14/12/2026, modo somente leitura — regra 19)
 
-17. Na pasta "Team Olondrina — Expansão Paraná" estão os documentos de pendências das rodadas de 11/12/2026 ("Pendências da rede de 79 cidades", "Pendências v2", "Roteiro de conferência"). Reler e trazer para esta lista o que ainda não foi feito. Não mexer nos documentos antigos (regra 19).
+17. Consolidação de *Pendências da rede de 79 cidades v2*, *00 Fechamento do Roteiro de Conferência* e *00 Controle de Pendências* (11/12/2026):
+    - **17a.** Datas históricas resolvidas (Santa Mariana — Lei nº 2/1947; Fênix — Villa Rica 1570/1589) e 6 coordenadas conferidas + 23 horários/status (incluindo Jaguariaíva Complexo Matarazzo, Ibiporã PEI e Quatro Barras PESB) — **no ar (incorporados nas rodadas anteriores até PR #46)**.
+    - **17b.** Divergência parcial de Arapoti (7 famílias holandesas diretas + 2 de outras colônias) — **movido para a frente 03 (confirmação com Museu Imigrante Holandês / CAPAL; mantido aviso na ficha)**.
+    - **17c.** 4 coordenadas ainda pendentes de ponto OSM (Memorial da Colônia Cecília em Palmeira, Santuário Bom Jesus da Pedra Fria em Jaguariaíva, Matriz de Santa Mariana, Matriz Senhor Bom Jesus em Mandirituba) — **movido para a frente 02 (passo 10, revisão OSM)**.
+    - **17d.** 5 contatos operacionais sem retorno na rodada de 11/12/2026 (Mamborê, São João do Ivaí, Umuarama, Toledo acessibilidade, Goioerê Parque Danilo Moura) e retorno da Paróquia N. Sra. do Porto (Morretes) — **movido para a frente 03 (passo 12)**.
+    - **17e.** 177 trabalhos em conferência (atualizados para 185 no acervo de 14/12/2026) — **movido para a frente 02 (passo 4 e revisões contínuas)**.
+    - **17f.** 4 fotos livres Wikimedia Commons já salvas na pasta do Drive (Cinturão Verde de Cianorte, Matriz São Pio X de Nova Londrina, Pescadores de Porto Rico, Erva-mate em Pitanga) — **movido para a frente 02 (passo 12, incorporação com TASL e WebP)**.
+    - **17g.** Artigo de Martins e Franciscon (norte do Paraná) como leitura regional para Arapongas — **movido para a frente 01b / frente 02 (reaproveitamento regional com trecho de prova)**.
+    - **17h.** Pontos 360° dos Eixos 8 e 9 (sem panorama aberto conferido) — **fora por ora, por inexistência de panorama aberto licenciado (mantidos na lista explícita `EIXOS_XR_PENDENTES` em `tests/integridade.test.mjs`)**.
+    - **17i.** Decisões antigas de "ordem por fase" — **fora, por superação pelo Norte único (14/12/2026, PR #52)**.
 
 ### Textos do site com a narrativa antiga
 
-18. Textos do site que ainda falam em implantação "por fases" de eixos ou nas "10 maiores cidades" como portas de entrada, o que contradiz o [Norte](../NORTE.md). Alinhar num PR de site, com o texto novo dizendo que a rede cresce por ondas de pesquisa e que cada município entra pelas próprias pesquisas ou pelas da região:
-    - `src/components/EscolaEixosModal.ts`, perto da linha 293 ("em implantação por fases", "Fase 1: Eixos 5 e 2; Fases 2 a 4") e da linha 677 ("As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases");
-    - `src/components/PortfolioComturModal.ts`, perto das linhas 188 e 189 ("Implantação por fases", "Fase 1 …");
-    - selo das páginas de eixo em `scripts/hubs.mjs` (linha 179, `faseLabel`), que vem de `src/data/regioes.json`; as cidades em `src/data/rede-parana.json` também têm o campo `fase` (e `papel`, como "trecho"), herdado da mesma narrativa. Decidir no PR se o campo sai dos dados ou só deixa de aparecer.
-    Critério: nenhuma página gerada e nenhum painel mostra "Fase 1" a "Fase 4" nem "10 maiores cidades"; os testes passam.
+18. Textos do site que falavam em implantação "por fases" (`Fase 1` a `Fase 4`) ou nas "10 maiores cidades" como portas de entrada (`EscolaEixosModal.ts`, `PortfolioComturModal.ts`, `scripts/hubs.mjs` e `papeis` de `rede-parana.json`). — **no ar (PR #55, com teste-guarda permanente em `tests/regras.test.mjs`)**.
 
 ## Riscos
 
-- Pendência repetida em duas frentes. Mitigação: cada item aponta para uma frente só.
+- Pendência repetida em duas frentes. Mitigação: cada item aponta para um único desfecho/frente.
 
 ## Como conferir
 
-- Esta lista sem item sem desfecho.
+- Nenhum item sem desfecho nesta lista.
+- `tests/regras.test.mjs` confirma ausência de "Fase 1"–"Fase 4", "implantação por fases" e "As 10 maiores cidades são as portas de entrada" nos componentes de UI e geradores.

@@ -107,7 +107,6 @@ interface DadosRedeParana {
 }
 
 const REDE = redeParanaRaw as unknown as DadosRedeParana;
-const ROTULO_PAPEL: Record<CidadeRede['papel'], string> = { porta: 'Porta de entrada', trecho: 'Trecho', parada: 'Parada' };
 
 function normalizarBusca(s: string): string {
   return s
@@ -290,7 +289,7 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, em implantação por fases. O mapa tem lugares nas <strong>${REDE.resumo.cidadesNoMapa} cidades e nos ${REDE.resumo.eixos} eixos</strong> (<strong>Fase 1:</strong> Eixos 5 e 2; <strong>Fases 2 a 4:</strong> Eixos 1, 7, 3 em modo leitura, 6 e 4). Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou visita virtual. As cidades que entraram por último começam com um lugar por cidade, com fonte e crédito à pesquisa.
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${REDE.resumo.cidades} cidades em ${DADOS.eixos.length} eixos</strong>, que cresce por ondas de pesquisa rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
           </p>
 
           <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">
@@ -303,8 +302,8 @@ export class EscolaEixosModal {
                 aria-pressed="${e.id === eixo.id}"
                 data-eixo-id="${escapeHtml(e.id)}"
               >
-                <span class="mono-inline">${escapeHtml(e.fase)}</span>
-                <strong>${escapeHtml(e.nome.replace(/^Eixo \d+ — /, `Eixo ${e.numero} · `))}</strong>
+                <span class="mono-inline">Eixo ${e.numero}</span>
+                <strong>${escapeHtml(e.nome.replace(/^Eixo \d+ — /, ''))}</strong>
               </button>`,
               )
               .join('')}
@@ -313,7 +312,7 @@ export class EscolaEixosModal {
           <article class="escola-sequencia-card">
             <div class="escola-seq-topo">
               <div>
-                <span class="slot-etiqueta">${escapeHtml(eixo.fase)} · ${escapeHtml(eixo.statusSequencia)}</span>
+                <span class="slot-etiqueta">Eixo ${eixo.numero} · ${escapeHtml(eixo.statusSequencia)}</span>
                 <h3>${escapeHtml(eixo.nome)}</h3>
                 ${eixo.cidades.length ? `<p class="escola-cidades-linha"><strong>Cidades do eixo no mapa:</strong> ${escapeHtml(eixo.cidades.join(' · '))}</p>` : ''}
                 ${cidadesNovas.length ? `<p class="escola-cidades-linha"><strong>Cidades novas da rede (acervo; ainda sem lugares no mapa):</strong> ${escapeHtml(cidadesNovas.join(' · '))}</p>` : ''}
@@ -666,20 +665,20 @@ export class EscolaEixosModal {
     const cartaoCidade = (c: CidadeRede) => `
       <li>
         <strong>${escapeHtml(c.nome)}</strong>
-        <span class="mono-inline">${escapeHtml(ROTULO_PAPEL[c.papel])} · ${escapeHtml(c.fase)}</span>
-        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'com lugares no mapa' : 'acervo; ainda sem lugares no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
+        <span class="mono-inline">${c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
+        <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : 'acervo de pesquisas; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} trabalhos` : ''}</small>
         ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver pesquisas</button>` : ''}
       </li>`;
 
     body.innerHTML = `
       <section class="comtur-secao">
         <p class="comtur-lead">
-          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. As 10 maiores cidades são as portas de entrada; as demais entram como trechos ou paradas, por fases. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+          A rede tem <strong>${REDE.resumo.cidades} cidades em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
-          <li>${escapeHtml(REDE.papeis.porta)}</li>
-          <li>${escapeHtml(REDE.papeis.trecho)}</li>
-          <li>${escapeHtml(REDE.papeis.parada)}</li>
+          <li><strong>Nível principal:</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
+          <li><strong>Segundo nível (pesquisa regional):</strong> município que entra pelas pesquisas sobre a região de que faz parte, com aviso claro na página até fechar pesquisas próprias.</li>
+          <li><strong>Lugares no mapa:</strong> extra adicionado com fonte oficial e ponto conferido no OpenStreetMap, sem condicionar a entrada da cidade na rede.</li>
         </ul>
       </section>
 
