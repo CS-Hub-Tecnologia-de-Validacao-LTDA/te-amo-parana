@@ -184,6 +184,7 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
     assert.ok(existsSync(path.join(outCsvDir, 'cidades-uma-pesquisa.csv')));
     assert.ok(existsSync(path.join(outCsvDir, 'pertinencia-candidatos.csv')));
     assert.ok(existsSync(path.join(outCsvDir, '08-cidades-regionais.csv')));
+    assert.ok(existsSync(path.join(outCsvDir, '09-principais-uma-pesquisa-lugar.csv')));
     const md = readFileSync(outMed, 'utf8');
     assert.ok(md.includes('Medição de Qualidade dos Dados · 2026-12-15'));
     assert.ok(md.includes('cidades-uma-pesquisa.csv'));
