@@ -89,6 +89,7 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   // 4. referencias.csv === eixos-escola vínculos (porCidade + porRecorte), coluna nivel_territorial e tipo válidas em 100%, preservação de nc: true
   const { header: headerRefs, rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
   assert.ok(headerRefs.includes('tipo'), 'Coluna tipo ausente em referencias.csv');
+  assert.ok(headerRefs.includes('pertinencia'), 'Coluna pertinencia ausente em referencias.csv');
   assert.ok(headerRefs.includes('nivel_territorial'), 'Coluna nivel_territorial ausente em referencias.csv');
   assert.ok(headerRefs.includes('sublinha'), 'Coluna sublinha ausente em referencias.csv');
   const totalEsperadoCsv = eixos.resumoContagens.vinculos + (eixos.resumoContagens.vinculosRecorte || 0);

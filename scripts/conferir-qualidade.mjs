@@ -3,15 +3,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { contarAcervo, ehIbge, itensDePorRecorte } from './onda/integrar.mjs';
+import {
+  RAIZ_SITE_PERMITIDA,
+  classificarLinkRuim,
+  contarAcervo,
+  detectarGeneroAdivinhado,
+  ehIbge,
+  itensDePorRecorte,
+} from './onda/integrar.mjs';
 import { ehPesquisaParaAula } from '../src/lib/tipoObra.ts';
 
-export const RAIZ_SITE_PERMITIDA = new Set([
-  'https://dostracos.wordpress.com',
-]);
-
-const RE_GENERO_ADIVINHADO =
-  /\b(a\s+mesma\s+autora|o\s+mesmo\s+autor|da\s+mesma\s+autora|do\s+mesmo\s+autor|a\s+autora|o\s+autor|da\s+autora|do\s+autor|pela\s+autora|pelo\s+autor|à\s+autora|ao\s+autor|a\s+pesquisadora|o\s+pesquisador|da\s+pesquisadora|do\s+pesquisador|pela\s+pesquisadora|pelo\s+pesquisador|as\s+autoras|das\s+autoras|pelas\s+autoras|às\s+autoras)\b/gi;
+export { RAIZ_SITE_PERMITIDA, classificarLinkRuim, detectarGeneroAdivinhado };
 
 const RE_ABERTURA_IBGE =
   /^\s*(?:(?:conforme|segundo|de\s+acordo\s+com)\s+[^,]{0,45}\bibge\b|(?:o\s+hist[oó]rico|a\s+ficha\s+hist[oó]rica|os\s+registros|o\s+levantamento\s+hist[oó]rico|os\s+dados\s+hist[oó]ricos)\s+do\s+ibge\b|(?:em\s+[^,]{2,45},\s+|no\s+plano\s+municipal,\s+|para\s+o\s+munic[ií]pio\s+especificamente,\s+)(?:o\s+hist[oó]rico\s+do\s+|o\s+)?ibge\b|a\s+forma[çc][ãa]o\s+hist[oó]rica\s+de\s+[^,]{2,45},\s+(?:registrada|documentada)\s+pelo\s+ibge\b)/i;
@@ -30,50 +32,6 @@ export function normalizarUrlBasica(u) {
   const s = String(u || '').trim();
   if (!s) return '';
   return s.replace(/#.*$/, '').replace(/\/+$/, '').toLowerCase();
-}
-
-export function classificarLinkRuim(u, us = '') {
-  const raw = String(u || '').trim();
-  if (!raw) {
-    if (/livro impresso,\s*sem vers[ãa]o aberta/i.test(String(us || ''))) return null;
-    return 'sem link';
-  }
-  const semHash = raw.replace(/#.*$/, '');
-  const semBarra = semHash.replace(/\/+$/, '');
-  if (/unicentro\.br\/ppgh\/dissertacoes(?:\/|$)/i.test(semHash)) {
-    return 'lista de dissertações, não o trabalho';
-  }
-  if (/museu\.sjp\.pr\.gov\.br\/publicacoes\/?$/i.test(semHash)) {
-    return 'lista de publicações, não o trabalho';
-  }
-  if (/pge\.uem\.br\/(?:dissertacoes|teses)\/\d{4}(?:-\d+)?\/?$/i.test(semHash)) {
-    return 'lista do programa, não o trabalho';
-  }
-  if (/escavador\.com\/sobre\//i.test(semHash)) {
-    return 'perfil de pesquisador, não o trabalho';
-  }
-  if (/books\.google\./i.test(semHash)) {
-    return 'Google Livros';
-  }
-  if (
-    (/\/(?:search|busca)(?!\/(?:download|record)\b)\b/i.test(semHash) || /[?&](?:q|query|lookfor)=/i.test(semHash)) &&
-    !/\/search\/record\//i.test(semHash)
-  ) {
-    return 'página de busca';
-  }
-  if (/^https?:\/\/[^/]+$/i.test(semBarra) && !RAIZ_SITE_PERMITIDA.has(semBarra.toLowerCase())) {
-    return 'raiz do site, não o trabalho';
-  }
-  return null;
-}
-
-export function detectarGeneroAdivinhado(texto) {
-  const txt = String(texto || '');
-  const achados = [];
-  for (const m of txt.matchAll(RE_GENERO_ADIVINHADO)) {
-    achados.push(m[0]);
-  }
-  return achados;
 }
 
 const RE_AREA_TECNICA_CNPQ =
@@ -362,6 +320,13 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
 
   const acervo = ler('acervo-academico');
   const regioes = ler('regioes');
+  const distribuicaoLinhas = {};
+  for (const w of todosComRecorte) {
+    const id = w.linha || '(sem linha)';
+    if (!distribuicaoLinhas[id]) distribuicaoLinhas[id] = { total: 0, semSublinha: 0 };
+    distribuicaoLinhas[id].total++;
+    if (!w.sublinha) distribuicaoLinhas[id].semSublinha++;
+  }
   const camposLegados = {
     trabalhosComF: todosComRecorte.filter((w) => Object.hasOwn(w, 'f')).length,
     trabalhosComL: todosComRecorte.filter((w) => Object.hasOwn(w, 'l')).length,
@@ -439,6 +404,9 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       cidadesFinasSemReservaRegional,
       cidadesAulaNaoPesquisa,
       linhasDistintas: linhasDistintasSet.size,
+      distribuicaoLinhas,
+      patrimonioFeTotal: distribuicaoLinhas['patrimonio-fe']?.total || 0,
+      patrimonioFeSemSublinha: distribuicaoLinhas['patrimonio-fe']?.semSublinha || 0,
       pertinenciaCandidatos: listaPertinencia.length,
       pertinenciaCandidatosFinas,
       pertinenciaPendentes,
@@ -491,7 +459,7 @@ export function executarConferenciaQualidade({
       `| Municípios principais com só 1 \`pesquisa\` \`pronto\` (qualquer escopo / sem reserva regional) | **${resumo.cidadesPrincipaisUmaPesquisa}** (**${resumo.cidadesFinasSemReservaRegional}** sem reserva) |`,
       `| Cidades principais com ≤ 1 trabalho \`pronto\` próprio não-IBGE (Lista 01 / \`cidades-uma-pesquisa.csv\`) | **${resumo.cidadesFinas}** (**${resumo.cidadesPrincipaisUmaPesquisaPropria}** por \`tipo=pesquisa\`) |`,
       `| Candidatos técnicos para triagem de pertinência D13 (\`pertinencia-candidatos.csv\`) | **${resumo.pertinenciaCandidatos}** vínculos (**${resumo.pertinenciaCandidatosFinas}** cidades finas; ${resumo.pertinenciaPendentes} sem \`pertinencia\`) |`,
-      `| Valores distintos de linha temática no acervo | **${resumo.linhasDistintas}** |`,
+      `| Valores distintos de linha temática no acervo (\`patrimonio-fe\` total / sem \`sublinha\`) | **${resumo.linhasDistintas}** (${resumo.patrimonioFeTotal} / ${resumo.patrimonioFeSemSublinha}) |`,
       `| Trabalhos \`pronto\` sem \`escopo\` — não-IBGE / IBGE (Lista 02a) | **${resumo.prontosSemEscopoNaoIbge}** / ${resumo.prontosSemEscopoIbge} |`,
       `| \`pronto\` com \`escopo: municipio\` sem citar município em \`cr\`/\`pt\` (Lista 02b) | **${resumo.escopoMunicipalSuspeito}** |`,
       `| Vínculos em URL usada em ≥ 3 cidades (Lista 02c) | **${resumo.mesmoLink3MaisCidades}** |`,
