@@ -204,6 +204,11 @@ export function normalizarTrabalho(raw, eixoNumero) {
   const escopo = raw.escopo === 'regiao' ? 'regiao' : raw.escopo === 'municipio' ? 'municipio' : undefined;
   const recorte = typeof raw.recorte === 'string' && raw.recorte.trim() ? raw.recorte.trim() : undefined;
   const tipo = typeof raw.tipo === 'string' && raw.tipo.trim() ? raw.tipo.trim() : undefined;
+  const pertinencia =
+    raw.pertinencia === 'lugar' ? 'lugar' : raw.pertinencia === 'coleta' ? 'coleta' : undefined;
+  if (raw.pertinencia !== undefined && raw.pertinencia !== '' && !pertinencia) {
+    erros.push(`pertinencia inválida: ${raw.pertinencia}`);
+  }
 
   if (!ESTADOS_VALIDOS.has(s)) erros.push(`estado inválido: ${s}`);
   if (!PRIORIDADES_VALIDAS.has(p)) erros.push(`prioridade inválida: ${p}`);
@@ -259,6 +264,7 @@ export function normalizarTrabalho(raw, eixoNumero) {
   if (escopo) item.escopo = escopo;
   if (recorte) item.recorte = recorte;
   if (tipo) item.tipo = tipo;
+  if (pertinencia) item.pertinencia = pertinencia;
 
   return { ok: true, item, prova: typeof raw.prova === 'string' ? raw.prova.trim() : '' };
 }
