@@ -94,3 +94,18 @@ test('H3: hrefBuscaSeguro rejeita esquemas externos/relativos e safeReplaceState
     else Object.defineProperty(globalThis, 'history', { configurable: true, value: histAntigo });
   }
 });
+
+test('H4: gerarIndiceBusca particiona deterministicamente abaixo do teto de 300 KB gz quando ultrapassa limiteGzipBytes', () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'te-amo-busca-split-'));
+  try {
+    const info = gerarIndiceBusca({ ler, outDir: tmp, limiteGzipBytes: 1024 });
+    assert.equal(info.particionado, true);
+    const core = JSON.parse(fs.readFileSync(path.join(tmp, 'busca.json'), 'utf8'));
+    const trab = JSON.parse(fs.readFileSync(path.join(tmp, 'busca-trabalhos.json'), 'utf8'));
+    assert.equal(core.particionado, true);
+    assert.equal(core.trabalhosUrl, '/te-amo-parana/busca-trabalhos.json');
+    assert.ok(trab.itens.length > 0 && core.itens.length + trab.itens.length === info.itens);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});

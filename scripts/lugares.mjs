@@ -39,11 +39,25 @@ export function preparar({ ler, lugares, fotos, ld }) {
   const irmas = new Map(Object.entries(ler('atlas-irmaos')).map(([pr, lo]) => ld ? [lo, pr] : [pr, lo]));
   const rotas = new Map(ler('roteiros').map(r => [r.id, r]));
   const passeios = ler('passeios').map(x => ({ ...x, ...rotas.get(x.id) }));
+  const fotosPorEspaco = new Map();
+  for (const f of fotos.values()) {
+    let listaF = fotosPorEspaco.get(f.espaco);
+    if (!listaF) { listaF = []; fotosPorEspaco.set(f.espaco, listaF); }
+    listaF.push(f);
+  }
+  const passeiosPorParada = new Map();
+  for (const p of passeios) {
+    for (const pid of p.paradas || []) {
+      let listaP = passeiosPorParada.get(pid);
+      if (!listaP) { listaP = []; passeiosPorParada.set(pid, listaP); }
+      listaP.push(p);
+    }
+  }
   for (const id of Object.keys(notas)) assert(lugares.has(id), id);
   return [...lugares.values()].map((a, i) => {
     const { id, categoria } = a;
     const d = ld ? a : extras[id];
-    const fotosAqui = [...fotos.values()].filter(f => f.espaco === id);
+    const fotosAqui = [...(fotosPorEspaco.get(id) || [])];
     const principal = id === 'aterro-igapo' ? 'lago-igapo-entardecer-2026-prado' : a.fotoPrincipal;
     fotosAqui.sort((x, y) => Number(y.id === principal) - Number(x.id === principal));
     assert.equal(fotosAqui[0]?.id, principal, id);
@@ -51,7 +65,7 @@ export function preparar({ ler, lugares, fotos, ld }) {
     const estudo = leitura(a);
     const xy = estudo ? null : posicao(a.coords, ld).map(Math.round);
     if (xy) assert(xy[0] >= 0 && xy[0] <= 600 && xy[1] >= 0 && xy[1] <= 450, id);
-    const rotasAqui = passeios.filter(r => r.paradas.includes(id) && (!estudo || r.somenteLeitura));
+    const rotasAqui = (passeiosPorParada.get(id) || []).filter(r => !estudo || r.somenteLeitura);
     return {
       a, d, id, estudo, xy, rotasAqui, fotosAqui, irma: irmas.get(id), memoria: memoriaDaFicha(id),
       nota: notas[id], regiao: regiao.get(a.regiao), categoria: categorias.get(categoria), numero: String(i + 1).padStart(3, '0'),
@@ -62,7 +76,7 @@ export function preparar({ ler, lugares, fotos, ld }) {
 
 export async function lugaresDaEdicao(ctx) {
   const { ler, local, ld, publicar, h } = ctx;
-  const lista = preparar(ctx);
+  const lista = ctx.preparados || preparar(ctx);
   const odsMapa = new Map(ler('ods').map(o => [o.codigo, o]));
   const sigla = ld ? 'LD' : 'PR', irma = ld ? 'Paraná' : 'Londrina';
   const baseIrma = IRMA_URL;

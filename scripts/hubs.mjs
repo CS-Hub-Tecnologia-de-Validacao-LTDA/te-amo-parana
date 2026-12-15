@@ -95,15 +95,40 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   const ibgePorNome = new Map(municipios.map(m => [m.nome, m.id]));
   const municipioPorNome = new Map(municipios.map(m => [m.nome, m]));
 
-  // 1. 145 Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
+  // Índices pré-computados O(N) para eliminar scans O(N^2) no loop das 381 cidades
+  const atrativosPorCidade = new Map();
+  for (const a of atrativos) {
+    let arr = atrativosPorCidade.get(a.cidade);
+    if (!arr) { arr = []; atrativosPorCidade.set(a.cidade, arr); }
+    arr.push(a);
+  }
+  const rotasPorCidade = new Map();
+  for (const r of roteiros) {
+    for (const cNome of r.cidades || []) {
+      let arr = rotasPorCidade.get(cNome);
+      if (!arr) { arr = []; rotasPorCidade.set(cNome, arr); }
+      arr.push(r);
+    }
+  }
+  const cidadesPorTerritorio = new Map();
+  for (const c of redeParana.cidades) {
+    let arr = cidadesPorTerritorio.get(c.territorio);
+    if (!arr) { arr = []; cidadesPorTerritorio.set(c.territorio, arr); }
+    arr.push(c);
+  }
+  for (const arr of cidadesPorTerritorio.values()) {
+    arr.sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+  }
+
+  // 1. Hubs de Cidade (/cidade/<slug>/) — lugares + território SETU + eixo + roteiros + estudos universitários (não comercial)
   for (const cid of redeParana.cidades) {
     const slug = cidadeSlug(cid.nome);
     const reg = regiaoPorNumero.get(cid.eixo);
     const terrSlug = cidadeSlug(cid.territorio);
-    const locaisCidade = atrativos.filter(a => a.cidade === cid.nome);
+    const locaisCidade = atrativosPorCidade.get(cid.nome) || [];
     const locaisVisitaveis = locaisCidade.filter(a => !ehModoLeitura(a));
     const temVisita = locaisVisitaveis.length > 0;
-    const rotasCidade = roteiros.filter(r => r.cidades.includes(cid.nome));
+    const rotasCidade = rotasPorCidade.get(cid.nome) || [];
     const estudos = eixosEscola.porCidade[cid.nome] || [];
     const estudosPublicaveis = estudos.filter(i => i.s === 'pronto' || i.s === 'restricao');
     const ibge = ibgePorNome.get(cid.nome);
@@ -128,9 +153,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const lugarTurma = locaisCidade.find(a => !a.modoLeitura) || locaisCidade[0] || null;
     const estudoTurma = estudosPublicaveis[0] || null;
     const perguntaTurma = perguntaCidade || (eixoEscolaPorNumero.get(cid.eixo)?.perguntaNorteadora || '');
-    const vizinhasTerritorio = redeParana.cidades
-      .filter(c => c.territorio === cid.territorio && c.nome !== cid.nome)
-      .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    const vizinhasTerritorio = (cidadesPorTerritorio.get(cid.territorio) || [])
+      .filter(c => c.nome !== cid.nome);
     const descBase = regional
       ? `${cid.nome} (PR): o que as pesquisas sobre a região contam (${estudos.length} referências) no ${reg.nomeCurto}, território ${cid.territorio}.`
       : semLugar

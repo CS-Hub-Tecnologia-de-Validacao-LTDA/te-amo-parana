@@ -1,7 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { BASE, IRMA_URL, L2D_URL, NCS_URL, ORIGEM, SITE_URL } from '../src/lib/rotas.ts';
 
+let _descricaoSiteCache = null;
+
 function descricaoSiteDinamica() {
+  if (_descricaoSiteCache !== null) return _descricaoSiteCache;
   try {
     const atr = JSON.parse(readFileSync('src/data/atrativos.json', 'utf8'));
     const rot = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
@@ -9,9 +12,11 @@ function descricaoSiteDinamica() {
     const rede = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
     const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
     const cidadesMapa = new Set(atr.map((a) => a.cidade)).size;
-    return `Guia gratuito do Paraná: ${rede.cidades.length} cidades, ${atr.length} lugares em ${cidadesMapa} cidades, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
+    _descricaoSiteCache = `Guia gratuito do Paraná: ${rede.cidades.length} cidades, ${atr.length} lugares em ${cidadesMapa} cidades, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
+    return _descricaoSiteCache;
   } catch {
-    return 'Guia gratuito do Paraná com cidades, lugares, eixos territoriais, rotas, fotos abertas e trabalhos escolares. Produto Simprax cedido à NCS.';
+    _descricaoSiteCache = 'Guia gratuito do Paraná com cidades, lugares, eixos territoriais, rotas, fotos abertas e trabalhos escolares. Produto Simprax cedido à NCS.';
+    return _descricaoSiteCache;
   }
 }
 

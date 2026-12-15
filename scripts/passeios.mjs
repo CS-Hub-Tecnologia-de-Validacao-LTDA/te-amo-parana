@@ -31,15 +31,30 @@ function gravura(cafe) {
     <path d="M33 44v14m-7-7h14m159 55v18m-9-9h18M195 40v10m-5-5h10"/></g></svg>`;
 }
 
+const imgPasseioCache = new Map();
+const miniPasseioCache = new Map();
+
 async function miniatura(f, limite = 440) {
-  const img = await loadImage('public/' + f.arquivo);
-  const w = Math.min(limite, img.width), altura = Math.round(w * img.height / img.width);
-  const c = createCanvas(w, altura);
-  c.getContext('2d').drawImage(img, 0, 0, w, altura);
-  const dados = await c.encode('webp', 80);
-  const nome = '/previas/p-' + createHash('sha256').update(dados).digest('hex').slice(0, 14) + '.webp';
-  writeFileSync('dist' + nome, dados);
-  return BASE + nome;
+  const chave = `${f.arquivo}:${limite}`;
+  let prom = miniPasseioCache.get(chave);
+  if (prom) return prom;
+  prom = (async () => {
+    let imgProm = imgPasseioCache.get(f.arquivo);
+    if (!imgProm) {
+      imgProm = loadImage('public/' + f.arquivo);
+      imgPasseioCache.set(f.arquivo, imgProm);
+    }
+    const img = await imgProm;
+    const w = Math.min(limite, img.width), altura = Math.round(w * img.height / img.width);
+    const c = createCanvas(w, altura);
+    c.getContext('2d').drawImage(img, 0, 0, w, altura);
+    const dados = await c.encode('webp', 80);
+    const nome = '/previas/p-' + createHash('sha256').update(dados).digest('hex').slice(0, 14) + '.webp';
+    writeFileSync('dist' + nome, dados);
+    return BASE + nome;
+  })();
+  miniPasseioCache.set(chave, prom);
+  return prom;
 }
 
 export async function postal({ a, fotosAqui, nota }, h) {
@@ -57,7 +72,8 @@ export async function postal({ a, fotosAqui, nota }, h) {
 
 export async function passeios(ctx) {
   const { ler, h, fotos, lugares, publicar, ld, dominio, local } = ctx;
-  const fichas = new Map(preparar(ctx).map(t => [t.id, t]));
+  const listaPreparada = ctx.preparados || preparar(ctx);
+  const fichas = new Map(listaPreparada.map(t => [t.id, t]));
   const cidade = ld ? 'Paraná' : 'Londrina';
   const ponte = IRMA_URL;
   const rotas = new Map(ler('roteiros').map(r => [r.id, r]));

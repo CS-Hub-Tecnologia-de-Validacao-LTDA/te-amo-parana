@@ -163,11 +163,17 @@ export async function bussola(ctx, lista, gravuras) {
       <div class="bs-opcoes">${origens.map(entrada).join('')}</div>
     </section>${rodape}
   </main>`;
+  const lugaresPorCidade = new Map();
+  for (const item of lista) {
+    let arr = lugaresPorCidade.get(item.a.cidade);
+    if (!arr) { arr = []; lugaresPorCidade.set(item.a.cidade, arr); }
+    arr.push(item);
+  }
   const jsonLdIndice = jsonLdColecao({
     titulo: 'Bússola de viagem no Paraná',
     descricao,
     url: `${SITE_URL}/bussola/`,
-    itens: origens.filter(o => lista.some(t => !t.estudo && t.a.cidade === o.nome)).map(o => ({ nome: o.nome, url: `${SITE_URL}/bussola/${o.slug}/` })),
+    itens: origens.filter(o => (lugaresPorCidade.get(o.nome) || []).some(t => !t.estudo)).map(o => ({ nome: o.nome, url: `${SITE_URL}/bussola/${o.slug}/` })),
   });
   await publicar('bussola', '', 'Bússola de viagem', titulo, descricao, local, undefined, { html: indice, estilo, jsonLd: jsonLdIndice });
 
@@ -210,7 +216,7 @@ export async function bussola(ctx, lista, gravuras) {
     const opcoes = grupos.get(o);
     const [inicial, ...outras] = opcoes;
     const { t, rumo } = inicial.destaques[0];
-    const daCidade = ld ? [] : lista.filter(t => t.a.cidade === o.nome);
+    const daCidade = ld ? [] : (lugaresPorCidade.get(o.nome) || []);
     const temVisita = ld ? true : daCidade.some(t => !t.estudo);
     const html = `<main id="edicao" class="bussola" data-bussola="partida">
       <header class="bs-tinta">${cabeca}
@@ -243,12 +249,13 @@ export async function bussola(ctx, lista, gravuras) {
       url: `${SITE_URL}/bussola/${o.slug}/`,
       secaoPai: ['Bússola', `${SITE_URL}/bussola/`],
     });
-    // Proteção anti-doorway: municípios sem lugares locais visitáveis (!temVisita) recebem noindex, follow (continuam 100% navegáveis na UI)
+    // Proteção anti-doorway: municípios sem lugares locais visitáveis (!temVisita) recebem noindex, follow e imagem OG compartilhada
     await publicar('bussola', o.slug, 'Bússola  /  ' + local, nome, resumo, t.titulo + (ld ? '' : ' · ' + t.a.cidade), t.fotosAqui[0], {
       html,
       estilo,
       jsonLd,
       noindex: !temVisita,
+      ogCompartilhada: !temVisita,
     });
   }
 }
