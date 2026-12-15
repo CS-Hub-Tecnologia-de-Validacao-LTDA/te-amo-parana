@@ -18,7 +18,7 @@ Um arquivo por tarefa: `trabalho/qualidade/<AAAA-MM-DD>/leitura-claude-<tarefa>.
 | `cidade` | nome do município |
 | `titulo` | título da obra como está no site |
 | `fonte` | endereço onde a obra foi aberta |
-| `autoria` | `ok` ou o que está errado |
+| `autoria` | `ok` ou o que está errado; confere todas as pessoas autoras da fonte, não só a primeira |
 | `ano` | `ok` ou o certo |
 | `instituicao` | `ok` ou a certa |
 | `pertinencia` | `lugar`, `regiao` ou `tema`, como a leitura da obra mostrou |

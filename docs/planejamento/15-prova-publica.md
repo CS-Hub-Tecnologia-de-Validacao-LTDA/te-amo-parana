@@ -22,6 +22,16 @@ O que falta é prova. Hoje ninguém de fora consegue citar o site, conferir como
 10. **Licenças mistas.** Obras com restrição de uso (`nc`) convivem com o pacote CC BY 4.0. Se uma delas vazar para o pacote como se fosse livre, o projeto erra em público.
 11. **Uso de IA.** Revistas e repositórios pedem que o uso de IA seja declarado. O artigo e a página de metodologia precisam dizer como os agentes trabalharam e como foram conferidos.
 
+## Retificação de 15/12/2026, noite
+
+O Guilherme pediu para ver se o Norte ainda se sustenta depois do que entrou à tarde ("Dá uma olhada lá para ver se o norte que você colocou ainda se sustenta, ou se é necessário retificar"). Entraram o lote L5 (#150, 5 de 5 `confere`), a resposta do museu de Castro (#151) e as sublinhas dos eixos 5 a 9 (#153 a #156). A medição na main dá 377 cidades, 2.239 vínculos, 35 cidades finas e 7 links ruins.
+
+O Norte se mantém: prova antes de crescer, portão antes de mesclar, leitura humana no fim. O que muda é a ordem. A leitura da T4.5 (#152) achou o primeiro erro sistemático do acervo:
+
+12. **Coautores omitidos.** Três de quatro artigos lidos na fonte nessa leitura tinham coautores que o `cr` e a leitura da cidade não nomeiam (Leópolis, dois artigos; Sertaneja, um). O padrão sugere que a coleta guardou só o primeiro autor. No acervo, 523 obras têm link de periódico e 216 delas trazem uma só pessoa no crédito. Nem todas estão erradas, mas nenhuma pode ser dada como conferida até ser lida.
+
+Consequência: a frente nova T15.17 (coautoria completa) passa à frente dos lotes L6 a L9 e T4.6 a T4.9. Gerar lote novo com o mesmo defeito só aumenta a errata. A regra 4 e o modelo da leitura passam a dizer "todas as pessoas autoras".
+
 ## As escolhas do Guilherme em 15/12/2026
 
 | Decisão | Escolha | Nas palavras dele |

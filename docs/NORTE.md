@@ -28,6 +28,8 @@ Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o 
 
 Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): leitura do Claude em 5 fichas antes de mesclar cada lote (regra 25), página de como citar, versão datada dos dados, metadados de DOI prontos para o Guilherme publicar, erratas, rascunho do artigo de metodologia e, no fim, a leitura humana.
 
+Retificação de 15/12/2026, noite: a primeira leitura do portão nas leituras de cidade achou coautores omitidos em artigos. A coautoria completa (T15.17) passa à frente dos lotes novos; o resto do Norte fica como está.
+
 ## O que ainda é do Guilherme
 
 As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). No mesmo dia decidiu a D13: pesquisa de saúde, agrárias ou engenharia só conta como base da cidade quando fala da cidade (território, população ou ambiente), e não quando a cidade é só lugar de coleta; o critério está em [planejamento/13c-plano-avaliacao-15-12.md](planejamento/13c-plano-avaliacao-15-12.md), P3. Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).

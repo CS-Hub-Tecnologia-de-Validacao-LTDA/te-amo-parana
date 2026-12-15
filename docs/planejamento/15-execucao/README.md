@@ -6,6 +6,7 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 
 ## Ordem
 
+0. **Coautoria primeiro (retificação de 15/12, noite).** A T15.17 vem antes de qualquer lote novo de L6 a L9 ou T4.6 a T4.9. Motivo em [../15-prova-publica.md](../15-prova-publica.md), item 12.
 1. **P1 já vale.** Nenhum PR de T2.6 a T2.10 ou de T4.5 a T4.9 mescla sem a leitura da regra 25. Quem gera o lote (o Gemini) abre o PR e para. O Claude lê, registra o CSV no mesmo PR e só então o lote mescla. A guarda `leitura-claude` no CI barra o merge sem o arquivo.
 2. **P2 em paralelo**, porque não mexe nos mesmos arquivos de `src/data/` que os lotes, exceto `edicao.json`, que é novo.
 3. **P3** segue a ordem do plano 14.
@@ -26,14 +27,15 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 | T15.6 | Dicionário de dados | todas as colunas dos CSVs descritas | **já existia** em `dados/dicionario.md` (frente 07); a página `/dados/` aponta para ele |
 | T15.7 | Página `/errata/` com as correções já conhecidas | página no ar, ligada do rodapé, de `/dados/` e de `/como-citar/` | **feita (#147), 5 correções dos PRs #133 e #145** |
 | T15.8 | Teste de licença: obra `nc` nunca sai no pacote sem a marca | teste no CI | **já coberta** pelo teste da frente 07 (`nc: true` preservado em `referencias.csv`) |
-| T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | aberta |
-| T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | aberta |
+| T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | **L5 feito (#150)**; L6 a L9 esperam a T15.17 |
+| T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | **T4.5 devolvida (#152)**: coautores omitidos em Leópolis e Sertaneja; reabre depois da T15.17 |
 | T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | aberta |
 | T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | rascunho em `docs/artigo/metodologia-rascunho.md` (números de 15/12; pendências listadas no fim) |
 | T15.13 | Pacote da leitura humana | amostra de cerca de 60 fichas e roteiro em `docs/leitura-humana/` | espera P3 e P4 |
 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | aberta |
 | T15.15 | Piloto modo B | parecer de ética e termos | bloqueada D20 |
 | T15.16 | Turismo na Escola (SETU), IGRs, NREs | rascunhos revistos | bloqueada D11 |
+| T15.17 | Coautoria completa: ler na fonte as 216 obras de periódico com uma só pessoa no crédito, completar `cr` e leituras das cidades, trocar link de agregador pela obra, registrar na errata | lista das 216 com veredito em `trabalho/qualidade/`; correções por PR em lotes de até 30; nenhuma leitura de cidade nomeia só o primeiro autor de obra com coautores | **aberta, vem antes de L6 a L9 e T4.6 a T4.9** (retificação de 15/12, noite) |
 
 ## Bloqueios
 
