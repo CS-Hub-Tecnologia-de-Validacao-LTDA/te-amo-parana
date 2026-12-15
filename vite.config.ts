@@ -91,14 +91,27 @@ function otimizarPayloadsCliente(): Plugin {
           regrasPublicacao: unknown;
           linhasTematicas: unknown;
           eixos: Array<{ numero: number; cidades?: string[]; cidadesRede?: string[] }>;
-          porCidade?: Record<string, Array<{ l?: string; cr?: string }>>;
+          porCidade?: Record<string, Array<{ l?: string; linha?: string; cr?: string }>>;
+          porRecorte?: Record<string, { eixo?: number; cidadesCitadas?: string[]; itens?: Array<{ l?: string; linha?: string; cr?: string }> }>;
         };
         const porCidade = bruto.porCidade || {};
+        const porRecorte = bruto.porRecorte || {};
         const eixoMapa = obterEixoPorCidade();
         const cidadesContagem: Record<string, number> = {};
         const eixoPorCidade: Record<string, number> = {};
+        const recortesContagem: Record<string, number> = {};
+        const eixoPorRecorte: Record<string, number> = {};
         const linhasSet = new Set<string>();
         const anosSet = new Set<string>();
+
+        const coletarFacets = (lista: Array<{ l?: string; linha?: string; cr?: string }>) => {
+          for (const it of lista) {
+            const lin = it.linha || it.l;
+            if (lin) linhasSet.add(lin);
+            const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(it.cr || '');
+            if (m) anosSet.add(m[1]);
+          }
+        };
 
         for (const [cidade, lista] of Object.entries(porCidade)) {
           cidadesContagem[cidade] = lista.length;
@@ -107,14 +120,17 @@ function otimizarPayloadsCliente(): Plugin {
             const eixoContendo = bruto.eixos.find(
               (e) => e.cidades?.includes(cidade) || e.cidadesRede?.includes(cidade),
             );
-            num = eixoContendo?.numero || (/oeste/i.test(cidade) ? 6 : 1);
+            num = eixoContendo?.numero || 1;
           }
           eixoPorCidade[cidade] = num;
-          for (const it of lista) {
-            if (it.l) linhasSet.add(it.l);
-            const m = /\b(19\d{2}|20[0-2]\d)\b/.exec(it.cr || '');
-            if (m) anosSet.add(m[1]);
-          }
+          coletarFacets(lista);
+        }
+
+        for (const [recorte, dadosRec] of Object.entries(porRecorte)) {
+          const itens = Array.isArray(dadosRec?.itens) ? dadosRec.itens : [];
+          recortesContagem[recorte] = itens.length;
+          eixoPorRecorte[recorte] = dadosRec?.eixo || 6;
+          coletarFacets(itens);
         }
 
         const leve = {
@@ -125,9 +141,12 @@ function otimizarPayloadsCliente(): Plugin {
           eixos: bruto.eixos,
           cidadesContagem,
           eixoPorCidade,
+          recortesContagem,
+          eixoPorRecorte,
           todasLinhas: [...linhasSet].sort((a, b) => a.localeCompare(b, 'pt-BR')),
           todosAnos: [...anosSet].sort((a, b) => b.localeCompare(a)),
           porCidade: {},
+          porRecorte: {},
         };
         return { code: JSON.stringify(leve), map: null };
       }

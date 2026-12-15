@@ -88,7 +88,9 @@ test('Frente 10 (passo 2c): dividirEixosSeGrande particiona eixos-escola por eix
       for (const lista of Object.values(m)) soma += lista.length;
     }
     const orig = ler('eixos-escola');
-    const totalOrig = Object.values(orig.porCidade).reduce((s, l) => s + l.length, 0);
+    const totalOrig =
+      Object.values(orig.porCidade).reduce((s, l) => s + l.length, 0) +
+      Object.values(orig.porRecorte || {}).reduce((s, r) => s + (r.itens || []).length, 0);
     assert.equal(soma, totalOrig, 'Conservação 1:1 dos estudos nos 9 arquivos de eixo');
   } finally {
     rmSync(dir, { recursive: true, force: true });

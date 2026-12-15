@@ -10,7 +10,6 @@ export function resolverNumeroEixo(chave, eixoPorCidade, eixosLista = []) {
     (e) => e.cidades?.includes(chave) || e.cidadesRede?.includes(chave),
   );
   if (eixoContendo?.numero >= 1 && eixoContendo.numero <= 9) return eixoContendo.numero;
-  if (/oeste/i.test(chave)) return 6;
   return 1;
 }
 
@@ -27,6 +26,11 @@ export function dividirEixosSeGrande({ ler, outDir = 'dist', forcar = false }) {
   for (const [cidade, itens] of Object.entries(eixosEscola.porCidade || {})) {
     const n = resolverNumeroEixo(cidade, eixoPorCidade, eixosEscola.eixos);
     porEixo.get(n)[cidade] = itens;
+  }
+  for (const [recorte, dadosRec] of Object.entries(eixosEscola.porRecorte || {})) {
+    const itens = Array.isArray(dadosRec?.itens) ? dadosRec.itens : [];
+    const n = dadosRec?.eixo >= 1 && dadosRec.eixo <= 9 ? dadosRec.eixo : 6;
+    if (itens.length) porEixo.get(n)[recorte] = itens;
   }
   const dir = `${outDir}/dados/eixos`;
   mkdirSync(dir, { recursive: true });

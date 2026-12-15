@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { contarAcervo, ehIbge } from './onda/integrar.mjs';
+import { contarAcervo, ehIbge, itensDePorRecorte } from './onda/integrar.mjs';
 import { ehPesquisaParaAula } from '../src/lib/tipoObra.ts';
 
 export const RAIZ_SITE_PERMITIDA = new Set([
@@ -101,6 +101,8 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   const ler = (nome) => JSON.parse(fs.readFileSync(path.join(dataDir, `${nome}.json`), 'utf8'));
   const eixos = ler('eixos-escola');
   const porCidade = eixos.porCidade || {};
+  const porRecorte = eixos.porRecorte || {};
+  const itensRecorte = itensDePorRecorte(porRecorte);
   const rede = ler('rede-parana');
   const cidadesRede = rede.cidades || [];
   const leituras = ler('leituras-cidades');
@@ -244,6 +246,14 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       }
     });
   }
+  for (const [rec, dadosRec] of Object.entries(porRecorte)) {
+    (dadosRec?.itens || []).forEach((w, i) => {
+      const motivo = classificarLinkRuim(w.u);
+      if (motivo) {
+        lista03.push([rec, i, w.s, motivo, String(w.cr || '').slice(0, 180), w.u || '']);
+      }
+    });
+  }
 
   // 4. Gênero adivinhado (leituras-cidades.json + eixos-escola.json)
   const lista04 = [];
@@ -313,10 +323,11 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       return [c.nome, c.eixo, c.territorio, pm.length, mapaTurismo.has(c.nome) ? 'sim' : 'não'];
     });
 
-  // 9. Campos legados, obras/tipos, linhas distintas e triagem de pertinência (13c P1/P3/P6)
+  // 9. Campos legados, obras/tipos, linhas distintas e triagem de pertinência (13c P1/P3/P6/P8)
   const todosTrabalhos = Object.values(porCidade).flat();
-  const contagensAcervo = contarAcervo(porCidade);
-  const linhasDistintasSet = new Set(todosTrabalhos.map((w) => w.linha || w.l || '').filter(Boolean));
+  const todosComRecorte = [...todosTrabalhos, ...itensRecorte];
+  const contagensAcervo = contarAcervo(porCidade, porRecorte);
+  const linhasDistintasSet = new Set(todosComRecorte.map((w) => w.linha || w.l || '').filter(Boolean));
   const listaPertinencia = [];
   let pertinenciaPendentes = 0;
   for (const [cid, ws] of Object.entries(porCidade)) {
@@ -415,7 +426,8 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       cidadesRegionais: lista08.length,
       obras: contagensAcervo.obras,
       porTipo: contagensAcervo.porTipo,
-      vinculos: todosTrabalhos.length,
+      vinculos: contagensAcervo.vinculos,
+      vinculosRecorte: contagensAcervo.vinculosRecorte,
       cidadesPrincipaisMenosDe2TrabalhosPronto,
       cidadesPrincipaisUmaPesquisa,
       cidadesPrincipaisUmaPesquisaPropria: listaUmaPesquisa.length,
@@ -470,7 +482,7 @@ export function executarConferenciaQualidade({
       '|---|---:|',
       `| Cidades na rede (principais + regionais) | **${resumo.cidadesRede}** (${resumo.cidadesPrincipais} + ${resumo.cidadesRegionais}) |`,
       `| Referências distintas (obras) / \`tipo=pesquisa\` | **${resumo.obras}** (**${resumo.porTipo?.pesquisa ?? 0}** pesquisas) |`,
-      `| Vínculos obra×cidade em \`eixos-escola.json\` | **${resumo.vinculos}** |`,
+      `| Vínculos obra×cidade em \`eixos-escola.json\` | **${resumo.vinculos}** (${resumo.vinculosRecorte} em recortes regionais) |`,
       `| Municípios principais com < 2 trabalhos \`pronto\` (qualquer \`tipo\`) | **${resumo.cidadesPrincipaisMenosDe2TrabalhosPronto}** |`,
       `| Municípios principais com só 1 \`pesquisa\` \`pronto\` (qualquer escopo / sem reserva regional) | **${resumo.cidadesPrincipaisUmaPesquisa}** (**${resumo.cidadesFinasSemReservaRegional}** sem reserva) |`,
       `| Cidades principais com ≤ 1 trabalho \`pronto\` próprio não-IBGE (Lista 01 / \`cidades-uma-pesquisa.csv\`) | **${resumo.cidadesFinas}** (**${resumo.cidadesPrincipaisUmaPesquisaPropria}** por \`tipo=pesquisa\`) |`,

@@ -318,6 +318,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const semMapaEixo = cidadesSequenciaLeitura.filter(c => !c.noMapa);
     const seq = eixoEscolaPorNumero.get(r.eixoNumero);
     const rotasEixo = (seq?.rotasIds || []).map(id => roteiros.find(x => x.id === id)).filter(Boolean);
+    const recortesEixo = Object.entries(eixosEscola.porRecorte || {}).filter(([, rec]) => rec?.eixo === r.eixoNumero);
     const capa = locaisEixo.map(fotoPrincipal).find(Boolean) || fotos.get('pg-buraco-padre-cach');
     const url = `${SITE_URL}/eixo/${r.id}/`;
     const desc = `${r.resumo} Reúne ${locaisEixo.length} lugares em ${cidadesEixo.length} cidades do Paraná com sequência didática gratuita da NCS.`;
@@ -338,6 +339,16 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <p><strong>${h(seq.perguntaNorteadora)}</strong></p>
         <p>${h(seq.leisTransversais)}</p>
       </section>` : ''}
+      ${recortesEixo.length ? recortesEixo.map(([nomeRec, rec]) => `<section data-recorte-regional aria-label="Estudos de recorte regional: ${h(nomeRec)}">
+        <h2>Estudos de recorte regional — ${h(nomeRec)} (${(rec.itens || []).length})</h2>
+        <p>Referências supramunicipais organizadas à parte dos vínculos por cidade${rec.cidadesCitadas?.length ? ` (citam: ${h(rec.cidadesCitadas.join(', '))})` : ''}.</p>
+        <ul class="hub-lista">
+          ${(rec.itens || []).map(it => `<li>
+            <strong>${h(it.pt || it.linha || it.l)}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.s !== 'pronto' ? ` (${it.s === 'conferir' ? 'em conferência' : 'complementar'})` : ''}</strong>
+            <span>${it.s === 'pronto' && it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
+          </li>`).join('')}
+        </ul>
+      </section>`).join('') : ''}
       <section aria-label="Cidades do eixo">
         <h2>Cidades deste eixo (${cidadesEixo.length})</h2>
         <div class="hub-rodape-links">

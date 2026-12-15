@@ -17,7 +17,7 @@
 | Fichas com foto principal / total de fotos abertas | **122 / 159** | `src/data/fotos.json` |
 | Referências distintas (obras) | **1.882** (`1.189 pronto`, `13 restricao`, `507 complementar`, `173 conferir`; `856` pri A, `191` nc) | `src/data/eixos-escola.json` + `acervo-academico.json` |
 | Distribuição das 1.882 obras por `tipo` | **1.490** `pesquisa`, **313** `dado_oficial`, **42** `poder_publico`, **14** `noticia`, **12** `registro_inpi`, **9** `editorial_institucional`, **2** `norma` | `resumoContagens.porTipo` em `eixos-escola.json` |
-| Vínculos obra×cidade (linhas em `porCidade` e `referencias.csv`) | **2.116** (`1.276 pronto`, `13 restricao`, `629 complementar`, `198 conferir`; `918` pri A, `217` nc) | `src/data/eixos-escola.json` |
+| Vínculos obra×cidade (`porCidade`) + recortes (`porRecorte`) | **2.112** (`1.275 pronto`, `13 restricao`, `626 complementar`, `198 conferir`; `917` pri A, `214` nc) + **4** em recortes (`Oeste do Paraná`) | `src/data/eixos-escola.json` |
 | Rotas e passeios imprimíveis | **26** (`14 estaduais` + `12 regionais`) | `src/data/roteiros.json` + `passeios.json` |
 | Festas fixas anuais com fonte oficial | **318 festas em 165 cidades** | `src/data/festas.json` + `/festas/` |
 | Páginas traduzidas (`/en/` e `/es/`) | **112 páginas** (40 fichas + 14 rotas + capa + Sobre × 2) | `src/data/i18n/` + `scripts/idiomas.mjs` |
