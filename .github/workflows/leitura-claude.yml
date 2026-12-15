@@ -1,0 +1,63 @@
+name: Leitura antes de mesclar (Regra 25)
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: leitura-claude-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  leitura-claude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir leitura de 5 fichas para T2.6-T2.10 e T4.5-T4.9
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          node - <<'EOF2'
+          const { readdirSync, readFileSync, existsSync } = require('node:fs');
+          const titulo = String(process.env.PR_TITLE || '');
+          const m = titulo.match(/\bT(2\.(?:[6-9]|10)|4\.[5-9])\b/);
+          if (!m) {
+            console.log('Tarefa fora do portão da regra 25; nada a conferir.');
+            process.exit(0);
+          }
+          const tarefa = 't' + m[1].replace('.', '-');
+          const base = 'trabalho/qualidade';
+          const achados = [];
+          if (existsSync(base)) {
+            for (const dia of readdirSync(base)) {
+              const f = `${base}/${dia}/leitura-claude-${tarefa}.csv`;
+              if (existsSync(f)) achados.push(f);
+            }
+          }
+          if (achados.length === 0) {
+            console.error(`::error::Falta trabalho/qualidade/<data>/leitura-claude-${tarefa}.csv (regra 25).`);
+            process.exit(1);
+          }
+          const linhas = readFileSync(achados[achados.length - 1], 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim());
+          const cab = linhas[0].split(',');
+          const iv = cab.indexOf('veredito');
+          if (iv === -1) {
+            console.error('::error::O CSV de leitura não tem a coluna veredito.');
+            process.exit(1);
+          }
+          const vereditos = linhas.slice(1).map((l) => {
+            const cols = l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((c) => c.replace(/,$/, '').replace(/^"|"$/g, ''));
+            return cols[iv];
+          });
+          const confere = vereditos.filter((v) => v === 'confere').length;
+          const ruins = vereditos.filter((v) => v === 'corrigir' || v === 'retirar').length;
+          if (ruins > 0 || confere < 5) {
+            console.error(`::error::Leitura da ${tarefa.toUpperCase()}: ${confere} confere, ${ruins} com erro. O lote só mescla com 5 confere e nenhum erro (regra 25).`);
+            process.exit(1);
+          }
+          console.log(`Leitura da ${tarefa.toUpperCase()} registrada: ${confere} fichas confere.`);
+          EOF2
