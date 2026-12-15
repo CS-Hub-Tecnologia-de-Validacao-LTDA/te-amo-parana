@@ -5,6 +5,7 @@ import {
   DEFINICAO_PESQUISA_REGIONAL,
   DEFINICAO_PESQUISA_REGIONAL_EN,
   DEFINICAO_PESQUISA_REGIONAL_ES,
+  avisoSegundoNivelTexto,
 } from '../src/lib/segundoNivel.ts';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
@@ -177,12 +178,19 @@ test('hubs estaduais (381 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));
   assert.ok(existsSync('dist/busca.json'), 'Índice dist/busca.json deve ser gerado no build');
 
-  // Cidades no segundo nível (pesquisa regional) exibem aviso obrigatório e título próprio
+  // Cidades no segundo nível (pesquisa regional) exibem aviso único, factual (0 vs 1 própria) e sem duplicação da definição fixa (13c P7)
+  const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
   for (const c of redeParana.cidades.filter((x) => x.nivel === 'regional')) {
     const slug = c.nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
     const html = readFileSync(`dist/cidade/${slug}/index.html`, 'utf8');
+    const qtdProprias = (eixos.porCidade[c.nome] || []).filter(
+      (it) => (it.s === 'pronto' || it.s === 'restricao') && it.tipo === 'pesquisa' && it.escopo === 'municipio' && it.pertinencia !== 'coleta',
+    ).length;
+    const avisoEsperado = avisoSegundoNivelTexto(c.nome, qtdProprias);
     assert.ok(html.includes('a região nas pesquisas'), `Título regional ausente em ${c.nome}`);
-    assert.ok(html.includes(`Ainda não encontramos uma pesquisa feita só sobre ${c.nome}`), `Aviso regional ausente em ${c.nome}`);
+    assert.ok(html.includes(avisoEsperado), `Aviso regional factual ausente em ${c.nome} (qtdProprias=${qtdProprias})`);
+    assert.equal(html.split(avisoEsperado).length - 1, 1, `Aviso regional duplicado em ${c.nome}`);
+    assert.ok(!html.includes(DEFINICAO_PESQUISA_REGIONAL), `Definição fixa repetida junto ao aviso da cidade em ${c.nome} (P7)`);
   }
 
   // Frente 09: toda rota tem SVG de mapa estático + QR e toda cidade tem botão de impressão + QR

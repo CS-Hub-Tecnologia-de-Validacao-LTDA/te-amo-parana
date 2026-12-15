@@ -15,10 +15,10 @@ export const DEFINICAO_PESQUISA_REGIONAL =
   'Pesquisa regional: o município ainda não atingiu o mínimo de duas pesquisas próprias no acervo; a página reúne estudos sobre a região que o citam pelo nome.';
 
 export const DEFINICAO_PESQUISA_REGIONAL_EN =
-  'Regional research: this municipality has not yet reached two dedicated studies in our catalog; its page gathers regional studies that cite it by name.';
+  'Regional research: municipalities that have not yet reached two dedicated studies in our catalog; their pages gather regional studies that cite them by name.';
 
 export const DEFINICAO_PESQUISA_REGIONAL_ES =
-  'Investigación regional: el municipio aún no alcanza dos estudios propios en el acervo; la página reúne estudios regionales que lo citan por su nombre.';
+  'Investigación regional: municipios que aún no alcanzan dos estudios propios en el acervo; sus páginas reúnen estudios regionales que los citan por su nombre.';
 
 export function totalCidadesRede(resumo: ResumoRedeMinimo): number {
   return (resumo.cidades || 0) + (resumo.cidadesRegionais || 0);
@@ -40,10 +40,42 @@ export function tituloSecaoPesquisas(nome: string, regional: boolean): string {
     : `O que as pesquisas contam sobre ${nome}`;
 }
 
-export function avisoSegundoNivelTexto(nome: string): string {
+export function avisoSegundoNivelTexto(nome: string, qtdProprias = 0): string {
+  if (qtdProprias === 1) {
+    return (
+      `Ainda não atingimos o mínimo de duas pesquisas feitas só sobre ${nome}. ` +
+      `Os trabalhos abaixo reúnem o estudo próprio encontrado e pesquisas sobre a região de que ${nome} faz parte.`
+    );
+  }
   return (
     `Ainda não encontramos uma pesquisa feita só sobre ${nome}. ` +
     `Os trabalhos abaixo estudam a região de que ${nome} faz parte e citam o município.`
+  );
+}
+
+export function avisoSegundoNivelTextoEn(nome: string, qtdProprias = 0): string {
+  if (qtdProprias === 1) {
+    return (
+      `We have not yet reached two dedicated research studies on ${nome}. ` +
+      `The works below gather the dedicated study already found together with regional studies that cite the municipality.`
+    );
+  }
+  return (
+    `We have not yet found a dedicated research study solely about ${nome}. ` +
+    `The works below study the region of which ${nome} is part and cite the municipality.`
+  );
+}
+
+export function avisoSegundoNivelTextoEs(nome: string, qtdProprias = 0): string {
+  if (qtdProprias === 1) {
+    return (
+      `Aún no alcanzamos dos investigaciones dedicadas exclusivamente a ${nome}. ` +
+      `Los trabajos siguientes reúnen el estudio propio encontrado junto con investigaciones regionales que citan al municipio.`
+    );
+  }
+  return (
+    `Aún no encontramos una investigación hecha exclusivamente sobre ${nome}. ` +
+    `Los trabajos siguientes estudian la región de la que ${nome} forma parte y citan al municipio.`
   );
 }
 
