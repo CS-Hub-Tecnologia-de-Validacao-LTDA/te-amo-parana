@@ -1451,19 +1451,47 @@
   ],
   "Palmas": [
     {
+      "pt": "Pórtico dos tropeiros e Museu Histórico de Palmas (sem ponto no mapa)",
+      "cr": "Janete Chaves Carlin. Entre campos e florestas: transformações da paisagem no município de Palmas/PR (1950 a 1980) (2019). Universidade Federal da Fronteira Sul (UFFS), câmpus Chapecó, PPG em História.",
+      "u": "https://rd.uffs.edu.br/bitstream/prefix/3417/1/CARLIN.pdf",
+      "nc": false,
+      "tx": "Duas expedições, de Pedro Siqueira Cortes e de José Ferreira dos Santos, chegaram quase juntas; o padre Ponciano mediou a divisão, com o rio Caldeiras como limite. Cita as ruínas da sede da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Comunidades quilombolas e terreiros: o endereço não é publicado; visita só com acordo prévio. Propriedade particular: visita e fotos só com autorização."
+    },
+    {
+      "pt": "Comunidades quilombolas do Rocio (Palmas) (sem ponto no mapa)",
+      "cr": "Maria Isabel Cabral da Silva. A intergeracionalidade quilombola: o caso da comunidade Adelaide Maria Trindade Batista em Palmas - PR (2021). Universidade Estadual do Oeste do Paraná (Unioeste), câmpus Francisco Beltrão, PPG em Educação.",
+      "u": "https://tede.unioeste.br/handle/tede/5837",
+      "nc": true,
+      "tx": "A comunidade recebeu a certidão de autorreconhecimento da Fundação Cultural Palmares em 2007, quando se abriu o processo de titulação, ainda sem título do INCRA na época da pesquisa. Pela…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Comunidades quilombolas e terreiros: o endereço não é publicado; visita só com acordo prévio."
+    },
+    {
       "pt": "Campos de Palmas (ligação com Lapa e Guarapuava) (sem ponto no mapa)",
       "cr": "Almir Antonio de Souza. A invasão das terras Kaingang nos Campos de Palmas: o processo contra a liderança indígena Vitorino Condá (1839-44) (2014). Mediações (UEL), v. 19, n. 2, p. 43-61.",
       "u": "https://ojs.uel.br/revistas/uel/index.php/mediacoes/article/download/20697/15763/89162",
       "nc": false,
       "tx": "A partir de 1839 fazendeiros de Vila do Príncipe (Lapa), Palmeira e Curitibanos invadiram os campos, terra dos Kaingang de Vitorino Condá, entre os rios Chopim e Iguaçu; depois de brigas…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
     },
     {
       "pt": "Campos de Palmas (ligação com Guarapuava) (sem ponto no mapa)",
       "cr": "Almir Antonio de Souza. A Lei de Terras no Brasil Império e os índios do Planalto Meridional: a luta política e diplomática do Kaingang Vitorino Condá (1845-1870) (2015). Revista Brasileira de História (ANPUH), v. 35, n. 70, p. 109-130.",
-      "u": "https://old.scielo.br/pdf/rbh/v35n70/1806-9347-rbh-2015v35n70007.pdf",
+      "u": "https://www.scielo.br/j/rbh/a/JKJyRXswxRTkTsbdF39PMXq/?lang=pt",
       "nc": false,
-      "tx": "Os Kaingang de Condá, expulsos de Guarapuava, se refugiaram em Palmas e foram expulsos de novo; por volta de 1850 foram para perto do rio Chapecó. Os capitães Pedro de Siqueira Cortez (Palmas) e…",
+      "tx": "Os Kaingang de Condá, expulsos de Guarapuava, se refugiaram em Palmas e foram expulsos de novo; por volta de 1850 foram para perto do rio Chapecó. Os capitães Pedro de Siqueira Cortez (Palmas)…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
     },
     {
@@ -1472,7 +1500,29 @@
       "u": "https://rd.uffs.edu.br/handle/prefix/4685",
       "nc": false,
       "tx": "Vestígios arqueológicos mostram ocupação antiga; os ancestrais dos Kaingang (tradição Itararé-Taquara) são ligados a sítios de cerca de 2.000 anos. A Carta Régia de 1808 tratava a região como…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade."
+    },
+    {
+      "pt": "Estrada de Palmas (Palmas–União da Vitória–Palmeira)",
+      "cr": "Bruna Aldine Muller; André Paulo Castanha. Tropeirismo e educação: a escolarização no percurso da Estrada de Palmas-Palmeira (1854-1916) (2022). Oficina do Historiador (EDIPUCRS), v. 15, n. 1, e42444.",
+      "u": "https://revistaseletronicas.pucrs.br/index.php/oficinadohistoriador/article/download/42444/27616/193770",
+      "nc": false,
+      "tx": "No percurso regional da Estrada de Palmas-Palmeira (1854–1916), o artigo de Muller e Castanha relaciona tropeirismo e escolarização em Palmas: aberta em 1842 — quando a área ainda pertencia à…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Refúgio de Vida Silvestre dos Campos de Palmas",
+      "cr": "Brasil. Presidência da República; Ministério do Meio Ambiente. Decreto de 3 de abril de 2006 (cria o Refúgio de Vida Silvestre dos Campos de Palmas) e ficha da unidade no Cadastro Nacional de Unidades de Conservação (2006). Presidência da República; MMA/CNUC; ICMBio.",
+      "u": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/Dnn/Dnn10807.htm",
+      "nc": false,
+      "tx": "Unidade federal de proteção integral criada em 03/04/2006, com cerca de 16.582 ha em Palmas e General Carneiro, para proteger restos de estepe gramíneo-lenhosa (campos nativos) dentro da…",
+      "tipo": "norma",
+      "escopo": "regiao"
     }
   ],
   "Wenceslau Braz": [
@@ -2470,10 +2520,23 @@
   "Pato Bragado": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Felipe M. S. Morsoleto; Pedro R. Werneck; Humberto R. Macedo; Camila Dal Pisol; Jaqueline Vanelli; Sérgio Makrakis; Eduardo L. C. Ballester; Aldi Feiden. Sustainable planning geotechnologies for fish farming expansion in small municipalities: a case study of Pato Bragado/PR-Brazil. Latin American Journal of Aquatic Research, v. 52, n. 4, 2024.",
+      "u": "https://lajar.cl/index.php/rlajar/article/view/vol52-issue4-fulltext-3163",
+      "nc": false,
+      "tx": "O estudo aplica geotecnologias ao mapeamento das nove microbacias hidrográficas e do uso do solo de Pato Bragado, identificando 42,99% da área ocupada por soja e 190 viveiros escavados de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Tatiane Dinca. Desenvolvimento local: estudo dos municípios de Pato Bragado e São José das Palmeiras no Oeste paranaense (1945-2010) (2012). Universidade Estadual do Oeste do Paraná (UNIOESTE), Toledo, Programa de Pós-Graduação em Desenvolvimento Regional e Agronegócio, dissertação de mestrado.",
       "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f1f2b56a31cf2160b96c4014fd600eb9",
       "nc": true,
       "tx": "A pesquisa compara dois municípios vizinhos do Oeste com níveis diferentes de desenvolvimento. Segundo Dinca, Pato Bragado foi colonizado pela empresa Maripá, que valorizou a pequena…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "Trabalho comparativo com São José das Palmeiras. Ao usar a comparação em aula, evitar juízos sobre a origem regional ou étnica das famílias; o trabalho trata de modelos de colonização."
     },
     {
@@ -2482,7 +2545,29 @@
       "u": "https://tede.unioeste.br/handle/tede/4955",
       "nc": false,
       "tx": "A dissertação estuda as trocas do dia a dia entre Pato Bragado e Nueva Esperanza, no Paraguai. Segundo Kammer, depois da formação do reservatório de Itaipu, em 1982, o Rio Paraná deixou de…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar",
       "cu": "O trabalho descreve travessias sem controle formal dos dois países; tratar como tema de estudo, sem estimular travessias."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "IBGE. Pato Bragado (PR): histórico e formação administrativa. Instituto Brasileiro de Geografia e Estatística.",
+      "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/patobragado.pdf",
+      "nc": false,
+      "tx": "Ficha histórica e formação administrativa de Pato Bragado no IBGE, documentando a colonização madeireira na década de 1950 e a emancipação político-administrativa do município.",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Kátia Janaína Frichs Cotica. Destinação final de resíduos sólidos em propriedades rurais: estudo de caso do município de Pato Bragado-PR (2021). Universidade Estadual do Oeste do Paraná (UNIOESTE), Dissertação (Mestrado em Desenvolvimento Rural Sustentável).",
+      "u": "https://tede.unioeste.br/handle/tede/5588",
+      "nc": true,
+      "tx": "A dissertação investiga o descarte de resíduos sólidos nas propriedades rurais de Pato Bragado por meio de 106 entrevistas com moradores rurais (39), docentes da Escola Municipal Marechal…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Icaraíma": [
@@ -4521,21 +4606,39 @@
       "u": "https://tede.unioeste.br/handle/tede/7433",
       "nc": false,
       "tx": "A pesquisa investiga como a juventude do assentamento Celso Furtado, em Quedas do Iguaçu, reproduz princípios e práticas agroecológicas de forma desigual, marcada por avanços e fortes…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Uso apenas para leitura escolar e contextualização em sala de aula, sem visitação livre ao assentamento."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Ricardo Augusto Gorne Viani; Julio César Costa; Adriana de Fátima Rozza; Luis Vicente Brandolise Bufo; Marcelo Antonio Pinho Ferreira; Ana Cláudia Pereira de Oliveira. \"Caracterização florística e estrutural de remanescentes florestais de Quedas do Iguaçu, Sudoeste do Paraná\". Biota Neotropica, v. 11, n. 1, p. 115-128, 2011.",
+      "u": "https://doi.org/10.1590/s1676-06032011000100011",
+      "nc": true,
+      "tx": "O artigo caracteriza a flora e a estrutura de três remanescentes florestais de Quedas do Iguaçu, na bacia do rio Iguaçu, registrando 128 espécies na transição entre Floresta Estacional…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Plantio experimental de Araucaria angustifolia em Quedas do Iguaçu",
       "cr": "Pinto, Sueli Amalia De Andrade. Influencia da Dioicia no diâmetro e na altura de Araucaria angustifolia (Bert.)O. Ktze, e suas implicaçoes na formaçao de áreas de produçao de sementes na regiao de Quedas do Iguaçu - Estado do Paraná (2013). UFPR.",
       "u": "https://bdtd.ibict.br/vufind/Record/UFPR_175cb407ca326bd5e68759de27c53a84",
       "nc": false,
-      "tx": "Conduzida em um plantio já desbastado de 26 anos de Araucaria angustifolia em Quedas do Iguaçu destinado à produção de sementes, a pesquisa avaliou se o sexo das árvores influencia o…"
+      "tx": "Conduzida em um plantio já desbastado de 26 anos de Araucaria angustifolia em Quedas do Iguaçu destinado à produção de sementes, a pesquisa avaliou se o sexo das árvores influencia o…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "Antiga Colônia Jagoda (sede de Quedas do Iguaçu)",
       "cr": "IBGE. Quedas do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/quedasdoiguacu.pdf",
       "nc": false,
-      "tx": "Entre 1930 e 1932, um convênio com representantes do governo polonês levou a Companhia Mercantil Paranaense S/A a implantar a Colônia Jagoda às margens do rio Iguaçu, recebendo imigrantes…"
+      "tx": "Entre 1930 e 1932, um convênio com representantes do governo polonês levou a Companhia Mercantil Paranaense S/A a implantar a Colônia Jagoda às margens do rio Iguaçu, recebendo imigrantes…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Rio Branco do Sul": [
@@ -6233,14 +6336,29 @@
       "cr": "IBGE. Ourizona (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ourizona.pdf",
       "nc": false,
-      "tx": "O documento do IBGE relata que a área de Ourizona pertenceu à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947, tendo sua colonização efetivada a partir de 1948 com a venda de…"
+      "tx": "O documento do IBGE relata que a área de Ourizona pertenceu à Companhia de Melhoramentos Norte do Paraná entre 1945 e 1947, tendo sua colonização efetivada a partir de 1948 com a venda de…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Clóvis Fiirst; Edgar Pamplona; Vinícius Costa da Silva Zonatto; Moacir Manoel Rodrigues Junior; Nelson Hein. Evidências sobre a previsão orçamentária da receita pública nos municípios do estado do Paraná: um estudo com a aplicação do Modelo de Koyck. Estudos do CEPE, n. 47, p. 145-160, 2018.",
+      "u": "https://seer.unisc.br/index.php/cepe/article/download/12407/7562",
+      "nc": false,
+      "tx": "Artigo regional sobre finanças públicas municipais no Paraná (2002–2013) compara previsões orçamentárias locais ao modelo estatístico Koyck com dados do TCE-PR, analisando especificamente as…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Behlau, Franklin. Epidemiologia do cancro cítrico (Xanthomonas axonopodis pv. citri) em laranja 'Pêra' (Citrus sinensis) sob condições de controle químico e cultural (2006). USP.",
       "u": "https://bdtd.ibict.br/vufind/Record/USP_7c654e7dac726e9b4bf4ef08256045d4",
       "nc": false,
-      "tx": "A dissertação de Behlau (2006) foi instalada em um pomar citrícola no município de Ourizona, no noroeste do Paraná, para estudar o progresso em campo do cancro cítrico em laranja 'Pêra'. O…"
+      "tx": "A dissertação de Behlau (2006) foi instalada em um pomar citrícola no município de Ourizona, no noroeste do Paraná, para estudar o progresso em campo do cancro cítrico em laranja 'Pêra'. O…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     }
   ],
   "Paranacity": [
@@ -7912,28 +8030,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Mirador (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/mirador.pdf",
       "nc": false,
-      "tx": "Os primeiros moradores da região de Mirador chegaram por volta de 1951 atraídos pela fertilidade das terras para o café, contando em 1954 com casas comerciais de Eleutério Ghenon e Sney…"
+      "tx": "Os primeiros moradores da região de Mirador chegaram por volta de 1951 atraídos pela fertilidade das terras para o café, contando em 1954 com casas comerciais de Eleutério Ghenon e Sney…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Gobo, João Paulo Assis. VARIABILIDADE CLIMÁTICA EM EPISÓDIOS ENOS NA PRODUTIVIDADE DA CULTURA DA CANA-DE-AÇÚCAR (Saccharum spp.) NOS MUNICÍPIOS DE CAMBÉ E MIRADOR - PR (2021). ABCLIMA.",
+      "cr": "João Paulo Assis Gobo; Ivonete de Almeida Souza Domingues; Emerson Galvani; Cássio Arthur Wollmann. VARIABILIDADE CLIMÁTICA EM EPISÓDIOS ENOS NA PRODUTIVIDADE DA CULTURA DA CANA-DE-AÇÚCAR (Saccharum spp.) NOS MUNICÍPIOS DE CAMBÉ E MIRADOR - PR (2021). ABCLIMA.",
       "u": "https://ojs.ufgd.edu.br/rbclima/article/view/14082",
       "nc": false,
-      "tx": "A pesquisa analisou a variabilidade de chuvas e temperaturas em anos de episódios ENOS (El Niño, La Niña e Neutro) e seus efeitos sobre a produtividade da cana-de-açúcar em Cambé e Mirador-PR.…"
+      "tx": "A pesquisa analisou a variabilidade de chuvas e temperaturas em anos de episódios ENOS (El Niño, La Niña e Neutro) e seus efeitos sobre a produtividade da cana-de-açúcar em Cambé e Mirador-PR.…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Domingues, Ivonete de Almeida Souza. Variabilidade climática e sua influência na produtividade da cultura da cana-de-açúcar (Saccharum spp) na região norte e noroeste do Paraná (2010). USP.",
       "u": "https://bdtd.ibict.br/vufind/Record/USP_bb5f2d81f64d1ee9a84c3ba2c7215587",
       "nc": false,
-      "tx": "A tese estudou a relação entre variabilidade térmica e hídrica e a produtividade da cana-de-açúcar no norte e noroeste do Paraná, representados respectivamente pelos municípios de Cambé (solos…"
+      "tx": "A tese estudou a relação entre variabilidade térmica e hídrica e a produtividade da cana-de-açúcar no norte e noroeste do Paraná, representados respectivamente pelos municípios de Cambé (solos…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Brambilla, Marcos Aurélio. Analysis of the efficiency of sustainable development goal (SDG 15): Protecting terrestrial life in the municipalities of Paraná state (2023). UNIFESP.",
+      "cr": "Marcos Aurélio Brambilla; Thaise Moser Teixeira. Analysis of the efficiency of sustainable development goal (SDG 15): Protecting terrestrial life in the municipalities of Paraná state (2023). UNIFESP.",
       "u": "https://periodicos.unifesp.br/index.php/prometeica/article/view/15263",
       "nc": false,
-      "tx": "O artigo aplicou Análise Envoltória de Dados para medir a eficiência dos municípios paranaenses no atendimento ao ODS 15 (Vida Terrestre), relacionando o ICMS Ecológico ao percentual de áreas…"
+      "tx": "O artigo aplicou Análise Envoltória de Dados para medir a eficiência dos municípios paranaenses no atendimento ao ODS 15 (Vida Terrestre), relacionando o ICMS Ecológico ao percentual de áreas…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Paraíso do Norte": [
@@ -7965,29 +8094,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Paranapoema (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paranapoema.pdf",
       "nc": false,
-      "tx": "A área onde se situa a sede de Paranapoema pertencia à firma Irmãos Victorelli, tendo a Vila de Paranapoema sido fundada em 1952 por pioneiros como José Cordeiro de Souza, Justo Domingos…"
-    },
-    {
-      "pt": "Seringais em Paranapoema-PR",
-      "cr": "Maggiotto, Selma Regina. Potential carbon sequestration in rubber tree plantations in the northwestern region of the Paraná State, Brazil (2014). UNB.",
-      "u": "https://doi.org/10.4025/actasciagron.v36i2.17404",
-      "nc": false,
-      "tx": "Conduzido em seringais localizados em Paranapoema, no noroeste do Paraná, o estudo mediu a biomassa e o conteúdo de carbono até 60 cm de profundidade no solo em plantios de diferentes idades.…",
-      "pertinencia": "coleta"
+      "tx": "A área onde se situa a sede de Paranapoema pertencia à firma Irmãos Victorelli, tendo a Vila de Paranapoema sido fundada em 1952 por pioneiros como José Cordeiro de Souza, Justo Domingos…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Fazenda Guanabara (Paranapoema-PR)",
-      "cr": "Pereira, Jomar da Paes. Evaluation of Rubber Tree Clones Under Different Tapping Systems in Northwestern Paraná State, Brazil (2018). TECPAR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/TECPAR-1_4b78e90b8d443bd3944a195ed3a26ee3",
+      "cr": "Jomar da Paes Pereira; Alex Carneiro Leal; Andre Luiz Medeiros Ramos. Evaluation of Rubber Tree Clones Under Different Tapping Systems in Northwestern Paraná State, Brazil (2018). TECPAR.",
+      "u": "https://www.scielo.br/j/babt/a/5sZ3qYGGrgxBxKtL5BmP7XN/?lang=en",
       "nc": false,
-      "tx": "O experimento foi instalado na Fazenda Guanabara, no município de Paranapoema-PR, com o objetivo de ampliar a diversificação genética e a produção de borracha natural no noroeste paranaense.…"
+      "tx": "O experimento foi instalado na Fazenda Guanabara, no município de Paranapoema-PR, com o objetivo de ampliar a diversificação genética e a produção de borracha natural no noroeste paranaense.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Seringais em Paranapoema-PR",
+      "cr": "Selma Regina Maggiotto; Dalziza de Oliveira; Celso Jamil Marur; Sonia Maria Soares Stivari; Monique Leclerc; Claudia Wagner-Riddle. Potential carbon sequestration in rubber tree plantations in the northwestern region of the Paraná State, Brazil (2014). UNB.",
+      "u": "https://doi.org/10.4025/actasciagron.v36i2.17404",
+      "nc": false,
+      "tx": "Conduzido em seringais localizados em Paranapoema, no noroeste do Paraná, o estudo mediu a biomassa e o conteúdo de carbono até 60 cm de profundidade no solo em plantios de diferentes idades.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "D'Agostin, Lineu Erlei. PROPOSTA DE METODOLOGIA PARA DETERMINAÇÃO DA ARRECADAÇÃO POTENCIAL DO IMPOSTO TERRITORIAL RURAL EM MUNICÍPIOS PARANAENSES (2020). UFC.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UFC-8_91ad444fa1ac1a71f9c30418f53ac1ae",
+      "cr": "Lineu Erlei D'Agostin; Anderson Catapan. PROPOSTA DE METODOLOGIA PARA DETERMINAÇÃO DA ARRECADAÇÃO POTENCIAL DO IMPOSTO TERRITORIAL RURAL EM MUNICÍPIOS PARANAENSES (2020). UFC.",
+      "u": "https://periodicos.ufc.br/geosaberes/article/view/98214",
       "nc": false,
-      "tx": "A pesquisa propõe uma metodologia baseada no cruzamento de dados de entidades oficiais para estimar a arrecadação potencial do Imposto Territorial Rural (ITR) pelos municípios e evitar a evasão…"
+      "tx": "A pesquisa propõe uma metodologia baseada no cruzamento de dados de entidades oficiais para estimar a arrecadação potencial do Imposto Territorial Rural (ITR) pelos municípios e evitar a evasão…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "São João do Caiuá": [
@@ -8357,7 +8496,7 @@
     {
       "pt": "Colégio Estadual do Campo Santo Rei (distrito Santo Rei)",
       "cr": "Kawatoko, Gabriel Silveira. Projeto de captação de água pluvial no Colégio Estadual do Campo Santo Rei, distrito Santo Rei, cidade Nova Cantu - Paraná (2019). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_10fd5de1c3863f6cb714234be2501532",
+      "u": "https://repositorio.utfpr.edu.br/items/ce71c933-df81-487c-a0c2-bcc9ec44d652",
       "nc": false,
       "tx": "O trabalho propõe um projeto de captação e reúso de água da chuva no Colégio Estadual do Campo Santo Rei, localizado no distrito Santo Rei, em Nova Cantu. A iniciativa busca promover economia…",
       "tipo": "pesquisa",
@@ -8493,24 +8632,42 @@
   "Munhoz de Melo": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "SONOHARA, Marina Tiemi Kobiyama. SER CRIANÇA NA VILA RURAL (2007). UniCesumar.",
+      "cr": "Marina Tiemi Kobiyama Sonohara; Aline Fernanda Sartori; Keila Mary Gabriel. SER CRIANÇA NA VILA RURAL (2007). UniCesumar.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_a4c22622dc0b6d6513ec8159affc2885",
       "nc": false,
-      "tx": "A pesquisa qualitativa e descritiva estuda o processo de desenvolvimento e socialização de crianças de três a dez anos residentes na Vila Rural de Munhoz de Melo. Apoiado no referencial…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "VOLL, JULIANA CECCON. Avaliação da qualidade de água de tanques de piscicultura por meio de parâmetros químicos e biológicos (2010). UNINGA.",
-      "u": "https://revista.uninga.br/uninga/article/view/863",
-      "nc": false,
-      "tx": "O estudo foi conduzido entre abril e agosto de 2007 em uma piscicultura de Munhoz de Melo, no Paraná, analisando tanques de cultivo, efluente e ponto de captação. Com exceção da amônia no…"
+      "tx": "A pesquisa qualitativa e descritiva estuda o processo de desenvolvimento e socialização de crianças de três a dez anos residentes na Vila Rural de Munhoz de Melo. Apoiado no referencial…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Munhoz de Melo (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/munhozdemelo.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE aponta que Munhoz de Melo integrou originalmente o município de Astorga, desenvolvendo-se a partir do cultivo de café e cereais e do comércio de terras. Denominada…"
+      "tx": "O histórico do IBGE aponta que Munhoz de Melo integrou originalmente o município de Astorga, desenvolvendo-se a partir do cultivo de café e cereais e do comércio de terras. Denominada…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Laiza Geovana Andreotti, Thalia Alves Ferreira, Gustavo Henrique Andrade da Cruz, Hélio Silveira e Francieli Sant'Ana Marcatto (UEM). \"Análise da cobertura pedológica da cabeceira de drenagem do Córrego Água Suíça, município de Munhoz de Melo, Paraná, Brasil\". Geoingá: Revista do Programa de Pós-Graduação em Geografia (PGE/UEM), v. 15, n. 2, p. 446-472, 2023.",
+      "u": "https://doi.org/10.4025/geoinga.v15i2.68929",
+      "nc": false,
+      "tx": "Estudo pedológico e geomorfológico de Andreotti et al. (2023) na cabeceira de drenagem do Córrego Água Suíça, em Munhoz de Melo, analisa a sequência Latossolo–Argissolo–Planossolo e sua relação…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Juliana Ceccon Voll; Luciana Segura Andrade; Juliana Massarim. Avaliação da qualidade de água de tanques de piscicultura por meio de parâmetros químicos e biológicos (2010). UNINGA.",
+      "u": "https://revista.uninga.br/uninga/article/view/863",
+      "nc": false,
+      "tx": "O estudo foi conduzido entre abril e agosto de 2007 em uma piscicultura de Munhoz de Melo, no Paraná, analisando tanques de cultivo, efluente e ponto de captação. Com exceção da amônia no…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     }
   ],
   "Uniflor": [
@@ -8830,25 +8987,23 @@
   ],
   "Nova Fátima": [
     {
-      "pt": "Áreas urbana e rural de Nova Fátima",
-      "cr": "Souza, Mariana Cuani de. O entendimento sobre as questões inerentes aos resíduos sólidos no município de Nova Fátima - Paraná (2016). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_6251c67daaff7a9e2e2fb34ef015b3d5",
-      "nc": false,
-      "s": "conferir"
-    },
-    {
       "pt": "Antiga povoação de Divisora / Patrimônio da Luz",
       "cr": "IBGE. Histórico e formação administrativa de Nova Fátima (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novafatima.pdf",
       "nc": false,
-      "tx": "Os primeiros moradores de Nova Fátima estabeleceram-se em terras de Maria da Conceição de Carvalho Macedo, fundando a povoação de Divisora na divisa entre três fazendas. Em 1940, Antônio José…"
+      "tx": "Os primeiros moradores de Nova Fátima estabeleceram-se em terras de Maria da Conceição de Carvalho Macedo, fundando a povoação de Divisora na divisa entre três fazendas. Em 1940, Antônio José…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Mota, Suzany Mendes. Análise do potencial eólico da região do norte pioneiro do Paraná (2019). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d",
+      "u": "https://repositorio.utfpr.edu.br/items/a46ca24f-fe25-4986-98ef-b466504ef086",
       "nc": false,
-      "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná por meio de ferramenta computacional numérica e cálculo de parâmetros de Weibull, energia anual entregue e fator de…"
+      "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná por meio de ferramenta computacional numérica e cálculo de parâmetros de Weibull, energia anual entregue e fator de…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Santo Antônio do Paraíso": [
@@ -9004,7 +9159,7 @@
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Mota, Suzany Mendes. Análise do potencial eólico da região do norte pioneiro do Paraná (2019). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_090c3996f0a359c500854c9c9126cb9d",
+      "u": "https://repositorio.utfpr.edu.br/items/a46ca24f-fe25-4986-98ef-b466504ef086",
       "nc": false,
       "tx": "O estudo avalia o recurso eólico na região do Norte Pioneiro do Paraná, considerando a geração de energia a partir dos ventos. Por meio de ferramenta computacional numérica, foram calculados…",
       "tipo": "pesquisa",
@@ -9080,6 +9235,9 @@
       "u": "https://www.periodicos.unimontes.br/index.php/verdegrande/article/view/4972",
       "nc": false,
       "tx": "A pesquisa analisa as relações entre as lutas pela terra e a atuação da Igreja Católica no Norte Pioneiro paranaense, tomando como estudo de caso o Assentamento Nango Vive, em Jundiaí do Sul. O…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível referente a assentamento rural: uso exclusivo de leitura em sala de aula, sem indicação de visitação livre."
     },
     {
@@ -9087,21 +9245,26 @@
       "cr": "IBGE. Histórico e formação administrativa de Jundiaí do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/jundiaidosul.pdf",
       "nc": false,
-      "tx": "Segundo o IBGE, o distrito de Jundiaí foi criado em 19 de janeiro de 1937, subordinado a Santo Antônio da Platina, passando a se chamar Cinzas pelo decreto-lei de 30 de dezembro de 1943.…"
+      "tx": "Segundo o IBGE, o distrito de Jundiaí foi criado em 19 de janeiro de 1937, subordinado a Santo Antônio da Platina, passando a se chamar Cinzas pelo decreto-lei de 30 de dezembro de 1943.…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Caetano, Wellington Felipe. Diferenciação socioeconômica dos produtores de leite no assentamento Matida - região do norte pioneiro, estado do Paraná (2021). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_da88b26c7c7e2d5688469d172d0a5b3b",
+      "u": "https://repositorio.utfpr.edu.br/items/ddfd69ae-72b0-4cbf-9ba6-ba4e36c32de2",
       "nc": false,
       "tx": "O estudo analisa a condução da atividade leiteira em propriedades de um assentamento rural localizado em Jundiaí do Sul, no Norte Pioneiro do Paraná. A partir de questionários aplicados a 15…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível referente a assentamento rural: uso exclusivo de leitura em sala de aula, sem indicação de visitação livre."
     }
   ],
   "Quatiguá": [
     {
       "pt": "Nascentes e poços artesianos da zona rural de Quatiguá",
-      "cr": "Leonelli Pires de Campos, Anna Carolina. Assessment of Physicochemical and Microbiological Parameters of Water from Springs and Artesian Wells in Quatiguá, Paraná, Brazil (2026). REAT.",
+      "cr": "Anna Carolina Leonelli Pires de Campos; Gabriel da Silva Olivetti; Emanuely Cristina de Araújo Batista; Eliezer de Oliveira da Conceição; Tatiane Mantovano. Assessment of Physicochemical and Microbiological Parameters of Water from Springs and Artesian Wells in Quatiguá, Paraná, Brazil (2026). Revista Brasileira de Meio Ambiente.",
       "u": "https://www.revistabrasileirademeioambiente.com/index.php/RVBMA/article/view/2086",
       "nc": false,
       "tx": "O artigo avaliou a qualidade da água em cinco pontos de amostragem em Quatiguá, sendo três nascentes canalizadas e dois poços artesianos, ao longo das quatro estações de 2024. Foram analisados…",
@@ -9464,24 +9627,32 @@
   "Paulo Frontin": [
     {
       "pt": "Floresta Estadual de Santana",
-      "cr": "Biella, Eduardo. ANUROFAUNA TERRESTRE DA FLORESTA ESTADUAL DE SANTANA (2020). UNOCHAPO.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNOCHAPO-4_7e99471d72bd3abfebdf43b0f63526e4",
+      "cr": "Eduardo Biella; Huilquer Francisco Vogel. ANUROFAUNA TERRESTRE DA FLORESTA ESTADUAL DE SANTANA (2020). UNOCHAPO.",
+      "u": "https://bell.unochapeco.edu.br/revistas/index.php/acta/article/view/5264",
       "nc": false,
-      "tx": "O estudo descreve a estrutura da anurofauna em um remanescente de 60,50 hectares de Floresta Ombrófila Mista na Floresta Estadual de Santana, em Paulo Frontin (PR). Entre novembro de 2018 e…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Junges, Marina Fernanda da Silva. Qualidade tecnológica da farinha trigo (triticum aestivum l.) obtida a partir de variedades cultivadas no Paraná (2024). UEPG.",
-      "u": "https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf",
-      "nc": false,
-      "tx": "A pesquisa avalia parâmetros físico-químicos e reológicos de farinhas obtidas de variedades de trigo cultivadas no Paraná para orientar suas aplicações industriais. Foram analisadas amostras de…"
+      "tx": "O estudo descreve a estrutura da anurofauna em um remanescente de 60,50 hectares de Floresta Ombrófila Mista na Floresta Estadual de Santana, em Paulo Frontin (PR). Entre novembro de 2018 e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Estação Ferroviária de Paulo Frontin (núcleo histórico)",
       "cr": "IBGE. Histórico e formação administrativa de Paulo Frontin (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/paulofrontin.pdf",
       "nc": false,
-      "tx": "A partir da chegada de imigrantes poloneses, ucranianos e russos à região de Mallet em 1900, o Governo Federal fundou em 20 de janeiro de 1902 o Núcleo Federal Vera Guarani, sede da futura…"
+      "tx": "A partir da chegada de imigrantes poloneses, ucranianos e russos à região de Mallet em 1900, o Governo Federal fundou em 20 de janeiro de 1902 o Núcleo Federal Vera Guarani, sede da futura…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Junges, Marina Fernanda da Silva. Qualidade tecnológica da farinha trigo (triticum aestivum l.) obtida a partir de variedades cultivadas no Paraná (2024). UEPG.",
+      "u": "https://bdtd.ibict.br/vufind/Record/UEPG_ef29549b205192768076337fda21eddf",
+      "nc": false,
+      "tx": "A pesquisa avalia parâmetros físico-químicos e reológicos de farinhas obtidas de variedades de trigo cultivadas no Paraná para orientar suas aplicações industriais. Foram analisadas amostras de…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Inácio Martins": [
@@ -9746,47 +9917,63 @@
   "Kaloré": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "MONDINI, Jackeline. ANÁLISE FÍSICO-QUÍMICA E MICROBIOLÓGICA DA ÁGUA IN NATURADE MINA DO MUNICÍPIO DE KALORÉ, PR (2011). UniCesumar.",
+      "cr": "Jackeline Mondini; Erica Almeida Pontes; Léia Carolina Lucio; Lígia Maria Molinari Capel. ANÁLISE FÍSICO-QUÍMICA E MICROBIOLÓGICA DA ÁGUA IN NATURADE MINA DO MUNICÍPIO DE KALORÉ, PR (2011). UniCesumar.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_78ede6f17ee73d0a8349d4b314c12fbf",
       "nc": false,
-      "tx": "O estudo propôs a análise da potabilidade da água coletada em uma mina localizada no município de Kaloré (PR), responsável pelo abastecimento de cerca de 150 pessoas na ilha Associação Atlética…"
+      "tx": "O estudo propôs a análise da potabilidade da água coletada em uma mina localizada no município de Kaloré (PR), responsável pelo abastecimento de cerca de 150 pessoas na ilha Associação Atlética…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "AMADEI, Janete Lane. ATENDIMENTO DE IDOSOS HIPERTENSOS EM REDE PÚBLICA DE SAÚDE, KALORÉ, PARANÁ, 2008 (2009). UniCesumar.",
+      "cr": "Janete Lane Amadei; Karla Jucoskin da Silva. ATENDIMENTO DE IDOSOS HIPERTENSOS EM REDE PÚBLICA DE SAÚDE, KALORÉ, PARANÁ, 2008 (2009). UniCesumar.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_4b410c3b1507bccbdb01b6c78e9c9209",
       "nc": false,
-      "tx": "A pesquisa realizou uma análise descritiva da população idosa hipertensa atendida na rede pública de saúde de Kaloré (PR), a partir de fichas familiares e entrevistas domiciliares.…"
+      "tx": "A pesquisa realizou uma análise descritiva da população idosa hipertensa atendida na rede pública de saúde de Kaloré (PR), a partir de fichas familiares e entrevistas domiciliares.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Gleba Kaloré",
       "cr": "IBGE. Histórico e formação administrativa de Kaloré (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/kalore.pdf",
       "nc": false,
-      "tx": "O documento descreve a colonização da gleba Kaloré pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, atraída pela fertilidade da terra para a cafeicultura. O…"
+      "tx": "O documento descreve a colonização da gleba Kaloré pelas companhias Comercial Agrícola São Vicente e Melhoramentos Norte do Paraná, atraída pela fertilidade da terra para a cafeicultura. O…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Marilândia do Sul": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Silva, Alex Barbosa da. CTS in Elementary School I: Analysis of the Science Textbook Used in the Municipal Network of Marilândia do Sul (2024). CEEINTER.",
+      "cr": "Alex Barbosa da Silva; Cláudia Lopes; Adriano Lopes Romero. CTS in Elementary School I: Analysis of the Science Textbook Used in the Municipal Network of Marilândia do Sul (2024). CEEINTER.",
       "u": "https://revistas.ceeinter.com.br/revistadeestudosinterdisciplinar/article/view/1082",
       "nc": false,
-      "tx": "O estudo investigou o potencial da abordagem Ciência, Tecnologia e Sociedade (CTS) nos livros didáticos de Ciências do 1º ao 5º ano (Coleção \"A Conquista – Ciências\", PNLD 2023-2026) adotados…"
+      "tx": "O estudo investigou o potencial da abordagem Ciência, Tecnologia e Sociedade (CTS) nos livros didáticos de Ciências do 1º ao 5º ano (Coleção \"A Conquista – Ciências\", PNLD 2023-2026) adotados…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Xavier de Paula, Paloma Andressa. Challenges of implementing Socio-Educational Measures in Small-Sized Municipalities I: a case study from the Marilandia do Sul/PR (2022). UCPEL.",
       "u": "https://revistas.ucpel.edu.br/rsd/article/view/2985",
       "nc": false,
-      "tx": "O artigo analisa a execução das políticas de medidas socioeducativas nos municípios paranaenses de Califórnia, Marilândia do Sul e Rio Bom, que integram a Comarca de Marilândia do Sul (PR). Por…"
+      "tx": "O artigo analisa a execução das políticas de medidas socioeducativas nos municípios paranaenses de Califórnia, Marilândia do Sul e Rio Bom, que integram a Comarca de Marilândia do Sul (PR). Por…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede histórica de Marilândia do Sul",
       "cr": "IBGE. Histórico e formação administrativa de Marilândia do Sul (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marilandiadosul.pdf",
       "nc": false,
-      "tx": "O registro relata a formação do povoado no Norte Novo do Paraná a partir da atuação de Santiago Lopes, José e João Pedro Juliano, recebendo o nome Marilândia em referência a \"terra de Marília\".…"
+      "tx": "O registro relata a formação do povoado no Norte Novo do Paraná a partir da atuação de Santiago Lopes, José e João Pedro Juliano, recebendo o nome Marilândia em referência a \"terra de Marília\".…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Marumbi": [
@@ -9939,31 +10126,22 @@
   "Nova Esperança do Sudoeste": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Julio, Juliana. Habilidade competitiva de cultivares de feijão comum com soja guaxa (2021). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_8d6d14ac7eed6a1f7a4d6b68f2a928f0",
-      "nc": false,
-      "s": "conferir"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Luz, Ezequias da. Utilização de Sistema de Informação Geográfica para identificação de áreas potenciais à implantação de aterro sanitário consorciadoUsing Geographical Information System for identifying potential areas to sanitary landfill deployment consortium (2018). UNICENTRO.",
+      "cr": "Ezequias da Luz; Fabiano André Marion; Michelle Milanez França; Priscila Soraia da Conceição. Utilização de Sistema de Informação Geográfica para identificação de áreas potenciais à implantação de aterro sanitário consorciadoUsing Geographical Information System for identifying potential areas to sanitary landfill deployment consortium (2018). UNICENTRO.",
       "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/3867",
       "nc": false,
-      "tx": "O artigo aplicou técnicas de geoprocessamento para identificar áreas aptas à implantação de um aterro sanitário consorciado entre os municípios paranaenses de Enéas Marques e Nova Esperança do…"
-    },
-    {
-      "pt": "Bacia do Rio Lontras",
-      "cr": "Mendes, Isaque de Souza. Geoprocessing applied to physiographic characterization of the Lontras River Basin - Paraná, Brazil | Geoprocessamento aplicado à caracterização fisiográfica da Bacia do Rio Lontras - Paraná, Brasil (2016). UFRPE.",
-      "u": "https://www.journals.ufrpe.br/index.php/geama/article/view/872",
-      "nc": false,
-      "s": "conferir"
+      "tx": "O artigo aplicou técnicas de geoprocessamento para identificar áreas aptas à implantação de um aterro sanitário consorciado entre os municípios paranaenses de Enéas Marques e Nova Esperança do…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede histórica de Nova Esperança do Sudoeste",
       "cr": "IBGE. Histórico e formação administrativa de Nova Esperança do Sudoeste (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novaesperancadosudoeste.pdf",
       "nc": false,
-      "tx": "O documento registra a criação do distrito de Nova Esperança em abril de 1964, subordinado a Enéas Marques, e sua alteração para Nova Esperança do Sudoeste em janeiro de 1987. Elevado a…"
+      "tx": "O documento registra a criação do distrito de Nova Esperança em abril de 1964, subordinado a Enéas Marques, e sua alteração para Nova Esperança do Sudoeste em janeiro de 1987. Elevado a…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Nova Prata do Iguaçu": [
@@ -10019,28 +10197,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Pinhal de São Bento (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/pinhaldesaobento.pdf",
       "nc": false,
-      "tx": "O histórico registra a ocupação da área em meados da década de 1940 com uma colônia agrícola e associa o nome à localidade de Pinhal dos Rutes, comunidade religiosa que vivia de pesca, caça,…"
+      "tx": "O histórico registra a ocupação da área em meados da década de 1940 com uma colônia agrícola e associa o nome à localidade de Pinhal dos Rutes, comunidade religiosa que vivia de pesca, caça,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Escola pública de ensino médio em Pinhal de São Bento",
       "cr": "Camera, Maria Lucia Geittenes. Proposição e uso de uma sequência de ensino investigativa para a abordagem do conceito de energia em aulas de física do ensino médio (2024). UTFPR.",
       "u": "https://bdtd.ibict.br/vufind/Record/UTFPR-12_4861bdc0f6ed7ed066f2a4c5c89a29e9",
       "nc": false,
-      "tx": "A dissertação apresenta uma pesquisa qualitativa sobre uma Sequência de Ensino Investigativa voltada ao ensino de Energia e Conservação da Energia Mecânica com metodologias ativas e simulação…"
+      "tx": "A dissertação apresenta uma pesquisa qualitativa sobre uma Sequência de Ensino Investigativa voltada ao ensino de Energia e Conservação da Energia Mecânica com metodologias ativas e simulação…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Laurindo, Kelvin Teixeira dos Santos Souza. Avaliação do desenvolvimento sustentável dos municípios do sudoeste do Paraná (2017). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_86f4eebe1d346f93b2dc131c86be83c2",
+      "u": "https://repositorio.utfpr.edu.br/items/4d8e3128-635b-4e42-9f80-4d13ec7e8663",
       "nc": false,
-      "tx": "O estudo criou e aplicou o Índice de Desenvolvimento Sustentável Municipal (IDSM) aos municípios do Sudoeste do Paraná utilizando quatro indicadores sociais, econômicos e ambientais. Na…"
+      "tx": "O estudo criou e aplicou o Índice de Desenvolvimento Sustentável Municipal (IDSM) aos municípios do Sudoeste do Paraná utilizando quatro indicadores sociais, econômicos e ambientais. Na…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Cabreira, Jessica Borges de Oliveira. Ranking dos municípios do sudoeste do Paraná na persspectiva dos índices economicos e financeiros (2021). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_df665e090e128415534ef99afc326c67",
+      "cr": "Jessica Borges de Oliveira Cabreira; Luana Regina Garcia. Ranking dos municípios do sudoeste do Paraná na persspectiva dos índices economicos e financeiros (2021). UTFPR.",
+      "u": "https://repositorio.utfpr.edu.br/items/d8912772-a963-418e-8f14-9ae756a7623c",
       "nc": false,
-      "tx": "A pesquisa avaliou o desempenho econômico e financeiro dos municípios do Sudoeste do Paraná entre 2017 e 2020 por meio de indicadores orçamentários extraídos de balanços municipais. No ranking…"
+      "tx": "A pesquisa avaliou o desempenho econômico e financeiro dos municípios do Sudoeste do Paraná entre 2017 e 2020 por meio de indicadores orçamentários extraídos de balanços municipais. No ranking…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Reserva do Iguaçu": [
