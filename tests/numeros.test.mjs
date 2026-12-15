@@ -261,4 +261,5 @@ test('13c P1: números do placar.md batem exatamente com analisarQualidade() sob
     'Aberturas IBGE divergentes no placar.md',
   );
   assert.equal(resumo.aberturasIbge, 0, 'Nenhuma leitura de cidade deve abrir pelo IBGE (13c P9)');
+  assert.equal(resumo.resumosRepetidosLinhas, 0, 'Nenhum resumo tx deve se repetir entre cidades (Lista 06)');
 });
