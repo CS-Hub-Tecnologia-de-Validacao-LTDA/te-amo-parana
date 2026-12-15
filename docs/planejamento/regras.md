@@ -7,7 +7,7 @@ Valem para pessoas e agentes, em todas as frentes. Um agente deve receber este a
 1. **"Fake é inadmissível"** (Guilherme). Só entra no site o que foi lido numa página aberta na própria tarefa. Memória, palpite e trecho de resultado de busca não contam.
 2. Horário, preço, telefone, acessibilidade, ano, tombamento ou número só com fonte oficial lida. Sem fonte, escreva "Confirmar … com a prefeitura antes de ir".
 3. Tombamento só com documento do Conselho do Patrimônio (CPC/Secretaria da Cultura do PR) ou do IPHAN.
-4. Pesquisa entra com crédito completo: autoria, título, ano, instituição ou revista, e link da página do trabalho. Crédito é ao trabalho, nunca uma lista de nomes.
+4. Pesquisa entra com crédito completo: autoria (todas as pessoas autoras, não só a primeira), título, ano, instituição ou revista, e link da página do trabalho. Crédito é ao trabalho, nunca uma lista de nomes.
 5. Diga quem afirma: "segundo a pesquisa de X", "segundo o IBGE". Superlativo só atribuído.
 6. Ponto no mapa só quando o nome no OpenStreetMap bate com a fonte. Sem ponto confiável, a cidade entra pelas pesquisas, sem lugar no mapa (decisão do Guilherme em 14/12/2026).
 
