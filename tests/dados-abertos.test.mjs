@@ -85,9 +85,9 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   const { rows: rowsCidades } = parseCsvRows(readFileSync('dist/dados/cidades.csv', 'utf8'));
   assert.equal(rowsCidades.length, rede.cidades.length, `cidades.csv deve ter ${rede.cidades.length} linhas`);
 
-  // 4. referencias.csv === eixos-escola total e preservação integral de nc: true
+  // 4. referencias.csv === eixos-escola vínculos e preservação integral de nc: true
   const { rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
-  assert.equal(rowsRefs.length, eixos.resumoContagens.total, `referencias.csv deve ter ${eixos.resumoContagens.total} linhas`);
+  assert.equal(rowsRefs.length, eixos.resumoContagens.vinculos, `referencias.csv deve ter ${eixos.resumoContagens.vinculos} linhas`);
   const ncCsv = rowsRefs.filter((r) => r.uso_nao_comercial === 'sim').length;
   assert.equal(ncCsv, eixos.resumoContagens.nc, `Contagem nc:true em referencias.csv (${ncCsv}) diverge de eixos-escola (${eixos.resumoContagens.nc})`);
   const semEscopoEsperado = Object.values(eixos.porCidade).flat().filter((it) => !it.escopo).length;

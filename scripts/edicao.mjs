@@ -240,11 +240,12 @@ const roteiros = ler('roteiros');
 const regioes = ler('regioes');
 const ods = ler('ods');
 
+const eixosCont = ler('eixos-escola').resumoContagens;
 writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} referências acadêmicas para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${eixosCont.obras.toLocaleString('pt-BR')} obras distintas (${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos por cidade) em referências acadêmicas para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/
@@ -252,7 +253,7 @@ writeFileSync(
 - ${roteiros.length} passeios e roteiros imprimíveis: ${dominio}/passeios/
 - Bússola de viagem (399 municípios do Paraná): ${dominio}/bussola/
 - Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
-- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} estudos): ${dominio}/escola/
+- Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${eixosCont.obras.toLocaleString('pt-BR')} obras / ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos): ${dominio}/escola/
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
 - Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
 - Dados abertos (CSV e GeoJSON sob licença CC BY 4.0): ${dominio}/dados/

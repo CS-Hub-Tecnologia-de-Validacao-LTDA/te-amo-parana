@@ -10,6 +10,7 @@ import {
   DEFINICAO_PESQUISA_REGIONAL_ES,
   totalCidadesRede,
 } from '../src/lib/segundoNivel.ts';
+import { chaveObraUnica, contarAcervo } from '../scripts/onda/integrar.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -82,25 +83,36 @@ test('13b (guarda 1): contagens de rede-parana, eixos-escola e acervo-academico 
   assert.equal(rede.resumo.cidadesNoMapa, noMapa, 'rede-parana.resumo.cidadesNoMapa diverge');
   assert.equal(acervo.cidadesCatalogadas, rede.cidades.length, 'acervo.cidadesCatalogadas deve igualar rede.cidades.length');
 
-  const todos = Object.values(eixos.porCidade).flat();
-  const totalVinculos = eixos.resumoContagens.vinculos ?? eixos.resumoContagens.total;
-  assert.equal(totalVinculos, todos.length, 'total de vínculos em resumoContagens diverge de porCidade');
-  for (const s of ['pronto', 'restricao', 'complementar', 'conferir']) {
-    assert.equal(
-      todos.filter((t) => t.s === s).length,
-      eixos.resumoContagens[s],
-      `resumoContagens.${s} diverge de porCidade`,
-    );
+  const calculado = contarAcervo(eixos.porCidade);
+  assert.deepEqual(eixos.resumoContagens, calculado, 'eixos-escola.resumoContagens diverge de contarAcervo(porCidade)');
+  assert.equal(acervo.totalObras, calculado.obras, 'acervo.totalObras diverge de contarAcervo');
+  assert.equal(acervo.totalVinculos, calculado.vinculos, 'acervo.totalVinculos diverge de contarAcervo');
+  assert.deepEqual(acervo.obrasPorSituacao, calculado.obrasPorSituacao, 'acervo.obrasPorSituacao diverge');
+  const somaObrasSit = Object.values(calculado.obrasPorSituacao).reduce((a, b) => a + b, 0);
+  assert.equal(somaObrasSit, calculado.obras, 'Partição disjunta obrasPorSituacao deve somar exatamente obras');
+  assert.ok(
+    eixos.versao.includes(`${calculado.obras} obras`) && eixos.versao.includes(`${calculado.vinculos} vínculos`),
+    `eixos-escola.versao desatualizado: ${eixos.versao}`,
+  );
+
+  // Zero URL de captcha da UFRGS e zero conflito de nc entre vínculos da mesma obra
+  const porObra = new Map();
+  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+    for (const it of lista) {
+      assert.ok(!/error_pages\/captcha\.html/i.test(it.u || ''), `URL de captcha em ${cid}: ${it.u}`);
+      const k = chaveObraUnica(it);
+      if (!porObra.has(k)) porObra.set(k, new Set());
+      porObra.get(k).add(Boolean(it.nc));
+    }
   }
-  assert.equal(todos.filter((t) => t.p === 'A').length, eixos.resumoContagens.priA, 'resumoContagens.priA diverge');
-  assert.equal(todos.filter((t) => Boolean(t.nc)).length, eixos.resumoContagens.nc, 'resumoContagens.nc diverge');
+  for (const [k, ncs] of porObra) {
+    assert.equal(ncs.size, 1, `Conflito de licença nc na mesma obra (${k})`);
+  }
 });
 
 test('13b (guarda 2): proíbe números escritos à mão de obras/trabalhos e "145 cidades" em código, templates e fontes', () => {
-  // Exceções datadas do estado inicial (15/12/2026) — só podem diminuir até zerarem nos PRs M2–M8.
-  const EXCECOES_NUMEROS_MANUAIS = {
-    'README.md': { max: 1, data: '2026-12-15', motivo: 'L21 2.116 registros — atualizada nos PRs M4/M8' },
-  };
+  // Zerado no PR M4 (15/12/2026): nenhuma exceção permitida.
+  const EXCECOES_NUMEROS_MANUAIS = {};
 
   const RE_NUM_MANUAL =
     /\b(?:\d{1,2}[.,]\d{3}|\d{4})\s*(?:academic\s+)?(?:estudos|trabalhos|refer[êe]ncias|registros|studies|references|referencias)\b|\b145\s+(?:cidades|munic[íi]pios)\b|Rede\s+de\s+145\s+cidades/gi;
