@@ -58,6 +58,38 @@ function gravarCsv(caminho, cabecalho, linhas) {
   fs.writeFileSync(caminho, corpo + '\n', 'utf8');
 }
 
+const LOTE_F2_POR_NRE = {
+  Maringá: 'L1',
+  'Assis Chateaubriand': 'L2',
+  Cascavel: 'L2',
+  'Foz do Iguaçu': 'L2',
+  Toledo: 'L2',
+  Apucarana: 'L3',
+  Ivaiporã: 'L3',
+  Pitanga: 'L3',
+  Cianorte: 'L4',
+  Umuarama: 'L4',
+  'Cornélio Procópio': 'L5',
+  Ibaiti: 'L5',
+  Jacarezinho: 'L5',
+  'Wenceslau Braz': 'L5',
+  'Francisco Beltrão': 'L6',
+  Guarapuava: 'L6',
+  'Laranjeiras do Sul': 'L6',
+  'Pato Branco': 'L6',
+  'Campo Mourão': 'L7',
+  Goioerê: 'L7',
+  Loanda: 'L7',
+  Paranavaí: 'L7',
+  Irati: 'L8',
+  'Ponta Grossa': 'L8',
+  'Telêmaco Borba': 'L8',
+  'União da Vitória': 'L8',
+  Londrina: 'L9',
+  'Área Metropolitana Norte': 'L9',
+  'Área Metropolitana Sul': 'L9',
+};
+
 export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   const ler = (nome) => JSON.parse(fs.readFileSync(path.join(dataDir, `${nome}.json`), 'utf8'));
   const eixos = ler('eixos-escola');
@@ -97,12 +129,15 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
     }
   }
 
-  // 1. Cidades principais com apenas 1 trabalho pronto próprio não-IBGE (Lista 01) + contagem por tipo=pesquisa (13c P1)
+  // 1. Cidades principais com apenas 1 trabalho pronto próprio não-IBGE (Lista 01) + contagem por tipo=pesquisa (13c P1) + Plano 14 T2.1 (pertinencia=lugar)
   const lista01 = [];
   const listaUmaPesquisa = [];
+  const lista09 = [];
+  const principaisPorPesquisasLugar = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, '5+': 0 };
   const cidadesFinasSet = new Set();
   let cidadesPrincipaisMenosDe2TrabalhosPronto = 0;
   let cidadesPrincipaisUmaPesquisa = 0;
+  let principaisUmaPesquisaLugar = 0;
   let cidadesFinasSemReservaRegional = 0;
   let cidadesAulaNaoPesquisa = 0;
 
@@ -117,10 +152,31 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
     const temIbgePronto = prontos.some((w) => ehIbge(w));
     const pesqProp = prontos.filter((w) => w.tipo === 'pesquisa' && w.pertinencia !== 'coleta' && w.escopo !== 'regiao');
     const pesqReg = prontos.filter((w) => w.tipo === 'pesquisa' && w.pertinencia !== 'coleta' && w.escopo === 'regiao');
+    const pesqLugarProp = prontos.filter(
+      (w) => w.tipo === 'pesquisa' && w.escopo === 'municipio' && w.pertinencia === 'lugar',
+    );
     const pesqTotal = pesqProp.length + pesqReg.length;
     const temReservaReg = pr.length >= 2 || (pr.length >= 1 && temIbgePronto);
 
     if (nivel.get(c.nome) === 'principal') {
+      const bucket = pesqLugarProp.length >= 5 ? '5+' : String(pesqLugarProp.length);
+      principaisPorPesquisasLugar[bucket]++;
+      if (pesqLugarProp.length <= 1) {
+        principaisUmaPesquisaLugar++;
+        const nreLimpo = String(nreObj[c.nome]?.nre || '').replace(/^NRE\s+/i, '').trim();
+        const lote = LOTE_F2_POR_NRE[nreLimpo] || 'L9';
+        const unica = pesqLugarProp[0];
+        lista09.push([
+          lote,
+          nreLimpo,
+          c.nome,
+          c.eixo,
+          c.territorio,
+          unica?.linha || '',
+          unica ? String(unica.cr || '').slice(0, 140) : '',
+          unica?.u || '',
+        ]);
+      }
       if (prontos.length < 2) cidadesPrincipaisMenosDe2TrabalhosPronto++;
       if (pesqTotal === 1) cidadesPrincipaisUmaPesquisa++;
       if (pm.length <= 1) {
@@ -155,6 +211,12 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       }
     }
   }
+  lista09.sort(
+    (a, b) =>
+      a[0].localeCompare(b[0], 'pt-BR') ||
+      a[1].localeCompare(b[1], 'pt-BR') ||
+      a[2].localeCompare(b[2], 'pt-BR'),
+  );
   lista01.sort((a, b) => a[3] - b[3] || Number(a[6] !== 'sim') - Number(b[6] !== 'sim') || a[0].localeCompare(b[0], 'pt-BR'));
   listaUmaPesquisa.sort(
     (a, b) =>
@@ -297,7 +359,7 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
     ws.forEach((w, i) => {
       if (w.s !== 'pronto' || w.tipo !== 'pesquisa') return;
       if (!w.pertinencia) pertinenciaPendentes++;
-      if (pareceAreaTecnicaCnpq(w)) {
+      if (!w.pertinencia || pareceAreaTecnicaCnpq(w)) {
         const unicaFina = ehFina && w.escopo !== 'regiao' ? 'sim' : 'não';
         listaPertinencia.push([
           cid,
@@ -388,6 +450,10 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
         cabecalho: ['municipio', 'eixo', 'territorio', 'prontos_municipais_sem_ibge', 'mapa_turismo_2026'],
         linhas: lista08,
       },
+      '09-principais-uma-pesquisa-lugar.csv': {
+        cabecalho: ['lote', 'nre', 'municipio', 'eixo', 'territorio', 'linha_da_unica', 'unica_pesquisa', 'url_da_unica'],
+        linhas: lista09,
+      },
     },
     resumo: {
       cidadesRede: cidadesRede.length,
@@ -400,6 +466,8 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       cidadesPrincipaisMenosDe2TrabalhosPronto,
       cidadesPrincipaisUmaPesquisa,
       cidadesPrincipaisUmaPesquisaPropria: listaUmaPesquisa.length,
+      principaisPorPesquisasLugar,
+      principaisUmaPesquisaLugar,
       cidadesFinas: lista01.length,
       cidadesFinasSemReservaRegional,
       cidadesAulaNaoPesquisa,
@@ -458,6 +526,7 @@ export function executarConferenciaQualidade({
       `| Municípios principais com < 2 trabalhos \`pronto\` (qualquer \`tipo\`) | **${resumo.cidadesPrincipaisMenosDe2TrabalhosPronto}** |`,
       `| Municípios principais com só 1 \`pesquisa\` \`pronto\` (qualquer escopo / sem reserva regional) | **${resumo.cidadesPrincipaisUmaPesquisa}** (**${resumo.cidadesFinasSemReservaRegional}** sem reserva) |`,
       `| Cidades principais com ≤ 1 trabalho \`pronto\` próprio não-IBGE (Lista 01 / \`cidades-uma-pesquisa.csv\`) | **${resumo.cidadesFinas}** (**${resumo.cidadesPrincipaisUmaPesquisaPropria}** por \`tipo=pesquisa\`) |`,
+      `| Principais com só 1 \`pesquisa\` própria \`pertinencia: lugar\` (\`09-principais-uma-pesquisa-lugar.csv\`; 1/2/3/4/5+) | **${resumo.principaisUmaPesquisaLugar}** (${resumo.principaisPorPesquisasLugar[1]} / ${resumo.principaisPorPesquisasLugar[2]} / ${resumo.principaisPorPesquisasLugar[3]} / ${resumo.principaisPorPesquisasLugar[4]} / ${resumo.principaisPorPesquisasLugar['5+']}) |`,
       `| Candidatos técnicos para triagem de pertinência D13 (\`pertinencia-candidatos.csv\`) | **${resumo.pertinenciaCandidatos}** vínculos (**${resumo.pertinenciaCandidatosFinas}** cidades finas; ${resumo.pertinenciaPendentes} sem \`pertinencia\`) |`,
       `| Valores distintos de linha temática no acervo (\`patrimonio-fe\` total / sem \`sublinha\`) | **${resumo.linhasDistintas}** (${resumo.patrimonioFeTotal} / ${resumo.patrimonioFeSemSublinha}) |`,
       `| Trabalhos \`pronto\` sem \`escopo\` — não-IBGE / IBGE (Lista 02a) | **${resumo.prontosSemEscopoNaoIbge}** / ${resumo.prontosSemEscopoIbge} |`,

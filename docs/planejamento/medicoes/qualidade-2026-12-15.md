@@ -10,6 +10,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Municípios principais com < 2 trabalhos `pronto` (qualquer `tipo`) | **0** |
 | Municípios principais com só 1 `pesquisa` `pronto` (qualquer escopo / sem reserva regional) | **38** (**27** sem reserva) |
 | Cidades principais com ≤ 1 trabalho `pronto` próprio não-IBGE (Lista 01 / `cidades-uma-pesquisa.csv`) | **66** (**79** por `tipo=pesquisa`) |
+| Principais com só 1 `pesquisa` própria `pertinencia: lugar` (`09-principais-uma-pesquisa-lugar.csv`; 1/2/3/4/5+) | **87** (87 / 151 / 61 / 21 / 9) |
 | Candidatos técnicos para triagem de pertinência D13 (`pertinencia-candidatos.csv`) | **253** vínculos (**19** cidades finas; 37 sem `pertinencia`) |
 | Valores distintos de linha temática no acervo (`patrimonio-fe` total / sem `sublinha`) | **9** (728 / 577) |
 | Trabalhos `pronto` sem `escopo` — não-IBGE / IBGE (Lista 02a) | **0** / 0 |
