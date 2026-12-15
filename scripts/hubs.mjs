@@ -22,6 +22,7 @@ import {
   jsonLdArtigo,
   jsonLdCidade,
   jsonLdColecao,
+  jsonLdDataset,
   jsonLdPaginaSimples,
   rodapeInstitucionalHtml,
 } from './seo-jsonld.mjs';
@@ -42,6 +43,7 @@ function topoHub() {
       <a href="${BASE}/festas/">Festas</a>
       <a href="${BASE}/bussola/">Bússola</a>
       <a href="${BASE}/escola/">Escola</a>
+      <a href="${BASE}/dados/">Dados</a>
       <a href="${BASE}/agenda-2030/">Agenda 2030</a>
       <a href="${BASE}/sobre/">Sobre</a>
     </div>
@@ -59,7 +61,7 @@ function cardLugar(a, foto, h) {
   </article>`;
 }
 
-export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
+export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos = null }) {
   const estilo = cssHub();
   const atrativos = ler('atrativos');
   const regioes = ler('regioes');
@@ -802,6 +804,65 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar }) {
       estilo,
       jsonLd,
       chamada: 'Quem ajuda',
+    });
+  }
+
+  // 6d. Hub /dados/ (Frente 07 · Decisão D5: dados abertos CC BY 4.0 + Dataset JSON-LD)
+  if (dadosAbertos) {
+    const url = `${SITE_URL}/dados/`;
+    const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
+    const dataBr = formatarDataBr(dadosAbertos.versao) || dadosAbertos.versao;
+    const desc = `Baixe dados abertos do Te Amo Paraná em CSV e GeoJSON (${dadosAbertos.totalLugares} lugares, ${dadosAbertos.totalCidades} cidades e ${dadosAbertos.totalReferencias} referências) sob licença CC BY 4.0.`;
+
+    const html = `<main id="edicao" class="hub-ncs" data-dados-abertos>
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Dados Abertos · ${h(dadosAbertos.licenca)} · Versão ${h(dataBr)}</span>
+        <h1>Dados abertos do Te Amo Paraná</h1>
+        <p class="hub-lead">Planilhas CSV e camada geográfica GeoJSON geradas automaticamente no build a partir dos mesmos arquivos do site, sob licença <a href="${h(dadosAbertos.licencaUrl)}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 (CC BY 4.0) ↗</a>, para escolas, universidades, jornalistas e gestores públicos.</p>
+        <div class="hub-aviso" role="note">
+          <strong>Regras éticas e exceções de licença:</strong> (1) As fotografias possuem licenças próprias (Wikimedia Commons, domínio público ou cessões por escrito) e <strong>não</strong> entram neste pacote. (2) Lugares em <em>modo leitura</em> (terras indígenas, quilombos, faxinais, sítios arqueológicos e áreas privadas restritas) <strong>não</strong> levam coordenadas no CSV e não aparecem no GeoJSON. (3) Obras acadêmicas marcadas como não comerciais preservam essa restrição na coluna <code>uso_nao_comercial</code>.
+        </div>
+      </header>
+      <section aria-label="Arquivos para baixar">
+        <h2>Arquivos disponíveis (versão ${h(dataBr)})</h2>
+        <div class="hub-grid">
+          ${dadosAbertos.arquivos.map((arq) => `<article class="hub-card">
+            <small>${h(arq.formato)} · ${(arq.bytes / 1024).toFixed(1)} KB · ${arq.linhas.toLocaleString('pt-BR')} registros</small>
+            <h3>${h(arq.nome)}</h3>
+            <p>${h(arq.descricao)}</p>
+            <p><small>Licença: ${h(arq.licenca)} · Versão: ${h(dadosAbertos.versao)}</small></p>
+            <a class="hub-card-link" href="${BASE}${h(arq.caminho)}" download>Baixar ${h(arq.nome)} ↓</a>
+          </article>`).join('')}
+        </div>
+      </section>
+      <section aria-label="Como citar este conjunto de dados">
+        <h2>Como citar</h2>
+        <p class="hub-aviso">Nossa Comunidade Sustentável (NCS); Simprax. <em>Te Amo Paraná — Conjunto de dados abertos (versão ${h(dadosAbertos.versao)})</em>. Licença CC BY 4.0. Disponível em: <code>${h(url)}</code>. Acesso em: ${h(dataBr)}.</p>
+        <p>O dicionário detalhado de colunas, tipos e origens está versionado no repositório aberto em <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/blob/main/docs/planejamento/dados/dicionario.md" target="_blank" rel="noopener">docs/planejamento/dados/dicionario.md ↗</a>.</p>
+      </section>
+      <section aria-label="Últimas versões publicadas">
+        <h2>Últimas versões publicadas</h2>
+        <ul class="hub-lista">
+          ${dadosAbertos.historico.map((v) => `<li><strong>${h(v.versao)}</strong><span>${h(v.nota)}</span></li>`).join('')}
+        </ul>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdDataset({
+      titulo: 'Te Amo Paraná — Dados Abertos (Lugares, Cidades e Referências)',
+      descricao: desc,
+      url,
+      versao: dadosAbertos.versao,
+      licencaUrl: dadosAbertos.licencaUrl,
+      arquivos: dadosAbertos.arquivos,
+    });
+    await publicar('dados', '', 'Dados Abertos  /  CC BY 4.0', 'Dados abertos do Te Amo Paraná (CSV e GeoJSON)', desc, `CC BY 4.0 · ${dadosAbertos.totalLugares} lugares · ${dadosAbertos.totalCidades} cidades`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Dados abertos',
     });
   }
 

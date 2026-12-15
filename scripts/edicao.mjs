@@ -6,6 +6,7 @@ import { lugaresDaEdicao } from './lugares.mjs';
 import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
 import { gerarHubs } from './hubs.mjs';
+import { gerarDadosAbertos } from './dados-abertos.mjs';
 import { gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
 import { gerarSitemaps } from './sitemap.mjs';
@@ -72,7 +73,7 @@ async function publicar(
   foto,
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null } = {},
 ) {
-  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda'].includes(tipo) && slug === '';
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
   const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');
@@ -149,7 +150,8 @@ for (const f of fotos.values()) {
 if (!ld) await quartoAno({ ler, h, fotos, lugares, publicar });
 await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
 await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local });
-await gerarHubs({ ler, h, fotos, lugares, publicar });
+const dadosAbertos = ld ? null : gerarDadosAbertos({ ler, outDir: 'dist' });
+await gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos });
 
 // Frente 05: páginas traduzidas (/en/ e /es/) + hreflang recíproco e seletor condicional só nas páginas traduzidas
 let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos: new Set() };
@@ -233,6 +235,7 @@ writeFileSync(
 - Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} estudos): ${dominio}/escola/
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
 - Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
+- Dados abertos (CSV e GeoJSON sob licença CC BY 4.0): ${dominio}/dados/
 - Versões internacionais (40 lugares prioritários e 14 rotas estaduais): ${dominio}/en/ e ${dominio}/es/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/

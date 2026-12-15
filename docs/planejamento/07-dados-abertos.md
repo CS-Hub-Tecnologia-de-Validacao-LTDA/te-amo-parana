@@ -1,6 +1,10 @@
 # 07 · Dados abertos
 
-Estado: planejada. **Decisão do Guilherme**: abrir os dados e com qual licença. O comparativo de 14/12/2026 mostrou que nenhum site do estado oferece isso; também mostrou o custo: fica fácil copiar o acervo.
+Estado: **concluída em 15/12/2026** (Decisão D5: opção 1 — abrir lugares, cidades e referências sob licença **CC BY 4.0**, excluindo fotografias, sem coordenadas em `modoLeitura` e preservando restrição `nc: true` nas referências não comerciais).
+- **Dicionário de dados:** `docs/planejamento/dados/dicionario.md`.
+- **Gerador no build:** `scripts/dados-abertos.mjs` gera automaticamente `dist/dados/{lugares.csv,lugares.geojson,cidades.csv,referencias.csv,versoes.json}` diretamente dos JSON do site.
+- **Página pública `/dados/`:** exibe licença CC BY 4.0, tamanhos reais, data de versão, forma de citar, histórico de versões e marcação estruturada `Dataset` em JSON-LD (`scripts/seo-jsonld.mjs`).
+- **Testes pós-build:** `tests/dados-abertos.test.mjs` valida existência, contagens 1:1 com os JSON de origem, zero coordenadas em `modoLeitura` (Regra 7), preservação integral de `nc: true`, zero `parana.pr.gov.br` (Regra 13) e `Dataset` JSON-LD.
 
 ## Objetivo
 
