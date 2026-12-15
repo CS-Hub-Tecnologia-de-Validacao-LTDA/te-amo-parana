@@ -2,13 +2,13 @@
   {
     "id": "linha-do-cafe-catedrais",
     "nome": "Eixo 5 — Norte do Café & Ferrovia",
-    "subtitulo": "De Londrina a Maringá por Rolândia e Mandaguari: terra roxa, ferrovia e modernismo (Fase 1)",
+    "subtitulo": "De Londrina a Maringá por Rolândia e Mandaguari: terra roxa, ferrovia e modernismo",
     "escala": "estadual",
     "cor": "#B55D1B",
     "duracao": "2 dias (ou 1 dia de carro / cicloturismo)",
     "perfil": "História, arquitetura moderna e cicloturismo",
     "modo": "Carro ou bicicleta (Rota das Catedrais)",
-    "descricao": "Rota-piloto da Fase 1 (Eixo 5): liga os acervos ferroviários e modernistas de Londrina às memórias de colonização e refúgio em Rolândia, à formação cafeeira de Mandaguari e ao plano cidade-jardim de Maringá.",
+    "descricao": "Rota do Eixo 5: liga os acervos ferroviários e modernistas de Londrina às memórias de colonização e refúgio em Rolândia, à formação cafeeira de Mandaguari e ao plano cidade-jardim de Maringá.",
     "avisoPratico": "Em Londrina, explore o guia municipal completo e autônomo em ncs.org.br/te-amo-londrina. O evento oficial Rota das Catedrais (cicloturismo ~120 km) possui calendário próprio anual.",
     "ods": [
       "ODS4",
@@ -36,13 +36,13 @@
   {
     "id": "caminho-das-tropas",
     "nome": "Eixo 2 — Caminho das Tropas & Campos Gerais",
-    "subtitulo": "Da Lapa e Palmeira a Ponta Grossa, Carambeí, Castro e Tibagi pelo eixo tropeiro (Fase 1)",
+    "subtitulo": "Da Lapa e Palmeira a Ponta Grossa, Carambeí, Castro e Tibagi pelo eixo tropeiro",
     "escala": "estadual",
     "cor": "#9A3F23",
     "duracao": "2 a 3 dias",
     "perfil": "História do Paraná, patrimônio IPHAN e colônias",
     "modo": "Carro pela BR-476, BR-376 e PR-151",
-    "descricao": "Rota-piloto da Fase 1 (Eixo 2): atravessa o conjunto tombado da Lapa, a Ponte dos Papagaios em Palmeira, os arenitos e museus de Ponta Grossa, o Parque Histórico de Carambeí, Castrolanda em Castro e o Cânion Guartelá em Tibagi.",
+    "descricao": "Rota do Eixo 2: atravessa o conjunto tombado da Lapa, a Ponte dos Papagaios em Palmeira, os arenitos e museus de Ponta Grossa, o Parque Histórico de Carambeí, Castrolanda em Castro e o Cânion Guartelá em Tibagi.",
     "avisoPratico": "Confirme os dias de abertura do Moinho Castrolanda (Sex–Dom) e do Parque Histórico de Carambeí (Ter–Dom) antes de viajar pela PR-151.",
     "ods": [
       "ODS4",
@@ -550,7 +550,7 @@
   {
     "id": "porto-serra-do-mar",
     "nome": "Eixo 1 — Porto & Serra do Mar: Da Graciosa à Ilha do Mel",
-    "subtitulo": "Descida da Serra do Mar por Morretes e Antonina até Paranaguá, Ilha do Mel e Superagui (Fase 2)",
+    "subtitulo": "Descida da Serra do Mar por Morretes e Antonina até Paranaguá, Ilha do Mel e Superagui",
     "escala": "estadual",
     "cidades": [
       "Curitiba",

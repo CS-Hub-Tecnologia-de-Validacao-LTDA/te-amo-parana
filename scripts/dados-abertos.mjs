@@ -198,10 +198,18 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
     'url_cidade',
     'versao_dados',
   ];
+  const redeCidadesSet = new Set(redeParana.cidades.map((c) => c.nome));
+  const regiaoPorNum = new Map(regioes.map((r) => [r.eixoNumero, r.id]));
   const linhasRefs = [];
   for (const [cidade, itens] of Object.entries(eixosEscola.porCidade || {})) {
-    const urlCid = `${SITE_URL}/cidade/${cidadeSlug(cidade)}/`;
+    const ehCidadeRede = redeCidadesSet.has(cidade);
     for (const it of itens) {
+      let urlCid = `${SITE_URL}/cidade/${cidadeSlug(cidade)}/`;
+      if (!ehCidadeRede) {
+        const numEixo = Number(/\d+/.exec(it.e || '')?.[0] || 6);
+        const regId = regiaoPorNum.get(numEixo);
+        urlCid = regId ? `${SITE_URL}/eixo/${regId}/` : `${SITE_URL}/escola/`;
+      }
       const nc = Boolean(it.nc);
       linhasRefs.push([
         cidade,
