@@ -1,0 +1,1760 @@
+{
+  "data": "2026-12-15",
+  "revisaoD10": "170/170 (100% concordancia na amostra 1 em 3 da Lista 02a)",
+  "promocoesMunicipaisConferidas": [
+    {
+      "m": "Laranjeiras do Sul",
+      "i": 6,
+      "ev": "PDF Faz Ciencia-Unioeste p.1: \"aspectos historicos da Escola de Aplicacao do municipio de Laranjeiras do Sul-PR\""
+    },
+    {
+      "m": "Assis Chateaubriand",
+      "i": 1,
+      "ev": "PDF TEDE-Unioeste p.8: \"ressignificacoes da memoria ocorridas em Assis Chateaubriand, Oeste do Parana\""
+    },
+    {
+      "m": "Assis Chateaubriand",
+      "i": 4,
+      "ev": "PDF Faz Ciencia-Unioeste p.1: \"dinamica populacional do municipio de Assis Chateaubriand\""
+    },
+    {
+      "m": "Cruzeiro do Iguaçu",
+      "i": 5,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: cruzeirodoiguacu.pdf)"
+    },
+    {
+      "m": "Dois Vizinhos",
+      "i": 3,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: doisvizinhos.pdf)"
+    },
+    {
+      "m": "Dois Vizinhos",
+      "i": 7,
+      "ev": "PDF SEI-UTFPR 2021 p.1: projeto de desenvolvimento sustentavel no municipio de Dois Vizinhos (Campus DV)"
+    },
+    {
+      "m": "Francisco Beltrão",
+      "i": 5,
+      "ev": "PDF Ed. UFGD p.1: \"Territorios Migrantes: Transterritorializacao e identidades em Francisco Beltrao/PR\""
+    },
+    {
+      "m": "Francisco Beltrão",
+      "i": 7,
+      "ev": "PDF Faz Ciencia-Unioeste p.1: \"criacao e o desenvolvimento do municipio de Francisco Beltrao\""
+    },
+    {
+      "m": "Piraquara",
+      "i": 5,
+      "ev": "HTML RAEGA-UFPR 3396: \"O Leprosario Sao Roque e a modernidade\" (Piraquara)"
+    },
+    {
+      "m": "Piraquara",
+      "i": 7,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: piraquara.pdf)"
+    },
+    {
+      "m": "Nova Londrina",
+      "i": 2,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: novalondrina.pdf)"
+    },
+    {
+      "m": "Nova Londrina",
+      "i": 3,
+      "ev": "PDF Dissertacao UEM p.9: \"processo de cassacao do prefeito Halim Maaraoui ocorrido na cidade de Nova Londrina-PR\""
+    },
+    {
+      "m": "Ivaiporã",
+      "i": 4,
+      "ev": "HTML Revista NEP-UFPR 74591: \"cenario politico-partidario de Ivaipora na conjuntura estadual e nacional\""
+    },
+    {
+      "m": "Ivaiporã",
+      "i": 7,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: ivaipora.pdf)"
+    },
+    {
+      "m": "Marilena",
+      "i": 3,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: marilena.pdf)"
+    },
+    {
+      "m": "Manoel Ribas",
+      "i": 2,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: manoelribas.pdf)"
+    },
+    {
+      "m": "São João do Ivaí",
+      "i": 2,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: saojoaodoivai.pdf)"
+    },
+    {
+      "m": "Clevelândia",
+      "i": 3,
+      "ev": "Monografia municipal IBGE (Biblioteca IBGE — DTB Parana: clevelandia.pdf)"
+    }
+  ],
+  "aplicados": [
+    {
+      "municipio": "Cascavel",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Objeto de estudo: primeira igreja presbiteriana em Cascavel/PR (IPCC, 1952-1966).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Trata do ensino de História Local e memórias públicas na cidade de Cascavel.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Narrativas sobre a ação das indústrias madeireiras no município de Cascavel (1950-1970).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Presença cultural dos imigrantes haitianos no município de Cascavel a partir de 2010.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Analisa uso e estrutura do Parque Ecológico Paulo Gorski, na cidade de Cascavel.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso da Igreja de madeira N. S. de Fátima (São João d'Oeste/sede de Cascavel).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Representações imagéticas de modernidade em Cascavel nos periódicos locais (1968-1978).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "Analisa percepções sobre transformações na paisagem no município de Cascavel/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 8,
+      "escopo": "municipio",
+      "evidencia": "Expõe projeto de catalogação do acervo fotográfico do MIS do Município de Cascavel.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 9,
+      "escopo": "municipio",
+      "evidencia": "Analisa agroindústrias familiares localizadas no município de Cascavel/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 11,
+      "escopo": "municipio",
+      "evidencia": "Entrevistas e documentário sobre a memória histórica e cultural de Cascavel/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Mapeamento de estudantes internacionais na rede municipal de educação de Foz do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Transformações no espaço urbano de Foz do Iguaçu, com foco na Vila A de Itaipu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Explora gastronomia, memória e hospitalidade nas cozinhas hoteleiras de Foz do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Analisa memórias de cotidiano e alimentação de pescadores de Foz do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Estuda lazer e sociabilidade de trabalhadores de Itaipu na Vila A (Foz do Iguaçu).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "Lembranças de barrageiro de Itaipu, focado principalmente no município de Foz do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 9,
+      "escopo": "municipio",
+      "evidencia": "Objeto central: Igreja Matriz São João Batista, no centro de Foz do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Francisco Beltrão",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Analisa cadernos culturais do Departamento de Cultura de Francisco Beltrão (2001-2012).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaíra",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa a (re)organização do espaço no município de Guaíra/PR após o fim das Sete Quedas.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaíra",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Organização e reorganização do espaço geográfico de Guaíra-PR após Sete Quedas.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaíra",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Revitalização urbana da Igreja Nuestro Señor Del Perdón (Igrejinha de Pedra) em Guaíra.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Guaíra",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Analisa a experiência do município de Guaíra/PR na ditadura civil-militar (1964-1985).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marechal Cândido Rondon",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Percepções de alunos de escolas públicas de Marechal Cândido Rondon sobre patrimônio.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marechal Cândido Rondon",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso sobre colonização alemã e estilo enxaimel em Marechal Cândido Rondon.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marechal Cândido Rondon",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Dissertação sobre discurso da germanidade em Marechal Cândido Rondon (1946-1996).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marechal Cândido Rondon",
+      "indice": 10,
+      "escopo": "municipio",
+      "evidencia": "Analisa a Oktoberfest de Marechal Cândido Rondon como tradição de lazer local.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Toledo",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Memórias e trajetórias de trabalhadores na formação do município de Toledo-PR (1940-1990).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Toledo",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Disputas no espaço público de Toledo-PR sobre memórias do 'pioneirismo' (1980-2010).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Toledo",
+      "indice": 12,
+      "escopo": "municipio",
+      "evidencia": "Educação patrimonial em lugares de memória de Toledo (Praça/Museu Willy Barth).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Assis Chateaubriand",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa a colonização de Assis Chateaubriand a partir de relatos de colonizadores.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Laranjeiras do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa potencialidades e limites do turismo rural em Laranjeiras do Sul-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pato Branco",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa o levante de 1957 e relações sociais especificamente no Município de Pato Branco.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pato Branco",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Mediação do levante agrário de 1957 pela Rádio Colmeia em Pato Branco.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Dois Vizinhos",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estuda estrutura fundiária e modernização agrícola do município de Dois Vizinhos-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Helena",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Historiografia, memórias e ensino de História oficial no município de Santa Helena-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Helena",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Conflitos por terra na Gleba Ponte Queimada, localizada no município de Santa Helena.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Helena",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Analisa o monumento Memorial Coluna Prestes erguido em Santa Helena como lugar de memória.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Capanema",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa a Estrada do Colono no imaginário e na identidade da população de Capanema.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Coronel Vivida",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Cratera de impacto no distrito de Vista Alegre, município de Coronel Vivida (PR).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Coronel Vivida",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Caracterização do astroblema de Vista Alegre, distrito rural de Coronel Vivida-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Coronel Vivida",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Conteúdo geocientífico da cratera de Vista Alegre, no município de Coronel Vivida.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Itaipulândia",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estuda linguagem e identidade no município de Itaipulândia antes e depois de Itaipu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Itaipulândia",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Memórias de pioneiros sobre a passagem de Aparecidinha d'Oeste a Itaipulândia.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Medianeira",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa a constituição dos grupos escolares no município de Medianeira (1950-1978).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Medianeira",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Mobilidade e relações de trabalho de imigrantes paraguaios em Medianeira, Paraná.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Missal",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estudo etnográfico e sociolinguístico de línguas em contato no município de Missal.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Missal",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Manutenção e regressão da língua e cultura alemãs no município de Missal-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Missal",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Documenta memórias da formação do Distrito de Portão do Ocoí, no município de Missal.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palotina",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Modernização e mecanização agrícola em Palotina-PR no período de 1970-1983.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palotina",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Analisa a imigração haitiana no município de Palotina-PR entre 2010 e 2017.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Miguel do Iguaçu",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Fundação e organização do Sindicato dos Trabalhadores Rurais de São Miguel do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Miguel do Iguaçu",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Analisa a aplicação da lei da REURB (regularização fundiária) em São Miguel do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maripá",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa turismo, identidade e símbolos (trator, orquídea e tilápia) de Maripá/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maripá",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Papel do crédito do Pronaf na agricultura familiar do município de Maripá.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matelândia",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Migração, simbologia do brasão e identidade no município de Matelândia (1950-1980).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matelândia",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estuda trabalhadores rurais e sindicato no município de Matelândia (1950-1970).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matelândia",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Mapeia oferta e pontos turísticos de Matelândia/PR para políticas públicas.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Matelândia",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Analisa políticas públicas municipais para migrantes em Matelândia/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Terra Roxa",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Analisa estratégia de desenvolvimento econômico local para o município de Terra Roxa-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Terra Roxa",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso do arranjo produtivo de confecção e bordado infantil em Terra Roxa/PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Terra Roxa",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Estudo morfopedológico de uma topossequência de solos no município de Terra Roxa-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Laranjeiras",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Cultura alimentar Kaingang em cinco escolas da TI Rio das Cobras em Nova Laranjeiras.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Laranjeiras",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Vida de mulheres Kaingang da TI Rio das Cobras sob agroecologia em Nova Laranjeiras-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Iguaçu",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Caso das escolas da Comunidade Canoas, município de Cruzeiro do Iguaçu (NRE DV).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Colombo",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Bacia do Rio Fervida, Aquífero Carste, Colombo, Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Colombo",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Material de educação ambiental para escolas públicas de Colombo, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Colombo",
+      "indice": 11,
+      "escopo": "municipio",
+      "evidencia": "Escola étnica na Società Christoforo Colombo, então colônia Alfredo Chaves (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Trajetória da família negra Ferreira dos Santos em Curitiba (séc. XX)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Narrativas e apagamento da presença africana na capital paranaense",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Irmandade do Rosário e Igreja dos Pretos na história de Curitiba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Planejamento urbano e políticas de patrimônio no Setor Histórico de Curitiba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Contribuição germânica e polonesa na formação urbana e bairros de Curitiba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 7,
+      "escopo": "municipio",
+      "evidencia": "Livro da Fundação Cultural de Curitiba: 'A presença negra em Curitiba'",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 8,
+      "escopo": "municipio",
+      "evidencia": "Territórios e pontos de referência afro-brasileiros em Curitiba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 9,
+      "escopo": "municipio",
+      "evidencia": "Roteiro histórico 'a Curitiba negra entre os séculos XIX e XX'",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 28,
+      "escopo": "municipio",
+      "evidencia": "Legados étnicos da imigração japonesa e turismo na cidade de Curitiba",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 29,
+      "escopo": "municipio",
+      "evidencia": "Construção de Curitiba como 'capital europeia' e invisibilidade negra",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fazenda Rio Grande",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Monitoramento do uso e ocupação do solo rural e urbano de Fazenda Rio Grande",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fazenda Rio Grande",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso do Conjunto Habitacional Jardim Europa em Fazenda Rio Grande",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Fazenda Rio Grande",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Diagnóstico de resíduos sólidos na área urbana de Fazenda Rio Grande-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Reconstitui a 1ª Exposição Regional de São José dos Pinhais (1916)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Caminho do Vinho na Colônia Mergulhão, em São José dos Pinhais/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Grupo folclórico polonês Wawel da Colônia Murici (Museu Atílio Rocco)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "População negra na história de São José dos Pinhais e percurso didático",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Casa Garibaldi, primeira casa comercial importante de São José dos Pinhais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Tradição alimentar polonesa no Distrito de Colônia Murici, São José dos Pinhais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 33,
+      "escopo": "municipio",
+      "evidencia": "Identidade afro-brasileira no Museu Municipal Atílio Rocco (São José dos Pinhais)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Almirante Tamandaré",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Análise da influência do aquífero carste no município de Almirante Tamandaré",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Almirante Tamandaré",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Escolas rurais paralisadas/extintas no município de Almirante Tamandaré-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Araucária",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Cenários históricos, memorialísticos e patrimoniais do município de Araucária",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Araucária",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Produto didático sobre cenários de memória e patrimônios de Araucária-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Araucária",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Bem tombado estadual: Casa do Cavalo Baio, em Araucária",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Araucária",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Comunidade do Guajuvira e roteiro Caminhos de Guajuvira, em Araucária",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pinhais",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso do Museu Parque da Ciência Newton Freire Maia (Pinhais)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pinhais",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso no Museu Parque da Ciência Newton Freire Maia, em Pinhais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pinhais",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Pesquisa sobre arquivos familiares no ensino em escola municipal de Pinhais",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraquara",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "História oral do Lazareto/Hospital São Roque, em Deodoro, hoje Piraquara",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Adrianópolis",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Construção social do risco de contaminação por chumbo: caso Adrianópolis",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Adrianópolis",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Ensino de filosofia no quilombo de João Surá, município de Adrianópolis-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cerro Azul",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Cartas de imigrante britânico na Colônia do Assunguy, hoje Cerro Azul",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cerro Azul",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Memórias de infância na Colônia do Assunguy, hoje Cerro Azul",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cerro Azul",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Ficha técnica da Indicação Geográfica (IP) Cerro Azul; área só o município",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mandirituba",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Estudo de caso com 137 famílias nos faxinais do município de Mandirituba, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Mandirituba",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Produção agrícola da cultura da camomila no município de Mandirituba, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Balsa Nova",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Diagnóstico turístico de São Luiz do Purunã, distrito de Balsa Nova/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Balsa Nova",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Ampliação da área urbana e interface urbano-rural em Balsa Nova - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bocaiúva do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Transição entre escolas rurais e urbanas em Bocaiúva do Sul/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Bocaiúva do Sul",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Sistemas de cultivo da bracatinga em Bocaiúva do Sul, RMC - Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Campina Grande do Sul",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Políticas de formação continuada na rede municipal de Campina Grande do Sul",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cianorte",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Construção da história oficial e memória coletiva de Cianorte (1953-1975)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cianorte",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Estudo do Parque Cinturão Verde como área protegida urbana de Cianorte",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cianorte",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Parque Municipal Cinturão Verde e conforto térmico urbano em Cianorte",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cianorte",
+      "indice": 4,
+      "escopo": "municipio",
+      "evidencia": "Configuração do setor industrial de moda na cidade de Cianorte/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Loanda",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Fotografia e ensino de história regional no município de Loanda",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranavaí",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Trajetória histórica do Femup e do Colégio Estadual de Paranavaí/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranavaí",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Dinâmica evolutiva de voçoroca no Distrito de Sumaré, Paranavaí-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Narrativas de ilhoas da Ilha Mutum, município de Porto Rico (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Narrativa das moradoras da Ilha Mutum de Porto Rico-PR frente à lei ambiental",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Representações sociais dos pescadores profissionais de Porto Rico (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 5,
+      "escopo": "municipio",
+      "evidencia": "Educação ambiental em escolas estadual e municipal de Porto Rico - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Umuarama",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Retrospectiva da ocupação do noroeste do PR e da cidade de Umuarama",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Umuarama",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Paisagem urbana como herança cultural: Praça Santos Dumont, Umuarama (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Londrina",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Analisa nomes de ruas e prédios públicos de Nova Londrina (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Icaraíma",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Regularização fundiária do Distrito de Porto Camargo, município de Icaraíma/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Icaraíma",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Impactos do complexo de pontes em Porto Camargo, distrito de Icaraíma (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Terra Rica",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Fitogeografia no Parque Municipal / Morro Três Irmãos, em Terra Rica-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Terra Rica",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Monitoramento de voçoroca urbana no município de Terra Rica (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Oeste",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Descreve o depósito de ossos de pterossauros nos arredores de Cruzeiro do Oeste",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Oeste",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Nova espécie de pterossauro no sítio 'cemitério dos pterossauros', Cruzeiro do Oeste",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Oeste",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Descrição litoestratigráfica do jazigo fossilífero de Cruzeiro do Oeste-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Oeste",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "História dos achados do bone bed de pterossauros em Cruzeiro do Oeste (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Diamante do Norte",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Floresta ripária do Ribeirão Scherer na EE do Caiuá, Diamante do Norte, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Diamante do Norte",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Ictiofauna do ribeirão Diamante na EE do Caiuá, Diamante do Norte (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Aliança do Ivaí",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Estudo sobre a agropecuária de Nova Aliança do Ivaí no século XXI",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Querência do Norte",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Resumo: 'trata dos impactos da Reforma Agrária no município de Querência do Norte'",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Querência do Norte",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Cotidiano de assentados e pré-assentados no município de Querência do Norte-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Querência do Norte",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Mapeia solos em várzeas do município de Querência do Norte (APA do Rio Paraná)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Altônia",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Levantamento quantitativo da arborização urbana do município de Altônia - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Altônia",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Levantamento arqueológico na área da Lagoa Xambrê, município de Altônia (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Altônia",
+      "indice": 3,
+      "escopo": "municipio",
+      "evidencia": "Diagnóstico preliminar da comunidade de pescadores da Vila Yara, Altônia - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Tomé",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Expansão da monocultura canavieira no município de São Tomé-PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ivaiporã",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Recuperação histórica de Ivaiporã (PR) com fotografias e história oral",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Versões do conflito de abril de 1923 na Vila da Pitanga, atual Pitanga (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 6,
+      "escopo": "municipio",
+      "evidencia": "Impactos da acumulação capitalista sobre os camponeses de Pitanga/PR (1930-2017)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lunardelli",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Turismo religioso em Lunardelli e Santuário Santa Rita de Cássia",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lunardelli",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Turismo religioso e desenvolvimento local em Lunardelli (comparado a El Rincón)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lunardelli",
+      "indice": 2,
+      "escopo": "municipio",
+      "evidencia": "Culto a Santa Rita de Cássia no santuário de Lunardelli, PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Arapuã",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Política de assistência social pós-SUAS no município de Arapuã/PR (2005-2014)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Godoy Moreira",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Levantamento da arborização da Praça da Matriz em Godoy Moreira - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Godoy Moreira",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Análise quali-quantitativa da arborização de ruas de Godoy Moreira - PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lidianópolis",
+      "indice": 1,
+      "escopo": "municipio",
+      "evidencia": "Trajetórias das famílias de pescadores de Porto Ubá, povoado de Lidianópolis",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rosário do Ivaí",
+      "indice": 0,
+      "escopo": "municipio",
+      "evidencia": "Evasão escolar e infrequência estudantil no município de Rosário do Ivaí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cascavel",
+      "indice": 10,
+      "escopo": "regiao",
+      "recorte": "Oeste do Paraná (territórios Guarani)",
+      "evidencia": "Mapeia ~30 aldeamentos Guarani no Oeste do Paraná; cita aldeia antiga em Cascavel.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Fronteira Brasil-Paraguai (Foz do Iguaçu e Hernandárias)",
+      "evidencia": "Analisa dois museus de Itaipu na fronteira: Ecomuseu (Foz) e Hernandárias (PY).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 6,
+      "escopo": "regiao",
+      "recorte": "Tríplice Fronteira (Foz do Iguaçu, Ciudad del Este e Puerto Iguazú)",
+      "evidencia": "Analisa patrimônio arquitetônico e urbano na Tríplice Fronteira (BR, PY e AR).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 8,
+      "escopo": "regiao",
+      "recorte": "Oeste do Paraná / Parque Nacional do Iguaçu",
+      "evidencia": "Migração no Oeste do Paraná e desapropriação na ampliação do Parque Nacional do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 10,
+      "escopo": "regiao",
+      "recorte": "Fronteira Foz do Iguaçu–Ciudad del Este (espaço binacional)",
+      "evidencia": "Focaliza a Ponte Internacional da Amizade entre Foz do Iguaçu (BR) e Ciudad del Este.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Foz do Iguaçu",
+      "indice": 11,
+      "escopo": "regiao",
+      "recorte": "Tríplice Fronteira (Brasil, Paraguai e Argentina)",
+      "evidencia": "Estuda culturas alimentares em feiras da fronteira BR-PY-AR (Feirinha da JK em Foz).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Francisco Beltrão",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Sudoeste do Paraná (Revolta dos Posseiros de 1957)",
+      "evidencia": "Revolta dos Posseiros de 1957 no Sudoeste do Paraná; cita Francisco Beltrão.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Francisco Beltrão",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Indicação Geográfica Sudoeste do Paraná (queijo colonial)",
+      "evidencia": "Ficha da IP Sudoeste do Paraná (queijo colonial); lista Francisco Beltrão na área.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Toledo",
+      "indice": 10,
+      "statusNovo": "complementar",
+      "evidencia": "Dissertação trata exclusivamente de Maripá/PR (trator, orquídea e tilápia), não de Toledo.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Assis Chateaubriand",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Piscicultura no Oeste do Paraná",
+      "evidencia": "Tese sobre piscicultura no Oeste do Paraná; cita Assis Chateaubriand (9.046 t).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Laranjeiras do Sul",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Território Cantuquiriguaçu (Centro-Sul do Paraná)",
+      "evidencia": "Disputa territorial e políticas no território Cantuquiriguaçu; inclui Laranjeiras do Sul.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Laranjeiras do Sul",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Território Federal do Iguaçu / região de Laranjeiras do Sul",
+      "evidencia": "Formação docente na região de Laranjeiras do Sul e cidades do Território do Iguaçu.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Laranjeiras do Sul",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Território Federal do Iguaçu (1946)",
+      "evidencia": "Organização da educação no Território Federal do Iguaçu (1946); cita Laranjeiras do Sul.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pato Branco",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Indicação Geográfica Sudoeste do Paraná (queijo colonial)",
+      "evidencia": "Ficha da IP Sudoeste do Paraná (queijo colonial); lista Pato Branco na área.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Dois Vizinhos",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Núcleo Regional de Educação de Dois Vizinhos (7 municípios)",
+      "evidencia": "Analisa 15 escolas do campo nos 7 municípios do NRE de Dois Vizinhos-PR.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Dois Vizinhos",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Indicação Geográfica Sudoeste do Paraná (queijo colonial)",
+      "evidencia": "Ficha da IP Sudoeste do Paraná (queijo colonial); lista Dois Vizinhos na área.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Clevelândia",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Sudoeste do Paraná (Palmas e Clevelândia, 1890-1930)",
+      "evidencia": "Processo de escolarização no Sudoeste do Paraná (1890-1930); trata de Clevelândia.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Helena",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Municípios de Santa Helena e Itaipulândia (royalties de Itaipu)",
+      "evidencia": "Analisa royalties de Itaipu na educação de dois municípios: Santa Helena e Itaipulândia.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Itaipulândia",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Municípios de Santa Helena e Itaipulândia (royalties de Itaipu)",
+      "evidencia": "Analisa royalties de Itaipu na educação de dois municípios: Santa Helena e Itaipulândia.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Palotina",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Oeste do Paraná (atuação dos Palotinos na colonização)",
+      "evidencia": "Estuda a atuação da Congregação dos Palotinos na colonização do Oeste do Paraná.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Maripá",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Municípios de Toledo e Maripá (Oeste do Paraná)",
+      "evidencia": "Diagnóstico da piscicultura na agricultura familiar de dois municípios: Toledo e Maripá.",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cruzeiro do Iguaçu",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Entorno do reservatório da UHE de Salto Caxias",
+      "evidencia": "Segundas residências no entorno do reservatório da UHE Salto Caxias (foco em Cruzeiro).",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Estado do Paraná (acervo do Museu Paranaense em Curitiba)",
+      "evidencia": "Projeto com Xetá, Kanhgág e Mbyá-Guarani sobre fotos do Museu Paranaense",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Curitiba",
+      "indice": 5,
+      "escopo": "regiao",
+      "recorte": "Estado do Paraná (Brasil meridional)",
+      "evidencia": "Imigração polonesa no estado do Paraná (1870-1920); cita colônia Pilarzinho",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São José dos Pinhais",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Serra do Mar paranaense (Caminho do Arraial)",
+      "evidencia": "Trilha colonial na Serra do Mar, de Morretes ao antigo Arraial Grande",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Almirante Tamandaré",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Região Metropolitana de Curitiba (RMC)",
+      "evidencia": "Livro sobre a RMC (Curitiba Açu) com capítulo dedicado a Almirante Tamandaré",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Araucária",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Região de Curitiba (Contorno Leste)",
+      "evidencia": "Salvamento do Contorno Leste de Curitiba; cita sítios do Passaúna em Araucária",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraquara",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Mananciais da Serra do Mar (PR)",
+      "evidencia": "História ambiental dos Mananciais da Serra do Mar; cita o rio Piraquara",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraquara",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Parque Estadual da Serra da Baitaca (Piraquara e Quatro Barras)",
+      "evidencia": "Plano de manejo do PE Serra da Baitaca, em Quatro Barras e Piraquara",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Piraquara",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Região Metropolitana de Curitiba (RMC)",
+      "evidencia": "Livro sobre a RMC (Curitiba Açu) com capítulo dedicado a Piraquara",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Adrianópolis",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Vale do Ribeira paranaense (PE das Lauráceas e entorno)",
+      "evidencia": "PE das Lauráceas e seis quilombos do Vale do Ribeira (cinco em Adrianópolis)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Adrianópolis",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Parque Estadual das Lauráceas (Adrianópolis e Tunas do Paraná)",
+      "evidencia": "Plano de manejo do PE das Lauráceas: Adrianópolis (17,8%) e Tunas do Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Cianorte",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Norte e Noroeste do Paraná (cidades da CMNP)",
+      "evidencia": "Forma urbana de cidades da CMNP; cita Cianorte entre as quatro grandes cidades",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Loanda",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Norte e Noroeste do Paraná",
+      "evidencia": "Trabalhadores nortistas no Norte/Noroeste do PR; pesquisa arquivos de Loanda",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Paranavaí",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (Microrregião de Paranavaí)",
+      "evidencia": "Metodologia do Projeto Memória do Noroeste do PR – Microrregião de Paranavaí",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Ilhas do rio Paraná (APA das Ilhas e Várzeas)",
+      "evidencia": "Estuda cinco ilhas em Porto Rico, Querência do Norte e São Pedro do Paraná",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Porto Rico",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (entre foz dos rios Paranapanema e Ivaí)",
+      "evidencia": "Levantamento arqueológico no noroeste do PR; inclui o município de Porto Rico",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Umuarama",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Serra dos Dourados (Noroeste do Paraná)",
+      "evidencia": "Invasão dos territórios do povo Xetá na Serra dos Dourados/PR",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Umuarama",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Serra dos Dourados / margem esquerda do rio Ivaí (PR)",
+      "evidencia": "Trajetória de remanescentes Xetá da Serra dos Dourados; cita Umuarama",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Umuarama",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Serra dos Dourados / Noroeste do Paraná",
+      "evidencia": "Notícias sobre os Xetá da Serra dos Dourados; cita Umuarama e Douradina",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marilena",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Microrregião Areia Branca do Tucum (Extremo Noroeste do Paraná)",
+      "evidencia": "Colonização da Areia Branca do Tucum; cita Colonizadora Marilena e Marilena",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marilena",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Alto curso do Rio Paraná (trecho Guaíra–Marilena)",
+      "evidencia": "Extração de areia no canal do Alto Rio Paraná entre Guaíra e Marilena (PR)",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Londrina",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Microrregião Areia Branca do Tucum (Extremo Noroeste do Paraná)",
+      "evidencia": "Colonização da Areia Branca do Tucum; cita Imobiliária Nova Londrina e a cidade",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Nova Aliança do Ivaí",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Rede urbana de Maringá (Paranavaí, Nova Esperança e Nova Aliança do Ivaí)",
+      "evidencia": "Dinâmica de Paranavaí, Nova Esperança e Nova Aliança do Ivaí na rede de Maringá",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Altônia",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (área da Companhia Byington)",
+      "evidencia": "Ação da Cia. Byington no Noroeste do PR; focaliza Altônia e outros 4 municípios",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rondon",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (Cianorte, Rondon e São Tomé)",
+      "evidencia": "Planos diretores municipais de pequeno porte no PR: Cianorte, Rondon e São Tomé",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Tomé",
+      "indice": 1,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (Rondon, São Tomé e Cidade Gaúcha)",
+      "evidencia": "Trabalhadores da cana no Noroeste Paranaense; inclui São Tomé, Rondon e C. Gaúcha",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Tomé",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Bacia do Ribeirão São Tomé (Cianorte e São Tomé)",
+      "evidencia": "Uso do solo na bacia do ribeirão São Tomé, integrada por Cianorte e São Tomé",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Tomé",
+      "indice": 3,
+      "escopo": "regiao",
+      "recorte": "Noroeste do Paraná (Cianorte, Rondon e São Tomé)",
+      "evidencia": "Planos diretores municipais de pequeno porte no PR: Cianorte, Rondon e São Tomé",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ivaiporã",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Médio rio Ivaí (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Ocupação do médio rio Ivaí; abrange Ivaiporã e outros sete municípios",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Ivaiporã",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Território do Ubá (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Territorialização da STUL no Território do Ubá; abrange Ivaiporã e região",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Interior do Paraná (região de Pitanga)",
+      "evidencia": "Luta Kaingang no interior do PR; estuda o conflito de 1923 na Vila da Pitanga",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 2,
+      "escopo": "regiao",
+      "recorte": "Região Centro do Paraná",
+      "evidencia": "Formação socioespacial da Região Centro do Paraná; aborda Pitanga e 1923",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 4,
+      "escopo": "regiao",
+      "recorte": "Sertão de Pitanga / Região Central do Paraná (Pitanga e Manoel Ribas)",
+      "evidencia": "Fotopinturas caboclas na região central do PR: famílias de Pitanga e Manoel Ribas",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pitanga",
+      "indice": 5,
+      "escopo": "regiao",
+      "recorte": "Serra da Pitanga / Região Imediata de Pitanga (7 municípios)",
+      "evidencia": "Rede rodoviária e indicadores dos sete municípios da Região Imediata de Pitanga",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Manoel Ribas",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Bacia do Rio Ivaí (foco em Campo Mourão e TI Ivaí)",
+      "evidencia": "Presença indígena na Bacia do Rio Ivaí; cita aldeia/TI Ivaí em Manoel Ribas",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São João do Ivaí",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Médio rio Ivaí (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Ocupação do médio rio Ivaí; inclui São João do Ivaí entre os oito municípios",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Lidianópolis",
+      "indice": 0,
+      "escopo": "regiao",
+      "recorte": "Médio rio Ivaí (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Ocupação do médio rio Ivaí (8 municípios; inclui Lidianópolis e foco em Porto Ubá)",
+      "data": "2026-12-15"
+    }
+  ],
+  "adiadosLote4D12": [
+    {
+      "municipio": "Clevelândia",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Percurso da Estrada de Palmas-Palmeira (1854-1916)",
+      "evidencia": "Escolarização na rota da Estrada de Palmas-Palmeira; cita Bela Vista/Clevelândia.",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Capanema",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Fronteira Capanema (PR) – Comandante Andresito (AR)",
+      "evidencia": "Historicidades da fronteira Brasil-Argentina entre Capanema (PR) e Comandante Andresito.",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pato Bragado",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Municípios de Pato Bragado e São José das Palmeiras (Oeste do Paraná)",
+      "evidencia": "Estudo comparativo do desenvolvimento de Pato Bragado e São José das Palmeiras.",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Pato Bragado",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Fronteira Pato Bragado (PR) – Nueva Esperanza (PY)",
+      "evidencia": "Redes transfronteiriças entre Pato Bragado (PR) e Nueva Esperanza (Paraguai).",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Loanda",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Microrregião Areia Branca do Tucum (Extremo Noroeste do Paraná)",
+      "evidencia": "Colonização da Areia Branca do Tucum; cita origem de Loanda e vizinhas",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Pedro do Paraná",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Microrregião Areia Branca do Tucum (Extremo Noroeste do Paraná)",
+      "evidencia": "Colonização da Areia Branca do Tucum; São Pedro do PR surgiu da Fazenda São Pedro",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Pedro do Paraná",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Ilhas do rio Paraná (APA das Ilhas e Várzeas)",
+      "evidencia": "Estuda cinco ilhas em Porto Rico, Querência do Norte e São Pedro do Paraná",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Marilena",
+      "indice": 2,
+      "veredito": "regiao",
+      "recorte": "Marilena e São Pedro do Paraná (gleba Areia Branca do Tucum)",
+      "evidencia": "Luta pela terra em Marilena e São Pedro do Paraná na gleba Areia Branca do Tucum",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Santa Cruz de Monte Castelo",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Noroeste do Paraná (assentamentos de reforma agrária)",
+      "evidencia": "Reforma agrária no Noroeste do PR; seção 2.6.3 trata de assentamento no município",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Carlos do Ivaí",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "São Carlos do Ivaí e Floraí (contato arenito-basalto)",
+      "evidencia": "Comportamento edafoclimático nos municípios de São Carlos do Ivaí e Floraí (PR)",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São Jorge do Patrocínio",
+      "indice": 0,
+      "veredito": "regiao",
+      "recorte": "Noroeste do Paraná (área da Companhia Byington)",
+      "evidencia": "Ação da Cia. Byington no Noroeste do PR; focaliza São Jorge do Patrocínio e +4",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Rondon",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Noroeste do Paraná (Rondon, São Tomé e Cidade Gaúcha)",
+      "evidencia": "Trabalhadores da cana no Noroeste Paranaense; estuda Rondon, São Tomé e C. Gaúcha",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "Manoel Ribas",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Território do Ubá (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Território do Ubá (STUL); lista Manoel Ribas entre os municípios da área",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    },
+    {
+      "municipio": "São João do Ivaí",
+      "indice": 1,
+      "veredito": "regiao",
+      "recorte": "Território do Ubá (entre os rios Ivaí e Corumbataí)",
+      "evidencia": "Território do Ubá (STUL); lista São João do Ivaí entre os municípios da área",
+      "motivoAdiado": "Aguarda busca de 2a pesquisa municipal no Lote 4 e aplicacao D12 no Lote 5",
+      "data": "2026-12-15"
+    }
+  ]
+}
