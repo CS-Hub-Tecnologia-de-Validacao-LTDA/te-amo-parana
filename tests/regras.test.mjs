@@ -379,31 +379,64 @@ test('H7: Regra 8 trilíngue em scripts/, sem URLs duplicadas na mesma cidade, l
   }
 });
 
-test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regra 11), pronto sem escopo e links ruins em pronto', () => {
-  // 1. Gênero adivinhado em leituras-cidades.json (ratchet datado em 2026-12-15; zerado no PR M7)
+test('Frente 13 (passo 2): guardas contra regressão em gênero adivinhado (Regra 11), jargão de processo (Regra 9), pronto sem escopo e links ruins em pronto', () => {
+  // 1. Gênero adivinhado (Regra 11) e jargão de processo (Regra 9) zerados no PR M7 (15/12/2026)
   const leituras = lerJson('src/data/leituras-cidades.json');
-  const EXCECOES_GENERO_LEITURAS = {
-    'Apucarana': 1, 'Arapuã': 1, 'Assis Chateaubriand': 1, 'Bandeirantes': 1, 'Cambará': 1,
-    'Capanema': 1, 'Carlópolis': 1, 'Cerro Azul': 1, 'Godoy Moreira': 1, 'Loanda': 1,
-    'Manoel Ribas': 1, 'Marialva': 1, 'Marilena': 1, 'Medianeira': 2, 'Nova Londrina': 1,
-    'Pato Bragado': 1, 'Piraí do Sul': 2, 'Porecatu': 1, 'Ribeirão Claro': 2, 'Rosário do Ivaí': 1,
-    'Santo Antônio da Platina': 1, 'São João do Ivaí': 1, 'São Miguel do Iguaçu': 1, 'Sapopema': 1,
-    'Siqueira Campos': 1, 'Telêmaco Borba': 1, 'Toledo': 1, 'Wenceslau Braz': 1,
-  };
-  let somaGeneroLeituras = 0;
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const ficha = lerJson('src/data/ficha-estudos.json');
+  const atrativos = lerJson('src/data/atrativos.json');
+  const detalhes = lerJson('src/data/atrativos-detalhes.json');
+
+  const RE_ELE_ELA_AUTOR =
+    /\b(?:Ele|Ela)\s+(?:defende|conclui|encontr\w*|analis\w*|critic\w*|mostr\w*|apont\w*|destac\w*|relat\w*|observ\w*|regist\w*|estud\w*|investig\w*|prop\w*|suger\w*|afirm\w*|discut\w*|examin\w*|identific\w*|tamb[eé]m\s+\w+)/;
+
   for (const [cid, v] of Object.entries(leituras)) {
-    const qtd = detectarGeneroAdivinhado(v?.texto || '').length;
-    somaGeneroLeituras += qtd;
-    const teto = EXCECOES_GENERO_LEITURAS[cid] || 0;
+    const txt = typeof v === 'string' ? v : (v?.texto || '');
+    const hits = detectarGeneroAdivinhado(txt);
+    assert.equal(hits.length, 0, `Regra 11: gênero adivinhado em leituras-cidades.json (${cid}: ${hits.join(', ')})`);
     assert.ok(
-      qtd <= teto,
-      `Regra 11: gênero adivinhado em leituras-cidades.json (${cid}: ${qtd} > teto ${teto})`,
+      !/segundo n[ií]vel|em confer[eê]ncia|aguarda consulta|precisa ser consultado|aguardando leitura|\bn[aã]o conferi\b/i.test(txt),
+      `Regra 9: jargão interno de processo em leituras-cidades.json (${cid})`,
     );
   }
-  assert.equal(somaGeneroLeituras, Object.values(EXCECOES_GENERO_LEITURAS).reduce((a, b) => a + b, 0), 'Atualize EXCECOES_GENERO_LEITURAS ao corrigir cidades');
+
+  for (const [cid, lista] of Object.entries(eixos.porCidade)) {
+    for (const it of lista) {
+      for (const [campo, val] of [['tx', it.tx], ['cu', it.cu], ['cr', it.cr]]) {
+        const hits = detectarGeneroAdivinhado(val || '');
+        assert.equal(hits.length, 0, `Regra 11: gênero adivinhado em eixos-escola.json (${cid}.${campo}: ${hits.join(', ')})`);
+        if (campo !== 'cr') {
+          assert.ok(!RE_ELE_ELA_AUTOR.test(val || ''), `Regra 11: pronome Ele/Ela para autoria em eixos-escola.json (${cid}.${campo})`);
+        }
+      }
+    }
+  }
+
+  for (const [cid, lista] of Object.entries(ficha)) {
+    for (const it of lista) {
+      for (const [campo, val] of [['tx', it.tx], ['cu', it.cu], ['cr', it.cr]]) {
+        const hits = detectarGeneroAdivinhado(val || '');
+        assert.equal(hits.length, 0, `Regra 11: gênero adivinhado em ficha-estudos.json (${cid}.${campo}: ${hits.join(', ')})`);
+        if (campo !== 'cr') {
+          assert.ok(!RE_ELE_ELA_AUTOR.test(val || ''), `Regra 11: pronome Ele/Ela para autoria em ficha-estudos.json (${cid}.${campo})`);
+        }
+      }
+    }
+  }
+
+  for (const a of atrativos) {
+    const hits = detectarGeneroAdivinhado(a.resumo || '');
+    assert.equal(hits.length, 0, `Regra 11: gênero adivinhado em atrativos.json (${a.id}: ${hits.join(', ')})`);
+  }
+
+  for (const [id, d] of Object.entries(detalhes)) {
+    assert.ok(
+      !/\bn[aã]o conferi\b/i.test(JSON.stringify(d)),
+      `Regra 9: primeira pessoa "Não conferi" em atrativos-detalhes.json (${id})`,
+    );
+  }
 
   // 2. Trabalhos pronto sem escopo: 0 em cidades novas (fora da base legada de 145 + Oeste do Paraná) e teto global <= 526
-  const eixos = lerJson('src/data/eixos-escola.json');
   const cidadesLegadasSemEscopo = new Set([...eixos.eixos.flatMap((e) => e.cidades || []), 'Oeste do Paraná']);
   let totalSemEscopo = 0;
   for (const [cid, lista] of Object.entries(eixos.porCidade)) {
