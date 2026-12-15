@@ -422,7 +422,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalCatalogado, 2117);
+  assert.equal(acervoAcademico.totalCatalogado, 2116);
   assert.equal(acervoAcademico.totalPrioridadeA, 918);
   assert.equal(acervoAcademico.cidadesCatalogadas, 381);
   assert.equal(acervoAcademico.destaques.length, 40);
@@ -437,7 +437,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   // Valida eixos-escola.json (1328 URLs válidas ou vazias, zero tx em conferir!)
   assert.equal(eixosEscola.eixos.length, 9, 'eixos-escola.json deve conter os 9 eixos');
   assert.equal(eixosEscola.linhasTematicas.length, 6, 'eixos-escola.json deve conter as 6 linhas temáticas');
-  assert.equal(eixosEscola.resumoContagens.total, 2117, 'eixos-escola.json deve indexar todos os 2117 trabalhos');
+  assert.equal(eixosEscola.resumoContagens.total, 2116, 'eixos-escola.json deve indexar todos os 2116 trabalhos');
   const todosItens = Object.values(eixosEscola.porCidade).flat();
   assert.equal(todosItens.length, eixosEscola.resumoContagens.total, 'resumoContagens.total = itens de porCidade');
   for (const k of ['pronto', 'restricao', 'complementar', 'conferir']) {

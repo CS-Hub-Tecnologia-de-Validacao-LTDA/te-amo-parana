@@ -85,16 +85,25 @@ export function montarIndiceBusca({ ler }) {
   }
 
   // 5. Trabalhos acadêmicos (pronto e restricao — os que sustentam leitura)
+  // Chaves regionais fora de rede.cidades (ex.: "Oeste do Paraná") apontam para o hub do eixo correspondente (zero 404).
+  const redeCidadesSet = new Set(rede.cidades.map((c) => c.nome));
   for (const [cid, lista] of Object.entries(eixosEscola.porCidade || {})) {
+    const ehCidadeRede = redeCidadesSet.has(cid);
     const slug = cidadeSlug(cid);
     for (const it of lista) {
       if (it.s !== 'pronto' && it.s !== 'restricao') continue;
+      let url = `${BASE}/cidade/${slug}/`;
+      if (!ehCidadeRede) {
+        const numEixo = Number(/\d+/.exec(it.e || '')?.[0] || 6);
+        const regAlvo = regiaoPorNum.get(numEixo);
+        url = regAlvo ? `${BASE}/eixo/${regAlvo.id}/` : `${BASE}/escola/`;
+      }
       const tituloCurto = it.cr.length > 120 ? it.cr.slice(0, 117).replace(/\s+\S*$/, '') + '…' : it.cr;
       trabalhos.push({
         tipo: 'trabalho',
         titulo: tituloCurto,
         cidade: cid,
-        url: `${BASE}/cidade/${slug}/`,
+        url,
         termos: normalizarTermo(`${cid} ${it.l} ${it.pt || ''} ${it.cr}`),
       });
     }

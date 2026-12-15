@@ -284,6 +284,8 @@ export function integrarOnda({
     const trabalhosAceitos = [];
     const provasPorIndex = new Map();
     const motivosRejeicaoTrabalhos = [];
+    const urlsLoteVistas = new Map();
+    const normUrlLote = (u) => String(u || '').trim().toLowerCase().replace(/\/+$/, '');
 
     for (const raw of brutos) {
       const res = normalizarTrabalho(raw, eixoNum);
@@ -295,7 +297,16 @@ export function integrarOnda({
         motivosRejeicaoTrabalhos.push(`${raw?.cr || '(sem crédito)'}: ${res.erros.join('; ')}`);
         continue;
       }
+      const uNorm = normUrlLote(res.item.u);
+      if (uNorm && urlsLoteVistas.has(uNorm)) {
+        const idxExist = urlsLoteVistas.get(uNorm);
+        const exist = trabalhosAceitos[idxExist];
+        if (!exist.cu && res.item.cu) exist.cu = res.item.cu;
+        if (res.item.nc) exist.nc = true;
+        continue;
+      }
       const idx = trabalhosAceitos.length;
+      if (uNorm) urlsLoteVistas.set(uNorm, idx);
       trabalhosAceitos.push(res.item);
       provasPorIndex.set(idx, res.prova);
     }

@@ -251,7 +251,7 @@
     },
     {
       "nome": "Entre Matas, Morros e Rios",
-      "municipiosNaPagina": 19,
+      "municipiosNaPagina": 18,
       "cidadesDaRede": [
         "Pitanga",
         "Laranjeiras do Sul",
@@ -362,7 +362,7 @@
     },
     {
       "nome": "Riquezas do Oeste",
-      "municipiosNaPagina": 30,
+      "municipiosNaPagina": 32,
       "cidadesDaRede": [
         "Cascavel",
         "Toledo",
@@ -3246,7 +3246,7 @@
       "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 10
+      "trabalhos": 9
     },
     {
       "nome": "Piên",
