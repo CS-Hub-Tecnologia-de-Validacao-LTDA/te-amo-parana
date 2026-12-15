@@ -6,6 +6,7 @@ import { lugaresDaEdicao } from './lugares.mjs';
 import { atlas } from './atlas.mjs';
 import { passeios } from './passeios.mjs';
 import { gerarHubs } from './hubs.mjs';
+import { gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
 import { gerarSitemaps } from './sitemap.mjs';
 import { dividirEixosSeGrande } from './dividir-eixos.mjs';
@@ -150,6 +151,19 @@ await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
 await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local });
 await gerarHubs({ ler, h, fotos, lugares, publicar });
 
+// Frente 05: páginas traduzidas (/en/ e /es/) + hreflang recíproco e seletor condicional só nas páginas traduzidas
+let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos: new Set() };
+if (!ld) {
+  idiomasInfo = await gerarPaginasIdiomas({ ler, h, fotos, lugares, dominio, modelo, indexaveis, links });
+  for (const ptPath of idiomasInfo.caminhosTraduzidos) {
+    const arq = ptPath === '/' ? 'dist/index.html' : `dist${ptPath}index.html`;
+    if (existsSync(arq)) {
+      const atual = readFileSync(arq, 'utf8');
+      writeFileSync(arq, injetarTraducaoNaPaginaPt(atual, ptPath, dominio, BASE));
+    }
+  }
+}
+
 // Verifica links internos da capa
 const regexCapa = new RegExp(`href="${BASE}(\\/[a-z0-9-]+\\/[^"]*)"`, 'g');
 for (const m of pagina.matchAll(regexCapa)) {
@@ -219,6 +233,7 @@ writeFileSync(
 - Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${ler('eixos-escola').resumoContagens.total.toLocaleString('pt-BR')} estudos): ${dominio}/escola/
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
 - Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
+- Versões internacionais (40 lugares prioritários e 14 rotas estaduais): ${dominio}/en/ e ${dominio}/es/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
 
@@ -260,4 +275,4 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 
 const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
 const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist' });
-console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);

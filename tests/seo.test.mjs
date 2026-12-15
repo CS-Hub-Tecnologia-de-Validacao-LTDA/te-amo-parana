@@ -26,7 +26,7 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   }
   // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
-  assert.ok(locs.length <= 1061, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.ok(locs.length <= 1220, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
   assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
 
   const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
@@ -41,7 +41,17 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
     const html = readFileSync(arquivo, 'utf8');
 
     assert.ok(html.includes(`<link rel="canonical" href="${loc}"`), `Canonical ausente ou divergente em ${loc}`);
-    assert.ok(html.includes(`<link rel="alternate" hreflang="pt-BR" href="${loc}"`), `hreflang ausente em ${loc}`);
+    if (rel.startsWith('/en/')) {
+      assert.ok(html.includes('<html lang="en"'), `lang="en" ausente em ${loc}`);
+      assert.ok(html.includes(`<link rel="alternate" hreflang="en" href="${loc}"`), `hreflang="en" ausente em ${loc}`);
+      assert.ok(html.includes('hreflang="pt-BR"'), `hreflang="pt-BR" recíproco ausente em ${loc}`);
+    } else if (rel.startsWith('/es/')) {
+      assert.ok(html.includes('<html lang="es"'), `lang="es" ausente em ${loc}`);
+      assert.ok(html.includes(`<link rel="alternate" hreflang="es" href="${loc}"`), `hreflang="es" ausente em ${loc}`);
+      assert.ok(html.includes('hreflang="pt-BR"'), `hreflang="pt-BR" recíproco ausente em ${loc}`);
+    } else {
+      assert.ok(html.includes(`<link rel="alternate" hreflang="pt-BR" href="${loc}"`), `hreflang ausente em ${loc}`);
+    }
     assert.ok(!html.includes('name="robots" content="noindex'), `Página indexável com noindex: ${loc}`);
     assert.ok(!html.includes('teamoparana.com.br'), `Domínio antigo vazando em ${loc}`);
     assert.ok(!html.includes('teamolondrina.com.br'), `Domínio antigo de Londrina vazando em ${loc}`);
@@ -182,4 +192,17 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(londrinaHub.includes('data-sugerir-correcao'), 'Link Sugerir correção ausente em /cidade/londrina/');
   const escolaHub = readFileSync('dist/escola/index.html', 'utf8');
   assert.ok(escolaHub.includes('data-turismo-na-escola') && escolaHub.includes('12.550/2026'), 'Bloco complementar Turismo na Escola ausente em /escola/');
+
+  // Frente 05: /en/ e /es/ com hreflang recíproco, aviso transparente e seletor condicional só nas traduzidas
+  const enHome = readFileSync('dist/en/index.html', 'utf8');
+  const esHome = readFileSync('dist/es/index.html', 'utf8');
+  assert.ok(enHome.includes('<html lang="en"') && enHome.includes('data-aviso-traducao') && enHome.includes('data-seletor-idioma'));
+  assert.ok(esHome.includes('<html lang="es"') && esHome.includes('data-aviso-traducao') && esHome.includes('data-seletor-idioma'));
+  const enFoz = readFileSync('dist/en/lugar/foz-cataratas-iguacu/index.html', 'utf8');
+  const ptFoz = readFileSync('dist/lugar/foz-cataratas-iguacu/index.html', 'utf8');
+  assert.ok(enFoz.includes(`hreflang="pt-BR" href="${SITE}/lugar/foz-cataratas-iguacu/"`));
+  assert.ok(ptFoz.includes(`hreflang="en" href="${SITE}/en/lugar/foz-cataratas-iguacu/"`));
+  assert.ok(ptFoz.includes(`hreflang="es" href="${SITE}/es/lugar/foz-cataratas-iguacu/"`));
+  assert.ok(ptFoz.includes('data-seletor-idioma'), 'Seletor de idioma ausente em ficha traduzida PT');
+  assert.ok(!escolaHub.includes('data-seletor-idioma'), 'Seletor de idioma não deve aparecer em página sem tradução (/escola/)');
 });

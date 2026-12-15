@@ -1,0 +1,41 @@
+id,nome,cidade,destaque,em_rota_estadual,criterio
+foz-cataratas-iguacu,Cataratas do Iguaçu (Parque Nacional do Iguaçu — UNESCO),Foz do Iguaçu,sim,sim,Destino de fronteira + destaque
+foz-marco-tres-fronteiras,Marco das Três Fronteiras,Foz do Iguaçu,sim,sim,Destino de fronteira + destaque
+foz-mesquita-omar,Mesquita Omar Ibn Al-Khattab,Foz do Iguaçu,sim,sim,Destino de fronteira + destaque
+foz-templo-chen-tien,Templo Budista Chen Tien,Foz do Iguaçu,sim,sim,Destino de fronteira + destaque
+foz-usina-itaipu,Usina Hidrelétrica de Itaipu Binacional (Turismo Itaipu),Foz do Iguaçu,sim,sim,Destino de fronteira + destaque
+ant-centro-pilar,Centro Histórico de Antonina & Igreja Matriz do Pilar,Antonina,sim,sim,Destaque + rota estadual
+cmb-parque-historico-carambei,Parque Histórico de Carambeí,Carambeí,sim,sim,Destaque + rota estadual
+cst-moinho-castrolanda,Moinho De Immigrant & Memorial da Imigração Holandesa (Castrolanda),Castro,sim,sim,Destaque + rota estadual
+cwb-jardim-botanico,Jardim Botânico Francisca Maria Garfunkel Rischbieter,Curitiba,sim,sim,Destaque + rota estadual
+cwb-mercado-municipal,Mercado Municipal de Curitiba,Curitiba,sim,sim,Destaque + rota estadual
+cwb-museu-paranaense,Museu Paranaense (MUPA),Curitiba,sim,sim,Destaque + rota estadual
+foz-parque-das-aves,Parque das Aves,Foz do Iguaçu,sim,nao,Destino de fronteira + destaque
+gpv-museu-entre-rios,Museu Histórico de Entre Rios & Centro Cultural Mathias Leh,Guarapuava,sim,sim,Destaque + rota estadual
+gpv-parque-do-lago,Parque do Lago de Guarapuava,Guarapuava,sim,sim,Destaque + rota estadual
+gpv-salto-sao-francisco,Salto São Francisco (Parque Estadual Salto São Francisco da Esperança),Guarapuava,sim,sim,Destaque + rota estadual
+lnd-museu-de-arte,Museu de Arte de Londrina (Antiga Rodoviária),Londrina,sim,sim,Destaque + rota estadual
+lnd-museu-historico,Museu Histórico de Londrina Padre Carlos Weiss,Londrina,sim,sim,Destaque + rota estadual
+lpa-centro-historico-lapa,Centro Histórico da Lapa & Theatro São João (Ponte Tropeira),Lapa,sim,sim,Destaque + rota estadual
+mga-catedral-maringa,Catedral Basílica Menor Nossa Senhora da Glória,Maringá,sim,sim,Destaque + rota estadual
+mga-parque-do-japao,Parque do Japão — Memorial Imin 100,Maringá,sim,sim,Destaque + rota estadual
+mrt-centro-nhundiaquara,Centro Histórico de Morretes & Rio Nhundiaquara,Morretes,sim,sim,Destaque + rota estadual
+mrt-estrada-graciosa,Estrada da Graciosa (PR-410 — Serra do Mar),Morretes,sim,sim,Destaque + rota estadual
+pg-buraco-do-padre,Parque de Natureza Buraco do Padre,Ponta Grossa,sim,sim,Destaque + rota estadual
+pg-museu-campos-gerais,Museu Campos Gerais (Antigo Fórum / UEPG),Ponta Grossa,sim,sim,Destaque + rota estadual
+pg-vila-velha,"Parque Estadual de Vila Velha (Arenitos, Furnas e Lagoa Dourada)",Ponta Grossa,sim,sim,Destaque + rota estadual
+pgu-centro-historico,Centro Histórico & Rua da Praia (Rio Itiberê),Paranaguá,sim,sim,Destaque + rota estadual
+pgu-ilha-do-mel,Ilha do Mel & Fortaleza de Nossa Senhora dos Prazeres,Paranaguá,sim,sim,Destaque + rota estadual
+pru-igreja-sao-josafat,Igreja Matriz Ucraniana São Josafat (Prudentópolis),Prudentópolis,sim,sim,Destaque + rota estadual
+cac-catedral-cascavel,Catedral Metropolitana Nossa Senhora Aparecida,Cascavel,sim,sim,Destaque + rota estadual
+cac-lago-municipal,Parque Ecológico Paulo Gorski (Lago Municipal),Cascavel,sim,sim,Destaque + rota estadual
+clb-gruta-bacaetava,Parque Municipal Gruta do Bacaetava,Colombo,sim,sim,Destaque + rota estadual
+cmr-catedral-museu,Catedral São José & Museu Municipal Deolindo Mendes Pereira,Campo Mourão,sim,sim,Destaque + rota estadual
+grq-superagui-salto-morato,Parque Nacional do Superagui & Reserva Salto Morato,Guaraqueçaba,sim,sim,Destaque + rota estadual
+plm-ponte-papagaios,Ponte dos Papagaios (Recanto dos Papagaios),Palmeira,sim,sim,Destaque + rota estadual
+rld-estacao-museu,"Museu Municipal de Rolândia, Antiga Estação & Estátua do Roland",Rolândia,sim,sim,Destaque + rota estadual
+sjp-caminho-do-vinho,Caminho do Vinho (Colônia Mergulhão),São José dos Pinhais,sim,sim,Destaque + rota estadual
+tbg-canion-guartela,Parque Estadual do Guartelá (Cânion do Rio Iapó),Tibagi,sim,sim,Destaque + rota estadual
+cwb-largo-da-ordem,Largo da Ordem & Setor Histórico,Curitiba,sim,nao,Destaque estadual
+cwb-museu-oscar-niemeyer,Museu Oscar Niemeyer (MON),Curitiba,sim,nao,Destaque estadual
+cwb-opera-de-arame,Ópera de Arame & Parque das Pedreiras,Curitiba,sim,nao,Destaque estadual

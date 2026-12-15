@@ -1,6 +1,11 @@
 # 05 · Inglês e espanhol
 
-Estado: planejada. **Decisão do Guilherme**: publicar em outros idiomas, e com qual tradução (revisada por pessoa ou automática marcada como tal).
+Estado: **concluída em 15/12/2026** (Decisão D4: tradução assistida por IA com conferência independente por retrotradução e aviso transparente em toda página traduzida).
+- **Lista de 40 fichas prioritárias:** `docs/planejamento/dados/fichas-traduzir.csv` (destaques estaduais, fronteira Foz do Iguaçu e paradas de rotas estaduais).
+- **Glossário fixo:** `docs/planejamento/modelos/glossario-idiomas.md`.
+- **Arquivos i18n com detector de drift (`hashOriginal`):** `src/data/i18n/atrativos.{en,es}.json` (40 fichas) e `src/data/i18n/roteiros.{en,es}.json` (14 rotas estaduais).
+- **Páginas estáticas geradas (`scripts/idiomas.mjs`):** 112 páginas indexáveis (`/en/`, `/es/`, `/en/sobre/`, `/es/sobre/`, 40 `/en/lugar/<id>/`, 40 `/es/lugar/<id>/`, 14 `/en/passeios/<id>/`, 14 `/es/passeios/<id>/`), `sitemap-idiomas.xml`, `hreflang` recíproco (`pt-BR`, `en`, `es`, `x-default`) e seletor de idioma exibido somente nas páginas traduzidas.
+- **Testes:** `tests/idiomas.test.mjs` (valida cobertura 40+14, `hashOriginal` contra o PT atual e ausência de palavras proibidas da Regra 8 nos três idiomas) + conferência pós-build em `tests/seo.test.mjs`.
 
 ## Objetivo
 

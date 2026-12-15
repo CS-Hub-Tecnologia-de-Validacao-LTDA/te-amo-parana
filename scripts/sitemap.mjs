@@ -16,10 +16,12 @@ export function classificarRotasSitemap(paths) {
     lugares: [],
     rotas: [],
     eixos: [],
+    idiomas: [],
     geral: [],
   };
   for (const p of paths) {
-    if (p.startsWith('/cidade/') || p.startsWith('/bussola/')) grupos.cidades.push(p);
+    if (p.startsWith('/en/') || p.startsWith('/es/')) grupos.idiomas.push(p);
+    else if (p.startsWith('/cidade/') || p.startsWith('/bussola/')) grupos.cidades.push(p);
     else if (p.startsWith('/lugar/')) grupos.lugares.push(p);
     else if (p.startsWith('/passeios/') || p.startsWith('/viagem/')) grupos.rotas.push(p);
     else if (p.startsWith('/eixo/') || p.startsWith('/territorio/')) grupos.eixos.push(p);
