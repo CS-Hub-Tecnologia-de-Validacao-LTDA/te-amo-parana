@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { memoriaDaFicha } from '../src/lib/memoria.ts';
 import { formatarAcessibilidadeTexto, temInfoAcessibilidadeComFonte } from '../src/lib/acessibilidadeLocal.ts';
-import { textoConferidoEm } from '../src/lib/conferidoEm.ts';
+import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../src/lib/conferidoEm.ts';
 import { bussola, cidadeSlug } from './bussola.mjs';
 import { paisagem } from './paisagem.mjs';
 import { posicao, prancha } from './cartografia.mjs';
@@ -177,6 +177,8 @@ export async function lugaresDaEdicao(ctx) {
           </details>`}
           ${fontes.length ? `<details><summary>Fontes e referências</summary>${fontes.map(s => apoio(s.url, s.label)).join('')}</details>` : ''}
           <p class="rt-acess" data-conferido-em><strong>Conferência da ficha:</strong> ${h(textoConferidoEm(d))}</p>
+          ${textoConfirmadoPor(d) ? `<p class="rt-acess" data-confirmado-por>${h(textoConfirmadoPor(d))} <a href="${BASE}/quem-ajuda/">Ver quem ajuda →</a></p>` : ''}
+          <p class="rt-acess"><a data-sugerir-correcao href="${h(urlSugerirCorrecaoLugar(a.nome, id))}">Sugerir correção nesta ficha ↗</a></p>
           ${rotasAqui.length ? `<p class="rt-acess" data-rotas-lugar><strong>Roteiros que passam por aqui:</strong> ${rotasAqui.map(r => `<a href="${BASE}/passeios/${h(r.id)}/">${h(r.titulo)}</a>`).join(' · ')}</p>` : ''}
         </div>
         <div class="rt-passaporte">${f ? mapaLocal : ''}

@@ -168,4 +168,18 @@ test('hubs estaduais (145 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(maripa.includes('data-para-levar-turma'), 'Bloco Para levar a turma ausente em /cidade/maripa/');
   const eixo6 = readFileSync('dist/eixo/eixo-6-oeste-fronteira/index.html', 'utf8');
   assert.ok(eixo6.includes('data-sequencia-leitura'), 'Sequência de leitura ausente em /eixo/eixo-6-oeste-fronteira/');
+
+  // Frente 03: /quem-ajuda/, NRE em cidades, "Sugerir correção", crédito confirmadoPor e Turismo na Escola em /escola/
+  assert.ok(existsSync('dist/quem-ajuda/index.html'), 'Página /quem-ajuda/ ausente');
+  const quemAjuda = readFileSync('dist/quem-ajuda/index.html', 'utf8');
+  assert.ok(quemAjuda.includes('Museu do Milênio'), 'Confirmação real ausente em /quem-ajuda/');
+  assert.ok(!/\bparceria\b/i.test(quemAjuda), 'Página /quem-ajuda/ não pode usar a palavra parceria (Regra 12)');
+  const milenio = readFileSync('dist/lugar/pru-museu-do-milenio/index.html', 'utf8');
+  assert.ok(milenio.includes('data-confirmado-por') && milenio.includes('Informação confirmada por'), 'Crédito confirmadoPor ausente em pru-museu-do-milenio');
+  assert.ok(milenio.includes('data-sugerir-correcao') && milenio.includes('mailto:contato@ncs.org.br'), 'Link Sugerir correção ausente em pru-museu-do-milenio');
+  const londrinaHub = readFileSync('dist/cidade/londrina/index.html', 'utf8');
+  assert.ok(londrinaHub.includes('data-nre-cidade') && londrinaHub.includes('NRE Londrina'), 'NRE ausente em /cidade/londrina/');
+  assert.ok(londrinaHub.includes('data-sugerir-correcao'), 'Link Sugerir correção ausente em /cidade/londrina/');
+  const escolaHub = readFileSync('dist/escola/index.html', 'utf8');
+  assert.ok(escolaHub.includes('data-turismo-na-escola') && escolaHub.includes('12.550/2026'), 'Bloco complementar Turismo na Escola ausente em /escola/');
 });
