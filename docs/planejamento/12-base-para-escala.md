@@ -1,6 +1,6 @@
 # 12 · Base para executar em escala
 
-Estado: planejada. **Pré-requisito**: rodar antes de colocar várias frentes ou vários agentes em paralelo.
+Estado: concluída em 14/12/2026 (PR #53: formatação dos JSONs grandes com 0% de aumento no gzip; PR #54: integrador `scripts/onda/integrar.mjs`, testes-guarda `tests/regras.test.mjs`, pasta `trabalho/` e `scripts/conferir-links.mjs`). **Pré-requisito** cumprido.
 
 ## Por que esta frente existe
 
