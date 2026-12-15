@@ -21,52 +21,73 @@
       "cr": "Matheus Theodorovitz Prust. Cultura material no Caminho das Tropas: artefatos musicais nas fazendas e vila de Castro (2026). Revista Vórtex (Unespar), v. 14.",
       "u": "https://periodicos.unespar.edu.br/vortex/article/download/11365/7997/49903",
       "nc": false,
-      "tx": "Usa inventários de 1800 a 1870 do Arquivo do Museu do Tropeiro: 13 objetos musicais em 9 inventários (1810-1862), sendo 9 violas, 2 sinos ou campainhas, um realejo e um clarim; a viola aparecia…"
+      "tx": "Usa inventários de 1800 a 1870 do Arquivo do Museu do Tropeiro: 13 objetos musicais em 9 inventários (1810-1862), sendo 9 violas, 2 sinos ou campainhas, um realejo e um clarim; a viola aparecia…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Museu do Tropeiro",
       "cr": "Milena Santos Mayer. Museu, historiografia e patrimônio: a trajetória do Museu do Tropeiro e a institucionalização de um lugar de memória (2022). Unesp, campus de Assis, Programa de Pós-Graduação em História.",
       "u": "https://repositorio.unesp.br/items/3ae3ed40-9d6b-4f9f-90e4-35c7495ead01",
       "nc": false,
-      "tx": "História do Museu do Tropeiro desde a abertura em 1977, apresentado como o primeiro museu do Brasil dedicado ao tropeirismo; como ele escolhe e mostra o passado e que efeitos isso tem na cidade…"
+      "tx": "História do Museu do Tropeiro desde a abertura em 1977, apresentado como o primeiro museu do Brasil dedicado ao tropeirismo; como ele escolhe e mostra o passado e que efeitos isso tem na…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Centro histórico de Castro",
       "cr": "Paulo Roberto Bannach Pucci; Poliana Fabíula Cardozo. Planejamento interpretativo do patrimônio cultural histórico e arquitetônico da região central da cidade de Castro - PR (2008). Turismo & Sociedade (UFPR), v. 1, n. 2.",
       "u": "https://revistas.ufpr.br/turismo/article/download/12932/8730",
       "nc": true,
-      "tx": "Levantamento de julho de 2007: 23 prédios do centro com mais de 90 anos, 22 em estilo de transição entre colonial português e neoclássico (1820 a 1920) e um colonial de meados do século XVIII…"
+      "tx": "Levantamento de julho de 2007: 23 prédios do centro com mais de 90 anos, 22 em estilo de transição entre colonial português e neoclássico (1820 a 1920) e um colonial de meados do século XVIII,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
-      "pt": "Quilombos de Castro (sem ponto no mapa)",
-      "cr": "Diely Pereira; Karina Ferreira de Barros; Willian Samuel Santana da Roza; Marina Comerlatto da Rosa; Rosemeri Segecin Moro. Análise geoecológica da Comunidade Quilombola da Serra do Apon, Castro, PR (2014). Revista Perspectiva Geográfica (Unioeste), v. 9, n. 10.",
-      "u": "https://saber.unioeste.br/index.php/pgeografica/article/download/10340/7555/37550",
-      "nc": false,
-      "tx": "Castro tem quatro comunidades quilombolas certificadas: Tronco, Limitão, Mamans e Serra do Apon. A Serra do Apon começou nos anos 1860, ligada à revolta dos escravizados da Capão Alto (um…",
-      "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio."
-    },
-    {
-      "pt": "Pousos e cidades, p. 46–47",
-      "cr": "Henrique Paulo Schmidlin, Marcelo Polinari e Luiz Manfredini. Trilhas, caminhos e estradas no Paraná: séculos XVI a XIX (2009). Secretaria de Estado da Cultura, Cadernos Paraná da Gente, nº 7.",
-      "u": "https://www.patrimoniocultural.pr.gov.br/sites/patrimonio-cultural/arquivos_restritos/files/documento/2023-02/caderno_pr_da_gente_n7_trilhas_caminhos_e_estradas_no_pr.pdf#page=47",
-      "nc": false,
-      "tx": "A viagem das tropas exigia pousos, pastagem e abastecimento. Investigue quem trabalhava para manter essas estruturas e que vestígios ficaram nas cidades."
-    },
-    {
-      "pt": "Capão Alto e memória quilombola",
+      "pt": "Fazenda Capão Alto (casa tombada pelo Estado)",
       "cr": "Joselia Maria Loyola de Oliveira Gomes. A presença de escravos carmelitas na Fazenda Capão Alto, no Paraná: questões historiográficas (2018). Resgate: Revista Interdisciplinar de Cultura (Unicamp), v. 26, n. 1.",
       "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/resgate/article/view/8649585",
       "nc": true,
-      "tx": "Os carmelitas administraram a Fazenda Capão Alto de 1770 a 1867.",
-      "cu": "Leitura em sala, sem localização ou visita à comunidade."
+      "tx": "Os carmelitas administraram a Fazenda Capão Alto de 1770 a 1867. O arrendamento de 1864 provocou revolta dos cativos; cerca de 50 foram para obras da ferrovia Jundiaí-Campinas e 186 foram…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Somente leitura: comunidades tradicionais e quilombolas não têm endereços privados publicados; visitas dependem de consentimento prévio."
     },
     {
-      "pt": "Capão Alto e memória quilombola",
-      "cr": "Suzimara Ferreira de Souza. Memória(s) na Comunidade Remanescente de Quilombo Serra do Apon-PR: algumas formas de narrar a vida (2018). UEPG, Programa de Pós-Graduação em Estudos da Linguagem.",
-      "u": "https://ri.uepg.br/items/18d3bcfe-6280-4f10-8903-c6501e526f8c",
-      "nc": true,
-      "tx": "Memórias da comunidade em narrativas orais e em fotografias feitas pelos próprios moradores, com método participativo inspirado em Paulo Freire.",
-      "cu": "Leitura em sala, sem localização ou visita à comunidade."
+      "pt": "Castrolanda: moinho, igreja reformada, grupo folclórico",
+      "cr": "Luana Maria Baldissera; Miguel Bahl; Letícia Bartoszeck Nitsche. Legado étnico holandês como atrativo turístico na comunidade de Castrolanda, Paraná, Brasil (2017). Revista Confluências Culturais, v. 6, n. 2.",
+      "u": "https://dialnet.unirioja.es/descarga/articulo/6123503.pdf",
+      "nc": false,
+      "tx": "Castrolanda foi fundada em 1951 por agricultores protestantes holandeses, sobretudo de Drenthe e Overijssel, com pioneiros vindos de Carambeí. Atrativos: moinho de 37 m feito nos 50 anos da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Horários, visitas e datas de eventos mudam: confirme com o local ou o órgão responsável antes de ir."
+    },
+    {
+      "pt": "Praça Getúlio Vargas: Museu do Tropeiro, Casa de Sinhara, Casa da Praça; Casa Emília Erichsen",
+      "cr": "Samara Hevelize de Lima; Elizabeth Johansen. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
+      "u": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567",
+      "nc": false,
+      "tx": "Castro nasceu às margens do Iapó, em torno de uma capela de Sant'Anna dos anos 1740; freguesia nos anos 1770, vila em 1789, cidade em 1857. Fichas de quatro prédios tombados pelo Estado: Museu…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
+      "cu": "Horários, visitas e datas de eventos mudam: confirme com o local ou o órgão responsável antes de ir."
+    },
+    {
+      "pt": "Fazenda Capão Alto e Igreja de Sant'Ana",
+      "cr": "Antonio Liccardo; Gil Francisco Piekarz. Tropeirismo e geodiversidade no Paraná (s.d.). Editora Estúdio Texto, Ponta Grossa; PDF no site do Museu de Ciências Naturais da UEPG.",
+      "u": "https://www2.uepg.br/mcn/wp-content/uploads/sites/250/2026/04/arquivo-em-baixa-LIVRO-TROPEIRISMO-PAGINAS-ESPELHADAS-compactado.pdf",
+      "nc": false,
+      "tx": "Capítulo 'Castro' (p. 154). A Fazenda Capão Alto é o marco da fundação, com capela de taipa de cerca de 1740 e casa-sede de 1840; a matriz de Santana do Iapó liga-se à fazenda dos carmelitas;…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Lapa": [
@@ -4071,7 +4092,7 @@
   "Alto Paraíso": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Silva, Aristeu Vieira da et al. Soroepidemiologia da doença de Chagas no Porto Figueira, distrito de Alto Paraíso – Paraná. Arquivos de Ciências da Saúde da UNIPAR, v. 13, n. 3, 2009.",
+      "cr": "Aristeu Vieira da Silva; Alfredo Wagner Teles da Silva; Duarte Alves do Araújo; Leonardo Garcia Velasquez; Nelton Anderson Bespalez Correa. Soroepidemiologia da doença de Chagas no Porto Figueira, distrito de Alto Paraíso – Paraná. Arquivos de Ciências da Saúde da UNIPAR, v. 13, n. 3, 2009.",
       "u": "https://revistas.unipar.br/index.php/saude/article/view/3201",
       "nc": false,
       "tx": "O estudo avaliou a soroprevalência de anticorpos anti-Trypanosoma cruzi e o perfil socioeconômico de 100 moradores do distrito de Porto Figueira, em Alto Paraíso, registrando 2% de positividade…",
@@ -4240,28 +4261,39 @@
       "cr": "Emílio Carlos Zilli Ruiz, Carla Fernanda Mussio, Milayne Lopes Rickli, Carlos Henrique Boscardin Nauiack. Diversidade e fitossociologia de fragmentos de floresta com Araucária em pequenas propriedades rurais no Estado do Paraná - Brasil (2019). Investigación agraria.",
       "u": "https://scielo.iics.una.py/scielo.php?script=sci_arttext&pid=S2305-06832019000200081&lng=es&nrm=iso&tlng=pt",
       "nc": false,
-      "tx": "A pesquisa analisou a composição florística e a diversidade de seis fragmentos de Floresta Ombrófila Mista em pequenas propriedades rurais de Fernandes Pinheiro. Foram registradas 103 espécies…"
+      "tx": "A pesquisa analisou a composição florística e a diversidade de seis fragmentos de Floresta Ombrófila Mista em pequenas propriedades rurais de Fernandes Pinheiro. Foram registradas 103 espécies…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Flona de Irati (Irati e Fernandes Pinheiro)",
-      "cr": "Attílio Antonio Disperati, Paulo Costa de Oliveira. Copas de Araucária Observadas em Fotografias Aéreas 70 mm Colorido Normal em Escala Muito Grande (1:1.000) (2006). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
+      "cr": "Attilio Antonio Disperati; Paulo Costa de Oliveira Filho. Copas de Araucária Observadas em Fotografias Aéreas 70 mm Colorido Normal em Escala Muito Grande (1:1.000) (2006). LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas).",
       "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/263",
       "nc": false,
-      "tx": "O artigo descreve copas individuais e agrupadas de araucária por meio da fotointerpretação de 17 fotografias aéreas em escala 1:1.000. As imagens cobriram cerca de 60 hectares de floresta…"
+      "tx": "O artigo descreve copas individuais e agrupadas de araucária por meio da fotointerpretação de 17 fotografias aéreas em escala 1:1.000. As imagens cobriram cerca de 60 hectares de floresta…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Fernandes Pinheiro (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fernandespinheiro.pdf",
       "nc": false,
-      "tx": "O documento do IBGE registra que Fernandes Pinheiro figurou como distrito de Teixeira Soares em divisões territoriais de 1936 a 1960. O município foi criado pela lei estadual nº 11.266, de 21…"
+      "tx": "O documento do IBGE registra que Fernandes Pinheiro figurou como distrito de Teixeira Soares em divisões territoriais de 1936 a 1960. O município foi criado pela lei estadual nº 11.266, de 21…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Solange Burgardt, Maysa de Lima Leite, Jorim Souza das Virgens Filho. DIREÇÃO HORÁRIA PREDOMINANTE E DE RAJADA DE VENTO EM LOCALIDADES DOS CAMPOS GERAIS DO PARANÁ E ARREDORES (2011). Revista Brasileira de Climatologia.",
       "u": "https://revistas.ufpr.br/revistaabclima/article/view/25800",
       "nc": false,
-      "tx": "O estudo analisou dados horários de estações meteorológicas sobre direção predominante e rajadas de vento em sete localidades dos Campos Gerais e arredores. Entre elas, Fernandes Pinheiro,…"
+      "tx": "O estudo analisou dados horários de estações meteorológicas sobre direção predominante e rajadas de vento em sete localidades dos Campos Gerais e arredores. Entre elas, Fernandes Pinheiro,…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Guaraniaçu": [
@@ -7780,28 +7812,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Amaporã (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/amapora.pdf",
       "nc": false,
-      "tx": "As terras da atual sede de Amaporã pertenciam ao Estado e foram adquiridas em 1948 por lavradores para o plantio de café, destacando-se os primeiros colonos Justino Rodrigues de Souza, Mariano…"
+      "tx": "As terras da atual sede de Amaporã pertenciam ao Estado e foram adquiridas em 1948 por lavradores para o plantio de café, destacando-se os primeiros colonos Justino Rodrigues de Souza, Mariano…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Ribeirões Conceição, Scherer e Jurema (Diamante do Norte e Amaporã)",
-      "cr": "Zanatta, Naiara. Reproductive strategies of fish populations from three Neotropical streams - doi: 10.4025/actascibiolsci.v35i2.10932 (2012). UEM.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UEM-1_f1bf31f97c3a94bdada16ba52e9a9f00",
+      "cr": "Naiara Zanatta; Vivian de Mello Cionek; Evanilde Benedito. Reproductive strategies of fish populations from three Neotropical streams - doi: 10.4025/actascibiolsci.v35i2.10932 (2012). UEM.",
+      "u": "https://www.periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/10932",
       "nc": false,
-      "tx": "O estudo caracterizou as estratégias reprodutivas de peixes de riachos de primeira ordem por meio de coletas trimestrais realizadas entre junho de 2008 e março de 2009 nos riachos Conceição,…"
+      "tx": "O estudo caracterizou as estratégias reprodutivas de peixes de riachos de primeira ordem por meio de coletas trimestrais realizadas entre junho de 2008 e março de 2009 nos riachos Conceição,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Fazenda Santa Nice (Amaporã-PR)",
-      "cr": "Pistillo, Letícia Zamberlan. CORRELATION AND REGRESSION BETWEEN POSTERIOR HEIGHT AND THORACIC PERIMETER OVER THE LONGISSIMUS MUSCLE AREA, FAT THICKNESS AND INTRAMUSCULAR FAT IN NELLORE CATTLE (2022). UNEAL.",
+      "cr": "Letícia Zamberlan Pistillo; Ana Claudia Camargo; Lilian Souza. CORRELATION AND REGRESSION BETWEEN POSTERIOR HEIGHT AND THORACIC PERIMETER OVER THE LONGISSIMUS MUSCLE AREA, FAT THICKNESS AND INTRAMUSCULAR FAT IN NELLORE CATTLE (2022). UNEAL.",
       "u": "https://diversitasjournal.com.br/diversitas_journal/article/view/1944",
       "nc": false,
-      "tx": "A pesquisa avaliou a relação entre medidas corporais e características de carcaça obtidas por ultrassonografia em bovinos da raça Nelore, usando dados de arquivos da Fazenda Santa Nice, em…"
+      "tx": "A pesquisa avaliou a relação entre medidas corporais e características de carcaça obtidas por ultrassonografia em bovinos da raça Nelore, usando dados de arquivos da Fazenda Santa Nice, em…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Abreu, Ana Paula de. Investigation regarding the presence of Trypanosoma cruzi in triatomines and humans in rural households in the State of Paraná, southern Brazil (2021). UNIFEI.",
+      "cr": "Ana Paula de Abreu; Hevillyn Fernanda Lucas da Silva; Marcella Paula Mansano Sarto; Giullia Ferreira Iunklaus; João Vitor Trovo; Nilma de Souza Fernandes; Amanda Regina Nichi de Sá; Mônica Lucia Gomes; Max Jean de Ornelas Toledo. Investigation regarding the presence of Trypanosoma cruzi in triatomines and humans in rural households in the State of Paraná, southern Brazil (2021). UNIFEI.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNIFEI_5c7a604335a3628e484da5014738c73c",
       "nc": false,
-      "tx": "O trabalho investigou a presença de Trypanosoma cruzi em triatomíneos e moradores de domicílios rurais em quatro municípios do Norte e Centro-Oeste do Paraná, após notificações feitas pelos…"
+      "tx": "O trabalho investigou a presença de Trypanosoma cruzi em triatomíneos e moradores de domicílios rurais em quatro municípios do Norte e Centro-Oeste do Paraná, após notificações feitas pelos…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Guairaçá": [
@@ -7926,28 +7969,39 @@
       "cr": "IBGE. Histórico e formação administrativa de Alto Piquiri (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altopiquiri.pdf",
       "nc": false,
-      "tx": "O povoamento das terras de Alto Piquiri iniciou-se em 1952, quando pioneiros vieram atraídos pela fertilidade do solo e pelo clima favorável à agricultura para implantar os primeiros cafezais e…"
+      "tx": "O povoamento das terras de Alto Piquiri iniciou-se em 1952, quando pioneiros vieram atraídos pela fertilidade do solo e pelo clima favorável à agricultura para implantar os primeiros cafezais e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Baldo, Maria Cleide. ANNUAL RAINFALL TREND AND THE NUMBER OF DAYS WITH RAIN IN THE MUNICIPALITY OF ALTO PIQUIRI- PR THROUGH THE MANN KENDALL TEST (2021). UNESP.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_aa15f19d902bd8aa6f3e3904e4e7e0ab",
+      "cr": "Maria Cleide Baldo; Jose Tadeu Garcia Tommaselli; Luiz Felipe Yuiti Kawahara; Alessandra Arissa Numai. ANNUAL RAINFALL TREND AND THE NUMBER OF DAYS WITH RAIN IN THE MUNICIPALITY OF ALTO PIQUIRI- PR THROUGH THE MANN KENDALL TEST (2021). UNESP.",
+      "u": "https://repositorio.unesp.br/handle/11449/218941",
       "nc": false,
-      "tx": "O artigo analisou a distribuição temporal das chuvas diárias, mensais, sazonais e anuais em Alto Piquiri-PR entre 1976 e 2019, aplicando o teste não paramétrico de Mann-Kendall. Os resultados…"
+      "tx": "O artigo analisou a distribuição temporal das chuvas diárias, mensais, sazonais e anuais em Alto Piquiri-PR entre 1976 e 2019, aplicando o teste não paramétrico de Mann-Kendall. Os resultados…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Gomes, Caroline Marques. CADEIA PRODUTIVA DO LEITE: um estudo sobre a produção de queijo em um laticínio de Alto Piquiri-PR (2022). UFMS.",
       "u": "https://repositorio.ufms.br/handle/123456789/5524",
       "nc": false,
-      "tx": "Por meio de pesquisa participante com observação direta e entrevistas em um laticínio de Alto Piquiri-PR, o trabalho descreveu como ocorrem a produção e a comercialização de queijos no…"
+      "tx": "Por meio de pesquisa participante com observação direta e entrevistas em um laticínio de Alto Piquiri-PR, o trabalho descreveu como ocorrem a produção e a comercialização de queijos no…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Escola Estadual Pequeno Príncipe (Alto Piquiri-PR)",
       "cr": "Silva, João da Mata Alves da. O lúdico como metodologia para o ensino de crianças com deficiência intelectual (2012). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_4dad61932bde0bc9ec98629e50738127",
+      "u": "https://repositorio.utfpr.edu.br/items/c59e6a3b-f243-4817-852c-b37a520766ea",
       "nc": false,
-      "tx": "O trabalho investigou o uso de jogos e brinquedos educativos como recurso metodológico para o ensino de crianças com deficiência intelectual, com foco em estudantes da Escola Estadual Pequeno…"
+      "tx": "O trabalho investigou o uso de jogos e brinquedos educativos como recurso metodológico para o ensino de crianças com deficiência intelectual, com foco em estudantes da Escola Estadual Pequeno…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Cafezal do Sul": [
@@ -7972,8 +8026,8 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Leal, Aguinaldo José Freitas. Viabilidade econômica do cultivo de abacaxi no arenito Caiuá, região noroeste do estado do Paraná (2009). UNESP.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNSP_876dd13d88f6cb00921567d7b0394616",
+      "cr": "Aguinaldo José Freitas Leal; Rerison Catarino da Hora; Teimo Antonio Tonin; Aparecida Conceição Boliani. Viabilidade econômica do cultivo de abacaxi no arenito Caiuá, região noroeste do estado do Paraná (2009). UNESP.",
+      "u": "https://repositorio.unesp.br/handle/11449/231901",
       "nc": false,
       "tx": "Diante da busca por alternativas agrícolas rentáveis para o arenito Caiuá, o estudo avaliou a viabilidade econômica do cultivo de abacaxi na região noroeste do Paraná visitando três produtores…",
       "tipo": "pesquisa",
@@ -7982,7 +8036,7 @@
     },
     {
       "pt": "Rodovia PR-323 (trecho Maringá – Cafezal do Sul)",
-      "cr": "Garbin, Estevão Pastori. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
+      "cr": "Estevão Pastori Garbin; Fernando Luiz de Paula Santil. APLICAÇÃO DA NEOGRÁFICA PARA ANÁLISE DA DISTRIBUIÇÃO DOS POSTOS DE COMBUSTÍVEL PARA CAMINHONEIROS NA RODOVIA PR-323 (2017). UniCesumar.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU%20-1_d45ccfece139e8dec3b8968d01dc60eb",
       "nc": false,
       "tx": "Por meio da Neográfica, o trabalho analisou a distribuição e a adequação dos postos de combustível voltados a caminhoneiros ao longo da rodovia PR-323, no trecho entre Maringá e Cafezal do Sul.…",
@@ -7992,7 +8046,7 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Yamada Danilussi, Bruno. WEED MANAGEMENT IN CORN INTERCROPPED WITH Urochloa ruziziensis (2025). UEMS.",
+      "cr": "Bruno Yamada Danilussi; Leandro Paiola Albrecht; Alfredro Júnior Paiola Albrecht; Willian Bosquette Rosa; Maikon Tiago Yamada Danilussi. WEED MANAGEMENT IN CORN INTERCROPPED WITH Urochloa ruziziensis (2025). UEMS.",
       "u": "https://periodicosonline.uems.br/index.php/agrineo/article/view/8701",
       "nc": false,
       "tx": "O estudo buscou alternativas de controle químico de plantas daninhas no cultivo de milho consorciado com Urochloa ruziziensis, visando reduzir infestações comuns em monocultivos. Foram…",
@@ -8207,23 +8261,31 @@
     {
       "pt": "Escola Estadual de Altamira do Paraná",
       "cr": "Camara, Amarana Paula Viana. Experimentação no ensino de química: elaboração de um material paradidático para o ensino médio com o tema “petróleo e seus derivados” (2017). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_75d5a24b742fe757f85b1a986061a0fa",
+      "u": "https://repositorio.utfpr.edu.br/items/36228b81-0fd8-4a34-b0f9-bc3a3baa68fb",
       "nc": false,
-      "tx": "O trabalho elaborou e aplicou uma proposta didática com experimentação problematizadora no ensino de Química sobre o tema petróleo e seus derivados. A pesquisa qualitativa de intervenção…"
+      "tx": "O trabalho elaborou e aplicou uma proposta didática com experimentação problematizadora no ensino de Química sobre o tema petróleo e seus derivados. A pesquisa qualitativa de intervenção…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8",
+      "cr": "Patrícia de Mattos Alves. \"Ensino de História e História Local: (Re) Conhecendo Memórias e Histórias de Altamira do Paraná\". Dissertação de mestrado, Universidade Estadual do Paraná (Unespar), 2022.",
+      "u": "https://repositorio.unespar.edu.br/handle/123456789/559",
       "nc": false,
-      "s": "conferir"
+      "tx": "A dissertação investiga o ensino de História local no Colégio Estadual Altamira do Paraná com turmas do 9º ano e do Ensino Médio, articulando pesquisa escolar e memórias de famílias e moradores…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Altamira do Paraná (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/altamiradoparana.pdf",
       "nc": false,
-      "tx": "Originalmente inserido nos Campos de Guarapuava, onde moradores esparsos viviam do extrativismo vegetal, o povoado já apresentava crescimento em 1941 e passou ao município de Pitanga em 1943. A…"
+      "tx": "Originalmente inserido nos Campos de Guarapuava, onde moradores esparsos viviam do extrativismo vegetal, o povoado já apresentava crescimento em 1941 e passou ao município de Pitanga em 1943. A…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Nova Cantu": [
@@ -8232,28 +8294,19 @@
       "cr": "Kawatoko, Gabriel Silveira. Projeto de captação de água pluvial no Colégio Estadual do Campo Santo Rei, distrito Santo Rei, cidade Nova Cantu - Paraná (2019). UTFPR.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_10fd5de1c3863f6cb714234be2501532",
       "nc": false,
-      "tx": "O trabalho propõe um projeto de captação e reúso de água da chuva no Colégio Estadual do Campo Santo Rei, localizado no distrito Santo Rei, em Nova Cantu. A iniciativa busca promover economia…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Gotardo, Crislayne. Programa de autocontrole em um laticínio da cidade de Nova Cantu-PR (2014). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_b88feff5facaf8a69c40221a1e42c321",
-      "nc": false,
-      "s": "conferir"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "MORELLO, Caroline Graciana. ANÁLISE DO LOCAL DE DISPOSIÇÃO DE RESÍDUOS EM TRÊS MUNICÍPIOS DE PEQUENO PORTE NO NOREOESTE DO PARANÁ (2011). UniCesumar.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_6b9c09dce003342ccefd39435a72bbb8",
-      "nc": false,
-      "s": "conferir"
+      "tx": "O trabalho propõe um projeto de captação e reúso de água da chuva no Colégio Estadual do Campo Santo Rei, localizado no distrito Santo Rei, em Nova Cantu. A iniciativa busca promover economia…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Nova Cantu (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/novacantu.pdf",
       "nc": false,
-      "tx": "Entre 1948 e 1955, colonizadores vindos do sul do Paraná iniciaram plantações no solo fértil da região de Nova Cantu. A localidade funcionou como distrito de Campo Mourão entre 1958 e 1960 e…"
+      "tx": "Entre 1948 e 1955, colonizadores vindos do sul do Paraná iniciaram plantações no solo fértil da região de Nova Cantu. A localidade funcionou como distrito de Campo Mourão entre 1958 e 1960 e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Rancho Alegre D'Oeste": [
@@ -8282,24 +8335,22 @@
   "Ângulo": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Pazini, Sara Machado de Morais. Análise da qualidade ambiental urbana de Ângulo-PR (2019). UTFPR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_cf7a6ec6a580feb3dd13ebbaba9769b0",
+      "cr": "Rodrigues, Ana Lúcia; Cordovil, Fabíola Castelo de Souza. Planos Diretores para pequenos municípios paranaenses: alternativas ao Estatuto da Cidade. IX Colóquio Internacional de Geocrítica, UFRGS / Universidade de Barcelona, 2007.",
+      "u": "https://www.ub.edu/geocrit/9porto/cordovil.htm",
       "nc": false,
-      "s": "conferir"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "BARBIERI, Barbara Losano. TECNOLOGIAS DE TRATAMENTO DE ESGOTO SANITÁRIO, UM ESTUDO DE CASO NO MUNICÍPIO DE ÂNGULO/PR (2019). UniCesumar.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UNICESU-1_16f264c15b1852c9dc2e6d207cadefc7",
-      "nc": false,
-      "s": "conferir"
+      "tx": "Estudo regional na Região Metropolitana de Maringá analisa a elaboração de Planos Diretores Participativos em três pequenos municípios agrícolas — Ângulo, Doutor Camargo e Presidente Castelo…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Ângulo (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/angulo.pdf",
       "nc": false,
-      "tx": "O histórico relata que a primeira povoação de Ângulo foi formada na década de 1940 por três desbravadores de origem russa — Basílio Pertesew, Dimitri Novikov e George Felmanas —, que adquiriram…"
+      "tx": "O histórico relata que a primeira povoação de Ângulo foi formada na década de 1940 por três desbravadores de origem russa — Basílio Pertesew, Dimitri Novikov e George Felmanas —, que adquiriram…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Floresta": [
@@ -8435,28 +8486,39 @@
       "cr": "do Nascimento, Éder Dias. “Boa Ventura de São Roque is like this” virtual community: a history made by the public (2019). UNESP.",
       "u": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/view/1349",
       "nc": false,
-      "tx": "O artigo reflete sobre a comunidade virtual Boa Ventura de São Roque é Assim no Facebook como um projeto de história pública voltado ao município paranaense. O estudo exploratório mostra a…"
+      "tx": "O artigo reflete sobre a comunidade virtual Boa Ventura de São Roque é Assim no Facebook como um projeto de história pública voltado ao município paranaense. O estudo exploratório mostra a…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Fritsch, Daniel. Family farming and dairy activity:: a study on the “competitive milk” project in the municipality of Boa Ventura de São Roque/PR (2025). UFSM.",
+      "cr": "Daniel Fritsch; Simão Ternoski. Family farming and dairy activity:: a study on the “competitive milk” project in the municipality of Boa Ventura de São Roque/PR (2025). UFSM.",
       "u": "https://periodicos.ufsm.br/extensaorural/article/view/88730",
       "nc": false,
-      "tx": "O estudo analisa o papel da atividade leiteira na agricultura familiar de Boa Ventura de São Roque/PR, município em que 72,21% dos estabelecimentos são familiares. Por meio de estudo de caso…"
+      "tx": "O estudo analisa o papel da atividade leiteira na agricultura familiar de Boa Ventura de São Roque/PR, município em que 72,21% dos estabelecimentos são familiares. Por meio de estudo de caso…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Fasiaben, Maria do Carmo Ramos. Fronteira de eficiência econômica em condições de risco: análise de sistemas de produção familiares da região Centro-Sul do Paraná (2002). USP.",
       "u": "https://bdtd.ibict.br/vufind/Record/USP_b68b2faa427dfabc30e9ba8465e29ac0",
       "nc": false,
-      "tx": "A tese foi conduzida em Boa Ventura de São Roque com o objetivo de conhecer a diversidade dos sistemas de produção agropecuários familiares no município. A partir de uma amostra de 34…"
+      "tx": "A tese foi conduzida em Boa Ventura de São Roque com o objetivo de conhecer a diversidade dos sistemas de produção agropecuários familiares no município. A partir de uma amostra de 34…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Boa Ventura de São Roque (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/boaventuradesaoroque.pdf",
       "nc": false,
-      "tx": "O IBGE relata que a colonização remonta a 1847, quando o médico e pesquisador francês Jean Maurice Faivre organizou um grupo de franceses na Colônia Tereza, em Cândido de Abreu. Acometidas por…"
+      "tx": "O IBGE relata que a colonização remonta a 1847, quando o médico e pesquisador francês Jean Maurice Faivre organizou um grupo de franceses na Colônia Tereza, em Cândido de Abreu. Acometidas por…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Campina do Simão": [
@@ -8591,24 +8653,32 @@
   "Cafeara": [
     {
       "pt": "Ruas urbanas de Cafeara",
-      "cr": "Locastro, João Karlos. CENSO DA ARBORIZAÇÃO URBANA DO MUNICÍPIO DE CAFEARA, PARANÁ (2015). UFPR.",
+      "cr": "João Karlos Locastro; Giliane Gessica Rasbold; Janaina Silva Rossi Perreira; Bruna Soares; Marcelo Galeazzi Caxambu. CENSO DA ARBORIZAÇÃO URBANA DO MUNICÍPIO DE CAFEARA, PARANÁ (2015). UFPR.",
       "u": "https://revistas.ufpr.br/revsbau/article/view/63204",
       "nc": false,
-      "tx": "O trabalho realizou um censo da arborização urbana de Cafeara para mapear problemas e subsidiar planos de manejo municipal. Foram inventariados 1.918 espécimes arbóreos, com predominância de…"
+      "tx": "O trabalho realizou um censo da arborização urbana de Cafeara para mapear problemas e subsidiar planos de manejo municipal. Foram inventariados 1.918 espécimes arbóreos, com predominância de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Ruas urbanas de Cafeara",
-      "cr": "Locastro, João Karlos. EVALUATION OF SUSTAINABLE USE OF URBAN AFFORESTATION IN CAFEARA CITY, PARANÁ STATE (2017). UFSM.",
+      "cr": "João Karlos Locastro; José Luiz Miotto; Bruno Luiz Domingos de Angelis; Marcelo Galeazzi Caxambu. EVALUATION OF SUSTAINABLE USE OF URBAN AFFORESTATION IN CAFEARA CITY, PARANÁ STATE (2017). UFSM.",
       "u": "https://periodicos.ufsm.br/cienciaflorestal/article/view/27735",
       "nc": false,
-      "tx": "A pesquisa avalia as condições de sustentabilidade da arborização urbana de Cafeara por meio de inventário arbóreo associado a entrevistas realizadas no município. Os resultados apontam ações…"
+      "tx": "A pesquisa avalia as condições de sustentabilidade da arborização urbana de Cafeara por meio de inventário arbóreo associado a entrevistas realizadas no município. Os resultados apontam ações…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Capela de Santa Luzia e núcleo de Cafeara",
       "cr": "IBGE. Histórico e formação administrativa de Cafeara (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cafeara.pdf",
       "nc": false,
-      "tx": "Ligada ao ciclo do café no norte do Paraná, Cafeara teve origem em área de 50.000 hectares concedida em 1937 ao engenheiro civil Manoel Firmino de Almeida no então território de Sertanópolis.…"
+      "tx": "Ligada ao ciclo do café no norte do Paraná, Cafeara teve origem em área de 50.000 hectares concedida em 1937 ao engenheiro civil Manoel Firmino de Almeida no então território de Sertanópolis.…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Florestópolis": [
@@ -8637,7 +8707,7 @@
   "Leópolis": [
     {
       "pt": "Escola estadual de ensino médio em Leópolis",
-      "cr": "Fernandes, Pedro Henrique Carnevalli. Violência contra o docente em escola estadual de ensino médio em Leópolis, norte do Paraná (2019). UFSM.",
+      "cr": "Pedro Henrique Carnevalli Fernandes; Patrícia Aparecida Albini Prado. Violência contra o docente em escola estadual de ensino médio em Leópolis, norte do Paraná (2019). UFSM.",
       "u": "https://periodicos.ufsm.br/geografia/article/view/36314",
       "nc": false,
       "tx": "O artigo investiga a violência escolar contra docentes e as formas de enfrentamento em uma escola estadual de ensino médio de Leópolis, por meio de dados secundários do município e…",
@@ -8666,7 +8736,7 @@
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Caldana, Nathan Felipe da Silva. ANALYSES OF WATER BALANCE AND ANNUAL, SEASONAL AND MONTHLY PLUVIOMETRIC VARIABILITY IN PIONEER NORTHERN PARANÁ STATE MESOREGION, BRAZIL (2021). ABCLIMA.",
+      "cr": "Nathan Felipe da Silva Caldana; Luiz Gustavo Batista Ferreira; Iara da Silva; Marcelo Augusto Aguiar e Silva. ANALYSES OF WATER BALANCE AND ANNUAL, SEASONAL AND MONTHLY PLUVIOMETRIC VARIABILITY IN PIONEER NORTHERN PARANÁ STATE MESOREGION, BRAZIL (2021). ABCLIMA.",
       "u": "https://ojs.ufgd.edu.br/rbclima/article/view/14297",
       "nc": false,
       "tx": "O estudo analisou a variabilidade das chuvas e o balanço hídrico na mesorregião do Norte Pioneiro do Paraná entre 1976 e 2018 em escalas anuais, sazonais, mensais e diárias. Identificou-se…",
@@ -8725,8 +8795,8 @@
   "Sertaneja": [
     {
       "pt": "Rio Congonhas em Sertaneja",
-      "cr": "Sousa,José Américo de. Bacterial Community Associated with Fish and Water from Congonhas River, Sertaneja, Paraná, Brazil (2001). TECPAR.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/TECPAR-1_bfcc95a102ce66b6a0a21844718fb9c4",
+      "cr": "José Américo de Sousa; Ângela Teresa Silva-Souza. Bacterial Community Associated with Fish and Water from Congonhas River, Sertaneja, Paraná, Brazil (2001). TECPAR.",
+      "u": "https://www.scielo.br/j/babt/a/kns5H9tw9BrhSPd8qggrcky/?lang=en",
       "nc": false,
       "tx": "O estudo bacteriológico analisou peixes e amostras de água coletadas no Rio Congonhas, em Sertaneja, isolando grupos como Aeromonas (mais frequente nos peixes), Flavobacterium e Acinetobacter…",
       "tipo": "pesquisa",
@@ -9141,25 +9211,32 @@
   "Contenda": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Trindade, José Luiz Ferreira da. Caracterização de variedades de batata do município de Contenda-PR e indicações quanto ao uso doméstico e tecnológico (2012). UTFPR.",
+      "cr": "José Luiz Ferreira da Trindade; Ana Mery de Oliveira Camlofski; Renato João Sossela de Freitas. Caracterização de variedades de batata do município de Contenda-PR e indicações quanto ao uso doméstico e tecnológico (2012). UTFPR.",
       "u": "https://periodicos.utfpr.edu.br/rbta/article/view/1237",
       "nc": false,
-      "tx": "O trabalho destaca Contenda como um dos maiores produtores de batata do estado do Paraná e analisa as variedades Achat, Contenda, Delta, Elvira e Monalisa. Foram avaliados componentes…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "L-Medina,Israel. Ocorrência de Meloidogyne ethiopica no Paraná e reação de cultivares de batata ao nematoide das galhas (2014). ABH.",
-      "u": "https://doi.org/10.1590/s0102-053620140000400018",
-      "nc": true,
-      "tx": "A pesquisa relata a detecção de plantas de batata das cultivares Agata e Caesar debilitadas, com sistema radicular repleto de galhas e empipocamento severo nos tubérculos causado pelo nematoide…",
-      "pertinencia": "coleta"
+      "tx": "O trabalho destaca Contenda como um dos maiores produtores de batata do estado do Paraná e analisa as variedades Achat, Contenda, Delta, Elvira e Monalisa. Foram avaliados componentes…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Contenda (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/contenda.pdf",
       "nc": false,
-      "tx": "Por volta de 1895, imigrantes poloneses encaminhados para o leste da Lapa, perto do Rio Iguaçu, enfrentaram combates pela posse das terras com posseiros locais, dando origem ao nome Contenda.…"
+      "tx": "Por volta de 1895, imigrantes poloneses encaminhados para o leste da Lapa, perto do Rio Iguaçu, enfrentaram combates pela posse das terras com posseiros locais, dando origem ao nome Contenda.…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Israel L-Medina; Víctor HC-Coila; Cesar B Gomes; Arione S Pereira; Nilceu RX Nazareno. Ocorrência de Meloidogyne ethiopica no Paraná e reação de cultivares de batata ao nematoide das galhas (2014). ABH.",
+      "u": "https://doi.org/10.1590/s0102-053620140000400018",
+      "nc": true,
+      "tx": "A pesquisa relata a detecção de plantas de batata das cultivares Agata e Caesar debilitadas, com sistema radicular repleto de galhas e empipocamento severo nos tubérculos causado pelo nematoide…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     }
   ],
   "Doutor Ulysses": [
@@ -9168,28 +9245,49 @@
       "cr": "Guadanhin, Suelen. Mobilidade cotidiana populacional entre o campo e a cidade no município de Doutor Ulysses, Paraná (2024). UEPG.",
       "u": "https://oasisbr.ibict.br/vufind/Record/UEPG-25_53facc9a0652999ec9dea76956c13754",
       "nc": false,
-      "tx": "A pesquisa analisa como a mobilidade cotidiana entre o campo e a cidade estrutura a conectividade espacial de Doutor Ulysses (PR). Com apoio de Sistemas de Informações Geográficas (SIG) e…"
+      "tx": "A pesquisa analisa como a mobilidade cotidiana entre o campo e a cidade estrutura a conectividade espacial de Doutor Ulysses (PR). Com apoio de Sistemas de Informações Geográficas (SIG) e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto — Doutor Ulysses (sem ponto no mapa)",
+      "cr": "Claudemira Vieira Gusmão Lopes. \"O conhecimento etnobotânico da comunidade quilombola do Varzeão, Dr. Ulysses (PR): no contexto do desenvolvimento rural sustentável\". Tese (Doutorado em Agronomia), Setor de Ciências Agrárias, Universidade Federal do Paraná (UFPR), 2010.",
+      "u": "https://acervodigital.ufpr.br/handle/1884/24247",
+      "nc": false,
+      "tx": "Tese de doutorado de Lopes (2010) na UFPR analisa o conhecimento etnobotânico da Comunidade Quilombola do Varzeão, em Doutor Ulysses (Vale do Ribeira), mediante consentimento prévio e trabalho…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Santos, Carolina Krzyzanoski dos. Empoderamento de mulheres através da revisão de planos diretores participativos de municípios com IDH baixo no estado do Paraná (2024). UEPG.",
-      "u": "https://oasisbr.ibict.br/vufind/Record/UEPG-25_0a89b6a905abe16a6ca4fe39be7aa369",
+      "u": "https://ri.uepg.br/handle/123456789/1542",
       "nc": false,
-      "tx": "O estudo investiga o empoderamento de mulheres na construção de projetos de desenvolvimento por meio da revisão dos Planos Diretores Participativos em Cerro Azul e Doutor Ulysses, os dois…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Gmach, Andriéli. ALGUMAS CONSIDERAÇÕES SOBRE O PAPEL DOS SISTEMAS DE ENGENHARIA NO VALE DO RIBEIRA PARANAENSE (2025). UNITAU.",
-      "u": "https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8195",
-      "nc": false,
-      "tx": "O artigo discute a relação entre sistemas de engenharia rodoviários e o crescimento econômico de Adrianópolis, Cerro Azul e Doutor Ulysses, no Vale do Ribeira paranaense. Comparando a…"
+      "tx": "O estudo investiga o empoderamento de mulheres na construção de projetos de desenvolvimento por meio da revisão dos Planos Diretores Participativos em Cerro Azul e Doutor Ulysses, os dois…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Doutor Ulysses (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/doutorulysses.pdf",
       "nc": false,
-      "tx": "Entre 1936 e 1988, a localidade figurou como o distrito de Varzeão no município de Cerro Azul, tendo cedido parte de seu território em 1943 para a criação de Sengés. Em novembro de 1990 foi…"
+      "tx": "Entre 1936 e 1988, a localidade figurou como o distrito de Varzeão no município de Cerro Azul, tendo cedido parte de seu território em 1943 para a criação de Sengés. Em novembro de 1990 foi…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Andriéli Gmach; Marcio Jose Ornat. ALGUMAS CONSIDERAÇÕES SOBRE O PAPEL DOS SISTEMAS DE ENGENHARIA NO VALE DO RIBEIRA PARANAENSE (2025). UNITAU.",
+      "u": "https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8195",
+      "nc": false,
+      "tx": "O artigo discute a relação entre sistemas de engenharia rodoviários e o crescimento econômico de Adrianópolis, Cerro Azul e Doutor Ulysses, no Vale do Ribeira paranaense. Comparando a…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Tijucas do Sul": [
@@ -9347,31 +9445,42 @@
   "Borrazópolis": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Garollo, Camila Moraes. CUIDADO E RECUPERAÇÃO DO IDOSO COM FRATURA DECORRENTE DE QUEDA NA PERSPECTIVA DO CUIDADOR FAMILIAR (2020). UFBA.",
+      "cr": "Camila Moraes Garollo; Sonia Silva Marcon; Elen Ferraz Teston; Helen Cristina Bernardes Barbosa; Josane Rosenilda da Costa; Ivi Ribeiro Back; Patrícia Chatalov Ferreira. CUIDADO E RECUPERAÇÃO DO IDOSO COM FRATURA DECORRENTE DE QUEDA NA PERSPECTIVA DO CUIDADOR FAMILIAR (2020). UFBA.",
       "u": "https://periodicos.ufba.br/index.php/enfermagem/article/view/34778",
       "nc": false,
-      "tx": "Estudo descritivo e exploratório realizado entre junho e julho de 2018 com 15 cuidadores familiares de idosos no município de Borrazópolis (PR). A análise das entrevistas identificou quatro…"
+      "tx": "Estudo descritivo e exploratório realizado entre junho e julho de 2018 com 15 cuidadores familiares de idosos no município de Borrazópolis (PR). A análise das entrevistas identificou quatro…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Escola Isolada Olavo Bilac (acervo histórico)",
       "cr": "Domiciano, Aúria Vaz. Prova Final de Diversas Matérias, Domiciano, 1968, PR. (1968). UFSC.",
       "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/182486",
       "nc": false,
-      "tx": "Documento histórico escolar de 1968 pertencente à ex-aluna Aúria Vaz Domiciano, da Escola Isolada Olavo Bilac, sob registro da Inspetoria Auxiliar de Ensino de Borrazópolis. O conjunto de sete…"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Calonego, Juliano Carlos. ADUBAÇÃO BORATADA FOLIAR NA CULTURA DA SOJA (2011). UNOESTE.",
-      "u": "https://journal.unoeste.br/index.php/ca/article/view/530",
-      "nc": false,
-      "tx": "O experimento agrícola foi conduzido em Borrazópolis (PR) na safra 2008/2009 para avaliar a resposta da soja à adubação boratada foliar em sete tratamentos nas fases V4 e R2. Foram analisados…"
+      "tx": "Documento histórico escolar de 1968 pertencente à ex-aluna Aúria Vaz Domiciano, da Escola Isolada Olavo Bilac, sob registro da Inspetoria Auxiliar de Ensino de Borrazópolis. O conjunto de sete…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Borrazópolis (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/borrazopolis.pdf",
       "nc": false,
-      "tx": "A história do município vincula-se à Colonizadora Rio Bom, do Banco do Rio Grande do Sul S/A, que em 1948 derrubou a mata, abriu estradas e demarcou datas no Vale do Rio Ivaí para a cultura…"
+      "tx": "A história do município vincula-se à Colonizadora Rio Bom, do Banco do Rio Grande do Sul S/A, que em 1948 derrubou a mata, abriu estradas e demarcou datas no Vale do Rio Ivaí para a cultura…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Juliano Carlos Calonego; Kaio Ocani; Maicon Ocani; Carlos Henrique dos Santos. ADUBAÇÃO BORATADA FOLIAR NA CULTURA DA SOJA (2011). UNOESTE.",
+      "u": "https://journal.unoeste.br/index.php/ca/article/view/530",
+      "nc": false,
+      "tx": "O experimento agrícola foi conduzido em Borrazópolis (PR) na safra 2008/2009 para avaliar a resposta da soja à adubação boratada foliar em sete tratamentos nas fases V4 e R2. Foram analisados…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     }
   ],
   "Califórnia": [

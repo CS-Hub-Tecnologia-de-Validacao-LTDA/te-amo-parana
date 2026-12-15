@@ -5,36 +5,80 @@
       "data": "2026-12-15",
       "pr": 133,
       "tipo": "credito",
-      "cidades": ["Boa Vista da Aparecida", "Douradina", "Quedas do Iguaçu", "Santa Isabel do Ivaí", "São Pedro do Ivaí", "Tomazina"],
+      "cidades": [
+        "Boa Vista da Aparecida",
+        "Douradina",
+        "Quedas do Iguaçu",
+        "Santa Isabel do Ivaí",
+        "São Pedro do Ivaí",
+        "Tomazina"
+      ],
       "texto": "Crédito completo, com título, em 20 obras que estavam sem o título. Autoria completa em Boa Vista da Aparecida, Douradina, Quedas do Iguaçu, Santa Isabel do Ivaí e São Pedro do Ivaí, e título literal em Tomazina."
     },
     {
       "data": "2026-12-15",
       "pr": 133,
       "tipo": "escopo",
-      "cidades": ["Janiópolis"],
+      "cidades": [
+        "Janiópolis"
+      ],
       "texto": "A pesquisa de Pericinoto e Colavite sobre a bacia do rio Riozinho passou de municipal para regional, porque estuda a bacia em Janiópolis, Farol, Boa Esperança e Mamborê."
     },
     {
       "data": "2026-12-15",
       "pr": 133,
       "tipo": "licenca",
-      "cidades": ["Catanduvas", "Conselheiro Mairinck", "Engenheiro Beltrão", "Itaúna do Sul", "Juranda", "Quedas do Iguaçu"],
+      "cidades": [
+        "Catanduvas",
+        "Conselheiro Mairinck",
+        "Engenheiro Beltrão",
+        "Itaúna do Sul",
+        "Juranda",
+        "Quedas do Iguaçu"
+      ],
       "texto": "Seis obras passaram a ter a marca de uso não comercial, como declaram as fontes."
     },
     {
       "data": "2026-12-15",
       "pr": 133,
       "tipo": "linha",
-      "cidades": ["Catanduvas"],
+      "cidades": [
+        "Catanduvas"
+      ],
       "texto": "O trabalho sobre a guerra de trincheiras de 1924 e 1925 passou da linha de patrimônio e fé para a de memória política e conflitos."
     },
     {
       "data": "2026-12-15",
       "pr": 145,
       "tipo": "escopo",
-      "cidades": ["Marquinho"],
+      "cidades": [
+        "Marquinho"
+      ],
       "texto": "Duas pesquisas de Henkemeier (2015 e 2018) passaram de municipais para regionais, porque os ensaios foram feitos também em Marechal Cândido Rondon e, na de 2018, em Mundo Novo (MS)."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 161,
+      "tipo": "credito",
+      "cidades": [
+        "Altamira do Paraná",
+        "Alto Paraíso",
+        "Alto Piquiri",
+        "Amaporã",
+        "Ângulo",
+        "Boa Ventura de São Roque",
+        "Borrazópolis",
+        "Cafeara",
+        "Cafezal do Sul",
+        "Castro",
+        "Contenda",
+        "Doutor Ulysses",
+        "Fernandes Pinheiro",
+        "Leópolis",
+        "Nova Cantu",
+        "Sertaneja"
+      ],
+      "texto": "Autoria completa com todas as pessoas autoras em 23 pesquisas e troca de 7 links de agregadores pelo endereço direto na revista ou repositório, com atualização das leituras de 11 municípios."
     }
   ]
 }
