@@ -80,7 +80,10 @@ export async function passeios(ctx) {
   const detalhes = ld ? {} : ler('atrativos-detalhes');
   const estudosCidade = ld ? {} : ler('ficha-estudos');
   const escolhas = ler('passeios');
-  const dataGeracao = new Date().toLocaleDateString('pt-BR');
+  const dataGeracao =
+    typeof ctx.lastmod === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ctx.lastmod)
+      ? ctx.lastmod.split('-').reverse().join('/')
+      : new Date().toISOString().slice(0, 10).split('-').reverse().join('/');
   const pesquisaParada = (a) => {
     const lista = estudosCidade[a.cidade] || [];
     if (!lista.length) return '';

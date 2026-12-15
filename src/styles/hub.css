@@ -42,7 +42,7 @@
 .hub-ncs .hub-filtros label{display:flex;flex-direction:column;gap:.25rem;font-size:.875rem;font-weight:600}
 .hub-ncs .hub-filtros input,.hub-ncs .hub-filtros select{min-height:40px;padding:.4rem .6rem;border:1px solid #9d8b75;border-radius:4px;background:#fff;color:#241914;font-size:.95rem}
 .hub-ncs .hub-filtros-rodape{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;font-size:.9rem}
-.hub-ncs .hub-festa-aviso{margin-top:.35rem;padding:.45rem .65rem;background:#fff4d6;border-left:3px solid #9a5b00;font-size:.9rem}
+.hub-ncs .hub-festa-aviso{display:block;margin-top:.35rem;padding:.45rem .65rem;background:#fff4d6;border-left:3px solid #9a5b00;font-size:.9rem}
 @media(max-width:760px){.hub-ncs .hub-diptico{grid-template-columns:1fr}}
 @media print{
   .hub-ncs{padding:0;color:#000}

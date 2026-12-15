@@ -1,10 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { BASE, IRMA_URL, L2D_URL, NCS_URL, ORIGEM, SITE_URL } from '../src/lib/rotas.ts';
 
-let _descricaoSiteCache = null;
+const _descricaoSiteCache = new Map();
 
-function descricaoSiteDinamica() {
-  if (_descricaoSiteCache !== null) return _descricaoSiteCache;
+function descricaoSiteDinamica(lang = 'pt-BR') {
+  if (_descricaoSiteCache.has(lang)) return _descricaoSiteCache.get(lang);
+  let txt;
   try {
     const atr = JSON.parse(readFileSync('src/data/atrativos.json', 'utf8'));
     const rot = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
@@ -12,12 +13,24 @@ function descricaoSiteDinamica() {
     const rede = JSON.parse(readFileSync('src/data/rede-parana.json', 'utf8'));
     const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
     const cidadesMapa = new Set(atr.map((a) => a.cidade)).size;
-    _descricaoSiteCache = `Guia gratuito do Paraná: ${rede.cidades.length} cidades, ${atr.length} lugares em ${cidadesMapa} cidades, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
-    return _descricaoSiteCache;
+    if (lang === 'en') {
+      txt = `Free cultural and nature atlas of Paraná (Brazil): ${rede.cidades.length} cities, ${atr.length} places in ${cidadesMapa} cities, ${rede.resumo.eixos} axes, ${rot.length} routes, ${fot.length} open-license photos, and ${eixos.resumoContagens.total} academic references. Built by Simprax, donated to NCS.`;
+    } else if (lang === 'es') {
+      txt = `Atlas cultural y natural gratuito de Paraná (Brasil): ${rede.cidades.length} ciudades, ${atr.length} lugares en ${cidadesMapa} ciudades, ${rede.resumo.eixos} ejes, ${rot.length} rutas, ${fot.length} fotos con licencia abierta y ${eixos.resumoContagens.total} referencias académicas. Producto Simprax cedido a NCS.`;
+    } else {
+      txt = `Guia gratuito do Paraná: ${rede.cidades.length} cidades, ${atr.length} lugares em ${cidadesMapa} cidades, ${rede.resumo.eixos} eixos, ${rot.length} rotas, ${fot.length} fotos abertas e ${eixos.resumoContagens.total} trabalhos escolares. Produto Simprax cedido à NCS.`;
+    }
   } catch {
-    _descricaoSiteCache = 'Guia gratuito do Paraná com cidades, lugares, eixos territoriais, rotas, fotos abertas e trabalhos escolares. Produto Simprax cedido à NCS.';
-    return _descricaoSiteCache;
+    if (lang === 'en') {
+      txt = 'Free cultural and nature atlas of Paraná, Brazil (Simprax / NCS).';
+    } else if (lang === 'es') {
+      txt = 'Atlas cultural y natural gratuito de Paraná, Brasil (Simprax / NCS).';
+    } else {
+      txt = 'Guia gratuito do Paraná com cidades, lugares, eixos territoriais, rotas, fotos abertas e trabalhos escolares. Produto Simprax cedido à NCS.';
+    }
   }
+  _descricaoSiteCache.set(lang, txt);
+  return txt;
 }
 
 export const NCS_ID = 'https://ncs.org.br/#ncs';
@@ -26,6 +39,10 @@ export const WEBSITE_ID = SITE_URL + '/#website';
 
 export function normalizarTitulo(titulo, sufixo = 'Te Amo Paraná') {
   const limpo = String(titulo).replace(/\s+/g, ' ').trim();
+  if (sufixo && limpo.toLowerCase().includes(String(sufixo).toLowerCase())) {
+    if (limpo.length <= 60) return limpo;
+    return limpo.slice(0, 59).replace(/\s+\S*$/, '') + '…';
+  }
   const completo = `${limpo} — ${sufixo}`;
   if (completo.length <= 60) return completo;
   const curto = `${limpo} | ${sufixo}`;
@@ -70,7 +87,7 @@ export function tipoLugarSchema(a) {
   return 'TouristAttraction';
 }
 
-export function entidadesBase() {
+export function entidadesBase({ lang = 'pt-BR' } = {}) {
   return [
     {
       '@type': ['NGO', 'Organization'],
@@ -99,8 +116,8 @@ export function entidadesBase() {
       '@id': WEBSITE_ID,
       name: 'Te Amo Paraná',
       url: SITE_URL + '/',
-      inLanguage: 'pt-BR',
-      description: descricaoSiteDinamica(),
+      inLanguage: lang,
+      description: descricaoSiteDinamica(lang),
       publisher: { '@id': NCS_ID },
       creator: { '@id': SIMPRAX_ID },
       isPartOf: { '@type': 'WebSite', url: NCS_URL, name: 'Nossa Comunidade Sustentável (NCS)' },
@@ -458,7 +475,7 @@ export function rodapeInstitucionalHtml(escuro = false) {
   const tag = escuro ? 'div' : 'footer';
   const cls = escuro ? 'rt-ncs-rodape' : 'hub-rodape';
   return `<${tag} class="${cls}">
-    <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40), com metodologia editorial de Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
+    <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener noreferrer">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40), com metodologia editorial de Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
     <div class="hub-rodape-links">
       <a href="${BASE}/sobre/">Sobre o Atlas</a>
       <a href="${BASE}/dados/">Dados abertos</a>

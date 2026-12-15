@@ -1182,16 +1182,6 @@ a {
   font-size: 10px !important;
 }
 
-/* ===== BOAS-VINDAS COMPACTA ===== */
-
-@media (min-width: 960px) {
-}
-
-
-
-
-
-
 /* ===== BOTÕES COMUNS ===== */
 .btn-primario {
   display: inline-flex;

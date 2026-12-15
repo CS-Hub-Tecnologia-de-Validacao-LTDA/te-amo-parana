@@ -306,7 +306,7 @@ export class PortfolioComturModal {
               <label>
                 <span>Página de abertura ao escanear</span>
                 <select id="qr-host-destino">
-                  <option value="">Atlas do Paraná — 108 cidades no mapa e 9 eixos (${ATRATIVOS.length} lugares)</option>
+                  <option value="">Atlas do Paraná — ${CIDADES_ORDENADAS.length} cidades no mapa e ${REGIOES.length} eixos (${ATRATIVOS.length} lugares)</option>
                   <optgroup label="Abrir direto em um dos 9 Eixos do Paraná">
                     ${REGIOES.map(
                       (reg) =>
@@ -417,7 +417,7 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Quem estudou este caminho — Levantamento Acadêmico (${ACERVO_ACADEMICO.totalCatalogado} registros catalogados)</h3>
           <p>
-            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos para uso — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 93} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 206} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas - 1} municípios e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
+            A curadoria do Te Amo Paraná dialoga com um levantamento de <strong>${ACERVO_ACADEMICO.totalCatalogado} registros catalogados de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do INPI e de arquivos públicos</strong> (${ACERVO_ACADEMICO.totalPronto} prontos para uso — ${ACERVO_ACADEMICO.totalProntoTextoBase ?? 0} texto-base + ${ACERVO_ACADEMICO.totalComplementar ?? 0} leitura complementar —, ${ACERVO_ACADEMICO.totalProntoComRestricao} prontos com ressalva de dados e ${ACERVO_ACADEMICO.totalConferirAntes} em conferência, cobrindo ${ACERVO_ACADEMICO.cidadesCatalogadas - 1} municípios e o recorte regional Oeste do Paraná). Trabalhos com licença não comercial (CC BY-NC / uso educacional) são exibidos exclusivamente na área não comercial <em>Para a escola</em>.
           </p>
           <p class="comtur-cta-linha">
             <button type="button" class="btn-secundario" data-abrir-escola-acervo>
