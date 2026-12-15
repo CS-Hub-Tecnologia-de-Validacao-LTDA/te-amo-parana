@@ -1,25 +1,25 @@
 {
-  "versao": "Acervo de 1926 obras (2157 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1969 obras (2200 vínculos + 4 em recortes) em 381 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2157,
+    "vinculos": 2200,
     "vinculosRecorte": 4,
-    "obras": 1926,
-    "pronto": 1344,
+    "obras": 1969,
+    "pronto": 1387,
     "restricao": 10,
     "complementar": 612,
     "conferir": 191,
-    "priA": 961,
+    "priA": 1004,
     "nc": 214,
     "obrasPorSituacao": {
-      "pronto": 1267,
+      "pronto": 1310,
       "restricao": 10,
       "complementar": 483,
       "conferir": 166
     },
-    "obrasPriA": 899,
+    "obrasPriA": 942,
     "obrasNc": 191,
     "porTipo": {
-      "pesquisa": 1529,
+      "pesquisa": 1572,
       "dado_oficial": 318,
       "poder_publico": 42,
       "norma": 2,
@@ -9215,6 +9215,20 @@
         "u": "https://repositorio.uel.br/items/9cabe867-5d43-4efd-8df9-82596ba5719e",
         "nc": false,
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "memoria-conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Silva, Benedito Cândido da. A luta na terra em busca da emancipação: histórias orais de vida de agentes do MST do Assentamento Dorcelina Folador, Arapongas-PR. Dissertação (Mestrado) – Universidade Estadual de Ponta Grossa (UEPG), 2007.",
+        "u": "https://ri.uepg.br/handle/123456789/4861",
+        "nc": false,
+        "tx": "A dissertação reúne histórias orais de vida de integrantes do MST no Assentamento Dorcelina Folador, em Arapongas, investigando processos de conquista da terra, cidadania, inclusão social e construção de identidades.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Cambé": [
@@ -15662,6 +15676,20 @@
         "tx": "Estuda a gestão ambiental na Terra Indígena Pinhalzinho, dos Guarani Nhandewa, em Tomazina, e como ela se liga à organização política, à cultura, à identidade e à educação. Usa entrevistas, observação e documentos. Trata do Projeto Básico Ambiental iniciado em 2012 (em curso à época da pesquisa de 2017), compensação da Usina Hidrelétrica Mauá, na bacia do Tibagi.",
         "cu": "Povos indígenas: a localização de aldeias, terras e retomadas não é publicada; o tema entra como leitura, e visita só com acordo da comunidade.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "povos-originarios",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Kondo, Rosana Hass. Representações e atitudes linguísticas na (re)construção da identidade indígena na aldeia Guarani Pinhalzinho, Tomazina, Paraná. Dissertação (Mestrado) – Universidade Estadual de Ponta Grossa (UEPG), 2013.",
+        "u": "https://ri.uepg.br/handle/123456789/2892",
+        "nc": false,
+        "tx": "A dissertação investiga representações e atitudes linguísticas na reconstrução da identidade indígena dos Guarani da aldeia Pinhalzinho, em Tomazina, analisando políticas de língua e educação escolar bilíngue na Escola Yvy Porã.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Manoel Ribas": [
@@ -17646,6 +17674,20 @@
         "tx": "O histórico conta que os irmãos Barbosa Ferraz compraram a Fazenda Ubá em 1929, entre os rios Ivaí e Corumbataí. Em 1950, José Caetano Marques comprou terras da sociedade Ubá e fundou o povoado, com o nome de sua mãe, Lídia Marques. O distrito foi criado como Ubá do Sul em 1962, recebeu o nome Lidianópolis em 1979 e virou município em 1990, com instalação em 1993.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Simone Aparecida Quiezi, Vânia Inácio Costa Gomes e Gilmar Arruda. \"As mulheres do café no mundo do agronegócio masculinizado em Lidianópolis-PR\". Revista Tempo, Espaço, Linguagem (TEL), 2023.",
+        "u": "https://revistas.uepg.br/index.php/tel/pt_BR/article/view/22010",
+        "nc": false,
+        "tx": "Artigo de história oral e ambiental sobre as “mulheres do café” e agricultoras de Lidianópolis entre 2000 e 2020, analisando tradições comunitárias e desafios da permanência em pequenas propriedades diante da expansão da soja.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Rosário do Ivaí": [
@@ -17780,6 +17822,21 @@
         "nc": false,
         "cu": "São Pedro do Ivaí aparece só como um dos municípios atendidos por Jandaia do Sul.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Emily Carolinne de Freitas; Thamires Dias Campos; Maria Clara da Costa Isaac; Nathalia Aparecida Fernandes Ribeiro — Research, Society and Development, 2025",
+        "u": "https://rsdjournal.org/index.php/rsd/article/view/49125",
+        "nc": false,
+        "sublinha": "Saúde coletiva e território",
+        "tx": "A pesquisa investiga a prevalência de enteroparasitoses em crianças de 1 a 3 anos matriculadas em um CMEI de São Pedro do Ivaí, detectando positividade em 53% das 19 amostras, com destaque para Ancylostoma duodenale e Giardia lamblia.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Tamarana": [
@@ -17996,6 +18053,20 @@
         "nc": false,
         "cu": "Trabalho regional: Campina Grande do Sul aparece como um dos cinco municípios onde a produção de bracatinga se concentra. Ano não informado na página.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Renann De Silos Vieira; Christopher Thomas Blum; Carlos Vellozo Roderjan — Floresta, 2014",
+        "u": "https://revistas.ufpr.br/floresta/article/view/33612",
+        "nc": false,
+        "tx": "O artigo caracteriza a florística e a estrutura da Floresta Ombrófila Densa Altomontana na Serra do Capivari, em Campina Grande do Sul, registrando 574 árvores de 24 espécies e predomínio de Ilex microdonta.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "General Carneiro": [
@@ -18277,6 +18348,20 @@
         "nc": false,
         "cu": "É um projeto de pesquisa, não o trabalho final. Propõe estudar livros de contas de cinco armazéns, fotos e depoimentos de fregueses e carroceiros.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 2",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Anthony de Freitas. \"A influência percebida dos projetos esportivos de futebol na trajetória escolar e social de adolescentes em Ivaí-PR\". Universidade Estadual de Ponta Grossa (UEPG), 2026.",
+        "u": "https://ri.uepg.br/handle/123456789/6067",
+        "nc": false,
+        "tx": "Estudo de caso com 32 adolescentes de projetos de futebol da Secretaria Municipal de Esportes de Ivaí, em diferentes comunidades locais, registrando percepções positivas em motivação escolar, organização dos estudos e convivência.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Barbosa Ferraz": [
@@ -18320,6 +18405,21 @@
         "nc": false,
         "cu": "Só o título e a autoria foram lidos na lista do programa; o texto completo não foi aberto. Assentamento é tema de leitura, sem ponto no mapa.",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Danieli dos Santos da Silva — Dissertação de mestrado, Universidade Estadual do Paraná (Unespar), 2024",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/139",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "A pesquisa analisa o uso do Parque Verde Vida em Barbosa Ferraz como principal espaço público de lazer e esportes da cidade, registrando forte adesão de moradores à atividade física e demandas por melhorias de infraestrutura.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Boa Esperança": [
@@ -18398,6 +18498,20 @@
         "tx": "O documento oficial conta que a Sociedade Técnica e Colonizadora Engenheiro Beltrão comprou terras entre os rios Mourão e Ivaí e fundou um povoado na estrada Campo Mourão–Maringá, com o nome do diretor Duílio Trevisan Beltrão. O lugar virou distrito em 1951 (Lei estadual nº 790) e município em 1954 (Lei estadual nº 253). Na divisão territorial de 2007, o município tinha seis distritos: Engenheiro Beltrão, Figueira do Oeste, Ivailândia, Sertãozinho, Sussuí e Triângulo.",
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ely Bergo de Carvalho e Eunice Sueli Nodari. \"A percepção na transformação da paisagem: os agricultores no desflorestamento de Engenheiro Beltrão - Paraná, 1948-1970\". História (São Paulo), 2007.",
+        "u": "https://doi.org/10.1590/s0101-90742007000200014",
+        "nc": false,
+        "tx": "Estudo de história ambiental sobre Engenheiro Beltrão entre 1948 e 1970, período da colonização dirigida, baseado em 37 entrevistas de história oral sobre como agricultores apropriaram e representaram a floresta no desflorestamento.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Quarto Centenário": [
@@ -19338,6 +19452,21 @@
         "nc": false,
         "tipo": "dado_oficial",
         "escopo": "municipio"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Daiana Patrícia Benedet; Fernanda Aparecida Brocco Bertan; Marilaine Zorzan; Dinéia Tessaro — Revista de Ciências Médicas e Biológicas, 2021",
+        "u": "https://periodicos.ufba.br/index.php/cmbio/article/view/33860",
+        "nc": false,
+        "sublinha": "Saúde coletiva e território",
+        "tx": "O estudo analisa os casos de araneísmo por Loxosceles e Phoneutria notificados pela Secretaria de Saúde de Cruzeiro do Iguaçu em 2014 e 2015, detalhando 23 ocorrências, perfil das vítimas e demora na busca por atendimento.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Londrina": [
@@ -19857,7 +19986,7 @@
         "nc": false,
         "tx": "A pesquisa analisa o trabalho produtivo e reprodutivo e as desigualdades de gênero vividas por mulheres camponesas faxinalenses, bem como sua organização de resistência no campo. Por meio de estudo de caso bibliográfico, documental e de campo, investiga os faxinais Marmeleiro de Baixo, em Rebouças (PR), e Linha Paraná Anta Gorda, em Prudentópolis (PR).",
         "cu": "Trata de comunidade faxinalense (Faxinal Marmeleiro de Baixo): usar exclusivamente como leitura de contexto em sala de aula, sem indicar visitação livre.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -19911,6 +20040,21 @@
         "nc": false,
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Maria Gabriela Drapalski. \"Cura e resistência: as benzedeiras de Rebouças/PR\". Universidade Estadual de Ponta Grossa (UEPG), 2025.",
+        "u": "https://ri.uepg.br/handle/123456789/6017",
+        "nc": false,
+        "sublinha": "Benzedeiras, Lei Municipal nº 1401/2010 e ofício tradicional de saúde popular",
+        "tx": "Pesquisa de história oral sobre a mobilização das benzedeiras de Rebouças no Movimento Aprendizes da Sabedoria (MASA), que resultou na Lei Municipal nº 1401/2010 reconhecendo o ofício tradicional de saúde popular e sua relação com a fé.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Rio Branco do Ivaí": [
@@ -20085,6 +20229,20 @@
         "nc": false,
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Angela Barros et al. \"Apoio técnico aos pequenos produtores de leite do município de Teixeira Soares: diagnóstico\". Artigo (Programa Universidade Sem Fronteiras/SETI), Repositório Institucional da UEPG, 2008.",
+        "u": "https://ri.uepg.br/handle/123456789/651",
+        "nc": false,
+        "tx": "Diagnóstico exploratório da produção leiteira de pequenos agricultores de Teixeira Soares (2007–2008), identificando índices elevados de mastite, precariedade estrutural e falta de gestão financeira, além da demanda por apoio técnico.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Tupãssi": [
@@ -20437,6 +20595,21 @@
         "escopo": "regiao",
         "recorte": "Estados da Bahia e do Paraná (municípios amostrados)",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sidnei Strapação; Sandra Regina Martins; Cesar Aparecido da Silva — Extensão em Foco, 2018",
+        "u": "https://revistas.ufpr.br/extensao/article/view/59674",
+        "nc": false,
+        "sublinha": "Arborização, saneamento e ambiente urbano",
+        "tx": "O trabalho diagnostica a coleta e a disposição final dos resíduos sólidos domiciliares em Campo Magro, registrando atendimento integral urbano e rural, destinação a aterro consorciado e atuação de cooperativa de reciclagem.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Fernandes Pinheiro": [
@@ -20651,6 +20824,21 @@
         "tx": "O levantamento histórico do IBGE apresenta os antecedentes da região de Campo Mourão onde se insere Juranda, desde a fundação de Villa Rica Del Espírito Santo em 1576 junto aos caminhos do Peabiru. O texto aborda as reduções jesuíticas da Província Del Guairá no século XVII, os ataques bandeirantes e a reabertura da colonização no início do século XX.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Marcos Clair Bovo; Paula Josiely Latchuk Braga — Geografia Ensino & Pesquisa, 2021",
+        "u": "https://periodicos.ufsm.br/geografia/article/view/53300",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "O estudo analisa duas praças urbanas da pequena cidade de Juranda, levantando equipamentos e funções ambientais, estéticas e sociais desses espaços públicos, além do esvaziamento da sociabilidade durante a pandemia de 2020.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Mandaguaçu": [
@@ -20898,6 +21086,20 @@
         "tx": "Entre 1930 e 1932, um convênio com representantes do governo polonês levou a Companhia Mercantil Paranaense S/A a implantar a Colônia Jagoda às margens do rio Iguaçu, recebendo imigrantes poloneses vindos do Rio Grande do Sul. Os primeiros colonos, liderados pelo pioneiro José Obara e um grupo inicial de 80 famílias, derrubaram grandes pinheiros e instalaram farmácia, granja, armazém, matadouro, serraria e escola.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ricardo Augusto Gorne Viani; Julio César Costa; Adriana de Fátima Rozza; Luis Vicente Brandolise Bufo — Biota Neotropica, 2011",
+        "u": "https://doi.org/10.1590/s1676-06032011000100011",
+        "nc": false,
+        "tx": "O artigo caracteriza a flora e a estrutura de três remanescentes florestais de Quedas do Iguaçu, na bacia do rio Iguaçu, registrando 128 espécies na transição entre Floresta Estacional Semidecidual e Mata de Araucária.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Rio Branco do Sul": [
@@ -21029,6 +21231,21 @@
         "tx": "Entre 1948 e 1950, um grupo formado por Tarquínio Marques Ferreira, Gustavo Brigadão, Pascoal Pucci e Dalmiro O. Carneiro criou a Companhia Imobiliária e Colonizadora Santa Isabel do Ivaí para povoar o vale do Ivaí, impulsionada pelo crescimento de Paranavaí. O povoado tornou-se distrito em 1953 e alcançou autonomia municipal pela lei estadual nº 253, de 1954.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Ana Paula Sanders; Tatiane dos Santos; Cleusa Kimie Koike Felipe; Maria Lucia Estevão — Pediatric Infectious Disease Journal, 2017",
+        "u": "https://www.ovid.com/jnls/pidj/abstract/10.1097/inf.0000000000001614~ocular-lesions-in-congenital-toxoplasmosis-in-santa-isabel?redirectionsource=fulltextview",
+        "nc": false,
+        "sublinha": "Saúde coletiva e território",
+        "tx": "O estudo avalia sequelas oculares e psicopedagógicas em adolescentes com toxoplasmose congênita e a soroprevalência em 131 gestantes de Santa Isabel do Ivaí, 13 anos após o grande surto ocorrido no município.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "São João": [
@@ -21435,6 +21652,20 @@
         "tx": "De acordo com o IBGE, o município originou-se na década de 1920 em torno do patrimônio da primeira moradora, Maria Souza, que chegou com seu filho João de Souza a terras de propriedade do Conselheiro Francisco de Paula Mairinck. A povoação situada à margem esquerda de um pequeno riacho chamou-se Ribeirão do Patrimônio antes de receber o nome atual, crescendo com a chegada de diversas famílias pioneiras. O distrito foi criado em 1951 (então subordinado a Japira) e depois transferido para constituir Jaboti em 1954.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Priscila Frazato Da Silva; Pedro Henrique Carnevalli Fernandes — Experiência. Revista Científica de Extensão, 2021",
+        "u": "https://periodicos.ufsm.br/experiencia/article/view/65064",
+        "nc": false,
+        "tx": "O artigo analisa oficinas de educação ambiental realizadas na Operação Rondon 2017 em Conselheiro Mairinck, aplicando questionários que apontam a aquisição de novos conhecimentos pelos participantes do município.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Corumbataí do Sul": [
@@ -21792,6 +22023,21 @@
         "tx": "A dissertação trata da erliquiose canina causada por bactérias dos gêneros Ehrlichia e Anaplasma e transmitida pelo carrapato Rhipicephalus sanguineus, destacando sua relevância como zoonose. O trecho de resumo disponível apresenta a caracterização clínica e biológica da enfermidade sem alcançar ainda os dados de ocorrência nos cães domiciliados de Jataizinho.",
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Aline do Nascimento Benitez, Daniela Dib Goncalves, Roberta Lemos Freire e Wagner Borges Rodrigues. \"Soroepidemiologia da leptospirose em cães domiciliados na área urbana do município de Jataizinho, Paraná\". Semina: Ciências Agrárias, 2012.",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/semagrarias/article/view/11889",
+        "nc": false,
+        "sublinha": "Saúde coletiva e território",
+        "tx": "Inquérito soroepidemiológico em 369 domicílios urbanos de Jataizinho (653 cães) que aponta 20,21% de reagentes para leptospirose, associando o risco à presença de ratos e cães errantes e destacando medidas de saúde coletiva.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Moreira Sales": [
@@ -21834,6 +22080,20 @@
         "tx": "A pesquisa mapeou a distribuição do nematoide Meloidogyne incognita em áreas algodoeiras do Noroeste do Paraná e avaliou fontes de resistência em genótipos de algodoeiro. O levantamento incluiu amostragem de raízes infestadas em municípios da região, entre eles Altônia, Iporã e Moreira Sales.",
         "escopo": "regiao",
         "recorte": "Noroeste do Paraná (lavouras de algodão em Altônia, Iporã, Moreira Sales e região)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Raquel Marina Lôbo Barreto. \"Entre o rural e o do campo: discussões e viabilidade de uma escola pública municipal em Moreira Sales-PR\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2023.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/187",
+        "nc": false,
+        "tx": "Dissertação que analisa políticas de educação rural e do campo em Moreira Sales por meio de entrevistas com docentes, gestores e famílias, examinando o fechamento de 36 escolas rurais e a permanência da última escola no campo.",
+        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -22139,6 +22399,20 @@
         "nc": false,
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sampaio, Ariana Castilhos dos Santos Toss. O trabalho das cortadoras de cana-de-açúcar no município de Tamboara - PR: exploração da mão de obra feminina. Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá (UEM), 2020.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/6350",
+        "nc": false,
+        "tx": "Dissertação em Geografia com entrevistas de história oral de doze cortadoras de cana-de-açúcar em Tamboara, contextualizando a instalação da usina em 1979 pelo PROÁLCOOL e analisando desigualdades de gênero e jornadas cotidianas.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Tunas do Paraná": [
@@ -22241,6 +22515,20 @@
         "tx": "O levantamento do IBGE registra que Tuneiras foi criado como distrito de Cruzeiro do Oeste em 24 de abril de 1955 e elevado a município de Tuneiras do Oeste pela lei estadual nº 4245, de 25 de julho de 1960, com instalação em 15 de novembro de 1961. Posteriormente, foram criados e anexados ao município os distritos de Aparecida d'Oeste (1961) e Marabá (1962), formando a divisão em três distritos registrada até 2007.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Claudia Chies e Márcio Mendes Rocha. \"A população do bairro Concórdia - Tuneiras do Oeste - Paraná - Brasil. O tradicional e o moderno produzindo o espaço local\". Agrária (São Paulo. Online), 2005.",
+        "u": "https://revistas.usp.br/agraria/pt_BR/article/view/89",
+        "nc": false,
+        "tx": "Artigo sobre o bairro Concórdia, em Tuneiras do Oeste, analisando como a cafeicultura familiar estruturou a vida comunitária entre 1950 e 1980 e como o avanço da cana e da pecuária provocou êxodo rural e transformou costumes locais.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Xambrê": [
@@ -23107,6 +23395,20 @@
         "tx": "Em 1945, Lupércio do Amaral Soares e 26 homens construíram o primeiro barracão no alto da Água do Pavão, então município de São Jerônimo da Serra, onde em 1947 Abdala Derbli ergueu a capela de Santa Cecília. Em maio de 1948, famílias japonesas como as de Sussumo Nakamura, Eiji e Tatsuo Sakai iniciaram o trabalho na lavoura, acompanhadas pelo loteamento que atraiu migrantes de São Paulo, Minas Gerais, Pernambuco e de outros estados do Nordeste.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "memoria-conflitos",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Maria Eduarda Silva dos Santos e João Ricardo Amadeu. \"Transparência das contas públicas: um estudo do município de Santa Cecília do Pavão no período 2017–2021\". Observatório de la Economía Latinoamericana, 2025.",
+        "u": "https://ojs.observatoriolatinoamericano.com/ojs/index.php/olel/article/view/11905",
+        "nc": false,
+        "tx": "Estudo baseado em entrevistas com servidores municipais sobre a contabilidade pública e a transparência em Santa Cecília do Pavão (2017–2021), apontando ganhos do Portal da Transparência no controle social e carência técnica.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "São Sebastião da Amoreira": [
@@ -23544,6 +23846,21 @@
         "tx": "Segundo o IBGE, o povoamento de Ivatuba começou em 1949 por iniciativa de Primo Francisco Mazzucco e Estevão Grasso, com os primeiros moradores vindos de Santa Catarina em agosto daquele ano e a instalação da primeira cerâmica em 1951. O documento também destaca a conservação do solo na zona rural do Vale do Ivaí e a origem tupi-guarani do topônimo.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "João Paulo Pacheco Rodrigues — Ágora, 2020",
+        "u": "https://seer.unisc.br/index.php/agora/article/view/15159",
+        "nc": false,
+        "sublinha": "Memória coletiva e história local",
+        "tx": "O artigo examina a revista oficial Ivatuba Progresso Constante (1985), analisando como o discurso do pioneirismo moldou a memória coletiva de Ivatuba e silenciou a presença indígena e a devastação da mata.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Jardim Olinda": [
@@ -23557,7 +23874,7 @@
         "u": "https://repositorio.uel.br/items/ae1ed2a9-50ed-4f41-82b5-ee4a22b0a5e6",
         "nc": false,
         "tx": "A dissertação analisou a elaboração e a aplicabilidade do Plano Diretor Municipal em dois municípios pouco populosos do norte do Paraná: Jardim Olinda, no Noroeste Paranaense, e Novo Itacolomi, no Norte Central. Após quatro anos de vigência, o estudo apontou diferenças socioeconômicas associadas à localização geográfica, mas semelhanças na dificuldade para obter recursos.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -23588,6 +23905,21 @@
         "tx": "O histórico do IBGE informa que em 2 de setembro de 1952 o Dr. José de Almeida Leme do Prado Neto (Dr. Juca Prado), de Jaú (SP), recebeu título de terras na margem esquerda do rio Pirapó, parte da reserva Marcondes. Parte da área foi vendida a José Garcia Munhoz, cujos filhos iniciaram em 1956 o loteamento aprovado por Paranacity que deu origem a Jardim Olinda, seguido pela abertura da fazenda Pau Dalho em 1958.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Cleicy Santos Almeida; Rodinaldo Donizete Santili — Anais do III Congresso Nacional de Saúde da Família, 2025",
+        "u": "https://ime.events/iii-conasf/pdf/54057",
+        "nc": false,
+        "sublinha": "Saúde coletiva e território",
+        "tx": "O trabalho relata a implantação do pré-natal compartilhado entre médicos e enfermeiros em Jardim Olinda, adotado após óbito neonatal para ampliar a estratificação de risco, a adesão das gestantes e o cuidado materno-infantil.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Santa Fé": [
@@ -23731,7 +24063,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
         "nc": false,
         "tx": "O estudo de Silva (2016) analisa a evolução da defesa civil no Brasil e no Paraná e compara a implantação dessas políticas públicas em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. Com base em informações do sistema estadual de proteção e defesa civil do Paraná e na experiência de Silva como agente da área, examina os órgãos prestadores de serviço e os avanços técnicos obtidos na esfera municipal.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -23747,6 +24079,21 @@
         "tx": "O documento do IBGE atribui a fundação de Colorado à Companhia Colonizadora Imobiliária Agrícola de Catanduva, com a chegada dos primeiros colonos em 1948, entre eles Antônio Roberto, os irmãos José e Rodolfo Consalter (serraria e olaria) e Hideu Tonossu (primeira casa comercial). Informa que o nome patrimônio de Colorado teria sido dado pela companhia por influência do estado norte-americano homônimo, que o município foi criado em 1954 desmembrado de Jaguapitã e que o distrito de Alto Alegre foi anexado em 1962.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Deividi Lira Martins — Dissertação de mestrado, Universidade Estadual do Paraná (Unespar), 2019",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/281",
+        "nc": false,
+        "sublinha": "Cultura popular e Festa do Peão",
+        "tx": "A dissertação analisa a repercussão visual e cultural da Festa do Peão de Rodeio de Colorado, realizada desde 1974, investigando imagens em revistas, cartazes e redes sociais e o significado do evento para a cidade.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Cruzeiro do Sul": [
@@ -24050,6 +24397,20 @@
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "coleta"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Jonathan Santos Pericinoto e Ana Paula Colavite. \"Análise da paisagem da bacia hidrográfica Rio Riozinho – Janiópolis/PR\". Os Desafios da Geografia Física na Fronteira do Conhecimento, 2017.",
+        "u": "https://ocs.ige.unicamp.br/ojs/sbgfa/pt_BR/article/view/2266",
+        "nc": false,
+        "tx": "Estudo geográfico com mapas temáticos e geotecnologias sobre a bacia hidrográfica do rio Riozinho, em Janiópolis, reunindo banco de dados morfométricos e topológicos para analisar a dinâmica entre natureza e ações antrópicas.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Lobato": [
@@ -24179,6 +24540,20 @@
         "tx": "Conforme o IBGE, Nova Esperança está entre as cidades fundadas pela Companhia de Terras Norte do Paraná em uma região antes percorrida por tropeiros vindos de São Paulo e Mato Grosso rumo aos Campos de Guarapuava e Palmas. A construção de uma capela coberta com folhas de zinco às margens do rio Biguá deu origem ao nome Capelinha, onde o patrimônio começou a ser formado em 1946 com a chegada de José Xavier de Barros e esposa, que montaram uma hospedaria para tropeiros e boiadeiros. Com a instalação da primeira serraria pela família Fabrini em 1947 e rápido crescimento, o núcleo foi elevado diretamente a município cinco anos depois como Nova Esperança.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Valdemir Aparecido Izidio. \"Educação para os povos do campo no município de Nova Esperança: o fechamento de escolas rurais e a resistência\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/717",
+        "nc": false,
+        "tx": "Dissertação que documenta o fechamento de 42 das 44 escolas rurais de Nova Esperança desde os anos 1980, relacionando a saída de famílias cafeeiras ao avanço do agronegócio e registrando a resistência das comunidades rurais.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Ourizona": [
@@ -24369,7 +24744,7 @@
         "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_5a06a3b2a5334273cdfc4a4304389d77",
         "nc": false,
         "tx": "O trabalho desenvolve um estudo comparativo sobre a evolução e a implementação das políticas públicas de defesa civil no Brasil, no Estado do Paraná e em quatro municípios paranaenses — Maringá, Colorado, Querência do Norte e Terra Boa — entre 2011 e 2014. A pesquisa baseia-se em dados coletados junto ao sistema estadual de proteção e defesa civil do Paraná e na experiência prática de atuação na área.",
-        "escopo": "municipio",
+        "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       },
@@ -24398,6 +24773,21 @@
         "tx": "A dissertação analisa a evolução do uso da terra entre 1985 e 2015 e os processos de dinâmica superficial na bacia hidrográfica do Rio Claro, na Mesorregião Centro Ocidental Paranaense. O recorte regional da bacia abrange cinco municípios — Campo Mourão, Araruna, Peabiru, Terra Boa e Engenheiro Beltrão — apoiando-se em levantamento bibliográfico e cartográfico.",
         "escopo": "regiao",
         "recorte": "Bacia hidrográfica do Rio Claro (Mesorregião Centro Ocidental Paranaense)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Paulo Sergio Gusmão. \"Centro e centralidade na produção do espaço urbano da pequena cidade de Terra Boa-PR\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2019.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/267",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "Dissertação que mapeia o uso do solo e a centralidade urbana de Terra Boa a partir da Avenida Brasil, destacando o papel regional dos serviços médico-hospitalares, das indústrias têxteis, alimentícias e de embalagens e da informática.",
+        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -25239,6 +25629,20 @@
         "tx": "O documento do IBGE relata que a ocupação de Saudade do Iguaçu começou em 1954 com a abertura de uma picada pela BRAVIACO S.A. até um pequeno planalto, atraindo colonos do Rio Grande do Sul e de Santa Catarina que plantavam feijão e milho e criavam suínos. Criado em 1992 por desmembramento de Chopinzinho, o município abriga a usina hidrelétrica de Salto Santiago e relaciona seu nome ao rio Iguaçu, descrito no texto quanto à sua formação e curso.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Bruna Caroline Bratti; Fernando Rodrigo Treco — Arquivos de Ciências Veterinárias e Zoologia da UNIPAR, 2020",
+        "u": "https://revistas.unipar.br/index.php/veterinaria/article/view/7277",
+        "nc": false,
+        "tx": "O estudo realiza o primeiro levantamento científico da avifauna em Saudade do Iguaçu, em área rural na Linha Biguá com fragmentos de mata secundária, registrando 31 espécies de aves distribuídas em 20 famílias e 10 ordens.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Serranópolis do Iguaçu": [
@@ -25353,6 +25757,20 @@
         "tx": "O documento do IBGE descreve o fluxo migratório ocorrido a partir de 1960 na antiga gleba litigiosa Rio Quarto, ao norte de Céu Azul, e o loteamento traçado em 1964 por Antônio Villas Boas. Também menciona o portão de madeira montado na atual BR-488 para conter a entrada de outros pioneiros, que acabavam contornando a barreira pela mata, além da colonização conduzida pela empresa Bentem e pelo Banco do Estado do Paraná. Em 22 de setembro de 1965 foi celebrada a primeira missa, inspirando o fundador a homenagear o Brasil no nome do povoado e de suas ruas.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Rodolfo Fachinelli; Tatiane Dinca; Karla Cristina Tyskowski Teodoro Rodrigues — Revista de Ciências Empresariais da UNIPAR, 2019",
+        "u": "https://revistas.unipar.br/index.php/empresarial/article/view/7062",
+        "nc": false,
+        "tx": "O artigo avalia o papel do PRONAF no desenvolvimento rural de Vera Cruz do Oeste entre 2013 e 2016, apontando que o crédito agrícola favorece inovações tecnológicas, fixa famílias no campo e gera efeitos na economia local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Verê": [
@@ -25718,6 +26136,21 @@
         "cu": "Leitura histórica de contexto sobre ocupação regional e presença indígena anterior à colonização, sem indicação de ponto para visitação livre.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Marcelo Bordim — Geographia Opportuno Tempore, 2014",
+        "u": "https://ojs.uel.br/revistas/uel/index.php/Geographia/article/view/18285",
+        "nc": false,
+        "sublinha": "História militar — Revolução de 1924",
+        "tx": "O artigo resgata aspectos geográficos e históricos dos cerca de dez meses de guerra de trincheiras travada em Catanduvas entre 1924 e 1925, episódio ligado à Revolução Paulista de 1924 no território paranaense.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Diamante do Sul": [
@@ -27270,6 +27703,21 @@
         "cu": "Uso exclusivamente pedagógico em sala de aula, por leitura de contexto, sem indicação de visitação livre à comunidade tradicional do faxinal.",
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Soares, Joélcio Gonçalves. Comunidades faxinalenses no município de Rio Azul-PR: gênese, características e transformações nos padrões espaciais de povoamento. Dissertação (Mestrado) – Universidade Estadual de Ponta Grossa (UEPG), 2012.",
+        "u": "https://ri.uepg.br/handle/123456789/4450",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "Dissertação que analisa a gênese, as transformações socioespaciais desde 1960 e quatro padrões de povoamento das comunidades faxinalenses de Rio Azul, marcadas pela divisão entre terras de criar de uso comum e terras de plantar.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Ventania": [
@@ -27398,6 +27846,20 @@
         "u": "https://revistas.unipar.br/index.php/saude/article/view/1518",
         "nc": false,
         "tx": "O artigo realizou um estudo transversal de base populacional com 360 moradores de Guairaçá-PR, entre 20 e 80 anos, de ambos os sexos e diferentes níveis sociais, para levantar a prevalência da automedicação no município. Os resultados apontaram a prática de automedicação em 74,72% da população entrevistada, distribuída igualmente entre os sexos, buscando subsidiar diagnósticos regionais e programas de prevenção na saúde pública.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Souza, Thainara Nunes de. A formação continuada de professores que ensinam geografia nos anos iniciais do ensino fundamental: o caso do município de Guairaçá - PR. Dissertação (Mestrado em Geografia) – Universidade Estadual de Maringá (UEM), 2025.",
+        "u": "https://repositorio.uem.br/jspui/handle/1/8975",
+        "nc": false,
+        "tx": "Dissertação em Geografia que toma Guairaçá como estudo de caso para analisar a importância e os desafios da formação continuada de docentes que ensinam Geografia nos anos iniciais do ensino fundamental na rede básica local.",
         "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
@@ -27765,6 +28227,20 @@
         "tipo": "pesquisa",
         "recorte": "Estado do Paraná (municípios paranaenses)",
         "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Carina Petsch; Vítor Pagadigorria Zucchi; João Vítor Meza Bravo; Marina Brandt Bueno — Revista Brasileira de Geografia Física, 2012",
+        "u": "https://periodicos.ufpe.br/revistas/index.php/rbgfe/article/view/232787",
+        "nc": false,
+        "tx": "A pesquisa elabora e compara cartas de suscetibilidade e potencialidade à erosão laminar em Douradina, cruzando erodibilidade dos solos, declividade e uso da terra para mapear áreas degradadas do município.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Ivaté": [
@@ -28079,6 +28555,20 @@
         "nc": false,
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 2",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Adriana Schimicoviaki Krenski. \"A relevância socioeconômica da fumicultura no município de São João do Triunfo-PR\". Universidade Estadual de Ponta Grossa (UEPG), 2023.",
+        "u": "https://ri.uepg.br/handle/123456789/1527",
+        "nc": false,
+        "tx": "Pesquisa sobre a territorialização da fumicultura na agricultura familiar de São João do Triunfo, combinando história municipal, dados produtivos e entrevistas locais para analisar dependência das fumageiras, trabalho e saúde.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Japurá": [
@@ -28179,6 +28669,20 @@
         "tx": "Originalmente inserido nos Campos de Guarapuava, onde moradores esparsos viviam do extrativismo vegetal, o povoado já apresentava crescimento em 1941 e passou ao município de Pitanga em 1943. A partir de 1962, a companhia de colonização e desenvolvimento rural Codal instalou-se na área para promover a colonização.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 3",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Patrícia de Mattos Alves — Dissertação de mestrado, Universidade Estadual do Paraná (Unespar), 2022",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/559",
+        "nc": false,
+        "tx": "A dissertação investiga o ensino de História local no Colégio Estadual Altamira do Paraná com turmas do 9º ano e do Ensino Médio, articulando pesquisa escolar e memórias de famílias e moradores de Altamira do Paraná.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Nova Cantu": [
@@ -28520,6 +29024,20 @@
         "tx": "O histórico do IBGE explica que Uniflor originou-se por volta de 1950, quando a Companhia de Terras Norte do Paraná subdividiu lotes no interior de Mandaguari, na região do Norte Novo. Os primeiros moradores dedicaram-se à agricultura, transformando o café na principal riqueza inicial do povoado.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "educacao-escola",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Bianca Fernandes Guimarães Severo dos Santos e Marcia Regina Royer. \"O desenvolvimento do pensamento crítico sobre educação ambiental e meio ambiente: concepção dos alunos do ensino médio do município de Uniflor - PR\". Revista Prática Docente, 2020.",
+        "u": "https://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd/article/view/487",
+        "nc": false,
+        "tx": "Artigo que investiga, por meio de questionários, as concepções de estudantes do ensino médio de uma escola pública de Uniflor sobre educação ambiental e meio ambiente, apontando visão conservacionista e caminhos para abordagem crítica.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Itaúna do Sul": [
@@ -28549,6 +29067,21 @@
         "tx": "O registro do IBGE informa que Itaúna do Sul foi fundada pela imobiliária Ferreira e Toledo Piza Ltda, subdividindo terras férteis em pequenos lotes para formar o patrimônio de Itaúna, palavra tupi-guarani que significa pedra dura. O povoado foi elevado a distrito de Nova Londrina em 1958 e conquistou sua autonomia político-administrativa em 1961.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 8",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Lucas César Frediani Sant'ana e Messias Modesto dos Passos. \"Abordagem das transformações sócio-espaciais no município de Itaúna do Sul-PR a partir do modelo GTP\". Geografia Ensino & Pesquisa, 2012.",
+        "u": "https://periodicos.ufsm.br/index.php/geografia/article/view/7339",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "Artigo que analisa cerca de cinquenta anos de transformações socioespaciais e ambientais em Itaúna do Sul pelo modelo GTP, examinando os efeitos da conjuntura econômica nacional e das políticas públicas locais no território.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Boa Ventura de São Roque": [
@@ -28921,6 +29454,20 @@
         "tx": "O trabalho avaliou entre 2021 e 2025 a relação entre os teores de fluoreto nas águas de abastecimento público e a saúde bucal na Regional de Londrina, abrangendo anomalias hidrogeoquímicas dos aquíferos Serra Geral e Guarani. Entre 586 amostras analisadas, sete municípios superaram o Valor Máximo Recomendado, e Florestópolis esteve entre os três que ultrapassaram o Valor Máximo Permitido, com risco potencial de fluorose dentária.",
         "escopo": "regiao",
         "recorte": "Regional de Londrina (PR) / Consórcio Intermunicipal de Saúde do Médio Paranapanema (CISMEPAR)",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 5",
+        "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fernando Luis Martins Costa e Ricardo Ralisch. \"A juventude rural do assentamento Florestan Fernandes no município de Florestópolis (PR)\". Revista de Economia e Sociologia Rural, 2013.",
+        "u": "https://doi.org/10.1590/s0103-20032013000300001",
+        "nc": false,
+        "tx": "Estudo de caso sobre os jovens rurais do assentamento Florestan Fernandes, em Florestópolis, revelando que a maioria deseja permanecer nos lotes familiares, mas a baixa renda agropecuária impulsiona a saída em busca de oportunidades.",
+        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -29606,6 +30153,21 @@
         "tx": "Dissertação de mestrado defendida na UFSC (Programa de Pós-Graduação em Engenharia de Produção) sobre a avaliação de impactos ambientais da usina hidrelétrica de Salto Caxias no município de Boa Vista da Aparecida. O registro consultado apresenta apenas o título e a referência acadêmica, sem resumo expandido.",
         "escopo": "municipio",
         "tipo": "pesquisa"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sirlei Grosseli et al. — Revista Brasileira de Educação e Inovação da Univel (REBEIS), 2024",
+        "u": "https://periodicos.univel.br/ojs/index.php/rebeis/article/view/430",
+        "nc": false,
+        "sublinha": "História urbana, espaços públicos e planejamento",
+        "tx": "O estudo analisa as características urbanas, o sistema viário e a dinâmica de expansão de Boa Vista da Aparecida, propondo zoneamento para o planejamento urbano sustentável em diálogo com a Região Metropolitana de Cascavel.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Formosa do Oeste": [
@@ -29720,6 +30282,21 @@
         "tx": "O histórico do IBGE informa que o território de Jesuítas integrava o sertão do oeste paranaense habitado pelos indígenas Kaingang (grafados no documento como caiagangues), catequizados pelos jesuítas, origem do nome do município. Na colonização moderna, teve como pioneiro Amaro Martins Felício e desenvolveu sua economia com destaque para o café, além de soja, milho, arroz, feijão, algodão, trigo, pecuária e suinocultura.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "patrimonio-fe",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Franciele Siqueira Miotto. \"Os caminhos da fé em Jesuítas: Identidade e memórias de ontem e de hoje\". Dissertação de Mestrado, Universidade Estadual do Paraná (Unespar), 2018.",
+        "u": "https://repositorio.unespar.edu.br/handle/123456789/532",
+        "nc": false,
+        "sublinha": "Religiosidade católica, toponímia e memória local",
+        "tx": "Dissertação que investiga a influência católica na fundação, na toponímia de ruas e bairros e na memória coletiva de Jesuítas, propondo sequência didática escolar sobre patrimônio, espaço central e história paroquial local.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "São Pedro do Iguaçu": [
@@ -29763,6 +30340,20 @@
         "tx": "O povoamento iniciou-se em 1963 com a derrubada de 1.452 hectares de mata virgem e enfrentou graves conflitos de terra com derramamento de sangue dos pioneiros. A população reuniu mineiros, nordestinos e grupos teuto-germânicos e italianos vindos do Rio Grande do Sul e de Santa Catarina, tendo a primeira década marcada pelo ciclo da madeira e pela extração do palmito.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 6",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Luana Patrícia Pinto, Ana Claudia Cabral, Samara Moreira Perissato, Késia Damaris de Azevedo et al. \"Salubridade Ambiental do Município de São Pedro do Iguaçu - PR\". Revista Brasileira de Energias Renováveis, 2014.",
+        "u": "https://revistas.ufpr.br/rber/article/view/36916",
+        "nc": false,
+        "tx": "Artigo que mensura o Indicador de Salubridade Ambiental (ISA) de São Pedro do Iguaçu a partir de abastecimento de água, esgoto, resíduos sólidos, controle de vetores e recursos hídricos, registrando índice de 79,58 (salubre).",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Agudos do Sul": [
@@ -29965,6 +30556,20 @@
         "tx": "A área pertenceu aos Campos Gerais de Curitiba, onde mineradores bandeirantes, vicentistas e portugueses fundaram arraiais no século XVII em busca de ouro, entre eles o Arraial Grande, que originou Curitiba, São José dos Pinhais e Tijucas do Sul. A colonização efetiva avançou de modo lento, levando à criação da freguesia sob invocação de Nossa Senhora das Dores apenas em 1882.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 7",
+        "p": "A",
+        "linha": "natureza-aguas",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Nicholas Kaminski; Eduardo Carrano — Estudos de Biologia, 2006",
+        "u": "https://periodicos.pucpr.br/estudosdebiologia/article/view/22738",
+        "nc": false,
+        "tx": "O inventário registra 217 espécies de aves na Serra do Cabral e áreas adjacentes, em Tijucas do Sul, ecótone entre Mata Atlântica e Floresta com Araucária de relevante valor para a criação de uma unidade de conservação.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Cruz Machado": [
@@ -30008,6 +30613,20 @@
         "tx": "Ligado à imigração polonesa iniciada no Paraná em 1870 e à formação de colônias agrícolas no sul do estado, o Núcleo Colonial Federal Cruz Machado foi fundado por iniciativa governamental em 19 de dezembro de 1910. O núcleo visava aproveitar e povoar terras voltadas à agricultura e foi elevado a Distrito Judiciário de União da Vitória em 22 de fevereiro de 1918.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "e": "Eixo 4",
+        "p": "A",
+        "linha": "imigracoes-migracoes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Sônia Eliane Niewiadomski; Luciane Trennephol da Costa — Revista X, 2020",
+        "u": "https://revistas.ufpr.br/revistax/article/view/76803",
+        "nc": false,
+        "tx": "O estudo analisa acusticamente os sons fricativos do polonês falado por oito moradores da comunidade do Rio do Banho, em Cruz Machado, evidenciando a permanência dessa língua de imigração em diferentes gerações.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
       }
     ],
     "Paulo Frontin": [
