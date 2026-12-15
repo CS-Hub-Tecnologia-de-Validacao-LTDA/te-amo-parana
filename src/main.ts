@@ -16,14 +16,6 @@ window.addEventListener('vite:preloadError', (ev) => {
   }
 });
 
-// Carrega fontes editoriais sob demanda no modo mapa (sem travar FCP nem onerar páginas SSG)
-(function carregarFontesNaoBloqueantes() {
-  const link = document.createElement('link');
-  link.rel = 'stylesheet';
-  link.href =
-    'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap';
-  document.head.appendChild(link);
-})();
 import { MapaInterativo } from './components/MapaInterativo';
 import type { AbaComtur } from './components/PortfolioComturModal';
 import {

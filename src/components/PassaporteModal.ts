@@ -215,6 +215,9 @@ export class PassaporteModal {
                 <input type="text" id="postal-mensagem" maxlength="140" placeholder="Ex.: De Curitiba e Vila Velha às Cataratas do Iguaçu!" value="${escapeHtml(this.mensagem)}" />
               </label>
             </div>
+            <p class="pass-postal-intro">
+              <strong>Privacidade (LGPD/ECA):</strong> o cartão-postal é gerado integralmente no seu navegador, sem envio ao servidor. Em atividades escolares, não informe nome completo nem dados de contato de menores.
+            </p>
             <div class="pass-postal-preview-wrap ${this.formato === 'stories' ? 'is-stories' : ''}" id="postal-preview-wrap">
               <canvas id="canvas-cartao-postal" aria-label="Prévia do cartão-postal digital do Paraná"></canvas>
             </div>

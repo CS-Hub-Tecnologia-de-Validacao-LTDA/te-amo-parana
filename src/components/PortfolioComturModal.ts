@@ -515,6 +515,9 @@ export class PortfolioComturModal {
               <span>Seu nome / cidade ou instituição (opcional)</span>
               <input type="text" id="colab-autor" placeholder="Ex.: Maria Souza · Guia CADASTUR / Pesquisadora UEPG" />
             </label>
+            <p class="creditos-codigo-nota">
+              <strong>Privacidade (LGPD/ECA):</strong> o texto é montado localmente para envio voluntário no canal escolhido. Não envie dados pessoais, contatos particulares ou fotografias de menores.
+            </p>
 
             <div class="colab-acoes">
               <button type="submit" class="btn-primario">${uiIconSvg('share', 15)} Enviar no WhatsApp (43) 99671-9999</button>
