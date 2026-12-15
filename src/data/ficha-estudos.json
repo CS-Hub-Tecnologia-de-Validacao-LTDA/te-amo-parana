@@ -2670,8 +2670,21 @@
       "cr": "Márcia Regina de Oliveira; Vânia Rafael Gomes da Silva. Os avanços e desafios na gestão da política de assistência social pós SUAS no município de Arapuã/PR (2014). Universidade Estadual de Maringá, Câmpus Regional do Vale do Ivaí, curso de Serviço Social (trabalho de conclusão de curso).",
       "u": "https://crv.uem.br/cursos-de-graduacao/servico-social/trabalhos-de-conclusao-de-curso/2014-turma-2/marcia-regina-de-oliveira-vania-rafael-gomes-da-silva.pdf",
       "nc": false,
-      "tx": "O trabalho analisa a assistência social em Arapuã entre 2005 e 2014, com entrevistas com pessoas que atuam na área. Oliveira e Silva contam que o nome vem de uma palavra indígena ligada às abelhas…",
+      "tx": "O trabalho analisa a assistência social em Arapuã entre 2005 e 2014, com entrevistas com pessoas que atuam na área. Oliveira e Silva contam que o nome vem de uma palavra indígena ligada às…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Trabalho de graduação. A origem do nome é informada por Oliveira e Silva, sem fonte documental indicada no trecho lido."
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Marcelo Bagatim de Jesus. O encontro entre o conceito da Burocracia de Nível de Rua e da Burocracia de Médio Escalão : a realidade se impõe no município de Arapuã-PR (2024). Universidade de Brasília (UnB), Dissertação (Mestrado Profissional em Administração Pública).",
+      "u": "https://repositorio.unb.br/handle/10482/51743",
+      "nc": false,
+      "tx": "Com questionários aplicados a 32 servidores públicos municipais de Arapuã nas áreas de educação e saúde, a dissertação analisa como se sobrepõem no cotidiano o atendimento direto à população e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -2679,6 +2692,8 @@
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/arapua.pdf",
       "nc": false,
       "tx": "O documento registra que o distrito de Arapuã foi criado pela lei estadual nº 5528, de 20 de fevereiro de 1967, dentro de Ivaiporã. Pela lei estadual nº 11219, de 8 de dezembro de 1995, virou…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio",
       "cu": "O documento não conta a origem do povoado. Grafa a sede antiga como 'Arapuá', diferente do nome do município."
     }
   ],
@@ -2814,14 +2829,29 @@
       "u": "https://repositorio.uel.br/bitstreams/9759314a-414c-49c4-ab76-b5126e503a83/download",
       "nc": false,
       "tx": "A dissertação investiga por que estudantes abandonam a escola ou faltam muito em Rosário do Ivaí, ouvindo jovens de duas escolas estaduais, uma no centro e outra rural, entre 2017 e 2022. Na…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Tema sensível para turmas (gravidez na adolescência, trabalho precoce). Trate com cuidado e sem expor casos."
+    },
+    {
+      "pt": "leitura de contexto — Rosário do Ivaí (sem ponto no mapa)",
+      "cr": "Ismael Pontes. A vocalização do /r/ pós-vocálico oriundo de /l/ no dialeto caipira (1992). Universidade Federal do Paraná (UFPR), Dissertação (Mestrado em Letras).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/24552",
+      "nc": false,
+      "tx": "A dissertação investiga a variação fonológica /r/ ~ /w/ no dialeto caipira tomando como base a fala da comunidade de Boa Vista de Santa Cruz, no município de Rosário do Ivaí. Analisa fatores…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Rosário do Ivaí, Paraná: histórico e formação administrativa (s.d.). Biblioteca do IBGE.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rosariodoivai.pdf",
       "nc": false,
-      "tx": "O histórico conta que famílias de Reserva e Cândido de Abreu ocuparam a área entre as décadas de 1920 e 1940, vivendo de roça, caça e pesca. A principal renda vinha dos porcos criados em…"
+      "tx": "O histórico conta que famílias de Reserva e Cândido de Abreu ocuparam a área entre as décadas de 1920 e 1940, vivendo de roça, caça e pesca. A principal renda vinha dos porcos criados em…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "São Jerônimo da Serra": [
@@ -3753,24 +3783,52 @@
   "Rio Branco do Ivaí": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Fenner, Michael Ivan. O fator tributário no planejamento estratégico para povoamentos de Pinus taeda. Dissertação (Mestrado em Engenharia Florestal) – Universidade Federal do Paraná, 2006.",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/11202?show=full",
+      "nc": false,
+      "tx": "A dissertação analisa a viabilidade econômica e tributária de povoamentos plantados de Pinus taeda em áreas da Klabin Florestal Paraná em Rio Branco do Ivaí, avaliando custos de produção,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Nunes, Emanuele Helmann. Relação entre carbono orgânico, atividade microbiana e agregação de um solo arenoso, submetido a diferentes usos (2025). UEL.",
       "u": "https://repositorio.uel.br/items/7f680d90-61ef-4b9c-adb0-9f584d2680d1",
       "nc": false,
-      "tx": "A pesquisa conduziu coletas em uma área de solo arenoso no município de Rio Branco do Ivaí (PR) abrangendo três usos distintos: lavoura, pastagem e floresta. Foram analisadas amostras nas…"
+      "tx": "A pesquisa conduziu coletas em uma área de solo arenoso no município de Rio Branco do Ivaí (PR) abrangendo três usos distintos: lavoura, pastagem e floresta. Foram analisadas amostras nas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "Sede municipal de Rio Branco do Ivaí",
       "cr": "IBGE. Rio Branco do Ivaí (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/riobrancodoivai.pdf",
       "nc": false,
-      "tx": "O registro do IBGE informa que Rio Branco do Ivaí foi elevado à categoria de município pela lei estadual nº 11.258, de 21 de dezembro de 1995, desmembrado de Grandes Rios e Rosário do Ivaí. O…"
+      "tx": "O registro do IBGE informa que Rio Branco do Ivaí foi elevado à categoria de município pela lei estadual nº 11.258, de 21 de dezembro de 1995, desmembrado de Grandes Rios e Rosário do Ivaí. O…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Henriqui Rafael de Souza de Macedo. Identificação e intervenção multidisciplinar nos casos de automutilação e tentativa de suicídio entre crianças e adolescentes estudantes do ensino fundamental e médio, no Colégio Estadual Rio Branco do Ivaí, Estado do Paraná, no ano 2019 (2019). Universidade Federal do Paraná (UFPR), Monografia (Especialização em Atenção Básica / UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/70667",
+      "nc": false,
+      "tx": "A monografia descreve ação conjunta entre saúde da atenção básica, direção escolar e docentes no Colégio Estadual Rio Branco do Ivaí em 2019, com acompanhamento de 15 estudantes em cuidado…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Ricardo Gobat; Marcia Regina Risso Gobato; Alireza Heidari. Storm Vortex in the Center of Paraná State on June 6, 2017: A Case Study (2019). viXra.",
       "u": "https://vixra.org/pdf/1909.0111v1.pdf",
       "nc": false,
-      "tx": "O estudo de caso descreve a ocorrência de um suposto tornado em 6 de junho de 2017 que atingiu os municípios de Rio Branco do Ivaí e Rosário do Ivaí, no Paraná. Com base em relatos oficiais e…"
+      "tx": "O estudo de caso descreve a ocorrência de um suposto tornado em 6 de junho de 2017 que atingiu os municípios de Rio Branco do Ivaí e Rosário do Ivaí, no Paraná. Com base em relatos oficiais e…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Sengés": [
@@ -7265,21 +7323,39 @@
       "cr": "Loesch, Marcio Giovani. Indicadores de desenvolvimento rural : desafios e perspectivas para a sustentabilidade do setor no Município de Laranjal - PR (2014). UNIOESTE.",
       "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_8c9ce3f4507535d298dd602bdb4eb279",
       "nc": false,
-      "tx": "O estudo destaca o papel da agricultura familiar na produção de alimentos básicos no Brasil e tem como objetivo diagnosticar o modelo adotado no município de Laranjal-PR. Para avaliar o sistema…"
+      "tx": "O estudo destaca o papel da agricultura familiar na produção de alimentos básicos no Brasil e tem como objetivo diagnosticar o modelo adotado no município de Laranjal-PR. Para avaliar o sistema…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Laranjal (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/laranjal.pdf",
       "nc": false,
-      "tx": "Conforme o IBGE, o distrito de Laranjal foi criado pela lei estadual nº 5492, de 31 de janeiro de 1967, subordinado ao município de Palmital. Foi elevado à categoria de município pela lei…"
+      "tx": "Conforme o IBGE, o distrito de Laranjal foi criado pela lei estadual nº 5492, de 31 de janeiro de 1967, subordinado ao município de Palmital. Foi elevado à categoria de município pela lei…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Luciano Jose Lentsck. A contribuição dos movimentos sociais para a educação do campo, no Assentamento Chapadão no município de Laranjal-PR (2011). Universidade Federal do Paraná (UFPR), Setor Litoral, Monografia (Especialização em Educação do Campo).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/38528",
+      "nc": false,
+      "tx": "A monografia analisa a atuação do Movimento dos Trabalhadores Rurais Sem Terra (MST) junto à Escola Rural Municipal Munhoz da Rocha, situada no Assentamento Chapadão, em Laranjal, discutindo…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Paz, Douglas. Nível de desenvolvimento sócio econômico dos municípios paranaenses em 2010: análise fatorial (2024). UEL.",
       "u": "https://repositorio.uel.br/items/4f26fce6-4029-4744-9e4c-8a69f056a36e",
       "nc": false,
-      "tx": "A pesquisa analisa o nível de desenvolvimento socioeconômico dos 399 municípios do Paraná em 2010 por meio de análise fatorial com 21 variáveis reunidas em quatro fatores. Enquanto municípios…"
+      "tx": "A pesquisa analisa o nível de desenvolvimento socioeconômico dos 399 municípios do Paraná em 2010 por meio de análise fatorial com 21 variáveis reunidas em quatro fatores. Enquanto municípios…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Mato Rico": [
@@ -8774,24 +8850,42 @@
   "Ariranha do Ivaí": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Cruz, Danieli Silva. A VIABILIZAÇÃO DOS BENEFÍCIOS EVENTUAIS: em busca da garantia da segurança de acolhida (2017). UFSC.",
-      "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204",
+      "cr": "Mazuco, Fernanda; Skavronski, Maria. Ao ritual da Divina Liturgia Pascal entre os descendentes de ucranianos de Ariranha do Ivaí-PR: permanências e ressignificações religiosas (2003-2013). Ateliê de História UEPG, v. 2, n. 1, 2014.",
+      "u": "https://revistas.uepg.br/index.php/ahu/pt_BR/article/view/6749",
       "nc": false,
-      "s": "conferir"
-    },
-    {
-      "pt": "leitura de contexto (sem ponto no mapa)",
-      "cr": "Odorissi, Alessandra Coelho. Dissipção de carbendazim e de mancozebe nas culturas do feifoeiro (Phaseolus vulgaris) e da laranjeira (Citrus sinensis) (2014). IBIO.",
-      "u": "https://repositoriobiologico.com.br/jspui/handle/123456789/266",
-      "nc": false,
-      "tx": "A pesquisa compara o comportamento de dissipação de resíduos dos fungicidas carbendazim e mancozebe visando à segurança dos alimentos e ao registro de defensivos agrícolas. Para o estudo em…"
+      "tx": "A pesquisa examina permanências e ressignificações da Divina Liturgia Pascal entre descendentes de ucranianos em Ariranha do Ivaí, colonizada entre 1940 e 1960, acompanhando o rito bizantino na…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Histórico e formação administrativa de Ariranha do Ivaí (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ariranhadoivai.pdf",
       "nc": false,
-      "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo,…"
+      "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Bruno Silva Montanher. A utilização de metodologias da extensão rural como apoio á educação do campo no Município de Ariranha do Ivaí (2011). Universidade Federal do Paraná (UFPR), Setor Litoral, Monografia (Especialização em Educação do Campo).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/38557",
+      "nc": false,
+      "tx": "A monografia analisa uma experiência iniciada em outubro de 2010 em Ariranha do Ivaí, em parceria entre agricultores, IAPAR, EMATER e educandos do ProJovem Campo, com unidades de observação e…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Odorissi, Alessandra Coelho. Dissipção de carbendazim e de mancozebe nas culturas do feifoeiro (Phaseolus vulgaris) e da laranjeira (Citrus sinensis) (2014). IBIO.",
+      "u": "https://repositoriobiologico.com.br/jspui/handle/123456789/266",
+      "nc": false,
+      "tx": "A pesquisa compara o comportamento de dissipação de resíduos dos fungicidas carbendazim e mancozebe visando à segurança dos alimentos e ao registro de defensivos agrícolas. Para o estudo em…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "coleta"
     }
   ],
   "Borrazópolis": [
@@ -8862,14 +8956,29 @@
       "cr": "Candelari, Bruno Augusto. Morfogênese e morfodinâmica da planície alveolar do rio Bufadeira, Faxinal-PR (2015). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_009fc5874f205aee50ba0d52bb38aa3b",
       "nc": false,
-      "tx": "O estudo analisou os depósitos sedimentares da planície alveolar no curso inferior do rio Bufadeira, em Faxinal (PR), relacionando-os às estruturas tectônicas locais e regionais e às rochas da…"
+      "tx": "O estudo analisou os depósitos sedimentares da planície alveolar no curso inferior do rio Bufadeira, em Faxinal (PR), relacionando-os às estruturas tectônicas locais e regionais e às rochas da…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede histórica de Faxinal",
       "cr": "IBGE. Histórico e formação administrativa de Faxinal (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/faxinal.pdf",
       "nc": false,
-      "tx": "O registro relata que o povoado surgiu em terras roxas férteis cobertas por florestas virgens, atraindo colonizadores a partir de 1920, entre eles Cecílio Caetano dos Santos, João Vacheski,…"
+      "tx": "O registro relata que o povoado surgiu em terras roxas férteis cobertas por florestas virgens, atraindo colonizadores a partir de 1920, entre eles Cecílio Caetano dos Santos, João Vacheski,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "César Costa Sanches. Análise de unidades de paisagem e relações com a valoração dos imóveis rurais mo município de Faxinal - PR (2019). Universidade Estadual de Maringá (UEM), Dissertação (Mestrado em Geografia).",
+      "u": "https://repositorio.uem.br/jspui/handle/1/5642",
+      "nc": false,
+      "tx": "A dissertação investiga as relações entre geomorfologia, sistemas de paisagem e valorização das propriedades rurais no município de Faxinal, integrando trabalho de campo, dados de relevo,…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Grandes Rios": [
@@ -8878,21 +8987,39 @@
       "cr": "Trento, Edison José. Avaliação do Grau de Participação e do Nível de Satisfação dos Cafeicultores na Associação de Produtores de Café de Grandes Rios, ParanáEvaluation of the Degree of Participation and of the Level of Satisfaction of the Coffee Producers in the Association of Coffee Producers of Grandes Rios, in Paraná (2009). UNICENTRO.",
       "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/329",
       "nc": false,
-      "tx": "O estudo avaliou o perfil e a percepção de 50 produtores de café de Grandes Rios (PR) sobre a Associação dos Cafeicultores de Grandes Rios (ACAFÉ), em parceria entre a UNICENTRO e a EMATER-PR.…"
+      "tx": "O estudo avaliou o perfil e a percepção de 50 produtores de café de Grandes Rios (PR) sobre a Associação dos Cafeicultores de Grandes Rios (ACAFÉ), em parceria entre a UNICENTRO e a EMATER-PR.…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Bacia do Ribeirão Água das Antas",
       "cr": "Vargas, Karine Bueno. ANÁLISE MORFOESTRUTURAL DA BACIA DO RIBEIRÃO ÁGUA DAS ANTAS – PR (2015). UFPR.",
       "u": "https://revistas.ufpr.br/raega/article/view/37358",
       "nc": false,
-      "tx": "A pesquisa analisa a bacia hidrográfica do ribeirão Água das Antas, no centro-norte do Paraná, cuja maior área pertence a Grandes Rios, na transição do Segundo para o Terceiro Planalto…"
+      "tx": "A pesquisa analisa a bacia hidrográfica do ribeirão Água das Antas, no centro-norte do Paraná, cuja maior área pertence a Grandes Rios, na transição do Segundo para o Terceiro Planalto…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Terras da antiga Fazenda Ribeirão Bonito",
       "cr": "IBGE. Histórico e formação administrativa de Grandes Rios (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/grandesrios.pdf",
       "nc": false,
-      "tx": "O histórico aponta que a área pertencia ao Quinhão VIII da Gleba I da Fazenda Ribeirão Bonito, com registros fundiários na comarca de Tibagi em 1856, 1892 e 1923. Em 30 de julho de 1951,…"
+      "tx": "O histórico aponta que a área pertencia ao Quinhão VIII da Gleba I da Fazenda Ribeirão Bonito, com registros fundiários na comarca de Tibagi em 1856, 1892 e 1923. Em 30 de julho de 1951,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Ricardo de Almeida Rego. Interferência da pandemia da Sars-Cov-2 na adesão ao programa anti-tabagismo no município de Grandes Rios (2021). Universidade Federal do Paraná (UFPR), Monografia (Especialização em Atenção Básica / UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/handle/1884/73005",
+      "nc": false,
+      "tx": "Por meio de pesquisa-ação com 20 participantes acompanhados em três etapas pela equipe multidisciplinar de atenção básica de Grandes Rios, a monografia avalia a adesão ao programa antitabagismo…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Jardim Alegre": [
@@ -8971,14 +9098,29 @@
       "cr": "Fumiya, Marcel Hideyuki. Transformações estruturais em uma topossequência sobre basaltos em Maruinbi-PR (2013). UEM.",
       "u": "https://bdtd.ibict.br/vufind/Record/UEM-10_85fb73e5311f8808776f1d7991775c8f",
       "nc": false,
-      "tx": "A dissertação investigou as propriedades físicas, químicas e mineralógicas dos solos ao longo de uma vertente na bacia hidrográfica do córrego Água do Sete, em Marumbi (PR), sobre rochas…"
+      "tx": "A dissertação investigou as propriedades físicas, químicas e mineralógicas dos solos ao longo de uma vertente na bacia hidrográfica do córrego Água do Sete, em Marumbi (PR), sobre rochas…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede histórica de Marumbi (rio Marumbi)",
       "cr": "IBGE. Histórico e formação administrativa de Marumbi (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/marumbi.pdf",
       "nc": false,
-      "tx": "O povoado originou-se em meados de 1942 a partir da demarcação e venda de lotes pela Companhia de Terras Norte do Paraná, recebendo o nome do rio Marumbi. Elevado a distrito de Jandaia do Sul…"
+      "tx": "O povoado originou-se em meados de 1942 a partir da demarcação e venda de lotes pela Companhia de Terras Norte do Paraná, recebendo o nome do rio Marumbi. Elevado a distrito de Jandaia do Sul…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Tiago Soares de Oliveira; Éderson Dias Oliveira. Análise espacial da zona ripária do córrego gleba Cambará, Marumbi-PR (2016). Ambiência (Unicentro), v. 12, n. 1, p. 147-163.",
+      "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/3487",
+      "nc": false,
+      "tx": "Com levantamentos de campo e análise da legislação ambiental, o artigo estuda a zona ripária do córrego Gleba Cambará, em Marumbi (bacia de cerca de 2 km² e 6,24 km de perímetro). Mostra que o…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Rio Bom": [

@@ -1,17 +1,17 @@
 {
-  "versao": "Acervo de 1979 obras (2210 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
+  "versao": "Acervo de 1987 obras (2218 vínculos + 4 em recortes) em 377 cidades · atualização de 15/12/2026",
   "resumoContagens": {
-    "vinculos": 2210,
+    "vinculos": 2218,
     "vinculosRecorte": 4,
-    "obras": 1979,
-    "pronto": 1379,
+    "obras": 1987,
+    "pronto": 1387,
     "restricao": 10,
     "complementar": 612,
     "conferir": 209,
     "priA": 1000,
     "nc": 231,
     "obrasPorSituacao": {
-      "pronto": 1305,
+      "pronto": 1313,
       "restricao": 10,
       "complementar": 482,
       "conferir": 182
@@ -19,7 +19,7 @@
     "obrasPriA": 938,
     "obrasNc": 208,
     "porTipo": {
-      "pesquisa": 1586,
+      "pesquisa": 1594,
       "dado_oficial": 314,
       "poder_publico": 42,
       "norma": 2,
@@ -17416,6 +17416,21 @@
         "pertinencia": "lugar"
       },
       {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Gestão pública e políticas sociais",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Marcelo Bagatim de Jesus. O encontro entre o conceito da Burocracia de Nível de Rua e da Burocracia de Médio Escalão : a realidade se impõe no município de Arapuã-PR (2024). Universidade de Brasília (UnB), Dissertação (Mestrado Profissional em Administração Pública).",
+        "u": "https://repositorio.unb.br/handle/10482/51743",
+        "tx": "Com questionários aplicados a 32 servidores públicos municipais de Arapuã nas áreas de educação e saúde, a dissertação analisa como se sobrepõem no cotidiano o atendimento direto à população e funções gerenciais em pequenos municípios, destacando desafios de infraestrutura, capacitação e capacidade estatal local."
+      },
+      {
         "e": "Eixo 9",
         "p": "C",
         "linha": "patrimonio-fe",
@@ -17747,6 +17762,21 @@
         "tipo": "pesquisa",
         "escopo": "municipio",
         "pertinencia": "lugar"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Memória coletiva e cultura popular",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto — Rosário do Ivaí (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Ismael Pontes. A vocalização do /r/ pós-vocálico oriundo de /l/ no dialeto caipira (1992). Universidade Federal do Paraná (UFPR), Dissertação (Mestrado em Letras).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/24552",
+        "tx": "A dissertação investiga a variação fonológica /r/ ~ /w/ no dialeto caipira tomando como base a fala da comunidade de Boa Vista de Santa Cruz, no município de Rosário do Ivaí. Analisa fatores fonológicos, lexicais e sociais — como idade e escolaridade — para examinar a reaproximação entre o falar local e o português padrão."
       },
       {
         "e": "Eixo 9",
@@ -20130,6 +20160,20 @@
       {
         "e": "Eixo 9",
         "p": "A",
+        "linha": "sabores-saberes",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "Fenner, Michael Ivan. O fator tributário no planejamento estratégico para povoamentos de Pinus taeda. Dissertação (Mestrado em Engenharia Florestal) – Universidade Federal do Paraná, 2006.",
+        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/11202?show=full",
+        "nc": false,
+        "tx": "A dissertação analisa a viabilidade econômica e tributária de povoamentos plantados de Pinus taeda em áreas da Klabin Florestal Paraná em Rio Branco do Ivaí, avaliando custos de produção, preços da madeira e alternativas de arrendamento da terra.",
+        "escopo": "municipio",
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "A",
         "linha": "natureza-aguas",
         "pt": "leitura de contexto (sem ponto no mapa)",
         "s": "pronto",
@@ -20155,6 +20199,20 @@
         "tipo": "dado_oficial"
       },
       {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "educacao-escola",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Henriqui Rafael de Souza de Macedo. Identificação e intervenção multidisciplinar nos casos de automutilação e tentativa de suicídio entre crianças e adolescentes estudantes do ensino fundamental e médio, no Colégio Estadual Rio Branco do Ivaí, Estado do Paraná, no ano 2019 (2019). Universidade Federal do Paraná (UFPR), Monografia (Especialização em Atenção Básica / UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/70667",
+        "tx": "A monografia descreve ação conjunta entre saúde da atenção básica, direção escolar e docentes no Colégio Estadual Rio Branco do Ivaí em 2019, com acompanhamento de 15 estudantes em cuidado médico e psicológico e atividades educativas com 40 alunos, famílias e professores voltadas à prevenção e ao encaminhamento precoce."
+      },
+      {
         "e": "Eixo 9",
         "p": "B",
         "linha": "natureza-aguas",
@@ -20166,20 +20224,6 @@
         "tx": "O estudo de caso descreve a ocorrência de um suposto tornado em 6 de junho de 2017 que atingiu os municípios de Rio Branco do Ivaí e Rosário do Ivaí, no Paraná. Com base em relatos oficiais e registros da imprensa, os autores relatam danos materiais, destruição de casas, moradores desabrigados e morte de animais silvestres e de criação.",
         "escopo": "regiao",
         "recorte": "Centro do Estado do Paraná (municípios de Rio Branco do Ivaí e Rosário do Ivaí)",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
-      },
-      {
-        "e": "Eixo 9",
-        "p": "A",
-        "linha": "sabores-saberes",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Fenner, Michael Ivan. O fator tributário no planejamento estratégico para povoamentos de Pinus taeda. Dissertação (Mestrado em Engenharia Florestal) – Universidade Federal do Paraná, 2006.",
-        "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/11202?show=full",
-        "nc": false,
-        "tx": "A dissertação analisa a viabilidade econômica e tributária de povoamentos plantados de Pinus taeda em áreas da Klabin Florestal Paraná em Rio Branco do Ivaí, avaliando custos de produção, preços da madeira e alternativas de arrendamento da terra.",
-        "escopo": "municipio",
         "tipo": "pesquisa",
         "pertinencia": "lugar"
       }
@@ -27703,6 +27747,20 @@
         "tipo": "dado_oficial"
       },
       {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "educacao-escola",
+        "e": "Eixo 5",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Luciano Jose Lentsck. A contribuição dos movimentos sociais para a educação do campo, no Assentamento Chapadão no município de Laranjal-PR (2011). Universidade Federal do Paraná (UFPR), Setor Litoral, Monografia (Especialização em Educação do Campo).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/38528",
+        "tx": "A monografia analisa a atuação do Movimento dos Trabalhadores Rurais Sem Terra (MST) junto à Escola Rural Municipal Munhoz da Rocha, situada no Assentamento Chapadão, em Laranjal, discutindo práticas pedagógicas voltadas à Educação do Campo e à valorização do espaço de vida das crianças da comunidade."
+      },
+      {
         "e": "Eixo 5",
         "p": "B",
         "linha": "patrimonio-fe",
@@ -30999,14 +31057,44 @@
       {
         "e": "Eixo 9",
         "p": "A",
-        "linha": "patrimonio-fe",
+        "linha": "imigracoes-migracoes",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "conferir",
-        "cr": "Cruz, Danieli Silva. A VIABILIZAÇÃO DOS BENEFÍCIOS EVENTUAIS: em busca da garantia da segurança de acolhida (2017). UFSC.",
-        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204",
+        "s": "pronto",
+        "cr": "Mazuco, Fernanda; Skavronski, Maria. Ao ritual da Divina Liturgia Pascal entre os descendentes de ucranianos de Ariranha do Ivaí-PR: permanências e ressignificações religiosas (2003-2013). Ateliê de História UEPG, v. 2, n. 1, 2014.",
+        "u": "https://revistas.uepg.br/index.php/ahu/pt_BR/article/view/6749",
         "nc": false,
+        "tx": "A pesquisa examina permanências e ressignificações da Divina Liturgia Pascal entre descendentes de ucranianos em Ariranha do Ivaí, colonizada entre 1940 e 1960, acompanhando o rito bizantino na Capela São Miguel Arcanjo e sua tradução ao português.",
         "escopo": "municipio",
-        "tipo": "pesquisa"
+        "tipo": "pesquisa",
+        "pertinencia": "lugar"
+      },
+      {
+        "e": "Eixo 9",
+        "p": "B",
+        "linha": "patrimonio-fe",
+        "sublinha": "Fé e patrimônio",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "s": "pronto",
+        "cr": "IBGE. Histórico e formação administrativa de Ariranha do Ivaí (PR). Instituto Brasileiro de Geografia e Estatística.",
+        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ariranhadoivai.pdf",
+        "nc": false,
+        "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo, onde viviam esses animais. A maioria dos primeiros moradores era católica e transferiu para o povoado a capela de Nossa Senhora do Rosário, que se tornou paróquia e padroeira após a emancipação.",
+        "escopo": "municipio",
+        "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "educacao-escola",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Bruno Silva Montanher. A utilização de metodologias da extensão rural como apoio á educação do campo no Município de Ariranha do Ivaí (2011). Universidade Federal do Paraná (UFPR), Setor Litoral, Monografia (Especialização em Educação do Campo).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/38557",
+        "tx": "A monografia analisa uma experiência iniciada em outubro de 2010 em Ariranha do Ivaí, em parceria entre agricultores, IAPAR, EMATER e educandos do ProJovem Campo, com unidades de observação e demonstração de feijão — inclusive doze cultivares em sistema orgânico — para articular metodologias participativas da extensão rural à pedagogia da Educação do Campo."
       },
       {
         "e": "Eixo 9",
@@ -31025,31 +31113,15 @@
       },
       {
         "e": "Eixo 9",
-        "p": "B",
-        "linha": "patrimonio-fe",
-        "sublinha": "Fé e patrimônio",
-        "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "IBGE. Histórico e formação administrativa de Ariranha do Ivaí (PR). Instituto Brasileiro de Geografia e Estatística.",
-        "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/ariranhadoivai.pdf",
-        "nc": false,
-        "tx": "Originalmente conhecido como Arroio Bonito da Fazenda Ubá entre 1940 e 1960, o loteamento urbano implantado pela Companhia Ubá recebeu o nome de Ariranha pela proximidade ao ribeirão homônimo, onde viviam esses animais. A maioria dos primeiros moradores era católica e transferiu para o povoado a capela de Nossa Senhora do Rosário, que se tornou paróquia e padroeira após a emancipação.",
-        "escopo": "municipio",
-        "tipo": "dado_oficial"
-      },
-      {
-        "e": "Eixo 9",
         "p": "A",
-        "linha": "imigracoes-migracoes",
+        "linha": "patrimonio-fe",
         "pt": "leitura de contexto (sem ponto no mapa)",
-        "s": "pronto",
-        "cr": "Mazuco, Fernanda; Skavronski, Maria. Ao ritual da Divina Liturgia Pascal entre os descendentes de ucranianos de Ariranha do Ivaí-PR: permanências e ressignificações religiosas (2003-2013). Ateliê de História UEPG, v. 2, n. 1, 2014.",
-        "u": "https://revistas.uepg.br/index.php/ahu/pt_BR/article/view/6749",
+        "s": "conferir",
+        "cr": "Cruz, Danieli Silva. A VIABILIZAÇÃO DOS BENEFÍCIOS EVENTUAIS: em busca da garantia da segurança de acolhida (2017). UFSC.",
+        "u": "https://repositorio.ufsc.br/xmlui/handle/123456789/180204",
         "nc": false,
-        "tx": "A pesquisa examina permanências e ressignificações da Divina Liturgia Pascal entre descendentes de ucranianos em Ariranha do Ivaí, colonizada entre 1940 e 1960, acompanhando o rito bizantino na Capela São Miguel Arcanjo e sua tradução ao português.",
         "escopo": "municipio",
-        "tipo": "pesquisa",
-        "pertinencia": "lugar"
+        "tipo": "pesquisa"
       }
     ],
     "Borrazópolis": [
@@ -31224,6 +31296,20 @@
         "tx": "O registro relata que o povoado surgiu em terras roxas férteis cobertas por florestas virgens, atraindo colonizadores a partir de 1920, entre eles Cecílio Caetano dos Santos, João Vacheski, Evaldo Vekerkin e Francisco Leocádio dos Santos. O Distrito Policial de Faxinal de São Sebastião foi criado pelo Decreto Estadual nº 85, em 27 de janeiro de 1926.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "sabores-saberes",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "César Costa Sanches. Análise de unidades de paisagem e relações com a valoração dos imóveis rurais mo município de Faxinal - PR (2019). Universidade Estadual de Maringá (UEM), Dissertação (Mestrado em Geografia).",
+        "u": "https://repositorio.uem.br/jspui/handle/1/5642",
+        "tx": "A dissertação investiga as relações entre geomorfologia, sistemas de paisagem e valorização das propriedades rurais no município de Faxinal, integrando trabalho de campo, dados de relevo, solos, rede hidrográfica e uso da terra a consultas com loteadoras e proprietários locais."
       }
     ],
     "Grandes Rios": [
@@ -31268,6 +31354,21 @@
         "tx": "O histórico aponta que a área pertencia ao Quinhão VIII da Gleba I da Fazenda Ribeirão Bonito, com registros fundiários na comarca de Tibagi em 1856, 1892 e 1923. Em 30 de julho de 1951, Olympio Nogueira Monteiro e Irene do Nascimento Monteiro adquiriram as terras e organizaram a imobiliária responsável pelo loteamento e colonização.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "patrimonio-fe",
+        "sublinha": "Saúde coletiva e território",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Ricardo de Almeida Rego. Interferência da pandemia da Sars-Cov-2 na adesão ao programa anti-tabagismo no município de Grandes Rios (2021). Universidade Federal do Paraná (UFPR), Monografia (Especialização em Atenção Básica / UNA-SUS).",
+        "u": "https://acervodigital.ufpr.br/handle/1884/73005",
+        "tx": "Por meio de pesquisa-ação com 20 participantes acompanhados em três etapas pela equipe multidisciplinar de atenção básica de Grandes Rios, a monografia avalia a adesão ao programa antitabagismo e os impactos da pandemia de SARS-CoV-2 sobre os encontros em grupo, registrando maior adesão com consultas mensais regulares."
       }
     ],
     "Jardim Alegre": [
@@ -31427,6 +31528,20 @@
         "tx": "O povoado originou-se em meados de 1942 a partir da demarcação e venda de lotes pela Companhia de Terras Norte do Paraná, recebendo o nome do rio Marumbi. Elevado a distrito de Jandaia do Sul em 1951, conquistou autonomia municipal em 1960 e foi instalado em 1961.",
         "escopo": "municipio",
         "tipo": "dado_oficial"
+      },
+      {
+        "s": "pronto",
+        "tipo": "pesquisa",
+        "escopo": "municipio",
+        "pertinencia": "lugar",
+        "linha": "natureza-aguas",
+        "e": "Eixo 9",
+        "p": "B",
+        "pt": "leitura de contexto (sem ponto no mapa)",
+        "nc": false,
+        "cr": "Tiago Soares de Oliveira; Éderson Dias Oliveira. Análise espacial da zona ripária do córrego gleba Cambará, Marumbi-PR (2016). Ambiência (Unicentro), v. 12, n. 1, p. 147-163.",
+        "u": "https://revistas.unicentro.br/index.php/ambiencia/article/view/3487",
+        "tx": "Com levantamentos de campo e análise da legislação ambiental, o artigo estuda a zona ripária do córrego Gleba Cambará, em Marumbi (bacia de cerca de 2 km² e 6,24 km de perímetro). Mostra que o predomínio agropecuário junto às margens e a supressão da vegetação ciliar provocam assoreamento, ravinamentos e alterações na morfologia fluvial."
       }
     ],
     "Rio Bom": [

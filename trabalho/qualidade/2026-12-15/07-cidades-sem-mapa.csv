@@ -43,8 +43,10 @@ São Jorge do Patrocínio,principal,8,Caminho das Águas,4,sim,não
 Tapejara,principal,8,Cinturão Verde,4,sim,não
 Querência do Norte,principal,8,Encontro das Águas e Biomas,4,sim,não
 Santa Isabel do Ivaí,principal,8,Encontro das Águas e Biomas,4,sim,não
+Arapuã,principal,9,Vale do Ivaí,4,sim,não
 Borrazópolis,principal,9,Vale do Ivaí,4,sim,não
 Godoy Moreira,principal,9,Vale do Ivaí,4,sim,não
+Grandes Rios,principal,9,Vale do Ivaí,4,sim,não
 Ortigueira,principal,2,Campos Gerais,3,sim,não
 Araruna,principal,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
 Campina da Lagoa,regional,3,"Ecoaventuras, Histórias e Sabores",3,sim,não
@@ -67,18 +69,16 @@ Alto Paraíso,principal,8,Caminho das Águas,3,sim,não
 Esperança Nova,principal,8,Caminho das Águas,3,sim,não
 Francisco Alves,regional,8,Caminho das Águas,3,sim,não
 Iporã,regional,8,Caminho das Águas,3,sim,não
-Arapuã,principal,9,Vale do Ivaí,3,sim,não
 Califórnia,regional,9,Vale do Ivaí,3,sim,não
-Grandes Rios,principal,9,Vale do Ivaí,3,sim,não
+Faxinal,principal,9,Vale do Ivaí,3,sim,não
 Kaloré,principal,9,Vale do Ivaí,3,sim,não
 Rio Bom,regional,9,Vale do Ivaí,3,sim,não
+Rosário do Ivaí,principal,9,Vale do Ivaí,3,sim,não
 Pinhalão,principal,5,Norte Pioneiro,2,sim,não
 Bom Jesus do Sul,regional,6,Vales do Iguaçu,2,sim,não
 Sulina,principal,6,Vales do Iguaçu,2,sim,não
 Quitandinha,principal,7,Rotas do Pinhão,2,sim,não
 Pérola,regional,8,Caminho das Águas,2,sim,não
-Faxinal,principal,9,Vale do Ivaí,2,sim,não
-Rosário do Ivaí,principal,9,Vale do Ivaí,2,sim,não
 Rebouças,principal,4,Terra dos Pinheirais,6,não,não
 Teixeira Soares,principal,4,Terra dos Pinheirais,6,não,não
 Jataizinho,principal,5,Norte do Paraná,6,não,não
@@ -108,7 +108,9 @@ Rio Bonito do Iguaçu,principal,6,Vales do Iguaçu,5,não,não
 Doutor Ulysses,principal,7,Rotas do Pinhão,5,não,não
 Jussara,principal,8,Cinturão Verde,5,não,não
 São Tomé,principal,8,Cinturão Verde,5,não,não
+Ariranha do Ivaí,principal,9,Vale do Ivaí,5,não,não
 Mauá da Serra,regional,9,Vale do Ivaí,5,não,não
+Rio Branco do Ivaí,principal,9,Vale do Ivaí,5,não,não
 Imbaú,principal,2,Campos Gerais,4,não,não
 Ivaí,principal,2,Campos Gerais,4,não,não
 São João do Triunfo,principal,2,Campos Gerais,4,não,não
@@ -134,6 +136,7 @@ Uniflor,principal,5,Encantos dos Ipês,4,não,não
 Cândido de Abreu,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Cantagalo,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Goioxim,principal,5,"Entre Matas, Morros e Rios",4,não,não
+Laranjal,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Santa Maria do Oeste,principal,5,"Entre Matas, Morros e Rios",4,não,não
 Figueira,principal,5,Norte do Paraná,4,não,não
 Florestópolis,principal,5,Norte do Paraná,4,não,não
@@ -171,9 +174,7 @@ Japurá,principal,8,Cinturão Verde,4,não,não
 Rondon,principal,8,Cinturão Verde,4,não,não
 Tuneiras do Oeste,principal,8,Cinturão Verde,4,não,não
 Santa Cruz de Monte Castelo,principal,8,Encontro das Águas e Biomas,4,não,não
-Ariranha do Ivaí,principal,9,Vale do Ivaí,4,não,não
 Lidianópolis,principal,9,Vale do Ivaí,4,não,não
-Rio Branco do Ivaí,principal,9,Vale do Ivaí,4,não,não
 Ipiranga,principal,2,Campos Gerais,3,não,não
 Sengés,principal,2,Campos Gerais,3,não,não
 Ventania,principal,2,Campos Gerais,3,não,não
@@ -189,7 +190,6 @@ Ourizona,regional,5,Encantos dos Ipês,3,não,não
 Paranacity,principal,5,Encantos dos Ipês,3,não,não
 São Jorge do Ivaí,principal,5,Encantos dos Ipês,3,não,não
 Campina do Simão,regional,5,"Entre Matas, Morros e Rios",3,não,não
-Laranjal,principal,5,"Entre Matas, Morros e Rios",3,não,não
 Mato Rico,regional,5,"Entre Matas, Morros e Rios",3,não,não
 Cafeara,principal,5,Norte do Paraná,3,não,não
 Centenário do Sul,regional,5,Norte do Paraná,3,não,não
@@ -236,6 +236,7 @@ Cambira,principal,9,Vale do Ivaí,3,não,não
 Cruzmaltina,regional,9,Vale do Ivaí,3,não,não
 Jardim Alegre,principal,9,Vale do Ivaí,3,não,não
 Marilândia do Sul,principal,9,Vale do Ivaí,3,não,não
+Marumbi,principal,9,Vale do Ivaí,3,não,não
 Novo Itacolomi,regional,9,Vale do Ivaí,3,não,não
 Curiúva,principal,2,Campos Gerais,2,não,não
 Boa Esperança,principal,3,"Ecoaventuras, Histórias e Sabores",2,não,não
@@ -254,4 +255,3 @@ Cruzeiro do Sul,principal,8,Águas do Arenito Caiuá,2,não,não
 Inajá,regional,8,Águas do Arenito Caiuá,2,não,não
 São Carlos do Ivaí,regional,8,Águas do Arenito Caiuá,2,não,não
 São João do Caiuá,regional,8,Águas do Arenito Caiuá,2,não,não
-Marumbi,principal,9,Vale do Ivaí,2,não,não
