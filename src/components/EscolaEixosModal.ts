@@ -32,7 +32,6 @@ interface EixoPedagogico {
   id: string;
   regiaoId: RegiaoId | null; // null: eixo da rede ainda sem lugares no mapa
   cidadesRede?: string[]; // cidades novas da rede (acervo; ainda sem lugares no mapa)
-  fase: string;
   statusSequencia: string;
   nome: string;
   cidades: string[];
@@ -84,7 +83,6 @@ function carregarFestasLazy(): Promise<FestaRegistro[]> {
 }
 
 export interface TrabalhoCidadeEscola {
-  f: string; // Fase
   e: string; // Eixo
   p: string; // Prioridade A/B/C
   l: string; // Linha temática
@@ -208,8 +206,6 @@ async function obterMapaEstudosParaFiltro(filtro: string): Promise<Record<string
 interface CidadeRede {
   nome: string;
   eixo: number;
-  papel: 'porta' | 'trecho' | 'parada';
-  fase: string;
   territorio: string;
   noMapa: boolean;
   trabalhos: number;
@@ -219,7 +215,6 @@ interface CidadeRede {
 interface DadosRedeParana {
   versao: string;
   resumo: { cidades: number; cidadesRegionais?: number; eixos: number; territorios: number; cidadesNoMapa: number };
-  papeis: Record<'porta' | 'trecho' | 'parada', string>;
   eixos: Array<{ numero: number; nome: string }>;
   fonteTerritorios: { titulo: string; url: string; norma: string; consultadoEm: string; nota: string };
   territorios: Array<{ nome: string; municipiosNaPagina: number; cidadesDaRede: string[]; situacao?: string }>;
@@ -702,7 +697,7 @@ export class EscolaEixosModal {
                     <article class="escola-trabalho-card">
                       <div class="escola-trabalho-meta">
                         <span class="escola-cidade-pill">${escapeHtml(cidade)}</span>
-                        <span class="mono-inline">${escapeHtml(item.f)} · ${escapeHtml(item.e)}</span>
+                        <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(item.l)}</span>
                         ${badgeSit(item.s)}
                         ${item.nc ? '<span class="escola-badge is-nc">Uso não comercial</span>' : ''}
                       </div>

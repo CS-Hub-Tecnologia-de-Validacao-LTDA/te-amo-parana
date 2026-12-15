@@ -7,11 +7,6 @@
     "territorios": 18,
     "cidadesNoMapa": 108
   },
-  "papeis": {
-    "porta": "Cidade-polo regional com acervo de pesquisas e lugares conferidos no mapa.",
-    "trecho": "Cidade com pesquisas e lugares conferidos, ligada a um eixo e às linhas temáticas.",
-    "parada": "Cidade da rede que entra pelas pesquisas (nível principal ou segundo nível regional), com ou sem lugar no mapa."
-  },
   "eixos": [
     {
       "numero": 1,
@@ -553,8 +548,6 @@
     {
       "nome": "Antonina",
       "eixo": 1,
-      "papel": "trecho",
-      "fase": "Fase 2",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 17
@@ -562,35 +555,13 @@
     {
       "nome": "Guaraqueçaba",
       "eixo": 1,
-      "papel": "trecho",
-      "fase": "Fase 2",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 12
     },
     {
-      "nome": "Morretes",
-      "eixo": 1,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Litoral do Paraná",
-      "noMapa": true,
-      "trabalhos": 19
-    },
-    {
-      "nome": "Paranaguá",
-      "eixo": 1,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Litoral do Paraná",
-      "noMapa": true,
-      "trabalhos": 25
-    },
-    {
       "nome": "Guaratuba",
       "eixo": 1,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 3
@@ -598,44 +569,41 @@
     {
       "nome": "Matinhos",
       "eixo": 1,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 4
+    },
+    {
+      "nome": "Morretes",
+      "eixo": 1,
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 19
+    },
+    {
+      "nome": "Paranaguá",
+      "eixo": 1,
+      "territorio": "Litoral do Paraná",
+      "noMapa": true,
+      "trabalhos": 25
     },
     {
       "nome": "Pontal do Paraná",
       "eixo": 1,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Litoral do Paraná",
       "noMapa": true,
       "trabalhos": 4
     },
     {
-      "nome": "Ponta Grossa",
+      "nome": "Arapoti",
       "eixo": 2,
-      "papel": "porta",
-      "fase": "Fase 1",
       "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 37
-    },
-    {
-      "nome": "Campo Largo",
-      "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 18
+      "trabalhos": 6
     },
     {
       "nome": "Carambeí",
       "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
       "territorio": "Campos Gerais",
       "noMapa": true,
       "trabalhos": 12
@@ -643,62 +611,13 @@
     {
       "nome": "Castro",
       "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
       "territorio": "Campos Gerais",
       "noMapa": true,
       "trabalhos": 19
     },
     {
-      "nome": "Lapa",
-      "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 17
-    },
-    {
-      "nome": "Palmeira",
-      "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Campos Gerais",
-      "noMapa": true,
-      "trabalhos": 15
-    },
-    {
-      "nome": "Telêmaco Borba",
-      "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Campos Gerais",
-      "noMapa": true,
-      "trabalhos": 11
-    },
-    {
-      "nome": "Tibagi",
-      "eixo": 2,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Campos Gerais",
-      "noMapa": true,
-      "trabalhos": 12
-    },
-    {
-      "nome": "Arapoti",
-      "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Campos Gerais",
-      "noMapa": true,
-      "trabalhos": 6
-    },
-    {
       "nome": "Curiúva",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 2
@@ -706,8 +625,6 @@
     {
       "nome": "Imbaú",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 4
@@ -715,8 +632,6 @@
     {
       "nome": "Ipiranga",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
@@ -724,8 +639,6 @@
     {
       "nome": "Ivaí",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
@@ -733,8 +646,6 @@
     {
       "nome": "Jaguariaíva",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": true,
       "trabalhos": 10
@@ -742,53 +653,41 @@
     {
       "nome": "Ortigueira",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Palmas",
+      "nome": "Palmeira",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Vales do Iguaçu",
+      "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 16
+      "trabalhos": 15
     },
     {
       "nome": "Piraí do Sul",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": true,
       "trabalhos": 3
     },
     {
-      "nome": "Reserva",
+      "nome": "Ponta Grossa",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
-      "noMapa": false,
-      "trabalhos": 4
+      "noMapa": true,
+      "trabalhos": 37
     },
     {
-      "nome": "Rio Negro",
+      "nome": "Reserva",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
+      "territorio": "Campos Gerais",
+      "noMapa": false,
       "trabalhos": 4
     },
     {
       "nome": "São João do Triunfo",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
@@ -796,17 +695,27 @@
     {
       "nome": "Sengés",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "Telêmaco Borba",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Tibagi",
+      "eixo": 2,
+      "territorio": "Campos Gerais",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
       "nome": "Ventania",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Campos Gerais",
       "noMapa": false,
       "trabalhos": 3
@@ -814,35 +723,41 @@
     {
       "nome": "Wenceslau Braz",
       "eixo": 2,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 14
     },
     {
-      "nome": "Campo Mourão",
-      "eixo": 3,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "nome": "Campo Largo",
+      "eixo": 2,
+      "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 11
+      "trabalhos": 18
     },
     {
-      "nome": "Peabiru",
-      "eixo": 3,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "nome": "Lapa",
+      "eixo": 2,
+      "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 13
+      "trabalhos": 17
+    },
+    {
+      "nome": "Rio Negro",
+      "eixo": 2,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Palmas",
+      "eixo": 2,
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 16
     },
     {
       "nome": "Altamira do Paraná",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -850,8 +765,6 @@
     {
       "nome": "Araruna",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -859,8 +772,6 @@
     {
       "nome": "Barbosa Ferraz",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -868,8 +779,6 @@
     {
       "nome": "Boa Esperança",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 2
@@ -877,17 +786,20 @@
     {
       "nome": "Campina da Lagoa",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 2
     },
     {
+      "nome": "Campo Mourão",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
       "nome": "Corumbataí do Sul",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 4
@@ -895,8 +807,6 @@
     {
       "nome": "Engenheiro Beltrão",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -904,8 +814,6 @@
     {
       "nome": "Fênix",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
       "trabalhos": 11
@@ -913,8 +821,6 @@
     {
       "nome": "Goioerê",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
       "trabalhos": 14
@@ -922,8 +828,6 @@
     {
       "nome": "Iretama",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 5
@@ -931,8 +835,6 @@
     {
       "nome": "Janiópolis",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 2
@@ -940,8 +842,6 @@
     {
       "nome": "Juranda",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -949,8 +849,6 @@
     {
       "nome": "Luiziana",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -958,8 +856,6 @@
     {
       "nome": "Mamborê",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": true,
       "trabalhos": 8
@@ -967,8 +863,6 @@
     {
       "nome": "Moreira Sales",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -976,17 +870,20 @@
     {
       "nome": "Nova Cantu",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 4
     },
     {
+      "nome": "Peabiru",
+      "eixo": 3,
+      "territorio": "Ecoaventuras, Histórias e Sabores",
+      "noMapa": true,
+      "trabalhos": 13
+    },
+    {
       "nome": "Quarto Centenário",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 2
@@ -994,8 +891,6 @@
     {
       "nome": "Quinta do Sol",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -1003,8 +898,6 @@
     {
       "nome": "Rancho Alegre D'Oeste",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3,
@@ -1013,8 +906,6 @@
     {
       "nome": "Terra Boa",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
@@ -1022,144 +913,49 @@
     {
       "nome": "Ubiratã",
       "eixo": 3,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Guarapuava",
+      "nome": "Porto Amazonas",
       "eixo": 4,
-      "papel": "porta",
-      "fase": "Fase 4",
-      "territorio": "Terra dos Pinheirais",
+      "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 23
-    },
-    {
-      "nome": "Bituruna",
-      "eixo": 4,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Sul do Paraná",
-      "noMapa": true,
-      "trabalhos": 9
-    },
-    {
-      "nome": "Irati",
-      "eixo": 4,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": true,
-      "trabalhos": 20
-    },
-    {
-      "nome": "Prudentópolis",
-      "eixo": 4,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": true,
-      "trabalhos": 17
-    },
-    {
-      "nome": "São Mateus do Sul",
-      "eixo": 4,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Sul do Paraná",
-      "noMapa": true,
-      "trabalhos": 10
-    },
-    {
-      "nome": "União da Vitória",
-      "eixo": 4,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Sul do Paraná",
-      "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 8
     },
     {
       "nome": "Antônio Olinto",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
     },
     {
+      "nome": "Bituruna",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
       "nome": "Cruz Machado",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
       "trabalhos": 3
-    },
-    {
-      "nome": "Fernandes Pinheiro",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "General Carneiro",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Guamiranga",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Imbituva",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Inácio Martins",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Mallet",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": true,
       "trabalhos": 3
     },
     {
       "nome": "Paula Freitas",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
       "trabalhos": 3
@@ -1167,35 +963,90 @@
     {
       "nome": "Paulo Frontin",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
       "trabalhos": 3
-    },
-    {
-      "nome": "Porto Amazonas",
-      "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Campos Gerais",
-      "noMapa": true,
-      "trabalhos": 8
     },
     {
       "nome": "Porto Vitória",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Sul do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "São Mateus do Sul",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 10
+    },
+    {
+      "nome": "União da Vitória",
+      "eixo": 4,
+      "territorio": "Sul do Paraná",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Fernandes Pinheiro",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Guamiranga",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Guarapuava",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 23
+    },
+    {
+      "nome": "Imbituva",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Inácio Martins",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Irati",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 20
+    },
+    {
+      "nome": "Mallet",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Prudentópolis",
+      "eixo": 4,
+      "territorio": "Terra dos Pinheirais",
+      "noMapa": true,
+      "trabalhos": 17
+    },
+    {
       "nome": "Rebouças",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
       "trabalhos": 5
@@ -1203,8 +1054,6 @@
     {
       "nome": "Rio Azul",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
       "trabalhos": 4
@@ -1212,161 +1061,20 @@
     {
       "nome": "Teixeira Soares",
       "eixo": 4,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
       "trabalhos": 5
     },
     {
-      "nome": "Londrina",
-      "eixo": 5,
-      "papel": "porta",
-      "fase": "Fase 1",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Maringá",
-      "eixo": 5,
-      "papel": "porta",
-      "fase": "Fase 1",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": true,
-      "trabalhos": 28
-    },
-    {
-      "nome": "Apucarana",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Vale do Ivaí",
-      "noMapa": true,
-      "trabalhos": 14
-    },
-    {
-      "nome": "Arapongas",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 11
-    },
-    {
-      "nome": "Cambé",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 11
-    },
-    {
-      "nome": "Cornélio Procópio",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 13
-    },
-    {
-      "nome": "Ibaiti",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 13
-    },
-    {
-      "nome": "Ibiporã",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 10
-    },
-    {
-      "nome": "Jacarezinho",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 9
-    },
-    {
-      "nome": "Mandaguari",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": true,
-      "trabalhos": 12
-    },
-    {
-      "nome": "Rolândia",
-      "eixo": 5,
-      "papel": "trecho",
-      "fase": "Fase 1",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 16
-    },
-    {
-      "nome": "Abatiá",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Alvorada do Sul",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Andirá",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Ângulo",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Assaí",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
       "trabalhos": 3
     },
     {
       "nome": "Astorga",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 5
@@ -1374,162 +1082,27 @@
     {
       "nome": "Atalaia",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
-    },
-    {
-      "nome": "Bandeirantes",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Barra do Jacaré",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
-    },
-    {
-      "nome": "Bela Vista do Paraíso",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Boa Ventura de São Roque",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Cafeara",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Cambará",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Campina do Simão",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Cândido de Abreu",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Cantagalo",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Carlópolis",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": true,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Centenário do Sul",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Colorado",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
-    },
-    {
-      "nome": "Congonhinhas",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Conselheiro Mairinck",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Doutor Camargo",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Figueira",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Floraí",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 4
@@ -1537,53 +1110,20 @@
     {
       "nome": "Floresta",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Florestópolis",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
     {
       "nome": "Flórida",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Goioxim",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Guaraci",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Iguaraçu",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
@@ -1591,27 +1131,14 @@
     {
       "nome": "Itaguajé",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
     },
     {
-      "nome": "Itambaracá",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Itambé",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
@@ -1619,174 +1146,56 @@
     {
       "nome": "Ivatuba",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Jaboti",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Jaguapitã",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Jandaia do Sul",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Japira",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 4,
-      "nivel": "regional"
-    },
-    {
       "nome": "Jardim Olinda",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Jataizinho",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Joaquim Távora",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Jundiaí do Sul",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Laranjal",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Leópolis",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
     {
       "nome": "Lobato",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Lupionópolis",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Mandaguaçu",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 5,
       "nivel": "regional"
     },
     {
+      "nome": "Mandaguari",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
       "nome": "Marialva",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 11
     },
     {
-      "nome": "Marquinho",
+      "nome": "Maringá",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Mato Rico",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
-    },
-    {
-      "nome": "Miraselva",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 28
     },
     {
       "nome": "Munhoz de Melo",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
@@ -1794,62 +1203,20 @@
     {
       "nome": "Nossa Senhora das Graças",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Nova América da Colina",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
     {
       "nome": "Nova Esperança",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Nova Fátima",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Nova Santa Bárbara",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Nova Tebas",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Ourizona",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 2
@@ -1857,8 +1224,6 @@
     {
       "nome": "Paiçandu",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 9
@@ -1866,26 +1231,281 @@
     {
       "nome": "Paranacity",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Pinhalão",
+      "nome": "Santa Fé",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Santo Inácio",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "São Jorge do Ivaí",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Sarandi",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "noMapa": true,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Uniflor",
+      "eixo": 5,
+      "territorio": "Encantos dos Ipês",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Boa Ventura de São Roque",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Campina do Simão",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Cândido de Abreu",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Cantagalo",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Goioxim",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Laranjal",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Marquinho",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Mato Rico",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Nova Tebas",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Santa Maria do Oeste",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Turvo",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Virmond",
+      "eixo": 5,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Alvorada do Sul",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Arapongas",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Assaí",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Bela Vista do Paraíso",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Cafeara",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Cambé",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 11
+    },
+    {
+      "nome": "Centenário do Sul",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Congonhinhas",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Figueira",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Florestópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Guaraci",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Ibiporã",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 10
+    },
+    {
+      "nome": "Jaguapitã",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Jataizinho",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Leópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Londrina",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Lupionópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Miraselva",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Nova América da Colina",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Nova Fátima",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Nova Santa Bárbara",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 2
     },
     {
       "nome": "Pitangueiras",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 2
@@ -1893,8 +1513,6 @@
     {
       "nome": "Porecatu",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte do Paraná",
       "noMapa": true,
       "trabalhos": 3
@@ -1902,8 +1520,6 @@
     {
       "nome": "Prado Ferreira",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 4,
@@ -1912,35 +1528,219 @@
     {
       "nome": "Primeiro de Maio",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Quatiguá",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Rancho Alegre",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte do Paraná",
       "noMapa": false,
       "trabalhos": 5
     },
     {
+      "nome": "Rolândia",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 16
+    },
+    {
+      "nome": "Sabáudia",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Santa Cecília do Pavão",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Santo Antônio do Paraíso",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "São Jerônimo da Serra",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "São Sebastião da Amoreira",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Sapopema",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Sertaneja",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Sertanópolis",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Tamarana",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Uraí",
+      "eixo": 5,
+      "territorio": "Norte do Paraná",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Abatiá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Andirá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Bandeirantes",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Barra do Jacaré",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Cambará",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Carlópolis",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Conselheiro Mairinck",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Cornélio Procópio",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Ibaiti",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Itambaracá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Jaboti",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Jacarezinho",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
+      "nome": "Japira",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 4,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Joaquim Távora",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Jundiaí do Sul",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Pinhalão",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Quatiguá",
+      "eixo": 5,
+      "territorio": "Norte Pioneiro",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
       "nome": "Ribeirão Claro",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 4
@@ -1948,27 +1748,13 @@
     {
       "nome": "Ribeirão do Pinhal",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Sabáudia",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
-    },
-    {
       "nome": "Salto do Itararé",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": false,
       "trabalhos": 2
@@ -1976,44 +1762,13 @@
     {
       "nome": "Santa Amélia",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Santa Cecília do Pavão",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Santa Fé",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Santa Maria do Oeste",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
       "trabalhos": 4
     },
     {
       "nome": "Santa Mariana",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 8
@@ -2021,8 +1776,6 @@
     {
       "nome": "Santana do Itararé",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": false,
       "trabalhos": 3,
@@ -2031,269 +1784,427 @@
     {
       "nome": "Santo Antônio da Platina",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 2
-    },
-    {
-      "nome": "Santo Antônio do Paraíso",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Santo Inácio",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "São Jerônimo da Serra",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "São Jorge do Ivaí",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "São Pedro do Ivaí",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "São Sebastião da Amoreira",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Sapopema",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": true,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Sarandi",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Fase 1",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": true,
-      "trabalhos": 13
-    },
-    {
-      "nome": "Sertaneja",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Sertanópolis",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Siqueira Campos",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 4
     },
     {
-      "nome": "Tamarana",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Tomazina",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Norte Pioneiro",
       "noMapa": true,
       "trabalhos": 8
     },
     {
-      "nome": "Turvo",
+      "nome": "Apucarana",
       "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Uniflor",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Uraí",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Virmond",
-      "eixo": 5,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Cascavel",
-      "eixo": 6,
-      "papel": "porta",
-      "fase": "Fase 3",
-      "territorio": "Riquezas do Oeste",
+      "territorio": "Vale do Ivaí",
       "noMapa": true,
-      "trabalhos": 27
+      "trabalhos": 14
+    },
+    {
+      "nome": "Jandaia do Sul",
+      "eixo": 5,
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "São Pedro do Ivaí",
+      "eixo": 5,
+      "territorio": "Vale do Ivaí",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Céu Azul",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Diamante D'Oeste",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Entre Rios do Oeste",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
     },
     {
       "nome": "Foz do Iguaçu",
       "eixo": 6,
-      "papel": "porta",
-      "fase": "Fase 3",
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
       "trabalhos": 45
     },
     {
-      "nome": "Assis Chateaubriand",
-      "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": true,
-      "trabalhos": 12
-    },
-    {
-      "nome": "Francisco Beltrão",
-      "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
-      "territorio": "Vales do Iguaçu",
-      "noMapa": true,
-      "trabalhos": 11
-    },
-    {
       "nome": "Guaíra",
       "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": true,
       "trabalhos": 14
     },
     {
+      "nome": "Itaipulândia",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Marechal Cândido Rondon",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Matelândia",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Medianeira",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Mercedes",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Missal",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Pato Bragado",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Ramilândia",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Santa Helena",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santa Tereza do Oeste",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santa Terezinha de Itaipu",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "São José das Palmeiras",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "São Miguel do Iguaçu",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Serranópolis do Iguaçu",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Terra Roxa",
+      "eixo": 6,
+      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Laranjeiras do Sul",
       "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
       "trabalhos": 15
     },
     {
-      "nome": "Marechal Cândido Rondon",
+      "nome": "Nova Laranjeiras",
       "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 12
-    },
-    {
-      "nome": "Pato Branco",
-      "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
-      "territorio": "Vales do Iguaçu",
-      "noMapa": true,
-      "trabalhos": 14
-    },
-    {
-      "nome": "Toledo",
-      "eixo": 6,
-      "papel": "trecho",
-      "fase": "Fase 3",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": true,
-      "trabalhos": 19
-    },
-    {
-      "nome": "Ampére",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Vales do Iguaçu",
+      "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
       "trabalhos": 5
     },
     {
       "nome": "Anahy",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "Assis Chateaubriand",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 12
+    },
+    {
+      "nome": "Boa Vista da Aparecida",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Braganey",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Cafelândia",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Campo Bonito",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Capitão Leônidas Marques",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Cascavel",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 27
+    },
+    {
+      "nome": "Catanduvas",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Corbélia",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Diamante do Sul",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Espigão Alto do Iguaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Formosa do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Guaraniaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Ibema",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Iguatu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Iracema do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Jesuítas",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Lindoeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Maripá",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Nova Aurora",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Nova Santa Rosa",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Ouro Verde do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Palotina",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Quatro Pontes",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Quedas do Iguaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "São Pedro do Iguaçu",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Toledo",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": true,
+      "trabalhos": 19
+    },
+    {
+      "nome": "Três Barras do Paraná",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Tupãssi",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Vera Cruz do Oeste",
+      "eixo": 6,
+      "territorio": "Riquezas do Oeste",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Ampére",
+      "eixo": 6,
+      "territorio": "Vales do Iguaçu",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
       "nome": "Barracão",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 2
@@ -2301,8 +2212,6 @@
     {
       "nome": "Bela Vista da Caroba",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3,
@@ -2311,27 +2220,14 @@
     {
       "nome": "Boa Esperança do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
     },
     {
-      "nome": "Boa Vista da Aparecida",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Bom Jesus do Sul",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 2
@@ -2339,45 +2235,14 @@
     {
       "nome": "Bom Sucesso do Sul",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
     },
     {
-      "nome": "Braganey",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Cafelândia",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Campo Bonito",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Candói",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
@@ -2385,44 +2250,13 @@
     {
       "nome": "Capanema",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 3
     },
     {
-      "nome": "Capitão Leônidas Marques",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Catanduvas",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Céu Azul",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Chopinzinho",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
@@ -2430,26 +2264,13 @@
     {
       "nome": "Clevelândia",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 10
     },
     {
-      "nome": "Corbélia",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Coronel Domingos Soares",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3,
@@ -2458,8 +2279,6 @@
     {
       "nome": "Coronel Vivida",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 3
@@ -2467,35 +2286,13 @@
     {
       "nome": "Cruzeiro do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 6
     },
     {
-      "nome": "Diamante D'Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Diamante do Sul",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Dois Vizinhos",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 11
@@ -2503,144 +2300,48 @@
     {
       "nome": "Enéas Marques",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
-    },
-    {
-      "nome": "Entre Rios do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Espigão Alto do Iguaçu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
     },
     {
       "nome": "Flor da Serra do Sul",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
-    },
-    {
-      "nome": "Formosa do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Foz do Jordão",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Guaraniaçu",
+      "nome": "Francisco Beltrão",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
+      "territorio": "Vales do Iguaçu",
+      "noMapa": true,
+      "trabalhos": 11
     },
     {
       "nome": "Honório Serpa",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Ibema",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Iguatu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Iracema do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Itaipulândia",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
       "nome": "Itapejara d'Oeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
     },
     {
-      "nome": "Jesuítas",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Lindoeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Manfrinópolis",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2648,8 +2349,6 @@
     {
       "nome": "Mangueirinha",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2657,143 +2356,41 @@
     {
       "nome": "Mariópolis",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
-    },
-    {
-      "nome": "Maripá",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Marmeleiro",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Matelândia",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Medianeira",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Mercedes",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Missal",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Nova Aurora",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 3
     },
     {
       "nome": "Nova Esperança do Sudoeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
-    },
-    {
-      "nome": "Nova Laranjeiras",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 5
     },
     {
       "nome": "Nova Prata do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Nova Santa Rosa",
+      "nome": "Pato Branco",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Ouro Verde do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Palotina",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
+      "territorio": "Vales do Iguaçu",
       "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Pato Bragado",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 2
+      "trabalhos": 14
     },
     {
       "nome": "Pérola d'Oeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 2
@@ -2801,8 +2398,6 @@
     {
       "nome": "Pinhal de São Bento",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
@@ -2810,8 +2405,6 @@
     {
       "nome": "Porto Barreiro",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
@@ -2819,44 +2412,13 @@
     {
       "nome": "Pranchita",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Quatro Pontes",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Quedas do Iguaçu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Ramilândia",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Realeza",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
@@ -2864,8 +2426,6 @@
     {
       "nome": "Renascença",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2873,8 +2433,6 @@
     {
       "nome": "Reserva do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2882,8 +2440,6 @@
     {
       "nome": "Rio Bonito do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
@@ -2891,8 +2447,6 @@
     {
       "nome": "Salgado Filho",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2900,53 +2454,20 @@
     {
       "nome": "Salto do Lontra",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
     },
     {
-      "nome": "Santa Helena",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 4
-    },
-    {
       "nome": "Santa Izabel do Oeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Santa Tereza do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Santa Terezinha de Itaipu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
       "noMapa": false,
       "trabalhos": 4
     },
     {
       "nome": "Santo Antônio do Sudoeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 5
@@ -2954,8 +2475,6 @@
     {
       "nome": "São João",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
@@ -2963,107 +2482,27 @@
     {
       "nome": "São Jorge d'Oeste",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "São José das Palmeiras",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "São Miguel do Iguaçu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": true,
-      "trabalhos": 2
-    },
-    {
-      "nome": "São Pedro do Iguaçu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 3
     },
     {
       "nome": "Saudade do Iguaçu",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 2
-    },
-    {
-      "nome": "Serranópolis do Iguaçu",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 5
     },
     {
       "nome": "Sulina",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Terra Roxa",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Três Barras do Paraná",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Tupãssi",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Vera Cruz do Oeste",
-      "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Verê",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 4
@@ -3071,80 +2510,13 @@
     {
       "nome": "Vitorino",
       "eixo": 6,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Colombo",
-      "eixo": 7,
-      "papel": "porta",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 16
-    },
-    {
-      "nome": "Curitiba",
-      "eixo": 7,
-      "papel": "porta",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 33
-    },
-    {
-      "nome": "Fazenda Rio Grande",
-      "eixo": 7,
-      "papel": "porta",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 18
-    },
-    {
-      "nome": "São José dos Pinhais",
-      "eixo": 7,
-      "papel": "porta",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 37
-    },
-    {
-      "nome": "Araucária",
-      "eixo": 7,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 15
-    },
-    {
-      "nome": "Cerro Azul",
-      "eixo": 7,
-      "papel": "trecho",
-      "fase": "Depois",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 8
-    },
-    {
-      "nome": "Piraquara",
-      "eixo": 7,
-      "papel": "trecho",
-      "fase": "Fase 2",
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 9
-    },
-    {
       "nome": "Adrianópolis",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 13
@@ -3152,8 +2524,6 @@
     {
       "nome": "Agudos do Sul",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 2
@@ -3161,8 +2531,13 @@
     {
       "nome": "Almirante Tamandaré",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Fase 2",
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Araucária",
+      "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 15
@@ -3170,8 +2545,6 @@
     {
       "nome": "Balsa Nova",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
@@ -3179,8 +2552,6 @@
     {
       "nome": "Bocaiúva do Sul",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 4
@@ -3188,8 +2559,6 @@
     {
       "nome": "Campina Grande do Sul",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
@@ -3197,8 +2566,6 @@
     {
       "nome": "Campo do Tenente",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
@@ -3206,35 +2573,55 @@
     {
       "nome": "Campo Magro",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
+    },
+    {
+      "nome": "Cerro Azul",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 8
+    },
+    {
+      "nome": "Colombo",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 16
     },
     {
       "nome": "Contenda",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "Curitiba",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 33
+    },
+    {
       "nome": "Doutor Ulysses",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 4
     },
     {
+      "nome": "Fazenda Rio Grande",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 18
+    },
+    {
       "nome": "Itaperuçu",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 2
@@ -3242,8 +2629,6 @@
     {
       "nome": "Mandirituba",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 9
@@ -3251,8 +2636,6 @@
     {
       "nome": "Piên",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 4
@@ -3260,17 +2643,20 @@
     {
       "nome": "Pinhais",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Fase 2",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 13
     },
     {
+      "nome": "Piraquara",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 9
+    },
+    {
       "nome": "Quatro Barras",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 7
@@ -3278,8 +2664,6 @@
     {
       "nome": "Quitandinha",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 2
@@ -3287,17 +2671,20 @@
     {
       "nome": "Rio Branco do Sul",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "São José dos Pinhais",
+      "eixo": 7,
+      "territorio": "Rotas do Pinhão",
+      "noMapa": true,
+      "trabalhos": 37
+    },
+    {
       "nome": "Tijucas do Sul",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 3
@@ -3305,289 +2692,41 @@
     {
       "nome": "Tunas do Paraná",
       "eixo": 7,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Cianorte",
-      "eixo": 8,
-      "papel": "trecho",
-      "fase": "Fase 1b",
-      "territorio": "Cinturão Verde",
-      "noMapa": true,
-      "trabalhos": 11
-    },
-    {
-      "nome": "Loanda",
-      "eixo": 8,
-      "papel": "trecho",
-      "fase": "Fase 1b",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": true,
-      "trabalhos": 13
-    },
-    {
-      "nome": "Paranavaí",
-      "eixo": 8,
-      "papel": "trecho",
-      "fase": "Fase 1b",
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": true,
-      "trabalhos": 13
-    },
-    {
-      "nome": "Porto Rico",
-      "eixo": 8,
-      "papel": "trecho",
-      "fase": "Fase 1b",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": true,
-      "trabalhos": 15
-    },
-    {
-      "nome": "Umuarama",
-      "eixo": 8,
-      "papel": "trecho",
-      "fase": "Fase 1b",
-      "territorio": "Caminho das Águas",
-      "noMapa": true,
-      "trabalhos": 12
-    },
-    {
-      "nome": "Alto Paraíso",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Alto Piquiri",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Altônia",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Amaporã",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 4
-    },
-    {
-      "nome": "Brasilândia do Sul",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Cafezal do Sul",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Cidade Gaúcha",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Cruzeiro do Oeste",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": true,
-      "trabalhos": 5
     },
     {
       "nome": "Cruzeiro do Sul",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 2
-    },
-    {
-      "nome": "Diamante do Norte",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": true,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Douradina",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Esperança Nova",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Francisco Alves",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
     },
     {
       "nome": "Guairaçá",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Guaporema",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Icaraíma",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": true,
       "trabalhos": 2
     },
     {
       "nome": "Inajá",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 2
     },
     {
-      "nome": "Indianópolis",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Iporã",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
-    },
-    {
-      "nome": "Itaúna do Sul",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Ivaté",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Japurá",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Jussara",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Marilena",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": true,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Mariluz",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Mirador",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 4
@@ -3595,26 +2734,13 @@
     {
       "nome": "Nova Aliança do Ivaí",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "Nova Londrina",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": true,
-      "trabalhos": 6
-    },
-    {
       "nome": "Paraíso do Norte",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 3
@@ -3622,82 +2748,20 @@
     {
       "nome": "Paranapoema",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 4
     },
     {
-      "nome": "Perobal",
+      "nome": "Paranavaí",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Pérola",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Caminho das Águas",
-      "noMapa": false,
-      "trabalhos": 2,
-      "nivel": "regional"
-    },
-    {
-      "nome": "Querência do Norte",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Rondon",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Santa Cruz de Monte Castelo",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Santa Isabel do Ivaí",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Santa Mônica",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": true,
+      "trabalhos": 13
     },
     {
       "nome": "São Carlos do Ivaí",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 2
@@ -3705,9 +2769,129 @@
     {
       "nome": "São João do Caiuá",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Águas do Arenito Caiuá",
+      "noMapa": false,
+      "trabalhos": 2,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Tamboara",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Terra Rica",
+      "eixo": 8,
+      "territorio": "Águas do Arenito Caiuá",
+      "noMapa": true,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Alto Paraíso",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Alto Piquiri",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Altônia",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Brasilândia do Sul",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Cafezal do Sul",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Cruzeiro do Oeste",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": true,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Douradina",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Esperança Nova",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Francisco Alves",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Icaraíma",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Iporã",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "Ivaté",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Mariluz",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Perobal",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Pérola",
+      "eixo": 8,
+      "territorio": "Caminho das Águas",
       "noMapa": false,
       "trabalhos": 2,
       "nivel": "regional"
@@ -3715,90 +2899,183 @@
     {
       "nome": "São Jorge do Patrocínio",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Caminho das Águas",
       "noMapa": false,
       "trabalhos": 3
     },
     {
-      "nome": "São Pedro do Paraná",
+      "nome": "Umuarama",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Encontro das Águas e Biomas",
+      "territorio": "Caminho das Águas",
       "noMapa": true,
-      "trabalhos": 8
-    },
-    {
-      "nome": "São Tomé",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
-      "nome": "Tamboara",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Tapejara",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Terra Rica",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Tuneiras do Oeste",
-      "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Cinturão Verde",
-      "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 12
     },
     {
       "nome": "Xambrê",
       "eixo": 8,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Caminho das Águas",
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
     },
     {
-      "nome": "Ivaiporã",
-      "eixo": 9,
-      "papel": "trecho",
-      "fase": "Fase 4",
-      "territorio": "Vale do Ivaí",
+      "nome": "Cianorte",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
       "noMapa": true,
-      "trabalhos": 14
+      "trabalhos": 11
+    },
+    {
+      "nome": "Cidade Gaúcha",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Guaporema",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Indianópolis",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Japurá",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Jussara",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Rondon",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "São Tomé",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Tapejara",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Tuneiras do Oeste",
+      "eixo": 8,
+      "territorio": "Cinturão Verde",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Diamante do Norte",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Itaúna do Sul",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 2
+    },
+    {
+      "nome": "Loanda",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 13
+    },
+    {
+      "nome": "Marilena",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 5
+    },
+    {
+      "nome": "Nova Londrina",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 6
+    },
+    {
+      "nome": "Porto Rico",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 15
+    },
+    {
+      "nome": "Querência do Norte",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 4
+    },
+    {
+      "nome": "Santa Cruz de Monte Castelo",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Santa Isabel do Ivaí",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 3
+    },
+    {
+      "nome": "Santa Mônica",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": false,
+      "trabalhos": 3,
+      "nivel": "regional"
+    },
+    {
+      "nome": "São Pedro do Paraná",
+      "eixo": 8,
+      "territorio": "Encontro das Águas e Biomas",
+      "noMapa": true,
+      "trabalhos": 8
+    },
+    {
+      "nome": "Manoel Ribas",
+      "eixo": 9,
+      "territorio": "Entre Matas, Morros e Rios",
+      "noMapa": true,
+      "trabalhos": 10
     },
     {
       "nome": "Pitanga",
       "eixo": 9,
-      "papel": "trecho",
-      "fase": "Fase 4",
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": true,
       "trabalhos": 14
@@ -3806,8 +3083,6 @@
     {
       "nome": "Arapuã",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3815,8 +3090,6 @@
     {
       "nome": "Ariranha do Ivaí",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3824,8 +3097,6 @@
     {
       "nome": "Borrazópolis",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 4
@@ -3833,8 +3104,6 @@
     {
       "nome": "Califórnia",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3842,8 +3111,6 @@
     {
       "nome": "Cambira",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3851,8 +3118,6 @@
     {
       "nome": "Cruzmaltina",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 2
@@ -3860,8 +3125,6 @@
     {
       "nome": "Faxinal",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 2
@@ -3869,8 +3132,6 @@
     {
       "nome": "Godoy Moreira",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 4
@@ -3878,17 +3139,20 @@
     {
       "nome": "Grandes Rios",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
     },
     {
+      "nome": "Ivaiporã",
+      "eixo": 9,
+      "territorio": "Vale do Ivaí",
+      "noMapa": true,
+      "trabalhos": 14
+    },
+    {
       "nome": "Jardim Alegre",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3896,8 +3160,6 @@
     {
       "nome": "Kaloré",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3905,8 +3167,6 @@
     {
       "nome": "Lidianópolis",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3914,26 +3174,13 @@
     {
       "nome": "Lunardelli",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": true,
       "trabalhos": 4
     },
     {
-      "nome": "Manoel Ribas",
-      "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": true,
-      "trabalhos": 10
-    },
-    {
       "nome": "Marilândia do Sul",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3941,8 +3188,6 @@
     {
       "nome": "Marumbi",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 2
@@ -3950,8 +3195,6 @@
     {
       "nome": "Mauá da Serra",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 5,
@@ -3960,8 +3203,6 @@
     {
       "nome": "Novo Itacolomi",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3969,8 +3210,6 @@
     {
       "nome": "Rio Bom",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3,
@@ -3979,8 +3218,6 @@
     {
       "nome": "Rio Branco do Ivaí",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
@@ -3988,8 +3225,6 @@
     {
       "nome": "Rosário do Ivaí",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 2
@@ -3997,8 +3232,6 @@
     {
       "nome": "São João do Ivaí",
       "eixo": 9,
-      "papel": "parada",
-      "fase": "Depois",
       "territorio": "Vale do Ivaí",
       "noMapa": true,
       "trabalhos": 5

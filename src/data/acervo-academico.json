@@ -20,7 +20,6 @@
   "destaques": [
     {
       "cidade": "Antonina",
-      "fase": "Fase 2",
       "eixo": "Eixo 1",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -35,7 +34,6 @@
     },
     {
       "cidade": "Bituruna",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -50,7 +48,6 @@
     },
     {
       "cidade": "Campo Mourão",
-      "fase": "Fase 2",
       "eixo": "Eixo 3",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -65,7 +62,6 @@
     },
     {
       "cidade": "Carambeí",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -80,7 +76,6 @@
     },
     {
       "cidade": "Cascavel",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -95,7 +90,6 @@
     },
     {
       "cidade": "Cascavel",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -110,7 +104,6 @@
     },
     {
       "cidade": "Castro",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -125,7 +118,6 @@
     },
     {
       "cidade": "Castro",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -140,7 +132,6 @@
     },
     {
       "cidade": "Colombo",
-      "fase": "Fase 2",
       "eixo": "Eixo 7",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -155,7 +146,6 @@
     },
     {
       "cidade": "Curitiba",
-      "fase": "Fase 2",
       "eixo": "Eixo 7",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -170,7 +160,6 @@
     },
     {
       "cidade": "Curitiba",
-      "fase": "Fase 2",
       "eixo": "Eixo 7",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -185,7 +174,6 @@
     },
     {
       "cidade": "Foz do Iguaçu",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -200,7 +188,6 @@
     },
     {
       "cidade": "Foz do Iguaçu",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -215,7 +202,6 @@
     },
     {
       "cidade": "Francisco Beltrão",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -230,7 +216,6 @@
     },
     {
       "cidade": "Guarapuava",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -245,7 +230,6 @@
     },
     {
       "cidade": "Guarapuava",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -260,7 +244,6 @@
     },
     {
       "cidade": "Guaraqueçaba",
-      "fase": "Fase 2",
       "eixo": "Eixo 1",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -275,7 +258,6 @@
     },
     {
       "cidade": "Guaíra",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -290,7 +272,6 @@
     },
     {
       "cidade": "Jacarezinho",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -305,7 +286,6 @@
     },
     {
       "cidade": "Lapa",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -320,7 +300,6 @@
     },
     {
       "cidade": "Mandaguari",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -335,7 +314,6 @@
     },
     {
       "cidade": "Marechal Cândido Rondon",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -350,7 +328,6 @@
     },
     {
       "cidade": "Maringá",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -365,7 +342,6 @@
     },
     {
       "cidade": "Maringá",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -380,7 +356,6 @@
     },
     {
       "cidade": "Morretes",
-      "fase": "Fase 2",
       "eixo": "Eixo 1",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -395,7 +370,6 @@
     },
     {
       "cidade": "Palmeira",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -410,7 +384,6 @@
     },
     {
       "cidade": "Paranaguá",
-      "fase": "Fase 2",
       "eixo": "Eixo 1",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -425,7 +398,6 @@
     },
     {
       "cidade": "Paranaguá",
-      "fase": "Fase 2",
       "eixo": "Eixo 1",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -440,7 +412,6 @@
     },
     {
       "cidade": "Peabiru",
-      "fase": "Fase 2",
       "eixo": "Eixo 3",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -455,7 +426,6 @@
     },
     {
       "cidade": "Ponta Grossa",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -470,7 +440,6 @@
     },
     {
       "cidade": "Ponta Grossa",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -485,7 +454,6 @@
     },
     {
       "cidade": "Prudentópolis",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -500,7 +468,6 @@
     },
     {
       "cidade": "Rolândia",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -515,7 +482,6 @@
     },
     {
       "cidade": "Rolândia",
-      "fase": "Fase 1",
       "eixo": "Eixo 5",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -530,7 +496,6 @@
     },
     {
       "cidade": "São José dos Pinhais",
-      "fase": "Fase 2",
       "eixo": "Eixo 7",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -545,7 +510,6 @@
     },
     {
       "cidade": "São José dos Pinhais",
-      "fase": "Fase 2",
       "eixo": "Eixo 7",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -560,7 +524,6 @@
     },
     {
       "cidade": "São Mateus do Sul",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -575,7 +538,6 @@
     },
     {
       "cidade": "Tibagi",
-      "fase": "Fase 1",
       "eixo": "Eixo 2",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -590,7 +552,6 @@
     },
     {
       "cidade": "Toledo",
-      "fase": "Fase 3",
       "eixo": "Eixo 6",
       "prioridade": "A",
       "situacao": "Pronto",
@@ -605,7 +566,6 @@
     },
     {
       "cidade": "União da Vitória",
-      "fase": "Fase 4",
       "eixo": "Eixo 4",
       "prioridade": "A",
       "situacao": "Pronto",
