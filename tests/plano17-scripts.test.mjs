@@ -90,3 +90,17 @@ test('Plano 17 (P17.3 e P17.4): gerar-candidatas-piloto lista até 15 cidades D2
     fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
+
+test('Plano 17 (P17.6): roteiro foca 6º ao 9º ano (História/Geografia) e protocolo fixa 4 metas no Modo A', () => {
+  const roteiro = fs.readFileSync(path.join(root, 'docs/piloto/roteiro-aula-50min.md'), 'utf8');
+  const protocolo = fs.readFileSync(path.join(root, 'docs/piloto/protocolo.md'), 'utf8');
+  const ficha = fs.readFileSync(path.join(root, 'docs/piloto/ficha-observacao-professor.md'), 'utf8');
+  assert.match(roteiro, /6º ao 9º ano/i);
+  assert.match(roteiro, /Hist[oó]ria.*Geografia/i);
+  assert.match(roteiro, /Adapta[çc][õo]es futuras/i);
+  assert.match(protocolo, /M1.*M2.*M3.*M4/s, 'protocolo.md deve fixar as 4 metas M1..M4');
+  assert.match(protocolo, /fevereiro de 2027/i);
+  assert.match(protocolo, /Modo A/i);
+  assert.match(protocolo, /inclusive quando alguma meta/i);
+  assert.match(ficha, /M1.*M2.*M3.*M4/s, 'ficha do professor deve coletar objetivamente as 4 metas M1..M4');
+});
