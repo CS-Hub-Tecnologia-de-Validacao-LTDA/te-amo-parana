@@ -14,7 +14,8 @@ import {
 } from '../src/lib/segundoNivel.ts';
 import { classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
-import { avaliarCsvAlarme } from '../scripts/alarme-lote.mjs';
+import { avaliarCsvAlarme, executarAlarmeLote } from '../scripts/alarme-lote.mjs';
+import os from 'node:os';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -545,6 +546,44 @@ test('Plano 17 (P17.9): alarme de lote exige 5 confere na 1ª rodada, dispara co
   const wf = fs.readFileSync(path.join(root, '.github/workflows/leitura-claude.yml'), 'utf8');
   assert.match(wf, /Alarme de lote/i, 'Workflow da Regra 25 deve usar o nome alarme de lote');
   assert.doesNotMatch(wf, /port[aã]o|lote conferido/i, 'Workflow não deve chamar o alarme de portão nem de lote conferido');
+});
+
+test('Plano 18 (P18.1): alarme de lote vale para P18.2 e P18.3, falha sem CSV e passa com 10 confere', () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'te-amo-p18-alarme-'));
+  try {
+    // 1. Sem CSV -> falha para P18.2 e P18.3
+    const sem2 = executarAlarmeLote({ tituloPr: 'P18.2: triagem completa da D13 e ordem das aulas', baseDir: tmp });
+    assert.equal(sem2.aplicavel, true);
+    assert.equal(sem2.ok, false);
+    assert.match(sem2.mensagem, /leitura-claude-p18-2\.csv/);
+
+    const sem3 = executarAlarmeLote({ tituloPr: 'P18.3: leituras 6º ao 9º ano nas candidatas', baseDir: tmp });
+    assert.equal(sem3.aplicavel, true);
+    assert.equal(sem3.ok, false);
+    assert.match(sem3.mensagem, /leitura-claude-p18-3\.csv/);
+
+    // 2. Tarefa P18.1 e P18.4 fora do alarme
+    assert.equal(executarAlarmeLote({ tituloPr: 'P18.1: kit do piloto', baseDir: tmp }).aplicavel, false);
+    assert.equal(executarAlarmeLote({ tituloPr: 'P18.4: pacote leitura humana', baseDir: tmp }).aplicavel, false);
+
+    // 3. Com 9 confere falha (< 10); com 10 confere passa
+    const diaDir = path.join(tmp, '2026-12-16');
+    fs.mkdirSync(diaDir, { recursive: true });
+    const cab = 'tarefa,semente,cidade,titulo,fonte,veredito,rodada';
+    const nove = [cab, ...Array.from({ length: 9 }, (_, i) => `P18.2,1,C${i},O${i},https://a.edu/${i},confere,1`)].join('\n');
+    fs.writeFileSync(path.join(diaDir, 'leitura-claude-p18-2.csv'), nove + '\n', 'utf8');
+    assert.equal(executarAlarmeLote({ tituloPr: 'P18.2: triagem', baseDir: tmp }).ok, false, 'P18.2 com 9 confere deve falhar');
+
+    const dez2 = `${nove}\nP18.2,1,C9,O9,https://a.edu/9,confere,1\n`;
+    fs.writeFileSync(path.join(diaDir, 'leitura-claude-p18-2.csv'), dez2, 'utf8');
+    assert.equal(executarAlarmeLote({ tituloPr: 'P18.2: triagem', baseDir: tmp }).ok, true, 'P18.2 com 10 confere deve passar');
+
+    const dez3 = [cab, ...Array.from({ length: 10 }, (_, i) => `P18.3,1,C${i},O${i},https://a.edu/p${i},confere,1`)].join('\n') + '\n';
+    fs.writeFileSync(path.join(diaDir, 'leitura-claude-p18-3.csv'), dez3, 'utf8');
+    assert.equal(executarAlarmeLote({ tituloPr: 'P18.3: leituras', baseDir: tmp }).ok, true, 'P18.3 com 10 confere deve passar');
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
 });
 
 test('Plano 17 (P17.2 / D21): toda cidade principal tem >= 2 pesquisas próprias pronto com pertinencia: "lugar"', () => {
