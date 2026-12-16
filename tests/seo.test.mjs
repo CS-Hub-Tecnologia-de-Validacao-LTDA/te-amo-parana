@@ -656,3 +656,25 @@ test('P17.10: totais da capa PT batem com EN e ES, 26 rotas em 3 idiomas, fotos 
   checarConteudo('dist/llms.txt', readFileSync('dist/llms.txt', 'utf8'));
   checarConteudo('dist/llms-full.txt', readFileSync('dist/llms-full.txt', 'utf8'));
 });
+
+test('P18.3: leituraAprofundada aparece como "Para professores e ensino médio" em PT/EN/ES apenas onde o campo existe', () => {
+  // PT: candidata reescrita mostra a seção; cidade sem leituraAprofundada não muda
+  const tamarana = readFileSync('dist/cidade/tamarana/index.html', 'utf8');
+  assert.ok(tamarana.includes('data-leitura-aprofundada') && tamarana.includes('Para professores e ensino médio'), 'Seção aprofundada PT ausente em /cidade/tamarana/');
+  const londrina = readFileSync('dist/cidade/londrina/index.html', 'utf8');
+  assert.ok(londrina.includes('data-leitura-aprofundada') && londrina.includes('Para professores e ensino médio'), 'Seção aprofundada PT ausente em /cidade/londrina/');
+  const curitiba = readFileSync('dist/cidade/curitiba/index.html', 'utf8');
+  assert.ok(!curitiba.includes('data-leitura-aprofundada'), '/cidade/curitiba/ sem leituraAprofundada não deve renderizar seção aprofundada');
+
+  // EN e ES: lugares de cidades reescritas (Londrina, Rolândia) mostram seção localizada; Curitiba sem campo não muda
+  for (const idCand of ['lnd-museu-historico', 'rld-estacao-museu']) {
+    const enHtml = readFileSync(`dist/en/lugar/${idCand}/index.html`, 'utf8');
+    assert.ok(enHtml.includes('data-leitura-aprofundada') && enHtml.includes('For teachers and high school'), `Seção aprofundada EN ausente em /en/lugar/${idCand}/`);
+    const esHtml = readFileSync(`dist/es/lugar/${idCand}/index.html`, 'utf8');
+    assert.ok(esHtml.includes('data-leitura-aprofundada') && esHtml.includes('Para docentes y enseñanza media'), `Seção aprofundada ES ausente em /es/lugar/${idCand}/`);
+  }
+  const cwbEn = readFileSync('dist/en/lugar/cwb-jardim-botanico/index.html', 'utf8');
+  assert.ok(!cwbEn.includes('data-leitura-aprofundada'), '/en/lugar/cwb-jardim-botanico/ sem leituraAprofundada não deve renderizar seção aprofundada');
+  const cwbEs = readFileSync('dist/es/lugar/cwb-jardim-botanico/index.html', 'utf8');
+  assert.ok(!cwbEs.includes('data-leitura-aprofundada'), '/es/lugar/cwb-jardim-botanico/ sem leituraAprofundada não deve renderizar seção aprofundada');
+});

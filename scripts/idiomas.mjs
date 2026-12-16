@@ -8,6 +8,7 @@ import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { formatarAcessibilidadeTexto } from '../src/lib/acessibilidadeLocal.ts';
 import { DEFINICAO_PESQUISA_REGIONAL_EN, DEFINICAO_PESQUISA_REGIONAL_ES } from '../src/lib/segundoNivel.ts';
 import { ehPesquisaParaAula, rotuloTipoObra } from '../src/lib/tipoObra.ts';
+import { renderSecaoLeituraAprofundada } from '../src/lib/leituraAprofundada.ts';
 import {
   BASE,
   NCS_ID,
@@ -420,6 +421,8 @@ export async function gerarPaginasIdiomas({
   const fichaEstudos = ler('ficha-estudos');
   const redeParana = ler('rede-parana');
   const eixosEscola = ler('eixos-escola');
+  let leiturasCidades = {};
+  try { leiturasCidades = ler('leituras-cidades') || {}; } catch { leiturasCidades = {}; }
   const linkSeguro = (u) =>
     typeof u === 'string' &&
     /^https:\/\/[^/]/.test(u) &&
@@ -676,6 +679,7 @@ export async function gerarPaginasIdiomas({
       const tempoTrad = traduzirTempoVisita(a.tempoVisita, lang);
       const alertaTrad = ALERTAS_SITUACAO[lang]?.[id] || '';
       const acFmt = formatarAcessibilidadeTexto(d);
+      const leituraAprofCid = leiturasCidades[a.cidade]?.leituraAprofundada || '';
       const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`${ui.assuntoCorrecao}: ${a.nome} (${id}) — Te Amo Paraná`)}`;
 
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-lugar="${h(id)}">
@@ -722,7 +726,8 @@ export async function gerarPaginasIdiomas({
           <ul class="hub-lista">
             ${estudos.map((st) => `<li><strong lang="pt-BR">${h(st.cr)}</strong><span>${st.tipo ? `${h(rotuloTipoObra(st.tipo, lang))}` : ''}${st.nc ? `${st.tipo ? ' · ' : ''}${h(ui.lugarUsoNaoComercial)}` : ''}${linkSeguro(st.u) ? `${st.tipo || st.nc ? ' · ' : ''}<a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a>` : ''}</span></li>`).join('')}
           </ul>
-        </section>` : ''}
+          ${renderSecaoLeituraAprofundada(leituraAprofCid, lang, h)}
+        </section>` : renderSecaoLeituraAprofundada(leituraAprofCid, lang, h) ? `<section aria-label="${h(ui.lugarEstudosTitulo)}">${renderSecaoLeituraAprofundada(leituraAprofCid, lang, h)}</section>` : ''}
         ${rodapeIdioma(lang)}
       </main>`;
 

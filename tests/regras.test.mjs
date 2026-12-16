@@ -12,7 +12,10 @@ import {
   tituloSecaoPesquisas,
   tituloSeoCidade,
 } from '../src/lib/segundoNivel.ts';
-import { classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
+import { analisarQualidade, classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
+import { medirPalavrasPorFraseTexto, montarCandidatasPiloto } from '../scripts/gerar-candidatas-piloto.mjs';
+import { parseCsvLine } from '../scripts/conferir-links.mjs';
+import { renderSecaoLeituraAprofundada } from '../src/lib/leituraAprofundada.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { avaliarCsvAlarme, executarAlarmeLote } from '../scripts/alarme-lote.mjs';
 import os from 'node:os';
@@ -612,5 +615,94 @@ test('Plano 17 (P17.2 / D21): toda cidade principal tem >= 2 pesquisas próprias
     `D21 violada: cidades principais com menos de 2 pesquisas próprias pronto pertinencia="lugar": ${violacoes.join(', ')}`,
   );
 });
+
+test('Plano 18 (P18.3): candidatas <= 20 pal/frase, 0 perguntas > 25 pal, 100% das frases no mapa e leituraAprofundada obrigatória', () => {
+  const leituras = lerJson('src/data/leituras-cidades.json');
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const candidatas = montarCandidatasPiloto({ dataDir: path.join(root, 'src/data') });
+  assert.equal(candidatas.length, 15, 'Esperadas 15 cidades candidatas ao piloto');
+
+  // 1. Nenhuma cidade da rede tem pergunta norteadora acima de 25 palavras
+  const perguntasLongas = [];
+  for (const [cid, val] of Object.entries(leituras)) {
+    const n = String(val?.pergunta || '').trim().split(/\s+/).filter(Boolean).length;
+    if (n > 25) perguntasLongas.push(`${cid} (${n})`);
+  }
+  assert.deepEqual(perguntasLongas, [], `Perguntas > 25 palavras: ${perguntasLongas.join(', ')}`);
+
+  // 2. Carrega mapa-frases-p18-3.csv (cidade, frase, url_ficha)
+  const mapaPath = path.join(root, 'trabalho/qualidade/2026-12-16/mapa-frases-p18-3.csv');
+  assert.ok(fs.existsSync(mapaPath), 'mapa-frases-p18-3.csv ausente');
+  const linhasMapa = fs.readFileSync(mapaPath, 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim()).slice(1);
+  const mapaPorCidade = new Map();
+  for (const l of linhasMapa) {
+    const [cidade, frase, urlFicha] = parseCsvLine(l).map((s) => (s || '').trim());
+    if (!mapaPorCidade.has(cidade)) mapaPorCidade.set(cidade, []);
+    mapaPorCidade.get(cidade).push({ frase, urlFicha });
+  }
+
+  // Guarda explícita: falha se uma cidade tiver leitura reescrita (no mapa ou candidata) sem leituraAprofundada
+  const validarLeituraReescrita = (cidade, entrada, mapaCidade) => {
+    if (!entrada || typeof entrada !== 'object') return { ok: false, motivo: `${cidade}: entrada inválida` };
+    if (typeof entrada.leituraAprofundada !== 'string' || entrada.leituraAprofundada.trim().length < 80) {
+      return { ok: false, motivo: `${cidade}: leitura reescrita sem campo leituraAprofundada` };
+    }
+    if (entrada.leituraAprofundada.trim() === String(entrada.texto || '').trim()) {
+      return { ok: false, motivo: `${cidade}: leituraAprofundada idêntica ao texto reescrito` };
+    }
+    const m = medirPalavrasPorFraseTexto(entrada.texto);
+    if (m.media > 20) return { ok: false, motivo: `${cidade}: média ${m.media} > 20 palavras/frase` };
+    if (!Array.isArray(mapaCidade) || mapaCidade.length === 0) {
+      return { ok: false, motivo: `${cidade}: ausente em mapa-frases-p18-3.csv` };
+    }
+    const frasesTexto = String(entrada.texto || '').replace(/\s+/g, ' ').trim().split(/(?<=[.!?])\s+/).filter(Boolean);
+    if (frasesTexto.length !== mapaCidade.length) {
+      return { ok: false, motivo: `${cidade}: ${frasesTexto.length} frases no texto vs ${mapaCidade.length} no mapa` };
+    }
+    const urlsCidade = new Set((eixos.porCidade[cidade] || []).map((t) => t.u));
+    for (let i = 0; i < frasesTexto.length; i++) {
+      if (frasesTexto[i] !== mapaCidade[i].frase) {
+        return { ok: false, motivo: `${cidade}: frase ${i + 1} diverge do mapa` };
+      }
+      if (!urlsCidade.has(mapaCidade[i].urlFicha)) {
+        return { ok: false, motivo: `${cidade}: URL ${mapaCidade[i].urlFicha} ausente nas fichas da cidade` };
+      }
+    }
+    return { ok: true };
+  };
+
+  // Prova negativa: reescrita sem leituraAprofundada falha
+  assert.equal(
+    validarLeituraReescrita('Teste', { texto: 'Frase curta. Outra frase.', pergunta: 'Pergunta curta?' }, [{ frase: 'Frase curta.', urlFicha: 'https://exemplo.org' }]).ok,
+    false,
+    'Guarda deve falhar quando cidade reescrita não traz leituraAprofundada',
+  );
+
+  // 3. Valida 100% das 15 candidatas e toda cidade presente no mapa de frases
+  const cidadesReescritas = new Set([...candidatas.map((c) => c.municipio), ...mapaPorCidade.keys()]);
+  for (const cid of cidadesReescritas) {
+    const res = validarLeituraReescrita(cid, leituras[cid], mapaPorCidade.get(cid));
+    assert.ok(res.ok, res.motivo);
+  }
+
+  // 4. Medição separada das candidatas no analisarQualidade
+  const { resumo } = analisarQualidade({ dataDir: path.join(root, 'src/data') });
+  assert.equal(resumo.legibilidadeLeituras.perguntasAcima25Palavras, 0);
+  assert.equal(resumo.legibilidadeLeituras.candidatas.total, 15);
+  assert.equal(resumo.legibilidadeLeituras.candidatas.ate20PalavrasFrase, 15);
+  assert.ok(resumo.legibilidadeLeituras.candidatas.mediaPalavrasFrase <= 20);
+  assert.ok(resumo.legibilidadeLeituras.restante.total > 0);
+  assert.ok(resumo.legibilidadeLeituras.comLeituraAprofundada >= 15);
+
+  // 5. Helper PT/EN/ES: renderiza cabeçalhos corretos e retorna vazio quando ausente
+  const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+  assert.equal(renderSecaoLeituraAprofundada('', 'pt', esc), '');
+  assert.equal(renderSecaoLeituraAprofundada(undefined, 'en', esc), '');
+  assert.equal(renderSecaoLeituraAprofundada(null, 'es', esc), '');
+  assert.ok(renderSecaoLeituraAprofundada('Texto base.', 'pt', esc).includes('Para professores e ensino médio'));
+  assert.ok(renderSecaoLeituraAprofundada('Texto base.', 'en', esc).includes('For teachers and high school'));
+  assert.ok(renderSecaoLeituraAprofundada('Texto base.', 'es', esc).includes('Para docentes y enseñanza media'));
+});
+
 
 
