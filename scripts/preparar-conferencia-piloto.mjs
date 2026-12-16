@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cidadeSlug } from './bussola.mjs';
+import { montarCandidatasPiloto } from './gerar-candidatas-piloto.mjs';
 
 function csvCell(v) {
   const s = String(v ?? '').replace(/\r?\n/g, ' ').trim();
@@ -94,21 +95,26 @@ export function montarLinhasPilotoCidade(cidade, { dataDir = 'src/data' } = {}) 
   return linhas;
 }
 
+export const NOTA_CABECALHO_CANDIDATAS =
+  '# aguarda escolha do Guilherme — planilha em branco pré-gerada para cidade candidata (P18.1 / P17.4)';
+
 export function gerarCsvsConferenciaPiloto({
   cidades = [],
   dataDir = 'src/data',
   outDir = path.join('trabalho', 'qualidade', new Date().toISOString().slice(0, 10)),
+  modoCandidatas = false,
 } = {}) {
   mkdirSync(outDir, { recursive: true });
   const gerados = [];
   for (const cidade of cidades) {
     const linhas = montarLinhasPilotoCidade(cidade, { dataDir });
     const arq = path.join(outDir, `piloto-${cidadeSlug(cidade)}.csv`);
-    const conteudo = [
+    const corpo = [
+      ...(modoCandidatas ? [NOTA_CABECALHO_CANDIDATAS] : []),
       CABECALHO_CONFERENCIA_PILOTO.map(csvCell).join(','),
       ...linhas.map((r) => r.map(csvCell).join(',')),
     ].join('\n') + '\n';
-    writeFileSync(arq, conteudo, 'utf8');
+    writeFileSync(arq, corpo, 'utf8');
     gerados.push({ cidade, arquivo: arq, itens: linhas.length });
   }
   return gerados;
@@ -117,23 +123,33 @@ export function gerarCsvsConferenciaPiloto({
 const ehEntrypoint = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (ehEntrypoint) {
   const args = process.argv.slice(2);
+  const modoCandidatas = args.includes('--candidatas');
   const iCid = args.indexOf('--cidades');
   const iArq = args.indexOf('--arquivo');
   const iOut = args.indexOf('--out-dir');
   let cidades = [];
-  if (iCid >= 0 && args[iCid + 1]) {
+  if (modoCandidatas) {
+    cidades = montarCandidatasPiloto().map((c) => c.municipio);
+  } else if (iCid >= 0 && args[iCid + 1]) {
     cidades = args[iCid + 1].split(',').map((s) => s.trim()).filter(Boolean);
   } else if (iArq >= 0 && args[iArq + 1] && existsSync(args[iArq + 1])) {
     const raw = JSON.parse(readFileSync(args[iArq + 1], 'utf8'));
     cidades = Array.isArray(raw) ? raw : raw.cidades || [];
   }
   if (cidades.length === 0) {
-    console.error('Uso: node scripts/preparar-conferencia-piloto.mjs --cidades "Rolândia,Cambé" [--out-dir dir]');
+    console.error('Uso: node scripts/preparar-conferencia-piloto.mjs --candidatas | --cidades "Rolândia,Cambé" [--out-dir dir]');
     process.exit(1);
   }
+  const outDirFinal =
+    iOut >= 0 && args[iOut + 1]
+      ? args[iOut + 1]
+      : modoCandidatas
+        ? path.join('trabalho', 'piloto', 'candidatas')
+        : undefined;
   const res = gerarCsvsConferenciaPiloto({
     cidades,
-    outDir: iOut >= 0 && args[iOut + 1] ? args[iOut + 1] : undefined,
+    outDir: outDirFinal,
+    modoCandidatas,
   });
   for (const g of res) {
     console.log(`${g.cidade}: ${g.itens} fichas -> ${g.arquivo}`);

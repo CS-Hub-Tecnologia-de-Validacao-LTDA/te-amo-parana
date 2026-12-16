@@ -8,7 +8,9 @@ import { fileURLToPath } from 'node:url';
 import { parseCsvObjetos } from '../scripts/avaliar-leitura-humana.mjs';
 import { coletarConfirmacoesPorGrau, sincronizarConf } from '../scripts/sincronizar-conf.mjs';
 import { montarCandidatasPiloto, renderizarMarkdownCandidatas, medirPalavrasPorFraseTexto } from '../scripts/gerar-candidatas-piloto.mjs';
-import { gerarCsvsConferenciaPiloto, CABECALHO_CONFERENCIA_PILOTO } from '../scripts/preparar-conferencia-piloto.mjs';
+import { gerarCsvsConferenciaPiloto, CABECALHO_CONFERENCIA_PILOTO, NOTA_CABECALHO_CANDIDATAS } from '../scripts/preparar-conferencia-piloto.mjs';
+import { classificarAcessoFonte, coletarFontesMapa, parseCsvLine } from '../scripts/conferir-links.mjs';
+import { cidadeSlug } from '../scripts/bussola.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -103,4 +105,52 @@ test('Plano 17 (P17.6): roteiro foca 6º ao 9º ano (História/Geografia) e prot
   assert.match(protocolo, /Modo A/i);
   assert.match(protocolo, /inclusive quando alguma meta/i);
   assert.match(ficha, /M1.*M2.*M3.*M4/s, 'ficha do professor deve coletar objetivamente as 4 metas M1..M4');
+});
+
+test('Plano 18 (P18.1): kit de candidatas reproduzível, CSVs em branco com aviso e mapa de fontes 100%', () => {
+  // 1. Classificação de acesso às fontes
+  assert.equal(classificarAcessoFonte({ status: 200, redirected: false }), 'abre');
+  assert.equal(classificarAcessoFonte({ status: 200, redirected: true, urlOriginal: 'https://a.edu/1', urlFinal: 'https://a.edu/2' }), 'redireciona');
+  assert.equal(classificarAcessoFonte({ status: 403 }), 'barreira');
+  assert.equal(classificarAcessoFonte({ status: 200, amostraCorpo: '<html>Making sure you are not a bot — Anubis</html>' }), 'barreira');
+  assert.equal(classificarAcessoFonte({ status: 404 }), 'quebrado');
+  assert.equal(classificarAcessoFonte({ status: 0, erro: 'getaddrinfo ENOTFOUND x.invalid' }), 'quebrado');
+
+  // 2. Mapa das fontes cobre 100% das URLs dos 4 arquivos de dados
+  const esperadas = coletarFontesMapa(path.join(root, 'src/data'));
+  const csvMapaPath = path.join(root, 'trabalho/qualidade/2026-12-16/fontes-acesso.csv');
+  assert.ok(fs.existsSync(csvMapaPath), 'trabalho/qualidade/2026-12-16/fontes-acesso.csv ausente');
+  const linhasMapa = fs.readFileSync(csvMapaPath, 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim());
+  assert.equal(linhasMapa[0], 'url,cidades,status,classe,data');
+  const classesValidas = new Set(['abre', 'barreira', 'quebrado', 'redireciona']);
+  const urlsNoCsv = new Set();
+  for (const l of linhasMapa.slice(1)) {
+    const [url, , , classe] = parseCsvLine(l);
+    assert.ok(classesValidas.has(classe), `Classe inválida em fontes-acesso.csv: ${classe} (${url})`);
+    urlsNoCsv.add(url);
+  }
+  for (const u of esperadas.keys()) {
+    assert.ok(urlsNoCsv.has(u), `URL ausente em fontes-acesso.csv: ${u}`);
+  }
+
+  // 3. docs/piloto/cidades-candidatas.md reproduzível e sem afirmar escolha (Regra 23)
+  const candPath = path.join(root, 'docs/piloto/cidades-candidatas.md');
+  assert.ok(fs.existsSync(candPath), 'docs/piloto/cidades-candidatas.md ausente');
+  const candAtual = fs.readFileSync(candPath, 'utf8');
+  const dataDoc = candAtual.match(/em (\d{4}-\d{2}-\d{2})\./)?.[1] || '2026-12-16';
+  const cands = montarCandidatasPiloto({ dataDir: path.join(root, 'src/data'), limite: 15, fontesAcessoPath: csvMapaPath });
+  const candEsperado = renderizarMarkdownCandidatas(cands, { dataIso: dataDoc });
+  assert.equal(candAtual, candEsperado, 'docs/piloto/cidades-candidatas.md diverge da saída de scripts/gerar-candidatas-piloto.mjs');
+  assert.doesNotMatch(candAtual, /\bescolhida(s)?\b/i, 'cidades-candidatas.md não pode chamar candidata de escolhida (Regra 23)');
+
+  // 4. 1 CSV em branco por candidata em trabalho/piloto/candidatas/ com aviso de escolha do Guilherme
+  for (const c of cands) {
+    const arq = path.join(root, 'trabalho/piloto/candidatas', `piloto-${cidadeSlug(c.municipio)}.csv`);
+    assert.ok(fs.existsSync(arq), `CSV em branco ausente para candidata ${c.municipio}: ${arq}`);
+    const txt = fs.readFileSync(arq, 'utf8');
+    const linhas = txt.replace(/\r/g, '').split('\n').filter((l) => l.trim());
+    assert.equal(linhas[0], NOTA_CABECALHO_CANDIDATAS, `Cabeçalho de espera ausente em ${arq}`);
+    assert.equal(linhas[1], CABECALHO_CONFERENCIA_PILOTO.join(','), `Cabeçalho CSV inválido em ${arq}`);
+    assert.ok(linhas.length >= 4, `CSV da candidata ${c.municipio} deve conter pesquisas e leitura`);
+  }
 });

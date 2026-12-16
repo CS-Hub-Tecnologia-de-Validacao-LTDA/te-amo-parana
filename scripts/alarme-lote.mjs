@@ -106,11 +106,13 @@ export function avaliarCsvAlarme(conteudo, { minimoExigido = 5 } = {}) {
 }
 
 export function executarAlarmeLote({ tituloPr = '', baseDir = 'trabalho/qualidade' } = {}) {
-  const m = String(tituloPr || '').match(/\bT(2\.(?:[6-9]|10)|4\.[5-9])\b/);
+  const m = String(tituloPr || '').match(/\b(?:T(2\.(?:[6-9]|10)|4\.[5-9])|P(18\.[23]))\b/);
   if (!m) {
     return { aplicavel: false, ok: true, mensagem: 'Tarefa fora do alarme de lote da regra 25; nada a conferir.' };
   }
-  const tarefa = 't' + m[1].replace('.', '-');
+  const ehPlano18 = Boolean(m[2]);
+  const tarefa = ehPlano18 ? 'p' + m[2].replace('.', '-') : 't' + m[1].replace('.', '-');
+  const minimoBase = ehPlano18 ? 10 : 5;
   const achados = [];
   if (existsSync(baseDir)) {
     for (const dia of readdirSync(baseDir).sort()) {
@@ -135,7 +137,7 @@ export function executarAlarmeLote({ tituloPr = '', baseDir = 'trabalho/qualidad
 
   const ultimo = achados[achados.length - 1];
   const res = avaliarCsvAlarme(readFileSync(ultimo, 'utf8'), {
-    minimoExigido: houveDevolucaoAnterior ? 10 : 5,
+    minimoExigido: houveDevolucaoAnterior ? 10 : minimoBase,
   });
   return {
     aplicavel: true,

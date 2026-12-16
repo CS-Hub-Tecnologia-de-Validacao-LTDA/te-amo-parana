@@ -14,7 +14,7 @@ Versão de 16/12/2026. O porquê está em [../18-preparar-o-piloto.md](../18-pre
 
 | Bloco | O que | Espera o Claude? | Estado |
 |---|---|---|---|
-| P18.1 | Candidatas, CSVs de conferência, mapa das fontes, guarda do alarme | não | aberto |
+| P18.1 | Candidatas, CSVs de conferência, mapa das fontes, guarda do alarme | não | feito |
 | P18.2 | Triagem completa da D13, ordem das aulas, grau de conferência, páginas que saíram | sim, 10 fichas | aberto |
 | P18.3 | Leituras do 6º ao 9º ano nas candidatas e perguntas curtas | sim, 5 cidades e 5 perguntas | aberto |
 | P18.4 | Pacote da leitura humana | não | aberto |
