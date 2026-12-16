@@ -115,7 +115,7 @@ function rosa() {
 }
 
 export async function bussola(ctx, lista, gravuras) {
-  const { ld, local, h, publicar } = ctx;
+  const { ld, local, h, publicar, ler } = ctx;
   const rede = contexto({ ...ctx, lista });
   const { origens } = rede;
   const css = readFileSync('src/styles/bussola.css', 'utf8');
@@ -213,11 +213,13 @@ export async function bussola(ctx, lista, gravuras) {
     </section>` : ''}
   </div>`;
 
+  const cidadesNaRede = ld ? new Set() : new Set(ler('rede-parana').cidades.map(c => c.nome));
   for (const o of origens) {
     const opcoes = grupos.get(o);
     const [inicial, ...outras] = opcoes;
     const { t, rumo } = inicial.destaques[0];
     const daCidade = ld ? [] : (lugaresPorCidade.get(o.nome) || []);
+    const temPaginaCidade = daCidade.length > 0 || cidadesNaRede.has(o.nome);
     const temVisita = ld ? true : daCidade.some(t => !t.estudo);
     const html = `<main id="edicao" class="bussola" data-bussola="partida">
       <header class="bs-tinta">${cabeca}
@@ -236,7 +238,7 @@ export async function bussola(ctx, lista, gravuras) {
       <aside class="bs-orientacao">
         ${ld ? `<a href="${BASE}/lugar/${o.slug}/">Ver o ponto de partida · ${h(o.nome)} →</a>` :
           `<p>${!temVisita ? 'Ainda não há visitas cadastradas nesta cidade. As sugestões ficam em outros municípios. ' : ''}
-          ${daCidade.length ? `<a href="${BASE}/cidade/${o.slug}/">Abrir guia e acervo de ${h(o.nome)} →</a>` : ''}</p>
+          ${temPaginaCidade ? `<a href="${BASE}/cidade/${o.slug}/">Abrir guia e acervo de ${h(o.nome)} →</a>` : ''}</p>
           <a href="${BASE}/?cidade=${o.ibge}">Investigar ${h(o.nome)} em aula →</a>`}
         <p>Direção e distância aproximadas ${ld ? 'a partir do lugar escolhido' : `a partir da sede municipal indicada pelo <a href="${ibge}" target="_blank" rel="noopener">IBGE · Censo 2022</a>`}.
           O trajeto por ruas ou estradas pode ser mais longo. Confira o acesso antes de sair.</p>

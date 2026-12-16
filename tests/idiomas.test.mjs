@@ -77,6 +77,31 @@ test('Frente 05: as 14 rotas estaduais têm traduções EN e ES completas, hashO
   }
 });
 
+test('Lapidação PR-L8: 100% das paradas das 14 rotas estaduais possuem tradução EN e ES sincronizada', () => {
+  const atrativos = new Map(JSON.parse(readFileSync('src/data/atrativos.json', 'utf8')).map((a) => [a.id, a]));
+  const roteiros = new Map(JSON.parse(readFileSync('src/data/roteiros.json', 'utf8')).map((r) => [r.id, r]));
+  const { atrativosEn, atrativosEs, roteirosEn, paradasEn, paradasEs } = carregarTraducoes();
+  for (const rid of Object.keys(roteirosEn)) {
+    const r = roteiros.get(rid);
+    for (const pid of r.paradas) {
+      const a = atrativos.get(pid);
+      assert.ok(a, `Parada inexistente: ${pid}`);
+      const hashEsperado = hashCamposTexto({ nome: a.nome, resumo: a.resumo });
+      for (const [lang, mapaAtr, mapaPar] of [
+        ['en', atrativosEn, paradasEn],
+        ['es', atrativosEs, paradasEs],
+      ]) {
+        if (mapaAtr[pid]) continue;
+        const tr = mapaPar[pid];
+        assert.ok(tr, `Parada ${pid} (rota ${rid}) sem tradução ${lang}`);
+        assert.equal(tr.hashOriginal, hashEsperado, `Texto PT da parada ${pid} mudou após tradução ${lang}`);
+        assert.ok(tr.nome.trim() && tr.resumo.trim(), `Campos vazios em paradas.${lang}.json/${pid}`);
+        assert.ok(!PROIBIDAS_3_IDIOMAS.test(`${tr.nome} ${tr.resumo}`), `Palavra proibida (Regra 8) em paradas.${lang}/${pid}`);
+      }
+    }
+  }
+});
+
 test('H7: gerarPaginasIdiomas gera EN/ES isolado com og:locale, título único e Regra 7 em modoLeitura', async () => {
   const ler = (n) => JSON.parse(readFileSync(`src/data/${n}.json`, 'utf8'));
   const h = (s) =>

@@ -1,0 +1,247 @@
+{
+  "lnd-sesc-cadeiao": {
+    "hashOriginal": "fa9d8ec4d7c629d1",
+    "nome": "Sesc Cadeião Cultural",
+    "resumo": "Antigua cárcel pública de Londrina transformada en centro cultural por Sesc Paraná en 2014, que pasó a albergar el Museo del Café de Sesc PR en 2023."
+  },
+  "mdg-cafe-mandaguari": {
+    "hashOriginal": "37b8a3590adfd785",
+    "nome": "Centro Histórico de Mandaguari y Memoria del Café",
+    "resumo": "Municipio histórico entre Londrina y Maringá nacido a fines de los años 1930 (Vitória / Lovat) y emancipado el 11/10/1947, con fuerte memoria ferroviaria y cafetalera."
+  },
+  "mga-praca-raposo-tavares": {
+    "hashOriginal": "b0442b37854040bb",
+    "nome": "Praça Raposo Tavares (Hito Histórico Central)",
+    "resumo": "Plaza central en el eje histórico de la Zona 01, ligada a los primeros años de la Companhia Melhoramentos Norte do Paraná y a la vida cívica de Maringá."
+  },
+  "pg-cachoeira-mariquinha": {
+    "hashOriginal": "3b63b0999ebb4cc3",
+    "nome": "Cachoeira da Mariquinha (Cascada da Mariquinha)",
+    "resumo": "Salto de agua de 30 metros rodeado de areniscas, araucarias y una franja de arena natural en la zona rural de Itaiacoca, dentro de la zona de amortiguamiento del Parque Nacional."
+  },
+  "sjp-colonia-murici": {
+    "hashOriginal": "dcd85c6dda566ee7",
+    "nome": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Colônia Murici)",
+    "resumo": "Núcleo de la inmigración polaca en São José dos Pinhais, con la Casa de la Cultura Polaca Pe. Karol Dworaczek y la tradición de danzas del Wawel Grupo Folclórico Polonês de Colônia Murici (Gondro, Museu Municipal Atílio Rocco)."
+  },
+  "cwb-bosque-do-papa": {
+    "hashOriginal": "4a7502cbea595829",
+    "nome": "Bosque João Paulo II y Memorial de la Inmigración Polaca",
+    "resumo": "Bosque urbano de mata nativa que preserva siete casas originales de troncos de araucaria construidas por inmigrantes polacos en el siglo XIX."
+  },
+  "cwb-praca-do-japao": {
+    "hashOriginal": "b6b8d062cb8e6a7a",
+    "nome": "Praça do Japão y Memorial de la Inmigración Japonesa",
+    "resumo": "Plaza con lagos artificiales, puentes, cerezos y el Memorial de la Inmigración Japonesa en estilo arquitectónico tradicional japonés."
+  },
+  "cwb-santa-felicidade": {
+    "hashOriginal": "e6648147c7431422",
+    "nome": "Barrio Gastronómico de Santa Felicidade",
+    "resumo": "Antigua colonia fundada por inmigrantes vénetos y trentinos en 1878, hoy polo tradicional de gastronomía ítalo-paranaense en la capital."
+  },
+  "cac-praca-do-migrante": {
+    "hashOriginal": "caad24b0bcb935ea",
+    "nome": "Praça do Migrante Florêncio Galafassi",
+    "resumo": "Plaza con el Monumento al Migrante, proyectado por los arquitectos Joel Ramalho Júnior, Leonardo Obá y Guilherme Zamoner Neto en homenaje a los frentes migratorios que construyeron Cascavel (O Paraná, 17/11/1977, citado por Melo, 2025)."
+  },
+  "ant-igreja-sao-benedito": {
+    "hashOriginal": "dcb4d585a2e2b1cf",
+    "nome": "Igreja de São Benedito (Memoria Negra en Antonina)",
+    "resumo": "Templo histórico en el centro de Antonina asociado a la devoción a San Benito y a la memoria de la población negra en el litoral paranaense."
+  },
+  "sjp-museu-atilio-rocco": {
+    "hashOriginal": "b2d1765b0fd54e3a",
+    "nome": "Museu Municipal Atílio Rocco",
+    "resumo": "Principal museo histórico de São José dos Pinhais, instalado en la Rua XV de Novembro, 1660, con acervos sobre la formación local y la serie \"Personalidades Negras\" (Doarte, Selau y Araújo)."
+  },
+  "cwb-igreja-rosario": {
+    "hashOriginal": "926308330c115ed5",
+    "nome": "Igreja de Nossa Senhora do Rosário dos Pretos",
+    "resumo": "Hito central de la memoria negra en Curitiba, ligada históricamente a la hermandad de personas negras esclavizadas y libertas en el período colonial. El edificio actual fue reconstruido en 1946 en el mismo terreno de la iglesia de 1737."
+  },
+  "cwb-sociedade-13-de-maio": {
+    "hashOriginal": "af334e44cd44dd1a",
+    "nome": "Sociedade Operária Beneficente 13 de Maio",
+    "resumo": "Club negro fundado en 1888 en Curitiba, dedicado a la sociabilidad, memoria obrera y cultura afroparanaense en el barrio São Francisco."
+  },
+  "pg-clube-13-de-maio": {
+    "hashOriginal": "e5032514894967ef",
+    "nome": "Clube Literário e Recreativo 13 de Maio",
+    "resumo": "Club negro fundado en 1890 en Ponta Grossa (cumplió 130 años en 2020), sociedad literaria y recreativa dedicada a prácticas de lectura, bailes, concursos y sociabilidad afroparanaense."
+  },
+  "lnd-arol-memoria-negra": {
+    "hashOriginal": "61fca991ffb065e5",
+    "nome": "Memoria de la AROL y Dr. Preto (Vila Nova)",
+    "resumo": "Referencia histórica a la Associação Recreativa Operária de Londrina (AROL), vinculada a la memoria negra y trabajadora en Vila Nova."
+  },
+  "mga-casa-luanda": {
+    "hashOriginal": "1c2c4adfd95d9a6d",
+    "nome": "Casa de Cultura Luanda y Memoria Negra de Maringá",
+    "resumo": "Espacio de culturas afrobrasileñas en Maringá, reconocido como Ponto de Cultura por el Ministerio de Cultura en febrero de 2025, según O Maringá. Alberga grupos de capoeira angola, maracatu de baque virado y bumba meu boi."
+  },
+  "pgu-colegio-jesuitas": {
+    "hashOriginal": "ebd4ec2e002a505f",
+    "nome": "Museo de Arqueología y Etnología de la UFPR (Antiguo Colegio de los Jesuitas)",
+    "resumo": "Ubicado en el antiguo Colegio de los Jesuitas en Paranaguá, el MAE-UFPR preserva acervos de arqueología de sambaquis, etnología indígena y cultura popular paranaense."
+  },
+  "cwb-museu-arte-indigena": {
+    "hashOriginal": "4775b030779e6839",
+    "nome": "Museu de Arte Indígena (MAI — Museo de Arte Indígena)",
+    "resumo": "Museo en Curitiba dedicado exclusivamente a la producción artística indígena brasileña, con piezas de arte plumario, cerámica y cestería de diversas etnias."
+  },
+  "gpv-museu-visconde": {
+    "hashOriginal": "c357c11f6d2797b4",
+    "nome": "Museu Municipal Visconde de Guarapuava",
+    "resumo": "Casona histórica en el centro de Guarapuava dedicada a preservar la memoria política, rural e indígena del centro-sur paranaense (Sebrae PR)."
+  },
+  "pbr-marco-peabiru": {
+    "hashOriginal": "ffd55b9ca4523d8c",
+    "nome": "Caminhos do Peabiru: Museo Municipal Caminhos de Peabiru",
+    "resumo": "Municipio referencia de los Caminhos do Peabiru, reconocidos como Patrimonio Cultural Inmaterial de Paraná (Ley Estatal 21.046/2022) y estructurados en programa estatal por el Decreto 8.025/2024, que lista 84 municipios en el art. 3º; en abril de 2025 el Estado informó la adhesión de 92."
+  },
+  "clb-rota-do-vinho": {
+    "hashOriginal": "01bb0a257286bc39",
+    "nome": "Ruta del Vino y de la Historia de Colombo (Circuito Italiano)",
+    "resumo": "Circuito rural colectivo en la Región Metropolitana de Curitiba que reúne cinco bodegas familiares oficiales de Colombo (Franco Italiano, Pavin, Busato, Cavalli y Strapasson), cavas y gastronomía véneta."
+  },
+  "lnd-bar-valentino": {
+    "hashOriginal": "66143d20ff193e3f",
+    "nome": "Bar Valentino",
+    "resumo": "Espacio bohemio y cultural de Londrina con música en vivo, literatura y encuentros independientes. Según el propio bar, funciona desde 1979."
+  },
+  "mga-mercadao-maringa": {
+    "hashOriginal": "bcbe88d2bc76d29a",
+    "nome": "Mercadão de Maringá",
+    "resumo": "Mercado gastronómico en la Zona 07 de Maringá que reúne tiendas especializadas, cafeterías, productos artesanales y restaurantes."
+  },
+  "gpv-bierweg-jordana": {
+    "hashOriginal": "0fc228b830190724",
+    "nome": "Bierweg — Ruta de la Cerveza de Guarapuava y Entre Rios",
+    "resumo": "Itinerario oficial Bierweg (\"Ruta de la Cerveza\") de Guarapuava, Capital Nacional de la Cebada y la Malta (Ley Federal 14.956 — AEN), que reúne ocho cervecerías asociadas: Donau Bier, Jordana Bier, Hank Bier, Metzgerbier, Água do Monge, Suábia, Irmandade y Heimdall."
+  },
+  "foz-feirinha-jk": {
+    "hashOriginal": "373ca4ccb35357e1",
+    "nome": "Feirinha da JK y Praça da Paz",
+    "resumo": "Tradicional feria popular en el bulevar central de la Av. JK donde se degustan comidas típicas de la Triple Frontera — chipa, sopa paraguaya, esfihas, dulces y artesanías."
+  },
+  "foz-mercado-barrageiro": {
+    "hashOriginal": "cbe399727a6829bd",
+    "nome": "Mercado Público Barrageiro",
+    "resumo": "Mercado público gastronómico y cultural instalado en una antigua estructura vinculada a Itaipú en Vila A, que reúne cocinas fronterizas, artesanías y presentaciones musicales."
+  },
+  "cwb-catedral-curitiba": {
+    "hashOriginal": "ad4c756400e4687a",
+    "nome": "Catedral Basílica Menor de Nossa Senhora da Luz y Praça Tiradentes",
+    "resumo": "Punto cero de la capital paranaense, donde la catedral neogótica de 1893 convive con el pavimento histórico y las cinco higueras sagradas (gameleiras), patrimonio inmaterial de Curitiba desde 2024."
+  },
+  "pg-catedral-santana": {
+    "hashOriginal": "d0ac4082e74347e1",
+    "nome": "Catedral Sant'Ana y Praça Marechal Floriano Peixoto",
+    "resumo": "Punto cero urbano de Ponta Grossa en el antiguo Largo da Matriz, coronando la colina central desde donde irradian el comercio histórico y el patrimonio ferroviario."
+  },
+  "gpv-catedral-belem": {
+    "hashOriginal": "9b968443db968ce1",
+    "nome": "Catedral Nossa Senhora de Belém",
+    "resumo": "Catedral de la Diócesis de Guarapuava, dedicada a Nuestra Señora de Belén, patrona de la parroquia que dio origen al municipio. Está ubicada en la Praça 9 de Dezembro, en el centro."
+  },
+  "cac-igreja-do-lago": {
+    "hashOriginal": "9f67ac6f70bad1df",
+    "nome": "Igreja Nossa Senhora de Fátima (Iglesia del Lago)",
+    "resumo": "Iglesia histórica de madera construida en 1958 en el distrito de São João d'Oeste y trasladada al centro de Cascavel en 1987 (Feiber, 2008 — UFPR); registros locales también mencionan inauguración en 1960."
+  },
+  "foz-catedral-guadalupe": {
+    "hashOriginal": "0e91132fbcb61435",
+    "nome": "Catedral Nossa Senhora de Guadalupe",
+    "resumo": "Catedral contemporánea erigida en Vila A, antiguo barrio residencial de los trabajadores de Itaipú, que refleja la expansión urbana y la fe latinoamericana en la Triple Frontera."
+  },
+  "ant-estacao-trem-caicara": {
+    "hashOriginal": "c8c3bb337ea5c525",
+    "nome": "Antigua Estación Ferroviaria de Antonina",
+    "resumo": "Estación ferroviaria histórica de Antonina, testimonio del ramal que conectaba los puertos yerbateros y madereros del litoral con la meseta."
+  },
+  "gur-museu-sete-quedas": {
+    "hashOriginal": "04cf09aaf5a83ec5",
+    "nome": "Museo Histórico y Memoria de Sete Quedas (Guaíra)",
+    "resumo": "Espacio de memoria en Guaíra dedicado a los saltos de Sete Quedas (sumergidos en 1982 por el llenado del embalse de Itaipú), al ferrocarril Mate Laranjeira y a la historia fronteriza."
+  },
+  "cia-cinturao-verde": {
+    "hashOriginal": "b68bfbf40f9665bd",
+    "nome": "Parque Municipal Cinturão Verde",
+    "resumo": "Creado por la Ley Municipal 2.067 el 28/04/2000, el parque reúne cinco módulos de bosque nativo (Uruçora/Perobas, Cristalino, Mandhuy, Fantasminha y Corujinha) que rodean parte del área urbana."
+  },
+  "cia-praca-26-julho": {
+    "hashOriginal": "e2bacb6d363394ac",
+    "nome": "Praça 26 de Julho",
+    "resumo": "Plaza citada como sede de la primera terminal de autobuses de Cianorte. La fundación de la ciudad se fecha el 26/07/1953, con un asado en un claro del bosque."
+  },
+  "umu-praca-da-biblia": {
+    "hashOriginal": "0a9332886b5a5109",
+    "nome": "Praça da Bíblia",
+    "resumo": "Plaza del plano original de Umuarama prevista frente a la estación de tren. El ferrocarril era pieza central del plano, pero nunca se construyó, y el terreno de la estación se dividió en lotes."
+  },
+  "pvi-projeto-memoria": {
+    "hashOriginal": "ced7f2fe39241753",
+    "nome": "Proyecto Memoria del Noroeste (Unespar, Paranavaí)",
+    "resumo": "Creado en 1998 en el Departamento de Historia de la antigua Fafipa, hoy Unespar de Paranavaí, el proyecto archiva entrevistas con antiguos habitantes, historias municipales, documentos personales y fotos familiares."
+  },
+  "loa-matriz-aparecida": {
+    "hashOriginal": "c7723893a831c69e",
+    "nome": "Igreja Matriz Nossa Senhora Aparecida (Loanda)",
+    "resumo": "Los registros de matrimonio de la iglesia matriz de 1955 a 1960 son fuente de una investigación (UFU) sobre los trabajadores norteños que desmontaron la selva y trabajaron en el café del Noroeste."
+  },
+  "nlo-igreja-matriz": {
+    "hashOriginal": "ebe3122911c57557",
+    "nome": "Igreja Matriz São Pio X e Santa Rita de Cássia (Nova Londrina)",
+    "resumo": "Iglesia matriz de la Parroquia San Pío X y Santa Rita de Casia, en la Praça da Matriz de Nova Londrina, según la Diócesis de Paranavaí. Viaje Paraná la incluye entre los lugares más visitados del municipio."
+  },
+  "spp-orla-porto-sao-jose": {
+    "hashOriginal": "352932ec3b624663",
+    "nome": "Costanera de Porto São José (Playa de Agua Dulce del Río Paraná)",
+    "resumo": "Orilla del río Paraná en el distrito de Porto São José, destacada por Viaje Paraná para baño, pesca, buceo y deportes acuáticos. El municipio tiene cerca de 18 km de ribera fluvial, según el IBGE y Viaje Paraná."
+  },
+  "pr-pescadores-rio-parana-leitura": {
+    "hashOriginal": "f287d19dc76e8569",
+    "nome": "Porto Rico — Pescadores y el Río Paraná (Modo Lectura)",
+    "resumo": "Porto Rico se ubica entre la desembocadura del Paranapanema y el embalse de Itaipú, en un tramo del río Paraná que la investigación, citando a Agostinho y Zalewski (1996), describe como el único sin represa en territorio brasileño."
+  },
+  "mrl-porto-maringa": {
+    "hashOriginal": "f552a97f130492e8",
+    "nome": "Porto Maringá (Playitas del Río Paraná)",
+    "resumo": "Localidad de Marilena a orillas del río Paraná. Viaje Paraná menciona allí diez playas de agua dulce, área de esparcimiento y pesca deportiva permitida."
+  },
+  "pit-campo-e-serrarias-leitura": {
+    "hashOriginal": "7f42154a6e6c1bfd",
+    "nome": "Pitanga — Yerba Mate, Cerdos y Aserraderos (Modo Lectura)",
+    "resumo": "Con 74 entrevistas a campesinos, una investigación relata los ciclos rurales de Pitanga: el declive de la yerba mate hacia 1930, las cosechas de cerdos, 117 aserraderos entre 1935 y 1974 y la llegada de la soja."
+  },
+  "mrb-praca-igreja-santo-antonio": {
+    "hashOriginal": "aa0c469fb593d1d7",
+    "nome": "Praça da Igreja Matriz Santo Antônio",
+    "resumo": "Plaza de la Parroquia San Antonio, creada el 25 de septiembre de 1951. Según la Diócesis de Guarapuava, la primera iglesia fue levantada en trabajo comunitario, ganó dos torres en 1961 y, tras un vendaval en 1976, dio lugar a la matriz actual, construida por voluntarios."
+  },
+  "ivp-largo-dom-pedro": {
+    "hashOriginal": "4127f62287365d30",
+    "nome": "Largo Dom Pedro II y Memoria de Sapecado",
+    "resumo": "El poblado era conocido como Sapecado, nombre que, según Moyses y Boni (2011), surgió de una quema que limpió el terreno de la calle principal; la primera capilla de madera estuvo donde hoy se ubica Largo Dom Pedro II. Según el IBGE, el distrito se creó como Ivainópolis en 1951, pasó a llamarse Ivaiporã en 1955 y se emancipó por Ley Estatal 4.245 el 25/07/1960, separado de Manoel Ribas."
+  },
+  "sji-praca-da-biblia": {
+    "hashOriginal": "93b47ae39a8e4b84",
+    "nome": "Praça da Bíblia",
+    "resumo": "Punto de encuentro de la comunidad con juegos infantiles, puestos de comida, gimnasio al aire libre y canchas de baloncesto y futsal, según Viaje Paraná (2019)."
+  },
+  "apu-cidade-alta-leitura": {
+    "hashOriginal": "de56890c4e2d98f6",
+    "nome": "Apucarana — Memoria de Cidade Alta (Modo Lectura)",
+    "resumo": "Emancipada en 1944 sobre el trazado de la compañía colonizadora, Apucarana es llamada Cidade Alta por situarse en una cresta a unos 988 metros de altitud."
+  },
+  "sms-vapor-pery": {
+    "hashOriginal": "a17aaf104132fc67",
+    "nome": "Vapor Pery y Memoria del Puerto del Iguazú",
+    "resumo": "El vapor Pery fue botado en el río Iguazú en 1912 y restaurado en 1996-1997. Recuerda el puerto y los astilleros del Lloyd Paranaense, que se trasladó a São Mateus en 1918 y operó hasta 1953."
+  },
+  "cst-museu-do-tropeiro": {
+    "hashOriginal": "fbf29d2d3ed523ed",
+    "nome": "Museu do Tropeiro (Museo del Tropero)",
+    "resumo": "Edificio de mediados del siglo XVIII en la Praça Getúlio Vargas, declarado patrimonio estatal y abierto como museo en 1977. Presentado por la Alcaldía de Castro como el primer museo de Brasil dedicado al troperismo."
+  }
+}

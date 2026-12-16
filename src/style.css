@@ -40,6 +40,10 @@
   display: none !important;
 }
 
+html {
+  font-size: 16px;
+}
+
 html,
 body {
   margin: 0;
@@ -48,9 +52,12 @@ body {
   background: var(--bg-papel);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 16px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-size: 1rem;
 }
 
 button,
@@ -2535,3 +2542,21 @@ a {
 .rede-municipio { display:flex; align-items:center; gap:6px; color:#174637; background:transparent; min-height:36px; padding:2px 5px; font-weight:700; font-size:.89rem; border:0; }
 .rede-municipio:hover { text-decoration:underline; }
 .btn-mostrar-mais { width: 100%; margin: 10px 0 4px; min-height: 44px; justify-content: center; }
+.mapa-foco-teclado {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  max-width: min(92%, 440px);
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #0c3c33;
+  color: #fff8eb;
+  border: 2px solid #f2c14e;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: center;
+  pointer-events: none;
+}
