@@ -26,11 +26,11 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias lidas, a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md). A execução, com escopo, ordem, quadro de tarefas e o pronto de cada PR, começa em [planejamento/14-execucao/README.md](planejamento/14-execucao/README.md). A regra de entrada do item 3 não muda; subir a régua é decisão do Guilherme.
 
-Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): leitura do Claude em 5 fichas antes de mesclar cada lote (regra 25), página de como citar, versão datada dos dados, metadados de DOI prontos para o Guilherme publicar, erratas, rascunho do artigo de metodologia e, no fim, a leitura humana.
+Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): alarme de lote do Claude em 5 fichas antes de mesclar (regra 25 — que não marca o lote inteiro como conferido; se achar erro, volta e lê 10 fichas novas, conforme Plano 17, P17.9), página de como citar, versão datada dos dados, metadados de DOI (aguardando a leitura humana antes da publicação), erratas, rascunho do artigo de metodologia e leitura humana.
 
 Rodada noturna de 15 para 16/12/2026: a ordem dos lotes que faltam, o critério de pronto de cada um e a lista do que é "praticamente pronto" estão em [planejamento/16-rodada-noturna.md](planejamento/16-rodada-noturna.md). D11, D14, D19, D20, a leitura humana e o envio de e-mails ficam fora da noite.
 
-Retificação de 15/12/2026, noite: a primeira leitura do portão nas leituras de cidade achou coautores omitidos em artigos. A coautoria completa (T15.17) passa à frente dos lotes novos; o resto do Norte fica como está.
+Retificação de 15/12/2026, noite: a primeira leitura do alarme (regra 25) nas leituras de cidade achou coautores omitidos em artigos. A coautoria completa (T15.17) passa à frente dos lotes novos; o resto do Norte fica como está.
 
 Análise de 16/12/2026, manhã: a base ainda não sustenta o piloto em escola. O plano [planejamento/17-rumo-ao-piloto.md](planejamento/17-rumo-ao-piloto.md) passa à frente dos lotes restantes: para de crescer, marca o grau de conferência de cada ficha, aplica um critério único de cidade principal (2 pesquisas próprias `lugar`), confere 100% das cidades do piloto e prepara o piloto de fevereiro de 2027 com metas fixadas antes.
 
@@ -74,6 +74,7 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 | "Ondas 2 e 3 podem rodar juntas" | Frente 01, versão 2 | A pesquisa de ondas diferentes pode correr junto; a integração entra em fila, um PR por arquivo de dados (regra 20) |
 | Chegar a quase todo o estado "depende da decisão D1" | Plano, versão 2 | D1 decidida em 14/12/2026: segundo nível |
 | Listas de pendências "das 79 cidades" | Drive, rodadas de 11/12/2026 | Registro histórico; o que ainda vale está na frente 11 |
+| "Passou na regra 25 = lote conferido" / "todas as fichas conferidas na fonte" | Textos anteriores ao Plano 17 (15/12/2026) | A regra 25 é um **alarme de lote** (5 fichas na 1ª rodada; 10 novas se voltar). Passar no alarme não marca o restante do lote como conferido; o grau real de conferência fica registrado por ficha (Plano 17, P17.1 e P17.9) |
 
 ## Os 9 eixos atuais
 

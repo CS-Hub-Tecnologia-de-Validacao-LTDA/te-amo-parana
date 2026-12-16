@@ -1,4 +1,4 @@
-name: Leitura antes de mesclar (Regra 25)
+name: Alarme de lote antes de mesclar (Regra 25)
 
 on:
   pull_request:
@@ -19,56 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Conferir leitura de 5 fichas para T2.6-T2.10 e T4.5-T4.9
+      - name: Conferir alarme de lote (5 fichas na 1ª rodada; 10 novas após devolução — Regra 25 / P17.9)
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
-        run: |
-          node - <<'EOF2'
-          const { readdirSync, readFileSync, existsSync } = require('node:fs');
-          const titulo = String(process.env.PR_TITLE || '');
-          const m = titulo.match(/\bT(2\.(?:[6-9]|10)|4\.[5-9])\b/);
-          if (!m) {
-            console.log('Tarefa fora do portão da regra 25; nada a conferir.');
-            process.exit(0);
-          }
-          const tarefa = 't' + m[1].replace('.', '-');
-          const base = 'trabalho/qualidade';
-          const achados = [];
-          if (existsSync(base)) {
-            for (const dia of readdirSync(base).sort()) {
-              const f = `${base}/${dia}/leitura-claude-${tarefa}.csv`;
-              if (existsSync(f)) achados.push(f);
-            }
-          }
-          if (achados.length === 0) {
-            console.error(`::error::Falta trabalho/qualidade/<data>/leitura-claude-${tarefa}.csv (regra 25).`);
-            process.exit(1);
-          }
-          const linhas = readFileSync(achados[achados.length - 1], 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim());
-          const cab = linhas[0].split(',').map((c) => c.trim());
-          const iv = cab.indexOf('veredito');
-          const ic = cab.indexOf('cidade');
-          const it = cab.indexOf('titulo');
-          if (iv === -1) {
-            console.error('::error::O CSV de leitura não tem a coluna veredito.');
-            process.exit(1);
-          }
-          const parseCols = (l) => (l.match(/("([^"]|"")*"|[^,]*)(,|$)/g) || []).map((c) => c.replace(/,$/, '').replace(/^"|"$/g, '').trim());
-          const registros = linhas.slice(1).map((l) => parseCols(l));
-          const unicosConfere = new Set();
-          let ruins = 0;
-          for (const cols of registros) {
-            const v = cols[iv];
-            if (v === 'corrigir' || v === 'retirar') ruins++;
-            if (v === 'confere') {
-              const chave = ic >= 0 && it >= 0 ? `${cols[ic]}||${cols[it]}` : cols.join('||');
-              unicosConfere.add(chave);
-            }
-          }
-          const confere = unicosConfere.size;
-          if (ruins > 0 || confere < 5) {
-            console.error(`::error::Leitura da ${tarefa.toUpperCase()}: ${confere} fichas únicas confere, ${ruins} com erro. O lote só mescla com 5 fichas distintas confere e nenhum erro (regra 25).`);
-            process.exit(1);
-          }
-          console.log(`Leitura da ${tarefa.toUpperCase()} registrada: ${confere} fichas distintas confere.`);
-          EOF2
+        run: node scripts/alarme-lote.mjs

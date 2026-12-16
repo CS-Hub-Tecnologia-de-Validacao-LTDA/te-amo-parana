@@ -49,7 +49,7 @@ O levantamento, a classificação e a redação das fichas foram feitos por agen
 
 1. **Testes automáticos:** contagens, formato, licenças, ausência de resumos repetidos, nenhuma leitura de cidade abrindo pelo IBGE.
 2. **Conferência por amostra:** um agente diferente do que gerou o lote abre as fontes sorteadas e registra o veredito em planilha pública (`trabalho/qualidade/`).
-3. **Portão de leitura (regra 25, a partir dos lotes 5 a 9):** antes de mesclar, 5 fichas sorteadas pela semente do commit são abertas na fonte e conferidas em autoria, crédito, ano, instituição e pertinência. Lote com erro não entra.
+3. **Alarme de lote (regra 25, a partir dos lotes 5 a 9):** antes de mesclar, 5 fichas sorteadas pela semente do commit são abertas na fonte por agente independente em autoria, crédito, ano, instituição e pertinência. Trata-se de um **alarme**, não de controle total da base (um lote com 10% de erro passa 59% das vezes; com 20%, passa 33%); passar no alarme não marca o lote inteiro como conferido. Quando 1 ficha apresenta erro (`corrigir` ou `retirar`), o lote volta para correção e a rodada seguinte exige 10 fichas novas.
 4. **Erratas públicas:** cada correção relevante entra em `/errata/`, com data e o PR que a fez.
 
 A leitura humana (prevista para o fim, com amostra estratificada de cerca de 60 fichas) vai medir a concordância entre a conferência por agentes e a leitura de especialista.
@@ -70,7 +70,7 @@ A leitura humana (prevista para o fim, com amostra estratificada de cerca de 60 
 
 Nas 14 conferências por amostra do plano 14, os agentes abriram 136 itens na fonte: 113 conferiram e 23 precisaram de correção (16,9%). A taxa variou muito entre tarefas: 9 de 15 na primeira conferência de crédito (T1.4) e 4 de 4 numa das conferências de leituras municipais (T4.4), contra 0 correções em 58 itens de três lotes de pertinência. Na rodada T15.17 (coautoria e links diretos, PRs #161 a #164), 311 obras foram conferidas na fonte, resultando em 98 correções (76 coautorias completas e 38 trocas de agregadores por links diretos) e 34 registros marcados como bloqueados na origem pela regra 18. Em 16/12/2026, nova conferência na fonte (registrada em `trabalho/qualidade/2026-12-16/`) localizou 38 datas de migração DSpace 7 ("2024") em obras da UEL defendidas entre 2006 e 2022, harmonizou licenças de 20 periódicos OJS e reconferiu ao vivo os links bloqueados. Os erros mais comuns foram crédito incompleto, ano de repositório no lugar do ano de defesa, escopo municipal atribuído a estudo regional e linha temática trocada. Todos os ajustes publicados estão registrados em `/errata/`.
 
-Esse número é o principal achado de método até aqui: uma em cada seis fichas sorteadas tinha algo a corrigir antes da conferência. Ele justifica o portão da regra 25 e a leitura humana final, e precisa ser relatado no artigo sem atenuação.
+Esse número é o principal achado de método até aqui: uma em cada seis fichas sorteadas tinha algo a corrigir antes da conferência. Ele mostra que o alarme de lote (regra 25) não basta como controle total da base, justifica a conferência integral (100%) das cidades do piloto e a leitura humana antes do DOI, e precisa ser relatado no artigo sem atenuação.
 
 ## 5. Limitações
 
