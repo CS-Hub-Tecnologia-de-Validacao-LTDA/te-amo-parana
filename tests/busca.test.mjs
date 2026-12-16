@@ -251,12 +251,14 @@ test('H7: montarBuscaGlobal usa estaNoMapa dinâmico, barra corrida assíncrona,
 
     montarBuscaGlobal();
     assert.ok(barraEl.buscaMontada.innerHTML.includes('Search city, place, route or reference'), 'Placeholder EN ausente');
+    assert.ok(barraEl.buscaMontada.innerHTML.includes('role="combobox"'), 'role="combobox" ausente no input da busca global');
 
-    // 1. Na capa (#app.hidden=true), lugar visitável usa url editorial
+    // 1. Na capa (#app.hidden=true), lugar visitável usa url editorial e opções têm id para aria-activedescendant
     inputEl.value = 'cataratas';
     inputEl.dispatch('input');
     await new Promise((r) => setTimeout(r, 15));
     assert.ok(painelEl.innerHTML.includes('/te-amo-parana/lugar/foz-cataratas-iguacu/'));
+    assert.ok(painelEl.innerHTML.includes('id="busca-global-opt-0"'), 'Opções da busca global devem ter id único');
     assert.ok(!painelEl.innerHTML.includes('?lugar=foz-cataratas-iguacu'));
 
     // 2. Ao abrir mapa (#app.hidden=false), lugar visitável troca para mapaUrl dinamicamente

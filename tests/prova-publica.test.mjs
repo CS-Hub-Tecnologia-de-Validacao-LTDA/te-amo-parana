@@ -11,6 +11,7 @@ test('P2: edição numerada e datada em src/data/edicao.json', () => {
   assert.match(ed.inicio, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(ed.inicio.startsWith(ed.edicao.replace('.', '-')), 'A data de início deve cair no mês da edição');
   assert.ok(ed.doi === null || /^10\.\d{4,}\/\S+$/.test(ed.doi), 'DOI vazio até ser publicado, ou no formato 10.xxxx/...');
+  assert.ok(!/\b(decis[aã]o\s+D\d+|Guilherme|agente|onda|lote)\b/i.test(ed.nota || ''), `Regra 9: conversa de processo em edicao.json.nota: ${ed.nota}`);
 });
 
 test('P2: CITATION.cff e .zenodo.json existem e batem com a edição', () => {
@@ -33,6 +34,7 @@ test('P2: CITATION.cff e .zenodo.json existem e batem com a edição', () => {
 test('P2: erratas com data, PR, tipo conhecido e texto sem conversa de processo', () => {
   const e = json('src/data/erratas.json');
   assert.ok(e.politica && e.politica.length > 40);
+  assert.ok(!/\b(agente|onda|lote|decis[aã]o\s+D\d+)\b/i.test(e.politica), `Conversa de processo na política da errata: ${e.politica}`);
   const tipos = new Set(['credito', 'escopo', 'licenca', 'linha', 'pertinencia', 'retirada']);
   const rede = new Set(json('src/data/rede-parana.json').cidades.map((c) => c.nome));
   for (const it of e.itens) {

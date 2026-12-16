@@ -54,6 +54,8 @@ test('Frente 04: preferências do sistema (reduced-motion e prefers-contrast), b
   assert.ok(a11yCss.includes('html.a11y-contraste .hub-ncs h1') && a11yCss.includes('html.a11y-contraste .rt-foto'), 'Alto contraste deve cobrir títulos de hubs e superfícies claras');
   assert.ok(a11yCss.includes('--linho: #000000;') && a11yCss.includes('html.a11y-contraste .retrato .rt-capa') && a11yCss.includes('html.a11y-contraste .rt-proximo'), 'Alto contraste deve manter fundo escuro (#000000) em --linho, .rt-capa e .rt-proximo');
   assert.ok(a11yCss.includes("html.a11y-contraste .barra-a11y a[aria-current='page']"), 'Alto contraste deve garantir leitura da pílula ativa de idioma');
+  assert.ok(a11yCss.includes('.barra-a11y a.busca-global-item'), 'Especificidade de .barra-a11y a.busca-global-item obrigatória para vencer .barra-a11y a (#fff8eb)');
+  assert.ok(a11yCss.includes('html.a11y-contraste .barra-a11y a.busca-global-item:hover small'), 'Alto contraste deve garantir leitura de <small> no hover da busca global');
   assert.ok(a11yCss.includes('html.a11y-fonte-1') && a11yCss.includes('html.a11y-fonte-2'), 'Escalas A+/A++ ausentes');
 
   const hubCss = fs.readFileSync(path.join(root, 'src/styles/hub.css'), 'utf8');

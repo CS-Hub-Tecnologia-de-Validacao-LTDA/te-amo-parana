@@ -170,6 +170,7 @@ export function montarBuscaGlobal(): void {
       type="search"
       id="busca-global-input"
       class="busca-global-input"
+      role="combobox"
       placeholder="${escapeHtml(txt.placeholder)}"
       autocomplete="off"
       aria-expanded="false"
@@ -196,11 +197,17 @@ export function montarBuscaGlobal(): void {
     }
   };
 
+  const limparActiveDescendant = () => {
+    if (typeof input.removeAttribute === 'function') input.removeAttribute('aria-activedescendant');
+    else input.setAttribute('aria-activedescendant', '');
+  };
+
   const fechar = () => {
     renderSeq++;
     cancelarDebounce();
     painel.hidden = true;
     input.setAttribute('aria-expanded', 'false');
+    limparActiveDescendant();
     ativoIdx = -1;
   };
 
@@ -208,12 +215,18 @@ export function montarBuscaGlobal(): void {
 
   const atualizarFocoOpcao = () => {
     const links = linksAtuais();
+    let ativoId = '';
     links.forEach((a, i) => {
       const sel = i === ativoIdx;
       a.setAttribute('aria-selected', String(sel));
       a.classList.toggle('is-focado', sel);
-      if (sel) a.scrollIntoView({ block: 'nearest' });
+      if (sel) {
+        if (a.id) ativoId = a.id;
+        a.scrollIntoView({ block: 'nearest' });
+      }
     });
+    if (ativoId) input.setAttribute('aria-activedescendant', ativoId);
+    else limparActiveDescendant();
   };
 
   const renderizar = async () => {
@@ -240,6 +253,8 @@ export function montarBuscaGlobal(): void {
     const noMapa = estaNoMapa();
     const { total, grupos } = buscarNoIndice(indice.itens, q, 5);
     ativoIdx = -1;
+    limparActiveDescendant();
+    let optSeq = 0;
 
     if (total === 0) {
       const sugestoes = sugerirMunicipiosProximos(indice.municipios || [], q, 3);
@@ -247,13 +262,13 @@ export function montarBuscaGlobal(): void {
       painel.innerHTML = `
         <div class="busca-global-vazio">
           <p>${escapeHtml(txt.nadaPara)} <strong>${escapeHtml(q)}</strong>.</p>
-          <p><a role="option" aria-selected="false" href="${BASE}/?cidade=">${escapeHtml(txt.abrirMinhaCidade)}</a></p>
+          <p><a id="busca-global-opt-${optSeq++}" role="option" aria-selected="false" href="${BASE}/?cidade=">${escapeHtml(txt.abrirMinhaCidade)}</a></p>
           ${
             sugestoes.length
               ? `<p class="busca-global-sugestoes">${escapeHtml(txt.voceQuisDizer)} ${sugestoes
                   .map(
                     (s) =>
-                      `<a role="option" aria-selected="false" href="${BASE}/?cidade=${s.id}">${escapeHtml(s.nome)}</a>`,
+                      `<a id="busca-global-opt-${optSeq++}" role="option" aria-selected="false" href="${BASE}/?cidade=${s.id}">${escapeHtml(s.nome)}</a>`,
                   )
                   .join(' · ')}</p>`
               : ''
@@ -278,7 +293,7 @@ export function montarBuscaGlobal(): void {
                       ? DEFINICAO_PESQUISA_REGIONAL_ES
                       : DEFINICAO_PESQUISA_REGIONAL
                   : '';
-                return `<a role="option" aria-selected="false" class="busca-global-item" href="${escapeHtml(href)}"${tituloRegional ? ` title="${escapeHtml(tituloRegional)}"` : ''}>
+                return `<a id="busca-global-opt-${optSeq++}" role="option" aria-selected="false" class="busca-global-item" href="${escapeHtml(href)}"${tituloRegional ? ` title="${escapeHtml(tituloRegional)}"` : ''}>
                   <strong>${escapeHtml(it.titulo)}</strong>
                   ${it.cidade ? `<small>${escapeHtml(it.cidade)}</small>` : ''}
                 </a>`;

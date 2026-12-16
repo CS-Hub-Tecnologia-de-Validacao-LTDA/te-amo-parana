@@ -336,19 +336,25 @@ html.a11y-contraste :focus-visible {
   border-top: 0;
 }
 
+.barra-a11y a.busca-global-item,
 .busca-global-item {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
   gap: 0.1rem;
   padding: 0.45rem 0.8rem;
+  background: transparent;
   color: #241914;
   text-decoration: none;
   border: 0;
+  border-radius: 0;
   min-height: 40px;
 }
 
 .busca-global-item strong {
   font: 600 0.9rem/1.3 system-ui, sans-serif;
+  color: inherit;
 }
 
 .busca-global-item small {
@@ -356,18 +362,25 @@ html.a11y-contraste :focus-visible {
   color: #56473d;
 }
 
+.barra-a11y a.busca-global-item:hover,
+.barra-a11y a.busca-global-item.is-focado,
 .busca-global-item:hover,
 .busca-global-item.is-focado {
   background: #e5f1eb;
   color: #0b2c25;
+  text-decoration: none;
 }
 
 .busca-global-vazio {
   padding: 0.75rem 0.85rem;
   font: 500 0.88rem/1.45 system-ui, sans-serif;
+  color: #241914;
 }
 
+.barra-a11y .busca-global-vazio a,
 .busca-global-vazio a {
+  display: inline;
+  background: transparent;
   color: #134430;
   border: 0;
   padding: 0;
@@ -381,13 +394,23 @@ html.a11y-contraste .busca-global-painel {
   border: 2px solid #ffff00 !important;
 }
 
+html.a11y-contraste .barra-a11y a.busca-global-item,
 html.a11y-contraste .busca-global-item,
-html.a11y-contraste .busca-global-item small {
+html.a11y-contraste .busca-global-item small,
+html.a11y-contraste .busca-global-vazio,
+html.a11y-contraste .barra-a11y .busca-global-vazio a {
+  background: transparent !important;
   color: #ffffff !important;
 }
 
+html.a11y-contraste .barra-a11y a.busca-global-item:hover,
+html.a11y-contraste .barra-a11y a.busca-global-item:hover small,
+html.a11y-contraste .barra-a11y a.busca-global-item.is-focado,
+html.a11y-contraste .barra-a11y a.busca-global-item.is-focado small,
 html.a11y-contraste .busca-global-item:hover,
-html.a11y-contraste .busca-global-item.is-focado {
+html.a11y-contraste .busca-global-item:hover small,
+html.a11y-contraste .busca-global-item.is-focado,
+html.a11y-contraste .busca-global-item.is-focado small {
   background: #ffff00 !important;
   color: #000000 !important;
 }
