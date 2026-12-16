@@ -1,0 +1,54 @@
+name: Checagem ao vivo em produção (ncs.org.br e pages.dev)
+
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: smoke-producao
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Conferir HTTP 200, indexabilidade em ncs.org.br e isolamento de pages.dev
+        run: |
+          node - <<'EOF'
+          const assert = require('node:assert/strict');
+          const v = Date.now();
+          const rotas = [
+            '/',
+            '/cidade/curitiba/',
+            '/escola/',
+            '/como-citar/',
+            '/errata/',
+            '/dados/',
+            '/en/lugar/foz-cataratas-iguacu/',
+          ];
+
+          (async () => {
+            for (const r of rotas) {
+              const url = `https://ncs.org.br/te-amo-parana${r}?v=${v}`;
+              const resp = await fetch(url, { redirect: 'follow' });
+              assert.equal(resp.status, 200, `Esperado HTTP 200 em ${url}, obtido ${resp.status}`);
+              const robots = resp.headers.get('x-robots-tag') || '';
+              assert.ok(!/noindex/i.test(robots), `X-Robots-Tag noindex vazou em produção (${url}): ${robots}`);
+              const html = await resp.text();
+              assert.ok(html.includes('Te Amo Paraná'), `Conteúdo inesperado em ${url}`);
+              console.log(`OK 200 ${url} (x-robots-tag="${robots || 'ausente'}")`);
+            }
+
+            const prev = await fetch(`https://te-amo-parana.pages.dev/?v=${v}`, { redirect: 'manual' });
+            const prevRobots = prev.headers.get('x-robots-tag') || '';
+            assert.ok(/noindex/i.test(prevRobots), `Preview pages.dev deve enviar X-Robots-Tag noindex (obtido: "${prevRobots}")`);
+            console.log(`OK preview isolado: te-amo-parana.pages.dev -> x-robots-tag="${prevRobots}"`);
+          })().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          EOF

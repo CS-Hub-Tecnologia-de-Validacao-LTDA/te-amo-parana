@@ -35,10 +35,12 @@ export function normalizarUrlBasica(u) {
 }
 
 const RE_AREA_TECNICA_CNPQ =
-  /\b(sorologia|cisticercose|leishmaniose|dengue|covid|sa[uú]de\s+p[uú]blica|hospital|cl[ií]nic[oa]|epidemiol|zoonos|parasit|bact[eé]r|v[ií]rus|farmac|odontol|enfermag|nutri[çc][aã]o|fisioterap|veterin[aá]r|zootecn|agronom|cultivar|soja|milho|trigo|bovino|su[ií]no|leiteir|pimenta|geleia|lima\s+[aá]cida|citros|pomar|solos?|declividade|eros[aã]o|aduba[çc][aã]o|herbicida|praga|fertili|engenharia|concreto|paviment|esgoto|res[ií]duos?|efluente|qualidade\s+da\s+[aá]gua|f[ií]sico-qu[ií]mic|sensoriamento\s+remoto|geoprocessamento|ictiofauna|avifauna|mastofauna|fitossociol|flor[ií]stic|entomol|alimentos|latic[ií]nio|silvicult|eucalipto|pinus|pastagem|cana-de-a[çc][uú]car|defesa\s+civil|or[çc]amento\s+p[uú]blico|gest[aã]o\s+fiscal|\bsuas\b|assist[êe]ncia\s+social)\b/i;
+  /(?:\b(?:sorologia|cisticercose|leishmaniose|dengue|covid|sa[uú]de\s+p[uú]blica|hospital|cl[ií]nic[oa]|nutri[çc][aã]o|cultivar(?:es)?|soja|milho|trigo|bovino|su[ií]no|pimenta|geleia|lima\s+[aá]cida|citros|pomar|solos?|declividade|eros[aã]o|aduba[çc][aã]o|herbicida|praga|engenharia|concreto|esgoto|res[ií]duos?|efluente|qualidade\s+da\s+[aá]gua|sensoriamento\s+remoto|geoprocessamento|ictiofauna|avifauna|mastofauna|alimentos|latic[ií]nio|eucalipto|pinus|pastagem|cana-de-a[çc][uú]car|defesa\s+civil|or[çc]amento\s+p[uú]blico|gest[aã]o\s+fiscal|assist[êe]ncia\s+social)\b|\b(?:epidemiol|zoonos|parasit|helmin|bact[eé]r|v[ií]rus|farm[aá]c|medicament|odontol|enfermag|fisioterap|veterin[aá]r|zootecn|agronom|leiteir|fertili|paviment|f[ií]sico-?qu[ií]mic|fitossociol|flor[ií]stic|entomol|silvicult))/i;
+const RE_SUAS_SIGLA = /\bSUAS\b/;
 
 export function pareceAreaTecnicaCnpq(w) {
-  return RE_AREA_TECNICA_CNPQ.test(`${w?.cr || ''} ${w?.pt || ''} ${w?.tx || ''}`);
+  const texto = `${w?.cr || ''} ${w?.pt || ''} ${w?.tx || ''}`;
+  return RE_AREA_TECNICA_CNPQ.test(texto) || RE_SUAS_SIGLA.test(texto);
 }
 
 export function abreComIbge(texto) {
@@ -525,6 +527,7 @@ export function executarConferenciaQualidade({
       `| Vínculos obra×cidade em \`eixos-escola.json\` | **${resumo.vinculos}** (${resumo.vinculosRecorte} em recortes regionais) |`,
       `| Municípios principais com < 2 trabalhos \`pronto\` (qualquer \`tipo\`) | **${resumo.cidadesPrincipaisMenosDe2TrabalhosPronto}** |`,
       `| Municípios principais com só 1 \`pesquisa\` \`pronto\` (qualquer escopo / sem reserva regional) | **${resumo.cidadesPrincipaisUmaPesquisa}** (**${resumo.cidadesFinasSemReservaRegional}** sem reserva) |`,
+      `| Cidades da rede cuja primeira referência de aula não é \`tipo=pesquisa\` (\`cidadesAulaNaoPesquisa\`) | **${resumo.cidadesAulaNaoPesquisa}** |`,
       `| Cidades principais com ≤ 1 trabalho \`pronto\` próprio não-IBGE (Lista 01 / \`cidades-uma-pesquisa.csv\`) | **${resumo.cidadesFinas}** (**${resumo.cidadesPrincipaisUmaPesquisaPropria}** por \`tipo=pesquisa\`) |`,
       `| Principais com só 1 \`pesquisa\` própria \`pertinencia: lugar\` (\`09-principais-uma-pesquisa-lugar.csv\`; 1/2/3/4/5+) | **${resumo.principaisUmaPesquisaLugar}** (${resumo.principaisPorPesquisasLugar[1]} / ${resumo.principaisPorPesquisasLugar[2]} / ${resumo.principaisPorPesquisasLugar[3]} / ${resumo.principaisPorPesquisasLugar[4]} / ${resumo.principaisPorPesquisasLugar['5+']}) |`,
       `| Candidatos técnicos para triagem de pertinência D13 (\`pertinencia-candidatos.csv\`) | **${resumo.pertinenciaCandidatos}** vínculos (**${resumo.pertinenciaCandidatosFinas}** cidades finas; ${resumo.pertinenciaPendentes} sem \`pertinencia\`) |`,

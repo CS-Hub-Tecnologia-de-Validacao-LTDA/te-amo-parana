@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Conferir leitura de 5 fichas para T2.6-T2.10 e T4.5-T4.9
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
@@ -33,7 +35,7 @@ jobs:
           const base = 'trabalho/qualidade';
           const achados = [];
           if (existsSync(base)) {
-            for (const dia of readdirSync(base)) {
+            for (const dia of readdirSync(base).sort()) {
               const f = `${base}/${dia}/leitura-claude-${tarefa}.csv`;
               if (existsSync(f)) achados.push(f);
             }
@@ -43,21 +45,30 @@ jobs:
             process.exit(1);
           }
           const linhas = readFileSync(achados[achados.length - 1], 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim());
-          const cab = linhas[0].split(',');
+          const cab = linhas[0].split(',').map((c) => c.trim());
           const iv = cab.indexOf('veredito');
+          const ic = cab.indexOf('cidade');
+          const it = cab.indexOf('titulo');
           if (iv === -1) {
             console.error('::error::O CSV de leitura não tem a coluna veredito.');
             process.exit(1);
           }
-          const vereditos = linhas.slice(1).map((l) => {
-            const cols = l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((c) => c.replace(/,$/, '').replace(/^"|"$/g, ''));
-            return cols[iv];
-          });
-          const confere = vereditos.filter((v) => v === 'confere').length;
-          const ruins = vereditos.filter((v) => v === 'corrigir' || v === 'retirar').length;
+          const parseCols = (l) => (l.match(/("([^"]|"")*"|[^,]*)(,|$)/g) || []).map((c) => c.replace(/,$/, '').replace(/^"|"$/g, '').trim());
+          const registros = linhas.slice(1).map((l) => parseCols(l));
+          const unicosConfere = new Set();
+          let ruins = 0;
+          for (const cols of registros) {
+            const v = cols[iv];
+            if (v === 'corrigir' || v === 'retirar') ruins++;
+            if (v === 'confere') {
+              const chave = ic >= 0 && it >= 0 ? `${cols[ic]}||${cols[it]}` : cols.join('||');
+              unicosConfere.add(chave);
+            }
+          }
+          const confere = unicosConfere.size;
           if (ruins > 0 || confere < 5) {
-            console.error(`::error::Leitura da ${tarefa.toUpperCase()}: ${confere} confere, ${ruins} com erro. O lote só mescla com 5 confere e nenhum erro (regra 25).`);
+            console.error(`::error::Leitura da ${tarefa.toUpperCase()}: ${confere} fichas únicas confere, ${ruins} com erro. O lote só mescla com 5 fichas distintas confere e nenhum erro (regra 25).`);
             process.exit(1);
           }
-          console.log(`Leitura da ${tarefa.toUpperCase()} registrada: ${confere} fichas confere.`);
+          console.log(`Leitura da ${tarefa.toUpperCase()} registrada: ${confere} fichas distintas confere.`);
           EOF2

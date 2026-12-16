@@ -142,3 +142,28 @@ test('Lapidação PR-L6: 100% das <img> em todo dist/**/*.html declaram width e 
   assert.ok(totalImgs >= 1000, `Esperadas >= 1000 tags <img> em dist/, encontradas ${totalImgs}`);
   assert.equal(semDimensao.length, 0, `Encontradas ${semDimensao.length} <img> sem width/height:\n${semDimensao.slice(0, 10).join('\n')}`);
 });
+
+test('Lapidação PR-L9: public/_headers cobre 100% dos diretórios de topo de dist/, sem X-Robots-Tag global, e respeita tetos por família de bundle', () => {
+  const headers = readFileSync('public/_headers', 'utf8');
+  assert.ok(!/X-Robots-Tag/i.test(headers), 'public/_headers nunca deve conter X-Robots-Tag global (isolado em functions/_middleware.js)');
+  const dirsTopo = readdirSync('dist', { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name);
+  for (const d of dirsTopo) {
+    const coberto = headers.includes(`/${d}/*`) || headers.includes(`/${d}/`);
+    assert.ok(coberto, `Diretório dist/${d}/ sem regra explícita de Cache-Control em public/_headers`);
+  }
+
+  // Tetos por família de chunk (prevenção de regressão de escala)
+  const htmlCapa = readFileSync('dist/index.html', 'utf8');
+  const cssCapa = [...htmlCapa.matchAll(/href="[^"]*\/assets\/([^"]+\.css)"/g)].map((m) => m[1]);
+  let somaCssGz = 0;
+  for (const arq of cssCapa) somaCssGz += gzipSync(readFileSync(`dist/assets/${arq}`)).length;
+  assert.ok(somaCssGz <= 25 * 1024, `CSS inicial da capa passou de 25 KB gz (${(somaCssGz / 1024).toFixed(1)} KB)`);
+
+  const assets = readdirSync('dist/assets');
+  const maplibre = assets.find((a) => /^maplibre-.*\.js$/.test(a));
+  assert.ok(maplibre, 'Chunk maplibre ausente em dist/assets');
+  const mlGz = gzipSync(readFileSync(`dist/assets/${maplibre}`)).length;
+  assert.ok(mlGz <= 320 * 1024, `Chunk maplibre passou de 320 KB gz (${(mlGz / 1024).toFixed(1)} KB)`);
+});
