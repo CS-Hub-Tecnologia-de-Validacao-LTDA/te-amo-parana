@@ -35,8 +35,10 @@
 .hub-ncs .hub-nav-seq a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline}
 .hub-ncs .hub-rodape{margin-top:2.5rem;padding-top:1.5rem;border-top:2px solid var(--capa);font:500 .86rem/1.6 system-ui,sans-serif;display:grid;gap:.75rem}
 .hub-ncs .hub-rodape a{text-decoration:underline}
-.hub-ncs .hub-rodape-links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
-.hub-ncs .hub-rodape-links a{min-height:44px;display:inline-flex;align-items:center}
+.hub-ncs .hub-rodape-links,.hub-ncs .hub-links-conteudo{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+.hub-ncs .hub-rodape-links a,.hub-ncs .hub-links-conteudo a{min-height:44px;display:inline-flex;align-items:center}
+.hub-ncs .hub-mais-refs,.hub-ncs .hub-seq-nivel{margin:1rem 0 1.4rem;border-top:1px dashed #16443a55;padding-top:.8rem}
+.hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary{cursor:pointer;font:600 .98rem/1.4 system-ui,sans-serif;color:var(--capa);min-height:44px;display:flex;align-items:center}
 .hub-ncs .hub-impressao-rodape{display:none}
 .hub-ncs .hub-filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem;margin:1rem 0 1.25rem;padding:1rem;background:var(--bg-suave,#f6f1e7);border:1px solid var(--borda,#c9bba5);border-radius:6px}
 .hub-ncs .hub-filtros label{display:flex;flex-direction:column;gap:.25rem;font-size:.875rem;font-weight:600}
@@ -46,7 +48,10 @@
 @media(max-width:760px){.hub-ncs .hub-diptico{grid-template-columns:1fr}}
 @media print{
   .hub-ncs{padding:0;color:#000}
-  .hub-ncs .hub-topo,.hub-ncs .hub-acoes,.hub-ncs .hub-nav-seq,.hub-ncs .hub-rodape-links{display:none!important}
+  .hub-ncs .hub-topo,.hub-ncs .hub-acoes,.hub-ncs .hub-nav-seq,.hub-ncs .hub-rodape-links,.hub-ncs .hub-somente-tela{display:none!important}
+  .hub-ncs .hub-links-conteudo{gap:2mm 4mm}
+  .hub-ncs .hub-links-conteudo a{min-height:auto;font-size:10pt;color:#000;text-decoration:none}
+  .hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary{font-size:10pt;color:#000;min-height:auto}
   .hub-ncs .hub-cabeca{padding:0 0 4mm;margin-bottom:4mm}
   .hub-ncs h1{font-size:20pt;color:#000}
   .hub-ncs h2{font-size:14pt;color:#000;margin:4mm 0 2mm}

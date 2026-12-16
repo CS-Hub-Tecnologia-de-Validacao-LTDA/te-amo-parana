@@ -204,9 +204,9 @@ test('13b (guarda 4): proíbe "fps" sem medição em texto público e nota caduc
 test('13b (guarda 5): frase única de pesquisa regional e soma totalCidadesRede nos componentes e geradores', () => {
   const rede = lerJson('src/data/rede-parana.json');
   assert.equal(totalCidadesRede(rede.resumo), rede.cidades.length);
-  assert.ok(DEFINICAO_PESQUISA_REGIONAL.includes('mínimo de duas pesquisas próprias'));
-  assert.ok(DEFINICAO_PESQUISA_REGIONAL_EN.includes('two dedicated studies'));
-  assert.ok(DEFINICAO_PESQUISA_REGIONAL_ES.includes('dos estudios propios'));
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL.includes('base mínima de estudos próprios'));
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL_EN.includes('minimum base of dedicated local studies'));
+  assert.ok(DEFINICAO_PESQUISA_REGIONAL_ES.includes('base mínima de estudios propios'));
 
   const comtur = fs.readFileSync(path.join(root, 'src/components/PortfolioComturModal.ts'), 'utf8');
   assert.ok(!comtur.includes('cidadesCatalogadas - 1'), 'Bug off-by-one cidadesCatalogadas - 1 não pode voltar');

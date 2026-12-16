@@ -108,14 +108,18 @@ test('catálogo do Paraná v2.2 possui 335 atrativos nos 9 eixos territoriais (c
       assert.equal(a.comercial, true, `Lugar com Consumo local deve ter comercial=true: ${a.id}`);
     }
 
-    assert.ok(Array.isArray(a.coords) && a.coords.length === 2, `Coords inválidas em ${a.id}`);
-    const [lng, lat] = a.coords;
-    assert.ok(lng >= -55.6 && lng <= -47.3, `Longitude fora do Paraná em ${a.id}: ${lng}`);
-    assert.ok(lat >= -27.4 && lat <= -21.8, `Latitude fora do Paraná em ${a.id}: ${lat}`);
+    if (a.modoLeitura) {
+      assert.ok(!('coords' in a), `Regra 7: registro modoLeitura não deve armazenar coords em src/data/atrativos.json (${a.id})`);
+    } else {
+      assert.ok(Array.isArray(a.coords) && a.coords.length === 2, `Coords inválidas em ${a.id}`);
+      const [lng, lat] = a.coords;
+      assert.ok(lng >= -55.6 && lng <= -47.3, `Longitude fora do Paraná em ${a.id}: ${lng}`);
+      assert.ok(lat >= -27.4 && lat <= -21.8, `Latitude fora do Paraná em ${a.id}: ${lat}`);
 
-    const ck = `${lng.toFixed(4)},${lat.toFixed(4)}`;
-    assert.ok(!coordsSeen.has(ck), `Coordenada duplicada em ${a.id}: ${ck}`);
-    coordsSeen.add(ck);
+      const ck = `${lng.toFixed(4)},${lat.toFixed(4)}`;
+      assert.ok(!coordsSeen.has(ck), `Coordenada duplicada em ${a.id}: ${ck}`);
+      coordsSeen.add(ck);
+    }
 
     assert.ok(a.resumo.length >= 40, `Resumo curto demais em ${a.id}`);
     assert.ok(a.horarios.length >= 6, `Horário ausente em ${a.id}`);
@@ -240,6 +244,13 @@ test('100% das 171 fotos e 171 miniaturas existem em disco, possuem TASL limpo, 
     for (const extra of a.fotosExtras || []) {
       assert.ok(idsFoto.has(extra), `fotoExtra inexistente em ${a.id}: ${extra}`);
     }
+  }
+
+  // Variantes responsivas (srcset) usadas diretamente na capa (index.html)
+  const htmlCapa = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const m of htmlCapa.matchAll(/\/fotos\/([\w.-]+\.webp)/g)) {
+    assert.ok(fs.existsSync(path.join(root, 'public/fotos', m[1])), `Variante da capa ausente em disco: ${m[1]}`);
+    arquivosReferenciados.add(m[1]);
   }
 
   for (const entry of fs.readdirSync(path.join(root, 'public/fotos'), { withFileTypes: true })) {
@@ -394,7 +405,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
 
   const cerrado = porId.get('cmr-estacao-cerrado');
   const cerradoDet = atrativosDetalhes['cmr-estacao-cerrado'];
-  assert.ok(cerrado?.modoLeitura === true && cerrado.coords[1] > -24.05 && /R[ée]/i.test(JSON.stringify(cerradoDet.fontes)), 'Estação do Cerrado em Campo Mourão urbano + Ré et al. (2022) + modoLeitura');
+  assert.ok(cerrado?.modoLeitura === true && !('coords' in cerrado) && /R[ée]/i.test(JSON.stringify(cerradoDet.fontes)), 'Estação do Cerrado em Campo Mourão urbano + Ré et al. (2022) + modoLeitura sem coords');
 
   const clubePgDet = atrativosDetalhes['pg-clube-13-de-maio'];
   assert.ok(clubePgDet && !/alfabetiza[çc][ãa]o|NUREGS|co-curadoria/i.test(JSON.stringify(clubePgDet)), 'Clube 13 de Maio PG corrigido (Rodada 3)');
@@ -576,7 +587,8 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(!mainTs.includes("id: 'acessivel'"), 'Filtro Acessível removido até existir fonte por lugar');
 
   const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
-  assert.ok(fichaTs.includes("import('../data/ficha-estudos.json')"), 'FichaAtrativo deve importar apenas ficha-estudos.json (não EscolaEixosModal)');
+  assert.ok(fichaTs.includes("from '../data/eixosLazy'"), 'FichaAtrativo deve consumir /dados/eixos/eixo-{n}.json via eixosLazy (sem chunk monolítico ficha-estudos)');
+  assert.ok(!fichaTs.includes("import('../data/ficha-estudos.json')"), 'FichaAtrativo não deve importar ficha-estudos.json monolítico');
   assert.ok(!fichaTs.includes("import('./EscolaEixosModal')"), 'FichaAtrativo não deve puxar EscolaEixosModal + modais.css');
 
   const mapaTs = lerTexto('src/components/MapaInterativo.ts');
@@ -592,7 +604,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
 
   const headers = lerTexto('public/_headers');
   assert.ok(headers.includes('Content-Security-Policy:'), 'CSP ausente em public/_headers');
-  assert.ok(headers.includes('no-cache, no-store, must-revalidate'), 'HTML raiz não deve ser cacheado entre deploys');
+  assert.ok(headers.includes('public, max-age=0, must-revalidate') && !headers.includes('no-store'), 'HTML raiz deve revalidar entre deploys sem no-store (preserva bfcache)');
   assert.ok(headers.includes("form-action 'self'"), 'CSP deve conter form-action self');
   assert.ok(headers.includes('https://thumb.wikimedia.org') && headers.includes('https://upload.wikimedia.org'), 'CSP deve autorizar apenas domínios abertos validados de mídia 360°');
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');

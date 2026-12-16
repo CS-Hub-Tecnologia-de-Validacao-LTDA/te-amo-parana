@@ -31,6 +31,14 @@ import {
   rodapeInstitucionalHtml,
 } from './seo-jsonld.mjs';
 
+function linkSeguro(u) {
+  return (
+    typeof u === 'string' &&
+    /^https:\/\/[^/\s]/.test(u) &&
+    !/^https:\/\/(?:[^/]+\.)?parana\.pr\.gov\.br(?:\/|$)/i.test(u)
+  );
+}
+
 function cssHub() {
   const conteudo = readFileSync('src/styles/hub.css', 'utf8');
   const caminho = '/assets/hub-' + createHash('sha256').update(conteudo).digest('hex').slice(0, 12) + '.css';
@@ -174,7 +182,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       : descBase;
 
     const papelLabel = regional
-      ? 'Pesquisa regional (2º nível)'
+      ? 'Pesquisa regional'
       : temVisita
         ? 'Mapa e pesquisas'
         : locaisCidade.length > 0
@@ -192,21 +200,35 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         </section>`
       : '';
 
+    const estudosPendentes = estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao');
+    const renderItemPub = (it) => `<li>
+              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}</strong>
+              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
+            </li>`;
+    const renderItemPend = (it) => `<li>
+              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})${it.nc ? ' · Uso não comercial' : ''}</strong>
+              <span>${h(it.cr)}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
+            </li>`;
+    const extrasPub = estudosPublicaveis.slice(12);
+    const extrasPend = estudosPendentes.slice(8);
+    const totalOcultos = extrasPub.length + extrasPend.length;
+
     const blocoEstudos = estudos.length
       ? `<section aria-label="Acervo educativo de ${h(cid.nome)}">
-          <h2>Acervo de referências e leitura escolar (${estudos.length} referências)</h2>
+          <h2>Acervo de referências e leitura escolar (${estudos.length} ${estudos.length === 1 ? 'referência' : 'referências'})</h2>
           <p>Seleção catalogada para uso exclusivamente educativo e não comercial, sem venda, anúncio ou patrocinador. Itens em conferência exibem apenas a referência bibliográfica até a conclusão da leitura.</p>
           <ul class="hub-lista">
-            ${estudosPublicaveis.slice(0, 12).map(it => `<li>
-              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}</strong>
-              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
-            </li>`).join('')}
-            ${estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao').slice(0, 8).map(it => `<li>
-              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})</strong>
-              <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
-            </li>`).join('')}
+            ${estudosPublicaveis.slice(0, 12).map(renderItemPub).join('')}
+            ${estudosPendentes.slice(0, 8).map(renderItemPend).join('')}
           </ul>
-          ${ibge ? `<p><a class="hub-btn-sec" href="${BASE}/?cidade=${ibge}">Ver todas as ${estudos.length} referências no módulo escolar →</a></p>` : ''}
+          ${totalOcultos > 0 ? `<details class="hub-mais-refs" data-todas-referencias>
+            <summary>Ver mais ${totalOcultos} ${totalOcultos === 1 ? 'referência' : 'referências'} de ${h(cid.nome)} (total: ${estudos.length})</summary>
+            <ul class="hub-lista">
+              ${extrasPub.map(renderItemPub).join('')}
+              ${extrasPend.map(renderItemPend).join('')}
+            </ul>
+          </details>` : ''}
+          <p class="hub-somente-tela"><a class="hub-btn-sec" href="${BASE}/escola/">Abrir módulo escolar e acervo estadual →</a></p>
         </section>`
       : '';
 
@@ -215,11 +237,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
-        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'registro em modo leitura' : 'registros em modo leitura'}${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `São ${locaisCidade.length} ${locaisCidade.length === 1 ? 'lugar registrado' : 'lugares registrados'} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS.`}</p>
-        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
+        <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `${locaisCidade.length === 1 ? 'Há 1 registro em modo leitura' : `São ${locaisCidade.length} registros em modo leitura`}${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `${locaisCidade.length === 1 ? 'Há 1 lugar registrado' : `São ${locaisCidade.length} lugares registrados`} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS.`}</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${linkSeguro(nreInfo?.url) ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
-          ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
+          <a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>
           <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
           <button type="button" class="hub-btn-sec" data-imprimir-cidade>Imprimir ou salvar PDF</button>
           <a class="hub-btn-sec" data-sugerir-correcao href="${h(urlSugerirCorrecaoCidade(cid.nome))}">Sugerir correção</a>
@@ -233,7 +255,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>` : ''}
       ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
         <h2>Linhas temáticas em destaque</h2>
-        <div class="hub-rodape-links">
+        <div class="hub-links-conteudo">
           ${linhasPrincipais.map(({ nomeLinha, qtd }) => `<a href="${BASE}/eixo/${h(reg.id)}/">${h(nomeLinha)} (${qtd})</a>`).join('')}
         </div>
       </section>` : ''}
@@ -241,7 +263,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Para levar a turma</h2>
         <ul class="hub-lista">
           ${lugarTurma ? `<li><strong>Lugar em destaque</strong><span><a href="${BASE}/lugar/${h(lugarTurma.id)}/">${h(lugarTurma.nome)}</a>${lugarTurma.modoLeitura ? ' (somente leitura e pesquisa)' : ''}</span></li>` : ''}
-          ${estudoTurma ? `<li data-estudo-turma data-estudo-turma-tipo="${h(estudoTurma.tipo || '')}"${estudoTurma.u ? ` data-estudo-turma-url="${h(estudoTurma.u)}"` : ''}><strong>${h(rotuloEstudoTurma)}</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
+          ${estudoTurma ? `<li data-estudo-turma data-estudo-turma-tipo="${h(estudoTurma.tipo || '')}"${linkSeguro(estudoTurma.u) ? ` data-estudo-turma-url="${h(estudoTurma.u)}"` : ''}><strong>${h(rotuloEstudoTurma)}</strong><span>${h(estudoTurma.cr)}${linkSeguro(estudoTurma.u) ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
           ${perguntaTurma ? `<li><strong>Pergunta de estudo</strong><span>${h(perguntaTurma)}</span></li>` : ''}
         </ul>
       </section>` : ''}
@@ -262,13 +284,13 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Festas da cidade (${fc.length})</h2>
         <p>Festas fixas anuais com fonte oficial. Confira a data deste ano no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener noreferrer">calendário oficial da Secretaria de Turismo do Paraná ↗</a>.</p>
         <ul class="hub-lista">
-          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)} <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>${f.pesquisa?.u ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span></li>`).join('')}
+          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)}${linkSeguro(f.fonte?.url) ? ` <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>` : ''}${linkSeguro(f.pesquisa?.u) ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span></li>`).join('')}
         </ul>
-        <p><a class="hub-btn-sec" href="${BASE}/festas/">Ver calendário estadual completo de festas →</a></p>
+        <p class="hub-somente-tela"><a class="hub-btn-sec" href="${BASE}/festas/">Ver calendário estadual completo de festas →</a></p>
       </section>`;
       })()}
       ${blocoEstudos}
-      ${vizinhasTerritorio.length ? `<section aria-label="Outras cidades no território ${h(cid.territorio)}">
+      ${vizinhasTerritorio.length ? `<section class="hub-somente-tela" aria-label="Outras cidades no território ${h(cid.territorio)}">
         <h2>Outras cidades em ${h(cid.territorio)}</h2>
         <div class="hub-rodape-links">
           ${vizinhasTerritorio.slice(0, 16).map(v => `<a href="${BASE}/cidade/${h(cidadeSlug(v.nome))}/">${h(v.nome)}</a>`).join('')}
@@ -276,7 +298,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         </div>
       </section>` : ''}
       <section class="hub-impressao-rodape" data-qr-cidade aria-label="Versão para impressão e código QR">
-        ${perguntaCidade ? `<p class="hub-aviso"><strong>Pergunta de estudo para a turma:</strong> ${h(perguntaCidade)}</p>` : ''}
+        ${!perguntaTurma && perguntaCidade ? `<p class="hub-aviso"><strong>Pergunta de estudo para a turma:</strong> ${h(perguntaCidade)}</p>` : ''}
         ${temVisita ? `<div class="hub-mapa-print" data-mapa-cidade>${mapaRotaSvg(locaisCidade, { titulo: cid.nome, somenteLeitura: false, desenharLinha: false })}</div>` : ''}
         <div class="hub-qr-bloco">
           <div>
@@ -335,24 +357,36 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <a class="hub-btn-sec" href="${BASE}/escola/">Sequências didáticas dos 9 eixos</a>
         </div>
       </header>
-      ${seq ? `<section aria-label="Pergunta norteadora e abordagem escolar">
-        <h2>Em aula: pergunta norteadora</h2>
+      ${seq ? `<section data-sequencia-didatica aria-label="Pergunta norteadora e sequência didática">
+        <h2>Em aula: pergunta norteadora e sequência didática</h2>
         <p><strong>${h(seq.perguntaNorteadora)}</strong></p>
         <p>${h(seq.leisTransversais)}</p>
+        ${seq.fundamental?.passos?.length ? `<details open class="hub-seq-nivel">
+          <summary><strong>Ensino Fundamental</strong> — ${h(seq.fundamental.publico)}</summary>
+          <ol class="hub-lista">
+            ${seq.fundamental.passos.map(p => `<li><strong>${h(p.etapa)}</strong><span>${h(p.texto)}</span></li>`).join('')}
+          </ol>
+        </details>` : ''}
+        ${seq.medio?.passos?.length ? `<details class="hub-seq-nivel">
+          <summary><strong>Ensino Médio</strong> — ${h(seq.medio.publico)}</summary>
+          <ol class="hub-lista">
+            ${seq.medio.passos.map(p => `<li><strong>${h(p.etapa)}</strong><span>${h(p.texto)}</span></li>`).join('')}
+          </ol>
+        </details>` : ''}
       </section>` : ''}
       ${recortesEixo.length ? recortesEixo.map(([nomeRec, rec]) => `<section data-recorte-regional aria-label="Estudos de recorte regional: ${h(nomeRec)}">
         <h2>Estudos de recorte regional — ${h(nomeRec)} (${(rec.itens || []).length})</h2>
         <p>Referências supramunicipais organizadas à parte dos vínculos por cidade${rec.cidadesCitadas?.length ? ` (citam: ${h(rec.cidadesCitadas.join(', '))})` : ''}.</p>
         <ul class="hub-lista">
           ${(rec.itens || []).map(it => `<li>
-            <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.s !== 'pronto' ? ` (${it.s === 'conferir' ? 'em conferência' : 'complementar'})` : ''}</strong>
-            <span>${it.s === 'pronto' && it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
+            <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.s !== 'pronto' ? ` (${it.s === 'conferir' ? 'em conferência' : 'complementar'})` : ''}${it.nc ? ' · Uso não comercial' : ''}</strong>
+            <span>${it.s === 'pronto' && it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
           </li>`).join('')}
         </ul>
       </section>`).join('') : ''}
       <section aria-label="Cidades do eixo">
         <h2>Cidades deste eixo (${cidadesEixo.length})</h2>
-        <div class="hub-rodape-links">
+        <div class="hub-links-conteudo">
           ${cidadesEixo.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}</a>`).join('')}
         </div>
       </section>
@@ -360,7 +394,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Sequência de leitura do eixo (leste → oeste${semMapaEixo.length ? `, incluindo ${semMapaEixo.length} cidades de entrada pelas pesquisas` : ''})</h2>
         <p>Percurso de leitura escolar ordenado geograficamente por todas as cidades deste eixo — sem exigir visita presencial nem criar pontos no mapa para temas sensíveis.${cidadesSequenciaLeitura.some(ehCidadeRegional) ? ` ${h(DEFINICAO_PESQUISA_REGIONAL)}` : ''}</p>
         <ol class="hub-lista">
-          ${cidadesSequenciaLeitura.map((c, idx) => `<li><a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${String(idx + 1).padStart(2, '0')} · ${h(c.nome)}</a><span>${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Mapa e pesquisas' : 'Somente leitura (entrada pelas pesquisas)'} · ${h(c.territorio)}</span></li>`).join('')}
+          ${cidadesSequenciaLeitura.map((c, idx) => `<li><a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${String(idx + 1).padStart(2, '0')} · ${h(c.nome)}</a><span>${ehCidadeRegional(c) ? 'Pesquisa regional' : c.noMapa ? 'Mapa e pesquisas' : 'Somente leitura (entrada pelas pesquisas)'} · ${h(c.territorio)}</span></li>`).join('')}
         </ol>
       </section>
       ${rotasEixo.length ? `<section aria-label="Roteiros do eixo">
@@ -373,7 +407,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Lugares mapeados (${locaisEixo.length})</h2>
         <div class="hub-grid">${locaisEixo.map(a => cardLugar(a, fotoPrincipal(a), h)).join('')}</div>
       </section>
-      <section aria-label="Outros eixos do Paraná">
+      <section class="hub-somente-tela" aria-label="Outros eixos do Paraná">
         <h2>Os 9 eixos do Paraná</h2>
         <div class="hub-rodape-links">${regioes.filter(x => x.id !== r.id).map(x => `<a href="${BASE}/eixo/${h(x.id)}/">${h(x.nomeCurto)}</a>`).join('')}</div>
       </section>
@@ -417,7 +451,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </header>
       <section aria-label="Cidades da rede neste território">
         <h2>Cidades da rede em ${h(t.nome)} (${t.cidadesDaRede.length})</h2>
-        <div class="hub-rodape-links">
+        <div class="hub-links-conteudo">
           ${t.cidadesDaRede.map(nome => `<a href="${BASE}/cidade/${h(cidadeSlug(nome))}/">${h(nome)}</a>`).join('')}
         </div>
       </section>
@@ -425,7 +459,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Lugares mapeados (${locaisTerr.length})</h2>
         <div class="hub-grid">${locaisTerr.map(a => cardLugar(a, fotoPrincipal(a), h)).join('')}</div>
       </section>
-      <section aria-label="Os 18 territórios turísticos do Paraná">
+      <section class="hub-somente-tela" aria-label="Os 18 territórios turísticos do Paraná">
         <h2>Outros territórios turísticos do Paraná</h2>
         <div class="hub-rodape-links">${redeParana.territorios.filter(x => x.nome !== t.nome).map(x => `<a href="${BASE}/territorio/${h(cidadeSlug(x.nome))}/">${h(x.nome)}</a>`).join('')}</div>
       </section>
@@ -467,7 +501,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalObrasBr} referências (${totalPesquisasBr} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${totalVinculosBr} vínculos por cidade) organizadas por município — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
-          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
+          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar caderno de aulas (PDF)</a>
           <a class="hub-btn-sec" href="${BASE}/quarto-ano.pdf" download>Baixar 4º ano (PDF)</a>
         </div>
       </header>
@@ -721,14 +755,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <ul class="hub-lista">
           <li><strong>Preferências no seu navegador</strong><span>Alto contraste, tamanho de fonte, carimbos do Passaporte e estado do caderno escolar ficam salvos localmente em <code>localStorage</code>/<code>sessionStorage</code> do próprio aparelho e nunca são enviados a servidores.</span></li>
           <li><strong>Localização sob clique</strong><span>A função <em>Perto de mim</em> usa a API de geolocalização do navegador apenas quando você clica e calcula distâncias localmente no aparelho.</span></li>
-          <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap/OpenStreetMap) e as mídias abertas 360° (Wikimedia) só são requisitados quando você abre o recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
+          <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap, OpenStreetMap e visão de satélite Esri ArcGIS), as mídias abertas 360° (Wikimedia) e o envio voluntário por WhatsApp (<code>wa.me</code>) só são requisitados quando você abre ou clica no recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
           <li><strong>Proteção a crianças e adolescentes (ECA)</strong><span>Produções escolares, cartões-postais e sugestões de correção dispensam cadastro; orientamos nunca inserir nomes completos, contatos particulares ou imagens de menores.</span></li>
         </ul>
       </section>
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
         <ul class="hub-lista">
-          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${f.url ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
+          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${linkSeguro(f.url) ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
         </ul>
       </section>
       ${rodapeInstitucionalHtml()}
@@ -979,7 +1013,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const url = `${SITE_URL}/errata/`;
     const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
     const erratas = ler('erratas');
-    const rotulos = { credito: 'Crédito e autoria', escopo: 'Escopo da pesquisa', licenca: 'Licença', linha: 'Linha temática', pertinencia: 'Pertinência', retirada: 'Obra retirada' };
+    const rotulos = { credito: 'Crédito e autoria', escopo: 'Escopo da pesquisa', licenca: 'Licença', linha: 'Linha temática', pertinencia: 'Pertinência', retirada: 'Obra retirada', conteudo: 'Conteúdo e acesso' };
     const itens = [...erratas.itens].sort((a, b) => b.data.localeCompare(a.data));
     const desc = `Erratas do Te Amo Paraná: ${itens.length} correções de crédito, escopo, licença e linha temática feitas depois da publicação, com data.`;
     const html = `<main id="edicao" class="hub-ncs">
@@ -992,7 +1026,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Correções publicadas">
         <h2>Correções publicadas</h2>
         <ul class="hub-lista">
-          ${itens.map((e) => `<li><strong>${h(formatarDataBr(e.data) || e.data)} · ${h(rotulos[e.tipo] || e.tipo)}</strong><span>${h(e.texto)} <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/pull/${Number(e.pr)}" target="_blank" rel="noopener noreferrer">Mudança no repositório ↗</a></span></li>`).join('')}
+          ${itens.map((e) => `<li><strong>${h(formatarDataBr(e.data) || e.data)} · ${h(rotulos[e.tipo] || e.tipo)}</strong><span>${h(e.texto)}${e.cidades?.length ? ` <em>(${e.cidades.length === 1 ? 'Município' : 'Municípios'}: ${h(e.cidades.join(', '))}.)</em>` : ''} <a href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana/pull/${Number(e.pr)}" target="_blank" rel="noopener noreferrer">Mudança no repositório ↗</a></span></li>`).join('')}
         </ul>
       </section>
       <section aria-label="Achou um erro">

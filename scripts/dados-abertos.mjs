@@ -273,8 +273,8 @@ export function gerarDadosAbertos({ ler, outDir = 'dist', versao = new Date().to
       formato: 'text/csv',
       bytes: bytesRefsCsv,
       linhas: linhasRefs.length,
-      descricao: `Catálogo completo de ${eixosEscola.resumoContagens.vinculos} vínculos por cidade${eixosEscola.resumoContagens.vinculosRecorte ? ` + ${eixosEscola.resumoContagens.vinculosRecorte} vínculos em recortes regionais` : ''} (${eixosEscola.resumoContagens.obras} obras distintas, sendo ${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas) com nível territorial, tipo de fonte, pertinência, autoria, linha temática, escopo, URL da fonte e marcação explícita de obras não comerciais (nc).`,
-      licenca: 'CC BY 4.0 (metadados; obras nc: true preservam restrição não comercial)',
+      descricao: `Catálogo completo de ${eixosEscola.resumoContagens.vinculos} vínculos por cidade${eixosEscola.resumoContagens.vinculosRecorte ? ` + ${eixosEscola.resumoContagens.vinculosRecorte} vínculos em recortes regionais` : ''} (${eixosEscola.resumoContagens.obras} obras distintas, sendo ${eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0} pesquisas e outras fontes públicas) com nível territorial, tipo de fonte, pertinência, autoria, linha temática, escopo, URL da fonte e marcação explícita de obras de uso não comercial.`,
+      licenca: 'CC BY 4.0 (metadados; obras de uso não comercial preservam essa restrição)',
     },
   ];
 

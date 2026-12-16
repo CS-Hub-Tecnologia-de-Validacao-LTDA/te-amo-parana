@@ -80,7 +80,7 @@ export async function atlas(op) {
     const destino = outro + '/atlas/#' + la.id;
     return `<template data-par-atlas="${h(aqui.id)}">
       <div class="at-ponte">
-        <a class="at-par" href="${h(destino)}"><img src="${h(outro + '/' + la.arquivo)}" referrerpolicy="no-referrer" loading="lazy" alt="${h(la.legenda)}"/></a>
+        <a class="at-par" href="${h(destino)}"><img src="${h(outro + '/' + la.arquivo)}" width="${la.largura || 960}" height="${la.altura || 640}" referrerpolicy="no-referrer" loading="lazy" alt="${h(la.legenda)}"/></a>
         <div>
           <small>Dois olhares · ${h(aqui.cidade)} e ${h(la.cidade)}</small>
           <h2>${h(par.titulo)}</h2>
@@ -107,7 +107,7 @@ export async function atlas(op) {
         <div class="at-regua"><span class="at-contagem">${local} · ${imagens.length} fotos</span><button class="at-saltar" type="button">Ver mapa <span aria-hidden="true">↓</span></button>${controles()}</div>
         <figure>
           <button class="at-visor" id="ampliar-atlas" type="button" aria-label="Ampliar fotografia e abrir projeção">
-            <img src="${BASE}/${h(f.arquivo)}" fetchpriority="high" alt="${h(altFoto(f, lugares.get(f.espaco)))}"/>
+            <img src="${BASE}/${h(f.arquivo)}" width="${fotos.get(f.id).largura}" height="${fotos.get(f.id).altura}" fetchpriority="high" alt="${h(altFoto(f, lugares.get(f.espaco)))}"/>
             <span>${maior} Ampliar</span>
           </button>
           <figcaption>

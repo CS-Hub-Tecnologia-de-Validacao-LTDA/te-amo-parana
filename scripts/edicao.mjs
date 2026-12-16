@@ -10,7 +10,7 @@ import { gerarDadosAbertos } from './dados-abertos.mjs';
 import { carregarTraducoes, gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
 import { gerarSitemaps } from './sitemap.mjs';
-import { dividirEixosSeGrande } from './dividir-eixos.mjs';
+import { dividirDetalhesPorEixo, dividirEixosSeGrande } from './dividir-eixos.mjs';
 import { imprimir } from './gravura.mjs';
 import {
   BASE,
@@ -53,7 +53,7 @@ const ler = n => {
   }
   return cacheJson.get(n);
 };
-const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const xmlEsc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 const pagina = readFileSync('dist/index.html', 'utf8');
 const ld = pagina.includes('data-atlas="londrina"');
@@ -67,7 +67,7 @@ const traducoes = ld ? null : carregarTraducoes();
 const caminhosTraduzidos = traducoes ? traducoes.caminhosTraduzidos : new Set();
 const modelo = pagina.replace(/<main id="edicao">[\s\S]*?<\/main>/, '')
   .replace(/\s*<link rel="preload" as="image" href="\/te-amo-parana\/fotos\/pg-buraco-padre-cach-960\.webp"[^>]*\/>/, '')
-  .replace(/\s*<link rel="preload" href="\/te-amo-parana\/fontes\/caveat\.woff"[^>]*\/>/, '')
+  .replace(/\s*<link rel="preload" href="\/te-amo-parana\/fontes\/caveat(?:-latin)?\.woff2?"[^>]*\/>/, '')
   .replace('<head>', `<head>\n    <base href="${BASE}/" />`);
 const raiz = 'dist/previas';
 mkdirSync(raiz, { recursive: true });
@@ -79,6 +79,17 @@ if (caminhosTraduzidos.has('/')) {
 }
 writeFileSync('dist/index.html', capaComJsonLd);
 
+const CONCORRENCIA_PUBLICAR = 4;
+const emVoo = new Set();
+let erroPublicacao = null;
+
+async function drenarPublicacoes() {
+  while (emVoo.size > 0) {
+    await Promise.all([...emVoo]);
+  }
+  if (erroPublicacao) throw erroPublicacao;
+}
+
 async function publicar(
   tipo,
   slug,
@@ -89,6 +100,7 @@ async function publicar(
   foto,
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null, ogCompartilhada = false } = {},
 ) {
+  if (erroPublicacao) throw erroPublicacao;
   const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados', 'como-citar', 'errata'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
@@ -96,64 +108,78 @@ async function publicar(
   assert(!links.has(path), path);
   links.add(path);
   if (!noindex) indexaveis.add(path);
-  const destino = tipo + '=' + slug + (verso ? '&verso=1' : '');
-  const url = dominio + path;
-  const canon = canonicalUrl || url;
-  let arte;
-  let tipoOgImagem = 'image/jpeg';
-  if (ogCompartilhada) {
-    arte = `${dominio}/og-te-amo-parana.png?v=20261213`;
-    tipoOgImagem = 'image/png';
-  } else {
-    const imagem = await imprimir({ local, foto, serie, etiqueta, titulo: chamada });
-    assert(imagem[0] === 255 && imagem[1] === 216 && imagem.length < 1024 * 1024, path);
-    const hash = createHash('sha256').update(imagem).digest('hex').slice(0, 14);
-    writeFileSync(raiz + '/' + hash + '.jpg', imagem);
-    arte = dominio + '/previas/' + hash + '.jpg';
+  while (emVoo.size >= CONCORRENCIA_PUBLICAR) {
+    await Promise.race(emVoo);
+    if (erroPublicacao) throw erroPublicacao;
   }
-  const alt = foto ? foto.legenda + ' · ' + foto.autor + ' · ' + foto.licenca + ' · recorte' : 'Carimbo ilustrado do Te Amo ' + local + ' · ' + titulo;
-  const nome = normalizarTitulo(titulo, 'Te Amo ' + local);
-  const resumo = normalizarDescricao(descricao);
-  const campos = {
-    description: resumo, 'og:description': resumo, 'twitter:description': resumo,
-    'og:title': nome, 'twitter:title': nome, 'og:type': 'article', 'og:url': canon,
-    'og:image': arte, 'og:image:secure_url': arte, 'twitter:image': arte, 'og:image:type': tipoOgImagem,
-    'og:image:alt': alt, 'twitter:image:alt': alt,
-  };
-  let doc = modelo.replace(/<title>.*?<\/title>/, () => '<title>' + h(nome) + '</title>')
-    .replace(/<link rel="canonical" href="[^"]*"/, '<link rel="canonical" href="' + canon + '"')
-    .replace(/<link rel="alternate" hreflang="pt-BR" href="[^"]*"/, '<link rel="alternate" hreflang="pt-BR" href="' + canon + '"')
-    .replace(/<link rel="alternate" hreflang="x-default" href="[^"]*"/, '<link rel="alternate" hreflang="x-default" href="' + canon + '"')
-    .replace(/(<meta (?:property|name)="([^"]+)" content=")[^"]*"/g,
-      (tag, antes, k) => Object.hasOwn(campos, k) ? antes + h(campos[k]) + '"' : tag);
-  if (noindex) {
-    doc = doc.replace('</head>', () => `    <meta name="robots" content="noindex, follow" />\n  </head>`);
-  }
-  if (foto) doc = doc.replace('</head>', () => `    <link rel="license" href="${h(foto.licencaUrl)}" />
+  const tarefa = (async () => {
+    const destino = tipo + '=' + slug + (verso ? '&verso=1' : '');
+    const url = dominio + path;
+    const canon = canonicalUrl || url;
+    let arte;
+    let tipoOgImagem = 'image/jpeg';
+    if (ogCompartilhada) {
+      arte = `${dominio}/og-te-amo-parana.png?v=20261213`;
+      tipoOgImagem = 'image/png';
+    } else {
+      const imagem = await imprimir({ local, foto, serie, etiqueta, titulo: chamada });
+      assert(imagem[0] === 255 && imagem[1] === 216 && imagem.length < 1024 * 1024, path);
+      const hash = createHash('sha256').update(imagem).digest('hex').slice(0, 14);
+      const destOg = raiz + '/' + hash + '.jpg';
+      if (!existsSync(destOg)) writeFileSync(destOg, imagem);
+      arte = dominio + '/previas/' + hash + '.jpg';
+    }
+    const alt = foto ? foto.legenda + ' · ' + foto.autor + ' · ' + foto.licenca + ' · recorte' : 'Carimbo ilustrado do Te Amo ' + local + ' · ' + titulo;
+    const nome = normalizarTitulo(titulo, 'Te Amo ' + local);
+    const resumo = normalizarDescricao(descricao);
+    const campos = {
+      description: resumo, 'og:description': resumo, 'twitter:description': resumo,
+      'og:title': nome, 'twitter:title': nome, 'og:type': 'article', 'og:url': canon,
+      'og:image': arte, 'og:image:secure_url': arte, 'twitter:image': arte, 'og:image:type': tipoOgImagem,
+      'og:image:alt': alt, 'twitter:image:alt': alt,
+    };
+    let doc = modelo.replace(/<title>.*?<\/title>/, () => '<title>' + h(nome) + '</title>')
+      .replace(/<link rel="canonical" href="[^"]*"/, () => '<link rel="canonical" href="' + h(canon) + '"')
+      .replace(/<link rel="alternate" hreflang="pt-BR" href="[^"]*"/, () => '<link rel="alternate" hreflang="pt-BR" href="' + h(canon) + '"')
+      .replace(/<link rel="alternate" hreflang="x-default" href="[^"]*"/, () => '<link rel="alternate" hreflang="x-default" href="' + h(canon) + '"')
+      .replace(/(<meta (?:property|name)="([^"]+)" content=")[^"]*"/g,
+        (tag, antes, k) => Object.hasOwn(campos, k) ? antes + h(campos[k]) + '"' : tag);
+    if (noindex) {
+      doc = doc.replace('</head>', () => `    <meta name="robots" content="noindex, follow" />\n  </head>`);
+    }
+    if (foto) doc = doc.replace('</head>', () => `    <link rel="license" href="${h(foto.licencaUrl)}" />
     <meta name="credit" content="${h(foto.autor + ' · ' + foto.origem)}" />
   </head>`);
-  // Em todas as páginas SSG completas, removemos <base> para preservar fragmentos SVG locais (#id).
-  if (html) {
-    doc = doc.replace(`<base href="${BASE}/" />`, '').replaceAll('href="./', `href="${BASE}/`).replaceAll('src="./', `src="${BASE}/`);
-    assert(!doc.includes('<base '), 'A página SSG não deve usar <base> para preservar fragmentos SVG');
-  }
-  if (estilo) doc = doc.replace('</head>', () => `    <link rel="stylesheet" href="${h(estilo)}" />\n  </head>`);
-  if (jsonLd) doc = doc.replace('</head>', () => `    ${scriptJsonLd(jsonLd)}\n  </head>`);
-  if (html) {
-    doc = doc.replace(/<body>[\s\S]*?<\/body>/, () => '<body>' + (html.includes('id="edicao"') ? PULAR : '') + html + '</body>');
-    assert(!doc.includes('id="app"'));
-  } else {
-    doc = doc.replace('</head>', `    <meta name="destino" content="${h(destino)}" />\n  </head>`)
-      .replace('<body>', () => `<body><noscript><h1>${h(titulo)}</h1><p>${h(descricao)}</p>
-        ${foto ? `<p><img src="${BASE}/${h(foto.arquivo)}" width="310" alt="${h(foto.legenda)}"><br><a href="${h(foto.origem)}">${h(foto.autor)}</a> · <a href="${h(foto.licencaUrl)}">${h(foto.licenca)}</a></p>` : ''}
+    // Em todas as páginas SSG completas, removemos <base> para preservar fragmentos SVG locais (#id).
+    if (html) {
+      doc = doc.replace(`<base href="${BASE}/" />`, '').replaceAll('href="./', `href="${BASE}/`).replaceAll('src="./', `src="${BASE}/`);
+      assert(!doc.includes('<base '), 'A página SSG não deve usar <base> para preservar fragmentos SVG');
+    }
+    if (estilo) doc = doc.replace('</head>', () => `    <link rel="stylesheet" href="${h(estilo)}" />\n  </head>`);
+    if (jsonLd) doc = doc.replace('</head>', () => `    ${scriptJsonLd(jsonLd)}\n  </head>`);
+    if (html) {
+      doc = doc.replace(/<body>[\s\S]*?<\/body>/, () => '<body>' + (html.includes('id="edicao"') ? PULAR : '') + html + '</body>');
+      assert(!doc.includes('id="app"'));
+    } else {
+      const altFallback = foto?.largura ? Math.round(310 * (foto.altura / foto.largura)) : 207;
+      doc = doc.replace('</head>', `    <meta name="destino" content="${h(destino)}" />\n  </head>`)
+        .replace('<body>', () => `<body><noscript><h1>${h(titulo)}</h1><p>${h(descricao)}</p>
+        ${foto ? `<p><img src="${BASE}/${h(foto.arquivo)}" width="310" height="${altFallback}" alt="${h(foto.legenda)}"><br><a href="${h(foto.origem)}">${h(foto.autor)}</a> · <a href="${h(foto.licencaUrl)}">${h(foto.licenca)}</a></p>` : ''}
         <p>Ative o JavaScript para abrir o mapa. <a href="${BASE}/">Voltar à capa</a></p></noscript>`);
-  }
-  if (caminhosTraduzidos.has(path)) {
-    doc = injetarTraducaoNaPaginaPt(doc, path, dominio, BASE);
-  }
-  assert(doc.includes('property="og:image" content="' + arte + '"') && doc.includes('href="' + canon + '"') && !doc.includes('class="frontispicio"'), path);
-  mkdirSync('dist' + path, { recursive: true });
-  writeFileSync('dist' + path + 'index.html', doc);
+    }
+    if (caminhosTraduzidos.has(path)) {
+      doc = injetarTraducaoNaPaginaPt(doc, path, dominio, BASE);
+    }
+    assert(doc.includes('property="og:image" content="' + arte + '"') && doc.includes('href="' + canon + '"') && !doc.includes('class="frontispicio"'), path);
+    mkdirSync('dist' + path, { recursive: true });
+    writeFileSync('dist' + path + 'index.html', doc);
+  })();
+  const rastreada = tarefa.catch((err) => {
+    erroPublicacao ??= err;
+  }).finally(() => {
+    emVoo.delete(rastreada);
+  });
+  emVoo.add(rastreada);
 }
 
 const preparados = preparar({ ler, lugares, fotos, ld });
@@ -170,7 +196,7 @@ for (const f of fotos.values()) {
     f.legenda + ' · ' + f.autor + ' · ' + f.dataTexto,
     f.dataTexto,
     f,
-    { chamada: a.nomeCurto || a.nome, noindex: true, canonicalUrl: `${dominio}/lugar/${a.id}/` },
+    { chamada: a.nomeCurto || a.nome, noindex: true, canonicalUrl: `${dominio}/lugar/${a.id}/`, ogCompartilhada: true },
   );
 }
 
@@ -180,6 +206,7 @@ await atlas({ ler, h, fotos, lugares, publicar, ld, dominio, local });
 await passeios({ ler, h, fotos, lugares, publicar, ld, dominio, local, preparados, lastmod });
 const dadosAbertos = ld ? null : gerarDadosAbertos({ ler, outDir: 'dist' });
 await gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos, lastmod });
+await drenarPublicacoes();
 
 // Frente 05: páginas traduzidas (/en/ e /es/) — hreflang e seletor já injetados nas páginas PT durante publicar()
 let idiomasInfo = { totalGeradas: 0, caminhosTraduzidos };
@@ -301,4 +328,5 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 
 const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
 const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist', forcar: true });
-console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);
+const detalhesSplit = dividirDetalhesPorEixo({ ler, outDir: 'dist' });
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''}, detalhes divididos (${detalhesSplit.arquivos.length}) em ${local}`);

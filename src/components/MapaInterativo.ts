@@ -190,7 +190,9 @@ function calcularOffsetsTelaRoteiro(roteiroAtivo: Roteiro | null): Map<string, [
     let precisaSeparar = false;
     for (let i = 0; i < grp.length; i++) {
       for (let j = i + 1; j < grp.length; j++) {
-        if (Math.hypot(grp[i].coords[0] - grp[j].coords[0], grp[i].coords[1] - grp[j].coords[1]) < 0.2) {
+        const ci = grp[i].coords;
+        const cj = grp[j].coords;
+        if (ci && cj && Math.hypot(ci[0] - cj[0], ci[1] - cj[1]) < 0.2) {
           precisaSeparar = true;
         }
       }
@@ -262,6 +264,7 @@ export class MapaInterativo {
   private webglLostTimer: number | null = null;
   private resizeHandler: (() => void) | null = null;
   private keydownHandler: ((ev: KeyboardEvent) => void) | null = null;
+  private blurHandler: (() => void) | null = null;
   private indiceTeclado = -1;
   private ultimaCameraWebGL: { center: [number, number]; zoom: number } | null = null;
   private ultimasCoordsUsuario: [number, number] | null = null;
@@ -292,29 +295,60 @@ export class MapaInterativo {
       window.addEventListener('resize', this.resizeHandler, { passive: true });
     }
 
-    // Navegação acessível por teclado nos marcadores visíveis (Frente 04, passo 4)
+    // Navegação acessível por teclado nos marcadores visíveis com retorno visual (WCAG 2.4.7)
+    const obterIndicadorTeclado = (): HTMLDivElement => {
+      let el = document.getElementById('mapa-foco-teclado') as HTMLDivElement | null;
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'mapa-foco-teclado';
+        el.className = 'mapa-foco-teclado';
+        el.hidden = true;
+        this.container.parentElement?.appendChild(el);
+      }
+      return el;
+    };
+    const esconderIndicadorTeclado = () => {
+      const el = document.getElementById('mapa-foco-teclado');
+      if (el) el.hidden = true;
+    };
+    const anunciarFocoTeclado = (a: Atrativo, idx: number, total: number) => {
+      const texto = `${idx + 1} de ${total}: ${a.nome} (${a.cidade}) · Enter para abrir`;
+      const live = document.getElementById('mapa-live');
+      if (live) live.textContent = `${idx + 1} de ${total}: ${a.nome}, ${a.cidade}. Pressione Enter para abrir a ficha.`;
+      const ind = obterIndicadorTeclado();
+      ind.textContent = texto;
+      ind.hidden = false;
+      if (this.map && !ehModoLeitura(a) && Array.isArray(a.coords)) {
+        const reduzido = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduzido) this.map.jumpTo({ center: a.coords });
+        else this.map.easeTo({ center: a.coords, duration: 240 });
+      }
+    };
     this.keydownHandler = (ev: KeyboardEvent) => {
       if (this.usandoFallback2D || ev.target !== this.container) return;
       const lista = this.ultimosAtrativos;
       if (!lista.length) return;
+      if (ev.key === 'Escape') {
+        esconderIndicadorTeclado();
+        return;
+      }
       if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') {
         ev.preventDefault();
         this.indiceTeclado = (this.indiceTeclado + 1) % lista.length;
-        const a = lista[this.indiceTeclado];
-        const live = document.getElementById('mapa-live');
-        if (live) live.textContent = `${this.indiceTeclado + 1} de ${lista.length}: ${a.nome}, ${a.cidade}. Pressione Enter para abrir a ficha.`;
+        anunciarFocoTeclado(lista[this.indiceTeclado], this.indiceTeclado, lista.length);
       } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') {
         ev.preventDefault();
         this.indiceTeclado = (this.indiceTeclado - 1 + lista.length) % lista.length;
-        const a = lista[this.indiceTeclado];
-        const live = document.getElementById('mapa-live');
-        if (live) live.textContent = `${this.indiceTeclado + 1} de ${lista.length}: ${a.nome}, ${a.cidade}. Pressione Enter para abrir a ficha.`;
+        anunciarFocoTeclado(lista[this.indiceTeclado], this.indiceTeclado, lista.length);
       } else if ((ev.key === 'Enter' || ev.key === ' ') && this.indiceTeclado >= 0 && this.indiceTeclado < lista.length) {
         ev.preventDefault();
+        esconderIndicadorTeclado();
         this.onSelecionarAtrativo(lista[this.indiceTeclado]);
       }
     };
+    this.blurHandler = esconderIndicadorTeclado;
     this.container.addEventListener('keydown', this.keydownHandler);
+    this.container.addEventListener('blur', this.blurHandler);
 
     const forcar2D =
       typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('modo') === '2d';
@@ -593,6 +627,10 @@ export class MapaInterativo {
     if (this.keydownHandler) {
       this.container.removeEventListener('keydown', this.keydownHandler);
       this.keydownHandler = null;
+    }
+    if (this.blurHandler) {
+      this.container.removeEventListener('blur', this.blurHandler);
+      this.blurHandler = null;
     }
     if (this.hoverRafId !== null) {
       window.cancelAnimationFrame(this.hoverRafId);
@@ -1682,6 +1720,7 @@ export class MapaInterativo {
             : spriteFull;
 
         const coords = this.coordsAjustadas.get(a.id) || a.coords;
+        if (!coords) continue;
         const offsetTela: [number, number] = offsetsTela.get(a.id) ?? [0, 5];
         const feat: FeaturePontoAtrativo = {
           type: 'Feature',
@@ -1700,7 +1739,7 @@ export class MapaInterativo {
         };
 
         featuresFlat.push(feat);
-        if (usarCluster) {
+        if (usarCluster && a.coords) {
           featuresCluster.push({
             ...feat,
             geometry: { type: 'Point', coordinates: a.coords },
@@ -1836,6 +1875,7 @@ export class MapaInterativo {
       return;
     }
     const coords = this.coordsAjustadas.get(atrativo.id) || atrativo.coords;
+    if (!coords) return;
 
     if (!this.selectedLabelMarker) {
       const el = document.createElement('div');

@@ -37,10 +37,8 @@ import {
 import { distanciaKm, formatarDistancia } from './lib/geo';
 import { escapeHtml } from './lib/html';
 import { ehModoLeitura } from './lib/modoLeitura';
-import { temInfoAcessibilidadeComFonte } from './lib/acessibilidadeLocal';
 import { type UiIconNome, iconeCategoriaSvg, marcaParanaSvg, uiIconSvg } from './lib/icones';
 import { alternarCarimbo, carregarPassaporte, CHAVE_PASSAPORTE, dataRegistro, IDS_LEITURA } from './lib/passaporte';
-import { carregarDetalhesAtrativos } from './data/detalhesLazy';
 import type { Atrativo, CategoriaId, EstadoPassaporte, FotoRegistro, MomentoTag, RegiaoId, Roteiro } from './types';
 
 type AbaPainel = 'explorar' | 'roteiros';
@@ -506,19 +504,9 @@ function intercalarPorRegiao(lista: Atrativo[]): Atrativo[] {
   return saida;
 }
 
-let idsComInfoAcessibilidade: Set<string> | null = null;
-let desejaInfoAcessibilidade = false;
-let acessFiltroSeq = 0;
-async function carregarIdsInfoAcessibilidade(): Promise<Set<string>> {
-  if (idsComInfoAcessibilidade) return idsComInfoAcessibilidade;
-  const det = await carregarDetalhesAtrativos();
-  idsComInfoAcessibilidade = new Set(
-    Object.entries(det)
-      .filter(([, d]) => temInfoAcessibilidadeComFonte(d))
-      .map(([id]) => id),
-  );
-  return idsComInfoAcessibilidade;
-}
+const PAGINA_LISTA_EXPLORAR = 50;
+let limiteListaExplorar = PAGINA_LISTA_EXPLORAR;
+let assinaturaFiltroLista = '';
 
 function filtrarAtrativos(): Atrativo[] {
   const termo = normalizarTexto(estado.busca.trim());
@@ -528,7 +516,7 @@ function filtrarAtrativos(): Atrativo[] {
     if (estado.categoriaAtiva !== 'todas' && a.categoria !== estado.categoriaAtiva) return false;
     if (estado.regiaoAtiva !== 'todas' && a.regiao !== estado.regiaoAtiva) return false;
     if (estado.momentoAtivo !== 'todos' && !a.momentos.includes(estado.momentoAtivo)) return false;
-    if (estado.comInfoAcessibilidade && idsComInfoAcessibilidade && !idsComInfoAcessibilidade.has(a.id)) return false;
+    if (estado.comInfoAcessibilidade && !a.acessFonte) return false;
     if (termo) {
       const alvo = INDICE_BUSCA.get(a.id) || '';
       const nota = relevancia([normalizar(a.nome), normalizar(a.nomeCurto)], alvo, termo);
@@ -966,28 +954,7 @@ function atualizarChipsExplorar(): void {
   });
 
   elMom.querySelector('[data-info-acessibilidade]')?.addEventListener('click', () => {
-    const proximo = !desejaInfoAcessibilidade;
-    desejaInfoAcessibilidade = proximo;
-    const seq = ++acessFiltroSeq;
-    if (proximo && !idsComInfoAcessibilidade) {
-      void carregarIdsInfoAcessibilidade()
-        .then(() => {
-          if (seq !== acessFiltroSeq || !desejaInfoAcessibilidade || estado.roteiroAtivoId) return;
-          estado.comInfoAcessibilidade = true;
-          atualizarChipsExplorar();
-          atualizarListaExplorarSeAtiva();
-          sincronizarMapa();
-        })
-        .catch((err) => {
-          if (seq !== acessFiltroSeq) return;
-          desejaInfoAcessibilidade = false;
-          estado.comInfoAcessibilidade = false;
-          if (ehErroDeChunk(err) && tentarRecarregarPorNovaVersao()) return;
-          mostrarToast('Não foi possível carregar o filtro de acessibilidade offline.');
-        });
-      return;
-    }
-    estado.comInfoAcessibilidade = proximo;
+    estado.comInfoAcessibilidade = !estado.comInfoAcessibilidade;
     atualizarChipsExplorar();
     atualizarListaExplorarSeAtiva();
     sincronizarMapa();
@@ -1046,9 +1013,25 @@ function atualizarListaExplorarSeAtiva(): void {
     }
   `;
 
+  const novaAssinatura = [
+    estado.busca.trim(),
+    estado.categoriaAtiva,
+    estado.regiaoAtiva,
+    estado.momentoAtivo,
+    estado.comInfoAcessibilidade,
+    estado.ordenarPorDistancia,
+  ].join('|');
+  if (novaAssinatura !== assinaturaFiltroLista) {
+    assinaturaFiltroLista = novaAssinatura;
+    limiteListaExplorar = PAGINA_LISTA_EXPLORAR;
+  }
+
+  const visiveis = filtrados.slice(0, limiteListaExplorar);
+  const restantes = filtrados.length - visiveis.length;
+
   elLista.innerHTML =
-    filtrados.length > 0
-      ? filtrados
+    visiveis.length > 0
+      ? visiveis
           .map((a) => {
             const cat = CATEGORIAS_POR_ID.get(a.categoria);
             const reg = REGIOES_POR_ID.get(a.regiao);
@@ -1093,7 +1076,10 @@ function atualizarListaExplorarSeAtiva(): void {
               </button>
             `;
           })
-          .join('')
+          .join('') +
+        (restantes > 0
+          ? `<button type="button" class="btn-secundario btn-mostrar-mais" id="btn-mostrar-mais">Mostrar mais ${Math.min(PAGINA_LISTA_EXPLORAR, restantes)} lugares (${visiveis.length} de ${filtrados.length})</button>`
+          : '')
       : `<div class="lista-vazia">
           <p>Tente um nome mais curto ou retire um dos filtros.</p>
           <button type="button" class="btn-secundario" id="btn-reset-vazio">Mostrar todos os ${ATRATIVOS.length} lugares</button>
@@ -1116,6 +1102,10 @@ function atualizarListaExplorarSeAtiva(): void {
 
   elMeta.querySelector('#btn-limpar-filtros')?.addEventListener('click', limparTodosFiltros);
   elLista.querySelector('#btn-reset-vazio')?.addEventListener('click', limparTodosFiltros);
+  elLista.querySelector('#btn-mostrar-mais')?.addEventListener('click', () => {
+    limiteListaExplorar += PAGINA_LISTA_EXPLORAR;
+    atualizarListaExplorarSeAtiva();
+  });
   elMeta.querySelector('#btn-sugerir-lugar')?.addEventListener('click', () => {
     void abrirSobre('colaborar', 'Sugestão de novo lugar ou cidade no Paraná');
   });
@@ -1446,8 +1436,6 @@ function inicializarEventosGlobais(): void {
     estado.momentoAtivo = 'todos';
     estado.comInfoAcessibilidade = false;
     estado.ordenarPorDistancia = false;
-    desejaInfoAcessibilidade = false;
-    acessFiltroSeq++;
     estado.busca = '';
     estado.roteiroAtivoId = null;
     fecharFichaLimpa(false, false);

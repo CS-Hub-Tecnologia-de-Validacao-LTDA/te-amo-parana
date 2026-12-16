@@ -8,6 +8,7 @@ import {
   avisoSegundoNivelTexto,
 } from '../src/lib/segundoNivel.ts';
 import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
+import { onRequest as middlewareOnRequest } from '../functions/_middleware.js';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
 const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
@@ -31,12 +32,13 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   } else {
     locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   }
-  // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
+  // Teto dinâmico acompanha o crescimento de cidades da rede + lugares mapeados + rotas/hubs/EN/ES
+  const tetoUrls = redeParana.cidades.length + atrativos.length + 550;
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
-  assert.ok(locs.length <= 1220, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.ok(locs.length <= tetoUrls, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length} > teto ${tetoUrls})`);
   assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
 
-  const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+  const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
 
   for (const loc of locs) {
     assert.ok(loc.startsWith(SITE + '/'), `URL fora do domínio canônico: ${loc}`);
@@ -176,7 +178,11 @@ test('hubs estaduais (377 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.ok(readFileSync('dist/es/sobre/index.html', 'utf8').includes(DEFINICAO_PESQUISA_REGIONAL_ES), 'DEFINICAO_PESQUISA_REGIONAL_ES ausente em /es/sobre/');
 
   const headers = readFileSync('dist/_headers', 'utf8');
-  assert.ok(headers.includes('X-Robots-Tag: noindex, nofollow'));
+  assert.ok(!headers.includes('X-Robots-Tag: noindex'), 'public/_headers não deve ter X-Robots-Tag global (movido para functions/_middleware.js em *.pages.dev)');
+  assert.ok(!headers.includes('no-store'), 'public/_headers não deve usar no-store em / (bloqueia bfcache)');
+  for (const rotaHeader of ['/como-citar/*', '/errata/*', '/dados/versoes.json', '/llms.txt', '/llms-full.txt']) {
+    assert.ok(headers.includes(rotaHeader), `Cache-Control ausente em public/_headers para ${rotaHeader}`);
+  }
   assert.ok(existsSync('dist/busca.json'), 'Índice dist/busca.json deve ser gerado no build');
 
   // Cidades no segundo nível (pesquisa regional) exibem aviso único, factual (0 vs 1 própria) e sem duplicação da definição fixa (13c P7)
@@ -188,9 +194,10 @@ test('hubs estaduais (377 cidades, 9 eixos, 18 territórios, escola, agenda-2030
       (it) => (it.s === 'pronto' || it.s === 'restricao') && it.tipo === 'pesquisa' && it.escopo === 'municipio' && it.pertinencia !== 'coleta',
     ).length;
     const avisoEsperado = avisoSegundoNivelTexto(c.nome, qtdProprias);
-    assert.ok(html.includes('a região nas pesquisas'), `Título regional ausente em ${c.nome}`);
-    assert.ok(html.includes(avisoEsperado), `Aviso regional factual ausente em ${c.nome} (qtdProprias=${qtdProprias})`);
-    assert.equal(html.split(avisoEsperado).length - 1, 1, `Aviso regional duplicado em ${c.nome}`);
+    const htmlDecod = html.replaceAll('&#39;', "'");
+    assert.ok(htmlDecod.includes('a região nas pesquisas'), `Título regional ausente em ${c.nome}`);
+    assert.ok(htmlDecod.includes(avisoEsperado), `Aviso regional factual ausente em ${c.nome} (qtdProprias=${qtdProprias})`);
+    assert.equal(htmlDecod.split(avisoEsperado).length - 1, 1, `Aviso regional duplicado em ${c.nome}`);
     assert.ok(!html.includes(DEFINICAO_PESQUISA_REGIONAL), `Definição fixa repetida junto ao aviso da cidade em ${c.nome} (P7)`);
   }
 
@@ -280,6 +287,39 @@ test('hubs estaduais (377 cidades, 9 eixos, 18 territórios, escola, agenda-2030
   assert.equal((enTitle.match(/Te Amo Paraná/g) || []).length, 1, `Marca duplicada no <title> de /en/: ${enTitle}`);
   assert.ok(!enFoz.includes('Foz do Iguaçu — Foz do Iguaçu'), 'Cidade duplicada no endereço em /en/lugar/foz-cataratas-iguacu/');
   assert.ok(!festasCspHtml.includes('<div class="hub-festa-aviso">'), 'Aviso de festa deve usar <span> em vez de <div> dentro de <span>');
+
+  // PR-L2: zero vazamento de obras nc:true em páginas EN/ES de lugares comerciais + alertas situacaoConferencia e acessibilidade
+  const urlsNc = new Set();
+  for (const lista of Object.values(eixos.porCidade || {})) {
+    for (const it of lista) if (it.nc && it.u) urlsNc.add(it.u);
+  }
+  for (const a of atrativos.filter((x) => x.comercial)) {
+    for (const lang of ['en', 'es']) {
+      const arq = `dist/${lang}/lugar/${a.id}/index.html`;
+      if (!existsSync(arq)) continue;
+      const htmlCom = readFileSync(arq, 'utf8');
+      for (const u of urlsNc) {
+        assert.ok(!htmlCom.includes(`href="${u}"`), `Vazamento nc:true em página comercial /${lang}/lugar/${a.id}/: ${u}`);
+      }
+    }
+  }
+  assert.ok(readFileSync('dist/en/lugar/mrt-estrada-graciosa/index.html', 'utf8').includes('data-situacao-lugar'), 'Alerta situacaoConferencia ausente em EN');
+  assert.ok(readFileSync('dist/es/lugar/mrt-estrada-graciosa/index.html', 'utf8').includes('data-situacao-lugar'), 'Alerta situacaoConferencia ausente em ES');
+  assert.ok(enFoz.includes('data-acessibilidade-lugar'), 'Bloco de acessibilidade ausente em EN');
+});
+
+test('PR-L2: functions/_middleware.js protege *.pages.dev com X-Robots-Tag e libera ncs.org.br', async () => {
+  const mkCtx = (url) => ({
+    request: { url },
+    next: async () => new Response('ok', { status: 200, headers: { 'Content-Type': 'text/html' } }),
+  });
+  const resPages = await middlewareOnRequest(mkCtx('https://te-amo-parana.pages.dev/cidade/curitiba/'));
+  assert.equal(resPages.headers.get('X-Robots-Tag'), 'noindex, nofollow');
+  const resProd = await middlewareOnRequest(mkCtx('https://ncs.org.br/te-amo-parana/cidade/curitiba/'));
+  assert.equal(resProd.headers.get('X-Robots-Tag'), null);
+  const resOld = await middlewareOnRequest(mkCtx('https://teamoparana.com.br/cidade/curitiba/'));
+  assert.equal(resOld.status, 301);
+  assert.equal(resOld.headers.get('Location'), 'https://ncs.org.br/te-amo-parana/cidade/curitiba/');
 });
 
 test('H7: 100% de dist/**/*.html sem handlers inline on*=, sem <script> inline (fora JSON-LD), sem Regra 8 trilíngue e 100% de links internos válidos em busca.json e /dados/*.csv', () => {
@@ -460,4 +500,23 @@ test('P11: dist/index.html injeta metas dinâmicas com separador de milhar e nú
   assert.equal(tw, esperada, 'dist/index.html twitter:description deve bater com descricaoCapaCurta()');
   assert.ok(desc.length >= 80 && desc.length <= 165, `Meta description fora de 80..165: ${desc.length}`);
   assert.ok(!/\b\d{4}\b/.test(desc), `Meta description em dist/index.html não pode conter número de 4 dígitos sem ponto: ${desc}`);
+});
+
+test('PR-L8: sequência 4+4 em /eixo/, ligação mútua Cidade ↔ Bússola em cidades sem pino, BNCC estadual no 4º ano e paradas EN/ES traduzidas', () => {
+  const eixo5 = readFileSync('dist/eixo/eixo-5-norte-cafe/index.html', 'utf8');
+  assert.ok(eixo5.includes('data-sequencia-didatica'), 'Sequência didática ausente em /eixo/eixo-5-norte-cafe/');
+  assert.ok(eixo5.includes('Ensino Fundamental') && eixo5.includes('Ensino Médio'), 'Passos 4+4 ausentes em /eixo/eixo-5-norte-cafe/');
+
+  const maripaCid = readFileSync('dist/cidade/maripa/index.html', 'utf8');
+  const maripaBus = readFileSync('dist/bussola/maripa/index.html', 'utf8');
+  assert.ok(maripaCid.includes('/bussola/maripa/'), 'Cidade sem pino deve ligar para sua Bússola');
+  assert.ok(maripaBus.includes('/cidade/maripa/'), 'Bússola de cidade da rede sem pino deve ligar de volta para /cidade/');
+
+  const mudanca = readFileSync('dist/quarto-ano/mudanca/index.html', 'utf8');
+  assert.ok(mudanca.includes('EF04GE02'), 'Código BNCC estadual ausente em /quarto-ano/mudanca/');
+
+  const rotaEn = readFileSync('dist/en/passeios/conhecendo-o-parana/index.html', 'utf8');
+  const rotaEs = readFileSync('dist/es/passeios/conhecendo-o-parana/index.html', 'utf8');
+  assert.ok(rotaEn.includes('steamship Pery') && !rotaEn.includes('O vapor Pery foi lançado'), 'Parada EN deve estar traduzida');
+  assert.ok(rotaEs.includes('El vapor Pery fue botado') && !rotaEs.includes('O vapor Pery foi lançado'), 'Parada ES deve estar traduzida');
 });

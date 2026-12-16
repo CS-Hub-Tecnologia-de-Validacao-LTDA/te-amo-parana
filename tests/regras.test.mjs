@@ -280,11 +280,11 @@ test('Frente 01b (Segundo nível): contagens separadas, aviso fixo, título e co
     'Abatiá (PR): a região nas pesquisas',
   );
   assert.match(avisoSegundoNivelTexto('Abatiá'), /Ainda não encontramos uma pesquisa feita só sobre Abatiá/);
-  assert.match(avisoSegundoNivelTexto('Antônio Olinto', 1), /mínimo de duas pesquisas feitas só sobre Antônio Olinto/);
+  assert.match(avisoSegundoNivelTexto('Antônio Olinto', 1), /base mínima de estudos próprios sobre Antônio Olinto/);
   assert.match(avisoSegundoNivelTextoEn('Abatiá', 0), /solely about Abatiá/);
-  assert.match(avisoSegundoNivelTextoEn('Antônio Olinto', 1), /two dedicated research studies on Antônio Olinto/);
+  assert.match(avisoSegundoNivelTextoEn('Antônio Olinto', 1), /minimum base of dedicated local studies on Antônio Olinto/);
   assert.match(avisoSegundoNivelTextoEs('Abatiá', 0), /exclusivamente sobre Abatiá/);
-  assert.match(avisoSegundoNivelTextoEs('Antônio Olinto', 1), /dos investigaciones dedicadas exclusivamente a Antônio Olinto/);
+  assert.match(avisoSegundoNivelTextoEs('Antônio Olinto', 1), /base mínima de estudios propios sobre Antônio Olinto/);
   assert.match(tituloSecaoPesquisas('Abatiá', true), /pesquisas sobre a região/);
   assert.equal(
     resumoCidadesRedeTexto({ cidades: 145, cidadesRegionais: 12 }),

@@ -1,0 +1,64 @@
+name: Empacotar dados abertos para Zenodo (Release rascunho)
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag da edição (ex.: v2026.12; vazio usa src/data/edicao.json)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  pacote-zenodo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Configurar pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: pnpm
+
+      - name: Instalar dependências e rodar check completo
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm check
+
+      - name: Montar pacote ZIP com CSV, GeoJSON, dicionário e licença
+        id: pkg
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          EDICAO=$(node -p "require('./src/data/edicao.json').edicao")
+          TAG="${INPUT_TAG:-v${EDICAO}}"
+          ARQ="te-amo-parana-dados-${EDICAO}.zip"
+          mkdir -p /tmp/zenodo-pkg/dados
+          cp -r dist/dados/*.csv dist/dados/*.geojson dist/dados/versoes.json /tmp/zenodo-pkg/dados/
+          cp CITATION.cff .zenodo.json LICENSE.md docs/planejamento/dados/dicionario.md /tmp/zenodo-pkg/
+          (cd /tmp/zenodo-pkg && zip -r "${GITHUB_WORKSPACE}/${ARQ}" .)
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "edicao=${EDICAO}" >> "$GITHUB_OUTPUT"
+          echo "arquivo=${ARQ}" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar Release em rascunho (aguarda revisão humana de autoria D19)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.pkg.outputs.tag }}
+          EDICAO: ${{ steps.pkg.outputs.edicao }}
+          ARQUIVO: ${{ steps.pkg.outputs.arquivo }}
+        run: |
+          gh release create "$TAG" "$ARQUIVO" \
+            --draft \
+            --title "Te Amo Paraná — Dados Abertos ${EDICAO}" \
+            --notes "Pacote de dados abertos da edição ${EDICAO} (CSV, GeoJSON, dicionário de campos, CITATION.cff, .zenodo.json e LICENSE.md). Conferir a lista final de autoria antes de publicar e cunhar o DOI no Zenodo."

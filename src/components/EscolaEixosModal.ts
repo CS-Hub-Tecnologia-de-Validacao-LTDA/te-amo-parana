@@ -12,7 +12,9 @@ import {
 } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
 import { ORDEM_TIPOS_OBRA, ROTULO_TIPO_OBRA, type TipoObra } from '../lib/tipoObra';
-import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica, type LinhaTematicaId } from '../lib/linhasTematicas';
+import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica } from '../lib/linhasTematicas';
+import { normalizarTexto } from '../lib/texto';
+import { carregarEixoJson, type TrabalhoCidadeEscola } from '../data/eixosLazy';
 import type { RegiaoId } from '../types';
 
 import { renderAula, type EscolhaAula } from './Aulas';
@@ -84,25 +86,7 @@ function carregarFestasLazy(): Promise<FestaRegistro[]> {
   return promessaFestas;
 }
 
-export type { TipoObra };
-
-export interface TrabalhoCidadeEscola {
-  e: string; // Eixo
-  p: string; // Prioridade A/B/C
-  linha: LinhaTematicaId; // Linha temática canônica
-  sublinha?: string; // Detalhe preservado da linha temática
-  pt: string; // Ponto
-  s: 'pronto' | 'restricao' | 'complementar' | 'conferir';
-  cr: string; // Linha de crédito
-  u: string; // Link
-  nc: boolean; // Uso não comercial
-  us?: string; // Nota especial de uso (quando difere da regra padrão)
-  tx?: string; // Texto-base (pronto, complementar e restricao; nunca em conferir)
-  cu?: string; // Cuidados de uso e ética (somente avisos públicos)
-  escopo?: 'municipio' | 'regiao';
-  recorte?: string;
-  tipo?: TipoObra;
-}
+export type { TipoObra, TrabalhoCidadeEscola };
 
 export interface RecorteAcervoEscola {
   eixo: number;
@@ -175,32 +159,6 @@ const TODOS_ANOS_ACERVO: string[] =
     (a, b) => b.localeCompare(a),
   );
 
-const cachePorEixo = new Map<number, Record<string, TrabalhoCidadeEscola[]>>();
-const promessasPorEixo = new Map<number, Promise<Record<string, TrabalhoCidadeEscola[]>>>();
-
-function carregarEixoJson(numero: number): Promise<Record<string, TrabalhoCidadeEscola[]>> {
-  const cached = cachePorEixo.get(numero);
-  if (cached) return Promise.resolve(cached);
-  let prom = promessasPorEixo.get(numero);
-  if (!prom) {
-    prom = fetch(`${BASE}/dados/eixos/eixo-${numero}.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json() as Promise<Record<string, TrabalhoCidadeEscola[]>>;
-      })
-      .then((mapa) => {
-        cachePorEixo.set(numero, mapa);
-        return mapa;
-      })
-      .catch((err) => {
-        promessasPorEixo.delete(numero);
-        throw err;
-      });
-    promessasPorEixo.set(numero, prom);
-  }
-  return prom;
-}
-
 async function obterMapaEstudosParaFiltro(filtro: string): Promise<Record<string, TrabalhoCidadeEscola[]>> {
   if (TEM_POR_CIDADE_EMBUTIDO) {
     const mapa: Record<string, TrabalhoCidadeEscola[]> = { ...DADOS.porCidade };
@@ -243,12 +201,7 @@ interface DadosRedeParana {
 
 const REDE = redeParanaRaw as unknown as DadosRedeParana;
 
-function normalizarBusca(s: string): string {
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
+const normalizarBusca = normalizarTexto;
 
 // Pré-normalização O(1) em WeakMap: evita normalizar 570 strings a cada tecla digitada!
 const INDICE_BUSCA_ACERVO = new WeakMap<TrabalhoCidadeEscola, string>();
@@ -272,7 +225,7 @@ export class EscolaEixosModal {
   private abaAtiva: AbaEscola = 'sequencias';
   private eixoAtivoId: string = 'eixo-5-norte-cafe';
   private nivelAtivo: 'fundamental' | 'medio' = 'fundamental';
-  private cidadeFiltro = 'todas';
+  private cidadeFiltro = this.eixoAtivoId;
   private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'todos';
   private linhaFiltro = 'todas';
   private tipoFiltro = 'todos';
@@ -306,6 +259,7 @@ export class EscolaEixosModal {
     }
     if (opts?.eixoId && DADOS.eixos.some((e) => e.id === opts.eixoId)) {
       this.eixoAtivoId = opts.eixoId;
+      if (!opts.cidade) this.cidadeFiltro = opts.eixoId;
     }
     if (!this.shellMontado) this.renderShell();
     this.selecionarAba(this.abaAtiva, false);
@@ -433,7 +387,7 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${totalCidadesRede(REDE.resumo)} cidades (${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))}) em ${DADOS.eixos.length} eixos</strong>, que cresce por ondas de pesquisa rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${totalCidadesRede(REDE.resumo)} cidades (${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))}) em ${DADOS.eixos.length} eixos</strong>, em expansão contínua rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
           </p>
 
           <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">
@@ -788,7 +742,7 @@ export class EscolaEixosModal {
     } else if (this.abaAtiva === 'linhas') {
       body.innerHTML = `
         <section class="comtur-secao">
-          <h3>6 Linhas Temáticas &amp; Perguntas Norteadoras</h3>
+          <h3>${DADOS.linhasTematicas.length} Linhas Temáticas &amp; Perguntas Norteadoras</h3>
           <div class="escola-linhas-grid">
             ${DADOS.linhasTematicas
               .map(
@@ -888,7 +842,7 @@ export class EscolaEixosModal {
     const cartaoCidade = (c: CidadeRede) => `
       <li>
         <strong>${escapeHtml(c.nome)}${ehCidadeRegional(c) ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</strong>
-        <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
+        <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
         <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : ehCidadeRegional(c) ? 'acervo regional com citação no texto' : 'acervo de referências; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} referências` : ''}</small>
         ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver referências</button>` : ''}
       </li>`;
@@ -896,11 +850,11 @@ export class EscolaEixosModal {
     body.innerHTML = `
       <section class="comtur-secao">
         <p class="comtur-lead">
-          A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+          A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A cobertura amplia-se continuamente em todos os eixos rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
-          <li><strong>Nível principal (${REDE.resumo.cidades} cidades):</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
-          <li><strong>Segundo nível (${REDE.resumo.cidadesRegionais || 0} cidades):</strong> ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)}</li>
+          <li><strong>Pesquisa própria (${REDE.resumo.cidades} cidades):</strong> município com base própria lida sobre o lugar (ao menos uma pesquisa acadêmica sobre a cidade acompanhada de outra pesquisa própria ou ficha oficial do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
+          <li><strong>Pesquisa regional (${REDE.resumo.cidadesRegionais || 0} cidades):</strong> ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)}</li>
           <li><strong>Lugares no mapa:</strong> extra adicionado com fonte oficial e ponto conferido no OpenStreetMap, sem condicionar a entrada da cidade na rede.</li>
         </ul>
       </section>

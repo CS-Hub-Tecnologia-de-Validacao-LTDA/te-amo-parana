@@ -1,5 +1,7 @@
 # Comece aqui: execução do plano 15, prova pública
 
+> Na noite de 15 para 16/12/2026, a ordem das tarefas abertas deste quadro segue o [plano 16](../16-rodada-noturna.md).
+
 Versão de 15/12/2026. O porquê está em [../15-prova-publica.md](../15-prova-publica.md). Este arquivo diz o que fazer, em que ordem e quando cada tarefa está pronta. O plano 14 continua valendo; o 15 acrescenta o portão de leitura e a prova pública.
 
 Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 regras), [../decisoes.md](../decisoes.md), [../14-execucao/README.md](../14-execucao/README.md) e este arquivo.
@@ -25,14 +27,14 @@ Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 r
 | T15.4 | `CITATION.cff` e `.zenodo.json` | arquivos na raiz, válidos; nada publicado fora | **feita (#147); publicar é passo do Guilherme (D19)** |
 | T15.5 | Versão datada: `src/data/edicao.json` e pacote `/dados/` dizendo a edição | `versoes.json` e o JSON-LD do Dataset com a edição; teste no CI | **feita (#147)** |
 | T15.6 | Dicionário de dados | todas as colunas dos CSVs descritas | **já existia** em `dados/dicionario.md` (frente 07); a página `/dados/` aponta para ele |
-| T15.7 | Página `/errata/` com as correções já conhecidas | página no ar, ligada do rodapé, de `/dados/` e de `/como-citar/` | **feita (#147), 5 correções dos PRs #133 e #145** |
+| T15.7 | Página `/errata/` com as correções já conhecidas | página no ar, ligada do rodapé, de `/dados/` e de `/como-citar/` | **feita (#147, atualizada em #161–#164 e #177)**, 16 correções publicadas |
 | T15.8 | Teste de licença: obra `nc` nunca sai no pacote sem a marca | teste no CI | **já coberta** pelo teste da frente 07 (`nc: true` preservado em `referencias.csv`) |
-| T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | **L5 feito (#150)**; L6 a L9 esperam a T15.17 |
-| T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | **T4.5 devolvida (#152)**: coautores omitidos em Leópolis e Sertaneja; reabre depois da T15.17 |
-| T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | aberta |
-| T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | rascunho em `docs/artigo/metodologia-rascunho.md` (números de 15/12; pendências listadas no fim) |
-| T15.13 | Pacote da leitura humana | amostra de cerca de 60 fichas e roteiro em `docs/leitura-humana/` | espera P3 e P4 |
-| T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | aberta |
+| T15.9 | Lotes L5 a L9 (T2.6 a T2.10) com leitura | 5 lotes mesclados, 25 fichas `confere` | **L5 feito (#150)**; L6 aberto em `#167` (aguarda `leitura-claude-t2-7.csv`, Regra 25) |
+| T15.10 | Leituras T4.5 a T4.9 com leitura | 5 PRs mesclados com leitura | **T4.5 reaberto em `#165`** pós-T15.17 (aguarda `leitura-claude-t4-5.csv`, Regra 25) |
+| T15.11 | Ângulo e Nova Fátima lidas na fonte (D16) | 3 pesquisas lidas; se `lugar`, sobem pela regra | `#148` (Nova Fátima) aberto aguardando queda da trava T2.1 |
+| T15.12 | Rascunho do artigo de metodologia em `docs/artigo/` | todas as seções escritas com números do dia; limitações e declaração de IA | rascunho atualizado em `docs/artigo/metodologia-rascunho.md` (16/12/2026; pendências listadas no fim) |
+| T15.13 | Pacote da leitura humana | amostra de cerca de 60 fichas e roteiro em `docs/leitura-humana/` | **feita (#169)** em `docs/leitura-humana/`; envio fica com o Guilherme |
+| T15.14 | Piloto modo A: roteiro de aula e ficha de observação | arquivos em `docs/piloto/` | **feita (#168)** em `docs/piloto/` |
 | T15.15 | Piloto modo B | parecer de ética e termos | bloqueada D20 |
 | T15.16 | Turismo na Escola (SETU), IGRs, NREs | rascunhos revistos | bloqueada D11 |
 | T15.17 | Coautoria completa: ler na fonte as 216 obras de periódico com uma só pessoa no crédito, completar `cr` e leituras das cidades, trocar link de agregador pela obra, registrar na errata | lista das 216 com veredito em `trabalho/qualidade/`; correções por PR em lotes de até 30; nenhuma leitura de cidade nomeia só o primeiro autor de obra com coautores | **feita (#161, #162, #163, #164)**: 311 obras conferidas na fonte (`trabalho/qualidade/2026-12-15/revisao-coautoria-t15-17.csv`), 98 correções (76 coautorias + 38 trocas de agregador/link antigo por endereço direto HTTPS), 43 leituras de cidades atualizadas e 4 registros em `/errata/` |

@@ -236,7 +236,7 @@ export class GaleriaModal {
     this.grade.hidden=true;
     this.palco.hidden=false;
     this.palco.innerHTML=`<header class="alb-bar">${barra}</header>
-      <main aria-live="polite">${conteudo}</main>
+      <div class="alb-corpo" aria-live="polite">${conteudo}</div>
       <footer><button data-passar="-1" aria-label="Anterior" ${quantidade===1?'disabled':''}>${icon('back',22)}</button>
       <div><span>${numero(idx+1)} / ${numero(quantidade)}</span>
         <div class="alb-trilho"><i style="width:${100*(idx+1)/quantidade}%"></i></div></div>

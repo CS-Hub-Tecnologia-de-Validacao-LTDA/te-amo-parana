@@ -39,7 +39,7 @@ O "conte para a gente" liga ao canal de correção da [frente 03](03-rede-de-gen
 - `rede-parana.json`: campo novo `nivel` em cada cidade, com valor `"principal"` ou `"regional"`. Ausente vale `"principal"` (as 145 de hoje não mudam).
 - Trabalhos em `eixos-escola.json` (`porCidade`): campo novo `escopo`, com valor `"municipio"` ou `"regiao"`, e, quando `"regiao"`, `recorte` com o nome da região como o trabalho a define.
 - `resumo` ganha `cidadesRegionais` ao lado de `cidades`.
-- Testes novos: toda cidade `"regional"` tem 2 ou mais trabalhos `pronto` com `escopo: "regiao"`; toda cidade `"principal"` nova tem 2 ou mais `pronto` com `escopo: "municipio"`; a página de cidade `"regional"` tem o aviso.
+- Testes novos: toda cidade `"regional"` tem ao menos 2 trabalhos `pronto` válidos sendo pelo menos 1 `pesquisa` de pertinência `lugar` com `escopo: "regiao"` (somada a outra pesquisa ou ficha oficial do IBGE); toda cidade `"principal"` tem ao menos 2 trabalhos `pronto` com `escopo: "municipio"`, sendo pelo menos 1 `pesquisa` de pertinência `lugar` (somada a outra pesquisa própria ou ficha oficial do IBGE — critério da tabela acima e decisão D12); a página de cidade `"regional"` exibe o aviso fixo.
 
 ## O que muda nas páginas
 

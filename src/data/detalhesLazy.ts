@@ -1,24 +1,36 @@
+// Carregamento sob demanda de detalhes dos lugares particionados por eixo (1..9).
+// Consome /dados/detalhes/eixo-{n}.json (~10-20 KB gz), eliminando chunk monolítico de 405 KB.
+import { BASE } from '../lib/rotas';
 import type { AtrativoDetalhe } from '../types';
 
-let cacheDetalhes: Record<string, AtrativoDetalhe> | null = null;
-let promessaDetalhes: Promise<Record<string, AtrativoDetalhe>> | null = null;
+const cachePorEixo = new Map<number, Record<string, AtrativoDetalhe>>();
+const promessasPorEixo = new Map<number, Promise<Record<string, AtrativoDetalhe>>>();
 
-export function obterDetalhesEmCache(): Record<string, AtrativoDetalhe> | null {
-  return cacheDetalhes;
+export function obterDetalheEmCache(id: string, eixoNumero: number): AtrativoDetalhe | null {
+  const mapa = cachePorEixo.get(eixoNumero);
+  if (!mapa) return null;
+  return mapa[id] || {};
 }
 
-export function carregarDetalhesAtrativos(): Promise<Record<string, AtrativoDetalhe>> {
-  if (cacheDetalhes) return Promise.resolve(cacheDetalhes);
-  if (!promessaDetalhes) {
-    promessaDetalhes = import('./atrativos-detalhes.json')
-      .then((mod) => {
-        cacheDetalhes = (mod.default || mod) as unknown as Record<string, AtrativoDetalhe>;
-        return cacheDetalhes;
+export function carregarDetalhesEixo(eixoNumero: number): Promise<Record<string, AtrativoDetalhe>> {
+  const cached = cachePorEixo.get(eixoNumero);
+  if (cached) return Promise.resolve(cached);
+  let prom = promessasPorEixo.get(eixoNumero);
+  if (!prom) {
+    prom = fetch(`${BASE}/dados/detalhes/eixo-${eixoNumero}.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json() as Promise<Record<string, AtrativoDetalhe>>;
+      })
+      .then((mapa) => {
+        cachePorEixo.set(eixoNumero, mapa);
+        return mapa;
       })
       .catch((err) => {
-        promessaDetalhes = null;
+        promessasPorEixo.delete(eixoNumero);
         throw err;
       });
+    promessasPorEixo.set(eixoNumero, prom);
   }
-  return promessaDetalhes;
+  return prom;
 }

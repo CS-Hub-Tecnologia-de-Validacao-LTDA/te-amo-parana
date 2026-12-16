@@ -134,13 +134,41 @@ export function carregarFalhasAnteriores(outDir, hojeNome) {
   return urls;
 }
 
+export function intercalarPorHost(entries) {
+  const filas = new Map();
+  for (const par of entries) {
+    let host = 'desconhecido';
+    try {
+      host = new URL(par[0]).hostname.toLowerCase();
+    } catch {
+      // mantém bucket padrão
+    }
+    if (!filas.has(host)) filas.set(host, []);
+    filas.get(host).push(par);
+  }
+  const hosts = [...filas.keys()].sort();
+  const saida = [];
+  let adicionou = true;
+  while (adicionou) {
+    adicionou = false;
+    for (const h of hosts) {
+      const f = filas.get(h);
+      if (f && f.length > 0) {
+        saida.push(f.shift());
+        adicionou = true;
+      }
+    }
+  }
+  return saida;
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const limiteArg = args.indexOf('--limite');
   const limite = limiteArg >= 0 ? Number(args[limiteArg + 1]) : Infinity;
 
   const links = coletarLinks('src/data');
-  const lista = [...links.entries()].slice(0, limite);
+  const lista = intercalarPorHost([...links.entries()]).slice(0, limite);
   const hoje = new Date().toISOString().slice(0, 10);
   const outDir = path.join('trabalho', 'links');
   fs.mkdirSync(outDir, { recursive: true });

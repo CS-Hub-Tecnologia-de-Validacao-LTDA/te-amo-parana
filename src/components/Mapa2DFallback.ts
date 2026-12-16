@@ -170,6 +170,8 @@ export class Mapa2DFallback {
   private ultimoEstadoCompacto = true;
   private ultimoZoomBucket = -1;
   private declutterSuja = true;
+  private ultimoDeclutterCx = Number.NaN;
+  private ultimoDeclutterCy = Number.NaN;
   private ultimaEscalaPx = -1;
   private ultimaEscalaTxt = '';
 
@@ -1217,11 +1219,24 @@ export class Mapa2DFallback {
    * Declutter determinístico rodado apenas após estabilização de zoom/gesto,
    * usando coordenadas pré-projetadas (`mx0 * scaleZoom`) e distância ao quadrado (zero `Math.hypot`).
    */
-  private recalcularDeclutter(scaleZoom: number): void {
+  private recalcularDeclutter(cx: number, cy: number, scaleZoom: number): void {
     this.declutterSuja = false;
+    this.ultimoDeclutterCx = cx;
+    this.ultimoDeclutterCy = cy;
     if (this.markers.size === 0) return;
 
-    const lista = Array.from(this.markers.values()).sort((a, b) => {
+    const offX = this.width / 2 - cx;
+    const offY = this.height / 2 - cy;
+    const margem = 240;
+    const visiveisNaJanela: RegistroMarker2D[] = [];
+    for (const reg of this.markers.values()) {
+      const sx = reg.mx0 * scaleZoom + offX;
+      const sy = reg.my0 * scaleZoom + offY;
+      if (sx >= -margem && sx <= this.width + margem && sy >= -margem && sy <= this.height + margem) {
+        visiveisNaJanela.push(reg);
+      }
+    }
+    const lista = visiveisNaJanela.sort((a, b) => {
       if (b.prioridade !== a.prioridade) return b.prioridade - a.prioridade;
       return a.atrativo.id.localeCompare(b.atrativo.id);
     });
@@ -1280,8 +1295,13 @@ export class Mapa2DFallback {
   }
 
   private posicionarMarcadores(cx: number, cy: number, scaleZoom: number, permitirDeclutter: boolean): void {
-    if (this.declutterSuja && permitirDeclutter) {
-      this.recalcularDeclutter(scaleZoom);
+    if (
+      permitirDeclutter &&
+      (this.declutterSuja ||
+        Math.abs(cx - this.ultimoDeclutterCx) > 120 ||
+        Math.abs(cy - this.ultimoDeclutterCy) > 120)
+    ) {
+      this.recalcularDeclutter(cx, cy, scaleZoom);
     }
 
     const offX = this.width / 2 - cx;
@@ -1380,6 +1400,7 @@ export class Mapa2DFallback {
       const avulsos: Atrativo[] = [];
 
       for (const a of atrativosVisiveis) {
+        if (!Array.isArray(a.coords)) continue;
         if (a.id === selecionadoId) {
           avulsos.push(a);
           continue;
@@ -1402,6 +1423,7 @@ export class Mapa2DFallback {
         let sx = 0;
         let sy = 0;
         for (const g of grupo) {
+          if (!g.coords) continue;
           const [gx, gy] = lngLatToWorld(g.coords[0], g.coords[1], zoomGrade);
           sx += gx;
           sy += gy;
@@ -1442,6 +1464,7 @@ export class Mapa2DFallback {
         let sumLng = 0;
         let sumLat = 0;
         for (const g of grupo) {
+          if (!g.coords) continue;
           sumLng += g.coords[0];
           sumLat += g.coords[1];
         }
@@ -1547,6 +1570,7 @@ export class Mapa2DFallback {
       root.appendChild(offsetEl);
       this.markersLayer.appendChild(root);
 
+      if (!atrativo.coords) continue;
       const [mx0, my0] = lngLatToWorld(atrativo.coords[0], atrativo.coords[1], 0);
       this.markers.set(atrativo.id, { root, offsetEl, btn, assinatura, atrativo, prioridade, mx0, my0 });
     }

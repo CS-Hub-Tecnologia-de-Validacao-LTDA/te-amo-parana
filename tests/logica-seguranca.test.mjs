@@ -252,7 +252,7 @@ test('segurança de borda, CSP, privacidade e VLibras (H2): sem origem jsDelivr 
 
   const usoNcs = fs.readFileSync(path.join(root, 'src/lib/usoNcs.ts'), 'utf8');
   assert.ok(usoNcs.includes("credentials: 'omit'") && usoNcs.includes("referrerPolicy: 'no-referrer'"), 'usoNcs.ts deve enviar fetch sem cookies e sem Referer');
-  assert.ok(usoNcs.indexOf('fetch(ENDPOINT') < usoNcs.indexOf('navigator.sendBeacon'), 'usoNcs.ts deve priorizar fetch keepalive antes de sendBeacon');
+  assert.ok(usoNcs.includes('fetch(ENDPOINT') && usoNcs.includes('keepalive: true') && !usoNcs.includes('sendBeacon'), 'usoNcs.ts deve usar apenas fetch keepalive sem cookies (sem fallback sendBeacon)');
 
   const a11yBarra = fs.readFileSync(path.join(root, 'src/lib/a11yBarra.ts'), 'utf8');
   assert.ok(a11yBarra.includes("script.referrerPolicy = 'no-referrer'"), 'VLibras deve usar referrerPolicy no-referrer');

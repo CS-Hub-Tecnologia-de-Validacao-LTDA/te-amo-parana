@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { formatarAcessibilidadeTexto } from '../src/lib/acessibilidadeLocal.ts';
 import { DEFINICAO_PESQUISA_REGIONAL_EN, DEFINICAO_PESQUISA_REGIONAL_ES } from '../src/lib/segundoNivel.ts';
 import { ehPesquisaParaAula, rotuloTipoObra } from '../src/lib/tipoObra.ts';
 import {
@@ -59,6 +60,10 @@ const UI = {
     lugarEndereco: 'Location',
     lugarAcesso: 'Access',
     lugarDuracao: 'Suggested visit',
+    lugarAlerta: 'Current access notice',
+    lugarAcessibilidade: 'Accessibility',
+    lugarConfirmarAcesso: 'Confirm physical accessibility conditions on site before visiting.',
+    lugarUsoNaoComercial: 'Non-commercial use',
     lugarSiteOficial: 'Official website ↗',
     lugarComoChegar: 'Directions (Google Maps) ↗',
     lugarModoLeitura: 'Reading & research only. This entry does not indicate open visitation and publishes no GPS route.',
@@ -71,7 +76,7 @@ const UI = {
     rotaLeituras: 'Readings along this route',
     rotaModoLeitura: 'Reading & research route. This sequence does not indicate open visitation or publish GPS navigation.',
     rotaPergunta: 'Guiding question',
-    rotaEmPt: 'Text in Portuguese',
+    rotaEmPt: 'Full guide in Portuguese',
     rotaVersaoPt: 'Open printable Portuguese sheet →',
     fonteGrupoLabel: 'Font size',
     fontePadrao: 'Default text size',
@@ -88,6 +93,7 @@ const UI = {
       'Somente em eventos/jogos': 'Events and match days only',
       'Consumo local': 'Local consumption',
       'Ingressos / agendamento': 'Tickets / booking required',
+      'Visitação agendada pelo Museu do Milênio: R$ 20 por pessoa': 'Guided visit booked via Museu do Milênio: R$ 20 per person',
     },
   },
   es: {
@@ -126,6 +132,10 @@ const UI = {
     lugarEndereco: 'Ubicación',
     lugarAcesso: 'Acceso',
     lugarDuracao: 'Visita sugerida',
+    lugarAlerta: 'Aviso de acceso y condiciones',
+    lugarAcessibilidade: 'Accesibilidad',
+    lugarConfirmarAcesso: 'Confirme las condiciones de accesibilidad física en el lugar antes de visitar.',
+    lugarUsoNaoComercial: 'Uso no comercial',
     lugarSiteOficial: 'Sitio oficial ↗',
     lugarComoChegar: 'Cómo llegar (Google Maps) ↗',
     lugarModoLeitura: 'Solo lectura e investigación. Esta ficha no indica acceso libre ni publica ruta GPS.',
@@ -138,7 +148,7 @@ const UI = {
     rotaLeituras: 'Lecturas de esta ruta',
     rotaModoLeitura: 'Ruta solo de lectura e investigación. Esta secuencia no indica visita libre ni publica navegación GPS.',
     rotaPergunta: 'Pregunta guía',
-    rotaEmPt: 'Texto en portugués',
+    rotaEmPt: 'Ficha completa en portugués',
     rotaVersaoPt: 'Abrir hoja imprimible en portugués →',
     fonteGrupoLabel: 'Tamaño de fuente',
     fontePadrao: 'Tamaño de fuente estándar',
@@ -155,9 +165,57 @@ const UI = {
       'Somente em eventos/jogos': 'Solo en eventos o partidos',
       'Consumo local': 'Consumo local',
       'Ingressos / agendamento': 'Entradas / reserva previa',
+      'Visitação agendada pelo Museu do Milênio: R$ 20 por pessoa': 'Visita agendada por el Museu do Milênio: R$ 20 por persona',
     },
   },
 };
+
+const ALERTAS_SITUACAO = {
+  en: {
+    'mrt-estrada-graciosa': 'Mountain highway subject to dense fog and preventive closures during heavy rain: check DER/PR road conditions before driving.',
+    'pgu-ilha-do-mel': 'Protected conservation unit with daily visitor limits: confirm ferry schedules and IAT environmental rules before visiting.',
+    'clb-gruta-bacaetava': 'Confirm opening calendar, advance booking and any ongoing accessibility works at turismo.colombo.pr.gov.br before visiting.',
+    'grq-superagui-salto-morato': 'Federal conservation unit (ICMBio): access depends on sea conditions and road PR-405; respect local caiçara communities.',
+    'tbg-canion-guartela': 'State conservation unit (IAT): trails may close during heavy rain; rock art sites are reading-only, without public coordinates.',
+    'cwb-largo-da-ordem': 'Restoration and expansion of Solar do Barão authorized by Curitiba City Hall — confirm ongoing works and relocated collections on the official portal before visiting.',
+  },
+  es: {
+    'mrt-estrada-graciosa': 'Carretera de sierra sujeta a niebla y cierres preventivos en caso de lluvia fuerte: consulte DER/PR antes de viajar.',
+    'pgu-ilha-do-mel': 'Unidad de conservación con límite diario de visitantes: confirme los embarques y reglas ambientales del IAT antes de ir.',
+    'clb-gruta-bacaetava': 'Confirme el calendario de apertura, la reserva previa y el avance de obras de accesibilidad en turismo.colombo.pr.gov.br antes de ir.',
+    'grq-superagui-salto-morato': 'Unidad de conservación federal (ICMBio): el acceso depende de las condiciones marítimas y de la carretera PR-405; respete a las comunidades caiçaras locales.',
+    'tbg-canion-guartela': 'Unidad de conservación estatal (IAT): los senderos pueden cerrar con lluvias fuertes; las pinturas rupestres son solo de lectura, sin coordenadas.',
+    'cwb-largo-da-ordem': 'Restauración y ampliación del Solar do Barão autorizadas por la Alcaldía de Curitiba — confirme el avance de las obras y las colecciones reubicadas en el portal oficial antes de ir.',
+  },
+};
+
+function traduzirTempoVisita(tempo, lang) {
+  if (!tempo) return '';
+  let s = String(tempo);
+  if (lang === 'en') {
+    s = s
+      .replace(/\(com paradas nos recantos\)/gi, '(with scenic stops)')
+      .replace(/Meio dia a 1 dia/gi, 'Half day to 1 day')
+      .replace(/Dia inteiro/gi, 'Full day')
+      .replace(/\b(\d+)\s+a\s+(\d+)\s+dias\b/gi, '$1 to $2 days')
+      .replace(/\ba\b/g, 'to');
+  } else {
+    s = s
+      .replace(/\(com paradas nos recantos\)/gi, '(con paradas en los miradores)')
+      .replace(/Meio dia a 1 dia/gi, 'Medio día a 1 día')
+      .replace(/Dia inteiro/gi, 'Día completo')
+      .replace(/\bdias\b/gi, 'días');
+  }
+  return s;
+}
+
+function traduzirMetaFoto(valor, lang) {
+  const s = String(valor || '');
+  if (lang === 'en') {
+    return s.replace(/^Dom[ií]nio p[uú]blico$/i, 'Public domain').replace(/^s\.d\.$/i, 'n.d.');
+  }
+  return s.replace(/^Dom[ií]nio p[uú]blico$/i, 'Dominio público').replace(/^s\.d\.$/i, 's.f.');
+}
 
 export function hashCamposTexto(obj) {
   return createHash('sha256').update(JSON.stringify(obj)).digest('hex').slice(0, 16);
@@ -168,12 +226,14 @@ export function carregarTraducoes() {
   const atrativosEs = JSON.parse(readFileSync('src/data/i18n/atrativos.es.json', 'utf8'));
   const roteirosEn = JSON.parse(readFileSync('src/data/i18n/roteiros.en.json', 'utf8'));
   const roteirosEs = JSON.parse(readFileSync('src/data/i18n/roteiros.es.json', 'utf8'));
+  const paradasEn = JSON.parse(readFileSync('src/data/i18n/paradas.en.json', 'utf8'));
+  const paradasEs = JSON.parse(readFileSync('src/data/i18n/paradas.es.json', 'utf8'));
 
   const caminhosTraduzidos = new Set(['/', '/sobre/']);
   for (const id of Object.keys(atrativosEn)) caminhosTraduzidos.add(`/lugar/${id}/`);
   for (const id of Object.keys(roteirosEn)) caminhosTraduzidos.add(`/passeios/${id}/`);
 
-  return { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos };
+  return { atrativosEn, atrativosEs, roteirosEn, roteirosEs, paradasEn, paradasEs, caminhosTraduzidos };
 }
 
 export function caminhoNoIdioma(ptPath, lang) {
@@ -312,9 +372,9 @@ function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, html
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(`<base href="${BASE}/" />`, '')
     .replace(/<title>.*?<\/title>/, () => `<title>${h(nome)}</title>`)
-    .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/, `<link rel="canonical" href="${canon}" />`)
+    .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/, () => `<link rel="canonical" href="${canon}" />`)
     .replace(/\s*<link rel="alternate" hreflang="(?:pt-BR|en|es|x-default)" href="[^"]*"\s*\/?>/g, '')
-    .replace(/(<link rel="canonical" href="[^"]*"\s*\/>)/, `$1\n    ${linksHreflangHtml(ptPath, dominio)}`)
+    .replace(/(<link rel="canonical" href="[^"]*"\s*\/>)/, (_m, tag) => `${tag}\n    ${linksHreflangHtml(ptPath, dominio)}`)
     .replace(/(<meta (?:property|name)="([^"]+)" content=")[^"]*"/g, (tag, antes, k) =>
       Object.hasOwn(campos, k) ? `${antes}${h(campos[k])}"` : tag,
     )
@@ -339,7 +399,8 @@ export async function gerarPaginasIdiomas({
   traducoes = null,
   outDir = 'dist',
 }) {
-  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos } = traducoes || carregarTraducoes();
+  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, paradasEn = {}, paradasEs = {}, caminhosTraduzidos } =
+    traducoes || carregarTraducoes();
   const hubCssConteudo = readFileSync('src/styles/hub.css', 'utf8');
   const estilo = `${BASE}/assets/hub-${createHash('sha256').update(hubCssConteudo).digest('hex').slice(0, 12)}.css`;
   const detalhes = ler('atrativos-detalhes');
@@ -368,6 +429,7 @@ export async function gerarPaginasIdiomas({
     const ui = UI[lang];
     const mapaAtr = lang === 'en' ? atrativosEn : atrativosEs;
     const mapaRot = lang === 'en' ? roteirosEn : roteirosEs;
+    const mapaParadas = lang === 'en' ? paradasEn : paradasEs;
 
     // 1. Home /{lang}/
     {
@@ -557,11 +619,20 @@ export async function gerarPaginasIdiomas({
       const estudos = (fichaEstudos[a.cidade] || [])
         .map((st) => {
           const ref = (st.u && tipoPorUrl.get(st.u)) || tipoPorCr.get(st.cr);
-          return { ...st, tipo: ref?.tipo || st.tipo, pertinencia: ref?.pertinencia || st.pertinencia };
+          return {
+            ...st,
+            nc: Boolean(ref?.nc || st.nc),
+            tipo: ref?.tipo || st.tipo,
+            pertinencia: ref?.pertinencia || st.pertinencia,
+          };
         })
+        .filter((st) => !a.comercial || !st.nc)
         .sort((x, y) => Number(ehPesquisaParaAula(y)) - Number(ehPesquisaParaAula(x)))
         .slice(0, 4);
       const acessoTrad = ui.acessoMap[a.acesso] || a.acesso;
+      const tempoTrad = traduzirTempoVisita(a.tempoVisita, lang);
+      const alertaTrad = ALERTAS_SITUACAO[lang]?.[id] || '';
+      const acFmt = formatarAcessibilidadeTexto(d);
       const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`${ui.assuntoCorrecao}: ${a.nome} (${id}) — Te Amo Paraná`)}`;
 
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-lugar="${h(id)}">
@@ -571,6 +642,7 @@ export async function gerarPaginasIdiomas({
           <h1>${h(tr.nome)}</h1>
           <p class="hub-lead">${h(tr.resumo)}</p>
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
+          ${alertaTrad ? `<p class="hub-aviso" role="note" data-situacao-lugar><strong>${h(ui.lugarAlerta)}:</strong> ${h(alertaTrad)}</p>` : ''}
           <div class="hub-acoes">
             ${urlGps ? `<a class="hub-btn" data-gps-cta href="${h(urlGps)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarComoChegar)}</a>` : ''}
             ${linkSeguro(a.linkOficial) ? `<a class="hub-btn-sec" href="${h(a.linkOficial)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarSiteOficial)}</a>` : ''}
@@ -579,7 +651,7 @@ export async function gerarPaginasIdiomas({
         </header>
         ${f ? `<figure class="hub-foto-grande">
           <img fetchpriority="high" src="${BASE}/${h(f.arquivo)}" alt="${h(tr.nome)} — ${h(a.cidade)}, Paraná" width="${f.largura}" height="${f.altura}" />
-          <figcaption><strong>${h(f.dataTexto)}</strong> · <span lang="pt-BR">${h(f.legenda)}</span> · <a href="${h(f.origem)}" target="_blank" rel="noopener noreferrer">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(f.licenca)}</a></figcaption>
+          <figcaption><strong>${h(traduzirMetaFoto(f.dataTexto, lang))}</strong> · <span lang="pt-BR">${h(f.legenda)}</span> · <a href="${h(f.origem)}" target="_blank" rel="noopener noreferrer">${h(f.autor)}</a> · <a href="${h(f.licencaUrl)}" target="_blank" rel="noopener noreferrer">${h(traduzirMetaFoto(f.licenca, lang))}</a></figcaption>
         </figure>` : ''}
         ${estudo ? `<p class="hub-aviso" role="note"><strong>${h(ui.lugarModoLeitura)}</strong></p>` : ''}
         <section aria-label="${h(estudo ? ui.lugarPorQueLeitura : ui.lugarPorQue)}">
@@ -596,7 +668,8 @@ export async function gerarPaginasIdiomas({
           ${estudo ? '' : `<ul class="hub-lista">
             <li><strong>${h(ui.lugarHorarios)}</strong><span>${h(tr.horarios)}. ${h(ui.lugarConfirmar)}</span></li>
             <li><strong>${h(ui.lugarEndereco)}</strong><span>${formatarEnderecoIdioma(a.endereco, a.cidade, h)}</span></li>
-            <li><strong>${h(ui.lugarAcesso)}</strong><span>${h(acessoTrad)}${a.tempoVisita ? ` · ${h(ui.lugarDuracao)}: ${h(a.tempoVisita)}` : ''}</span></li>
+            <li><strong>${h(ui.lugarAcesso)}</strong><span>${h(acessoTrad)}${tempoTrad ? ` · ${h(ui.lugarDuracao)}: ${h(tempoTrad)}` : ''}</span></li>
+            <li data-acessibilidade-lugar><strong>${h(ui.lugarAcessibilidade)}</strong><span>${acFmt.temFonte ? `<span lang="pt-BR">${h(acFmt.partes.join(' '))}</span> <em>(${h(acFmt.fonte)}${acFmt.data ? `, ${h(acFmt.data)}` : ''})</em>` : h(ui.lugarConfirmarAcesso)}</span></li>
           </ul>`}
           <p><a data-sugerir-correcao href="${h(mailCorr)}">${h(ui.lugarCorrigir)} ↗</a></p>
         </section>
@@ -604,7 +677,7 @@ export async function gerarPaginasIdiomas({
           <h2>${h(ui.lugarEstudosTitulo)}</h2>
           <p>${h(ui.lugarEstudosNota)}</p>
           <ul class="hub-lista">
-            ${estudos.map((st) => `<li lang="pt-BR"><strong>${h(st.cr)}</strong><span>${st.tipo ? `${h(rotuloTipoObra(st.tipo, lang))}${st.u ? ' · ' : ''}` : ''}${st.u ? `<a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a>` : ''}</span></li>`).join('')}
+            ${estudos.map((st) => `<li><strong lang="pt-BR">${h(st.cr)}</strong><span>${st.tipo ? `${h(rotuloTipoObra(st.tipo, lang))}` : ''}${st.nc ? `${st.tipo ? ' · ' : ''}${h(ui.lugarUsoNaoComercial)}` : ''}${linkSeguro(st.u) ? `${st.tipo || st.nc ? ' · ' : ''}<a href="${h(st.u)}" target="_blank" rel="noopener noreferrer">${h(ui.lugarFonte)}</a>` : ''}</span></li>`).join('')}
           </ul>
         </section>` : ''}
         ${rodapeIdioma(lang)}
@@ -707,12 +780,14 @@ export async function gerarPaginasIdiomas({
             ${paradas
               .map((p, idx) => {
                 const trStop = mapaAtr[p.id];
+                const trParada = mapaParadas[p.id];
                 const href = trStop ? `${BASE}/${lang}/lugar/${h(p.id)}/` : `${BASE}/lugar/${h(p.id)}/`;
-                const nomeStop = trStop ? trStop.nome : p.nome;
-                const resStop = trStop ? trStop.resumo : p.resumo;
+                const nomeStop = trStop ? trStop.nome : trParada ? trParada.nome : p.nome;
+                const resStop = trStop ? trStop.resumo : trParada ? trParada.resumo : p.resumo;
+                const temTextoTraduzido = Boolean(trStop || trParada);
                 return `<li>
-                  <a href="${href}"${trStop ? '' : ' lang="pt-BR" hreflang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
-                  <span${trStop ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
+                  <a href="${href}"${trStop ? '' : ' hreflang="pt-BR"'}${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
+                  <span${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
                 </li>`;
               })
               .join('')}

@@ -151,14 +151,15 @@
 }
 @media print{
   .retrato :is(nav,footer,.rt-comandos,.rt-passaporte,button,.rt-rodape>a,.rt-ampliar svg,form){display:none!important}
-  .retrato .rt-capa{min-height:0;color:#122f24}
+  .retrato .rt-capa{min-height:0;background:#fff!important;color:#000!important}
   #edicao .rt-titulo p{color:#122f24;transform:none}
   .rt-fundo,.rt-capa:before,.rt-capa:after{display:none}
   .rt-titulo{padding:1rem 0}
-  .rt-rodape small{color:#122f24}
+  .rt-rodape small{color:#000}
   .rt-pagina,.rt-agenda{padding:1rem 0;margin:0;gap:1rem}
   .rt-margem{position:static;transform:none}
-  .rt-texto{font-size:11pt}
+  .rt-texto{font-size:11pt;color:#000}
+  .rt-texto details summary{font-size:10pt;color:#000}
   #edicao.retrato .rt-foto[hidden]{display:block!important}
   .rt-album{transform:none}
   .rt-foto{break-inside:avoid}

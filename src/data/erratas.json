@@ -1,5 +1,5 @@
 {
-  "politica": "Entra aqui toda correção de crédito, autoria, escopo, licença ou linha temática feita depois que a informação já estava publicada. Correções feitas antes de o lote entrar no ar ficam no registro de conferência do repositório.",
+  "politica": "Entra aqui toda correção de crédito, autoria, escopo, licença, linha temática ou pertinência feita depois que a informação já estava publicada. Revisões feitas antes da publicação ficam nos registros de conferência do repositório.",
   "itens": [
     {
       "data": "2026-12-15",
@@ -55,6 +55,91 @@
         "Marquinho"
       ],
       "texto": "Duas pesquisas de Henkemeier (2015 e 2018) passaram de municipais para regionais, porque os ensaios foram feitos também em Marechal Cândido Rondon e, na de 2018, em Mundo Novo (MS)."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 151,
+      "tipo": "conteudo",
+      "cidades": [
+        "Castro"
+      ],
+      "texto": "Horários, limite de turmas escolares e condições de acessibilidade do Museu do Tropeiro, da Casa de Sinhara e da Casa da Cultura Emília Erichsen atualizados após confirmação por e-mail da Secretaria Municipal de Cultura de Castro."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 153,
+      "tipo": "linha",
+      "cidades": [
+        "Londrina",
+        "Maringá",
+        "Rolândia",
+        "Apucarana",
+        "Arapongas",
+        "Cambé",
+        "Cornélio Procópio",
+        "Jacarezinho"
+      ],
+      "texto": "Classificação temática revista no Eixo 5 (Norte do Café e da Ferrovia): 14 vínculos reclassificados para linhas específicas e 113 sublinhas detalhadas em patrimônio e fé."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 154,
+      "tipo": "linha",
+      "cidades": [
+        "Cascavel",
+        "Foz do Iguaçu",
+        "Toledo",
+        "Guaíra",
+        "Marechal Cândido Rondon",
+        "Medianeira"
+      ],
+      "texto": "Classificação temática revista no Eixo 6 (Oeste e Fronteira): 51 vínculos reclassificados para linhas específicas e 104 sublinhas detalhadas em patrimônio e fé."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 155,
+      "tipo": "linha",
+      "cidades": [
+        "Curitiba",
+        "São José dos Pinhais",
+        "Colombo",
+        "Araucária",
+        "Campo Largo",
+        "Piraquara"
+      ],
+      "texto": "Classificação temática revista no Eixo 7 (Grande Curitiba): 66 vínculos reclassificados para linhas específicas e 58 sublinhas detalhadas em patrimônio e fé."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 156,
+      "tipo": "linha",
+      "cidades": [
+        "Cianorte",
+        "Umuarama",
+        "Paranavaí",
+        "Ivaiporã",
+        "Pitanga",
+        "Manoel Ribas"
+      ],
+      "texto": "Sublinhas temáticas de patrimônio e fé concluídas nos Eixos 8 (Noroeste) e 9 (Vale do Ivaí), encerrando o detalhamento temático nos 9 eixos."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 157,
+      "tipo": "escopo",
+      "cidades": [
+        "Querência do Norte"
+      ],
+      "texto": "A dissertação de Emília Bandeira Perissatto (2009, UEM) sobre reforma agrária no Noroeste do Paraná passou de municipal para regional, por inventariar 33 assentamentos em 14 municípios."
+    },
+    {
+      "data": "2026-12-15",
+      "pr": 160,
+      "tipo": "conteudo",
+      "cidades": [
+        "Castro"
+      ],
+      "texto": "Atualizado o texto sobre o Museu do Tropeiro de Castro: o fechamento citado em pesquisa de 2015 ficou registrado como marco histórico de 2013, após confirmação oficial da Secretaria Municipal de Cultura de que o museu está aberto ao público e a visitas escolares agendadas."
     },
     {
       "data": "2026-12-15",
