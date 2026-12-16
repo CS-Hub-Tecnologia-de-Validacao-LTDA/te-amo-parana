@@ -1,8 +1,8 @@
 # Planejamento do Te Amo Paraná
 
-Versão 4 · 15/12/2026 · **frentes 01 a 12, série Higiene H1–H8 e Unificação Metodológica M1–M8 concluídas e no ar** (PRs #53 a #101): **381 de 399 cidades na rede** (`357 principais` + `24 regionais`), 322 lugares em 108 cidades, **1.882 referências distintas** (**1.490 pesquisas** + 392 outras fontes públicas; **2.116 vínculos** por cidade), **26 rotas**, **318 festas em 165 cidades**, **3 idiomas** (`/`, `/en/`, `/es/`), **dados abertos CC BY 4.0** (`/dados/`, com coluna `tipo`), **acessibilidade (critérios WCAG 2.1 AA + medição de contraste real + VLibras sob demanda)** e **LCP < 2,5 s em 8/8 páginas no 4G**. Passos de revisão editorial da Frente 13 (listas 01, 02a, 02b, 02c, 05, 06 e mapa) seguem como trabalho contínuo.
+Versão 5 · 16/12/2026 · **Planos 01–18 concluídos no escopo técnico** (PRs #53 a #199): **328 de 399 cidades na rede** (`250 principais` sob critério único D21 + `78 regionais`; `71` em `sem-pesquisa-suficiente.csv` com `/cidades-em-pesquisa/` e 301), **335 lugares em 121 cidades no mapa** (`119` na rede + `2` em `/cidades-em-pesquisa/`), **1.862 obras distintas** (**1.516 pesquisas** + 346 outras fontes públicas; **2.089 vínculos** por cidade + 4 em recortes regionais), **26 rotas**, **313 festas em 165 cidades**, **3 idiomas** (`136 páginas` EN/ES com os mesmos totais do português e suporte a `leituraAprofundada`), **dados abertos CC BY 4.0** (`/dados/`), **acessibilidade (critérios WCAG 2.1 AA + contraste medido + VLibras sob demanda)** e **LCP < 2,5 s em 8/8 páginas no 4G**.
 
-Esta pasta guarda o plano para levar o Te Amo Paraná a ser a melhor referência pública sobre o Paraná, em cobertura e em qualidade. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. **Quem executa agora começa por [14-execucao/README.md](14-execucao/README.md).** O estado de cada frente (concluída ou planejada) consta na tabela abaixo e os números correntes ficam em [00-estado-atual.md](00-estado-atual.md).
+Esta pasta guarda o plano para levar o Te Amo Paraná a ser referência pública sobre o Paraná, em rigor e uso escolar. O rumo do projeto, as palavras com sentido fixo e as narrativas superadas estão em [../NORTE.md](../NORTE.md); leia antes de tudo. **Estado do Plano 18 em [18-execucao/README.md](18-execucao/README.md) e pendências para o piloto em [../piloto/README.md](../piloto/README.md).** Os números correntes ficam em [00-estado-atual.md](00-estado-atual.md) e no [placar.md](placar.md).
 
 ## A aposta
 
@@ -10,41 +10,41 @@ O Te Amo Paraná conta cada cidade pelo que se pesquisou sobre ela. Nenhum porta
 
 ## Como ler
 
-| Nº | Frente | Arquivo | Estado (15/12/2026) | PRs |
+| Nº | Frente | Arquivo | Estado (16/12/2026) | PRs |
 |---|---|---|---|---|
 | — | Norte: o rumo, as palavras com sentido fixo e o que foi superado | [../NORTE.md](../NORTE.md) | **ativo** | — |
-| 00 | Estado atual e números consolidados | [00-estado-atual.md](00-estado-atual.md) | **atualizado (15/12/2026, pós-M8)** | #77, #101 |
-| 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | **concluída (381/399 = 95,5%)** | #46, #67–#72, #74 |
-| 01b | Segundo nível: a cidade pelas pesquisas da região | [01b-segundo-nivel.md](01b-segundo-nivel.md) | **concluída (24 cidades regionais)** | #56, #67–#74, #97–#98 |
-| 02 | Profundidade por cidade: texto, eixos e roteiros | [02-profundidade-cidades.md](02-profundidade-cidades.md) | **concluída (381/381 textos, 0 curtas, 26 rotas)** | #62–#65 |
-| 03 | Rede de gente: pesquisadores, NREs e prefeituras | [03-rede-de-gente.md](03-rede-de-gente.md) | **canais e bases concluídos (envios aguardam Regra 17)** | #61, #73 |
+| 00 | Estado atual e números consolidados | [00-estado-atual.md](00-estado-atual.md) | **atualizado (16/12/2026, pós-Plano 18)** | #77, #101, #199 |
+| 01 | Cobertura pelas pesquisas até as 399 cidades | [01-cobertura-ondas.md](01-cobertura-ondas.md) | **concluída (328/399 = 82,2% sob D21)** | #46, #67–#74, #191, #195 |
+| 01b | Segundo nível: a cidade pelas pesquisas da região | [01b-segundo-nivel.md](01b-segundo-nivel.md) | **concluída (78 cidades regionais sob D21)** | #56, #67–#74, #191, #195 |
+| 02 | Profundidade por cidade: texto, eixos e roteiros | [02-profundidade-cidades.md](02-profundidade-cidades.md) | **concluída (328/328 textos, 0 perguntas > 25 pal., 26 rotas)** | #62–#65, #196 |
+| 03 | Rede de gente: pesquisadores, NREs e prefeituras | [03-rede-de-gente.md](03-rede-de-gente.md) | **canais e bases concluídos (10 `confirmadoPor`; envios aguardam Regra 17)** | #61, #73, #192, #198 |
 | 04 | Acessibilidade do site e VLibras | [04-acessibilidade.md](04-acessibilidade.md) | **concluída (critérios WCAG 2.1 AA, contraste real medido, VLibras sob demanda)** | #57, #58, #89, #101 |
-| 05 | Inglês e espanhol | [05-idiomas.md](05-idiomas.md) | **concluída (112 páginas EN/ES + hreflang)** | #75, #84, #99 |
-| 06 | Festas por cidade | [06-festas-por-cidade.md](06-festas-por-cidade.md) | **concluída (318 festas em 165 cidades)** | #66, #85 |
+| 05 | Inglês e espanhol | [05-idiomas.md](05-idiomas.md) | **concluída (136 páginas EN/ES + hreflang + `leituraAprofundada`)** | #75, #84, #99, #190, #196 |
+| 06 | Festas por cidade | [06-festas-por-cidade.md](06-festas-por-cidade.md) | **concluída (313 festas em 165 cidades)** | #66, #85 |
 | 07 | Dados abertos | [07-dados-abertos.md](07-dados-abertos.md) | **concluída (`/dados/` CC BY 4.0 + `tipo` + Dataset JSON-LD)** | #76, #93, #99 |
 | 08 | Busca e filtros | [08-busca-filtros.md](08-busca-filtros.md) | **concluída (`busca.json` + filtros URL + filtro `tipo`)** | #58, #99 |
-| 09 | PDF imprimível das rotas e das cidades | [09-pdf-rotas.md](09-pdf-rotas.md) | **concluída (26 rotas + 381 cidades A4 + SVG + QR + `quarto-ano.pdf` canônico)** | #59, #62, #93 |
+| 09 | PDF imprimível das rotas e das cidades | [09-pdf-rotas.md](09-pdf-rotas.md) | **concluída (26 rotas + 328 cidades A4 + SVG + QR + `quarto-ano.pdf` canônico)** | #59, #62, #93 |
 | 10 | Velocidade, SEO e comparativo contínuo | [10-velocidade-seo-comparativo.md](10-velocidade-seo-comparativo.md) | **concluída (8/8 LCP < 2,5 s, sitemapindex, Mapa Turismo 2026)** | #60–#62 |
 | 11 | Pendências herdadas das rodadas anteriores | [11-pendencias-herdadas.md](11-pendencias-herdadas.md) | **concluída (18/18 itens fechados + legados JSON removidos em M5)** | #55, #96 |
-| 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, links 1,45%)** | #53, #54, #77 |
-| 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **passos técnicos concluídos (1, 2, 10, 13–15b: PRs #92–#101); passos editoriais B/C/D/F contínuos** | #81, #88, #92–#101 |
+| 12 | Base para executar em escala | [12-base-para-escala.md](12-base-para-escala.md) | **concluída (integrador, guardas, mapa de 2.370 URLs)** | #53, #54, #77, #194 |
+| 13 | Qualidade dos dados depois das ondas: base de cada cidade, escopo, links, textos e restos das narrativas superadas | [13-qualidade-dos-dados.md](13-qualidade-dos-dados.md) | **concluída (triagem integral D13/02b/02c + D21 + ordem das aulas)** | #81–#101, #191, #195 |
 | 13b | Números do site: um número para cada coisa (obras, vínculos, cidades, rótulos, Erros 1–5) | [13b-numeros-do-site.md](13b-numeros-do-site.md) | **concluída (Erros 1 a 5 resolvidos e travados no CI)** | #91–#99, #101 |
-| 13c | Plano depois da avaliação de 15/12/2026: tipo nas contagens, rótulo da aula, pertinência, linhas temáticas, aviso regional, recorte Oeste e números da capa | [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md) | **executada (lotes 1 a 7, PRs #104 a #124)** | #102, #103, #104–#124 |
-| 14 | Profundidade e prova: segunda pesquisa nas 87 cidades no mínimo, rastro em todo PR, classificação completa e leituras que cruzam pesquisas | [14-profundidade-e-prova.md](14-profundidade-e-prova.md) · execução em [14-execucao/](14-execucao/README.md) | **em execução (comece por 14-execucao/README.md)** | #125 |
-| 15 | Prova pública: leitura do Claude antes de mesclar (regra 25), como citar, versão datada, metadados de DOI, erratas, artigo de metodologia, leitura humana final, piloto em escola e SETU por último | [15-prova-publica.md](15-prova-publica.md) · execução em [15-execucao/](15-execucao/README.md) | **em execução desde 15/12/2026** | este PR |
-| 16 | Rodada noturna de 15 para 16/12/2026: lotes N0 a N14 em ordem, critério de pronto, conferência do Claude e a lista do que é "praticamente pronto" | [16-rodada-noturna.md](16-rodada-noturna.md) | **em execução na noite de 15 para 16/12/2026** | este PR |
-| 17 | Rumo ao piloto: grau de conferência por ficha, critério único de cidade principal (D21), cidades do piloto 100% conferidas, leituras para o 6º ao 9º ano, protocolo com metas e leitura humana antes do DOI. **Passa à frente dos lotes restantes dos planos 14 a 16** | [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md) | **aberto (16/12/2026)** | — |
-| 18 | Preparar o piloto em blocos grandes: kit das candidatas, mapa das fontes, triagem completa da D13 com régua dos casos limítrofes, leituras do 6º ao 9º ano e pacote da leitura humana. Continua o plano 17 | [18-preparar-o-piloto.md](18-preparar-o-piloto.md) · [18-execucao/](18-execucao/README.md) | **para execução (16/12/2026)** | este PR |
-| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10, D12, D13, D15 e D16–D18 decididas; D19 e D20 abertas; D11 em formalização jurídica; D14 com rascunhos sem envio** | #53, #83, #101 |
-| — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais (15/12/2026)** | #77, #101 |
-| — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54, #101 |
+| 13c | Plano depois da avaliação de 15/12/2026: tipo nas contagens, rótulo da aula, pertinência, linhas temáticas, aviso regional, recorte Oeste e números da capa | [13c-plano-avaliacao-15-12.md](13c-plano-avaliacao-15-12.md) | **concluída (lotes 1 a 7, PRs #104 a #124)** | #102–#124 |
+| 14 | Profundidade e prova: segunda pesquisa nas cidades no mínimo, rastro em todo PR, classificação completa e leituras que cruzam pesquisas | [14-profundidade-e-prova.md](14-profundidade-e-prova.md) · execução em [14-execucao/](14-execucao/README.md) | **superada na fila pelo Plano 17/18 (parou crescimento por volume)** | #125–#167 |
+| 15 | Prova pública: leitura do Claude antes de mesclar (regra 25), como citar, versão datada, metadados de DOI, erratas, artigo de metodologia, leitura humana final, piloto em escola e SETU por último | [15-prova-publica.md](15-prova-publica.md) · execução em [15-execucao/](15-execucao/README.md) | **base técnica concluída; leitura humana e piloto aguardam Guilherme** | #158–#197 |
+| 16 | Rodada noturna de 15 para 16/12/2026: lotes N0 a N14 em ordem, critério de pronto, conferência do Claude e a lista do que é "praticamente pronto" | [16-rodada-noturna.md](16-rodada-noturna.md) | **encerrada pela prioridade do Plano 17** | #160–#167 |
+| 17 | Rumo ao piloto: grau de conferência por ficha, critério único de cidade principal (D21), cidades do piloto 100% conferidas, leituras para o 6º ao 9º ano, protocolo com metas e leitura humana antes do DOI. **Passa à frente dos lotes restantes dos planos 14 a 16** | [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md) | **P17.0–P17.3, P17.5–P17.7, P17.9–P17.10 feitos; P17.4 e P17.8 aguardam Guilherme** | #167, #184–#197 |
+| 18 | Preparar o piloto em blocos grandes: kit das candidatas, mapa das fontes, triagem completa da D13 com régua dos casos limítrofes, leituras do 6º ao 9º ano e pacote da leitura humana. Continua o plano 17 | [18-preparar-o-piloto.md](18-preparar-o-piloto.md) · [18-execucao/](18-execucao/README.md) | **concluído (P18.1–P18.5)** | #193–#197, #199 |
+| — | Decisões do Guilherme, abertas e tomadas | [decisoes.md](decisoes.md) | **D1–D10, D12, D13, D15–D18 e D21 decididas; D11, D14, D19 e D20 com Guilherme** | #53, #83, #191 |
+| — | Placar: como saber se estamos à frente | [placar.md](placar.md) | **atualizado com medições reais (16/12/2026)** | #77, #101, #199 |
+| — | Regras inegociáveis para quem executa | [regras.md](regras.md) | **ativa (guardas no CI)** | #54, #101, #186 |
 | — | Modelos de brief, PR, relatório, mensagens e glossário | [modelos/](modelos/) | **completos (6 modelos)** | #73, #75, #101 |
-| — | Dados auxiliares de planejamento (18 sem pesquisa, dicionário, listas da frente 13; bases oficiais promovidas para `src/data/`) | [dados/](dados/) | **completos** | #62, #64, #74–#76, #99 |
+| — | Dados auxiliares de planejamento (`sem-pesquisa-suficiente.csv` com 71 municípios, dicionário, listas da frente 13; bases oficiais promovidas para `src/data/`) | [dados/](dados/) | **completos** | #62–#76, #191, #195 |
 
-## Ordem executada e próximos passos (15/12/2026)
+## Ordem executada e próximos passos (16/12/2026)
 
-1. **Concluído (14–15/12/2026):** Norte único, Regras e Decisões (D1–D10, D12); Frente 12 (base de escala); Frente 11 (pendências); Frentes 01/01b (Ondas 1–8 → 381 cidades); Frente 02 (textos, perguntas e 26 rotas); Frentes 03–10 (canais, acessibilidade, EN/ES, festas, dados abertos, busca, PDFs, SEO); Série Higiene H1–H8 (PRs #78–#89); e **Unificação Metodológica M1–M8** (PRs #92–#101), fechando integralmente a [13b](13b-numeros-do-site.md) e os passos técnicos 1, 2, 10 e 13–15b da [Frente 13](13-qualidade-dos-dados.md).
-2. **Próximas etapas contínuas (Frente 13 — pesquisa e leitura documental):** revisão das 98 cidades finas (Lista 01) + busca de 2º trabalho próprio e aplicação da D12; classificação de `escopo` dos 490 `pronto` não-IBGE antigos (Lista 02a) e vereditos das Listas 02b e 02c; substituição dos 30 links ruins/ausentes (6 `pronto`, Lista 03); reescrita gradual das aberturas pelo IBGE (Lista 05) e resumos repetidos (Lista 06); novos lugares no mapa (Lista 07); e envios da Frente 03 mediante aprovação expressa do Guilherme (Regra 17) + formalização jurídica (D11).
+1. **Concluído (14–16/12/2026):** Norte único, Regras e Decisões (D1–D10, D12–D13, D15–D18, D21); Frentes 01–13, Higiene H1–H8, Unificação Metodológica M1–M8, Planos 13b–15, tarefas técnicas do Plano 17 (P17.0–P17.3, P17.5–P17.7, P17.9–P17.10) e **Plano 18 completo (P18.1–P18.5, PRs #194–#199)**.
+2. **Próximos passos (com o Guilherme — ver [../piloto/README.md](../piloto/README.md)):** escolher de 5 a 10 cidades em `docs/piloto/cidades-candidatas.md` (destrava P17.4 — conferência 100% pelo Claude), encaminhar o caderno da leitura humana (`docs/leitura-humana/caderno.html`) à Prof.ª Eliane (destrava P17.8 e DOI D19), assinar o termo Simprax–NCS (D11) e convidar 2 ou 3 professores para aplicar o piloto Modo A em fevereiro de 2027.
 
 ## Decisões que são do Guilherme
 

@@ -2716,7 +2716,8 @@
       "tipo": "pesquisa",
       "escopo": "regiao",
       "pertinencia": "lugar",
-      "cu": "Memória da hanseníase: use “hanseníase” e “pessoas atingidas” e não identifique ex-pacientes nem moradores."
+      "cu": "Memória da hanseníase: use “hanseníase” e “pessoas atingidas” e não identifique ex-pacientes nem moradores.",
+      "conf": "claude"
     },
     {
       "pt": "Centro de Piraquara e estação ferroviária (ligação com o Eixo 1 pela ferrovia)",
@@ -6163,7 +6164,8 @@
       "tipo": "pesquisa",
       "escopo": "municipio",
       "pertinencia": "coleta",
-      "cu": "Texto técnico de geografia física; serve melhor ao ensino médio."
+      "cu": "Texto técnico de geografia física; serve melhor ao ensino médio.",
+      "conf": "claude"
     }
   ],
   "Nova Laranjeiras": [
@@ -9336,7 +9338,8 @@
       "tx": "O trabalho de Santos Neto (2008) apresenta um estudo de caso sobre o ensino de literatura a partir das preferências de leitura de um grupo de catorze estudantes do primeiro ano do ensino médio…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "coleta"
+      "pertinencia": "coleta",
+      "conf": "claude"
     }
   ],
   "Ourizona": [
@@ -10891,7 +10894,8 @@
       "tx": "A pesquisa analisa as relações de gênero no meio rural e como a organização social e econômica transforma relações de poder nos espaços doméstico e público. Por meio de estudo de caso em uma…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "coleta"
+      "pertinencia": "coleta",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -11286,7 +11290,8 @@
       "tx": "O estudo avalia a riqueza florística de samambaias epífitas em trilhas do Parque Municipal Guairacá, em Paula Freitas, registrando dez espécies em oito gêneros e quatro famílias na Floresta…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "coleta"
+      "pertinencia": "coleta",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -11668,7 +11673,8 @@
       "tx": "A tese realizou reconstruções paleogeográficas e paleoambientais a partir de fitólitos, espículas de esponjas, diatomáceas e sinais isotópicos em um perfil de solo da Formação Caiuá e em…",
       "tipo": "pesquisa",
       "escopo": "regiao",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Planície aluvial do rio Ivaí (noroeste do Paraná)",

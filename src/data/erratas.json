@@ -361,6 +361,16 @@
         "Wenceslau Braz"
       ],
       "texto": "Revisão integral de pertinência e escopo em 38 referências (36 reclassificadas como estudo de coleta em amostra pontual, unidade de saúde ou escola isolada, e 2 ajustadas para escopo regional): 8 municípios passaram ao segundo nível regional, 17 saíram temporariamente da rede (com redirecionamento para /cidades-em-pesquisa/), todas as cidades da rede passaram a abrir a seção escolar por pesquisa pertinente e o grau de conferência foi sincronizado com as leituras recentes."
+    },
+    {
+      "data": "2026-12-16",
+      "pr": 196,
+      "tipo": "conteudo",
+      "cidades": [
+        "Apucarana",
+        "Londrina"
+      ],
+      "texto": "Na revisão das leituras reescritas para o 6º ao 9º ano, a referência ao estudo de Colasante e Calvente em Londrina passou a situar explicitamente o ano de 2012 (em vez de tempo presente) para os sete municípios com bens tombados, e a abertura de Apucarana passou a atribuir diretamente o dado inicial à pesquisa de Bomba (2016)."
     }
   ]
 }
