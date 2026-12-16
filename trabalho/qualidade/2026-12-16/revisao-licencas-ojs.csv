@@ -1,0 +1,21 @@
+revista_base,licenca_na_fonte,nc_recomendado,acao,observacao
+periodicos.sbu.unicamp.br/ojs/index.php/histedbr,CC BY 4.0,false,harmonizar_nc_false,Licenca CC BY 4.0 lida na pagina da revista
+periodicos.sbu.unicamp.br/ojs/index.php/resgate,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida na pagina da revista
+revistas.ufpr.br/historia,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida na pagina da revista
+periodicos.ufsm.br/geografia,CC BY-NC-SA 4.0,true,harmonizar_nc_true,Licenca CC BY-NC-SA 4.0 lida na pagina da revista
+revistas.ufpr.br/sclplr,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida na pagina da revista
+revistas.ufpr.br/floresta,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida na pagina da revista
+seer.ufu.br/index.php/caminhosdegeografia,CC BY-NC-ND 4.0,true,harmonizar_nc_true,Licenca CC BY-NC-ND 4.0 lida na pagina da revista
+ojs.ufgd.edu.br/index.php/FRONTEIRAS,CC BY-NC-SA 4.0,true,harmonizar_nc_true,Licenca CC BY-NC-SA 4.0 lida na pagina da revista
+www.e-publicacoes.uerj.br/geouerj,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida na pagina da revista
+e-revista.unioeste.br/index.php/gepec,CC BY-NC-SA 4.0,true,harmonizar_nc_true,Licenca CC BY-NC-SA 4.0 lida na pagina da revista
+periodicos.unb.br/index.php/adturismo,CC BY 4.0,false,harmonizar_nc_false,Licenca CC BY 4.0 lida na pagina da revista
+revistas.uepg.br/index.php/tp,CC BY 4.0,false,harmonizar_nc_false,Licenca CC BY 4.0 lida na pagina da revista
+periodicos.ufnt.edu.br/index.php/geografia,CC BY 4.0,false,harmonizar_nc_false,Licenca CC BY 4.0 lida na pagina da revista
+ojs.uel.br/revistas/uel/index.php/Geographia,CC BY-NC-ND 4.0,true,harmonizar_nc_true,Licenca CC BY-NC-ND 4.0 lida em /about/submissions e pagina de artigo
+ojs.uel.br/revistas/uel/index.php/geografia,CC BY-NC 4.0,true,harmonizar_nc_true,Licenca CC BY-NC 4.0 lida em /about e pagina de artigo
+revistas.ufpr.br/nep,Acesso aberto sem clausula NC declarada,false,harmonizar_nc_false,"Sem selo CC-NC em /about, /about/submissions e artigo"
+revistas.ufpr.br/turismo,Acesso aberto sem clausula NC declarada,false,harmonizar_nc_false,"Sem selo CC-NC em /about, /about/submissions e artigo"
+revistas.uepg.br/index.php/ahu,Acesso aberto sem clausula NC declarada,false,harmonizar_nc_false,"Sem selo CC-NC em /about, /about/submissions e artigo"
+periodicos.ufpel.edu.br/index.php/Memoria,Acesso aberto sem clausula NC declarada,false,harmonizar_nc_false,"Sem selo CC-NC em /about, /about/submissions e artigo"
+seer.assis.unesp.br/index.php/facesdahistoria,Indisponivel na checagem (conservador),true,manter_nc_true_conservador,Regra 18: servidor indisponivel na consulta de 16/12/2026; manter restricao NC por cautela
