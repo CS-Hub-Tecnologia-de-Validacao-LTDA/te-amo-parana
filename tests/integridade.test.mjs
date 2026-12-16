@@ -436,14 +436,14 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(saoBenDet && /Novo PAC|IPHAN/i.test(saoBenDet.situacaoConferencia || ''), 'Igreja São Benedito (Antonina) traz aviso de restauro Novo PAC/IPHAN');
 
   // Valida acervo-academico.json (ZERO NC e ZERO fallback de autoria!)
-  assert.equal(acervoAcademico.totalObras, 1922);
-  assert.equal(acervoAcademico.totalVinculos, 2149);
+  assert.equal(acervoAcademico.totalObras, 1862);
+  assert.equal(acervoAcademico.totalVinculos, 2089);
   assert.equal(acervoAcademico.totalVinculosRecorte, 4);
-  assert.equal(acervoAcademico.totalCatalogado, 2149);
+  assert.equal(acervoAcademico.totalCatalogado, 2089);
   assert.equal(acervoAcademico.totalPronto, undefined, 'totalPronto (pronto+complementar) foi descontinuado pelo NORTE.md');
   assert.equal(acervoAcademico.obrasPorSituacao.restricao, 10);
-  assert.equal(acervoAcademico.totalPrioridadeA, 980);
-  assert.equal(acervoAcademico.cidadesCatalogadas, 345);
+  assert.equal(acervoAcademico.totalPrioridadeA, 948);
+  assert.equal(acervoAcademico.cidadesCatalogadas, 328);
   assert.equal(acervoAcademico.destaques.length, 40);
   for (const t of acervoAcademico.destaques) {
     assert.equal(t.prioridade, 'A', `Destaque deve ser Prioridade A: ${t.titulo}`);
@@ -461,8 +461,8 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
     [...LINHAS_TEMATICAS_IDS],
     'linhasTematicas de eixos-escola.json devem bater com src/lib/linhasTematicas.ts',
   );
-  assert.equal(eixosEscola.resumoContagens.obras, 1922, 'eixos-escola.json deve contabilizar 1922 obras distintas');
-  assert.equal(eixosEscola.resumoContagens.vinculos, 2149, 'eixos-escola.json deve indexar todos os 2149 vínculos obra×cidade');
+  assert.equal(eixosEscola.resumoContagens.obras, 1862, 'eixos-escola.json deve contabilizar 1862 obras distintas');
+  assert.equal(eixosEscola.resumoContagens.vinculos, 2089, 'eixos-escola.json deve indexar todos os 2089 vínculos obra×cidade');
   assert.equal(eixosEscola.resumoContagens.vinculosRecorte, 4, 'eixos-escola.json deve separar 4 vínculos em porRecorte');
   const nomesRedeSet = new Set(redeParana.cidades.map((c) => c.nome));
   const chavesPorCidade = Object.keys(eixosEscola.porCidade);
@@ -742,14 +742,14 @@ test('camada XR / 360° / VR: catálogo declarativo aberto (custo R$ 0), Eixos 1
   assert.ok(viteCfg.includes('xrModal'), 'vite.config.ts deve excluir xrModal do modulePreload inicial');
 });
 
-test('rede de 345 cidades (D21): 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
+test('rede de 328 cidades (D21 + P18.2): 9 eixos, 18 territórios oficiais (Decreto 10.256/2025), cada cidade em um território e com acervo coerente', () => {
   const { cidades, territorios, resumo, fonteTerritorios } = redeParana;
-  assert.equal(cidades.length, 345);
-  assert.equal(resumo.cidades, 273);
-  assert.equal(resumo.cidadesRegionais, 72);
+  assert.equal(cidades.length, 328);
+  assert.equal(resumo.cidades, 250);
+  assert.equal(resumo.cidadesRegionais, 78);
   assert.equal(resumo.eixos, 9);
   assert.equal(territorios.length, 18);
-  assert.equal(new Set(cidades.map((c) => c.nome)).size, 345, 'cidades sem repetição');
+  assert.equal(new Set(cidades.map((c) => c.nome)).size, 328, 'cidades sem repetição');
   // P17.2 (D21 + D12 + D13): 100% das cidades principais e regionais fecham o critério sem desvio
   const d12 = reavaliarNiveisD12({ dataDir: path.join(root, 'src/data'), aplicar: false });
   assert.deepEqual(d12.promovidasPrincipal, [], 'Nenhuma cidade regional deve estar pendente de promoção');
@@ -765,7 +765,7 @@ test('rede de 345 cidades (D21): 9 eixos, 18 territórios oficiais (Decreto 10.2
   assert.equal(cidades.filter((c) => c.noMapa).length, resumo.cidadesNoMapa);
   assert.ok(/^https:\/\/www\.turismo\.pr\.gov\.br\//.test(fonteTerritorios.url) && /10\.256\/2025/.test(fonteTerritorios.norma));
   const noTerritorio = territorios.flatMap((t) => t.cidadesDaRede);
-  assert.equal(noTerritorio.length, 345, 'cada cidade aparece em um território só');
+  assert.equal(noTerritorio.length, 328, 'cada cidade aparece em um território só');
   for (const c of cidades) {
     assert.ok(c.eixo >= 1 && c.eixo <= 9, `eixo válido: ${c.nome}`);
     assert.ok(noTerritorio.includes(c.nome) && territorios.find((t) => t.nome === c.territorio)?.cidadesDaRede.includes(c.nome), `território coerente: ${c.nome}`);

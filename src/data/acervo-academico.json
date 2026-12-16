@@ -1,31 +1,31 @@
 {
-  "totalObras": 1922,
-  "totalVinculos": 2149,
-  "totalCatalogado": 2149,
+  "totalObras": 1862,
+  "totalVinculos": 2089,
+  "totalCatalogado": 2089,
   "obrasPorSituacao": {
-    "pronto": 1252,
+    "pronto": 1196,
     "restricao": 10,
-    "complementar": 482,
-    "conferir": 178
+    "complementar": 481,
+    "conferir": 175
   },
   "obrasPorTipo": {
-    "pesquisa": 1561,
-    "dado_oficial": 282,
+    "pesquisa": 1516,
+    "dado_oficial": 267,
     "poder_publico": 42,
     "norma": 2,
     "registro_inpi": 12,
     "noticia": 14,
     "editorial_institucional": 9
   },
-  "obrasPrioridadeA": 918,
-  "obrasUsoNaoComercial": 205,
-  "totalProntoTextoBase": 1326,
-  "totalComplementar": 609,
+  "obrasPrioridadeA": 886,
+  "obrasUsoNaoComercial": 203,
+  "totalProntoTextoBase": 1270,
+  "totalComplementar": 608,
   "totalProntoComRestricao": 10,
-  "totalConferirAntes": 204,
-  "totalPrioridadeA": 980,
-  "totalUsoNaoComercial": 228,
-  "cidadesCatalogadas": 345,
+  "totalConferirAntes": 201,
+  "totalPrioridadeA": 948,
+  "totalUsoNaoComercial": 226,
+  "cidadesCatalogadas": 328,
   "destaques": [
     {
       "cidade": "Antonina",

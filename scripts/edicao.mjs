@@ -101,7 +101,7 @@ async function publicar(
   { verso = false, html = '', estilo = '', chamada = titulo, jsonLd = null, noindex = false, canonicalUrl = null, ogCompartilhada = false } = {},
 ) {
   if (erroPublicacao) throw erroPublicacao;
-  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados', 'como-citar', 'errata'].includes(tipo) && slug === '';
+  const indice = ['passeios', 'atlas', 'lugares', 'bussola', 'escola', 'festas', 'agenda-2030', 'sobre', 'acessibilidade', 'quem-ajuda', 'dados', 'como-citar', 'errata', 'cidades-em-pesquisa'].includes(tipo) && slug === '';
   if (!indice) assert.match(slug, /^[a-z0-9_-]+$/);
   assert(titulo && descricao && etiqueta, [tipo, slug, titulo, descricao, etiqueta].join(' '));
   const path = indice ? '/' + tipo + '/' : '/' + tipo + '/' + slug + (verso ? '/verso/' : '/');
@@ -268,11 +268,12 @@ const regioes = ler('regioes');
 const ods = ler('ods');
 
 const eixosCont = ler('eixos-escola').resumoContagens;
+const cidadesMapaAtrativos = new Set(atrativos.map(a => a.cidade)).size;
 writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)}, ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${eixosCont.obras.toLocaleString('pt-BR')} obras distintas (${(eixosCont.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${cidadesMapaAtrativos} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)} (${redeParana.resumo.cidadesNoMapa} na rede com lugares no mapa), ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${eixosCont.obras.toLocaleString('pt-BR')} obras distintas (${(eixosCont.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/
@@ -281,6 +282,7 @@ writeFileSync(
 - Bússola de viagem (399 municípios do Paraná): ${dominio}/bussola/
 - Atlas fotográfico (${fotos.size} imagens abertas): ${dominio}/atlas/
 - Para a escola (9 eixos, 10 aulas com fotos, 4º ano, ${eixosCont.obras.toLocaleString('pt-BR')} obras / ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos): ${dominio}/escola/
+- Cidades ainda sem pesquisa suficiente: ${dominio}/cidades-em-pesquisa/
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
 - Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
 - Dados abertos (CSV e GeoJSON sob licença CC BY 4.0): ${dominio}/dados/

@@ -526,15 +526,15 @@ test('13c Lote 5 (P1.4, P3.4-5, D12): Opção A rejeita INPI/coleta, rebaixa pes
     const csvOut = path.join(tmpDir, 'consequencias.csv');
     const resD12 = reavaliarNiveisD12({ dataDir: tmpDir, aplicar: false, outCsvPath: csvOut });
     assert.ok(fs.existsSync(csvOut), 'consequencias.csv deve ser gerado');
-    assert.equal(resD12.mantidasPrincipais.length, 273);
-    assert.equal(resD12.mantidasRegionais.length, 72);
+    assert.equal(resD12.mantidasPrincipais.length, 250);
+    assert.equal(resD12.mantidasRegionais.length, 78);
     const totalAval =
       resD12.mantidasPrincipais.length +
       resD12.mantidasRegionais.length +
       resD12.promovidasPrincipal.length +
       resD12.rebaixadasRegional.length +
       resD12.removidasRede.length;
-    assert.equal(totalAval, 345);
+    assert.equal(totalAval, 328);
     assert.equal(resD12.promovidasPrincipal.length, 0);
     assert.equal(resD12.rebaixadasRegional.length, 0);
     assert.equal(resD12.removidasRede.length, 0);
