@@ -272,7 +272,7 @@ export class EscolaEixosModal {
   private abaAtiva: AbaEscola = 'sequencias';
   private eixoAtivoId: string = 'eixo-5-norte-cafe';
   private nivelAtivo: 'fundamental' | 'medio' = 'fundamental';
-  private cidadeFiltro = 'todas';
+  private cidadeFiltro = this.eixoAtivoId;
   private situacaoFiltro: 'prontos' | 'complementar' | 'conferir' | 'todos' = 'todos';
   private linhaFiltro = 'todas';
   private tipoFiltro = 'todos';
@@ -306,6 +306,7 @@ export class EscolaEixosModal {
     }
     if (opts?.eixoId && DADOS.eixos.some((e) => e.id === opts.eixoId)) {
       this.eixoAtivoId = opts.eixoId;
+      if (!opts.cidade) this.cidadeFiltro = opts.eixoId;
     }
     if (!this.shellMontado) this.renderShell();
     this.selecionarAba(this.abaAtiva, false);

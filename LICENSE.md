@@ -28,4 +28,4 @@ Todas as fontes são auto-hospedadas (sem requisições a servidores externos de
 
 - **Fraunces** (`@fontsource/fraunces`) — texto integral da licença em `public/fontes/OFL-Fraunces.txt`.
 - **IBM Plex Mono** (`@fontsource/ibm-plex-mono`) — texto integral da licença em `public/fontes/OFL-IBM-Plex-Mono.txt`.
-- **Caveat** (`public/fontes/caveat.woff`) — texto integral da licença em `public/fontes/OFL-Caveat.txt`.
+- **Caveat** (`public/fontes/caveat-latin.woff2` e matriz de build `scripts/fontes/caveat.woff`) — texto integral da licença em `public/fontes/OFL-Caveat.txt`.

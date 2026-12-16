@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 const fontes = {
   Livro: 'node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff',
   Tipo: 'node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff',
-  Mao: 'public/fontes/caveat.woff',
+  Mao: 'scripts/fontes/caveat.woff',
 };
 for (const [nome, arquivo] of Object.entries(fontes)) {
   if (!GlobalFonts.registerFromPath(arquivo, nome)) throw new Error(arquivo);
@@ -190,7 +190,7 @@ export async function imprimir({ local, foto, titulo: nome, serie, etiqueta, cap
       await selo(ctx, 898, 310, 212, tinta, local);
     }
     ctx.restore();
-    return await (capa ? matriz.encode('png') : matriz.encode('jpeg', 84));
+    return await (capa ? matriz.encode('png') : matriz.encode('jpeg', 74));
   } finally {
     devolverCanvas(matriz);
   }
