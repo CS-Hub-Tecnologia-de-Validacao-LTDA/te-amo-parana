@@ -178,12 +178,12 @@ test('Frente 13 (passo 1): conferir-qualidade.mjs gera 10 CSVs e resumo offline 
   assert.deepEqual(detectarGeneroAdivinhado('Como a autora aponta e as autoras reforçam'), ['a autora', 'as autoras']);
 
   const { resumo } = analisarQualidade({ dataDir: 'src/data' });
-  assert.equal(resumo.cidadesRede, 377);
+  assert.equal(resumo.cidadesRede, 345);
   assert.equal(resumo.nresDistintosLimpos, 32);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 14);
-  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 29);
-  assert.equal(resumo.cidadesFinasSemReservaRegional, 10);
-  assert.equal(resumo.obras, 2019);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisa, 0);
+  assert.equal(resumo.cidadesPrincipaisUmaPesquisaPropria, 0);
+  assert.equal(resumo.cidadesFinasSemReservaRegional, 0);
+  assert.equal(resumo.obras, 1922);
 
   const dir = mkdtempSync(path.join(tmpdir(), 'te-amo-qual-'));
   try {

@@ -156,7 +156,13 @@ test('Cidades sem lugar no mapa têm >= 2 trabalhos pronto do seu nível (>= 1 n
     const regional = cid.nivel === 'regional';
     const prontosNivel = regional
       ? trabalhos.filter((t) => t.s === 'pronto')
-      : trabalhos.filter((t) => t.s === 'pronto' && t.escopo !== 'regiao');
+      : trabalhos.filter(
+          (t) =>
+            t.s === 'pronto' &&
+            t.tipo === 'pesquisa' &&
+            t.escopo === 'municipio' &&
+            t.pertinencia === 'lugar',
+        );
 
     assert.ok(
       prontosNivel.length >= 2,
@@ -539,6 +545,33 @@ test('Plano 17 (P17.9): alarme de lote exige 5 confere na 1ª rodada, dispara co
   const wf = fs.readFileSync(path.join(root, '.github/workflows/leitura-claude.yml'), 'utf8');
   assert.match(wf, /Alarme de lote/i, 'Workflow da Regra 25 deve usar o nome alarme de lote');
   assert.doesNotMatch(wf, /port[aã]o|lote conferido/i, 'Workflow não deve chamar o alarme de portão nem de lote conferido');
+});
+
+test('Plano 17 (P17.2 / D21): toda cidade principal tem >= 2 pesquisas próprias pronto com pertinencia: "lugar"', () => {
+  const rede = lerJson('src/data/rede-parana.json');
+  const eixos = lerJson('src/data/eixos-escola.json');
+  const principais = rede.cidades.filter((c) => c.nivel !== 'regional');
+  assert.ok(principais.length > 0, 'Deve haver cidades principais na rede');
+
+  const violacoes = [];
+  for (const c of principais) {
+    const lista = eixos.porCidade[c.nome] || [];
+    const propriasLugar = lista.filter(
+      (t) =>
+        t.s === 'pronto' &&
+        t.tipo === 'pesquisa' &&
+        t.escopo === 'municipio' &&
+        t.pertinencia === 'lugar',
+    );
+    if (propriasLugar.length < 2) {
+      violacoes.push(`${c.nome} (${propriasLugar.length} pesquisa(s) própria(s) lugar)`);
+    }
+  }
+  assert.deepEqual(
+    violacoes,
+    [],
+    `D21 violada: cidades principais com menos de 2 pesquisas próprias pronto pertinencia="lugar": ${violacoes.join(', ')}`,
+  );
 });
 
 

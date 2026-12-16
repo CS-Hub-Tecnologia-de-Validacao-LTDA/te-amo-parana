@@ -1,0 +1,378 @@
+municipio,eixo,territorio,nivel_atual,nivel_novo,acao,mun_pesq_lugar,mun_ibge,reg_pesq_lugar,motivo
+Antonina,1,Litoral do Paraná,principal,principal,manter,6,0,1,mantém critério atual
+Guaraqueçaba,1,Litoral do Paraná,principal,principal,manter,3,0,0,mantém critério atual
+Guaratuba,1,Litoral do Paraná,principal,principal,manter,2,0,1,mantém critério atual
+Matinhos,1,Litoral do Paraná,principal,principal,manter,2,0,1,mantém critério atual
+Morretes,1,Litoral do Paraná,principal,principal,manter,2,0,3,mantém critério atual
+Paranaguá,1,Litoral do Paraná,principal,principal,manter,3,0,1,mantém critério atual
+Pontal do Paraná,1,Litoral do Paraná,principal,principal,manter,4,0,0,mantém critério atual
+Arapoti,2,Campos Gerais,principal,principal,manter,2,1,2,mantém critério atual
+Carambeí,2,Campos Gerais,principal,principal,manter,2,0,1,mantém critério atual
+Castro,2,Campos Gerais,principal,principal,manter,6,0,1,mantém critério atual
+Curiúva,2,Campos Gerais,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Imbaú,2,Campos Gerais,principal,principal,manter,2,1,1,mantém critério atual
+Ipiranga,2,Campos Gerais,principal,principal,manter,2,1,0,mantém critério atual
+Ivaí,2,Campos Gerais,principal,principal,manter,2,1,0,mantém critério atual
+Jaguariaíva,2,Campos Gerais,principal,principal,manter,2,0,2,mantém critério atual
+Ortigueira,2,Campos Gerais,principal,principal,manter,2,1,0,mantém critério atual
+Palmeira,2,Campos Gerais,principal,principal,manter,3,0,0,mantém critério atual
+Piraí do Sul,2,Campos Gerais,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Ponta Grossa,2,Campos Gerais,principal,principal,manter,8,0,0,mantém critério atual
+Reserva,2,Campos Gerais,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+São João do Triunfo,2,Campos Gerais,principal,principal,manter,2,1,0,mantém critério atual
+Sengés,2,Campos Gerais,principal,principal,manter,2,1,0,mantém critério atual
+Telêmaco Borba,2,Campos Gerais,principal,principal,manter,4,0,0,mantém critério atual
+Tibagi,2,Campos Gerais,principal,principal,manter,2,0,3,mantém critério atual
+Ventania,2,Campos Gerais,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Wenceslau Braz,2,Norte Pioneiro,principal,principal,manter,3,0,1,mantém critério atual
+Campo Largo,2,Rotas do Pinhão,principal,principal,manter,3,0,0,mantém critério atual
+Lapa,2,Rotas do Pinhão,principal,principal,manter,3,0,1,mantém critério atual
+Rio Negro,2,Rotas do Pinhão,principal,principal,manter,2,0,1,mantém critério atual
+Palmas,2,Vales do Iguaçu,principal,principal,manter,2,0,4,mantém critério atual
+Altamira do Paraná,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,0,mantém critério atual
+Araruna,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,0,1,mantém critério atual
+Barbosa Ferraz,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,0,mantém critério atual
+Boa Esperança,3,"Ecoaventuras, Histórias e Sabores",principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Campina da Lagoa,3,"Ecoaventuras, Histórias e Sabores",regional,regional,manter,0,1,1,mantém critério atual
+Campo Mourão,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,4,0,0,mantém critério atual
+Corumbataí do Sul,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,0,0,mantém critério atual
+Engenheiro Beltrão,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,1,mantém critério atual
+Fênix,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,3,0,1,mantém critério atual
+Goioerê,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,1,mantém critério atual
+Iretama,3,"Ecoaventuras, Histórias e Sabores",principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 3 coleta, 0 sem pertinência)"
+Janiópolis,3,"Ecoaventuras, Histórias e Sabores",principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Juranda,3,"Ecoaventuras, Histórias e Sabores",principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Luiziana,3,"Ecoaventuras, Histórias e Sabores",principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Mamborê,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,3,0,0,mantém critério atual
+Moreira Sales,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,1,mantém critério atual
+Nova Cantu,3,"Ecoaventuras, Histórias e Sabores",principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Peabiru,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,0,2,mantém critério atual
+Quinta do Sol,3,"Ecoaventuras, Histórias e Sabores",principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Rancho Alegre D'Oeste,3,"Ecoaventuras, Histórias e Sabores",regional,regional,manter,0,1,2,mantém critério atual
+Terra Boa,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,2,mantém critério atual
+Ubiratã,3,"Ecoaventuras, Histórias e Sabores",principal,principal,manter,2,1,0,mantém critério atual
+Porto Amazonas,4,Campos Gerais,principal,principal,manter,2,1,3,mantém critério atual
+Antônio Olinto,4,Sul do Paraná,principal,regional,mover_regional,1,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Bituruna,4,Sul do Paraná,principal,principal,manter,2,0,0,mantém critério atual
+Cruz Machado,4,Sul do Paraná,principal,principal,manter,3,1,0,mantém critério atual
+General Carneiro,4,Sul do Paraná,principal,principal,manter,3,1,1,mantém critério atual
+Paula Freitas,4,Sul do Paraná,principal,regional,mover_regional,1,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Paulo Frontin,4,Sul do Paraná,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Porto Vitória,4,Sul do Paraná,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+São Mateus do Sul,4,Sul do Paraná,principal,principal,manter,3,0,3,mantém critério atual
+União da Vitória,4,Sul do Paraná,principal,principal,manter,3,1,3,mantém critério atual
+Fernandes Pinheiro,4,Terra dos Pinheirais,principal,principal,manter,2,1,1,mantém critério atual
+Guamiranga,4,Terra dos Pinheirais,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Guarapuava,4,Terra dos Pinheirais,principal,principal,manter,4,0,3,mantém critério atual
+Imbituva,4,Terra dos Pinheirais,principal,principal,manter,3,1,0,mantém critério atual
+Inácio Martins,4,Terra dos Pinheirais,principal,principal,manter,4,1,0,mantém critério atual
+Irati,4,Terra dos Pinheirais,principal,principal,manter,7,0,0,mantém critério atual
+Mallet,4,Terra dos Pinheirais,principal,principal,manter,3,0,0,mantém critério atual
+Prudentópolis,4,Terra dos Pinheirais,principal,principal,manter,3,0,0,mantém critério atual
+Rebouças,4,Terra dos Pinheirais,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Rio Azul,4,Terra dos Pinheirais,principal,principal,manter,2,1,0,mantém critério atual
+Teixeira Soares,4,Terra dos Pinheirais,principal,principal,manter,3,1,0,mantém critério atual
+Ângulo,5,Encantos dos Ipês,regional,regional,manter,0,1,1,mantém critério atual
+Astorga,5,Encantos dos Ipês,principal,principal,manter,2,1,3,mantém critério atual
+Atalaia,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Colorado,5,Encantos dos Ipês,principal,principal,manter,2,1,1,mantém critério atual
+Doutor Camargo,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Floraí,5,Encantos dos Ipês,principal,principal,manter,3,1,0,mantém critério atual
+Floresta,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Flórida,5,Encantos dos Ipês,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Iguaraçu,5,Encantos dos Ipês,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Itaguajé,5,Encantos dos Ipês,regional,regional,manter,0,1,2,mantém critério atual
+Itambé,5,Encantos dos Ipês,principal,principal,manter,2,1,1,mantém critério atual
+Ivatuba,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Jardim Olinda,5,Encantos dos Ipês,principal,regional,mover_regional,1,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Mandaguaçu,5,Encantos dos Ipês,regional,regional,manter,0,1,1,mantém critério atual
+Mandaguari,5,Encantos dos Ipês,principal,principal,manter,2,0,0,mantém critério atual
+Marialva,5,Encantos dos Ipês,principal,principal,manter,2,0,1,mantém critério atual
+Maringá,5,Encantos dos Ipês,principal,principal,manter,10,0,1,mantém critério atual
+Munhoz de Melo,5,Encantos dos Ipês,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Nossa Senhora das Graças,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Nova Esperança,5,Encantos dos Ipês,principal,principal,manter,3,1,1,mantém critério atual
+Ourizona,5,Encantos dos Ipês,regional,regional,manter,0,1,1,mantém critério atual
+Paiçandu,5,Encantos dos Ipês,principal,principal,manter,2,1,1,mantém critério atual
+Paranacity,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Santa Fé,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Santo Inácio,5,Encantos dos Ipês,principal,principal,manter,2,1,2,mantém critério atual
+São Jorge do Ivaí,5,Encantos dos Ipês,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Sarandi,5,Encantos dos Ipês,principal,principal,manter,2,0,1,mantém critério atual
+Uniflor,5,Encantos dos Ipês,principal,principal,manter,2,1,0,mantém critério atual
+Boa Ventura de São Roque,5,"Entre Matas, Morros e Rios",principal,principal,manter,3,1,0,mantém critério atual
+Campina do Simão,5,"Entre Matas, Morros e Rios",regional,regional,manter,0,1,1,mantém critério atual
+Cândido de Abreu,5,"Entre Matas, Morros e Rios",principal,principal,manter,3,1,0,mantém critério atual
+Cantagalo,5,"Entre Matas, Morros e Rios",principal,principal,manter,2,1,0,mantém critério atual
+Goioxim,5,"Entre Matas, Morros e Rios",principal,principal,manter,3,1,0,mantém critério atual
+Laranjal,5,"Entre Matas, Morros e Rios",principal,principal,manter,2,1,1,mantém critério atual
+Marquinho,5,"Entre Matas, Morros e Rios",principal,principal,manter,2,1,1,mantém critério atual
+Mato Rico,5,"Entre Matas, Morros e Rios",regional,regional,manter,0,1,2,mantém critério atual
+Nova Tebas,5,"Entre Matas, Morros e Rios",principal,principal,manter,2,1,0,mantém critério atual
+Santa Maria do Oeste,5,"Entre Matas, Morros e Rios",principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 2 coleta, 0 sem pertinência)"
+Turvo,5,"Entre Matas, Morros e Rios",principal,principal,manter,3,1,0,mantém critério atual
+Virmond,5,"Entre Matas, Morros e Rios",principal,principal,manter,2,1,1,mantém critério atual
+Alvorada do Sul,5,Norte do Paraná,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Arapongas,5,Norte do Paraná,principal,principal,manter,2,1,1,mantém critério atual
+Assaí,5,Norte do Paraná,principal,principal,manter,3,0,0,mantém critério atual
+Bela Vista do Paraíso,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Cafeara,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Cambé,5,Norte do Paraná,principal,principal,manter,4,0,0,mantém critério atual
+Centenário do Sul,5,Norte do Paraná,regional,regional,manter,0,1,1,mantém critério atual
+Congonhinhas,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Figueira,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Florestópolis,5,Norte do Paraná,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Guaraci,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Ibiporã,5,Norte do Paraná,principal,principal,manter,2,0,1,mantém critério atual
+Jaguapitã,5,Norte do Paraná,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Jataizinho,5,Norte do Paraná,principal,principal,manter,2,1,1,mantém critério atual
+Leópolis,5,Norte do Paraná,principal,principal,manter,2,1,1,mantém critério atual
+Londrina,5,Norte do Paraná,principal,principal,manter,2,0,1,mantém critério atual
+Lupionópolis,5,Norte do Paraná,regional,regional,manter,0,1,3,mantém critério atual
+Miraselva,5,Norte do Paraná,regional,regional,manter,0,1,2,mantém critério atual
+Nova América da Colina,5,Norte do Paraná,principal,principal,manter,2,1,1,mantém critério atual
+Nova Fátima,5,Norte do Paraná,regional,regional,manter,0,1,1,mantém critério atual
+Nova Santa Bárbara,5,Norte do Paraná,regional,regional,manter,0,1,1,mantém critério atual
+Pitangueiras,5,Norte do Paraná,regional,regional,manter,0,1,1,mantém critério atual
+Porecatu,5,Norte do Paraná,principal,principal,manter,2,0,1,mantém critério atual
+Primeiro de Maio,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Rancho Alegre,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Rolândia,5,Norte do Paraná,principal,principal,manter,6,0,0,mantém critério atual
+Sabáudia,5,Norte do Paraná,regional,regional,manter,0,1,1,mantém critério atual
+Santa Cecília do Pavão,5,Norte do Paraná,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Santo Antônio do Paraíso,5,Norte do Paraná,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+São Jerônimo da Serra,5,Norte do Paraná,principal,principal,manter,3,1,0,mantém critério atual
+São Sebastião da Amoreira,5,Norte do Paraná,principal,principal,manter,2,0,0,mantém critério atual
+Sapopema,5,Norte do Paraná,principal,principal,manter,2,0,0,mantém critério atual
+Sertaneja,5,Norte do Paraná,principal,fora,sair_rede,0,1,0,"não fecha D21 principal nem regional (0 mun/lugar, 1 IBGE, 0 reg/lugar, 2 coleta, 0 sem pertinência)"
+Sertanópolis,5,Norte do Paraná,principal,principal,manter,2,1,1,mantém critério atual
+Tamarana,5,Norte do Paraná,principal,principal,manter,3,1,0,mantém critério atual
+Uraí,5,Norte do Paraná,principal,principal,manter,2,1,0,mantém critério atual
+Abatiá,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Andirá,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Bandeirantes,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Barra do Jacaré,5,Norte Pioneiro,regional,regional,manter,0,1,2,mantém critério atual
+Cambará,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Carlópolis,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Conselheiro Mairinck,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Cornélio Procópio,5,Norte Pioneiro,principal,principal,manter,3,0,0,mantém critério atual
+Ibaiti,5,Norte Pioneiro,principal,principal,manter,3,1,1,mantém critério atual
+Itambaracá,5,Norte Pioneiro,principal,principal,manter,2,1,1,mantém critério atual
+Jaboti,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Jacarezinho,5,Norte Pioneiro,principal,principal,manter,2,0,2,mantém critério atual
+Japira,5,Norte Pioneiro,regional,regional,manter,0,1,2,mantém critério atual
+Joaquim Távora,5,Norte Pioneiro,principal,principal,manter,2,1,1,mantém critério atual
+Jundiaí do Sul,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Pinhalão,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Quatiguá,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Ribeirão Claro,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Ribeirão do Pinhal,5,Norte Pioneiro,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Salto do Itararé,5,Norte Pioneiro,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Santa Amélia,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Santa Mariana,5,Norte Pioneiro,principal,principal,manter,2,1,0,mantém critério atual
+Santana do Itararé,5,Norte Pioneiro,regional,regional,manter,0,1,1,mantém critério atual
+Santo Antônio da Platina,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Siqueira Campos,5,Norte Pioneiro,principal,principal,manter,2,0,0,mantém critério atual
+Tomazina,5,Norte Pioneiro,principal,principal,manter,2,1,2,mantém critério atual
+Apucarana,5,Vale do Ivaí,principal,principal,manter,3,0,0,mantém critério atual
+Jandaia do Sul,5,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+São Pedro do Ivaí,5,Vale do Ivaí,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Céu Azul,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,1,0,mantém critério atual
+Diamante D'Oeste,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,4,0,0,mantém critério atual
+Entre Rios do Oeste,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,1,0,mantém critério atual
+Foz do Iguaçu,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,6,0,5,mantém critério atual
+Guaíra,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,4,0,0,mantém critério atual
+Itaipulândia,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,0,1,mantém critério atual
+Marechal Cândido Rondon,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,4,0,0,mantém critério atual
+Matelândia,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,4,0,0,mantém critério atual
+Medianeira,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,0,0,mantém critério atual
+Mercedes,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,0,0,mantém critério atual
+Missal,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,0,0,mantém critério atual
+Pato Bragado,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,1,2,mantém critério atual
+Ramilândia,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,1,2,mantém critério atual
+Santa Helena,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,0,1,mantém critério atual
+Santa Tereza do Oeste,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Santa Terezinha de Itaipu,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,0,0,mantém critério atual
+São José das Palmeiras,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,1,1,mantém critério atual
+São Miguel do Iguaçu,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,2,0,0,mantém critério atual
+Serranópolis do Iguaçu,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,1,0,mantém critério atual
+Terra Roxa,6,Cataratas do Iguaçu e Caminho ao Lago de Itaipu,principal,principal,manter,3,0,0,mantém critério atual
+Laranjeiras do Sul,6,"Entre Matas, Morros e Rios",principal,principal,manter,2,0,3,mantém critério atual
+Nova Laranjeiras,6,"Entre Matas, Morros e Rios",principal,principal,manter,2,0,0,mantém critério atual
+Anahy,6,Riquezas do Oeste,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Assis Chateaubriand,6,Riquezas do Oeste,principal,principal,manter,3,0,1,mantém critério atual
+Boa Vista da Aparecida,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Braganey,6,Riquezas do Oeste,regional,regional,manter,0,1,1,mantém critério atual
+Cafelândia,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Campo Bonito,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Capitão Leônidas Marques,6,Riquezas do Oeste,principal,principal,manter,4,1,0,mantém critério atual
+Cascavel,6,Riquezas do Oeste,principal,principal,manter,11,0,1,mantém critério atual
+Catanduvas,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Corbélia,6,Riquezas do Oeste,principal,principal,manter,3,1,0,mantém critério atual
+Diamante do Sul,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Espigão Alto do Iguaçu,6,Riquezas do Oeste,regional,regional,manter,0,1,2,mantém critério atual
+Formosa do Oeste,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Guaraniaçu,6,Riquezas do Oeste,principal,principal,manter,3,1,0,mantém critério atual
+Ibema,6,Riquezas do Oeste,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Iguatu,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Iracema do Oeste,6,Riquezas do Oeste,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Jesuítas,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Lindoeste,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+Maripá,6,Riquezas do Oeste,principal,principal,manter,2,0,1,mantém critério atual
+Nova Aurora,6,Riquezas do Oeste,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Nova Santa Rosa,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Ouro Verde do Oeste,6,Riquezas do Oeste,principal,principal,manter,2,0,1,mantém critério atual
+Palotina,6,Riquezas do Oeste,principal,principal,manter,2,0,1,mantém critério atual
+Quatro Pontes,6,Riquezas do Oeste,principal,principal,manter,4,1,0,mantém critério atual
+Quedas do Iguaçu,6,Riquezas do Oeste,principal,principal,manter,2,1,0,mantém critério atual
+São Pedro do Iguaçu,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Toledo,6,Riquezas do Oeste,principal,principal,manter,3,0,0,mantém critério atual
+Três Barras do Paraná,6,Riquezas do Oeste,principal,principal,manter,3,1,0,mantém critério atual
+Tupãssi,6,Riquezas do Oeste,regional,regional,manter,0,1,1,mantém critério atual
+Vera Cruz do Oeste,6,Riquezas do Oeste,principal,principal,manter,2,1,1,mantém critério atual
+Ampére,6,Vales do Iguaçu,principal,principal,manter,4,1,0,mantém critério atual
+Barracão,6,Vales do Iguaçu,regional,regional,manter,0,1,1,mantém critério atual
+Bela Vista da Caroba,6,Vales do Iguaçu,regional,regional,manter,0,1,2,mantém critério atual
+Boa Esperança do Iguaçu,6,Vales do Iguaçu,regional,regional,manter,0,1,2,mantém critério atual
+Bom Jesus do Sul,6,Vales do Iguaçu,regional,regional,manter,0,1,1,mantém critério atual
+Bom Sucesso do Sul,6,Vales do Iguaçu,regional,regional,manter,0,1,1,mantém critério atual
+Candói,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Capanema,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Chopinzinho,6,Vales do Iguaçu,principal,principal,manter,3,1,1,mantém critério atual
+Clevelândia,6,Vales do Iguaçu,principal,principal,manter,2,1,2,mantém critério atual
+Coronel Domingos Soares,6,Vales do Iguaçu,regional,regional,manter,0,1,2,mantém critério atual
+Coronel Vivida,6,Vales do Iguaçu,principal,principal,manter,3,0,0,mantém critério atual
+Cruzeiro do Iguaçu,6,Vales do Iguaçu,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Dois Vizinhos,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Enéas Marques,6,Vales do Iguaçu,principal,principal,manter,3,1,1,mantém critério atual
+Flor da Serra do Sul,6,Vales do Iguaçu,principal,principal,manter,3,1,1,mantém critério atual
+Foz do Jordão,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Francisco Beltrão,6,Vales do Iguaçu,principal,principal,manter,3,0,1,mantém critério atual
+Honório Serpa,6,Vales do Iguaçu,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Itapejara d'Oeste,6,Vales do Iguaçu,principal,principal,manter,3,1,0,mantém critério atual
+Manfrinópolis,6,Vales do Iguaçu,principal,principal,manter,3,0,0,mantém critério atual
+Mangueirinha,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Mariópolis,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Marmeleiro,6,Vales do Iguaçu,principal,principal,manter,3,0,0,mantém critério atual
+Nova Esperança do Sudoeste,6,Vales do Iguaçu,regional,regional,manter,0,1,1,mantém critério atual
+Nova Prata do Iguaçu,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Pato Branco,6,Vales do Iguaçu,principal,principal,manter,2,0,0,mantém critério atual
+Pérola d'Oeste,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Pinhal de São Bento,6,Vales do Iguaçu,regional,regional,manter,0,1,2,mantém critério atual
+Porto Barreiro,6,Vales do Iguaçu,principal,principal,manter,2,1,2,mantém critério atual
+Pranchita,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Realeza,6,Vales do Iguaçu,principal,principal,manter,4,1,0,mantém critério atual
+Renascença,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Reserva do Iguaçu,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Rio Bonito do Iguaçu,6,Vales do Iguaçu,principal,principal,manter,4,1,0,mantém critério atual
+Salgado Filho,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Salto do Lontra,6,Vales do Iguaçu,principal,principal,manter,4,1,0,mantém critério atual
+Santa Izabel do Oeste,6,Vales do Iguaçu,principal,principal,manter,3,1,0,mantém critério atual
+Santo Antônio do Sudoeste,6,Vales do Iguaçu,principal,principal,manter,3,1,1,mantém critério atual
+São João,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+São Jorge d'Oeste,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Saudade do Iguaçu,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Sulina,6,Vales do Iguaçu,principal,principal,manter,2,1,0,mantém critério atual
+Verê,6,Vales do Iguaçu,principal,principal,manter,2,1,1,mantém critério atual
+Vitorino,6,Vales do Iguaçu,principal,principal,manter,3,0,0,mantém critério atual
+Adrianópolis,7,Rotas do Pinhão,principal,principal,manter,2,0,1,mantém critério atual
+Agudos do Sul,7,Rotas do Pinhão,principal,principal,manter,3,1,0,mantém critério atual
+Almirante Tamandaré,7,Rotas do Pinhão,principal,principal,manter,2,0,0,mantém critério atual
+Araucária,7,Rotas do Pinhão,principal,principal,manter,3,0,1,mantém critério atual
+Balsa Nova,7,Rotas do Pinhão,principal,principal,manter,2,1,0,mantém critério atual
+Bocaiúva do Sul,7,Rotas do Pinhão,principal,principal,manter,2,1,0,mantém critério atual
+Campina Grande do Sul,7,Rotas do Pinhão,principal,principal,manter,2,1,0,mantém critério atual
+Campo do Tenente,7,Rotas do Pinhão,regional,regional,manter,0,1,1,mantém critério atual
+Campo Magro,7,Rotas do Pinhão,principal,principal,manter,2,1,0,mantém critério atual
+Cerro Azul,7,Rotas do Pinhão,principal,principal,manter,2,0,0,mantém critério atual
+Colombo,7,Rotas do Pinhão,principal,principal,manter,3,0,0,mantém critério atual
+Contenda,7,Rotas do Pinhão,principal,fora,sair_rede,0,1,0,"não fecha D21 principal nem regional (0 mun/lugar, 1 IBGE, 0 reg/lugar, 2 coleta, 0 sem pertinência)"
+Curitiba,7,Rotas do Pinhão,principal,principal,manter,8,0,2,mantém critério atual
+Doutor Ulysses,7,Rotas do Pinhão,principal,principal,manter,2,1,2,mantém critério atual
+Fazenda Rio Grande,7,Rotas do Pinhão,principal,principal,manter,3,0,0,mantém critério atual
+Itaperuçu,7,Rotas do Pinhão,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Mandirituba,7,Rotas do Pinhão,principal,principal,manter,2,0,0,mantém critério atual
+Piên,7,Rotas do Pinhão,principal,principal,manter,3,1,0,mantém critério atual
+Pinhais,7,Rotas do Pinhão,principal,principal,manter,3,0,0,mantém critério atual
+Piraquara,7,Rotas do Pinhão,principal,principal,manter,2,1,1,mantém critério atual
+Quatro Barras,7,Rotas do Pinhão,principal,principal,manter,2,0,0,mantém critério atual
+Quitandinha,7,Rotas do Pinhão,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Rio Branco do Sul,7,Rotas do Pinhão,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+São José dos Pinhais,7,Rotas do Pinhão,principal,principal,manter,5,0,1,mantém critério atual
+Tijucas do Sul,7,Rotas do Pinhão,principal,principal,manter,2,1,0,mantém critério atual
+Tunas do Paraná,7,Rotas do Pinhão,principal,principal,manter,2,1,1,mantém critério atual
+Amaporã,8,Águas do Arenito Caiuá,principal,principal,manter,2,1,0,mantém critério atual
+Cruzeiro do Sul,8,Águas do Arenito Caiuá,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Guairaçá,8,Águas do Arenito Caiuá,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Inajá,8,Águas do Arenito Caiuá,regional,regional,manter,0,1,1,mantém critério atual
+Mirador,8,Águas do Arenito Caiuá,regional,regional,manter,0,1,3,mantém critério atual
+Nova Aliança do Ivaí,8,Águas do Arenito Caiuá,regional,regional,manter,0,1,1,mantém critério atual
+Paraíso do Norte,8,Águas do Arenito Caiuá,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Paranapoema,8,Águas do Arenito Caiuá,principal,principal,manter,2,1,0,mantém critério atual
+Paranavaí,8,Águas do Arenito Caiuá,principal,principal,manter,2,0,1,mantém critério atual
+São Carlos do Ivaí,8,Águas do Arenito Caiuá,regional,regional,manter,0,1,1,mantém critério atual
+São João do Caiuá,8,Águas do Arenito Caiuá,regional,fora,sair_rede,0,1,0,"não fecha D21 principal nem regional (0 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Tamboara,8,Águas do Arenito Caiuá,principal,principal,manter,2,1,0,mantém critério atual
+Terra Rica,8,Águas do Arenito Caiuá,principal,principal,manter,2,0,0,mantém critério atual
+Alto Paraíso,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Alto Piquiri,8,Caminho das Águas,principal,principal,manter,3,1,0,mantém critério atual
+Altônia,8,Caminho das Águas,principal,principal,manter,3,1,1,mantém critério atual
+Brasilândia do Sul,8,Caminho das Águas,regional,regional,manter,0,1,1,mantém critério atual
+Cafezal do Sul,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Cruzeiro do Oeste,8,Caminho das Águas,principal,principal,manter,4,0,0,mantém critério atual
+Douradina,8,Caminho das Águas,principal,principal,manter,2,1,2,mantém critério atual
+Esperança Nova,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Francisco Alves,8,Caminho das Águas,regional,regional,manter,0,1,1,mantém critério atual
+Icaraíma,8,Caminho das Águas,principal,principal,manter,2,0,0,mantém critério atual
+Iporã,8,Caminho das Águas,regional,regional,manter,0,1,2,mantém critério atual
+Ivaté,8,Caminho das Águas,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Mariluz,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Perobal,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Pérola,8,Caminho das Águas,regional,regional,manter,0,1,1,mantém critério atual
+São Jorge do Patrocínio,8,Caminho das Águas,principal,principal,manter,2,1,1,mantém critério atual
+Umuarama,8,Caminho das Águas,principal,principal,manter,2,0,3,mantém critério atual
+Xambrê,8,Caminho das Águas,regional,regional,manter,0,1,2,mantém critério atual
+Cianorte,8,Cinturão Verde,principal,principal,manter,4,0,1,mantém critério atual
+Cidade Gaúcha,8,Cinturão Verde,principal,principal,manter,2,1,0,mantém critério atual
+Guaporema,8,Cinturão Verde,principal,regional,mover_regional,1,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Japurá,8,Cinturão Verde,principal,principal,manter,2,1,1,mantém critério atual
+Jussara,8,Cinturão Verde,principal,principal,manter,2,1,1,mantém critério atual
+Rondon,8,Cinturão Verde,principal,principal,manter,2,1,2,mantém critério atual
+São Tomé,8,Cinturão Verde,principal,principal,manter,2,1,3,mantém critério atual
+Tapejara,8,Cinturão Verde,principal,regional,mover_regional,1,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Tuneiras do Oeste,8,Cinturão Verde,principal,principal,manter,2,1,1,mantém critério atual
+Diamante do Norte,8,Encontro das Águas e Biomas,principal,principal,manter,2,0,0,mantém critério atual
+Itaúna do Sul,8,Encontro das Águas e Biomas,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 1 coleta, 0 sem pertinência)"
+Loanda,8,Encontro das Águas e Biomas,principal,principal,manter,3,1,2,mantém critério atual
+Marilena,8,Encontro das Águas e Biomas,regional,regional,manter,0,1,3,mantém critério atual
+Nova Londrina,8,Encontro das Águas e Biomas,principal,principal,manter,2,1,1,mantém critério atual
+Porto Rico,8,Encontro das Águas e Biomas,principal,principal,manter,4,0,2,mantém critério atual
+Querência do Norte,8,Encontro das Águas e Biomas,principal,principal,manter,2,1,1,mantém critério atual
+Santa Cruz de Monte Castelo,8,Encontro das Águas e Biomas,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Santa Isabel do Ivaí,8,Encontro das Águas e Biomas,principal,principal,manter,2,1,0,mantém critério atual
+Santa Mônica,8,Encontro das Águas e Biomas,regional,regional,manter,0,1,2,mantém critério atual
+São Pedro do Paraná,8,Encontro das Águas e Biomas,principal,regional,mover_regional,0,1,2,"sem 2 pesquisas próprias mun/lugar sob D21 (0 mun/lugar, 1 IBGE); fecha segundo nível (2 reg/lugar)"
+Manoel Ribas,9,"Entre Matas, Morros e Rios",regional,regional,manter,0,1,1,mantém critério atual
+Pitanga,9,"Entre Matas, Morros e Rios",principal,principal,manter,2,0,4,mantém critério atual
+Arapuã,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Ariranha do Ivaí,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Borrazópolis,9,Vale do Ivaí,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 2 coleta, 0 sem pertinência)"
+Califórnia,9,Vale do Ivaí,regional,regional,manter,0,1,1,mantém critério atual
+Cambira,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Cruzmaltina,9,Vale do Ivaí,regional,regional,manter,0,1,1,mantém critério atual
+Faxinal,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Godoy Moreira,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Grandes Rios,9,Vale do Ivaí,principal,principal,manter,2,1,1,mantém critério atual
+Ivaiporã,9,Vale do Ivaí,principal,principal,manter,2,1,2,mantém critério atual
+Jardim Alegre,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Kaloré,9,Vale do Ivaí,principal,fora,sair_rede,1,1,0,"não fecha D21 principal nem regional (1 mun/lugar, 1 IBGE, 0 reg/lugar, 0 coleta, 0 sem pertinência)"
+Lidianópolis,9,Vale do Ivaí,principal,principal,manter,2,1,1,mantém critério atual
+Lunardelli,9,Vale do Ivaí,principal,principal,manter,3,0,0,mantém critério atual
+Marilândia do Sul,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Marumbi,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+Mauá da Serra,9,Vale do Ivaí,regional,regional,manter,0,1,2,mantém critério atual
+Novo Itacolomi,9,Vale do Ivaí,regional,regional,manter,0,1,2,mantém critério atual
+Rio Bom,9,Vale do Ivaí,regional,regional,manter,0,1,2,mantém critério atual
+Rio Branco do Ivaí,9,Vale do Ivaí,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"
+Rosário do Ivaí,9,Vale do Ivaí,principal,principal,manter,2,1,0,mantém critério atual
+São João do Ivaí,9,Vale do Ivaí,principal,regional,mover_regional,1,1,1,"sem 2 pesquisas próprias mun/lugar sob D21 (1 mun/lugar, 1 IBGE); fecha segundo nível (1 reg/lugar)"

@@ -4,7 +4,7 @@
 
 ## Resumo (provisório)
 
-O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026, o acervo reúne 2.008 obras (1.615 pesquisas acadêmicas e 393 outras fontes públicas) em 2.239 vínculos obra×município (além de 4 vínculos em recortes regionais), cobrindo 377 dos 399 municípios. Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
+O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026 (após a triagem de pertinência/escopo e a aplicação do critério único D21), o acervo reúne 1.922 obras (1.561 pesquisas acadêmicas e 361 outras fontes públicas) em 2.149 vínculos obra×município (além de 4 vínculos em recortes regionais), cobrindo 345 dos 399 municípios (`273` no nível principal e `72` no segundo nível regional; `54` na lista de espera sem pesquisa suficiente). Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
 
 ## 1. Problema
 
@@ -37,11 +37,11 @@ A decisão D13 fixou esse critério para impedir que estudos puramente técnicos
 
 ### 3.3 Entrada e níveis
 
-- **Principal:** pelo menos 2 trabalhos `pronto`, sendo ao menos 1 fora do IBGE, com pesquisa de pertinência `lugar` (regra 01b, decisão D12).
-- **Regional (segundo nível):** a cidade só tem pesquisas de recorte regional. A página diz isso com clareza e não atribui à cidade o que a pesquisa diz da região.
-- **Fora:** sem base suficiente, a cidade não ganha página.
+- **Principal (critério único D21):** **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`**. IBGE, dado oficial, pesquisa regional e `coleta` ficam no acervo, mas não contam para o mínimo.
+- **Regional (segundo nível):** a cidade ainda não fecha 2 pesquisas próprias `lugar`, mas possui ao menos 1 pesquisa `pronto` com `escopo: "regiao"` e `pertinencia: "lugar"` (que cita o município no texto), somando ao menos 2 referências `pronto` válidas com outra pesquisa ou o IBGE. A página diz isso com clareza e não atribui à cidade o que a pesquisa diz da região.
+- **Fora:** sem base suficiente, a cidade não ganha página e fica registrada com motivo em `docs/planejamento/dados/sem-pesquisa-suficiente.csv` (decisão D12).
 
-Na medição de 15/12/2026, 329 municípios estavam no nível principal e 48 no regional (377 no total, 94,5% dos 399).
+Na medição de 16/12/2026 (pós-D21), 273 municípios estavam no nível principal e 72 no regional (345 no total, 86,5% dos 399; 54 fora da rede com motivo registrado).
 
 ### 3.4 Produção com agentes de IA e conferência
 
@@ -58,13 +58,13 @@ A leitura humana (prevista para o fim, com amostra estratificada de cerca de 60 
 
 | Medida | Valor |
 |---|---|
-| Municípios com página | 377 de 399 (329 principais, 48 regionais) |
-| Obras no acervo | 2.008 (1.615 pesquisas e 393 outras fontes públicas) |
-| Vínculos obra×município | 2.239 (+ 4 em recortes regionais) |
-| Leituras de cidade que abrem pelo IBGE | 0 de 377 |
+| Municípios com página | 345 de 399 (273 principais, 72 regionais; 54 fora com motivo) |
+| Obras no acervo | 1.922 (1.561 pesquisas e 361 outras fontes públicas) |
+| Vínculos obra×município | 2.149 (+ 4 em recortes regionais) |
+| Leituras de cidade que abrem pelo IBGE | 0 de 345 |
 | Resumos repetidos entre cidades | 0 |
-| Principais com uma só pesquisa própria `lugar` | 40 |
-| Erratas publicadas em `/errata/` | 16 |
+| Principais com uma só pesquisa própria `lugar` | 0 (travado em CI pela D21) |
+| Erratas publicadas em `/errata/` | 17 |
 
 ### 4.1 Conferência por agentes
 
@@ -76,7 +76,7 @@ Esse número é o principal achado de método até aqui: uma em cada seis fichas
 
 - **Repositórios inacessíveis:** parte das fontes não abre para o ambiente dos agentes (verificação de robô, bloqueio de acesso). Essas obras ficam como `conferir` ou não lidas, e as cidades afetadas não sobem de nível.
 - **Conferência ainda sem humano:** até a leitura final, toda conferência é de agente sobre agente.
-- **Cobertura desigual:** cidades pequenas têm menos pesquisa; o segundo nível evita inventar conteúdo, mas deixa 48 cidades com página regional.
+- **Cobertura desigual:** cidades pequenas têm menos pesquisa; o segundo nível evita inventar conteúdo, mas deixa 72 cidades com página regional e 54 fora da rede com motivo registrado.
 - **Uso escolar não medido:** ainda não há dado de uso em sala. O piloto (frente P6) vem antes de qualquer afirmação sobre impacto.
 - **Busca de trabalhos relacionados incompleta** (seção 2).
 

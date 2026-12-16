@@ -37,14 +37,14 @@ test('P2: erratas com data, PR, tipo conhecido e texto sem conversa de processo'
   assert.ok(e.politica && e.politica.length > 40);
   assert.ok(!/\b(agente|onda|lote|decis[aã]o\s+D\d+)\b/i.test(e.politica), `Conversa de processo na política da errata: ${e.politica}`);
   const tipos = new Set(['credito', 'escopo', 'licenca', 'linha', 'pertinencia', 'retirada', 'conteudo']);
-  const rede = new Set(json('src/data/rede-parana.json').cidades.map((c) => c.nome));
+  const municipiosPr = new Set(json('src/data/municipios.json').map((m) => m.nome));
   for (const it of e.itens) {
     assert.match(it.data, /^\d{4}-\d{2}-\d{2}$/);
     assert.ok(Number.isInteger(it.pr) && it.pr > 0);
     assert.ok(tipos.has(it.tipo), `Tipo desconhecido: ${it.tipo}`);
     assert.ok(it.texto.length >= 30);
     assert.ok(!/\b(agente|onda|lote)\b/i.test(it.texto), `Conversa de processo na errata: ${it.texto}`);
-    for (const c of it.cidades) assert.ok(rede.has(c), `Cidade fora da rede na errata: ${c}`);
+    for (const c of it.cidades) assert.ok(municipiosPr.has(c), `Município inexistente na errata: ${c}`);
   }
 });
 

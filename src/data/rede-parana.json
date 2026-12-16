@@ -1,16 +1,16 @@
 {
-  "versao": "Rede de 377 cidades · atualização de 15/12/2026",
+  "versao": "Rede de 345 cidades · atualização de 16/12/2026",
   "resumo": {
-    "cidades": 329,
-    "cidadesRegionais": 48,
+    "cidades": 273,
+    "cidadesRegionais": 72,
     "eixos": 9,
     "territorios": 18,
     "cidadesNoMapa": 121,
-    "trabalhos": 2019,
-    "vinculos": 2250,
-    "pronto": 1419,
-    "pesquisas": 1626,
-    "obrasPronto": 1345
+    "trabalhos": 1922,
+    "vinculos": 2149,
+    "pronto": 1326,
+    "pesquisas": 1561,
+    "obrasPronto": 1252
   },
   "eixos": [
     {
@@ -67,14 +67,11 @@
         "Nova Aliança do Ivaí",
         "São Carlos do Ivaí",
         "Tamboara",
-        "Cruzeiro do Sul",
         "Inajá",
         "Amaporã",
-        "Guairaçá",
         "Mirador",
         "Paraíso do Norte",
-        "Paranapoema",
-        "São João do Caiuá"
+        "Paranapoema"
       ]
     },
     {
@@ -115,14 +112,12 @@
         "Jaguariaíva",
         "Arapoti",
         "Piraí do Sul",
-        "Curiúva",
         "Ivaí",
         "Sengés",
         "Ortigueira",
         "Ipiranga",
         "Imbaú",
         "Ventania",
-        "Reserva",
         "São João do Triunfo"
       ]
     },
@@ -143,7 +138,6 @@
         "Terra Roxa",
         "Céu Azul",
         "Diamante D'Oeste",
-        "Santa Tereza do Oeste",
         "Santa Terezinha de Itaipu",
         "Serranópolis do Iguaçu",
         "Entre Rios do Oeste",
@@ -177,7 +171,6 @@
         "Fênix",
         "Mamborê",
         "Barbosa Ferraz",
-        "Boa Esperança",
         "Engenheiro Beltrão",
         "Ubiratã",
         "Araruna",
@@ -185,13 +178,10 @@
         "Juranda",
         "Corumbataí do Sul",
         "Moreira Sales",
-        "Iretama",
         "Janiópolis",
-        "Luiziana",
         "Quinta do Sol",
         "Terra Boa",
         "Altamira do Paraná",
-        "Nova Cantu",
         "Rancho Alegre D'Oeste"
       ]
     },
@@ -211,21 +201,18 @@
         "Astorga",
         "Mandaguaçu",
         "Itaguajé",
-        "Iguaraçu",
         "Ivatuba",
         "Jardim Olinda",
         "Santa Fé",
         "Colorado",
         "Doutor Camargo",
         "Floraí",
-        "Flórida",
         "Nova Esperança",
         "Ourizona",
         "Paranacity",
         "Ângulo",
         "Floresta",
         "Itambé",
-        "Munhoz de Melo",
         "Uniflor"
       ]
     },
@@ -240,10 +227,8 @@
         "Nova Londrina",
         "Diamante do Norte",
         "Querência do Norte",
-        "Santa Cruz de Monte Castelo",
         "Santa Isabel do Ivaí",
-        "Santa Mônica",
-        "Itaúna do Sul"
+        "Santa Mônica"
       ]
     },
     {
@@ -264,8 +249,7 @@
         "Boa Ventura de São Roque",
         "Campina do Simão",
         "Goioxim",
-        "Marquinho",
-        "Santa Maria do Oeste"
+        "Marquinho"
       ]
     },
     {
@@ -311,15 +295,12 @@
         "Nova América da Colina",
         "Nova Santa Bárbara",
         "Pitangueiras",
-        "Santa Cecília do Pavão",
         "São Sebastião da Amoreira",
         "Uraí",
         "Cafeara",
         "Florestópolis",
         "Leópolis",
         "Nova Fátima",
-        "Santo Antônio do Paraíso",
-        "Sertaneja",
         "Sertanópolis"
       ]
     },
@@ -341,11 +322,9 @@
         "Siqueira Campos",
         "Jaboti",
         "Conselheiro Mairinck",
-        "Ribeirão do Pinhal",
         "Andirá",
         "Pinhalão",
         "Itambaracá",
-        "Salto do Itararé",
         "Abatiá",
         "Barra do Jacaré",
         "Japira",
@@ -381,8 +360,6 @@
         "Catanduvas",
         "Diamante do Sul",
         "Espigão Alto do Iguaçu",
-        "Ibema",
-        "Iracema do Oeste",
         "Lindoeste",
         "Ouro Verde do Oeste",
         "Três Barras do Paraná",
@@ -419,11 +396,8 @@
         "Campo Magro",
         "Rio Branco do Sul",
         "Tunas do Paraná",
-        "Quitandinha",
-        "Itaperuçu",
         "Piên",
         "Agudos do Sul",
-        "Contenda",
         "Doutor Ulysses",
         "Tijucas do Sul"
       ]
@@ -439,8 +413,7 @@
         "Porto Vitória",
         "Antônio Olinto",
         "Paula Freitas",
-        "Cruz Machado",
-        "Paulo Frontin"
+        "Cruz Machado"
       ],
       "situacao": "listado na página oficial da SETU-PR sem atualização pública posterior sobre implantação (consultada em 15/12/2026)"
     },
@@ -456,7 +429,6 @@
         "Rebouças",
         "Teixeira Soares",
         "Fernandes Pinheiro",
-        "Guamiranga",
         "Rio Azul",
         "Inácio Martins"
       ]
@@ -474,19 +446,16 @@
         "Jandaia do Sul",
         "Lidianópolis",
         "Rosário do Ivaí",
-        "São Pedro do Ivaí",
         "Rio Branco do Ivaí",
         "Cambira",
         "Mauá da Serra",
         "Novo Itacolomi",
         "Ariranha do Ivaí",
-        "Borrazópolis",
         "Califórnia",
         "Cruzmaltina",
         "Faxinal",
         "Grandes Rios",
         "Jardim Alegre",
-        "Kaloré",
         "Marilândia do Sul",
         "Marumbi",
         "Rio Bom"
@@ -535,7 +504,6 @@
         "Barracão",
         "Bela Vista da Caroba",
         "Foz do Jordão",
-        "Honório Serpa",
         "Nova Esperança do Sudoeste",
         "Nova Prata do Iguaçu",
         "Pérola d'Oeste",
@@ -617,13 +585,6 @@
       "trabalhos": 19
     },
     {
-      "nome": "Curiúva",
-      "eixo": 2,
-      "territorio": "Campos Gerais",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Imbaú",
       "eixo": 2,
       "territorio": "Campos Gerais",
@@ -670,7 +631,8 @@
       "eixo": 2,
       "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Ponta Grossa",
@@ -678,13 +640,6 @@
       "territorio": "Campos Gerais",
       "noMapa": true,
       "trabalhos": 37
-    },
-    {
-      "nome": "Reserva",
-      "eixo": 2,
-      "territorio": "Campos Gerais",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "São João do Triunfo",
@@ -719,7 +674,8 @@
       "eixo": 2,
       "territorio": "Campos Gerais",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Wenceslau Braz",
@@ -778,13 +734,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Boa Esperança",
-      "eixo": 3,
-      "territorio": "Ecoaventuras, Histórias e Sabores",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Campina da Lagoa",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
@@ -828,32 +777,20 @@
       "trabalhos": 14
     },
     {
-      "nome": "Iretama",
-      "eixo": 3,
-      "territorio": "Ecoaventuras, Histórias e Sabores",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Janiópolis",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Juranda",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Luiziana",
-      "eixo": 3,
-      "territorio": "Ecoaventuras, Histórias e Sabores",
-      "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Mamborê",
@@ -864,13 +801,6 @@
     },
     {
       "nome": "Moreira Sales",
-      "eixo": 3,
-      "territorio": "Ecoaventuras, Histórias e Sabores",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Nova Cantu",
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
@@ -888,7 +818,8 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Rancho Alegre D'Oeste",
@@ -924,7 +855,8 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Bituruna",
@@ -952,21 +884,16 @@
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Paulo Frontin",
-      "eixo": 4,
-      "territorio": "Sul do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Porto Vitória",
       "eixo": 4,
       "territorio": "Sul do Paraná",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "São Mateus do Sul",
@@ -988,13 +915,6 @@
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
       "trabalhos": 4
-    },
-    {
-      "nome": "Guamiranga",
-      "eixo": 4,
-      "territorio": "Terra dos Pinheirais",
-      "noMapa": false,
-      "trabalhos": 2
     },
     {
       "nome": "Guarapuava",
@@ -1043,7 +963,8 @@
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
-      "trabalhos": 6
+      "trabalhos": 6,
+      "nivel": "regional"
     },
     {
       "nome": "Rio Azul",
@@ -1110,20 +1031,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Flórida",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Iguaraçu",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Itaguajé",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
@@ -1150,7 +1057,8 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Mandaguaçu",
@@ -1180,13 +1088,6 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 28
-    },
-    {
-      "nome": "Munhoz de Melo",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Nossa Senhora das Graças",
@@ -1243,7 +1144,8 @@
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Sarandi",
@@ -1325,13 +1227,6 @@
       "trabalhos": 3
     },
     {
-      "nome": "Santa Maria do Oeste",
-      "eixo": 5,
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Turvo",
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
@@ -1350,7 +1245,8 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "Arapongas",
@@ -1414,7 +1310,8 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Guaraci",
@@ -1435,7 +1332,8 @@
       "eixo": 5,
       "territorio": "Norte do Paraná",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Jataizinho",
@@ -1542,20 +1440,6 @@
       "nivel": "regional"
     },
     {
-      "nome": "Santa Cecília do Pavão",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Santo Antônio do Paraíso",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "São Jerônimo da Serra",
       "eixo": 5,
       "territorio": "Norte do Paraná",
@@ -1575,13 +1459,6 @@
       "territorio": "Norte do Paraná",
       "noMapa": true,
       "trabalhos": 2
-    },
-    {
-      "nome": "Sertaneja",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Sertanópolis",
@@ -1733,20 +1610,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Ribeirão do Pinhal",
-      "eixo": 5,
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Salto do Itararé",
-      "eixo": 5,
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Santa Amélia",
       "eixo": 5,
       "territorio": "Norte Pioneiro",
@@ -1802,13 +1665,6 @@
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 3
-    },
-    {
-      "nome": "São Pedro do Ivaí",
-      "eixo": 5,
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Céu Azul",
@@ -1909,13 +1765,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Santa Tereza do Oeste",
-      "eixo": 6,
-      "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Santa Terezinha de Itaipu",
       "eixo": 6,
       "territorio": "Cataratas do Iguaçu e Caminho ao Lago de Itaipu",
@@ -1969,7 +1818,8 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Assis Chateaubriand",
@@ -2065,25 +1915,11 @@
       "trabalhos": 5
     },
     {
-      "nome": "Ibema",
-      "eixo": 6,
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Iguatu",
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 3
-    },
-    {
-      "nome": "Iracema do Oeste",
-      "eixo": 6,
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 2
     },
     {
       "nome": "Jesuítas",
@@ -2111,7 +1947,8 @@
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Nova Santa Rosa",
@@ -2279,7 +2116,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 7
+      "trabalhos": 7,
+      "nivel": "regional"
     },
     {
       "nome": "Dois Vizinhos",
@@ -2315,13 +2153,6 @@
       "territorio": "Vales do Iguaçu",
       "noMapa": true,
       "trabalhos": 11
-    },
-    {
-      "nome": "Honório Serpa",
-      "eixo": 6,
-      "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Itapejara d'Oeste",
@@ -2586,13 +2417,6 @@
       "trabalhos": 16
     },
     {
-      "nome": "Contenda",
-      "eixo": 7,
-      "territorio": "Rotas do Pinhão",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Curitiba",
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
@@ -2612,13 +2436,6 @@
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
       "trabalhos": 18
-    },
-    {
-      "nome": "Itaperuçu",
-      "eixo": 7,
-      "territorio": "Rotas do Pinhão",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Mandirituba",
@@ -2656,18 +2473,12 @@
       "trabalhos": 7
     },
     {
-      "nome": "Quitandinha",
-      "eixo": 7,
-      "territorio": "Rotas do Pinhão",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
       "nome": "Rio Branco do Sul",
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "São José dos Pinhais",
@@ -2698,20 +2509,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Cruzeiro do Sul",
-      "eixo": 8,
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": false,
-      "trabalhos": 2
-    },
-    {
-      "nome": "Guairaçá",
-      "eixo": 8,
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Inajá",
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
@@ -2740,7 +2537,8 @@
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Paranapoema",
@@ -2758,14 +2556,6 @@
     },
     {
       "nome": "São Carlos do Ivaí",
-      "eixo": 8,
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": false,
-      "trabalhos": 2,
-      "nivel": "regional"
-    },
-    {
-      "nome": "São João do Caiuá",
       "eixo": 8,
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
@@ -2871,7 +2661,8 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Mariluz",
@@ -2936,7 +2727,8 @@
       "eixo": 8,
       "territorio": "Cinturão Verde",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Japurá",
@@ -2971,7 +2763,8 @@
       "eixo": 8,
       "territorio": "Cinturão Verde",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Tuneiras do Oeste",
@@ -2986,13 +2779,6 @@
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": true,
       "trabalhos": 2
-    },
-    {
-      "nome": "Itaúna do Sul",
-      "eixo": 8,
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Loanda",
@@ -3031,13 +2817,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Santa Cruz de Monte Castelo",
-      "eixo": 8,
-      "territorio": "Encontro das Águas e Biomas",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Santa Isabel do Ivaí",
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
@@ -3057,7 +2836,8 @@
       "eixo": 8,
       "territorio": "Encontro das Águas e Biomas",
       "noMapa": true,
-      "trabalhos": 8
+      "trabalhos": 8,
+      "nivel": "regional"
     },
     {
       "nome": "Manoel Ribas",
@@ -3087,13 +2867,6 @@
       "territorio": "Vale do Ivaí",
       "noMapa": false,
       "trabalhos": 5
-    },
-    {
-      "nome": "Borrazópolis",
-      "eixo": 9,
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 4
     },
     {
       "nome": "Califórnia",
@@ -3148,13 +2921,6 @@
     },
     {
       "nome": "Jardim Alegre",
-      "eixo": 9,
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Kaloré",
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
@@ -3217,7 +2983,8 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "Rosário do Ivaí",
@@ -3231,7 +2998,8 @@
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": true,
-      "trabalhos": 6
+      "trabalhos": 6,
+      "nivel": "regional"
     }
   ]
 }

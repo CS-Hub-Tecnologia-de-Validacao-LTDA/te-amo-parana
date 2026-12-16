@@ -1,6 +1,6 @@
 # Norte do Te Amo Paraná
 
-Versão de 15/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
+Versão de 16/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
 
 ## Em uma frase
 
@@ -13,8 +13,8 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 1. **Para quem.** A escola é o público principal: professores e estudantes do fundamental e do médio. Turismo, cultura e o público em geral vêm junto, sem mudar esse centro.
 2. **O que nos faz diferentes.** As pesquisas, lidas e creditadas. "Decida pelo que nos faz ser diferentes. Pesquisas? Então segue nessa."
 3. **Até onde.** Quase todo o estado: "eu quero cobrir praticamente todo o estado." A meta é uma página para cada um dos 399 municípios, em dois níveis:
-   - **nível principal**: a cidade entra pelas pesquisas feitas sobre ela (2 ou mais trabalhos `pronto`, pelo menos um que não seja o IBGE);
-   - **segundo nível**: a cidade que ainda não tem isso entra pelas pesquisas da sua região, com aviso claro na página. "Segundo nível". Regras em [planejamento/01b-segundo-nivel.md](planejamento/01b-segundo-nivel.md).
+   - **nível principal (D21)**: a cidade entra com **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (IBGE, dado oficial, pesquisa regional e `coleta` não contam para o mínimo);
+   - **segundo nível**: a cidade que ainda não fecha esse mínimo entra pelas pesquisas da sua região, com aviso claro na página. "Segundo nível". Regras em [planejamento/01b-segundo-nivel.md](planejamento/01b-segundo-nivel.md).
 4. **Como uma cidade entra.** Pela pesquisa, nunca pelo mapa. "Entrar pelas pesquisas". Lugar no mapa é um extra que vem depois, em PR separado, só com fonte e ponto confiável.
 5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 25 regras estão em [planejamento/regras.md](planejamento/regras.md).
 6. **Ambição.** "Vamos superar o que tem de melhor no estado hoje. Em todos os aspectos." Cada aspecto tem número de hoje, meta e forma de medir no [placar](planejamento/placar.md), incluindo onde ainda estamos atrás.
@@ -24,7 +24,7 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
 
 ## Fase atual: profundidade e prova
 
-Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias lidas, a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md). A execução, com escopo, ordem, quadro de tarefas e o pronto de cada PR, começa em [planejamento/14-execucao/README.md](planejamento/14-execucao/README.md). A regra de entrada do item 3 não muda; subir a régua é decisão do Guilherme.
+Com 345 dos 399 municípios na rede sob o critério único D21 (`273` no nível principal + `72` no segundo nível regional) e os 54 restantes registrados com motivo em `sem-pesquisa-suficiente.csv`, o projeto para de crescer em número e passa a fazer cada página provar o que diz: toda cidade principal com pelo menos 2 pesquisas próprias `pronto` com `pertinencia: "lugar"` (guardado no CI), a classificação de pertinência, escopo e linha completa, e todo PR com o rastro do que mudou e de como foi conferido. O plano está em [planejamento/14-profundidade-e-prova.md](planejamento/14-profundidade-e-prova.md) e a prioridade atual está em [planejamento/17-rumo-ao-piloto.md](planejamento/17-rumo-ao-piloto.md).
 
 Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): alarme de lote do Claude em 5 fichas antes de mesclar (regra 25 — que não marca o lote inteiro como conferido; se achar erro, volta e lê 10 fichas novas, conforme Plano 17, P17.9), página de como citar, versão datada dos dados, metadados de DOI (aguardando a leitura humana antes da publicação), erratas, rascunho do artigo de metodologia e leitura humana.
 
@@ -75,6 +75,7 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 | Chegar a quase todo o estado "depende da decisão D1" | Plano, versão 2 | D1 decidida em 14/12/2026: segundo nível |
 | Listas de pendências "das 79 cidades" | Drive, rodadas de 11/12/2026 | Registro histórico; o que ainda vale está na frente 11 |
 | "Passou na regra 25 = lote conferido" / "todas as fichas conferidas na fonte" | Textos anteriores ao Plano 17 (15/12/2026) | A regra 25 é um **alarme de lote** (5 fichas na 1ª rodada; 10 novas se voltar). Passar no alarme não marca o restante do lote como conferido; o grau real de conferência fica registrado por ficha (Plano 17, P17.1 e P17.9) |
+| "Nível principal fecha com 1 pesquisa própria + 1 ficha do IBGE" (Opção A antiga) | `01b-segundo-nivel.md`, `NORTE.md` e `integrar.mjs` anteriores ao Plano 17 | Critério único **D21** (Plano 17, P17.2): cidade principal exige **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (IBGE, dado oficial, pesquisa regional e `coleta` não contam para o mínimo); quem não fecha desce ao segundo nível ou sai para `sem-pesquisa-suficiente.csv` (D12) |
 
 ## Os 9 eixos atuais
 

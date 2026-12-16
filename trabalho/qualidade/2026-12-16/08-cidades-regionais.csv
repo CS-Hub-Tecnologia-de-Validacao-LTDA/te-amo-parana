@@ -1,13 +1,27 @@
 municipio,eixo,territorio,prontos_municipais_sem_ibge,mapa_turismo_2026
+Piraí do Sul,2,Campos Gerais,1,não
+Ventania,2,Campos Gerais,1,não
 Campina da Lagoa,3,"Ecoaventuras, Histórias e Sabores",0,sim
+Janiópolis,3,"Ecoaventuras, Histórias e Sabores",2,não
+Juranda,3,"Ecoaventuras, Histórias e Sabores",2,sim
+Quinta do Sol,3,"Ecoaventuras, Histórias e Sabores",1,não
 Rancho Alegre D'Oeste,3,"Ecoaventuras, Histórias e Sabores",0,não
+Antônio Olinto,4,Sul do Paraná,1,não
+Paula Freitas,4,Sul do Paraná,1,não
+Porto Vitória,4,Sul do Paraná,2,não
+Rebouças,4,Terra dos Pinheirais,1,não
 Ângulo,5,Encantos dos Ipês,0,não
 Itaguajé,5,Encantos dos Ipês,0,não
+Jardim Olinda,5,Encantos dos Ipês,1,sim
 Mandaguaçu,5,Encantos dos Ipês,0,sim
 Ourizona,5,Encantos dos Ipês,1,não
+São Jorge do Ivaí,5,Encantos dos Ipês,1,não
 Campina do Simão,5,"Entre Matas, Morros e Rios",0,não
 Mato Rico,5,"Entre Matas, Morros e Rios",0,não
+Alvorada do Sul,5,Norte do Paraná,1,não
 Centenário do Sul,5,Norte do Paraná,0,não
+Florestópolis,5,Norte do Paraná,2,não
+Jaguapitã,5,Norte do Paraná,1,não
 Lupionópolis,5,Norte do Paraná,0,não
 Miraselva,5,Norte do Paraná,0,sim
 Nova Fátima,5,Norte do Paraná,0,não
@@ -17,8 +31,10 @@ Sabáudia,5,Norte do Paraná,0,não
 Barra do Jacaré,5,Norte Pioneiro,0,sim
 Japira,5,Norte Pioneiro,0,sim
 Santana do Itararé,5,Norte Pioneiro,0,não
+Anahy,6,Riquezas do Oeste,2,não
 Braganey,6,Riquezas do Oeste,0,não
 Espigão Alto do Iguaçu,6,Riquezas do Oeste,0,não
+Nova Aurora,6,Riquezas do Oeste,1,sim
 Tupãssi,6,Riquezas do Oeste,1,não
 Barracão,6,Vales do Iguaçu,0,não
 Bela Vista da Caroba,6,Vales do Iguaçu,0,não
@@ -26,24 +42,32 @@ Boa Esperança do Iguaçu,6,Vales do Iguaçu,0,não
 Bom Jesus do Sul,6,Vales do Iguaçu,0,sim
 Bom Sucesso do Sul,6,Vales do Iguaçu,0,não
 Coronel Domingos Soares,6,Vales do Iguaçu,0,não
+Cruzeiro do Iguaçu,6,Vales do Iguaçu,2,sim
 Nova Esperança do Sudoeste,6,Vales do Iguaçu,0,não
 Pinhal de São Bento,6,Vales do Iguaçu,1,não
 Campo do Tenente,7,Rotas do Pinhão,1,sim
+Rio Branco do Sul,7,Rotas do Pinhão,1,sim
 Inajá,8,Águas do Arenito Caiuá,0,não
 Mirador,8,Águas do Arenito Caiuá,0,não
 Nova Aliança do Ivaí,8,Águas do Arenito Caiuá,0,não
+Paraíso do Norte,8,Águas do Arenito Caiuá,1,não
 São Carlos do Ivaí,8,Águas do Arenito Caiuá,0,não
-São João do Caiuá,8,Águas do Arenito Caiuá,0,não
 Brasilândia do Sul,8,Caminho das Águas,0,sim
 Francisco Alves,8,Caminho das Águas,0,sim
 Iporã,8,Caminho das Águas,0,sim
+Ivaté,8,Caminho das Águas,1,não
 Pérola,8,Caminho das Águas,0,sim
 Xambrê,8,Caminho das Águas,0,não
+Guaporema,8,Cinturão Verde,1,não
+Tapejara,8,Cinturão Verde,1,sim
 Marilena,8,Encontro das Águas e Biomas,0,sim
 Santa Mônica,8,Encontro das Águas e Biomas,0,não
+São Pedro do Paraná,8,Encontro das Águas e Biomas,0,não
 Manoel Ribas,9,"Entre Matas, Morros e Rios",0,não
 Califórnia,9,Vale do Ivaí,0,sim
 Cruzmaltina,9,Vale do Ivaí,0,não
 Mauá da Serra,9,Vale do Ivaí,0,não
 Novo Itacolomi,9,Vale do Ivaí,0,não
 Rio Bom,9,Vale do Ivaí,0,sim
+Rio Branco do Ivaí,9,Vale do Ivaí,3,não
+São João do Ivaí,9,Vale do Ivaí,1,não

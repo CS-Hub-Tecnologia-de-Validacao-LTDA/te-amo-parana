@@ -276,11 +276,11 @@ export function classificarNivelCidade(
     else munPesqSemPert++;
   });
 
-  // Opção A (01b + 13c P1.4 + P3.4 D13):
-  // Principal: >= 1 pesquisa pronto municipio/lugar + (>= 2 entre pesquisa municipio/lugar e IBGE dado_oficial municipal).
+  // Decisão D21 (Plano 17, P17.2) + D12 + D13:
+  // Principal: >= 2 pesquisas pronto com escopo: "municipio" e pertinencia: "lugar" (IBGE, dado_oficial, regional e coleta não contam).
   // Regional: não fecha principal, mas tem >= 1 pesquisa pronto regiao/lugar + (>= 2 somando pesquisa regiao/lugar, pesquisa municipio/lugar e IBGE municipal).
   let nivel = 'fora';
-  if (munPesqLugar >= 1 && munPesqLugar + munIbge >= 2) {
+  if (munPesqLugar >= 2) {
     nivel = 'principal';
   } else if (permitirRegional && regPesqLugar >= 1 && regPesqLugar + munPesqLugar + munIbge >= 2) {
     nivel = 'regional';
@@ -813,15 +813,15 @@ export function reavaliarNiveisD12({
       resumo.mantidasRegionais.push(cid.nome);
     } else if (nivelAtual === 'regional' && nivelNovo === 'principal') {
       acao = 'promover_principal';
-      motivo = `fechou critério principal (${aval.munPesqLugar} pesquisa mun/lugar + ${aval.munIbge} IBGE)`;
+      motivo = `fechou critério principal D21 (${aval.munPesqLugar} pesquisas mun/lugar)`;
       resumo.promovidasPrincipal.push({ municipio: cid.nome, ...aval });
     } else if (nivelAtual === 'principal' && nivelNovo === 'regional') {
       acao = 'mover_regional';
-      motivo = `sem pesquisa municipal suficiente (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE); fecha segundo nível (${aval.regPesqLugar} reg/lugar)`;
+      motivo = `sem 2 pesquisas próprias mun/lugar sob D21 (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE); fecha segundo nível (${aval.regPesqLugar} reg/lugar)`;
       resumo.rebaixadasRegional.push({ municipio: cid.nome, ...aval });
     } else {
       acao = 'sair_rede';
-      motivo = `não fecha principal nem regional (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE, ${aval.regPesqLugar} reg/lugar, ${aval.munPesqColeta} coleta, ${aval.munPesqSemPert} sem pertinência)`;
+      motivo = `não fecha D21 principal nem regional (${aval.munPesqLugar} mun/lugar, ${aval.munIbge} IBGE, ${aval.regPesqLugar} reg/lugar, ${aval.munPesqColeta} coleta, ${aval.munPesqSemPert} sem pertinência)`;
       resumo.removidasRede.push({ municipio: cid.nome, eixo: cid.eixo, territorio: cid.territorio, ...aval });
       removidasSet.add(cid.nome);
     }
@@ -881,10 +881,29 @@ export function reavaliarNiveisD12({
     }
     for (const c of redeParana.cidades) {
       if (c.nome !== 'Londrina' && eixosEscola.porCidade[c.nome]) {
-        c.trabalhos = eixosEscola.porCidade[c.nome].length;
+        const ordenados = ordenarTrabalhos(eixosEscola.porCidade[c.nome]);
+        eixosEscola.porCidade[c.nome] = ordenados;
+        c.trabalhos = ordenados.length;
         if (Object.hasOwn(c, 'pronto')) {
-          c.pronto = eixosEscola.porCidade[c.nome].filter((x) => x.s === 'pronto').length;
+          c.pronto = ordenados.filter((x) => x.s === 'pronto').length;
         }
+        fichaEstudos[c.nome] = ordenados
+          .filter((t) => t.s === 'pronto' || t.s === 'restricao')
+          .map((t) => {
+            const r = {
+              pt: t.pt,
+              cr: t.cr,
+              u: t.u,
+              nc: t.nc,
+              tx: truncarResumoFicha(t.tx),
+            };
+            if (t.tipo) r.tipo = t.tipo;
+            if (t.escopo) r.escopo = t.escopo;
+            if (t.pertinencia) r.pertinencia = t.pertinencia;
+            if (t.conf && t.conf !== 'agente') r.conf = t.conf;
+            if (t.cu) r.cu = t.cu;
+            return r;
+          });
       }
     }
 
