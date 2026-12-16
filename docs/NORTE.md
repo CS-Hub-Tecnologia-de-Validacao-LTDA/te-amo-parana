@@ -28,6 +28,8 @@ Com 377 dos 399 municípios na rede e as 22 restantes registradas com motivo, o 
 
 Desde 15/12/2026 à noite, a fase ganhou a prova pública: o projeto quer ser referência nacional, e para isso precisa poder ser citado e conferido por quem é de fora. O plano está em [planejamento/15-prova-publica.md](planejamento/15-prova-publica.md): leitura do Claude em 5 fichas antes de mesclar cada lote (regra 25), página de como citar, versão datada dos dados, metadados de DOI prontos para o Guilherme publicar, erratas, rascunho do artigo de metodologia e, no fim, a leitura humana.
 
+Rodada noturna de 15 para 16/12/2026: a ordem dos lotes que faltam, o critério de pronto de cada um e a lista do que é "praticamente pronto" estão em [planejamento/16-rodada-noturna.md](planejamento/16-rodada-noturna.md). D11, D14, D19, D20, a leitura humana e o envio de e-mails ficam fora da noite.
+
 Retificação de 15/12/2026, noite: a primeira leitura do portão nas leituras de cidade achou coautores omitidos em artigos. A coautoria completa (T15.17) passa à frente dos lotes novos; o resto do Norte fica como está.
 
 ## O que ainda é do Guilherme
