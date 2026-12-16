@@ -1,5 +1,7 @@
 # Comece aqui: execução do plano 15, prova pública
 
+> Na noite de 15 para 16/12/2026, a ordem das tarefas abertas deste quadro segue o [plano 16](../16-rodada-noturna.md).
+
 Versão de 15/12/2026. O porquê está em [../15-prova-publica.md](../15-prova-publica.md). Este arquivo diz o que fazer, em que ordem e quando cada tarefa está pronta. O plano 14 continua valendo; o 15 acrescenta o portão de leitura e a prova pública.
 
 Leia antes: [../../NORTE.md](../../NORTE.md), [../regras.md](../regras.md) (25 regras), [../decisoes.md](../decisoes.md), [../14-execucao/README.md](../14-execucao/README.md) e este arquivo.
