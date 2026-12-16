@@ -24,8 +24,8 @@ test('mapaRotaSvg gera contorno do Paraná e numera apenas paradas visitáveis (
   assert.ok(svgLeitura.includes('Percurso de leitura'), 'Rota somenteLeitura deve avisar ausência de pontos');
 });
 
-test('CSS de impressão de rotas, cidades e 4º ano não usa fonte menor que 10pt', () => {
-  for (const arquivo of ['src/styles/passeios.css', 'src/styles/hub.css', 'src/styles/quarto-ano.css']) {
+test('CSS de impressão de rotas, cidades, lugares, aulas e 4º ano não usa fonte menor que 10pt', () => {
+  for (const arquivo of ['src/styles/passeios.css', 'src/styles/hub.css', 'src/styles/quarto-ano.css', 'src/styles/aulas.css', 'src/styles/lugares.css']) {
     const css = readFileSync(arquivo, 'utf8');
     const inicio = css.indexOf('@media print');
     assert.ok(inicio !== -1, `@media print ausente em ${arquivo}`);

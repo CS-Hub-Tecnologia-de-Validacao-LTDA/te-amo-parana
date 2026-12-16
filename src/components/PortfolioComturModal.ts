@@ -119,7 +119,7 @@ export class PortfolioComturModal {
     this.shellMontado = true;
     const abas: { id: AbaComtur; label: string }[] = [
       { id: 'projeto', label: 'Sobre & Governança' },
-      { id: 'parceiros', label: 'Apoio Institucional & Display QR' },
+      { id: 'parceiros', label: 'Uso Público, Editais & Display QR' },
       { id: 'agenda2030', label: 'Agenda 2030 (ODS)' },
       { id: 'creditos', label: 'Fontes & Licenças' },
       { id: 'colaborar', label: 'Sugerir Lugar / Foto' },
@@ -199,7 +199,7 @@ export class PortfolioComturModal {
             <strong>Te Amo Paraná</strong> (<strong>ncs.org.br/te-amo-parana</strong>) é um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>: atlas educativo, cultural e turístico aberto com a escola como público principal, reunindo <strong>${totalCidadesRede(redeParanaRaw.resumo)} cidades na rede (${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))}) em ${REGIOES.length} eixos territoriais</strong> (${CIDADES_ORDENADAS.length} com lugares no mapa) — <strong>pensado para dialogar com</strong> a <strong>SETU-PR</strong>, o <strong>Viaje Paraná</strong> (Serviço Social Autônomo — Lei Estadual 21.355/2023), os <strong>Caminhos do Peabiru</strong> (Lei Estadual 21.046/2022 e Decreto 8.025/2024 — 84 municípios no decreto, 92 com adesão em 2025), as <strong>19 Instâncias de Governança Regional (IGRs) de turismo</strong> (AEN, 2023), o <strong>Sebrae/PR</strong>, a <strong>AMP</strong>, associações regionais, universidades, escolas e <strong>COMTURs</strong>. Nenhuma instituição pública apoiou ou validou formalmente o projeto até o momento.
           </p>
           <p class="comtur-nota-rede">
-            <strong>Crescimento por ondas de pesquisa em todos os ${REGIOES.length} eixos (rede de ${totalCidadesRede(redeParanaRaw.resumo)} cidades — ${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))} —, ${CIDADES_ORDENADAS.length} delas com lugares no mapa, passando pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
+            <strong>Expansão contínua da pesquisa em todos os ${REGIOES.length} eixos (rede de ${totalCidadesRede(redeParanaRaw.resumo)} cidades — ${escapeHtml(resumoCidadesRedeTexto(redeParanaRaw.resumo))} —, ${CIDADES_ORDENADAS.length} delas com lugares no mapa, passando pelos 18 territórios turísticos do Decreto Estadual 10.256/2025; 27 Indicações Geográficas em junho de 2026 — AEN):</strong>
             ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)} Lugares no mapa entram como camada complementar, sempre com fonte pública e coordenada conferida no OpenStreetMap.
           </p>
           <div class="comtur-strip-editorial" aria-label="Indicadores do guia">
@@ -226,7 +226,7 @@ export class PortfolioComturModal {
               <a href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">ncs.org.br ${uiIconSvg('external', 13)}</a>
             </article>
             <article class="parceiro-card">
-              <span class="parceiro-tag">Parceria Metodológica</span>
+              <span class="parceiro-tag">Base Metodológica</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
               <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do IBGE, do INPI e de órgãos públicos.</p>
             </article>
@@ -247,13 +247,13 @@ export class PortfolioComturModal {
         <section class="comtur-secao">
           <h3>Ativos práticos para Escolas, IGRs, COMTURs e Prefeituras</h3>
           <ul class="ativos-lista">
-            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 6 linhas norteadoras e o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) sem fins comerciais.</li>
+            <li><strong>Camada Para a Escola (ODS 4 · Leis 10.639/2003 &amp; 11.645/2008):</strong> sequências didáticas completas para os 9 eixos (fundamental e médio), 9 linhas temáticas norteadoras e o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) sem fins comerciais.</li>
             <li><strong>Mapa Vetorial + Visão de Satélite (e Modo 2D automático):</strong> malha oficial do IBGE, camadas opcionais das 10 Mesorregiões (divisão histórica IBGE anterior a 2017) e 6 Grandes Rios do Paraná.</li>
             <li><strong>Display QR Code imprimível (300 DPI em A5):</strong> escolas, secretarias de turismo, hotéis, CATs, museus e eventos geram aqui mesmo seu cartaz apontando para o Paraná, para um dos 9 eixos ou para uma rota específica.</li>
           </ul>
           <div class="comtur-cta-linha">
             <button type="button" class="btn-primario" data-abrir-escola-modal>Abrir Para a Escola &amp; 9 Eixos ${uiIconSvg('arrowRight', 14)}</button>
-            <button type="button" class="btn-secundario" data-ir-aba="parceiros">Gerar Display QR e ver parcerias</button>
+            <button type="button" class="btn-secundario" data-ir-aba="parceiros">Gerar Display QR e editais</button>
             <button type="button" class="btn-secundario" data-ir-aba="colaborar">Sugerir atualização ou foto</button>
           </div>
         </section>
@@ -439,7 +439,7 @@ export class PortfolioComturModal {
             </button>
           </p>
           <details class="acervo-academico-details">
-            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} pesquisas de Prioridade A sem restrição comercial (Pronto / Pronto com ressalva)</summary>
+            <summary>Ver ${ACERVO_ACADEMICO.destaques.filter((t) => !t.usoNaoComercial).length} pesquisas em destaque sem restrição comercial</summary>
             <ul class="fontes-lista acervo-academico-lista">
               ${ACERVO_ACADEMICO.destaques
                 .filter((t) => !t.usoNaoComercial)
@@ -512,7 +512,7 @@ export class PortfolioComturModal {
                 <option value="Corrigir horário, obra, reabertura ou dado histórico">Corrigir horário, obra, reabertura ou dado histórico</option>
                 <option value="Enviar foto própria autorizada (CC BY / CC BY-SA)">Enviar foto própria autorizada (CC BY / CC BY-SA)</option>
                 <option value="Sugerir novo atrativo ou nova cidade paranaense">Sugerir novo atrativo ou nova cidade paranaense</option>
-                <option value="Propor co-curadoria com COMTUR, IGR, universidade ou comunidade">Propor co-curadoria com COMTUR, IGR, universidade ou comunidade</option>
+                <option value="Sugerir atualização ou indicação de acervo (COMTUR, IGR, universidade, escola ou comunidade)">Sugerir atualização ou indicação de acervo (COMTUR, IGR, universidade, escola ou comunidade)</option>
                 <option value="Incluir ou atualizar espaço cultural/gastronômico (gratuito)">Incluir ou atualizar espaço cultural/gastronômico (gratuito)</option>
                 <option value="Solicitar revisão ética ou remoção de ficha">Solicitar revisão ética ou remoção de ficha</option>
               </select>

@@ -54,20 +54,20 @@
   #dialog-escola:has(.aula)::backdrop { display: none !important; }
   .aula-folha { font: 11pt/1.28 Arial, sans-serif; break-inside: avoid; }
   .aula-identificacao { display: block; font-size: 10pt; margin-bottom: 5mm; }
-  .aula-linha { font-size: 8pt; }
+  .aula-linha { font-size: 10pt; }
   .aula-folha h3 { font-size: 20pt; margin: 1.5mm 0 3mm; }
   .aula-par { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4mm; }
   .aula-moldura img { height: 53mm; }
   .aula-moldura span { background: white; color: black; }
-  .aula-foto figcaption { font-size: 9pt; line-height: 1.18; margin-top: 1.4mm; }
-  .aula-foto small,.aula-fontes small,.aula-endereco { font-size: 8pt; }
+  .aula-foto figcaption { font-size: 10pt; line-height: 1.25; margin-top: 1.4mm; }
+  .aula-foto small,.aula-fontes small,.aula-endereco { font-size: 10pt; }
   .aula-contexto { margin: 3mm 0; padding: 1mm 3mm; }
   .aula-folha li { margin: 2mm 0; }
   .aula-folha ol { margin: 2mm 0 3mm; padding-left: 8mm; }
   .aula-resposta, .aula-resposta::before { display: block; content: ""; height: 16mm; border-bottom: .2mm solid #888; }
   .aula-resposta::before { height: 8mm; }
   .aula-folha footer { padding-top: 2mm; flex-wrap: nowrap; }
-  .aula-fontes { font-size: 8pt; gap: .5mm; }
+  .aula-fontes { font-size: 10pt; gap: .5mm; }
   .aula-qr { width: 25mm; }
 }
 

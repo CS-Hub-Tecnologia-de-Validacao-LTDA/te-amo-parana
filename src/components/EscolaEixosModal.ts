@@ -433,7 +433,7 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <p class="comtur-lead">
-            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${totalCidadesRede(REDE.resumo)} cidades (${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))}) em ${DADOS.eixos.length} eixos</strong>, que cresce por ondas de pesquisa rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
+            A escola é o público principal do <strong>Te Amo Paraná</strong>: aprender o estado em aula, em saída de campo ou por visita virtual 2D — numa <strong>rede de ${totalCidadesRede(REDE.resumo)} cidades (${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))}) em ${DADOS.eixos.length} eixos</strong>, em expansão contínua rumo aos 399 municípios. O mapa tem lugares em <strong>${REDE.resumo.cidadesNoMapa} cidades</strong>; as demais entraram pelas pesquisas, com página própria e acervo creditado. Os ${DADOS.eixos.length} eixos têm sequência didática completa para o fundamental e o médio, com saída de campo em lugares do mapa ou leitura escolar. Lugar no mapa é um extra, nunca condição para a cidade entrar.
           </p>
 
           <div class="escola-eixos-pills" role="group" aria-label="Selecionar um dos ${DADOS.eixos.length} eixos territoriais">
@@ -788,7 +788,7 @@ export class EscolaEixosModal {
     } else if (this.abaAtiva === 'linhas') {
       body.innerHTML = `
         <section class="comtur-secao">
-          <h3>6 Linhas Temáticas &amp; Perguntas Norteadoras</h3>
+          <h3>${DADOS.linhasTematicas.length} Linhas Temáticas &amp; Perguntas Norteadoras</h3>
           <div class="escola-linhas-grid">
             ${DADOS.linhasTematicas
               .map(
@@ -888,7 +888,7 @@ export class EscolaEixosModal {
     const cartaoCidade = (c: CidadeRede) => `
       <li>
         <strong>${escapeHtml(c.nome)}${ehCidadeRegional(c) ? ' <small class="mono-inline">(pesquisa regional)</small>' : ''}</strong>
-        <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional (2º nível)' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
+        <span class="mono-inline">${ehCidadeRegional(c) ? 'Pesquisa regional' : c.noMapa ? 'Com lugares no mapa' : 'Entrada pelas pesquisas'}</span>
         <small>${escapeHtml(c.territorio)} · ${c.noMapa ? 'lugares no mapa e acervo' : ehCidadeRegional(c) ? 'acervo regional com citação no texto' : 'acervo de referências; ainda sem lugar no mapa'}${c.trabalhos ? ` · ${c.trabalhos} referências` : ''}</small>
         ${c.trabalhos ? `<button type="button" class="btn-link-acervo" data-rede-acervo="${escapeHtml(c.nome)}">Ver referências</button>` : ''}
       </li>`;
@@ -896,11 +896,11 @@ export class EscolaEixosModal {
     body.innerHTML = `
       <section class="comtur-secao">
         <p class="comtur-lead">
-          A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A rede cresce por ondas de pesquisa em todos os eixos, rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
+          A rede tem <strong>${escapeHtml(resumoCidadesRedeTexto(REDE.resumo))} em ${REDE.resumo.eixos} eixos</strong> (${REDE.resumo.cidadesNoMapa} com lugares no mapa) e passa pelos <strong>${REDE.resumo.territorios} territórios turísticos</strong> do Estado. A cobertura amplia-se continuamente em todos os eixos rumo aos 399 municípios: cada cidade entra pelas pesquisas feitas sobre ela ou pelas pesquisas da sua região. Londrina tem base própria no <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a>.
         </p>
         <ul class="ativos-lista">
-          <li><strong>Nível principal (${REDE.resumo.cidades} cidades):</strong> município com duas ou mais pesquisas lidas sobre a própria cidade (ao menos uma fora do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
-          <li><strong>Segundo nível (${REDE.resumo.cidadesRegionais || 0} cidades):</strong> ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)}</li>
+          <li><strong>Pesquisa própria (${REDE.resumo.cidades} cidades):</strong> município com base própria lida sobre o lugar (ao menos uma pesquisa acadêmica sobre a cidade acompanhada de outra pesquisa própria ou ficha oficial do IBGE), com texto de guia escolar e crédito a cada trabalho.</li>
+          <li><strong>Pesquisa regional (${REDE.resumo.cidadesRegionais || 0} cidades):</strong> ${escapeHtml(DEFINICAO_PESQUISA_REGIONAL)}</li>
           <li><strong>Lugares no mapa:</strong> extra adicionado com fonte oficial e ponto conferido no OpenStreetMap, sem condicionar a entrada da cidade na rede.</li>
         </ul>
       </section>

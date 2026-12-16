@@ -12,13 +12,13 @@ export interface ResumoRedeMinimo {
 export const EMAIL_CORRECAO = 'contato@ncs.org.br';
 
 export const DEFINICAO_PESQUISA_REGIONAL =
-  'Pesquisa regional: o município ainda não atingiu o mínimo de duas pesquisas próprias no acervo; a página reúne estudos sobre a região que o citam pelo nome.';
+  'Pesquisa regional: o município ainda não fechou a base mínima de estudos próprios sobre o lugar; a página reúne pesquisas sobre a região que o citam pelo nome.';
 
 export const DEFINICAO_PESQUISA_REGIONAL_EN =
-  'Regional research: municipalities that have not yet reached two dedicated studies in our catalog; their pages gather regional studies that cite them by name.';
+  'Regional research: municipalities that have not yet reached the minimum base of dedicated local studies; their pages gather regional studies that cite them by name.';
 
 export const DEFINICAO_PESQUISA_REGIONAL_ES =
-  'Investigación regional: municipios que aún no alcanzan dos estudios propios en el acervo; sus páginas reúnen estudios regionales que los citan por su nombre.';
+  'Investigación regional: municipios que aún no alcanzan la base mínima de estudios propios sobre el lugar; sus páginas reúnen estudios regionales que los citan por su nombre.';
 
 export function totalCidadesRede(resumo: ResumoRedeMinimo): number {
   return (resumo.cidades || 0) + (resumo.cidadesRegionais || 0);
@@ -43,7 +43,7 @@ export function tituloSecaoPesquisas(nome: string, regional: boolean): string {
 export function avisoSegundoNivelTexto(nome: string, qtdProprias = 0): string {
   if (qtdProprias === 1) {
     return (
-      `Ainda não atingimos o mínimo de duas pesquisas feitas só sobre ${nome}. ` +
+      `Ainda não completamos a base mínima de estudos próprios sobre ${nome}. ` +
       `Os trabalhos abaixo reúnem o estudo próprio encontrado e pesquisas sobre a região de que ${nome} faz parte.`
     );
   }
@@ -56,7 +56,7 @@ export function avisoSegundoNivelTexto(nome: string, qtdProprias = 0): string {
 export function avisoSegundoNivelTextoEn(nome: string, qtdProprias = 0): string {
   if (qtdProprias === 1) {
     return (
-      `We have not yet reached two dedicated research studies on ${nome}. ` +
+      `We have not yet reached the minimum base of dedicated local studies on ${nome}. ` +
       `The works below gather the dedicated study already found together with regional studies that cite the municipality.`
     );
   }
@@ -69,7 +69,7 @@ export function avisoSegundoNivelTextoEn(nome: string, qtdProprias = 0): string 
 export function avisoSegundoNivelTextoEs(nome: string, qtdProprias = 0): string {
   if (qtdProprias === 1) {
     return (
-      `Aún no alcanzamos dos investigaciones dedicadas exclusivamente a ${nome}. ` +
+      `Aún no alcanzamos la base mínima de estudios propios sobre ${nome}. ` +
       `Los trabajos siguientes reúnen el estudio propio encontrado junto con investigaciones regionales que citan al municipio.`
     );
   }

@@ -172,3 +172,17 @@ document.addEventListener('click', (ev) => {
     registrarUsoNcs('visitou_ncs', path);
   }
 });
+
+// Abre <details> fechados durante a impressão escolar (fichas de lugares e referências extras) e restaura depois.
+let abertosNaImpressao: HTMLDetailsElement[] = [];
+window.addEventListener('beforeprint', () => {
+  abertosNaImpressao = [];
+  document.querySelectorAll<HTMLDetailsElement>('#edicao details:not([open])').forEach((d) => {
+    d.open = true;
+    abertosNaImpressao.push(d);
+  });
+});
+window.addEventListener('afterprint', () => {
+  for (const d of abertosNaImpressao) d.open = false;
+  abertosNaImpressao = [];
+});
