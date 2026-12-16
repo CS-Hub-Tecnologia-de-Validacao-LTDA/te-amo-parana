@@ -1,6 +1,6 @@
 # Decisões do Guilherme
 
-Estado: D1 a D10 fechadas em 14/12/2026 e D12 fechada em 15/12/2026; D11 segue em formalização jurídica. Última revisão: 15/12/2026.
+Estado: D1 a D10 fechadas em 14/12/2026 e D12 fechada em 15/12/2026; D11 segue em formalização jurídica; D21 fechada em 16/12/2026. Última revisão: 16/12/2026.
 
 Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em 14/12/2026, o Guilherme delegou o fechamento técnico das decisões operacionais abertas com a regra: *"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*. Apenas a formalização jurídica do termo Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17) permanecem dependentes de ação direta dele.
 
@@ -22,11 +22,13 @@ Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em
 | D15 | Quantas linhas temáticas canônicas organizam o acervo | (a) as 6 antigas de `linhasTematicas`; (b) 9, somando patrimônio e fé, educação e escolas, memória política e conflitos | **(b)**, porque cada linha nova tem base no acervo (50 ou mais prontos em 30 ou mais cidades), não repete eixo nem outra linha e cabe no Norte; voltar a 6 forçaria 605 prontos para a linha errada. Critério e vigilância no [13c](13c-plano-avaliacao-15-12.md), P6 | [13c](13c-plano-avaliacao-15-12.md), P6; `src/lib/linhasTematicas.ts` | decidida (15/12/2026): **(b)** |
 | D19 | Quem assina a citação e o DOI do conjunto de dados (autoria, editor, instituição) e quando publicar no Zenodo | (a) Guilherme como autor e NCS como editora; (b) Guilherme e coautores convidados; (c) Simprax como editora | Aberta. `CITATION.cff` e `.zenodo.json` ficam prontos com o Guilherme como autor e um aviso de rascunho; criar conta, ligar o repositório e publicar é passo dele | Plano 15, P2 e P4 |
 | D20 | O piloto em escola coleta dados de estudantes para o artigo? | (a) não, só a observação do professor (modo A); (b) sim, com parecer de comitê de ética, termo dos responsáveis e assentimento dos estudantes (modo B) | Aberta. Sem resposta, vale o modo A | Plano 15, P6 |
+| D21 | O que define cidade principal | (a) 2 trabalhos `pronto`, um que não seja o IBGE; (b) 2 ou mais pesquisas próprias `pronto` com `pertinencia: lugar`, sem contar IBGE, regional nem `coleta` | **(b)**, aplicada pelo plano 17 (P17.2) depois da triagem D13; quem não fechar segue a D12 | [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md) | decidida (16/12/2026) |
 
 ## Já decididas
 
 | Data | Decisão | Nas palavras do Guilherme |
 |---|---|---|
+| 16/12/2026 | Plano 17 e D21: análise crítica aprovada para execução; base mais estreita e conferida antes do piloto | "Pode mesclar e coloca todas as suas considerações no repositório para eu pedir para o gemini executar" |
 | 15/12/2026 | D16: Ângulo e Nova Fátima ficam regionais; sobem pela regra se a leitura na fonte confirmar a pertinência das pesquisas delas | "Siga nessa toada e entregue o plano brutal" |
 | 15/12/2026 | D17: antes de mesclar cada lote, o Claude lê 5 fichas sorteadas na fonte (regra 25); a leitura humana da Prof. Eliane fica para o fim, com tudo montado | "tira esse negócio da leitura humana aí, coloca uma leitura sua mesmo, tá? Vamos consolidar ao máximo, eu só vou passar para leitura humana depois que a gente já tiver tudo montado" |
 | 15/12/2026 | D18: a credibilidade começa pela prova pública (como citar, versão datada, metadados de DOI, metodologia), não pela parceria | "Pode tocar, até fazer como citar, tudo, vamos fazer tudo" |

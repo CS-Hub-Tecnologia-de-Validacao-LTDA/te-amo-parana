@@ -32,6 +32,8 @@ Rodada noturna de 15 para 16/12/2026: a ordem dos lotes que faltam, o critério 
 
 Retificação de 15/12/2026, noite: a primeira leitura do portão nas leituras de cidade achou coautores omitidos em artigos. A coautoria completa (T15.17) passa à frente dos lotes novos; o resto do Norte fica como está.
 
+Análise de 16/12/2026, manhã: a base ainda não sustenta o piloto em escola. O plano [planejamento/17-rumo-ao-piloto.md](planejamento/17-rumo-ao-piloto.md) passa à frente dos lotes restantes: para de crescer, marca o grau de conferência de cada ficha, aplica um critério único de cidade principal (2 pesquisas próprias `lugar`), confere 100% das cidades do piloto e prepara o piloto de fevereiro de 2027 com metas fixadas antes.
+
 ## O que ainda é do Guilherme
 
 As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). No mesmo dia decidiu a D13: pesquisa de saúde, agrárias ou engenharia só conta como base da cidade quando fala da cidade (território, população ou ambiente), e não quando a cidade é só lugar de coleta; o critério está em [planejamento/13c-plano-avaliacao-15-12.md](planejamento/13c-plano-avaliacao-15-12.md), P3. Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
