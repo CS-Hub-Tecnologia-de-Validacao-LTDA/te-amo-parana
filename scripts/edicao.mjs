@@ -53,7 +53,7 @@ const ler = n => {
   }
   return cacheJson.get(n);
 };
-const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const h = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const xmlEsc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 const pagina = readFileSync('dist/index.html', 'utf8');
 const ld = pagina.includes('data-atlas="londrina"');
@@ -121,9 +121,9 @@ async function publicar(
     'og:image:alt': alt, 'twitter:image:alt': alt,
   };
   let doc = modelo.replace(/<title>.*?<\/title>/, () => '<title>' + h(nome) + '</title>')
-    .replace(/<link rel="canonical" href="[^"]*"/, '<link rel="canonical" href="' + canon + '"')
-    .replace(/<link rel="alternate" hreflang="pt-BR" href="[^"]*"/, '<link rel="alternate" hreflang="pt-BR" href="' + canon + '"')
-    .replace(/<link rel="alternate" hreflang="x-default" href="[^"]*"/, '<link rel="alternate" hreflang="x-default" href="' + canon + '"')
+    .replace(/<link rel="canonical" href="[^"]*"/, () => '<link rel="canonical" href="' + h(canon) + '"')
+    .replace(/<link rel="alternate" hreflang="pt-BR" href="[^"]*"/, () => '<link rel="alternate" hreflang="pt-BR" href="' + h(canon) + '"')
+    .replace(/<link rel="alternate" hreflang="x-default" href="[^"]*"/, () => '<link rel="alternate" hreflang="x-default" href="' + h(canon) + '"')
     .replace(/(<meta (?:property|name)="([^"]+)" content=")[^"]*"/g,
       (tag, antes, k) => Object.hasOwn(campos, k) ? antes + h(campos[k]) + '"' : tag);
   if (noindex) {

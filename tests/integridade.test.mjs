@@ -592,7 +592,7 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
 
   const headers = lerTexto('public/_headers');
   assert.ok(headers.includes('Content-Security-Policy:'), 'CSP ausente em public/_headers');
-  assert.ok(headers.includes('no-cache, no-store, must-revalidate'), 'HTML raiz não deve ser cacheado entre deploys');
+  assert.ok(headers.includes('public, max-age=0, must-revalidate') && !headers.includes('no-store'), 'HTML raiz deve revalidar entre deploys sem no-store (preserva bfcache)');
   assert.ok(headers.includes("form-action 'self'"), 'CSP deve conter form-action self');
   assert.ok(headers.includes('https://thumb.wikimedia.org') && headers.includes('https://upload.wikimedia.org'), 'CSP deve autorizar apenas domínios abertos validados de mídia 360°');
   assert.ok(headers.includes('xr-spatial-tracking=(self)') && headers.includes('gyroscope=(self)'), 'Permissions-Policy deve habilitar WebXR e giroscópio');
