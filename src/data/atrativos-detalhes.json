@@ -3172,9 +3172,12 @@
   "clg-parque-cambui": {
     "porQueVisitar": "O texto da Prefeitura de Campo Largo no Viaje Paraná (2019) liga o parque à história da erva-mate, tema também do Parque Histórico do Mate.",
     "voceSabia": "A mesma página apresenta Campo Largo como 'Capital da louça, porcelana e cerâmica', nascida como pouso de tropeiros.",
-    "dicaPratica": "Faça um roteiro do mate: primeiro o Parque Cambuí, depois o Parque Histórico do Mate.",
-    "situacaoConferencia": "Também conhecido como Parque Cambuí. Verifique os acessos e a programação com o município.",
+    "dicaPratica": "Faça um roteiro do mate: primeiro o Parque Cambuí, depois o Parque Histórico do Mate. Turmas podem usar a área de lazer sem agendamento; para o complexo esportivo, fale antes com a Secretaria Municipal de Esportes, segundo a Prefeitura.",
+    "situacaoConferencia": "Também conhecido como Parque Cambuí. Horário, entrada, uso por turmas e acessibilidade confirmados pela Prefeitura de Campo Largo por e-mail em 16/12/2026.",
     "fontes": [
+      {
+        "label": "Prefeitura de Campo Largo, Secretaria Municipal de Cultura e Turismo: resposta por e-mail ao projeto Te Amo Paraná (16/12/2026)."
+      },
       {
         "label": "Campo Largo. Campo Largo (página do município no portal Viaje Paraná) (2019). Viaje Paraná (Governo do Paraná), texto da Prefeitura de Campo Largo.",
         "url": "https://www.viajeparana.com/print/pdf/node/5251"
@@ -3183,7 +3186,19 @@
         "label": "Prefeitura de Campo Largo · parques e áreas verdes",
         "url": "https://campolargo.atende.net/cidadao/pagina/parques-e-areas-verdes"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "observacao": "Segundo a Prefeitura, há rampas em todos os espaços do parque. A resposta não informou se há banheiro adaptado.",
+      "fonte": "Prefeitura de Campo Largo (Secretaria de Cultura e Turismo, e-mail)",
+      "data": "2026-12-16"
+    },
+    "acessibilidadeFonte": "Prefeitura de Campo Largo, Secretaria de Cultura e Turismo, e-mail de 16/12/2026",
+    "conferidoEm": "2026-12-16",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Campo Largo (Secretaria Municipal de Cultura e Turismo)",
+      "data": "2026-12-16",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "sjp-casa-garibaldi-leitura": {
     "porQueVisitar": "O texto de Manoel de Campos Almeida, publicado pelo Museu Municipal Atílio Rocco (2025), conta a cidade pela história de uma família de imigrantes e do comércio.",
