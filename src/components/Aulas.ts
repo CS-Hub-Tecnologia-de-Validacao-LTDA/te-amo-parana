@@ -102,7 +102,7 @@ export function renderAula(body: HTMLElement, escolha: EscolhaAula, guardar: (op
       <button type="button" class="btn-secundario" data-copiar>Copiar link</button>
       ${livre ? '' : '<button type="button" class="link-editorial-sutil" data-personalizar>Trocar as fotos</button>'}
       <a class="aula-caderno" href="${BASE}/quarto-ano/rotulo/">4º ano · História e Geografia →</a>
-      <a class="aula-caderno" href="./aulas-com-fotos.pdf" download="Te-Amo-Parana-Aulas.pdf">Baixar o caderno (PDF, sem a aula do Passeio Público)</a>
+      <a class="aula-caderno" href="./aulas-com-fotos.pdf" download="Te-Amo-Parana-Aulas.pdf">Baixar o caderno de aulas (PDF — 9 aulas; a aula do Passeio Público abre nesta página)</a>
       <span role="status" class="aula-status"></span>
     </div>
     <article class="aula-folha">

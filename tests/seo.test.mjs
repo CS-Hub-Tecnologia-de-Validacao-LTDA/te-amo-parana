@@ -501,3 +501,22 @@ test('P11: dist/index.html injeta metas dinâmicas com separador de milhar e nú
   assert.ok(desc.length >= 80 && desc.length <= 165, `Meta description fora de 80..165: ${desc.length}`);
   assert.ok(!/\b\d{4}\b/.test(desc), `Meta description em dist/index.html não pode conter número de 4 dígitos sem ponto: ${desc}`);
 });
+
+test('PR-L8: sequência 4+4 em /eixo/, ligação mútua Cidade ↔ Bússola em cidades sem pino, BNCC estadual no 4º ano e paradas EN/ES traduzidas', () => {
+  const eixo5 = readFileSync('dist/eixo/eixo-5-norte-cafe/index.html', 'utf8');
+  assert.ok(eixo5.includes('data-sequencia-didatica'), 'Sequência didática ausente em /eixo/eixo-5-norte-cafe/');
+  assert.ok(eixo5.includes('Ensino Fundamental') && eixo5.includes('Ensino Médio'), 'Passos 4+4 ausentes em /eixo/eixo-5-norte-cafe/');
+
+  const maripaCid = readFileSync('dist/cidade/maripa/index.html', 'utf8');
+  const maripaBus = readFileSync('dist/bussola/maripa/index.html', 'utf8');
+  assert.ok(maripaCid.includes('/bussola/maripa/'), 'Cidade sem pino deve ligar para sua Bússola');
+  assert.ok(maripaBus.includes('/cidade/maripa/'), 'Bússola de cidade da rede sem pino deve ligar de volta para /cidade/');
+
+  const mudanca = readFileSync('dist/quarto-ano/mudanca/index.html', 'utf8');
+  assert.ok(mudanca.includes('EF04GE02'), 'Código BNCC estadual ausente em /quarto-ano/mudanca/');
+
+  const rotaEn = readFileSync('dist/en/passeios/conhecendo-o-parana/index.html', 'utf8');
+  const rotaEs = readFileSync('dist/es/passeios/conhecendo-o-parana/index.html', 'utf8');
+  assert.ok(rotaEn.includes('steamship Pery') && !rotaEn.includes('O vapor Pery foi lançado'), 'Parada EN deve estar traduzida');
+  assert.ok(rotaEs.includes('El vapor Pery fue botado') && !rotaEs.includes('O vapor Pery foi lançado'), 'Parada ES deve estar traduzida');
+});

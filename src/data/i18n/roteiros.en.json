@@ -1,18 +1,18 @@
 {
   "linha-do-cafe-catedrais": {
     "hashOriginal": "371c67eece7a15e2",
-    "nome": "Territorial Corridor 5 — Coffee & Railway North",
+    "nome": "Axis 5 — Coffee & Railway North",
     "subtitulo": "From Londrina to Maringá via Rolândia and Mandaguari: terra roxa (reddish-purple soil), railway, and modernism",
-    "descricao": "Territorial Corridor 5: connects Londrina's railway and modernist collections to memories of colonization and refuge in Rolândia, the coffee-growing formation of Mandaguari, and Maringá's garden-city plan.",
+    "descricao": "Axis 5: connects Londrina's railway and modernist collections to memories of colonization and refuge in Rolândia, the coffee-growing formation of Mandaguari, and Maringá's garden-city plan.",
     "tituloPasseio": "Along the coffee tracks",
     "convite": "In Londrina, the old train station and bus terminal became museums. At each stop, discover what remained of the places where people waited for a departure. Maringá closes the trip.",
     "pergunta": "What would you pack in your suitcase if you boarded at this station?"
   },
   "caminho-das-tropas": {
     "hashOriginal": "379cb3e2b3fe0516",
-    "nome": "Territorial Corridor 2 — Caminho das Tropas (Drovers' Trail) & Campos Gerais",
+    "nome": "Axis 2 — Caminho das Tropas (Drovers' Trail) & Campos Gerais",
     "subtitulo": "From Lapa and Palmeira to Ponta Grossa, Carambeí, Castro, and Tibagi along the tropeiro (drovers') corridor",
-    "descricao": "Territorial Corridor 2: crosses the heritage-listed historic ensemble of Lapa, Ponte dos Papagaios in Palmeira, the sandstone formations and museums of Ponta Grossa, Parque Histórico de Carambeí, Castrolanda in Castro, and Cânion Guartelá (Guartelá Canyon) in Tibagi.",
+    "descricao": "Axis 2: crosses the heritage-listed historic ensemble of Lapa, Ponte dos Papagaios in Palmeira, the sandstone formations and museums of Ponta Grossa, Parque Histórico de Carambeí, Castrolanda in Castro, and Cânion Guartelá (Guartelá Canyon) in Tibagi.",
     "tituloPasseio": "High in the Campos Gerais",
     "convite": "From Lapa to Guartelá, pause before the sandstones of Vila Velha. Then, compare the scale of the rocks with that of the windmill blades in Castrolanda.",
     "pergunta": "If the rocks of Vila Velha had names given by you, what would they be called?"
@@ -82,7 +82,7 @@
   },
   "porto-serra-do-mar": {
     "hashOriginal": "ea19b923179f42f1",
-    "nome": "Territorial Corridor 1 — Port & Serra do Mar: From Graciosa to Ilha do Mel",
+    "nome": "Axis 1 — Port & Serra do Mar: From Graciosa to Ilha do Mel",
     "subtitulo": "Descent of the Serra do Mar through Morretes and Antonina to Paranaguá, Ilha do Mel, and Superagui",
     "descricao": "Connects the capital to the coast via Estrada da Graciosa (PR-410), passing by the Rio Nhundiaquara in Morretes (Cachaça GI 2023), the IPHAN heritage ensemble in Antonina, MAE-UFPR and Rua da Praia in Paranaguá, Fortaleza da Ilha do Mel, and Parque Nacional do Superagui (1989).",
     "tituloPasseio": "From the mountains to the quay",
@@ -91,7 +91,7 @@
   },
   "caminhos-do-peabiru-leitura": {
     "hashOriginal": "f2cce3d45f902d98",
-    "nome": "Territorial Corridor 3 — Caminhos do Peabiru (Peabiru Trails): Reading, Memory & Collections",
+    "nome": "Axis 3 — Caminhos do Peabiru (Peabiru Trails): Reading, Memory & Collections",
     "subtitulo": "Statewide backbone in reading and research mode (Law 21.046/2022 · Decree 8.025/2024 · 84 municipalities in the decree, 92 participating in 2025)",
     "descricao": "Follows the East–West backbone associated with the Caminhos do Peabiru (Intangible Cultural Heritage under State Law 21.046/2022), connecting public museums from the coast, the capital, Campos Gerais, Peabiru, Campo Mourão, Guaíra, and Foz do Iguaçu.",
     "tituloPasseio": "The Peabiru trails",
@@ -111,16 +111,16 @@
     "hashOriginal": "7c4f9ea05d28f060",
     "nome": "Vale do Ivaí (Ivaí Valley), land and labor",
     "subtitulo": "From the yerba mate groves of Pitanga to the valley squares and the urban landscape of Apucarana",
-    "descricao": "In Pitanga, investigate the uses of the forest. Compare the names and monuments of the squares in Manoel Ribas, Ivaiporã, and São João do Ivaí. Finish with a comparison between the valley and Apucarana, in Territorial Corridor 5. Which stories about land tenure appear in the sources, and which are left out of the tributes?",
+    "descricao": "In Pitanga, investigate the uses of the forest. Compare the names and monuments of the squares in Manoel Ribas, Ivaiporã, and São João do Ivaí. Finish with a comparison between the valley and Apucarana, in Axis 5. Which stories about land tenure appear in the sources, and which are left out of the tributes?",
     "tituloPasseio": "Who built the square?",
     "convite": "From Pitanga to Apucarana, read the landscape of each square. Which forms of labor appear in the monuments, and which were left out?",
     "pergunta": "Who would you build a monument for in this square?"
   },
   "conhecendo-o-parana": {
-    "hashOriginal": "256a8057d91fa782",
+    "hashOriginal": "35e6d961522d5fe2",
     "nome": "Getting to Know Paraná",
     "subtitulo": "From the coast to the north, across rivers, grasslands, and railways",
-    "descricao": "Start in Paranaguá. Pass through Curitiba, São Mateus do Sul, Guarapuava, Ponta Grossa, Castro, and Tibagi to Londrina. At each stop, record a means of movement, a form of labor, and a question the monument leaves open. Compare the historical routes with the current layout. To expand research beyond the atlas network, locate Tamarana and Santo Inácio on a political map of the state.",
+    "descricao": "Start in Paranaguá. Pass through Curitiba, São Mateus do Sul, Guarapuava, Ponta Grossa, Castro, and Tibagi to Londrina. At each stop, record a means of movement, a form of labor, and a question the monument leaves open. Compare the historical routes with the current layout. To expand the itinerary across the atlas network, also explore the pages for Tamarana and Santo Inácio.",
     "tituloPasseio": "Paraná through the window",
     "convite": "Leave the historic townhouses of Paranaguá, step aboard the steamship Pery through photography, and arrive at the tracks of Londrina. Eight places to investigate how people traveled.",
     "pergunta": "Choose a window. What could be seen from it when the journey began?"

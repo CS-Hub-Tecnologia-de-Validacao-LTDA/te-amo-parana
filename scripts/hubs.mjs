@@ -241,7 +241,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${linkSeguro(nreInfo?.url) ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
-          ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
+          <a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>
           <a class="hub-btn-sec" href="${BASE}/eixo/${h(reg.id)}/">Ver ${h(reg.nomeCurto)}</a>
           <button type="button" class="hub-btn-sec" data-imprimir-cidade>Imprimir ou salvar PDF</button>
           <a class="hub-btn-sec" data-sugerir-correcao href="${h(urlSugerirCorrecaoCidade(cid.nome))}">Sugerir correção</a>
@@ -357,10 +357,22 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <a class="hub-btn-sec" href="${BASE}/escola/">Sequências didáticas dos 9 eixos</a>
         </div>
       </header>
-      ${seq ? `<section aria-label="Pergunta norteadora e abordagem escolar">
-        <h2>Em aula: pergunta norteadora</h2>
+      ${seq ? `<section data-sequencia-didatica aria-label="Pergunta norteadora e sequência didática">
+        <h2>Em aula: pergunta norteadora e sequência didática</h2>
         <p><strong>${h(seq.perguntaNorteadora)}</strong></p>
         <p>${h(seq.leisTransversais)}</p>
+        ${seq.fundamental?.passos?.length ? `<details open class="hub-seq-nivel">
+          <summary><strong>Ensino Fundamental</strong> — ${h(seq.fundamental.publico)}</summary>
+          <ol class="hub-lista">
+            ${seq.fundamental.passos.map(p => `<li><strong>${h(p.etapa)}</strong><span>${h(p.texto)}</span></li>`).join('')}
+          </ol>
+        </details>` : ''}
+        ${seq.medio?.passos?.length ? `<details class="hub-seq-nivel">
+          <summary><strong>Ensino Médio</strong> — ${h(seq.medio.publico)}</summary>
+          <ol class="hub-lista">
+            ${seq.medio.passos.map(p => `<li><strong>${h(p.etapa)}</strong><span>${h(p.texto)}</span></li>`).join('')}
+          </ol>
+        </details>` : ''}
       </section>` : ''}
       ${recortesEixo.length ? recortesEixo.map(([nomeRec, rec]) => `<section data-recorte-regional aria-label="Estudos de recorte regional: ${h(nomeRec)}">
         <h2>Estudos de recorte regional — ${h(nomeRec)} (${(rec.itens || []).length})</h2>
@@ -489,7 +501,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <p class="hub-lead">Sequências didáticas dos 9 eixos, 10 aulas com fotografias em licença aberta, 5 folhas do Caderno do 4º Ano e ${totalObrasBr} referências (${totalPesquisasBr} pesquisas acadêmicas e científicas, além de IBGE, INPI, órgãos públicos, normas e imprensa; ${totalVinculosBr} vínculos por cidade) organizadas por município — sem cadastro, sem anúncios e sem exposição de estudantes (LGPD e ECA).</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${BASE}/?escola=1">Abrir módulo interativo escolar</a>
-          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar 10 aulas (PDF)</a>
+          <a class="hub-btn-sec" href="${BASE}/aulas-com-fotos.pdf" download>Baixar caderno de aulas (PDF)</a>
           <a class="hub-btn-sec" href="${BASE}/quarto-ano.pdf" download>Baixar 4º ano (PDF)</a>
         </div>
       </header>

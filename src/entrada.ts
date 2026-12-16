@@ -55,6 +55,14 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
   document.getElementById('edicao')?.remove();
   document.querySelector<HTMLAnchorElement>('.pular-conteudo')?.setAttribute('href', '#painel-lateral');
   const app = document.getElementById('app')!;
+  const ws = document.getElementById('workspace');
+  if (ws) ws.setAttribute('role', 'main');
+  if (!app.querySelector('h1')) {
+    const h1 = document.createElement('h1');
+    h1.className = 'sr-only';
+    h1.textContent = 'Te Amo Paraná — Mapa Cultural e Turístico Interativo';
+    app.prepend(h1);
+  }
   const carregando = document.createElement('div');
   carregando.className = 'preparar-guia';
   carregando.setAttribute('role','status');

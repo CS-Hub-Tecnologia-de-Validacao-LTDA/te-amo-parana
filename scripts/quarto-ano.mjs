@@ -82,7 +82,7 @@ export async function quartoAno({ ler, h, fotos, lugares, publicar }) {
           <a href="${IRMA_URL}/memoria/memorial/">Ler as três histórias do Memorial →</a>
         </section>` : ''}
         <details class="para-prof"><summary>Para quem ensina · 45 min</summary>
-          <p>${a.tema === 'História' ? 'BNCC' : 'Objetivo da sequência municipal'} · ${h(a.objetivo)}</p><p>${h(a.docente)}</p>
+          <p>${a.bncc ? `BNCC (${h(a.bncc)}) · Sequência municipal de Londrina: ${h(a.objetivo)}` : `BNCC · ${h(a.objetivo)}`}</p><p>${h(a.docente)}</p>
         </details>
         <footer class="autoria-ano">
           <div>Atividade do Te Amo Paraná (produto da Simprax cedido à NCS) inspirada na sequência da Secretaria Municipal de Educação de Londrina. ${h(referencias[a.tema])}, pp. ${h(a.paginas)} do PDF.

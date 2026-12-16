@@ -76,7 +76,7 @@ const UI = {
     rotaLeituras: 'Readings along this route',
     rotaModoLeitura: 'Reading & research route. This sequence does not indicate open visitation or publish GPS navigation.',
     rotaPergunta: 'Guiding question',
-    rotaEmPt: 'Text in Portuguese',
+    rotaEmPt: 'Full guide in Portuguese',
     rotaVersaoPt: 'Open printable Portuguese sheet →',
     fonteGrupoLabel: 'Font size',
     fontePadrao: 'Default text size',
@@ -148,7 +148,7 @@ const UI = {
     rotaLeituras: 'Lecturas de esta ruta',
     rotaModoLeitura: 'Ruta solo de lectura e investigación. Esta secuencia no indica visita libre ni publica navegación GPS.',
     rotaPergunta: 'Pregunta guía',
-    rotaEmPt: 'Texto en portugués',
+    rotaEmPt: 'Ficha completa en portugués',
     rotaVersaoPt: 'Abrir hoja imprimible en portugués →',
     fonteGrupoLabel: 'Tamaño de fuente',
     fontePadrao: 'Tamaño de fuente estándar',
@@ -226,12 +226,14 @@ export function carregarTraducoes() {
   const atrativosEs = JSON.parse(readFileSync('src/data/i18n/atrativos.es.json', 'utf8'));
   const roteirosEn = JSON.parse(readFileSync('src/data/i18n/roteiros.en.json', 'utf8'));
   const roteirosEs = JSON.parse(readFileSync('src/data/i18n/roteiros.es.json', 'utf8'));
+  const paradasEn = JSON.parse(readFileSync('src/data/i18n/paradas.en.json', 'utf8'));
+  const paradasEs = JSON.parse(readFileSync('src/data/i18n/paradas.es.json', 'utf8'));
 
   const caminhosTraduzidos = new Set(['/', '/sobre/']);
   for (const id of Object.keys(atrativosEn)) caminhosTraduzidos.add(`/lugar/${id}/`);
   for (const id of Object.keys(roteirosEn)) caminhosTraduzidos.add(`/passeios/${id}/`);
 
-  return { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos };
+  return { atrativosEn, atrativosEs, roteirosEn, roteirosEs, paradasEn, paradasEs, caminhosTraduzidos };
 }
 
 export function caminhoNoIdioma(ptPath, lang) {
@@ -397,7 +399,8 @@ export async function gerarPaginasIdiomas({
   traducoes = null,
   outDir = 'dist',
 }) {
-  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, caminhosTraduzidos } = traducoes || carregarTraducoes();
+  const { atrativosEn, atrativosEs, roteirosEn, roteirosEs, paradasEn = {}, paradasEs = {}, caminhosTraduzidos } =
+    traducoes || carregarTraducoes();
   const hubCssConteudo = readFileSync('src/styles/hub.css', 'utf8');
   const estilo = `${BASE}/assets/hub-${createHash('sha256').update(hubCssConteudo).digest('hex').slice(0, 12)}.css`;
   const detalhes = ler('atrativos-detalhes');
@@ -426,6 +429,7 @@ export async function gerarPaginasIdiomas({
     const ui = UI[lang];
     const mapaAtr = lang === 'en' ? atrativosEn : atrativosEs;
     const mapaRot = lang === 'en' ? roteirosEn : roteirosEs;
+    const mapaParadas = lang === 'en' ? paradasEn : paradasEs;
 
     // 1. Home /{lang}/
     {
@@ -776,12 +780,14 @@ export async function gerarPaginasIdiomas({
             ${paradas
               .map((p, idx) => {
                 const trStop = mapaAtr[p.id];
+                const trParada = mapaParadas[p.id];
                 const href = trStop ? `${BASE}/${lang}/lugar/${h(p.id)}/` : `${BASE}/lugar/${h(p.id)}/`;
-                const nomeStop = trStop ? trStop.nome : p.nome;
-                const resStop = trStop ? trStop.resumo : p.resumo;
+                const nomeStop = trStop ? trStop.nome : trParada ? trParada.nome : p.nome;
+                const resStop = trStop ? trStop.resumo : trParada ? trParada.resumo : p.resumo;
+                const temTextoTraduzido = Boolean(trStop || trParada);
                 return `<li>
-                  <a href="${href}"${trStop ? '' : ' lang="pt-BR" hreflang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
-                  <span${trStop ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
+                  <a href="${href}"${trStop ? '' : ' hreflang="pt-BR"'}${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
+                  <span${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
                 </li>`;
               })
               .join('')}
