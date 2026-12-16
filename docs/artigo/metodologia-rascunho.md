@@ -1,10 +1,10 @@
 # Rascunho: como o Te Amo Paraná liga cada município às pesquisas sobre ele
 
-> Rascunho de artigo de metodologia (plano 15, frente P4). Números da medição de 15/12/2026 (`pnpm qualidade:check`, edição 2026.12). Autoria, ordem de autores e periódico ficam para a decisão D19. Este texto ainda não passou por leitura humana; a leitura da Prof. Eliane vem depois que o material estiver montado (D18), e nada aqui deve ser lido como opinião dela.
+> Rascunho de artigo de metodologia (plano 15, frente P4). Números da medição de 16/12/2026 (`pnpm qualidade:check`, edição 2026.12). Autoria, ordem de autores e periódico ficam para a decisão D19. Este texto ainda não passou por leitura humana; a leitura da Prof.ª Eliane vem depois que o material estiver montado (D17), e nada aqui deve ser lido como opinião dela.
 
 ## Resumo (provisório)
 
-O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026, o acervo reúne 1.998 obras (1.605 pesquisas acadêmicas e 393 outras fontes) em 2.229 vínculos obra×município, cobrindo 377 dos 399 municípios. Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
+O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026, o acervo reúne 2.008 obras (1.615 pesquisas acadêmicas e 393 outras fontes públicas) em 2.239 vínculos obra×município (além de 4 vínculos em recortes regionais), cobrindo 377 dos 399 municípios. Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
 
 ## 1. Problema
 
@@ -26,14 +26,14 @@ Esta seção precisa ser completada com busca sistemática (periódicos de Educa
 
 As obras vêm de repositórios institucionais, do Oasisbr/IBICT, de bibliotecas digitais de universidades paranaenses e de fontes públicas oficiais (IBGE, órgãos estaduais). Cada obra guarda autoria, ano, instituição, link da fonte e licença. Obras sem licença aberta entram só como referência (`nc`), sem reprodução de conteúdo.
 
-### 3.2 Pertinência
+### 3.2 Escopo e pertinência
 
-Cada vínculo obra×município recebe um escopo (`municipio`, `regiao`) e uma pertinência:
+Cada vínculo obra×município recebe dois campos ortogonais: o **escopo** (`municipio`, quando a obra estuda aquele município, ou `regiao`, quando o município integra um recorte supramunicipal como bacia, mesorregião ou região turística) e a **pertinência** (para `tipo: "pesquisa"`):
 
-- **lugar:** a pesquisa estuda aquele município ou algo nele.
-- **regional:** o município está num recorte maior (bacia, mesorregião, região turística).
+- **lugar:** a pesquisa estuda o município, sua população, história, cultura, território ou ambiente.
+- **coleta:** o município aparece apenas como ponto de coleta, amostragem clínica/zootécnica ou experimento técnico sem discussão territorial (permanece no acervo com crédito, mas não conta para fechar o nível de entrada nem para "Pesquisa para preparar a aula").
 
-A decisão D13 fixou o critério: a obra conta para o município se fala dele, e não apenas se o cita numa lista.
+A decisão D13 fixou esse critério para impedir que estudos puramente técnicos de coleta sejam apresentados como estudos sobre o lugar.
 
 ### 3.3 Entrada e níveis
 
@@ -54,20 +54,21 @@ O levantamento, a classificação e a redação das fichas foram feitos por agen
 
 A leitura humana (prevista para o fim, com amostra estratificada de cerca de 60 fichas) vai medir a concordância entre a conferência por agentes e a leitura de especialista.
 
-## 4. Resultados (medição de 15/12/2026)
+## 4. Resultados (medição de 16/12/2026)
 
 | Medida | Valor |
 |---|---|
 | Municípios com página | 377 de 399 (329 principais, 48 regionais) |
-| Obras no acervo | 1.998 (1.605 pesquisas) |
-| Vínculos obra×município | 2.229 |
+| Obras no acervo | 2.008 (1.615 pesquisas e 393 outras fontes públicas) |
+| Vínculos obra×município | 2.239 (+ 4 em recortes regionais) |
 | Leituras de cidade que abrem pelo IBGE | 0 de 377 |
 | Resumos repetidos entre cidades | 0 |
-| Principais com uma só pesquisa `lugar` | 50 |
+| Principais com uma só pesquisa própria `lugar` | 40 |
+| Erratas publicadas em `/errata/` | 16 |
 
 ### 4.1 Conferência por agentes
 
-Nas 14 conferências por amostra do plano 14, os agentes abriram 136 itens na fonte: 113 conferiram e 23 precisaram de correção (16,9%). A taxa variou muito entre tarefas: 9 de 15 na primeira conferência de crédito (T1.4) e 4 de 4 numa das conferências de escopo (T4.4), contra 0 correções em 58 itens de três lotes de pertinência. Os erros mais comuns foram crédito incompleto ou dado à pessoa errada, escopo municipal atribuído a estudo regional e linha temática trocada. Todos foram corrigidos por PR e os mais relevantes estão em `/errata/`.
+Nas 14 conferências por amostra do plano 14, os agentes abriram 136 itens na fonte: 113 conferiram e 23 precisaram de correção (16,9%). A taxa variou muito entre tarefas: 9 de 15 na primeira conferência de crédito (T1.4) e 4 de 4 numa das conferências de leituras municipais (T4.4), contra 0 correções em 58 itens de três lotes de pertinência. Na rodada T15.17 (coautoria e links diretos, PRs #161 a #164), 311 obras foram conferidas na fonte, resultando em 98 correções (76 coautorias completas e 38 trocas de agregadores por links diretos) e 34 registros marcados como bloqueados na origem pela regra 18. Em 16/12/2026, nova conferência na fonte (registrada em `trabalho/qualidade/2026-12-16/`) localizou 38 datas de migração DSpace 7 ("2024") em obras da UEL defendidas entre 2006 e 2022, harmonizou licenças de 20 periódicos OJS e reconferiu ao vivo os links bloqueados. Os erros mais comuns foram crédito incompleto, ano de repositório no lugar do ano de defesa, escopo municipal atribuído a estudo regional e linha temática trocada. Todos os ajustes publicados estão registrados em `/errata/`.
 
 Esse número é o principal achado de método até aqui: uma em cada seis fichas sorteadas tinha algo a corrigir antes da conferência. Ele justifica o portão da regra 25 e a leitura humana final, e precisa ser relatado no artigo sem atenuação.
 
@@ -81,7 +82,7 @@ Esse número é o principal achado de método até aqui: uma em cada seis fichas
 
 ## 6. Declaração de uso de IA
 
-Agentes de IA (Claude, Anthropic; Gemini, Google) fizeram o levantamento, a classificação, a redação das fichas e a conferência por amostra descritos acima. As decisões de critério (D12, D13, D16 a D18) foram tomadas pelo coordenador do projeto. Todo o histórico de mudanças, conferências e erratas é público no repositório.
+Agentes de IA (Claude, Anthropic; Gemini, Google) apoiaram o levantamento em repositórios abertos, a classificação, a redação das fichas, o desenvolvimento de código/testes/SSG e a conferência por amostra descritos acima. A metodologia editorial escolar é de autoria da Prof.ª Eliane Aparecida Candoti, e as decisões de critério (D12, D13, D16 a D20) pertencem à coordenação humana do projeto. Todo o histórico de mudanças, conferências, guardas automatizadas e erratas é público no repositório.
 
 ## 7. Dados e citação
 

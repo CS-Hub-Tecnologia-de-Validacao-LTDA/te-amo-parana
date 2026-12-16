@@ -18,7 +18,7 @@ Medição de `node scripts/conferir-qualidade.mjs`:
 | Gênero adivinhado / sem escopo / tx repetido | 0 / 0 / 0 |
 | Itens na errata publicada (`src/data/erratas.json`) | 9 |
 
-Desde o plano 15 entraram: T15.17 completa (#161 a #164: 311 trabalhos conferidos, 98 corrigidos em coautoria ou link direto, 34 bloqueados na origem e marcados como não lidos pela regra 18) e a correção do Museu do Tropeiro em Castro (#160). O PR #152 (T4.5) foi fechado sem mesclar e volta como lote N1. O #148 (Nova Fátima promovida, D16) segue aberto: ele faria a contagem de principais com uma pesquisa subir para 51, e a trava do T2.1 é 50.
+Desde o plano 15 entraram: T15.17 completa (#161 a #164: 311 trabalhos conferidos, 98 corrigidos em coautoria ou link direto, 34 bloqueados na origem e marcados como não lidos pela regra 18) e a correção do Museu do Tropeiro em Castro (#160). O PR #152 (T4.5) foi fechado sem mesclar e volta como lote N1 (#165). O #148 (Nova Fátima promovida, D16) segue aberto aguardando a queda do indicador abaixo da trava do T2.1 (atualmente em 40). Em 16/12/2026 também foram mesclados os lotes rápidos N12 (#168), N13 (#169), N7 (#170), N10a (#171) e a onda de lapidação estrutural (#172 a #179).
 
 ## Regras da noite
 
@@ -40,13 +40,13 @@ Desde o plano 15 entraram: T15.17 completa (#161 a #164: 311 trabalhos conferido
 | N4 | T2.8 + T4.7 | L7 e suas leituras, em dois PRs | idem N2 e N3 | `leitura-claude-t2-8.csv`, `-t4-7.csv` |
 | N5 | T2.9 + T4.8 | L8 e suas leituras | idem | `-t2-9.csv`, `-t4-8.csv` |
 | N6 | T2.10 + T4.9 | L9 e suas leituras | idem | `-t2-10.csv`, `-t4-9.csv` |
-| N7 | Lista 03 | Troca os 7 links de São José dos Pinhais (lista de publicações) pelo link de cada volume da Coleção Fontes Históricas, ou marca como não lido com motivo | `linksRuins` = 0 ou cada um com motivo | Claude abre os 7 links |
-| N8 | D12 nas que sobraram | Cidade principal que, depois de N2 a N6, siga fina ou com uma pesquisa só: passa ao segundo nível se fechar o critério regional, ou sai | Lista 01 e lista de uma pesquisa só com 0 principais fora do critério | Claude confere 1 em 3 das mudanças de nível |
+| N7 | Lista 03 | Troca os 7 links de São José dos Pinhais (lista de publicações) pelo link de cada volume da Coleção Fontes Históricas, ou marca como não lido com motivo | **concluído (#170)**: 7 bloqueios Cloudflare 403 registrados sob a Regra 18 em `trabalho/qualidade/2026-12-15/revisao-lista-03-n7.csv` | conferido |
+| N8 | D12 nas que sobraram | Cidade principal que, depois de N2 a N6, não feche o critério `01b`/D12 (pelo menos 1 pesquisa própria `pertinencia: lugar` + outra pesquisa ou ficha IBGE): passa ao segundo nível se fechar o critério regional, ou sai | 0 cidades principais fora do critério `01b`/D12 (mantendo como `principal` quem fecha 1 pesquisa própria `lugar` + IBGE) | Claude confere 1 em 3 das mudanças de nível |
 | N9 | #148 (D16) | Rebase do #148 sobre a main; mescla só se a trava do T2.1 passar | teste `numeros` verde sem mudar a trava | CI |
-| N10 | T5.1, T5.2 | Busca registrada nos 22 municípios fora da rede, em 2 lotes; entra só quem fechar a regra de entrada | cada um dos 22 com busca e motivo em `sem-pesquisa-suficiente.csv` | Claude abre 1 em 3 |
+| N10 | T5.1, T5.2 | Busca registrada nos 22 municípios fora da rede, em 2 lotes; entra só quem fechar a regra de entrada | **N10a concluído (#171)** (busca e conferência 1 em 3 registradas); integração de elegíveis aguarda fechamento da fila de `#165`/`#167` | Claude abre 1 em 3 |
 | N11 | T15.2 | Leitura retroativa de 20 fichas de L1 a L4 | CSV com 20 vereditos; erros corrigidos e na errata | Claude faz a leitura; o Gemini corrige |
-| N12 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação do professor, sem dado de estudante | arquivos em `docs/piloto/` | Claude lê |
-| N13 | T15.13 | Pacote da leitura humana: amostra de cerca de 60 fichas e roteiro, pronto para a Prof.ª Eliane | arquivos em `docs/leitura-humana/`; envio fica com o Guilherme | Claude lê |
+| N12 | T15.14 | Piloto modo A: roteiro de aula e ficha de observação do professor, sem dado de estudante | **concluído (#168)** em `docs/piloto/` | conferido |
+| N13 | T15.13 | Pacote da leitura humana: amostra de cerca de 60 fichas e roteiro, pronto para a Prof.ª Eliane | **concluído (#169)** em `docs/leitura-humana/`; envio fica com o Guilherme | conferido |
 | N14 | Fechamento | Medição final, placar, números do NORTE, edição datada dos dados, errata e números do artigo (T15.12) | teste `numeros` verde e números iguais em capa, placar, NORTE e artigo | Claude confere no ar |
 
 N7, N10, N12 e N13 não dependem da leitura do Claude para começar. Enquanto um lote de dados espera a leitura, o Gemini adianta um deles.
