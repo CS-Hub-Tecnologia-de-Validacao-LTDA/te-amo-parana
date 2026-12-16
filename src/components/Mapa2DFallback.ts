@@ -170,6 +170,8 @@ export class Mapa2DFallback {
   private ultimoEstadoCompacto = true;
   private ultimoZoomBucket = -1;
   private declutterSuja = true;
+  private ultimoDeclutterCx = Number.NaN;
+  private ultimoDeclutterCy = Number.NaN;
   private ultimaEscalaPx = -1;
   private ultimaEscalaTxt = '';
 
@@ -1217,11 +1219,24 @@ export class Mapa2DFallback {
    * Declutter determinístico rodado apenas após estabilização de zoom/gesto,
    * usando coordenadas pré-projetadas (`mx0 * scaleZoom`) e distância ao quadrado (zero `Math.hypot`).
    */
-  private recalcularDeclutter(scaleZoom: number): void {
+  private recalcularDeclutter(cx: number, cy: number, scaleZoom: number): void {
     this.declutterSuja = false;
+    this.ultimoDeclutterCx = cx;
+    this.ultimoDeclutterCy = cy;
     if (this.markers.size === 0) return;
 
-    const lista = Array.from(this.markers.values()).sort((a, b) => {
+    const offX = this.width / 2 - cx;
+    const offY = this.height / 2 - cy;
+    const margem = 240;
+    const visiveisNaJanela: RegistroMarker2D[] = [];
+    for (const reg of this.markers.values()) {
+      const sx = reg.mx0 * scaleZoom + offX;
+      const sy = reg.my0 * scaleZoom + offY;
+      if (sx >= -margem && sx <= this.width + margem && sy >= -margem && sy <= this.height + margem) {
+        visiveisNaJanela.push(reg);
+      }
+    }
+    const lista = visiveisNaJanela.sort((a, b) => {
       if (b.prioridade !== a.prioridade) return b.prioridade - a.prioridade;
       return a.atrativo.id.localeCompare(b.atrativo.id);
     });
@@ -1280,8 +1295,13 @@ export class Mapa2DFallback {
   }
 
   private posicionarMarcadores(cx: number, cy: number, scaleZoom: number, permitirDeclutter: boolean): void {
-    if (this.declutterSuja && permitirDeclutter) {
-      this.recalcularDeclutter(scaleZoom);
+    if (
+      permitirDeclutter &&
+      (this.declutterSuja ||
+        Math.abs(cx - this.ultimoDeclutterCx) > 120 ||
+        Math.abs(cy - this.ultimoDeclutterCy) > 120)
+    ) {
+      this.recalcularDeclutter(cx, cy, scaleZoom);
     }
 
     const offX = this.width / 2 - cx;

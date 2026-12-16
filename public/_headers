@@ -43,6 +43,12 @@
 /dados/eixos/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
+/dados/detalhes/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
 /*.pdf
   Cache-Control: public, max-age=2592000
 

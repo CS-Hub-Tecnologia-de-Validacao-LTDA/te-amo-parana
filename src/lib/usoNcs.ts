@@ -45,11 +45,6 @@ export function registrarUsoNcs(evento: EventoUsoNcs, deduplicarChave?: string):
         credentials: 'omit',
         referrerPolicy: 'no-referrer',
       }).catch(() => {});
-      return;
-    }
-    if (typeof navigator.sendBeacon === 'function') {
-      const blob = new Blob([corpo], { type: 'text/plain' });
-      navigator.sendBeacon(ENDPOINT, blob);
     }
   } catch {
     // Telemetria nunca interrompe a experiência do visitante.

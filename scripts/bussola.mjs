@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { distanciaKm } from '../src/lib/geo.ts';
+import { cidadeSlug } from '../src/lib/texto.ts';
+export { cidadeSlug };
 import {
   BASE,
   IRMA_URL,
@@ -14,7 +16,6 @@ import {
 
 const base = BASE + '/bussola/';
 const ibge = 'https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/';
-export const cidadeSlug = nome => nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
 const n = x => String(x).padStart(2, '0');
 const orientacao = ['norte', 'nordeste', 'leste', 'sudeste', 'sul', 'sudoeste', 'oeste', 'noroeste'];
 export const temas = [

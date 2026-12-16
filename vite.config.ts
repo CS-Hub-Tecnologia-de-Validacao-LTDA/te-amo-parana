@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 import { descricaoCapaCurta } from './scripts/seo-jsonld.mjs';
+import { temInfoAcessibilidadeComFonte } from './src/lib/acessibilidadeLocal';
+import type { AtrativoDetalhe } from './src/types';
 
 function injetarMetasCapaDinamicas(): Plugin {
   return {
@@ -26,18 +28,32 @@ function injetarMetasCapaDinamicas(): Plugin {
 // 2) No build de produção, projeta ficha-estudos.json para conter apenas cidades do mapa (exceto Londrina, ~68% menor)
 //    e projeta eixos-escola.json para metadados + índices leves (~97% menor), deixando porCidade sob demanda via /dados/eixos/eixo-{1..9}.json.
 function sanitizarModoLeituraCliente(): Plugin {
+  let detalhesCache: Record<string, AtrativoDetalhe> | null = null;
+  const obterDetalhes = (): Record<string, AtrativoDetalhe> => {
+    if (!detalhesCache) {
+      detalhesCache = JSON.parse(
+        readFileSync(path.resolve('src/data/atrativos-detalhes.json'), 'utf8'),
+      ) as Record<string, AtrativoDetalhe>;
+    }
+    return detalhesCache;
+  };
+
   return {
     name: 'sanitizar-modo-leitura-cliente',
     enforce: 'pre',
     transform(code, id) {
       if (!/[\\/]src[\\/]data[\\/]atrativos\.json$/.test(id)) return null;
       const lista = JSON.parse(code) as Array<Record<string, unknown>>;
+      const detalhes = obterDetalhes();
       const limpa = lista.map((item) => {
         const restrito = Boolean(item.modoLeitura) || /restrito/i.test(String(item.acesso || ''));
-        if (!restrito) return item;
+        const det = detalhes[String(item.id || '')];
+        const temAcess = temInfoAcessibilidadeComFonte(det);
+        if (!restrito) return temAcess ? { ...item, acessFonte: true } : item;
         const { coords: _omit, ...resto } = item;
         return {
           ...resto,
+          ...(temAcess ? { acessFonte: true } : {}),
           endereco: `${String(item.cidade || 'Paraná')}, PR · referência documental (modo leitura)`,
         };
       });
