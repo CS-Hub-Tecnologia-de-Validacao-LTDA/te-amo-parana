@@ -234,14 +234,14 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
     const itemConferir = eixos1.porCidade['Abatiá'].find((t) => t.s === 'conferir');
     assert.equal(itemConferir.tx, undefined, 'trabalho conferir perde tx automaticamente');
 
-    // 3. Promoção de regional para principal mantendo trabalhos regionais abaixo como contexto
+    // 3. Promoção de regional para principal sob D21 (2 pesquisas próprias mun/lugar) mantendo regionais como contexto
     const relPromo = integrarOnda({
       dataDir: tmpDir,
       entradas: [{ cidade: 'Abatiá', eixo: 5, territorio: 'Norte Pioneiro' }],
       saidasAgentes: [
         {
           cidade: 'Abatiá',
-          leitura_cidade: 'Segundo Oliveira (2023) e o histórico do IBGE, Abatiá formou-se junto à frente cafeeira.',
+          leitura_cidade: 'Segundo Oliveira (2023) e Santos (2024), Abatiá formou-se junto à frente cafeeira e estruturou escolas públicas locais.',
           trabalhos: [
             {
               p: 'A',
@@ -254,6 +254,18 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
               u: 'https://repositorio.uel.br/abatia',
               nc: false,
               tx: 'Estudo específico sobre as escolas e a formação urbana de Abatiá.',
+            },
+            {
+              p: 'A',
+              linha: 'patrimonio-fe',
+              s: 'pronto',
+              tipo: 'pesquisa',
+              pertinencia: 'lugar',
+              escopo: 'municipio',
+              cr: 'Santos. Memória urbana de Abatiá (2024). UENP.',
+              u: 'https://uenp.edu.br/abatia-memoria',
+              nc: false,
+              tx: 'Pesquisa sobre a formação territorial e o patrimônio de Abatiá.',
             },
             {
               p: 'C',
@@ -275,7 +287,7 @@ test('integrar.mjs barra cidade só-IBGE, URL proibida, palavra proibida e supor
     assert.equal(rede2.cidades.find((c) => c.nome === 'Abatiá').nivel, 'principal');
     assert.equal(rede2.resumo.cidadesRegionais, regionaisBase);
     const eixos2 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'eixos-escola.json'), 'utf8'));
-    assert.equal(eixos2.porCidade['Abatiá'].length, 5, 'trabalhos regionais preservados como contexto');
+    assert.equal(eixos2.porCidade['Abatiá'].length, 6, 'trabalhos regionais preservados como contexto');
     assert.equal(eixos2.porCidade['Abatiá'][0].escopo, 'municipio', 'trabalhos do município ordenados antes dos regionais');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -430,12 +442,18 @@ test('13c Lote 5 (P1.4, P3.4-5, D12): Opção A rejeita INPI/coleta, rebaixa pes
   ]);
   assert.equal(rColeta.nivel, 'fora');
 
-  // 3. 1 pesquisa lugar + 1 IBGE municipal fecha principal (Opção A); 2 pesquisas lugar também fecham
-  const rOptA = classificarNivelCidade([
+  // 3. D21 (P17.2): 1 pesquisa lugar + 1 IBGE municipal NÃO fecha principal (vai para fora ou regional); 2 pesquisas mun/lugar fecham principal
+  const rSoUmComIbge = classificarNivelCidade([
     { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
     { s: 'pronto', tipo: 'dado_oficial', escopo: 'municipio', cr: 'IBGE Histórico', u: 'https://biblioteca.ibge.gov.br/x.pdf' },
   ]);
-  assert.equal(rOptA.nivel, 'principal');
+  assert.equal(rSoUmComIbge.nivel, 'fora');
+  const rUmComReg = classificarNivelCidade([
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
+    { s: 'pronto', tipo: 'pesquisa', escopo: 'regiao', pertinencia: 'lugar', cr: 'Estudo Regional', u: 'https://ufpr.br/r' },
+    { s: 'pronto', tipo: 'dado_oficial', escopo: 'municipio', cr: 'IBGE Histórico', u: 'https://biblioteca.ibge.gov.br/x.pdf' },
+  ]);
+  assert.equal(rUmComReg.nivel, 'regional');
   const r2Pesq = classificarNivelCidade([
     { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo A', u: 'https://ufpr.br/a' },
     { s: 'pronto', tipo: 'pesquisa', escopo: 'municipio', pertinencia: 'lugar', cr: 'Estudo B', u: 'https://ufpr.br/b' },
@@ -508,14 +526,15 @@ test('13c Lote 5 (P1.4, P3.4-5, D12): Opção A rejeita INPI/coleta, rebaixa pes
     const csvOut = path.join(tmpDir, 'consequencias.csv');
     const resD12 = reavaliarNiveisD12({ dataDir: tmpDir, aplicar: false, outCsvPath: csvOut });
     assert.ok(fs.existsSync(csvOut), 'consequencias.csv deve ser gerado');
-    assert.ok(resD12.mantidasPrincipais.length >= 300);
+    assert.equal(resD12.mantidasPrincipais.length, 273);
+    assert.equal(resD12.mantidasRegionais.length, 72);
     const totalAval =
       resD12.mantidasPrincipais.length +
       resD12.mantidasRegionais.length +
       resD12.promovidasPrincipal.length +
       resD12.rebaixadasRegional.length +
       resD12.removidasRede.length;
-    assert.equal(totalAval, 377);
+    assert.equal(totalAval, 345);
     assert.equal(resD12.promovidasPrincipal.length, 0);
     assert.equal(resD12.rebaixadasRegional.length, 0);
     assert.equal(resD12.removidasRede.length, 0);

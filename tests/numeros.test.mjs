@@ -264,11 +264,12 @@ test('13c P1: números do placar.md batem exatamente com analisarQualidade() sob
   assert.equal(resumo.resumosRepetidosLinhas, 0, 'Nenhum resumo tx deve se repetir entre cidades (Lista 06)');
   assert.equal(resumo.patrimonioFeSemSublinha, 0, 'Todo vínculo em patrimonio-fe deve ter sublinha canônica (Plano 14 T3.3e / D15)');
 
-  // Plano 14 T2.1: trava do número de principais com apenas 1 pesquisa própria pertinencia=lugar (desce a cada lote da F2)
-  const MAX_PRINCIPAIS_UMA_PESQUISA_LUGAR = 29;
+  // Plano 17 (P17.2 / D21): zero cidades principais com menos de 2 pesquisas próprias pertinencia=lugar
+  const MAX_PRINCIPAIS_UMA_PESQUISA_LUGAR = 0;
   const dist = resumo.principaisPorPesquisasLugar;
   const somaDist = (dist[0] || 0) + dist[1] + dist[2] + dist[3] + dist[4] + dist['5+'];
   assert.equal(somaDist, resumo.cidadesPrincipais, 'principaisPorPesquisasLugar deve somar exatamente cidadesPrincipais');
+  assert.equal(dist[0] || 0, 0, 'D21: nenhuma cidade principal pode ter 0 pesquisas próprias pertinencia: lugar');
   assert.ok(
     resumo.principaisUmaPesquisaLugar <= MAX_PRINCIPAIS_UMA_PESQUISA_LUGAR,
     `principaisUmaPesquisaLugar subiu acima da trava (${resumo.principaisUmaPesquisaLugar} > ${MAX_PRINCIPAIS_UMA_PESQUISA_LUGAR})`,

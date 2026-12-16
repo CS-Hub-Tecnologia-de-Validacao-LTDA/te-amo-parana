@@ -1,6 +1,6 @@
 # 01b · Segundo nível: a cidade pelas pesquisas da região
 
-Estado: **concluída em 15/12/2026** (código no PR #56; **24 municípios regionais** integrados nas Ondas 2 a 8 via PRs #67–#72 e #74, todos com aviso fixo, título específico, prova textual gravada e contagem separada em `resumo.cidadesRegionais`).
+Estado: **atualizado em 16/12/2026 sob a decisão D21 (Plano 17, P17.2)** (código no PR #56; atualizado no PR #191 para o critério único de cidade principal com 2 ou mais pesquisas próprias `pronto` `pertinencia: "lugar"`, somando **72 municípios regionais** com aviso fixo, título específico e contagem separada em `resumo.cidadesRegionais`).
 
 ## Por que existe
 
@@ -10,7 +10,7 @@ Com o critério da [frente 01](01-cobertura-ondas.md) (2 pesquisas lidas sobre o
 
 | | Nível principal | Segundo nível (regional) |
 |---|---|---|
-| Entra quando | 2 ou mais trabalhos `pronto` com `escopo: "municipio"`, sendo pelo menos 1 com `tipo: "pesquisa"` e `pertinencia: "lugar"` e o segundo outra `pesquisa` (`municipio`/`lugar`) ou ficha oficial do IBGE (`tipo: "dado_oficial"`). `registro_inpi`, `poder_publico`, `noticia`, `editorial_institucional`, `norma` e pesquisas `coleta` ficam no acervo, mas não contam para fechar o nível | Não fecha o nível principal, mas tem pelo menos 1 `pesquisa` `pronto` com `escopo: "regiao"` e `pertinencia: "lugar"` que **cita o município pelo nome no texto** (não só na lista da região), somando ao menos 2 trabalhos `pronto` válidos com outra pesquisa ou ficha oficial do IBGE |
+| Entra quando | **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (critério único **D21**). IBGE (`dado_oficial`), `registro_inpi`, `poder_publico`, `noticia`, `editorial_institucional`, `norma`, pesquisas regionais e pesquisas `coleta` ficam no acervo com crédito, mas **não contam** para o mínimo do nível principal | Não fecha o nível principal sob D21, mas tem pelo menos 1 `pesquisa` `pronto` com `escopo: "regiao"` e `pertinencia: "lugar"` que **cita o município pelo nome no texto** (não só na lista da região), somando ao menos 2 trabalhos `pronto` válidos com outra pesquisa (própria ou regional) ou ficha oficial do IBGE |
 | O que é "região" | — | microrregião ou região imediata do IBGE, bacia hidrográfica, território turístico oficial, área de um NRE, ou um recorte que o próprio trabalho define (por exemplo, "os municípios do Vale do Ivaí") |
 | O que a página diz | "O que as pesquisas contam" | "O que as pesquisas sobre a região contam", com o aviso abaixo |
 | Texto da cidade | o que as pesquisas dizem da cidade | só o que as pesquisas dizem da região e, quando houver, o trecho que fala do município, atribuído a quem escreveu |
@@ -28,9 +28,9 @@ O "conte para a gente" liga ao canal de correção da [frente 03](03-rede-de-gen
 
 1. **Nunca transferir um achado da região para a cidade.** Se a pesquisa diz "a região do Vale do Ivaí foi colonizada por…", o texto da cidade diz "segundo X, a região de que <Cidade> faz parte…". Nada de "<Cidade> foi colonizada por…" sem que o trabalho diga isso do município.
 2. **O município tem de aparecer no texto do trabalho.** Lista de municípios no título, no resumo ou numa tabela não basta. O agente grava o trecho (até 2 frases) onde o município aparece, como prova, no campo de pendências da saída; o trecho não vai para o site.
-3. **O IBGE Cidades pode ser um dos dois**, como no nível principal, mas não os dois.
+3. **O IBGE Cidades pode compor o par no segundo nível** (junto a pelo menos 1 pesquisa regional `pertinencia: "lugar"`), mas nunca os dois; no nível principal (D21), o IBGE permanece no acervo como fonte oficial, mas **não conta** para o mínimo de 2 pesquisas próprias `lugar`.
 4. **Lugar no mapa** segue as mesmas regras do nível principal (regras 6 e 7). Um lugar com fonte não muda o nível; só pesquisa muda.
-5. **Subir de nível.** Quando a cidade ganhar 2 trabalhos `pronto` sobre ela mesma (onda seguinte, segunda passada ou frente 03), passa ao nível principal: o aviso sai, o texto é reescrito a partir das pesquisas próprias e os trabalhos regionais continuam listados abaixo, como contexto.
+5. **Subir de nível.** Quando a cidade reunir **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (D21), passa ao nível principal: o aviso sai, o texto é reescrito a partir das pesquisas próprias e os trabalhos regionais continuam listados abaixo, como contexto.
 6. **Pesquisa técnica (D13, 15/12/2026).** Nos dois níveis, um trabalho de saúde, agrárias ou engenharia só conta se falar da cidade (território, população ou ambiente). Se a cidade for só o lugar de coleta ou de experimento, o trabalho fica no acervo com crédito, mas não conta. Critério em [13c](13c-plano-avaliacao-15-12.md), P3.
 7. **Mesmo cuidado com temas sensíveis.** Pesquisas regionais tratam muito de terras indígenas, faxinais e conflitos agrários; a regra 7 vale igual.
 
@@ -39,7 +39,7 @@ O "conte para a gente" liga ao canal de correção da [frente 03](03-rede-de-gen
 - `rede-parana.json`: campo novo `nivel` em cada cidade, com valor `"principal"` ou `"regional"`. Ausente vale `"principal"` (as 145 de hoje não mudam).
 - Trabalhos em `eixos-escola.json` (`porCidade`): campo novo `escopo`, com valor `"municipio"` ou `"regiao"`, e, quando `"regiao"`, `recorte` com o nome da região como o trabalho a define.
 - `resumo` ganha `cidadesRegionais` ao lado de `cidades`.
-- Testes novos: toda cidade `"regional"` tem ao menos 2 trabalhos `pronto` válidos sendo pelo menos 1 `pesquisa` de pertinência `lugar` com `escopo: "regiao"` (somada a outra pesquisa ou ficha oficial do IBGE); toda cidade `"principal"` tem ao menos 2 trabalhos `pronto` com `escopo: "municipio"`, sendo pelo menos 1 `pesquisa` de pertinência `lugar` (somada a outra pesquisa própria ou ficha oficial do IBGE — critério da tabela acima e decisão D12); a página de cidade `"regional"` exibe o aviso fixo.
+- Testes novos (guarda permanente em `tests/regras.test.mjs`): toda cidade `"principal"` tem **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (critério único D21; IBGE, dado oficial, pesquisa regional e `coleta` não contam); toda cidade `"regional"` tem ao menos 2 trabalhos `pronto` válidos sendo pelo menos 1 `pesquisa` de pertinência `lugar` com `escopo: "regiao"` (somada a outra pesquisa ou ficha oficial do IBGE); a página de cidade `"regional"` exibe o aviso fixo (ajustado factualmente quando há 0 ou 1 pesquisa própria).
 
 ## O que muda nas páginas
 
