@@ -752,9 +752,9 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
             <a class="hub-card-link" href="https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana" target="_blank" rel="noopener noreferrer">Código aberto no GitHub ↗</a>
           </article>
           <article class="hub-card" style="--card-cor:#7C4716">
-            <small>Leitura Independente em Preparação</small>
+            <small>Metodologia nascida no Te Amo Londrina</small>
             <h3>Prof.ª Eliane Aparecida Candoti</h3>
-            <p>Leitura independente em preparação com a Prof.ª Eliane Aparecida Candoti. O projeto dialoga com a experiência do guia irmão <a href="${IRMA_URL}/">Te Amo Londrina</a>, e esta edição estadual ainda não passou por leitura ou revisão dela.</p>
+            <p>A metodologia nasceu no guia irmão <a href="${IRMA_URL}/">Te Amo Londrina</a>, com a Prof.ª Eliane Aparecida Candoti. Esta edição estadual ainda não passou por leitura ou revisão dela.</p>
             <a class="hub-card-link" href="${BASE}/escola/">Ver área escolar →</a>
           </article>
         </div>

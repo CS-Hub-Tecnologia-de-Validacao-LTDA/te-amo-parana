@@ -507,7 +507,7 @@ export function rodapeInstitucionalHtml(escuro = false) {
   const tag = escuro ? 'div' : 'footer';
   const cls = escuro ? 'rt-ncs-rodape' : 'hub-rodape';
   return `<${tag} class="${cls}">
-    <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener noreferrer">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40). Leitura independente em preparação com a Prof.ª Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
+    <p><strong>Te Amo Paraná</strong> — produto da <a href="https://www.simprax.ai/" target="_blank" rel="noopener noreferrer">Simprax</a> cedido gratuitamente à <a href="${NCS_URL}">Nossa Comunidade Sustentável (NCS)</a> (CNPJ 57.498.583/0001-40). Metodologia nascida no Te Amo Londrina, com a Prof.ª Eliane Aparecida Candoti. Acesso público, sem cadastro e sem anúncios.</p>
     <div class="hub-rodape-links">
       <a href="${BASE}/sobre/">Sobre o Atlas</a>
       <a href="${BASE}/dados/">Dados abertos</a>
