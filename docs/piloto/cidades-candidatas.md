@@ -25,11 +25,11 @@ Gerado automaticamente por `node scripts/gerar-candidatas-piloto.mjs` em 2026-12
 | 8 | **Cambé** | Londrina | 5 | 4 | 9 / 1 / 1 / 2 / 1 / 1 | 15 | 15/16 (1 com barreira/erro) | 16.5 |
 | 9 | **Porecatu** | Londrina | 5 | 2 | 3 / 0 / 0 / 2 / 2 / 1 | 8 | 5/6 (1 com barreira/erro) | 16.8 |
 | 10 | **Ibiporã** | Londrina | 5 | 2 | 8 / 1 / 1 / 2 / 2 / 1 | 15 | 11/13 (2 com barreira/erro) | 16.3 |
-| 11 | **Londrina** | Londrina | 5 | 2 | 3 / 0 / 0 / 11 / 5 / 1 | 20 | 17/18 (1 com barreira/erro) | 16.2 |
+| 11 | **Londrina** | Londrina | 5 | 2 | 3 / 0 / 0 / 11 / 5 / 1 | 20 | 17/18 (1 com barreira/erro) | 17.2 |
 | 12 | **Marilândia do Sul** | Apucarana | 9 | 2 | 2 / 1 / 0 / 0 / 0 / 1 | 4 | 3/3 | 16.2 |
 | 13 | **Faxinal** | Apucarana | 9 | 2 | 2 / 1 / 0 / 0 / 2 / 1 | 6 | 4/4 | 16.3 |
 | 14 | **Jandaia do Sul** | Apucarana | 5 | 2 | 2 / 1 / 0 / 0 / 3 / 1 | 7 | 5/5 | 16.4 |
-| 15 | **Apucarana** | Apucarana | 5 | 3 | 14 / 0 / 0 / 2 / 1 / 1 | 18 | 14/17 (3 com barreira/erro) | 16.5 |
+| 15 | **Apucarana** | Apucarana | 5 | 3 | 14 / 0 / 0 / 2 / 1 / 1 | 18 | 14/17 (3 com barreira/erro) | 17.2 |
 
 ## Próximo passo após decisão do Guilherme
 

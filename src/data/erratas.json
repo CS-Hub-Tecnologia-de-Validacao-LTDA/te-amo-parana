@@ -317,6 +317,50 @@
         "Ventania"
       ],
       "texto": "Revisão de pertinência e escopo em 47 referências (36 marcadas como estudo de coleta, 8 ajustadas para escopo regional e 3 recolocadas em conferência) e aplicação do critério único de pelo menos 2 pesquisas próprias sobre o município para o nível principal: 25 municípios passaram ao segundo nível regional e 32 saíram temporariamente da rede até reunirem base própria ou regional suficiente."
+    },
+    {
+      "data": "2026-12-16",
+      "pr": 195,
+      "tipo": "pertinencia",
+      "cidades": [
+        "Alto Piquiri",
+        "Araruna",
+        "Ariranha do Ivaí",
+        "Campo Magro",
+        "Cantagalo",
+        "Congonhinhas",
+        "Cruz Machado",
+        "Douradina",
+        "Esperança Nova",
+        "Fernandes Pinheiro",
+        "General Carneiro",
+        "Ibaiti",
+        "Inajá",
+        "Lindoeste",
+        "Loanda",
+        "Marquinho",
+        "Marumbi",
+        "Nossa Senhora das Graças",
+        "Nova Aurora",
+        "Nova Esperança",
+        "Paranacity",
+        "Paula Freitas",
+        "Pérola d'Oeste",
+        "Piraquara",
+        "Porto Amazonas",
+        "Porto Vitória",
+        "Pranchita",
+        "Quatiguá",
+        "Quatro Pontes",
+        "Santa Amélia",
+        "São Sebastião da Amoreira",
+        "Saudade do Iguaçu",
+        "Sulina",
+        "Terra Rica",
+        "Terra Roxa",
+        "Wenceslau Braz"
+      ],
+      "texto": "Revisão integral de pertinência e escopo em 38 referências (36 reclassificadas como estudo de coleta em amostra pontual, unidade de saúde ou escola isolada, e 2 ajustadas para escopo regional): 8 municípios passaram ao segundo nível regional, 17 saíram temporariamente da rede (com redirecionamento para /cidades-em-pesquisa/), todas as cidades da rede passaram a abrir a seção escolar por pesquisa pertinente e o grau de conferência foi sincronizado com as leituras recentes."
     }
   ]
 }

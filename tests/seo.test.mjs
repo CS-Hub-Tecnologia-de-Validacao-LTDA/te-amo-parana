@@ -9,6 +9,9 @@ import {
 } from '../src/lib/segundoNivel.ts';
 import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
 import { onRequest as middlewareOnRequest } from '../functions/_middleware.js';
+import { cidadeSlug } from '../scripts/bussola.mjs';
+import { parseCsvLine } from '../scripts/conferir-links.mjs';
+import { normalizarUrlConf } from '../scripts/sincronizar-conf.mjs';
 
 const SITE = 'https://ncs.org.br/te-amo-parana';
 const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
@@ -146,10 +149,10 @@ test('proteção anti-doorway na bússola, /foto/ com noindex+canonical e /rotei
   assert.ok(redirects.includes('/roteiro/:id /te-amo-parana/passeios/:id/ 301'));
 });
 
-test('hubs estaduais (345 cidades sob D21, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
-  assert.equal(redeParana.cidades.length, 345);
+test('hubs estaduais (328 cidades sob D21 + P18.2, 9 eixos, 18 territórios, escola, agenda-2030, sobre), robots.txt e llms.txt presentes', () => {
+  assert.equal(redeParana.cidades.length, 328);
   assert.equal(redeParana.territorios.length, 18);
-  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/como-citar/', '/errata/', '/aula/passeio/']) {
+  for (const p of ['/cidade/curitiba/', '/cidade/foz-do-iguacu/', '/cidade/londrina/', '/cidades-em-pesquisa/', '/eixo/eixo-1-porto-serra/', '/territorio/campos-gerais/', '/escola/', '/festas/', '/agenda-2030/', '/sobre/', '/acessibilidade/', '/como-citar/', '/errata/', '/aula/passeio/']) {
     assert.ok(existsSync(`dist${p}index.html`), `Hub ausente: ${p}`);
   }
   const festasHtml = readFileSync('dist/festas/index.html', 'utf8');
@@ -163,7 +166,9 @@ test('hubs estaduais (345 cidades sob D21, 9 eixos, 18 territórios, escola, age
 
   const llms = readFileSync('dist/llms.txt', 'utf8');
   assert.ok(llms.includes('Nossa Comunidade Sustentável (NCS)') && llms.includes(`${SITE}/escola/`));
-  assert.ok(llms.includes(`${redeParana.resumo.cidadesNoMapa} cidades no mapa`), 'llms.txt deve qualificar cidades no mapa');
+  const cidadesMapaAtr = new Set(atrativos.map((a) => a.cidade)).size;
+  assert.ok(llms.includes(`${cidadesMapaAtr} cidades no mapa`), 'llms.txt deve qualificar cidades no mapa');
+  assert.ok(llms.includes(`${redeParana.resumo.cidadesNoMapa} na rede com lugares no mapa`), 'llms.txt deve qualificar cidades na rede com lugares no mapa');
   assert.ok(llms.includes(DEFINICAO_PESQUISA_REGIONAL), 'llms.txt deve incluir DEFINICAO_PESQUISA_REGIONAL');
   const llmsFull = readFileSync('dist/llms-full.txt', 'utf8');
   assert.ok(llmsFull.includes('57.498.583/0001-40') && llmsFull.includes(`${SITE}/cidade/curitiba/`));
@@ -530,7 +535,7 @@ test('P17.10: totais da capa PT batem com EN e ES, 26 rotas em 3 idiomas, fotos 
   const principais = redeParana.resumo.cidades;
   const regionais = redeParana.resumo.cidadesRegionais || 0;
   const totalCidades = redeParana.cidades.length;
-  const cidadesMapa = redeParana.resumo.cidadesNoMapa;
+  const cidadesMapa = new Set(atrativos.map((a) => a.cidade)).size;
   const totalLugares = atrativos.length;
   const totalRotas = roteiros.length;
   const totalFotos = fotos.length;
@@ -677,4 +682,78 @@ test('P18.3: leituraAprofundada aparece como "Para professores e ensino médio" 
   assert.ok(!cwbEn.includes('data-leitura-aprofundada'), '/en/lugar/cwb-jardim-botanico/ sem leituraAprofundada não deve renderizar seção aprofundada');
   const cwbEs = readFileSync('dist/es/lugar/cwb-jardim-botanico/index.html', 'utf8');
   assert.ok(!cwbEs.includes('data-leitura-aprofundada'), '/es/lugar/cwb-jardim-botanico/ sem leituraAprofundada não deve renderizar seção aprofundada');
+});
+
+test('P18.2: /cidades-em-pesquisa/ sem jargão de processo, 301 em dist/_redirects para 100% das cidades fora e 0 vínculo sem decisão nas 3 listas', () => {
+  assert.ok(existsSync('dist/cidades-em-pesquisa/index.html'), 'Página /cidades-em-pesquisa/ ausente em dist/');
+  const html = readFileSync('dist/cidades-em-pesquisa/index.html', 'utf8');
+  const redirects = readFileSync('dist/_redirects', 'utf8');
+
+  // Regra 9 e sem promessa de data na página pública
+  for (const [rotulo, re] of [
+    ['código interno D12/D13/D21', /\bD(?:12|13|21)\b/],
+    ['código interno P17/P18/02b/02c', /\b(?:P1[78]\.\d+|02[abc])\b/i],
+    ['jargão integrador/lote', /\b(?:integrador|src\/data\/|Regra\s+\d+|nc:\s*true)\b/i],
+    ['palavra proibida Regra 8', /\b(?:auditori\w*|auditad\w*|verificad\w*|cidade-dormit[oó]rio)\b/i],
+  ]) {
+    assert.doesNotMatch(html, re, `P18.2 /cidades-em-pesquisa/ contém ${rotulo}`);
+  }
+
+  const semPesqLinhas = readFileSync('docs/planejamento/dados/sem-pesquisa-suficiente.csv', 'utf8')
+    .replace(/\r/g, '')
+    .split('\n')
+    .filter((l) => l.trim())
+    .slice(1);
+  assert.equal(semPesqLinhas.length, 399 - redeParana.cidades.length, 'sem-pesquisa-suficiente.csv + rede-parana.json devem somar 399 municípios');
+
+  const naRedeSlugs = new Set(redeParana.cidades.map((c) => cidadeSlug(c.nome)));
+  for (const linha of semPesqLinhas) {
+    const mun = (parseCsvLine(linha)[0] || '').trim();
+    const slug = cidadeSlug(mun);
+    assert.ok(!naRedeSlugs.has(slug), `Município em sem-pesquisa-suficiente.csv não pode estar na rede: ${mun}`);
+    assert.ok(html.includes(`id="${slug}"`), `Município ausente em /cidades-em-pesquisa/: ${mun} (#${slug})`);
+    assert.ok(
+      redirects.includes(`/cidade/${slug} /te-amo-parana/cidades-em-pesquisa/#${slug} 301`) &&
+        redirects.includes(`/cidade/${slug}/ /te-amo-parana/cidades-em-pesquisa/#${slug} 301`),
+      `Redirecionamento 301 ausente em dist/_redirects para /cidade/${slug}/`,
+    );
+  }
+
+  // Cidades com lugares no mapa que saíram da rede ligam direto a /cidades-em-pesquisa/#<slug>
+  const lugaresForaRede = atrativos.filter((a) => !naRedeSlugs.has(cidadeSlug(a.cidade)));
+  assert.ok(lugaresForaRede.length > 0, 'Esperados lugares mapeados em cidades atualmente fora da rede');
+  for (const lug of lugaresForaRede) {
+    const slug = cidadeSlug(lug.cidade);
+    const htmlLug = readFileSync(`dist/lugar/${lug.id}/index.html`, 'utf8');
+    assert.ok(
+      htmlLug.includes(`/cidades-em-pesquisa/#${slug}`),
+      `Ficha ${lug.id} (${lug.cidade}) deve ligar para /cidades-em-pesquisa/#${slug}`,
+    );
+  }
+
+  // 0 vínculo sem decisão nas três listas atuais (D13 + 02b + 02c)
+  const lerCsv = (arq) => {
+    const linhas = readFileSync(arq, 'utf8').replace(/\r/g, '').split('\n').filter((l) => l.trim());
+    const cab = parseCsvLine(linhas[0]);
+    return linhas.slice(1).map((l) => {
+      const cols = parseCsvLine(l);
+      const o = {};
+      cab.forEach((k, i) => { o[k] = (cols[i] || '').trim(); });
+      return o;
+    });
+  };
+  const triagem = lerCsv('trabalho/qualidade/2026-12-16/triagem-p18-2.csv');
+  const decididos = new Set(triagem.map((r) => `${r.municipio}||${normalizarUrlConf(r.url)}`));
+  for (const arq of [
+    'trabalho/qualidade/2026-12-16/pertinencia-candidatos.csv',
+    'trabalho/qualidade/2026-12-16/02b-escopo-municipal-suspeito.csv',
+    'trabalho/qualidade/2026-12-16/02c-mesmo-trabalho-em-varias-cidades.csv',
+  ]) {
+    const rows = lerCsv(arq);
+    for (const r of rows) {
+      const mun = r.municipio || r.cidade;
+      const u = r.url || r.u;
+      assert.ok(decididos.has(`${mun}||${normalizarUrlConf(u)}`), `Vínculo sem decisão em triagem-p18-2.csv (${arq}): ${mun} | ${u}`);
+    }
+  }
 });

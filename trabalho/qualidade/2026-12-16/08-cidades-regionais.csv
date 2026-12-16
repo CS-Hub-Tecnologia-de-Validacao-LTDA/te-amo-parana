@@ -1,14 +1,17 @@
 municipio,eixo,territorio,prontos_municipais_sem_ibge,mapa_turismo_2026
 Piraí do Sul,2,Campos Gerais,1,não
 Ventania,2,Campos Gerais,1,não
+Araruna,3,"Ecoaventuras, Histórias e Sabores",2,sim
 Campina da Lagoa,3,"Ecoaventuras, Histórias e Sabores",0,sim
 Janiópolis,3,"Ecoaventuras, Histórias e Sabores",2,não
 Juranda,3,"Ecoaventuras, Histórias e Sabores",2,sim
 Quinta do Sol,3,"Ecoaventuras, Histórias e Sabores",1,não
 Rancho Alegre D'Oeste,3,"Ecoaventuras, Histórias e Sabores",0,não
+Porto Amazonas,4,Campos Gerais,2,não
 Antônio Olinto,4,Sul do Paraná,1,não
 Paula Freitas,4,Sul do Paraná,1,não
 Porto Vitória,4,Sul do Paraná,2,não
+Fernandes Pinheiro,4,Terra dos Pinheirais,2,sim
 Rebouças,4,Terra dos Pinheirais,1,não
 Ângulo,5,Encantos dos Ipês,0,não
 Itaguajé,5,Encantos dos Ipês,0,não
@@ -17,6 +20,7 @@ Mandaguaçu,5,Encantos dos Ipês,0,sim
 Ourizona,5,Encantos dos Ipês,1,não
 São Jorge do Ivaí,5,Encantos dos Ipês,1,não
 Campina do Simão,5,"Entre Matas, Morros e Rios",0,não
+Marquinho,5,"Entre Matas, Morros e Rios",2,não
 Mato Rico,5,"Entre Matas, Morros e Rios",0,não
 Alvorada do Sul,5,Norte do Paraná,1,não
 Centenário do Sul,5,Norte do Paraná,0,não
@@ -34,7 +38,6 @@ Santana do Itararé,5,Norte Pioneiro,0,não
 Anahy,6,Riquezas do Oeste,2,não
 Braganey,6,Riquezas do Oeste,0,não
 Espigão Alto do Iguaçu,6,Riquezas do Oeste,0,não
-Nova Aurora,6,Riquezas do Oeste,1,sim
 Tupãssi,6,Riquezas do Oeste,1,não
 Barracão,6,Vales do Iguaçu,0,não
 Bela Vista da Caroba,6,Vales do Iguaçu,0,não
@@ -45,14 +48,17 @@ Coronel Domingos Soares,6,Vales do Iguaçu,0,não
 Cruzeiro do Iguaçu,6,Vales do Iguaçu,2,sim
 Nova Esperança do Sudoeste,6,Vales do Iguaçu,0,não
 Pinhal de São Bento,6,Vales do Iguaçu,1,não
+Pranchita,6,Vales do Iguaçu,2,não
 Campo do Tenente,7,Rotas do Pinhão,1,sim
+Piraquara,7,Rotas do Pinhão,1,sim
 Rio Branco do Sul,7,Rotas do Pinhão,1,sim
-Inajá,8,Águas do Arenito Caiuá,0,não
 Mirador,8,Águas do Arenito Caiuá,0,não
 Nova Aliança do Ivaí,8,Águas do Arenito Caiuá,0,não
 Paraíso do Norte,8,Águas do Arenito Caiuá,1,não
 São Carlos do Ivaí,8,Águas do Arenito Caiuá,0,não
 Brasilândia do Sul,8,Caminho das Águas,0,sim
+Douradina,8,Caminho das Águas,1,sim
+Esperança Nova,8,Caminho das Águas,2,sim
 Francisco Alves,8,Caminho das Águas,0,sim
 Iporã,8,Caminho das Águas,0,sim
 Ivaté,8,Caminho das Águas,1,não
