@@ -69,6 +69,7 @@
 | `escopo` | `municipio` \| `regiao` \| vazio | Escopo do estudo quando classificado (`municipio` ou `regiao`); vazio quando o escopo ainda não foi revisado (nunca assumido como `municipio`). |
 | `tipo` | `pesquisa` \| `dado_oficial` \| `poder_publico` \| `registro_inpi` \| `noticia` \| `editorial_institucional` \| `norma` | Classificação revisada da natureza da fonte (taxonomia fechada de 7 valores). |
 | `pertinencia` | `lugar` \| `coleta` \| vazio | Classificação D13 para pesquisas: `lugar` quando o estudo trata do município/território; `coleta` quando o município foi apenas ponto de coleta ou experimento técnico; vazio em itens não classificados ou outras fontes. |
+| `grau_conferencia` | `agente` \| `claude` \| `humano` | Grau de conferência da ficha (Plano 17, P17.1): `agente` (leitura inicial automatizada, valor padrão quando ausente no JSON), `claude` (obra reaberta na fonte em releitura independente) ou `humano` (obra conferida na fonte por pessoa especialista independente). |
 | `recorte` | string ou vazio | Nome da região estudada quando `escopo = regiao`. |
 | `credito` | string | Referência bibliográfica completa (autoria, título, ano, instituição). |
 | `url_fonte` | URL HTTPS ou vazio | Link direto do repositório acadêmico/fonte oficial. |

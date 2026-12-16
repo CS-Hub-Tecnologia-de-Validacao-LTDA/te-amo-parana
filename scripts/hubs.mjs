@@ -148,6 +148,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const url = `${SITE_URL}/cidade/${slug}/`;
     const leituraCidade = leiturasCidades[cid.nome] || '';
     const textoLeitura = typeof leituraCidade === 'string' ? leituraCidade : leituraCidade?.texto || '';
+    const leituraAprofundada = typeof leituraCidade === 'object' && leituraCidade?.leituraAprofundada ? leituraCidade.leituraAprofundada : '';
     const perguntaCidade = typeof leituraCidade === 'object' && leituraCidade?.pergunta ? leituraCidade.pergunta : '';
     const semLugar = locaisCidade.length === 0;
     const regional = ehCidadeRegional(cid);
@@ -202,7 +203,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
 
     const estudosPendentes = estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao');
     const renderItemPub = (it) => `<li>
-              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}</strong>
+              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}${it.conf === 'claude' || it.conf === 'humano' ? ` · <span class="hub-conf-selo" data-conf="${h(it.conf)}">Conferida na fonte</span>` : ''}</strong>
               <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
             </li>`;
     const renderItemPend = (it) => `<li>
@@ -252,6 +253,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
         ${regional ? `<p class="hub-aviso" role="note" data-aviso-regional>${h(avisoSegundoNivelTexto(cid.nome, qtdPesquisasProprias))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
         ${textoLeitura ? `<p>${h(textoLeitura)}</p>` : ''}
+        ${leituraAprofundada ? `<details class="hub-leitura-aprofundada"><summary>Leitura aprofundada (professores e ensino médio)</summary><p>${h(leituraAprofundada)}</p></details>` : ''}
       </section>` : ''}
       ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
         <h2>Linhas temáticas em destaque</h2>
@@ -712,6 +714,15 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
     const desc = `Te Amo Paraná (Simprax → NCS): ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, rede de ${resumoCidadesRedeTexto(redeParana.resumo)}.`;
+    const todosVinculosSobre = [
+      ...Object.values(eixosEscola.porCidade || {}).flat(),
+      ...Object.values(eixosEscola.porRecorte || {}).flatMap((r) => r?.itens || []),
+    ];
+    const confContagem = { agente: 0, claude: 0, humano: 0 };
+    for (const v of todosVinculosSobre) {
+      const g = v.conf === 'humano' ? 'humano' : v.conf === 'claude' ? 'claude' : 'agente';
+      confContagem[g]++;
+    }
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
@@ -757,6 +768,15 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <li><strong>Localização sob clique</strong><span>A função <em>Perto de mim</em> usa a API de geolocalização do navegador apenas quando você clica e calcula distâncias localmente no aparelho.</span></li>
           <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap, OpenStreetMap e visão de satélite Esri ArcGIS), as mídias abertas 360° (Wikimedia) e o envio voluntário por WhatsApp (<code>wa.me</code>) só são requisitados quando você abre ou clica no recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
           <li><strong>Proteção a crianças e adolescentes (ECA)</strong><span>Produções escolares, cartões-postais e sugestões de correção dispensam cadastro; orientamos nunca inserir nomes completos, contatos particulares ou imagens de menores.</span></li>
+        </ul>
+      </section>
+      <section aria-label="Graus de conferência das fichas" data-graus-conferencia>
+        <h2>Graus de conferência das fichas</h2>
+        <p>Nem todas as fichas do acervo passaram pelo mesmo nível de revisão. Para quem consulta ou cita o atlas, cada vínculo em <code>referencias.csv</code> registra o grau real de conferência; no site, apenas as fichas reabertas na fonte recebem a marca <strong>Conferida na fonte</strong>:</p>
+        <ul class="hub-lista">
+          <li><strong>Leitura inicial por agente (<code>agente</code> · ${confContagem.agente.toLocaleString('pt-BR')} vínculos)</strong><span>Resumo e metadados levantados inicialmente em repositórios abertos por agente automatizado, ainda sem releitura independente na fonte.</span></li>
+          <li><strong>Conferida na fonte em releitura independente (<code>claude</code> · ${confContagem.claude.toLocaleString('pt-BR')} vínculos)</strong><span>Obra reaberta diretamente na fonte original por um segundo agente independente (autoria completa, ano, instituição, escopo, pertinência e resumo), com registro público em <code>trabalho/qualidade/</code>.</span></li>
+          <li><strong>Conferida na fonte por leitura humana (<code>humano</code> · ${confContagem.humano.toLocaleString('pt-BR')} vínculos)</strong><span>Obra aberta e revisada na fonte por pessoa especialista independente, com planilha pública de vereditos.</span></li>
         </ul>
       </section>
       <section aria-label="Fontes e referências">

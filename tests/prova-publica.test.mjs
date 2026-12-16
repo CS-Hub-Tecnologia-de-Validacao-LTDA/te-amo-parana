@@ -2,6 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { coletarConfirmacoesPorGrau, GRAUS_CONF_VALIDOS, normalizarUrlConf } from '../scripts/sincronizar-conf.mjs';
 
 const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
 
@@ -44,5 +45,30 @@ test('P2: erratas com data, PR, tipo conhecido e texto sem conversa de processo'
     assert.ok(it.texto.length >= 30);
     assert.ok(!/\b(agente|onda|lote)\b/i.test(it.texto), `Conversa de processo na errata: ${it.texto}`);
     for (const c of it.cidades) assert.ok(rede.has(c), `Cidade fora da rede na errata: ${c}`);
+  }
+});
+
+test('Plano 17 (P17.1): campo conf só aceita agente|claude|humano e bloqueia humano/claude sem CSV correspondente', () => {
+  const eixos = json('src/data/eixos-escola.json');
+  const { claudeSet, humanoSet } = coletarConfirmacoesPorGrau();
+
+  for (const [cid, lista] of Object.entries(eixos.porCidade || {})) {
+    for (const it of lista) {
+      if (it.conf === undefined) continue;
+      assert.ok(GRAUS_CONF_VALIDOS.has(it.conf), `conf inválido em ${cid}: ${it.conf}`);
+      const chave = `${cid}||${normalizarUrlConf(it.u)}`;
+      if (it.conf === 'humano') {
+        assert.ok(
+          humanoSet.has(chave),
+          `P17.1 violada: ficha em ${cid} marcada como conf="humano" sem registro confere em docs/leitura-humana/ (${it.u})`,
+        );
+      }
+      if (it.conf === 'claude') {
+        assert.ok(
+          claudeSet.has(chave),
+          `P17.1 violada: ficha em ${cid} marcada como conf="claude" sem registro confere em trabalho/qualidade/ (${it.u})`,
+        );
+      }
+    }
   }
 });
