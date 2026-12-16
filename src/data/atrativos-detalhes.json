@@ -4677,9 +4677,12 @@
   "plt-parque-estadual-sao-camilo": {
     "porQueVisitar": "É um fragmento de mata preservada numa região que, segundo Martin Luís Berno e Claérscio Ivan Schneider (Akrópolis, 2007), foi muito desmatada com a expansão da hortelã e depois da soja. A turma pode comparar a mata do parque com a paisagem agrícola ao redor.",
     "voceSabia": "Segundo notícia do IAT no portal Viaje Paraná, a principal trilha do parque é a Trilha da Ponte, com 640 metros, que passa por cedros, canelas, angicos e pitangueiras.",
-    "dicaPratica": "Siga as orientações do IAT: faça o cadastro na portaria e fique apenas nas trilhas sinalizadas.",
-    "situacaoConferencia": "Existência, criação (1990), área e estrutura de visitação conferidas no plano de manejo do IAT; trilha conferida em notícia do IAT publicada no Viaje Paraná. O plano de manejo diz que a recategorização para Parque Estadual dependia de decreto; o plano de 2022 do IAT já usa a categoria Parque Estadual. Rodovia de acesso, horários e cobrança não foram encontrados. Ponto no mapa pelo OpenStreetMap (way/1304323787).",
+    "dicaPratica": "O acesso ao parque é por estrada asfaltada e a visita é fácil, segundo o IAT. Siga as orientações do IAT: faça o cadastro na portaria e fique apenas nas trilhas sinalizadas.",
+    "situacaoConferencia": "Dias de abertura (terça a domingo), entrada gratuita e acesso por estrada asfaltada confirmados pelo IAT por e-mail em 16/12/2026; horário, feriados, acessibilidade e agendamento de turmas não foram informados. Criação (1990), área e estrutura de visitação conferidas no plano de manejo do IAT; trilha conferida em notícia do IAT publicada no Viaje Paraná. O plano de manejo diz que a recategorização para Parque Estadual dependia de decreto; o plano de 2022 do IAT já usa a categoria Parque Estadual. Ponto no mapa pelo OpenStreetMap (way/1304323787).",
     "fontes": [
+      {
+        "label": "Instituto Água e Terra (IAT), Parque Estadual de São Camilo: resposta por e-mail ao projeto Te Amo Paraná (16/12/2026)."
+      },
       {
         "label": "Martin Luís Berno; Claérscio Ivan Schneider. Modernização e mecanização agrícola em Palotina – PR: a idéia de desenvolvimento econômico e social no período de 1970-1983 (2007). Akrópolis (Unipar), Umuarama, v. 15, n. 4, p. 217-227.",
         "url": "https://revistas.unipar.br/index.php/akropolis/article/download/2083/1808/7550"
@@ -4701,7 +4704,7 @@
         "url": "https://www.viajeparana.com/Palotina"
       }
     ],
-    "conferidoEm": "2026-12-14",
+    "conferidoEm": "2026-12-16",
     "conferidoRef": "PR #37"
   },
   "ptb-porto-britania": {
