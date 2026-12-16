@@ -23,6 +23,7 @@ Gerado por `node scripts/conferir-qualidade.mjs` sobre `src/data/`. Listas detal
 | Linhas com resumo `tx` repetido — total / mesma cidade (Lista 06) | **0** (0 na mesma cidade) |
 | Cidades da rede sem lugar no mapa (Lista 07) | **209** |
 | NREs distintos brutos / limpos / com prefixo `NRE ` | **32** / **32** / **0** |
-| Grau de conferência por vínculo (`agente` / `claude` / `humano` — P17.1) | **2077** / **16** / **0** |
-| Legibilidade das leituras (mediana / média pal. por frase · ≤20 · perguntas >25 — P17.5) | **31.7** / 33.5 (6 ≤ 20; 143 perg. > 25; 0 com aprofundada) |
+| Grau de conferência por vínculo (`agente` / `claude` / `humano` — P17.1) | **2071** / **22** / **0** |
+| Legibilidade das leituras (mediana / média pal. por frase · ≤20 · perguntas >25 — P17.5) | **31.7** / 32.9 (21 ≤ 20; 0 perg. > 25; 15 com aprofundada) |
+| Legibilidade: candidatas ao piloto vs restante (média pal./frase · ≤20 — P18.3) | candidatas (15): **16.6** (15 ≤ 20) · restante (313): **33.7** (6 ≤ 20) |
 | Campos legados (`f` / `l` / `eixos.fase` / `papel` / `cidade.fase` / `papeis` / `destaques.fase` / `faseLabel`) | 0 / 0 / 0 / 0 / 0 / 0 / 0 / 0 |

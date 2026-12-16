@@ -11631,7 +11631,8 @@
         "tipo": "pesquisa",
         "escopo": "regiao",
         "pertinencia": "lugar",
-        "recorte": "Região Metropolitana de Curitiba (Curitiba e Piraquara)"
+        "recorte": "Região Metropolitana de Curitiba (Curitiba e Piraquara)",
+        "conf": "claude"
       },
       {
         "e": "Eixo 7",
@@ -19232,7 +19233,8 @@
         "cu": "Texto técnico de geografia física; serve melhor ao ensino médio.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "coleta"
+        "pertinencia": "coleta",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -24145,7 +24147,8 @@
         "tx": "O trabalho de Santos Neto (2008) apresenta um estudo de caso sobre o ensino de literatura a partir das preferências de leitura de um grupo de catorze estudantes do primeiro ano do ensino médio de uma escola particular em Nova Esperança, PR. A investigação buscou analisar o gosto dos leitores e suas respostas às práticas de ensino da disciplina por meio do estímulo à predisposição interna pelos textos literários. A análise quantitativa e qualitativa partiu da valorização do contexto histórico, social e cultural na formação do horizonte estético dos jovens.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "coleta"
+        "pertinencia": "coleta",
+        "conf": "claude"
       }
     ],
     "Ourizona": [
@@ -26426,7 +26429,8 @@
         "tx": "A pesquisa analisa as relações de gênero no meio rural e como a organização social e econômica transforma relações de poder nos espaços doméstico e público. Por meio de estudo de caso em uma associação de sete mulheres que forma uma Agroindústria Rural Familiar em Pranchita-PR, o trabalho adota procedimentos qualitativos e quantitativos e referenciais de meios de vida e feminismo decolonial. O foco recai sobre as estratégias de diversificação e formas de resistência construídas pelas trabalhadoras rurais.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "coleta"
+        "pertinencia": "coleta",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -27012,7 +27016,8 @@
         "tx": "O estudo avalia a riqueza florística de samambaias epífitas em trilhas do Parque Municipal Guairacá, em Paula Freitas, registrando dez espécies em oito gêneros e quatro famílias na Floresta Ombrófila Mista, com predominância de Polypodiaceae.",
         "escopo": "municipio",
         "tipo": "pesquisa",
-        "pertinencia": "coleta"
+        "pertinencia": "coleta",
+        "conf": "claude"
       },
       {
         "e": "Eixo 4",
@@ -27590,7 +27595,8 @@
         "escopo": "regiao",
         "tipo": "pesquisa",
         "pertinencia": "lugar",
-        "recorte": "Baixo curso do rio Ivaí (região de Douradina)"
+        "recorte": "Baixo curso do rio Ivaí (região de Douradina)",
+        "conf": "claude"
       },
       {
         "e": "Eixo 8",

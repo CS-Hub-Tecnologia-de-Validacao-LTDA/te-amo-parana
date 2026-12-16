@@ -14,8 +14,8 @@ Versão de 16/12/2026. O porquê está em [../18-preparar-o-piloto.md](../18-pre
 
 | Bloco | O que | Espera o Claude? | Estado |
 |---|---|---|---|
-| P18.1 | Candidatas, CSVs de conferência, mapa das fontes, guarda do alarme | não | feito |
-| P18.2 | Triagem completa da D13, ordem das aulas, grau de conferência, páginas que saíram | sim, 10 fichas | aberto |
-| P18.3 | Leituras do 6º ao 9º ano nas candidatas e perguntas curtas | sim, 5 cidades e 5 perguntas | aberto |
-| P18.4 | Pacote da leitura humana | não | feito |
-| P18.5 | Fechamento: medição, placar, NORTE, errata, o que falta para o piloto | não | espera P18.2 e P18.3 |
+| P18.1 | Candidatas, CSVs de conferência, mapa das fontes, guarda do alarme | não | feito (#194) |
+| P18.2 | Triagem completa da D13, ordem das aulas, grau de conferência, páginas que saíram | sim, 10 fichas | feito (#195 · 10/10 `confere`) |
+| P18.3 | Leituras do 6º ao 9º ano nas candidatas e perguntas curtas | sim, 5 cidades e 5 perguntas | feito (#196 · 10/10 `confere`) |
+| P18.4 | Pacote da leitura humana | não | feito (#197) |
+| P18.5 | Fechamento: medição, placar, NORTE, errata, o que falta para o piloto | não | feito (#199) |

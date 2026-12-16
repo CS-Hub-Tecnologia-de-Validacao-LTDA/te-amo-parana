@@ -4,7 +4,7 @@
 
 ## Resumo (provisório)
 
-O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026 (após a triagem de pertinência/escopo e a aplicação do critério único D21), o acervo reúne 1.922 obras (1.561 pesquisas acadêmicas e 361 outras fontes públicas) em 2.149 vínculos obra×município (além de 4 vínculos em recortes regionais), cobrindo 345 dos 399 municípios (`273` no nível principal e `72` no segundo nível regional; `54` na lista de espera sem pesquisa suficiente). Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
+O Te Amo Paraná é um atlas cultural e turístico, feito para a escola, que liga os municípios do Paraná às pesquisas acadêmicas e às fontes públicas que falam de cada um, sempre com crédito a quem fez o trabalho. Em dezembro de 2026 (após a triagem integral de pertinência/escopo D13 e a aplicação do critério único D21), o acervo reúne 1.862 obras (1.516 pesquisas acadêmicas e 346 outras fontes públicas) em 2.089 vínculos obra×município (além de 4 vínculos em recortes regionais), cobrindo 328 dos 399 municípios (`250` no nível principal e `78` no segundo nível regional; `71` na lista transparente sem pesquisa suficiente). Este texto descreve o critério de entrada, os dois níveis de página, a classificação de pertinência e o modo como o trabalho de agentes de IA foi conferido, com as taxas de correção observadas.
 
 ## 1. Problema
 
@@ -41,7 +41,7 @@ A decisão D13 fixou esse critério para impedir que estudos puramente técnicos
 - **Regional (segundo nível):** a cidade ainda não fecha 2 pesquisas próprias `lugar`, mas possui ao menos 1 pesquisa `pronto` com `escopo: "regiao"` e `pertinencia: "lugar"` (que cita o município no texto), somando ao menos 2 referências `pronto` válidas com outra pesquisa ou o IBGE. A página diz isso com clareza e não atribui à cidade o que a pesquisa diz da região.
 - **Fora:** sem base suficiente, a cidade não ganha página e fica registrada com motivo em `docs/planejamento/dados/sem-pesquisa-suficiente.csv` (decisão D12).
 
-Na medição de 16/12/2026 (pós-D21), 273 municípios estavam no nível principal e 72 no regional (345 no total, 86,5% dos 399; 54 fora da rede com motivo registrado).
+Na medição de 16/12/2026 (pós-D21 e triagem integral D13), 250 municípios estavam no nível principal e 78 no regional (328 no total, 82,2% dos 399; 71 fora da rede com motivo registrado).
 
 ### 3.4 Produção com agentes de IA e conferência
 
@@ -58,13 +58,13 @@ A leitura humana (prevista para o fim, com amostra estratificada de cerca de 60 
 
 | Medida | Valor |
 |---|---|
-| Municípios com página | 345 de 399 (273 principais, 72 regionais; 54 fora com motivo) |
-| Obras no acervo | 1.922 (1.561 pesquisas e 361 outras fontes públicas) |
-| Vínculos obra×município | 2.149 (+ 4 em recortes regionais) |
-| Leituras de cidade que abrem pelo IBGE | 0 de 345 |
+| Municípios com página | 328 de 399 (250 principais, 78 regionais; 71 fora com motivo) |
+| Obras no acervo | 1.862 (1.516 pesquisas e 346 outras fontes públicas) |
+| Vínculos obra×município | 2.089 (+ 4 em recortes regionais) |
+| Leituras de cidade que abrem pelo IBGE | 0 de 328 |
 | Resumos repetidos entre cidades | 0 |
 | Principais com uma só pesquisa própria `lugar` | 0 (travado em CI pela D21) |
-| Erratas publicadas em `/errata/` | 17 |
+| Erratas publicadas em `/errata/` | 19 |
 
 ### 4.1 Conferência por agentes
 
@@ -76,7 +76,7 @@ Esse número é o principal achado de método até aqui: uma em cada seis fichas
 
 - **Repositórios inacessíveis:** parte das fontes não abre para o ambiente dos agentes (verificação de robô, bloqueio de acesso). Essas obras ficam como `conferir` ou não lidas, e as cidades afetadas não sobem de nível.
 - **Conferência ainda sem humano:** até a leitura final, toda conferência é de agente sobre agente.
-- **Cobertura desigual:** cidades pequenas têm menos pesquisa; o segundo nível evita inventar conteúdo, mas deixa 72 cidades com página regional e 54 fora da rede com motivo registrado.
+- **Cobertura desigual:** cidades pequenas têm menos pesquisa; o segundo nível evita inventar conteúdo, mas deixa 78 cidades com página regional e 71 fora da rede com motivo registrado.
 - **Uso escolar não medido:** ainda não há dado de uso em sala. O piloto (frente P6) vem antes de qualquer afirmação sobre impacto.
 - **Busca de trabalhos relacionados incompleta** (seção 2).
 
