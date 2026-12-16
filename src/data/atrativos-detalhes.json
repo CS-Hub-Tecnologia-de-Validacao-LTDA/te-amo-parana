@@ -258,13 +258,18 @@
     "porQueVisitar": "Reúne locomotiva a vapor no pátio, fotografias, objetos de época e acervos arqueológicos e etnográficos sobre os povos Kaingang, Guarani e Xetá, o ciclo do café e os trabalhadores da ferrovia.",
     "voceSabia": "Segundo documento do próprio Museu Histórico de Londrina (UEL), a construção da estação começou em 1946, terminou em 1949 e foi inaugurada em julho de 1950 (Rede de Viação Paraná-Santa Catarina); o museu passou a ocupar o prédio em dezembro de 1986.",
     "dicaPratica": "Confira horários atualizados no portal do Museu (UEL). Acesso térreo pela Rua Benjamin Constant; salas do piso superior por escada.",
-    "acessibilidade": "Acesso térreo pela Rua Benjamin Constant; salas no piso superior por escada (Museu Histórico / UEL).",
+    "acessibilidade": {
+      "piso": "Acesso térreo pela Rua Benjamin Constant; salas no piso superior por escada.",
+      "fonte": "Museu Histórico de Londrina / UEL",
+      "data": "2026-12-14"
+    },
     "fontes": [
       {
         "label": "Museu Histórico de Londrina Padre Carlos Weiss / UEL — Antiga Estação Ferroviária",
         "url": "https://sites.uel.br/museu/"
       }
-    ]
+    ],
+    "acessibilidadeFonte": "Museu Histórico de Londrina / UEL"
   },
   "lnd-museu-de-arte": {
     "porQueVisitar": "Suas abóbadas de concreto armado e o vão livre em pleno centro fazem do edifício uma aula aberta de arquitetura moderna no interior do Brasil.",
@@ -413,7 +418,8 @@
     "acessibilidade": {
       "rampa": "Elevador até o mirante interno (confirmar operação e ingresso na secretaria no dia da visita).",
       "observacao": "Dispõe de elevador até o mirante interno (confirmar operação e ingresso na secretaria no dia da visita).",
-      "fonte": "Pesquisa de campo Maringá (elevador até o mirante)"
+      "fonte": "Pesquisa de campo Maringá (elevador até o mirante)",
+      "data": "2026-12-14"
     },
     "acessibilidadeFonte": "Pesquisa de campo Maringá (elevador até o mirante)",
     "fontes": [
@@ -2338,7 +2344,7 @@
     "situacaoConferencia": "Pino no centro do município, como referência de leitura; não marca prédio, terreno ou comunidade.",
     "fontes": [
       {
-        "label": "Fellipe Luiz Totoro Ognibeni. 'No dia em que chegamos': a memória dos migrantes na cidade de Sarandi-PR (2015). Ateliê de História (UEPG), v. 3, n. 2, p. 75-89.",
+        "label": "Fellipe Luiz Totoro Ognibeni; Fernando Botton. 'No dia em que chegamos': a memória dos migrantes na cidade de Sarandi-PR (2015). Ateliê de História (UEPG), v. 3, n. 2, p. 75-89.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/7785/5025/29969"
       },
       {
@@ -2928,7 +2934,7 @@
         "url": "https://repositorio.unesp.br/items/3ae3ed40-9d6b-4f9f-90e4-35c7495ead01"
       },
       {
-        "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
+        "label": "Samara Hevelize de Lima; Elizabeth Johansen. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
       },
       {
@@ -2975,7 +2981,7 @@
         "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
       },
       {
-        "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
+        "label": "Samara Hevelize de Lima; Elizabeth Johansen. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
       },
       {
@@ -3010,7 +3016,7 @@
         "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
       },
       {
-        "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
+        "label": "Samara Hevelize de Lima; Elizabeth Johansen. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
       },
       {
@@ -3050,7 +3056,7 @@
         "url": "https://www2.uepg.br/mcn/wp-content/uploads/sites/250/2026/04/arquivo-em-baixa-LIVRO-TROPEIRISMO-PAGINAS-ESPELHADAS-compactado.pdf"
       },
       {
-        "label": "Samara Hevelize de Lima. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
+        "label": "Samara Hevelize de Lima; Elizabeth Johansen. Da teoria à prática: as políticas públicas de preservação do patrimônio arquitetônico em Castro-PR (2015). Ateliê de História (UEPG), v. 3, n. 1.",
         "url": "https://revistas.uepg.br/index.php/ahu/article/download/8081/4782/28567"
       },
       {
@@ -3277,7 +3283,8 @@
     "acessibilidade": {
       "piso": "Trechos de grama podem dificultar a aproximação ao barco.",
       "observacao": "O portal municipal aponta que os trechos de grama podem dificultar a aproximação ao barco.",
-      "fonte": "Turismo de São Mateus do Sul"
+      "fonte": "Turismo de São Mateus do Sul",
+      "data": "2026-12-14"
     },
     "acessibilidadeFonte": "Turismo de São Mateus do Sul"
   },

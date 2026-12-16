@@ -48,11 +48,44 @@ test('Frente 06: festas.json tem formato válido, fontes oficiais HTTPS, cidades
 
   assert.ok(cidades.size >= 150, `Esperado >= 150 cidades em festas.json (critério Frente 06), obtido ${cidades.size}`);
 
-  // Preserva casos sensíveis migrados do calendário anterior
-  const colomboUva = festas.find((f) => f.cidade === 'Colombo' && /uva/i.test(f.nome));
-  assert.ok(colomboUva && /23\/11\/2026/.test(colomboUva.aviso || ''), 'Aviso oficial de cancelamento da Festa da Uva de Colombo 2027 deve ser preservado');
+  // Preserva casos sensíveis migrados do calendário anterior e bloqueia duplicatas na mesma cidade
+  const colomboUvas = festas.filter((f) => f.cidade === 'Colombo' && /uva/i.test(f.nome));
+  assert.equal(colomboUvas.length, 1, 'Festa da Uva de Colombo deve aparecer apenas uma vez (com aviso de cancelamento)');
+  assert.ok(/23\/11\/2026/.test(colomboUvas[0].aviso || ''), 'Aviso oficial de cancelamento da Festa da Uva de Colombo 2027 deve ser preservado');
   const congadaLapa = festas.find((f) => f.cidade === 'Lapa' && /congada/i.test(f.nome));
   assert.ok(congadaLapa && /acordo/i.test(congadaLapa.aviso || congadaLapa.oQueCelebra), 'Nota ética da Congada da Lapa deve ser preservada');
+
+  // Guarda geral contra duplicatas óbvias (mesma cidade + mesmo núcleo nominal)
+  const STOP = new Set(['festa', 'festival', 'feira', 'romaria', 'procissao', 'expo', 'estadual', 'nacional', 'municipal', 'internacional', 'tradicional', 'anual', 'musica', 'pop', 'nossa', 'senhora', 'santo', 'santa', 'parana', 'cidade']);
+  const tokensNucleo = (s) =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim()
+      .split(/\s+/)
+      .filter((w) => w.length >= 4 && !STOP.has(w));
+  const porCidade = new Map();
+  for (const f of festas) {
+    if (!porCidade.has(f.cidade)) porCidade.set(f.cidade, []);
+    porCidade.get(f.cidade).push(f);
+  }
+  for (const [cid, arr] of porCidade.entries()) {
+    const tokensCidade = new Set(tokensNucleo(cid));
+    for (let i = 0; i < arr.length; i++) {
+      const ta = tokensNucleo(arr[i].nome).filter((w) => !tokensCidade.has(w));
+      for (let j = i + 1; j < arr.length; j++) {
+        if (arr[i].mes !== null && arr[j].mes !== null && arr[i].mes !== arr[j].mes) continue;
+        const tb = new Set(tokensNucleo(arr[j].nome).filter((w) => !tokensCidade.has(w)));
+        const comuns = ta.filter((w) => tb.has(w));
+        assert.ok(
+          !(comuns.length >= 1 && (comuns.length === ta.length || comuns.length === tb.size)),
+          `Possível festa duplicada em ${cid}: "${arr[i].nome}" (${arr[i].id}) vs "${arr[j].nome}" (${arr[j].id})`,
+        );
+      }
+    }
+  }
 });
 
 test('Frente 06 (passo 7): nenhuma festa possui data de edição vencida (edicao.fim < hoje)', () => {

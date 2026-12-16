@@ -190,7 +190,9 @@ function calcularOffsetsTelaRoteiro(roteiroAtivo: Roteiro | null): Map<string, [
     let precisaSeparar = false;
     for (let i = 0; i < grp.length; i++) {
       for (let j = i + 1; j < grp.length; j++) {
-        if (Math.hypot(grp[i].coords[0] - grp[j].coords[0], grp[i].coords[1] - grp[j].coords[1]) < 0.2) {
+        const ci = grp[i].coords;
+        const cj = grp[j].coords;
+        if (ci && cj && Math.hypot(ci[0] - cj[0], ci[1] - cj[1]) < 0.2) {
           precisaSeparar = true;
         }
       }
@@ -1718,6 +1720,7 @@ export class MapaInterativo {
             : spriteFull;
 
         const coords = this.coordsAjustadas.get(a.id) || a.coords;
+        if (!coords) continue;
         const offsetTela: [number, number] = offsetsTela.get(a.id) ?? [0, 5];
         const feat: FeaturePontoAtrativo = {
           type: 'Feature',
@@ -1736,7 +1739,7 @@ export class MapaInterativo {
         };
 
         featuresFlat.push(feat);
-        if (usarCluster) {
+        if (usarCluster && a.coords) {
           featuresCluster.push({
             ...feat,
             geometry: { type: 'Point', coordinates: a.coords },
@@ -1872,6 +1875,7 @@ export class MapaInterativo {
       return;
     }
     const coords = this.coordsAjustadas.get(atrativo.id) || atrativo.coords;
+    if (!coords) return;
 
     if (!this.selectedLabelMarker) {
       const el = document.createElement('div');

@@ -952,10 +952,6 @@
     "cidade": "Londrina",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "natureza",
-    "coords": [
-      -51.1696,
-      -23.3045
-    ],
     "endereco": "Londrina · referência documental, sem indicação de acesso",
     "anoMarco": "1949",
     "resumo": "Queda d'água de 116 metros no Rio Apucaraninha em meio a paredões de basalto, dentro da Terra Indígena Kaingang Apucaraninha. Entra no atlas como leitura, sem convite à visita.",
@@ -1488,10 +1484,6 @@
     "cidade": "Ponta Grossa",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "patrimonio",
-    "coords": [
-      -49.948,
-      -25.115
-    ],
     "endereco": "Distrito de Itaiacoca — Ponta Grossa (propriedade rural privada; modo leitura — pino em referência territorial aproximada do distrito)",
     "anoMarco": "1729",
     "resumo": "Uma das construções religiosas mais antigas dos Campos Gerais, erguida pelos padres jesuítas na antiga Sesmaria do Pitangui no século XVIII.",
@@ -3301,10 +3293,6 @@
     "cidade": "Fazenda Rio Grande",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "natureza",
-    "coords": [
-      -49.32633,
-      -25.63671
-    ],
     "endereco": "Rua Rio Palmital, s/n — Bairro Iguaçu, Fazenda Rio Grande",
     "anoMarco": "2013",
     "resumo": "Refúgio de Vida Silvestre criado pela Lei Municipal 988/2013 (Decreto 3.878/2015) na bacia do Alto Iguaçu, voltado à conservação de várzeas, nascentes e fauna nativa de Fazenda Rio Grande.",
@@ -3860,10 +3848,6 @@
     "cidade": "Campo Mourão",
     "regiao": "eixo-3-peabiru",
     "categoria": "natureza",
-    "coords": [
-      -52.360368,
-      -24.016879
-    ],
     "endereco": "Perímetro urbano de Campo Mourão (Jardim Cidade Alta II) — unidade de proteção integral (modo leitura)",
     "anoMarco": "Cerrado no PR",
     "resumo": "Unidade de conservação dedicada à proteção de um raro remanescente de vegetação de Cerrado no território paranaense.",
@@ -4341,10 +4325,6 @@
     "cidade": "Apucarana",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "cultura",
-    "coords": [
-      -51.46108,
-      -23.55253
-    ],
     "endereco": "Centro urbano de Apucarana — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1944",
     "resumo": "Emancipada em 1944 sobre o traçado da companhia colonizadora, Apucarana é chamada de Cidade Alta por ficar num espigão a cerca de 988 m de altitude.",
@@ -4514,10 +4494,6 @@
     "cidade": "Adrianópolis",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "natureza",
-    "coords": [
-      -48.67097,
-      -24.84855
-    ],
     "endereco": "Adrianópolis — unidade de conservação estadual (pino de referência pelo OpenStreetMap; sem visitação aberta)",
     "anoMarco": "1979",
     "resumo": "Criado pelo Decreto Estadual 729, de 27/06/1979, e ampliado até cerca de 27.524 ha; o plano de manejo o descreve como o maior parque estadual do Paraná, com cavernas, cachoeiras e nascentes.",
@@ -4540,10 +4516,6 @@
     "cidade": "Palmas",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "natureza",
-    "coords": [
-      -51.60001,
-      -26.52572
-    ],
     "endereco": "Palmas e General Carneiro — unidade federal de conservação (pino de referência pelo OpenStreetMap)",
     "anoMarco": "2006",
     "resumo": "Unidade federal de proteção integral criada em 03/04/2006, com cerca de 16.582 ha em Palmas e General Carneiro, para proteger campos nativos dentro da floresta com araucária, banhados e várzeas.",
@@ -4566,10 +4538,6 @@
     "cidade": "Cianorte",
     "regiao": "eixo-8-noroeste",
     "categoria": "natureza",
-    "coords": [
-      -52.61817,
-      -23.67667
-    ],
     "endereco": "Área urbana de Cianorte — módulos de mata (localização pelo OpenStreetMap)",
     "anoMarco": "2000",
     "resumo": "Criado pela Lei Municipal 2.067, de 28/04/2000, o parque reúne cinco módulos de mata (Uruçora/Perobas, Cristalino, Mandhuy, Fantasminha e Corujinha) que contornam parte da área urbana.",
@@ -4650,10 +4618,6 @@
     "cidade": "Paranavaí",
     "regiao": "eixo-8-noroeste",
     "categoria": "cultura",
-    "coords": [
-      -52.4712,
-      -23.05017
-    ],
     "endereco": "Unespar, Av. Gabriel Esperidião — Paranavaí (localização pelo OpenStreetMap)",
     "anoMarco": "1998",
     "resumo": "Criado em 1998 no Departamento de História da antiga Fafipa, hoje Unespar de Paranavaí, o projeto arquiva entrevistas com moradores antigos, histórias municipais, documentos pessoais e fotos de família.",
@@ -4703,10 +4667,6 @@
     "cidade": "Campo Largo",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "cultura",
-    "coords": [
-      -49.47796,
-      -25.44719
-    ],
     "endereco": "Bairro Rondinha, Campo Largo — referência territorial (pino no bairro, não marca um imóvel)",
     "anoMarco": "1878",
     "resumo": "Rondinha foi uma das cinco colônias de imigrantes italianos de Campo Largo, com Antônio Rebouças, Mariana, Campina e Caratuva, e sede da paróquia de São Sebastião.",
@@ -4786,10 +4746,6 @@
     "cidade": "Telêmaco Borba",
     "regiao": "eixo-2-tropas-campos",
     "categoria": "cultura",
-    "coords": [
-      -50.6318,
-      -24.32829
-    ],
     "endereco": "Centro urbano de Telêmaco Borba — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1964",
     "resumo": "A cidade nasceu da colonização da Fazenda Monte Alegre pela Klabin a partir dos anos 1930, como cidade de empresa, com a vila operária de Harmonia e a Cidade Nova; a emancipação veio em 1964.",
@@ -4816,10 +4772,6 @@
     "cidade": "Goioerê",
     "regiao": "eixo-3-peabiru",
     "categoria": "rural",
-    "coords": [
-      -53.02506,
-      -24.18519
-    ],
     "endereco": "Centro urbano de Goioerê — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1955",
     "resumo": "A ocupação começou em 1950 com a família Scarpari; o município foi criado em 1955, cresceu com café, menta e algodão e mudou depois da geada negra de 18/07/1975.",
@@ -4846,10 +4798,6 @@
     "cidade": "Irati",
     "regiao": "eixo-4-araucaria-iguacu",
     "categoria": "cultura",
-    "coords": [
-      -50.64929,
-      -25.46966
-    ],
     "endereco": "Centro urbano de Irati — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1920",
     "resumo": "O Cine Theatro Central, fundado pelo imigrante polonês João Wasilewski, foi inaugurado em 28/08/1920 e fechou em 1983; o prédio virou loja porque não foi reconhecido como patrimônio a tempo.",
@@ -4875,10 +4823,6 @@
     "cidade": "Cambé",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "patrimonio",
-    "coords": [
-      -51.27796,
-      -23.2782
-    ],
     "endereco": "Centro urbano de Cambé — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "Anos 1920",
     "resumo": "Cambé nasceu como Nova Dantzig no projeto da companhia colonizadora de meados dos anos 1920; dentro da cidade, a Estrada Mestre se chamou Rua Alemanha e, na Segunda Guerra, virou Rua Belo Horizonte.",
@@ -4904,10 +4848,6 @@
     "cidade": "Assis Chateaubriand",
     "regiao": "eixo-6-oeste-fronteira",
     "categoria": "cultura",
-    "coords": [
-      -53.51205,
-      -24.40548
-    ],
     "endereco": "Centro urbano de Assis Chateaubriand — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1966",
     "resumo": "O antigo distrito de Tupãssi, em Toledo, virou município em 1966 com o nome do jornalista Assis Chateaubriand; a colonização foi feita pela Colonizadora Norte do Paraná, com 10 alqueires paulistas por colono.",
@@ -4933,10 +4873,6 @@
     "cidade": "Laranjeiras do Sul",
     "regiao": "eixo-6-oeste-fronteira",
     "categoria": "cultura",
-    "coords": [
-      -52.41501,
-      -25.40732
-    ],
     "endereco": "Centro urbano de Laranjeiras do Sul — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1946",
     "resumo": "Como Iguaçu, capital do Território Federal do Iguaçu, a cidade recebeu em abril de 1946 o Curso Normal Regional, com 90 selecionados entre 103 candidatos.",
@@ -4961,10 +4897,6 @@
     "cidade": "Pato Branco",
     "regiao": "eixo-6-oeste-fronteira",
     "categoria": "cultura",
-    "coords": [
-      -52.67125,
-      -26.2296
-    ],
     "endereco": "Centro urbano de Pato Branco — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1957",
     "resumo": "Em 9/10/1957 a Rádio Colmeia chamou colonos e posseiros à praça de Pato Branco e formou-se uma Junta Governativa; no dia seguinte houve piquetes nas estradas e o comércio fechou.",
@@ -4990,10 +4922,6 @@
     "cidade": "Dois Vizinhos",
     "regiao": "eixo-6-oeste-fronteira",
     "categoria": "rural",
-    "coords": [
-      -53.05544,
-      -25.74647
-    ],
     "endereco": "Centro urbano de Dois Vizinhos — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1962-1973",
     "resumo": "Ocupada antes por caboclos, a área foi colonizada a partir de 1940 por gaúchos e catarinenses; o GETSOP emitiu 6.492 títulos de terra no município entre 1962 e 1973.",
@@ -5019,10 +4947,6 @@
     "cidade": "Araucária",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "cultura",
-    "coords": [
-      -49.40512,
-      -25.58611
-    ],
     "endereco": "Centro urbano de Araucária — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1890",
     "resumo": "Antiga Tindiquera, Araucária se emancipou pelo Decreto estadual 40, de 11/02/1890; a colônia Thomaz Coelho (1876) teve Sociedades-Escola que juntavam ensino, teatro, música e técnica agrícola.",
@@ -5048,10 +4972,6 @@
     "cidade": "Cerro Azul",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "rural",
-    "coords": [
-      -49.26152,
-      -24.82451
-    ],
     "endereco": "Centro urbano de Cerro Azul — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "2025",
     "resumo": "A Indicação de Procedência Cerro Azul foi concedida em 29/07/2025 para a tangerina ponkan; a diferença de temperatura entre dia e noite, o relevo e o solo dão uma fruta mais doce e firme.",
@@ -5077,10 +4997,6 @@
     "cidade": "Piraquara",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "natureza",
-    "coords": [
-      -49.06045,
-      -25.44233
-    ],
     "endereco": "Centro urbano de Piraquara — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1878",
     "resumo": "Piraquara tem 93% do território em área de manancial; a Colônia Imperial Santa Maria do Novo Tirol foi criada em 1878, perto dos mananciais da Serra do Mar.",
@@ -5106,10 +5022,6 @@
     "cidade": "Almirante Tamandaré",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "cultura",
-    "coords": [
-      -49.29978,
-      -25.3133
-    ],
     "endereco": "Centro urbano de Almirante Tamandaré — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "Século XIX",
     "resumo": "No século XIX a Tranqueira, hoje bairro de Almirante Tamandaré, era entreposto e pouso de tropeiros que levavam rebanhos do Vale do Ribeira até Curitiba.",
@@ -5135,10 +5047,6 @@
     "cidade": "Pitanga",
     "regiao": "eixo-9-vale-ivai",
     "categoria": "rural",
-    "coords": [
-      -51.75924,
-      -24.75768
-    ],
     "endereco": "Centro urbano de Pitanga — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1930-2017",
     "resumo": "Com 74 entrevistas de camponeses, uma pesquisa conta os ciclos do campo de Pitanga: o declínio da erva-mate por volta de 1930, as safras de porcos, 117 serrarias entre 1935 e 1974 e a chegada da soja.",
@@ -5165,10 +5073,6 @@
     "cidade": "Sarandi",
     "regiao": "eixo-5-norte-cafe",
     "categoria": "cultura",
-    "coords": [
-      -51.87602,
-      -23.44412
-    ],
     "endereco": "Centro urbano de Sarandi — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1981",
     "resumo": "Fundado pela companhia colonizadora em 1948 com 40 quadras, o patrimônio de Sarandi, hoje Sarandi Velho, recebeu o primeiro trem em 1954; o município se emancipou em 14/10/1981.",
@@ -5194,10 +5098,6 @@
     "cidade": "Porto Rico",
     "regiao": "eixo-8-noroeste",
     "categoria": "natureza",
-    "coords": [
-      -53.26773,
-      -22.77474
-    ],
     "endereco": "Centro urbano de Porto Rico — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1982/83",
     "resumo": "Porto Rico fica entre a foz do Paranapanema e o reservatório de Itaipu, num trecho do Rio Paraná que a pesquisa, citando Agostinho e Zalewski (1996), descreve como o único sem barragem em território brasileiro.",
@@ -5224,10 +5124,6 @@
     "cidade": "Mandirituba",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "rural",
-    "coords": [
-      -49.32791,
-      -25.77725
-    ],
     "endereco": "Centro urbano de Mandirituba — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1960",
     "resumo": "Mandirituba foi distrito de São José dos Pinhais e virou município pela Lei estadual 4.245, de 25/07/1960, instalado em 15/11/1961, segundo o IBGE. Uma pesquisa publicada pela UFPR em 2002 contou cerca de 40 produtores de camomila no município, em aproximadamente 700 ha.",
@@ -5686,10 +5582,6 @@
     "cidade": "Antonina",
     "regiao": "eixo-1-porto-serra",
     "categoria": "patrimonio",
-    "coords": [
-      -48.69283,
-      -25.44715
-    ],
     "endereco": "Terminal Barão de Tefé — Penha, Antonina (localização pelo OpenStreetMap; área portuária, não é ponto de visita)",
     "anoMarco": "",
     "resumo": "O Porto Barão de Teffé faz parte da paisagem cultural de Antonina estudada por Beatriz Furlanetto. Segundo o artigo, foi o quarto porto do Brasil no início do século XX.",
@@ -6006,10 +5898,6 @@
     "cidade": "São José dos Pinhais",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "patrimonio",
-    "coords": [
-      -49.20722,
-      -25.53382
-    ],
     "endereco": "Centro urbano de São José dos Pinhais — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "c. 1890",
     "resumo": "Pedro Chiuratto abriu a Casa Garibaldi por volta de 1890 na Rua XV, ao lado da Matriz. Segundo texto do Museu Municipal Atílio Rocco (2025), a loja vendia de tecidos a combustível e foi o primeiro posto de gasolina da cidade.",
@@ -6064,10 +5952,6 @@
     "cidade": "Piraquara",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "patrimonio",
-    "coords": [
-      -49.09867,
-      -25.44935
-    ],
     "endereco": "Hospital de Dermatologia Sanitária do Paraná — Avenida Brasília, Piraquara (localização pelo OpenStreetMap; hospital público em funcionamento, não é ponto de visita)",
     "anoMarco": "1926",
     "resumo": "O antigo Lazareto São Roque abriu em 1926 para isolar as pessoas atingidas pela hanseníase no Paraná. Hoje é o Hospital de Dermatologia Sanitária do Paraná, referência do SUS em dermatologia e hanseníase.",
@@ -6147,10 +6031,6 @@
     "cidade": "União da Vitória",
     "regiao": "eixo-4-araucaria-iguacu",
     "categoria": "natureza",
-    "coords": [
-      -51.09712,
-      -26.21701
-    ],
     "endereco": "Ponte Manoel Ribas sobre o Iguaçu — União da Vitória",
     "anoMarco": "1944",
     "resumo": "A Ponte dos Arcos foi aberta em 1944, o que levou a cidade para a várzea do Iguaçu. Na cheia de julho de 1983 o rio passou de 10 m (10,42 m) e mais de 80% da cidade ficou submersa, segundo Ferentz e Garcias (2020).",
@@ -6384,10 +6264,6 @@
     "cidade": "Goioerê",
     "regiao": "eixo-3-peabiru",
     "categoria": "natureza",
-    "coords": [
-      -53.04712,
-      -24.19099
-    ],
     "endereco": "Parque Ecológico Danilo Moura — área suburbana de Goioerê (localização pelo OpenStreetMap)",
     "anoMarco": "1994",
     "resumo": "Parque municipal em terreno doado em 1990 por Danilo Marques Moura e inaugurado em 1994. Tem mata de Floresta Estacional Semidecidual, nascentes que alimentam um afluente do rio Água Bela, trilhas, pontes e um viveiro de mudas.",
@@ -6442,10 +6318,6 @@
     "cidade": "Adrianópolis",
     "regiao": "eixo-7-grande-curitiba",
     "categoria": "natureza",
-    "coords": [
-      -48.99128,
-      -24.65579
-    ],
     "endereco": "Centro urbano de Adrianópolis — referência documental (pino no centro do município, não marca um imóvel)",
     "anoMarco": "1945–1995",
     "resumo": "A Plumbum Mineração e Metalurgia refinou chumbo de 1945 a 1995 na área de Vila Mota, zona rural, e por cerca de 50 anos lançou partículas ricas em chumbo que caíram no solo. Estudo da Unicamp achou cerca de 60% das amostras de sangue de Vila Mota e Capelinha acima de 10 µg/dL.",

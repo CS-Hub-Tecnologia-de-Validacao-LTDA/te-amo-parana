@@ -35,7 +35,7 @@ test('P2: erratas com data, PR, tipo conhecido e texto sem conversa de processo'
   const e = json('src/data/erratas.json');
   assert.ok(e.politica && e.politica.length > 40);
   assert.ok(!/\b(agente|onda|lote|decis[aã]o\s+D\d+)\b/i.test(e.politica), `Conversa de processo na política da errata: ${e.politica}`);
-  const tipos = new Set(['credito', 'escopo', 'licenca', 'linha', 'pertinencia', 'retirada']);
+  const tipos = new Set(['credito', 'escopo', 'licenca', 'linha', 'pertinencia', 'retirada', 'conteudo']);
   const rede = new Set(json('src/data/rede-parana.json').cidades.map((c) => c.nome));
   for (const it of e.itens) {
     assert.match(it.data, /^\d{4}-\d{2}-\d{2}$/);
