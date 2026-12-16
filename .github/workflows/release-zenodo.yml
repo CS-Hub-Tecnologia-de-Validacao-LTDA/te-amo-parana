@@ -35,6 +35,9 @@ jobs:
           pnpm install --frozen-lockfile
           pnpm check
 
+      - name: Conferir trava pré-DOI da leitura humana (Plano 17, P17.8)
+        run: node scripts/avaliar-leitura-humana.mjs --checar-trava-doi
+
       - name: Montar pacote ZIP com CSV, GeoJSON, dicionário e licença
         id: pkg
         env:

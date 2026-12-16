@@ -44,4 +44,4 @@ Registre em `lido_em` a data da leitura (`AAAA-MM-DD`) e, em `observacao`, uma n
 
 - **Devolução:** enviar a planilha preenchida ao Guilherme.
 - **Correção pública:** cada `corrigir` ou `retirar` vira PR de ajuste no repositório e entra na página pública `/errata/` com data e descrição simples.
-- **Medição de concordância:** os vereditos serão contabilizados (taxa de `confere`, taxa por tipo de erro e concordância com as leituras da Regra 25) para publicação transparente na metodologia do projeto.
+- **Medição de concordância e trava pré-DOI (P17.8):** os vereditos serão contabilizados por `scripts/avaliar-leitura-humana.mjs` (taxa de erro com intervalo de confiança de 95% de Wilson, concordância bruta e kappa de Cohen contra o Claude nas fichas sobrepostas, e quebra por repositório/campo), incluindo — quando lidas por quem tiver acesso — as 10 fichas de [suplemento-10-barreiras.csv](suplemento-10-barreiras.csv). Se o limite superior do IC 95% passar de 5%, faz-se uma rodada corretiva por classe de erro antes da publicação do DOI no Zenodo. Todos os números entram em `docs/artigo/` e em `/sobre/`, mesmo se altos.
