@@ -1,4 +1,4 @@
-# Ficha de observação do professor · Piloto Modo A
+# Ficha de observação do professor · Piloto Modo A (6º ao 9º ano)
 
 > **Aviso obrigatório (D20 · LGPD e ECA):** esta ficha registra **apenas a observação do professor** sobre o uso do site em sala. **Não escreva** nomes de estudantes, idades, turmas identificáveis com lista de alunos, notas, falas individuais, fotos nem produções escolares.
 
@@ -6,15 +6,23 @@
 
 | Campo | Registro |
 |---|---|
-| Data da aula | `____ / ____ / ______` |
-| Município consultado no site | |
-| Nível da página no site | `[ ] Principal` · `[ ] Segundo nível (regional)` |
+| Data da aula | `____ / ____ / 2027` |
+| Município do piloto consultado | |
 | Pesquisa escolhida (autoria e ano) | |
-| Etapa escolar | `[ ] EF I (4º–5º)` · `[ ] EF II (6º–9º)` · `[ ] Ensino Médio` · `[ ] EJA / outro` |
-| Componente curricular | |
-| Como a turma acessou o material | `[ ] Projetor` · `[ ] Laboratório / computadores` · `[ ] Celulares` · `[ ] Página impressa` |
+| Ano escolar (etapa única do piloto) | `[ ] 6º ano` · `[ ] 7º ano` · `[ ] 8º ano` · `[ ] 9º ano` |
+| Componente curricular | `[ ] História` · `[ ] Geografia` |
+| Como a turma acessou o material | `[ ] Projetor` · `[ ] Laboratório / computadores` · `[ ] Celulares` · `[ ] Página impressa (plano sem internet)` |
 
-## 2. Tempo real gasto por etapa
+## 2. Apuração direta das 4 metas do protocolo ([protocolo.md](protocolo.md))
+
+| Meta | Pergunta objetiva | Registro |
+|---|---|---|
+| **M1 · Tempo** | A aula coube em **50 minutos**? (anotar duração real em minutos) | `[ ] Sim` · `[ ] Não` — Duração real: `____ min` |
+| **M2 · Fontes na escola** | **Todas** as fontes abertas carregaram na rede da escola sem bloqueio/erro? | `[ ] Sim (100%)` · `[ ] Não` · `[ ] Usou versão impressa sem internet` |
+| **M3 · Exatidão factual** | Encontrou algum **erro factual** nas páginas ou fichas usadas? | `[ ] Nenhum erro apontado` · `[ ] Sim (descrever na seção 4)` |
+| **M4 · Reutilização** | Você **usaria este material novamente** em outra turma ou aula? | `[ ] Sim` · `[ ] Não` · `[ ] Só após ajustes (especificar na seção 4)` |
+
+## 3. Tempo real gasto por etapa
 
 | Etapa do roteiro | Previsto | Realizado | Observação curta |
 |---|---:|---:|---|
@@ -23,35 +31,27 @@
 | 3. Discussão em grupo (pergunta) | 15 min | min | |
 | 4. Síntese coletiva e fechamento | 15 min | min | |
 
-## 3. O que funcionou bem
+## 4. O que funcionou bem e onde travou
 
-Marque o que se aplicou e comente brevemente (sem citar estudantes):
+Marque o que se aplicou (sem citar estudantes):
 
+**Funcionou bem:**
 - `[ ]` A página da cidade abriu rápido e sem travar no equipamento da escola.
-- `[ ]` O texto de leitura foi claro e adequado à faixa etária.
-- `[ ]` A distinção entre dado do IBGE, pesquisa municipal e pesquisa regional ficou compreensível.
+- `[ ]` O texto de leitura (6º ao 9º ano) teve vocabulário claro e adequado à turma.
+- `[ ]` O bloco *Leitura aprofundada* ajudou no preparo docente.
+- `[ ]` A distinção entre dado do IBGE e pesquisa universitária ficou compreensível.
 - `[ ]` O crédito completo e o link para a fonte original ajudaram a explicar de onde vem a informação.
 - `[ ]` A pergunta norteadora gerou debate conectado à realidade local.
 - `[ ]` A versão impressa (se usada) ficou legível em sala.
 
-**Comentário livre sobre o que funcionou:**
-
-```text
-(escrever aqui)
-```
-
-## 4. Onde travou ou faltou algo
-
-Marque os obstáculos encontrados:
-
+**Travou ou precisa de ajuste:**
 - `[ ]` Algum link de pesquisa demorou, pediu checagem de navegador ou não abriu na rede da escola (qual URL?): `____________________________`
-- `[ ]` Vocabulário do texto ou do resumo ficou técnico demais para a etapa escolar.
+- `[ ]` Algum termo do texto ou do resumo ficou difícil para o 6º–9º ano (qual?): `____________________________`
 - `[ ]` Tempo de 50 minutos ficou curto para abrir a fonte original e debater.
-- `[ ]` Faltou mapa, fotografia ou contexto visual do município para engajar a turma.
 - `[ ]` Dificuldade de navegação, busca, contraste ou acessibilidade (especificar abaixo).
-- `[ ]` Erro factual, desatualização ou falta de pesquisa conhecida sobre a cidade.
+- `[ ]` **Erro factual** ou desatualização encontrada (qual página/trecho?): `____________________________`
 
-**Comentário livre sobre onde travou e o que ajustar no site:**
+**Comentário livre do professor (o que manter e o que melhorar):**
 
 ```text
 (escrever aqui)
@@ -59,5 +59,6 @@ Marque os obstáculos encontrados:
 
 ## 5. Encaminhamento
 
-- Correções factuais ou links quebrados encontrados durante o preparo ou a aula podem ser registrados via botão **Sugerir correção** no site ou encaminhados ao responsável pelo repositório para entrar em PR e, quando aplicável, na página `/errata/`.
+- Correções factuais ou links quebrados encontrados durante o preparo ou a aula são registrados via botão **Sugerir correção** no site ou encaminhados ao responsável pelo repositório para entrar em PR e na página pública `/errata/`.
+- Os resultados das metas M1 a M4 são consolidados em [protocolo.md](protocolo.md), inclusive quando alguma meta falhar.
 - Para evoluir de observação docente (Modo A) para coleta de dados de estudantes em pesquisa (Modo B), aguardar a decisão **D20** e a aprovação prévia em Comitê de Ética (Plataforma Brasil).

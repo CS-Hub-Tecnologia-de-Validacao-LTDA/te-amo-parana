@@ -37,11 +37,11 @@ O que está bom e fica: roteiro de 50 minutos e ficha do professor (modo A, sem 
 
 Cada tarefa é um PR. Regras 1 a 25 seguem valendo. Todo PR que mexe em `src/data/` traz números antes e depois (regra 24).
 
-### P17.0 · Devolver o lote 6 (#167)
+### P17.0 · Devolver o lote 6 (#167) · feito em 16/12
 
-- Corrigir a ficha de Porto Barreiro: o curso na fonte é *Especialização em Organização do Trabalho Pedagógico* (UFPR), não Educação do Campo. Confirmar ou retirar o detalhe "Linha Gonçalves", que a página da fonte não sustenta sem o PDF.
-- Alinhar a descrição do PR aos dados (anos de Reserva do Iguaçu 2020, Salgado Filho 2014 e Porto Barreiro 2008).
-- **Aceite:** `leitura-claude-t2-7.csv` regravado pelo Claude sem `corrigir`; o Claude relê Porto Barreiro e mais 5 fichas novas.
+- Mesclado em 16/12 (#167). O Claude releu Porto Barreiro e mais 5 fichas novas no PDF; as 11 conferem.
+- Correção do próprio Claude: a folha de rosto do PDF de Porto Barreiro diz *Especialista em Educação do Campo*; o registro do repositório diz Organização do Trabalho Pedagógico. Vale o documento, e o crédito voltou para Educação do Campo. "Linha Gonçalves" está no resumo do PDF.
+- **Próximo passo destravado:** o PR de dados da P17.2 (as 47 mudanças da triagem de #185) e a sincronização de `conf` (P17.1).
 
 ### P17.1 · Grau de conferência em cada ficha
 
@@ -106,6 +106,17 @@ Cada tarefa é um PR. Regras 1 a 25 seguem valendo. Todo PR que mexe em `src/dat
 - Manter a leitura de 5 fichas antes de mesclar, mas mudar o texto da regra e do workflow para "alarme de lote": passar não marca o lote como conferido.
 - Se o alarme achar 1 erro em 5, o lote volta e a leitura seguinte é de 10 fichas novas.
 - **Aceite:** regra 25 reescrita; mensagem do workflow atualizada; nenhum texto do site ou do repositório chama lote "conferido" só por ter passado no alarme.
+
+### P17.10 · Quatro erros do site no ar (revisão de 16/12, rodada 11)
+
+Um PR, antes ou junto da P17.2. Cada número vem dos dados, nunca escrito à mão.
+
+1. **Inglês e espanhol com outro atlas.** `scripts/idiomas.mjs` gera "40 lugares prioritários e 14 rotas"; o português tem todos os lugares e 26 rotas. Gerar EN e ES dos mesmos dados, com os mesmos totais e as 26 rotas; ficha ou rota sem tradução mostra o título em português com "translation pending" / "traducción pendiente". O mesmo vale para a linha de `scripts/edicao.mjs` que repete 40 e 14.
+2. **Agenda 2030 sugere parceria.** Em `scripts/hubs.mjs`, a descrição da página diz "rede de ... municípios com a NCS". Trocar por "N cidades com pesquisa própria e M cobertas por estudos regionais no acervo" e o selo "Impacto Estadual NCS" por "Relato de impacto da NCS". Revisar todas as descrições e rótulos para que nenhum diga que municípios, prefeituras ou escolas atuam "com a NCS" (regra 12).
+3. **Fotos com dois totais.** A capa e o Sobre dizem 171 fotos; a seção de fontes do Sobre e o comentário do sitemap dizem 159 do Wikimedia Commons. Contar no cadastro, usar um só total e dizer quantas vêm do Commons e quantas de outra origem, com origem e licença de cada grupo.
+4. **Peabiru 92 desatualizado.** A AEN publicou em 23/06/2025 que a rota chegou a 97 municípios. Trocar a adesão de 92 por 97 (AEN, 23/06/2025) no Sobre, na ficha (`atrativos-detalhes.json`) e no inglês e espanhol; manter "84 municípios no Decreto 8.025/2024". Conferir na AEN se há número mais novo antes de publicar.
+
+- **Aceite:** nenhuma página em nenhum idioma dá total diferente do português; `grep` por "com a NCS", "40 priority", "14 statewide", "92" ligado a Peabiru e "159 fotografias" não acha nada; teste novo que compara os totais da capa PT com EN e ES.
 
 ## O que fica com o Guilherme
 

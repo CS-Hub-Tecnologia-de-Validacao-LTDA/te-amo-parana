@@ -37,8 +37,9 @@
 .hub-ncs .hub-rodape a{text-decoration:underline}
 .hub-ncs .hub-rodape-links,.hub-ncs .hub-links-conteudo{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
 .hub-ncs .hub-rodape-links a,.hub-ncs .hub-links-conteudo a{min-height:44px;display:inline-flex;align-items:center}
-.hub-ncs .hub-mais-refs,.hub-ncs .hub-seq-nivel{margin:1rem 0 1.4rem;border-top:1px dashed #16443a55;padding-top:.8rem}
-.hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary{cursor:pointer;font:600 .98rem/1.4 system-ui,sans-serif;color:var(--capa);min-height:44px;display:flex;align-items:center}
+.hub-ncs .hub-mais-refs,.hub-ncs .hub-seq-nivel,.hub-ncs .hub-leitura-aprofundada{margin:1rem 0 1.4rem;border-top:1px dashed #16443a55;padding-top:.8rem}
+.hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary,.hub-ncs .hub-leitura-aprofundada summary{cursor:pointer;font:600 .98rem/1.4 system-ui,sans-serif;color:var(--capa);min-height:44px;display:flex;align-items:center}
+.hub-ncs .hub-conf-selo{display:inline-block;padding:.1rem .45rem;border-radius:3px;background:#e6f2ec;color:#114a37;border:1px solid #16443a55;font:600 .8rem/1.3 system-ui,sans-serif;vertical-align:baseline}
 .hub-ncs .hub-impressao-rodape{display:none}
 .hub-ncs .hub-filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem;margin:1rem 0 1.25rem;padding:1rem;background:var(--bg-suave,#f6f1e7);border:1px solid var(--borda,#c9bba5);border-radius:6px}
 .hub-ncs .hub-filtros label{display:flex;flex-direction:column;gap:.25rem;font-size:.875rem;font-weight:600}
@@ -51,7 +52,8 @@
   .hub-ncs .hub-topo,.hub-ncs .hub-acoes,.hub-ncs .hub-nav-seq,.hub-ncs .hub-rodape-links,.hub-ncs .hub-somente-tela{display:none!important}
   .hub-ncs .hub-links-conteudo{gap:2mm 4mm}
   .hub-ncs .hub-links-conteudo a{min-height:auto;font-size:10pt;color:#000;text-decoration:none}
-  .hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary{font-size:10pt;color:#000;min-height:auto}
+  .hub-ncs .hub-mais-refs summary,.hub-ncs .hub-seq-nivel summary,.hub-ncs .hub-leitura-aprofundada summary{font-size:10pt;color:#000;min-height:auto}
+  .hub-ncs .hub-conf-selo{font-size:10pt;background:none;border:1px solid #000;color:#000}
   .hub-ncs .hub-cabeca{padding:0 0 4mm;margin-bottom:4mm}
   .hub-ncs h1{font-size:20pt;color:#000}
   .hub-ncs h2{font-size:14pt;color:#000;margin:4mm 0 2mm}
