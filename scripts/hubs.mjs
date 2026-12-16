@@ -17,6 +17,7 @@ import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
 import { formatarFonteFotos } from '../src/lib/resumoFotos.ts';
+import { parseCsvLine } from './conferir-links.mjs';
 import {
   BASE,
   IRMA_URL,
@@ -714,7 +715,8 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   {
     const url = `${SITE_URL}/sobre/`;
     const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
-    const desc = `Te Amo Paraná (Simprax → NCS): ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa, rede de ${resumoCidadesRedeTexto(redeParana.resumo)}.`;
+    const cidadesMapaAtrativos = new Set(atrativos.map((a) => a.cidade)).size;
+    const desc = `Te Amo Paraná (Simprax → NCS): ${atrativos.length} lugares em ${cidadesMapaAtrativos} cidades no mapa, rede de ${resumoCidadesRedeTexto(redeParana.resumo)}.`;
     const todosVinculosSobre = [
       ...Object.values(eixosEscola.porCidade || {}).flat(),
       ...Object.values(eixosEscola.porRecorte || {}).flatMap((r) => r?.itens || []),
@@ -1072,6 +1074,113 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       estilo,
       jsonLd,
       chamada: 'Erratas',
+    });
+  }
+
+  // 6g. Hub /cidades-em-pesquisa/ (Plano 18, P18.2 — destino dos 301 de municípios sem pesquisa suficiente, sem jargão de processo)
+  {
+    const limparMotivoPublico = (motivoBruto) => {
+      let s = String(motivoBruto || '').replace(/\s+/g, ' ').trim();
+      s = s
+        .replace(/Reclassifica[çc][ãa]o\s+D\d+(?:\/D\d+)*\s*\([^)]*\)\s*:\s*/gi, '')
+        .replace(/Segue fora\s*\([^)]*\)\s*:\s*/gi, 'Ainda sem base suficiente: ')
+        .replace(/Segue fora\s*:\s*/gi, 'Ainda sem base suficiente: ')
+        .replace(/ap[óo]s\s+triagem\s+[^;]+/gi, '')
+        .replace(/,\s*nc:\s*true\s*\/\s*/gi, ', ')
+        .replace(/,\s*nc:\s*true\s*:/gi, ':')
+        .replace(/,\s*nc:\s*true\b/gi, '')
+        .replace(/\bnc:\s*true\s*[:/]?\s*/gi, '')
+        .replace(/sem\s+coordenadas\s+pela\s+Regra\s+7/gi, 'sem publicação de coordenadas por proteção territorial')
+        .replace(/\(\s*Regra\s+\d+\s*\)/gi, '(acesso bloqueado na origem)')
+        .replace(/Regra\s+\d+/gi, 'acesso bloqueado na origem')
+        .replace(/a\s+reavaliar\s+D\d+\s+lugar\s+vs\s+coleta/gi, 'em revisão de pertinência')
+        .replace(/\b(?:D12|D13|D21|P17\.\d+|P18\.\d+|N\d+|T\d+\.\d+|02b|02c)\b/gi, '')
+        .replace(/;\s*aguarda\s+[^;.]*$/gi, '')
+        .replace(/;\s*pronta\s+para\s+(?:entrar|entrada)[^;.]*$/gi, '; estudos localizados ainda em revisão de catálogo')
+        .replace(/\bnem\s+segundo\s+n[ií]vel\s+regional\b/gi, 'nem critério regional')
+        .replace(/\b(?:via\s+integrador|desbloqueio\s+de\s+src\/data\/|lote\s+p[óo]s-[^\s;.,]+|lote\s+de\s+integra[çc][ãa]o[^\s;.,]*|segundo\s+n[ií]vel)\b/gi, 'revisão de catálogo')
+        .replace(/\bIBGE\s+DTB\b/gi, 'IBGE')
+        .replace(/\bpesquisas\s+pr[óo]prias\s+lugar\b/gi, 'pesquisas próprias sobre o município')
+        .replace(/\bpesquisa\s+pr[óo]pria\s+lugar\b/gi, 'pesquisa própria sobre o município')
+        .replace(/\bpesquisa\s+pr[óo]pria\s+municipal\s+lugar\b/gi, 'pesquisa própria sobre o município')
+        .replace(/\bpesquisa\s+municipal\s+ou\s+regional\s+lugar\b/gi, 'pesquisa sobre o município ou regional pertinente')
+        .replace(/\bpesquisas\s+regionais\s+lugar\b/gi, 'pesquisas regionais pertinentes')
+        .replace(/\bregional\s+lugar\b/gi, 'pesquisa regional pertinente')
+        .replace(/\bmunicipal\s+lugar\b/gi, 'pesquisa sobre o município')
+        .replace(/\bintermunicipal\s+lugar\b/gi, 'pesquisa intermunicipal pertinente')
+        .replace(/\b(tese|artigo|cap[ií]tulo)\s+pr[óo]pri[oa]\s+lugar\b/gi, '$1 sobre o município')
+        .replace(/\bcoleta\b/gi, 'estudo técnico de coleta')
+        .replace(/\s+;/g, ';')
+        .replace(/\s*;\s*;/g, ';')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/^[:;,\s-]+/, '')
+        .trim();
+      if (!s) return 'Ainda não há duas pesquisas abertas sobre o município nem pesquisa regional pertinente catalogada.';
+      return s.charAt(0).toUpperCase() + s.slice(1).replace(/\.?$/, '.');
+    };
+
+    const csvSemPesqPath = 'docs/planejamento/dados/sem-pesquisa-suficiente.csv';
+    const linhasSemPesq = readFileSync(csvSemPesqPath, 'utf8')
+      .replace(/\r/g, '')
+      .split('\n')
+      .filter((l) => l.trim())
+      .slice(1)
+      .map((l) => {
+        const [municipio, eixo, territorio, nre, , motivo] = parseCsvLine(l);
+        return {
+          municipio: (municipio || '').trim(),
+          slug: cidadeSlug(municipio || ''),
+          eixo: (eixo || '').trim(),
+          territorio: (territorio || '').trim(),
+          nre: (nre || '').trim(),
+          motivoPublico: limparMotivoPublico(motivo),
+        };
+      })
+      .filter((x) => x.municipio)
+      .sort((a, b) => a.municipio.localeCompare(b.municipio, 'pt-BR'));
+
+    const url = `${SITE_URL}/cidades-em-pesquisa/`;
+    const capa = fotos.get('pgu-centro-historico-foto') || fotos.get('pg-buraco-padre-cach');
+    const desc = `Municípios do Paraná que ainda não reúnem pesquisa própria ou regional suficiente para página própria no Te Amo Paraná (${linhasSemPesq.length} cidades).`;
+
+    const html = `<main id="edicao" class="hub-ncs" data-cidades-em-pesquisa>
+      ${topoHub()}
+      <header class="hub-cabeca">
+        <span class="hub-selo">Transparência do acervo · ${linhasSemPesq.length} municípios</span>
+        <h1>Municípios ainda sem pesquisa suficiente</h1>
+        <p class="hub-lead">Estes municípios do Paraná ainda não têm pesquisa própria ou regional suficiente em acesso aberto para manter uma página dedicada no atlas.</p>
+        <div class="hub-acoes">
+          <a class="hub-btn" href="mailto:contato@ncs.org.br?subject=${encodeURIComponent('Indicar pesquisa sobre município do Paraná — Te Amo Paraná')}">Indicar uma pesquisa por e-mail</a>
+          <a class="hub-btn-sec" href="${BASE}/escola/">Ver cidades já publicadas</a>
+        </div>
+      </header>
+      <section aria-label="Lista de municípios sem pesquisa suficiente">
+        <h2>Lista completa (${linhasSemPesq.length} municípios)</h2>
+        <ul class="hub-lista">
+          ${linhasSemPesq
+            .map(
+              (m) => `<li id="${h(m.slug)}" data-municipio-sem-pesquisa="${h(m.slug)}">
+            <strong>${h(m.municipio)}</strong>
+            <span>Eixo ${h(m.eixo)} · ${h(m.territorio)}${m.nre ? ` · NRE ${h(m.nre)}` : ''} — ${h(m.motivoPublico)} <a href="${h(urlSugerirPesquisaCidade(m.municipio))}">Sugerir pesquisa ↗</a></span>
+          </li>`,
+            )
+            .join('')}
+        </ul>
+      </section>
+      ${rodapeInstitucionalHtml()}
+    </main>`;
+
+    const jsonLd = jsonLdPaginaSimples({
+      titulo: 'Municípios ainda sem pesquisa suficiente — Te Amo Paraná',
+      descricao: desc,
+      url,
+      tipo: 'WebPage',
+    });
+    await publicar('cidades-em-pesquisa', '', 'Transparência  /  NCS', 'Municípios ainda sem pesquisa suficiente', desc, `${linhasSemPesq.length} municípios`, capa, {
+      html,
+      estilo,
+      jsonLd,
+      chamada: 'Cidades em pesquisa',
     });
   }
 

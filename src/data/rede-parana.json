@@ -1,16 +1,16 @@
 {
-  "versao": "Rede de 345 cidades · atualização de 16/12/2026",
+  "versao": "Rede de 328 cidades · atualização de 16/12/2026",
   "resumo": {
-    "cidades": 273,
-    "cidadesRegionais": 72,
+    "cidades": 250,
+    "cidadesRegionais": 78,
     "eixos": 9,
     "territorios": 18,
-    "cidadesNoMapa": 121,
-    "trabalhos": 1922,
-    "vinculos": 2149,
-    "pronto": 1326,
-    "pesquisas": 1561,
-    "obrasPronto": 1252
+    "cidadesNoMapa": 119,
+    "trabalhos": 1862,
+    "vinculos": 2089,
+    "pronto": 1270,
+    "pesquisas": 1516,
+    "obrasPronto": 1196
   },
   "eixos": [
     {
@@ -63,11 +63,9 @@
       "municipiosNaPagina": 15,
       "cidadesDaRede": [
         "Paranavaí",
-        "Terra Rica",
         "Nova Aliança do Ivaí",
         "São Carlos do Ivaí",
         "Tamboara",
-        "Inajá",
         "Amaporã",
         "Mirador",
         "Paraíso do Norte",
@@ -197,7 +195,6 @@
         "São Jorge do Ivaí",
         "Santo Inácio",
         "Atalaia",
-        "Nossa Senhora das Graças",
         "Astorga",
         "Mandaguaçu",
         "Itaguajé",
@@ -209,7 +206,6 @@
         "Floraí",
         "Nova Esperança",
         "Ourizona",
-        "Paranacity",
         "Ângulo",
         "Floresta",
         "Itambé",
@@ -242,7 +238,6 @@
         "Nova Tebas",
         "Turvo",
         "Cândido de Abreu",
-        "Cantagalo",
         "Virmond",
         "Laranjal",
         "Mato Rico",
@@ -288,14 +283,12 @@
         "Miraselva",
         "Alvorada do Sul",
         "Centenário do Sul",
-        "Congonhinhas",
         "Guaraci",
         "Jaguapitã",
         "Lupionópolis",
         "Nova América da Colina",
         "Nova Santa Bárbara",
         "Pitangueiras",
-        "São Sebastião da Amoreira",
         "Uraí",
         "Cafeara",
         "Florestópolis",
@@ -330,8 +323,6 @@
         "Japira",
         "Joaquim Távora",
         "Jundiaí do Sul",
-        "Quatiguá",
-        "Santa Amélia",
         "Santana do Itararé"
       ]
     },
@@ -346,7 +337,6 @@
         "Maripá",
         "Tupãssi",
         "Guaraniaçu",
-        "Nova Aurora",
         "Quedas do Iguaçu",
         "Quatro Pontes",
         "Capitão Leônidas Marques",
@@ -360,7 +350,6 @@
         "Catanduvas",
         "Diamante do Sul",
         "Espigão Alto do Iguaçu",
-        "Lindoeste",
         "Ouro Verde do Oeste",
         "Três Barras do Paraná",
         "Boa Vista da Aparecida",
@@ -393,7 +382,6 @@
         "Bocaiúva do Sul",
         "Campina Grande do Sul",
         "Campo do Tenente",
-        "Campo Magro",
         "Rio Branco do Sul",
         "Tunas do Paraná",
         "Piên",
@@ -450,14 +438,12 @@
         "Cambira",
         "Mauá da Serra",
         "Novo Itacolomi",
-        "Ariranha do Ivaí",
         "Califórnia",
         "Cruzmaltina",
         "Faxinal",
         "Grandes Rios",
         "Jardim Alegre",
         "Marilândia do Sul",
-        "Marumbi",
         "Rio Bom"
       ]
     },
@@ -488,7 +474,6 @@
         "Salto do Lontra",
         "Santa Izabel do Oeste",
         "Santo Antônio do Sudoeste",
-        "Saudade do Iguaçu",
         "Verê",
         "Flor da Serra do Sul",
         "Itapejara d'Oeste",
@@ -506,10 +491,8 @@
         "Foz do Jordão",
         "Nova Esperança do Sudoeste",
         "Nova Prata do Iguaçu",
-        "Pérola d'Oeste",
         "Pinhal de São Bento",
-        "Reserva do Iguaçu",
-        "Sulina"
+        "Reserva do Iguaçu"
       ]
     }
   ],
@@ -724,7 +707,8 @@
       "eixo": 3,
       "territorio": "Ecoaventuras, Histórias e Sabores",
       "noMapa": false,
-      "trabalhos": 3
+      "trabalhos": 3,
+      "nivel": "regional"
     },
     {
       "nome": "Barbosa Ferraz",
@@ -848,7 +832,8 @@
       "eixo": 4,
       "territorio": "Campos Gerais",
       "noMapa": true,
-      "trabalhos": 10
+      "trabalhos": 10,
+      "nivel": "regional"
     },
     {
       "nome": "Antônio Olinto",
@@ -914,7 +899,8 @@
       "eixo": 4,
       "territorio": "Terra dos Pinheirais",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Guarapuava",
@@ -1090,13 +1076,6 @@
       "trabalhos": 28
     },
     {
-      "nome": "Nossa Senhora das Graças",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
       "nome": "Nova Esperança",
       "eixo": 5,
       "territorio": "Encantos dos Ipês",
@@ -1117,13 +1096,6 @@
       "territorio": "Encantos dos Ipês",
       "noMapa": true,
       "trabalhos": 9
-    },
-    {
-      "nome": "Paranacity",
-      "eixo": 5,
-      "territorio": "Encantos dos Ipês",
-      "noMapa": false,
-      "trabalhos": 3
     },
     {
       "nome": "Santa Fé",
@@ -1184,13 +1156,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Cantagalo",
-      "eixo": 5,
-      "territorio": "Entre Matas, Morros e Rios",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Goioxim",
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
@@ -1209,7 +1174,8 @@
       "eixo": 5,
       "territorio": "Entre Matas, Morros e Rios",
       "noMapa": false,
-      "trabalhos": 6
+      "trabalhos": 6,
+      "nivel": "regional"
     },
     {
       "nome": "Mato Rico",
@@ -1290,13 +1256,6 @@
       "noMapa": false,
       "trabalhos": 3,
       "nivel": "regional"
-    },
-    {
-      "nome": "Congonhinhas",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 5
     },
     {
       "nome": "Figueira",
@@ -1447,13 +1406,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "São Sebastião da Amoreira",
-      "eixo": 5,
-      "territorio": "Norte do Paraná",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Sapopema",
       "eixo": 5,
       "territorio": "Norte do Paraná",
@@ -1596,24 +1548,10 @@
       "trabalhos": 3
     },
     {
-      "nome": "Quatiguá",
-      "eixo": 5,
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Ribeirão Claro",
       "eixo": 5,
       "territorio": "Norte Pioneiro",
       "noMapa": true,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Santa Amélia",
-      "eixo": 5,
-      "territorio": "Norte Pioneiro",
-      "noMapa": false,
       "trabalhos": 4
     },
     {
@@ -1929,26 +1867,11 @@
       "trabalhos": 3
     },
     {
-      "nome": "Lindoeste",
-      "eixo": 6,
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Maripá",
       "eixo": 6,
       "territorio": "Riquezas do Oeste",
       "noMapa": false,
       "trabalhos": 4
-    },
-    {
-      "nome": "Nova Aurora",
-      "eixo": 6,
-      "territorio": "Riquezas do Oeste",
-      "noMapa": false,
-      "trabalhos": 3,
-      "nivel": "regional"
     },
     {
       "nome": "Nova Santa Rosa",
@@ -2212,13 +2135,6 @@
       "trabalhos": 14
     },
     {
-      "nome": "Pérola d'Oeste",
-      "eixo": 6,
-      "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
       "nome": "Pinhal de São Bento",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
@@ -2238,7 +2154,8 @@
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Realeza",
@@ -2305,20 +2222,6 @@
     },
     {
       "nome": "São Jorge d'Oeste",
-      "eixo": 6,
-      "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Saudade do Iguaçu",
-      "eixo": 6,
-      "territorio": "Vales do Iguaçu",
-      "noMapa": false,
-      "trabalhos": 4
-    },
-    {
-      "nome": "Sulina",
       "eixo": 6,
       "territorio": "Vales do Iguaçu",
       "noMapa": false,
@@ -2396,13 +2299,6 @@
       "nivel": "regional"
     },
     {
-      "nome": "Campo Magro",
-      "eixo": 7,
-      "territorio": "Rotas do Pinhão",
-      "noMapa": true,
-      "trabalhos": 4
-    },
-    {
       "nome": "Cerro Azul",
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
@@ -2463,7 +2359,8 @@
       "eixo": 7,
       "territorio": "Rotas do Pinhão",
       "noMapa": true,
-      "trabalhos": 9
+      "trabalhos": 9,
+      "nivel": "regional"
     },
     {
       "nome": "Quatro Barras",
@@ -2507,14 +2404,6 @@
       "territorio": "Águas do Arenito Caiuá",
       "noMapa": false,
       "trabalhos": 4
-    },
-    {
-      "nome": "Inajá",
-      "eixo": 8,
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": false,
-      "trabalhos": 2,
-      "nivel": "regional"
     },
     {
       "nome": "Mirador",
@@ -2570,13 +2459,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Terra Rica",
-      "eixo": 8,
-      "territorio": "Águas do Arenito Caiuá",
-      "noMapa": true,
-      "trabalhos": 3
-    },
-    {
       "nome": "Alto Paraíso",
       "eixo": 8,
       "territorio": "Caminho das Águas",
@@ -2624,14 +2506,16 @@
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 5
+      "trabalhos": 5,
+      "nivel": "regional"
     },
     {
       "nome": "Esperança Nova",
       "eixo": 8,
       "territorio": "Caminho das Águas",
       "noMapa": false,
-      "trabalhos": 4
+      "trabalhos": 4,
+      "nivel": "regional"
     },
     {
       "nome": "Francisco Alves",
@@ -2862,13 +2746,6 @@
       "trabalhos": 4
     },
     {
-      "nome": "Ariranha do Ivaí",
-      "eixo": 9,
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 5
-    },
-    {
       "nome": "Califórnia",
       "eixo": 9,
       "territorio": "Vale do Ivaí",
@@ -2942,13 +2819,6 @@
     },
     {
       "nome": "Marilândia do Sul",
-      "eixo": 9,
-      "territorio": "Vale do Ivaí",
-      "noMapa": false,
-      "trabalhos": 3
-    },
-    {
-      "nome": "Marumbi",
       "eixo": 9,
       "territorio": "Vale do Ivaí",
       "noMapa": false,

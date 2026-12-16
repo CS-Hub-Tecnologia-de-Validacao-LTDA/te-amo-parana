@@ -78,6 +78,7 @@ export async function lugaresDaEdicao(ctx) {
   const { ler, local, ld, publicar, h } = ctx;
   const lista = ctx.preparados || preparar(ctx);
   const odsMapa = new Map(ler('ods').map(o => [o.codigo, o]));
+  const cidadesNaRede = new Set((ler('rede-parana')?.cidades || []).map(c => c.nome));
   const sigla = ld ? 'LD' : 'PR', irma = ld ? 'Paraná' : 'Londrina';
   const baseIrma = IRMA_URL;
   const estilo = ativo('lugares', 'css', readFileSync('src/styles/lugares.css', 'utf8'));
@@ -129,6 +130,12 @@ export async function lugaresDaEdicao(ctx) {
     const fontes = (d.fontes || []).filter(s => linkSeguro(s.url));
     const odsBadges = (a.ods || []).map(cod => odsMapa.get(cod)).filter(Boolean);
     const cSlug = cidadeSlug(a.cidade);
+    const cidadeNaRede = cidadesNaRede.has(a.cidade);
+    const cidadeHref = cidadeNaRede ? `${BASE}/cidade/${h(cSlug)}/` : `${BASE}/cidades-em-pesquisa/#${h(cSlug)}`;
+    const cidadeAbsUrl = cidadeNaRede ? `${SITE_URL}/cidade/${cSlug}/` : `${SITE_URL}/cidades-em-pesquisa/#${cSlug}`;
+    const cidadeCtaTexto = cidadeNaRede
+      ? `Mais lugares e estudos de ${h(a.cidade)}`
+      : `Pesquisas em andamento sobre ${h(a.cidade)}`;
     // Regra ética: nunca gerar rota GPS em registros modoLeitura (terras indígenas, quilombos, áreas restritas/privadas)
     const urlGps = !estudo && Array.isArray(a.coords) ? `https://www.google.com/maps/dir/?api=1&destination=${a.coords[1]},${a.coords[0]}` : '';
     const html = `<main id="edicao" class="retrato" data-retrato="${id}">
@@ -148,14 +155,14 @@ export async function lugaresDaEdicao(ctx) {
       </header>
       <nav class="rt-atalhos" aria-label="Nesta página">
         <a href="#informacoes">${estudo ? 'Para aprofundar' : 'Antes de ir'}</a>
-        <a href="${BASE}/cidade/${h(cSlug)}/">${h(a.cidade)}</a>
+        <a href="${cidadeHref}">${h(a.cidade)}</a>
         <a href="${BASE}/eixo/${h(a.regiao)}/">${h(regiao)}</a>
         ${t.irma ? `<a data-irma href="${baseIrma}/lugar/${t.irma}/">Te Amo ${irma} ↗</a>` : ''}
         <a href="#continuar">Continuar ↓</a>
       </nav>
       <article id="historia" class="rt-pagina">
         <div class="rt-texto">
-          <div class="rt-rubrica">${h(categoria)} · <a href="${BASE}/cidade/${h(cSlug)}/">${h(a.cidade)}</a> · <a href="${BASE}/eixo/${h(a.regiao)}/">${h(regiao)}</a>${a.anoMarco ? ` · ${h(a.anoMarco)}` : ''}</div>
+          <div class="rt-rubrica">${h(categoria)} · <a href="${cidadeHref}">${h(a.cidade)}</a> · <a href="${BASE}/eixo/${h(a.regiao)}/">${h(regiao)}</a>${a.anoMarco ? ` · ${h(a.anoMarco)}` : ''}</div>
           ${a.nome !== titulo ? `<h2>${h(a.nome)}</h2>` : ''}
           ${a.seloEspecial ? `<span class="rt-selo-extra">${h(a.seloEspecial)}</span>` : ''}
           <p class="rt-abertura">${h(a.resumo)}</p>
@@ -199,7 +206,7 @@ export async function lugaresDaEdicao(ctx) {
         <div class="rt-passaporte">${f ? mapaLocal : ''}
           ${urlGps ? `<a class="rt-gps-cta" data-gps-cta href="${h(urlGps)}" target="_blank" rel="noopener">Como chegar (Google Maps) ↗</a>` : ''}
           ${!estudo ? `<a href="${BASE}/bussola/${cSlug}/">Sair de ${h(a.cidade)} ${seta}</a>` : ''}
-          <a href="${BASE}/cidade/${h(cSlug)}/">Mais lugares e estudos de ${h(a.cidade)} ${seta}</a>
+          <a href="${cidadeHref}">${cidadeCtaTexto} ${seta}</a>
           <button type="button" data-carimbar aria-pressed="false" hidden>${estudo ? '' : '<img alt="" width="70" height="70" src="' + BASE + '/carimbo.svg">'}<span>${estudo ? 'Marcar como lido' : 'Carimbar visita no passaporte'}</span></button><small role="status"></small>
           ${f ? `<a href="${BASE}/atlas/#lugar-${id}">${estudo ? 'Ver no acervo' : 'Abrir o atlas de fotos'} ${seta}</a>` : ''}
         </div>
@@ -221,7 +228,7 @@ export async function lugaresDaEdicao(ctx) {
       url: `${SITE_URL}/lugar/${id}/`,
       regiao,
       categoria,
-      cidadeUrl: `${SITE_URL}/cidade/${cSlug}/`,
+      cidadeUrl: cidadeAbsUrl,
     });
     await publicar('lugar', id, 'Lugares  /  ' + (a.cidade || local), a.nome, a.resumo, a.cidade || 'Paraná', f, { html, estilo, chamada: titulo, jsonLd });
   }

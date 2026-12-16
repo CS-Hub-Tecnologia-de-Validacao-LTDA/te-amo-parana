@@ -402,14 +402,18 @@ export function normalizarTrabalho(raw, eixoNumero, { exigirEscopo = false } = {
 }
 
 export function ordenarTrabalhos(lista) {
+  const ehPesquisaValida = (t) => t?.tipo === 'pesquisa' && t?.pertinencia !== 'coleta';
   return [...lista].sort((a, b) => {
     const ds = (ORDEM_ESTADO[a.s] ?? 9) - (ORDEM_ESTADO[b.s] ?? 9);
     if (ds !== 0) return ds;
-    const dp = (ORDEM_PRIO[a.p] ?? 9) - (ORDEM_PRIO[b.p] ?? 9);
-    if (dp !== 0) return dp;
-    // Trabalhos do próprio município vêm antes dos regionais como contexto
+    // P18.2 (Ordem das aulas): pesquisa pertinente (lugar) vem sempre antes de IBGE, poder_publico, registro_inpi ou coleta
+    const dpesq = (ehPesquisaValida(a) ? 0 : 1) - (ehPesquisaValida(b) ? 0 : 1);
+    if (dpesq !== 0) return dpesq;
+    // Dentro do mesmo grupo, trabalhos do próprio município vêm antes dos regionais
     const de = (a.escopo === 'regiao' ? 1 : 0) - (b.escopo === 'regiao' ? 1 : 0);
     if (de !== 0) return de;
+    const dp = (ORDEM_PRIO[a.p] ?? 9) - (ORDEM_PRIO[b.p] ?? 9);
+    if (dp !== 0) return dp;
     // Entre trabalhos de mesma prioridade e escopo, pesquisa pertinente (lugar) vem antes de coleta
     const dpert = (a.pertinencia === 'coleta' ? 1 : 0) - (b.pertinencia === 'coleta' ? 1 : 0);
     if (dpert !== 0) return dpert;
