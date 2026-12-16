@@ -226,9 +226,9 @@ export class PortfolioComturModal {
               <a href="https://www.ncs.org.br" target="_blank" rel="noopener noreferrer">ncs.org.br ${uiIconSvg('external', 13)}</a>
             </article>
             <article class="parceiro-card">
-              <span class="parceiro-tag">Base Metodológica</span>
+              <span class="parceiro-tag">Metodologia nascida no Te Amo Londrina</span>
               <h4>Prof.ª Eliane Aparecida Candoti</h4>
-              <p>Historiadora, educadora patrimonial e parceira fundamental da metodologia nascida em Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>), em diálogo com o acervo de ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do IBGE, do INPI e de órgãos públicos.</p>
+              <p>Metodologia nascida no Te Amo Londrina, com a Prof.ª Eliane Aparecida Candoti, historiadora e educadora patrimonial ligada ao projeto irmão de Londrina (<em>Conhecer Londrina Digital</em> e <em>Caminhos da Memória</em>). Esta edição estadual ainda não foi lida nem conferida por ela; o acervo reúne ${ACERVO_ACADEMICO.totalObras.toLocaleString('pt-BR')} referências (${(ACERVO_ACADEMICO.obrasPorTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${ACERVO_ACADEMICO.totalVinculos.toLocaleString('pt-BR')} vínculos por cidade) de universidades públicas e privadas, do Paraná e de outros estados, além de documentos do IBGE, do INPI e de órgãos públicos.</p>
             </article>
           </div>
         </section>

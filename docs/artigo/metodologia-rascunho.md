@@ -82,7 +82,7 @@ Esse número é o principal achado de método até aqui: uma em cada seis fichas
 
 ## 6. Declaração de uso de IA
 
-Agentes de IA (Claude, Anthropic; Gemini, Google) apoiaram o levantamento em repositórios abertos, a classificação, a redação das fichas, o desenvolvimento de código/testes/SSG e a conferência por amostra descritos acima. A metodologia editorial escolar é de autoria da Prof.ª Eliane Aparecida Candoti, e as decisões de critério (D12, D13, D16 a D20) pertencem à coordenação humana do projeto. Todo o histórico de mudanças, conferências, guardas automatizadas e erratas é público no repositório.
+Agentes de IA (Claude, Anthropic; Gemini, Google) apoiaram o levantamento em repositórios abertos, a classificação, a redação das fichas, o desenvolvimento de código/testes/SSG e o alarme de lote descritos acima. A metodologia nasceu no Te Amo Londrina, com a Prof.ª Eliane Aparecida Candoti (que ainda não leu nem conferiu esta edição estadual), e as decisões de critério (D12, D13, D16 a D21) pertencem à coordenação humana do projeto. Todo o histórico de mudanças, conferências, guardas automatizadas e erratas é público no repositório.
 
 ## 7. Dados e citação
 
