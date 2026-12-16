@@ -4797,21 +4797,39 @@
       "cr": "Olenka, Ketlyn Lucyani. Perfil descritivo otimizado, aceitação e parâmetros físico-químicos de vinhos tintos de mesa (2015). UNIOESTE.",
       "u": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_412385cbf8f4dd48a358b1bf3ce485b3",
       "nc": false,
-      "tx": "A pesquisa aponta Salgado Filho como a cidade que se destaca no sudoeste do Paraná na produção de vinhos tintos de mesa, ressaltando a escassez de estudos prévios sobre suas características. O…"
+      "tx": "A pesquisa aponta Salgado Filho como a cidade que se destaca no sudoeste do Paraná na produção de vinhos tintos de mesa, ressaltando a escassez de estudos prévios sobre suas características. O…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Agricultura familiar e crédito rural — Salgado Filho (leitura de contexto, sem ponto no mapa)",
+      "cr": "Diego Luiz Risso. O papel do PRONAF no desenvolvimento rural no município de Salgado Filho - PR (2014). Universidade Tecnológica Federal do Paraná (UTFPR), campus Dois Vizinhos, Bacharelado em Zootecnia.",
+      "u": "https://repositorio.utfpr.edu.br/jspui/handle/1/11191",
+      "nc": false,
+      "tx": "O estudo avalia os resultados do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) junto a 20 famílias de agricultores associadas desde 2008 à cooperativa de crédito CRESOL…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Sede de Salgado Filho e antigos distritos desmembrados de Barracão",
       "cr": "IBGE. Salgado Filho (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/salgadofilho.pdf",
       "nc": false,
-      "tx": "O desenvolvimento de Salgado Filho foi impulsionado pela firma colonizadora Erechim, com atuação de Adolfo Spessato, que homenageou o senador gaúcho Salgado Filho na escolha do nome. Criado…"
+      "tx": "O desenvolvimento de Salgado Filho foi impulsionado pela firma colonizadora Erechim, com atuação de Adolfo Spessato, que homenageou o senador gaúcho Salgado Filho na escolha do nome. Criado…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Ebert, Fábio Marcelo. Insegurança alimentar e qualidade de vida em municípios do Sudoeste do Paraná: um estudo transversal (2025). UNIOESTE.",
       "u": "https://tede.unioeste.br/handle/tede/8054",
       "nc": false,
-      "tx": "O estudo transversal entrevistou 369 pessoas em três municípios do sudoeste paranaense — Enéas Marques, Marmeleiro e Salgado Filho — usando a Escala Brasileira de Insegurança Alimentar e o…"
+      "tx": "O estudo transversal entrevistou 369 pessoas em três municípios do sudoeste paranaense — Enéas Marques, Marmeleiro e Salgado Filho — usando a Escala Brasileira de Insegurança Alimentar e o…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Santa Isabel do Ivaí": [
@@ -4857,25 +4875,43 @@
   ],
   "São João": [
     {
+      "pt": "Estabelecimentos leiteiros familiares — São João (leitura de contexto, sem ponto no mapa)",
+      "cr": "Elianara Carvalho da Silva. A pecuária leiteira de São João – PR: um estudo das relações campo-indústria (2008). Universidade Estadual de Londrina (UEL), Programa de Pós-Graduação em Geografia, Meio Ambiente e Desenvolvimento, dissertação de mestrado.",
+      "u": "https://repositorio.uel.br/handle/123456789/11831",
+      "nc": false,
+      "tx": "A dissertação investiga as relações entre agricultores familiares produtores de leite e a indústria de laticínios no município de São João (PR), por meio de pesquisa de campo com 27…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
       "pt": "Comunidade Alto Mirim (área de litígio entre São João e Chopinzinho)",
       "cr": "Faria , Roseli Teresinha Lorenzett. Litígio territorial entre os municípios de São João e Chopinzinho, sudoeste do Paraná (2022). UNIOESTE.",
       "u": "https://tede.unioeste.br/handle/tede/5855",
       "nc": false,
-      "tx": "A investigação analisa o conflito decorrente da demarcação de limites entre os municípios de São João e Chopinzinho, no sudoeste do Paraná, ambos em disputa judicial pela posse do território…"
+      "tx": "A investigação analisa o conflito decorrente da demarcação de limites entre os municípios de São João e Chopinzinho, no sudoeste do Paraná, ambos em disputa judicial pela posse do território…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Colégio Estadual do Campo Dois Irmãos (distrito de Dois Irmãos, São João)",
       "cr": "Deniz Maria Batistus. The offer of remote teaching and the presence/absence of teacher mediation: a study on State Field High School Professor Celly Tereza Grezzana - Chopinzinho/Pr and State Field Junior High Dois Irmãos - São João/Pr - (2020 -2021) (2024). Biblioteca Digital de Teses e Dissertações da UNIOESTE (Universidade Estadual do Oeste do Paraná).",
       "u": "https://tede.unioeste.br/handle/tede/7625",
       "nc": true,
-      "tx": "A dissertação analisa a oferta do ensino remoto durante o período pandêmico (2020-2021) e a ausência e necessidade da mediação docente nos processos de ensino-aprendizagem por meio de…"
+      "tx": "A dissertação analisa a oferta do ensino remoto durante o período pandêmico (2020-2021) e a ausência e necessidade da mediação docente nos processos de ensino-aprendizagem por meio de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Rio São João e distritos de São João, Dois Irmãos, Nova Lourdes e Vila Paraíso",
       "cr": "IBGE. São João (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saojoao.pdf",
       "nc": false,
-      "tx": "Em 1925, os primeiros povoadores João Vieira dos Santos, Francisco Felix e Fabrício Marcondes abriram estrada ligando a localidade a Chopinzinho, construindo as primeiras casas de pau a pique…"
+      "tx": "Em 1925, os primeiros povoadores João Vieira dos Santos, Francisco Felix e Fabrício Marcondes abriram estrada ligando a localidade a Chopinzinho, construindo as primeiras casas de pau a pique…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Turvo": [
@@ -5015,14 +5051,29 @@
       "cr": "Savaris, Sônia Bratifich. OS IMPACTOS DA PROVA PARANÁ EM ESCOLAS DAS REDES MUNICIPAL E ESTADUAL DE EDUCAÇÃO BÁSICA (2022). UNIOESTE.",
       "u": "https://tede.unioeste.br/handle/tede/6259",
       "nc": false,
-      "tx": "A dissertação analisa os impactos da Prova Paraná, avaliação diagnóstica em larga escala criada pela SEED em 2019, em escolas das redes municipal e estadual de Cantagalo. Apoiada em pesquisa…"
+      "tx": "A dissertação analisa os impactos da Prova Paraná, avaliação diagnóstica em larga escala criada pela SEED em 2019, em escolas das redes municipal e estadual de Cantagalo. Apoiada em pesquisa…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Unidade Básica de Saúde Sede — Cantagalo (leitura de contexto, sem ponto no mapa)",
+      "cr": "Rodrigo Francisco da Silva. Intervenção para a cessação do tabagismo na comunidade de Cantagalo - Paraná (2020). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/78354",
+      "nc": false,
+      "tx": "O trabalho de conclusão de especialização analisa o elevado índice de tabagismo entre a população idosa de Cantagalo (PR), associado a casos oncológicos e a três das cinco principais causas de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Cantagalo (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/cantagalo.pdf",
       "nc": false,
-      "tx": "O texto do IBGE indica que os primeiros habitantes da região foram os povos caingangues e guaranis, expulsos dos campos de Guarapuava pelos desbravadores do Fortim Atalaia. Por volta de 1910,…"
+      "tx": "O texto do IBGE indica que os primeiros habitantes da região foram os povos caingangues e guaranis, expulsos dos campos de Guarapuava pelos desbravadores do Fortim Atalaia. Por volta de 1910,…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Conselheiro Mairinck": [
@@ -7036,17 +7087,42 @@
   "Saudade do Iguaçu": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Bruna Caroline Bratti e Fernando Rodrigo Treco. \"Levantamento da avifauna presente em propriedade particular no município de Saudade do Iguaçu, Paraná\". Arquivos de Ciências Veterinárias e Zoologia da UNIPAR, v. 23, n. 1cont, 2020.",
+      "u": "https://revistas.unipar.br/index.php/veterinaria/article/view/7277",
+      "nc": false,
+      "tx": "O estudo realiza o primeiro levantamento científico da avifauna em Saudade do Iguaçu, em área rural na Linha Biguá com fragmentos de mata secundária, registrando 31 espécies de aves…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Comunidades rurais e espaços de convivência — Saudade do Iguaçu (leitura de contexto, sem ponto no mapa)",
+      "cr": "Celí Maziero; Cristiane Maria Tonetto Godoy; José Ricardo da Rocha Campos; Nilvania Aparecida de Mello. O lazer como fator de permanência e reprodução social no meio rural: estudo do município de Saudade do Iguaçu, PR (2019). Interações (Campo Grande, UCDB), v. 20, n. 2, p. 509-522.",
+      "u": "https://interacoes.ucdb.br/interacoes/article/view/1763",
+      "nc": false,
+      "tx": "O artigo analisa como as práticas de lazer e sociabilidade comunitária influenciam a qualidade de vida e a permanência das famílias no meio rural de Saudade do Iguaçu (PR), a partir de…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Bazzanella, Camila Maria. Densidade de plantio nos aspectos produtivos de cultivares de morangueiro em sistema semi-hidropônico (2026). UTFPR.",
       "u": "https://repositorio.utfpr.edu.br/handle/1/40600",
       "nc": false,
-      "tx": "O estudo avalia o efeito da densidade de plantio sobre aspectos produtivos e de qualidade de cinco cultivares de morangueiro em sistema semi-hidropônico. O experimento foi conduzido em Saudade…"
+      "tx": "O estudo avalia o efeito da densidade de plantio sobre aspectos produtivos e de qualidade de cinco cultivares de morangueiro em sistema semi-hidropônico. O experimento foi conduzido em Saudade…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Saudade do Iguaçu (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/saudadedoiguacu.pdf",
       "nc": false,
-      "tx": "O documento do IBGE relata que a ocupação de Saudade do Iguaçu começou em 1954 com a abertura de uma picada pela BRAVIACO S.A. até um pequeno planalto, atraindo colonos do Rio Grande do Sul e…"
+      "tx": "O documento do IBGE relata que a ocupação de Saudade do Iguaçu começou em 1954 com a abertura de uma picada pela BRAVIACO S.A. até um pequeno planalto, atraindo colonos do Rio Grande do Sul e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Serranópolis do Iguaçu": [
@@ -7138,21 +7214,39 @@
       "cr": "Scholtz, Adriana de Jesus. DE POLACOS A POLONESES, DE PROBLEMA A ORGULHO: TRAJETÓRIA DAS ATITUDES E CRENÇAS LINGUÍSTICAS EM VIRMOND/PR (2022). UNIOESTE.",
       "u": "https://tede.unioeste.br/handle/tede/6293",
       "nc": false,
-      "tx": "A tese investiga as crenças e atitudes linguísticas de descendentes de poloneses moradores de Virmond, município cuja população é formada essencialmente por descendentes desse grupo étnico. O…"
+      "tx": "A tese investiga as crenças e atitudes linguísticas de descendentes de poloneses moradores de Virmond, município cuja população é formada essencialmente por descendentes desse grupo étnico. O…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Memória da Colônia Amola Faca e cultura polonesa — Virmond (leitura de contexto, sem ponto no mapa)",
+      "cr": "Ana Paula Palinski. Centro de cultura polonesa em Virmond - PR (2023). Universidade Tecnológica Federal do Paraná (UTFPR), campus Curitiba, Bacharelado em Arquitetura e Urbanismo.",
+      "u": "https://repositorio.utfpr.edu.br/jspui/handle/1/36007",
+      "nc": true,
+      "tx": "O trabalho de conclusão de curso investiga a herança cultural e arquitetônica da imigração polonesa em Virmond (PR), retomando a formação histórica da antiga Colônia Amola Faca até a…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Scholtz, Adriana de Jesus. Identidade e comportamento linguístico nas comunidades de Virmond e Candói, no Paraná (2014). UFFS.",
       "u": "https://bdtd.ibict.br/vufind/Record/UFFS_2114213787f8bf36e2ee636f7515d6a8",
       "nc": false,
-      "tx": "O estudo descreve e analisa a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Fundamentada…"
+      "tx": "O estudo descreve e analisa a formação da identidade linguística nas comunidades bilíngues de Virmond (português-polonês) e Candói (português-ucraniano), no centro-sul do Paraná. Fundamentada…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "Fazenda Amola Faca",
       "cr": "IBGE. Virmond (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/virmond.pdf",
       "nc": false,
-      "tx": "O histórico do IBGE aponta que o coronel Frederico Guilherme Virmond fundou a Fazenda Amola Faca, base histórica do atual município, após chegar a Guarapuava em 1852. Em 1920, o cônsul polonês…"
+      "tx": "O histórico do IBGE aponta que o coronel Frederico Guilherme Virmond fundou a Fazenda Amola Faca, base histórica do atual município, após chegar a Guarapuava em 1852. Em 1920, o cônsul polonês…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     }
   ],
   "Anahy": [
@@ -7627,31 +7721,62 @@
   "Porto Barreiro": [
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
+      "cr": "Kunrath, Mirian Maria. A proposta pedagógica da casa familiar rural de Porto Barreiro e o ensino na área de linguagens. Analecta, v. 13, n. 1, p. 49-65, 2012/2014.",
+      "u": "https://revistas.unicentro.br/index.php/analecta/article/download/3281/2338",
+      "nc": false,
+      "tx": "O artigo analisa o histórico, os fundamentos pedagógicos e os documentos escolares da Casa Familiar Rural de Porto Barreiro, enfocando o regime de alternância e a organização do ensino na área…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Comunidade Linha Gonçalves — Porto Barreiro (leitura de contexto, sem ponto no mapa)",
+      "cr": "Jorge Gonsalves de Oliveira. Os desafios da formação, da organização e da produção agroecológica em face do modelo agrário brasileiro: um estudo com pequenos agricultores organizados no município de Porto Barreiro, Paraná (2008). Universidade Federal do Paraná (UFPR), Especialização em Educação do Campo.",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/83742",
+      "nc": false,
+      "tx": "A monografia analisa a organização comunitária e os desafios da transição agroecológica entre pequenos agricultores familiares da comunidade Linha Gonçalves, no município de Porto Barreiro…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Krug, Carbone Bruno Schmidt. Ensino dos números racionais comparando medidas de unidade (2015). UTFPR.",
       "u": "https://repositorio.utfpr.edu.br/handle/1/1697",
       "nc": false,
-      "tx": "A pesquisa investigou o ensino e a aprendizagem da divisão de números racionais por meio de tarefas orientadas na interpretação de medidas, utilizando a Engenharia Didática e uma sequência…"
+      "tx": "A pesquisa investigou o ensino e a aprendizagem da divisão de números racionais por meio de tarefas orientadas na interpretação de medidas, utilizando a Engenharia Didática e uma sequência…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "coleta"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "IBGE. Porto Barreiro (PR): histórico e formação administrativa (s.d.). Instituto Brasileiro de Geografia e Estatística (Biblioteca do IBGE, Documentação Territorial do Brasil).",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/portobarreiro.pdf",
       "nc": false,
-      "tx": "Segundo o histórico do IBGE, Porto Barreiro originou-se do distrito de Porto Santana, criado pela lei municipal nº 19, de 31-11-1953, subordinado a Laranjeiras do Sul. O território foi elevado…"
+      "tx": "Segundo o histórico do IBGE, Porto Barreiro originou-se do distrito de Porto Santana, criado pela lei municipal nº 19, de 31-11-1953, subordinado a Laranjeiras do Sul. O território foi elevado…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Santos, Janayson Rodrigues dos. Agricultura familiar e políticas públicas: um estudo em municípios dos territórios da cidadania Cantuquiriguaçu Paranaense e Bacia Leiteira Alagoana (2020). UFFS.",
       "u": "https://rd.uffs.edu.br/handle/prefix/3914",
       "nc": false,
-      "tx": "A pesquisa analisou a relação entre agricultura familiar e políticas públicas (PRONAF, PNAE, PAA e Programa Bolsa Família) em oito municípios distribuídos entre a Bacia Leiteira Alagoana e o…"
+      "tx": "A pesquisa analisou a relação entre agricultura familiar e políticas públicas (PRONAF, PNAE, PAA e Programa Bolsa Família) em oito municípios distribuídos entre a Bacia Leiteira Alagoana e o…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Krajevski, Luis Claudio. A importância da UFFS/campus Laranjeiras do Sul (PR) e o desenvolvimento do território Cantuquiriguaçu (2018). UFFS.",
       "u": "https://rd.uffs.edu.br/handle/prefix/3722",
       "nc": false,
-      "tx": "O estudo analisa o Território Cantuquiriguaçu, incluído no Programa Territórios da Cidadania em 2009 por apresentar baixos indicadores de desenvolvimento no Paraná, e o papel do campus da UFFS…"
+      "tx": "O estudo analisa o Território Cantuquiriguaçu, incluído no Programa Territórios da Cidadania em 2009 por apresentar baixos indicadores de desenvolvimento no Paraná, e o papel do campus da UFFS…",
+      "tipo": "pesquisa",
+      "escopo": "regiao",
+      "pertinencia": "lugar"
     }
   ],
   "Pranchita": [
@@ -8982,6 +9107,16 @@
       "pertinencia": "lugar"
     },
     {
+      "pt": "Unidade Básica de Saúde — Marquinho (leitura de contexto, sem ponto no mapa)",
+      "cr": "Lucas Vinicius Oliveira Alves de Lara. Roda de conversa como estratégia terapêutica para tratamento da depressão na terceira idade (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/71017",
+      "nc": false,
+      "tx": "O plano de intervenção aplicado na comunidade de Marquinho (PR) investiga o diagnóstico e o acompanhamento de episódios depressivos e ansiedade generalizada em idosos atendidos na atenção…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
       "pt": "leitura de contexto (sem ponto no mapa)",
       "cr": "Liamar Bonatti Zorzanello; Márcia da Silva. O processo de emancipação político-administrativa como propulsor de justiça espacial: o caso de Goioxim e Marquinho no estado do Paraná (2016). UFSC.",
       "u": "https://periodicos.ufsc.br/index.php/geosul/article/view/2177-5230.2016v31n61p181",
@@ -10307,6 +10442,16 @@
       "cu": "Conteúdo sobre saberes tradicionais e práticas afro-indígenas em serviços públicos locais: utilizar apenas para leitura reflexiva, sem visitação livre."
     },
     {
+      "pt": "Atenção básica e prevenção em saúde — Foz do Jordão (leitura de contexto, sem ponto no mapa)",
+      "cr": "Nayara Pravato Maziero. Educação em saúde para prevenção de câncer colo uterino no município de Foz do Jordão-PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/70898",
+      "nc": false,
+      "tx": "O plano de intervenção baseado em pesquisa-ação promove ações de educação em saúde para prevenção e rastreio precoce do câncer do colo do útero no município de Foz do Jordão (PR). Em parceria…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
       "pt": "Antigo povoado de Vila Segredo (Foz do Jordão)",
       "cr": "IBGE. Histórico e formação administrativa de Foz do Jordão (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/fozdojordao.pdf",
@@ -10406,14 +10551,29 @@
       "cr": "IBGE. Histórico e formação administrativa de Pérola d'Oeste (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/peroladoeste.pdf",
       "nc": false,
-      "tx": "O documento do IBGE descreve Pérola d'Oeste como município situado entre três colinas, a 400 metros de altitude, marcado por ruas ajardinadas e pela vinda de colonizadores gaúchos e…"
+      "tx": "O documento do IBGE descreve Pérola d'Oeste como município situado entre três colinas, a 400 metros de altitude, marcado por ruas ajardinadas e pela vinda de colonizadores gaúchos e…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "Fragmentos de Floresta Estacional Semidecidual em Pérola d'Oeste",
       "cr": "Klauss, Adriano Rodrigo. Diversidade de Orchidaceae em fragmentos florestais no município de Pérola d'Oeste, Paraná, Brasil (2015). UFFS.",
       "u": "https://rd.uffs.edu.br/handle/prefix/2653",
       "nc": false,
-      "tx": "O estudo inventariou espécies da família Orchidaceae por meio de 17 excursões em 15 fragmentos de Floresta Estacional Semidecidual em Pérola d'Oeste, totalizando 87,1 hectares. As coletas em…"
+      "tx": "O estudo inventariou espécies da família Orchidaceae por meio de 17 excursões em 15 fragmentos de Floresta Estacional Semidecidual em Pérola d'Oeste, totalizando 87,1 hectares. As coletas em…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Secretaria Municipal de Saúde — Pérola d'Oeste (leitura de contexto, sem ponto no mapa)",
+      "cr": "Jannice Adriana Tomasi. Síndrome de Burnout: um estudo de caso com profissionais da secretaria de saúde no município de Pérola D'Oeste – PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Perícia Médica.",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/65480",
+      "nc": false,
+      "tx": "O estudo de caso avalia indícios da Síndrome de Burnout entre trabalhadores da Secretaria Municipal de Saúde de Pérola d'Oeste (PR), contextualizando o funcionamento local dos serviços e a…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Pinhal de São Bento": [
@@ -10463,7 +10623,9 @@
       "cr": "IBGE. Histórico e formação administrativa de Reserva do Iguaçu (PR). Instituto Brasileiro de Geografia e Estatística.",
       "u": "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/reservadoiguacu.pdf",
       "nc": false,
-      "tx": "O texto do IBGE vincula a formação de Reserva do Iguaçu aos antigos territórios e administrações de Pinhão e Guarapuava. A narrativa histórica registra conflitos entre povoadores e grupos…"
+      "tx": "O texto do IBGE vincula a formação de Reserva do Iguaçu aos antigos territórios e administrações de Pinhão e Guarapuava. A narrativa histórica registra conflitos entre povoadores e grupos…",
+      "tipo": "dado_oficial",
+      "escopo": "municipio"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -10471,7 +10633,20 @@
       "u": "https://bdtd.ibict.br/vufind/Record/UEPG-25_6d77c85b1fcd0989c52ae7140ff58fc2",
       "nc": false,
       "tx": "A pesquisa analisa a trajetória da Comunidade Quilombola Invernada Paiol de Telha, fundada em 1868 em Reserva do Iguaçu quando treze pessoas libertas tomaram posse das terras deixadas em…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar",
       "cu": "Uso exclusivo para leitura em sala de aula e estudo documental; sem indicação de visitação livre à comunidade quilombola."
+    },
+    {
+      "pt": "Comunidade rural Santa Luzia — Reserva do Iguaçu (leitura de contexto, sem ponto no mapa)",
+      "cr": "Matheus Ochiov. Dinâmica agrária da comunidade Santa Luzia, município de Reserva do Iguaçu-PR: perspectivas para permanência no campo (2020). Universidade Federal da Fronteira Sul (UFFS), campus Laranjeiras do Sul, Licenciatura em Educação do Campo.",
+      "u": "https://rd.uffs.edu.br/handle/prefix/4175",
+      "nc": false,
+      "tx": "O trabalho de conclusão de curso analisa a formação fundiária e a dinâmica agrária da comunidade rural Santa Luzia, em Reserva do Iguaçu (PR), combinando histórico regional do Centro-Sul…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
     }
   ],
   "Sulina": [
@@ -10490,6 +10665,16 @@
       "u": "https://repositorio.utfpr.edu.br/items/b9e8d6e2-53af-440e-ae37-0d8d396c4260",
       "nc": false,
       "tx": "O estudo avaliou a eficácia de suplementos prebióticos derivados de parede celular de leveduras na sobrevivência e no crescimento de tilápias-do-nilo (Oreochromis niloticus) como alternativa…",
+      "tipo": "pesquisa",
+      "escopo": "municipio",
+      "pertinencia": "lugar"
+    },
+    {
+      "pt": "Unidade Básica de Saúde Terezinha de Albuquerque — Sulina (leitura de contexto, sem ponto no mapa)",
+      "cr": "Bruna Rafaela de Jesus Vicario. Qualificação da atenção prestada a família e ao idoso fragilizado na UBS Terezinha Albuquerque em Sulina/PR (2019). Universidade Federal do Paraná (UFPR), Especialização em Atenção Básica (UNA-SUS).",
+      "u": "https://acervodigital.ufpr.br/xmlui/handle/1884/70338",
+      "nc": false,
+      "tx": "O projeto de intervenção busca qualificar o cuidado à pessoa idosa fragilizada e às famílias cuidadoras na área de abrangência da Unidade Básica de Saúde Terezinha de Albuquerque, em Sulina…",
       "tipo": "pesquisa",
       "escopo": "municipio",
       "pertinencia": "lugar"
