@@ -14,6 +14,7 @@ import {
 } from '../src/lib/segundoNivel.ts';
 import { classificarLinkRuim, detectarGeneroAdivinhado } from '../scripts/conferir-qualidade.mjs';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
+import { avaliarCsvAlarme } from '../scripts/alarme-lote.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -494,6 +495,50 @@ test('13c P2: selecionarPesquisaParaAula escolhe pesquisa pertinente ou usa rót
   assert.equal(sel2?.ehPesquisa, false);
   assert.equal(sel2?.rotulo, rotuloTipoObra('dado_oficial', 'pt'));
   assert.ok(!/Pesquisa para preparar a aula/i.test(sel2?.rotulo || ''));
+});
+
+test('Plano 17 (P17.9): alarme de lote exige 5 confere na 1ª rodada, dispara com 1 erro e exige 10 novas após devolução', () => {
+  const cab = 'tarefa,semente,cidade,titulo,fonte,veredito,rodada';
+  const cincoOk = [
+    cab,
+    'T2.7,1,C1,O1,https://a.edu/1,confere,1',
+    'T2.7,1,C2,O2,https://a.edu/2,confere,1',
+    'T2.7,1,C3,O3,https://a.edu/3,confere,1',
+    'T2.7,1,C4,O4,https://a.edu/4,confere,1',
+    'T2.7,1,C5,O5,https://a.edu/5,confere,1',
+  ].join('\n');
+  const r1 = avaliarCsvAlarme(cincoOk);
+  assert.equal(r1.ok, true);
+  assert.match(r1.motivo, /não marca o restante do lote como conferido/i);
+
+  const umErro = `${cincoOk}\nT2.7,1,C6,O6,https://a.edu/6,corrigir,1`;
+  const rErro = avaliarCsvAlarme(umErro);
+  assert.equal(rErro.ok, false);
+  assert.match(rErro.motivo, /10 fichas novas/);
+
+  const rodada2Com5 = [
+    cab,
+    'T2.7,2,C1,O1,https://a.edu/1,confere,2',
+    'T2.7,2,C2,O2,https://a.edu/2,confere,2',
+    'T2.7,2,C3,O3,https://a.edu/3,confere,2',
+    'T2.7,2,C4,O4,https://a.edu/4,confere,2',
+    'T2.7,2,C5,O5,https://a.edu/5,confere,2',
+  ].join('\n');
+  assert.equal(avaliarCsvAlarme(rodada2Com5).ok, false, 'Rodada 2 após devolução deve rejeitar apenas 5 fichas');
+
+  const rodada2Com10 = [
+    rodada2Com5,
+    'T2.7,2,C6,O6,https://a.edu/6,confere,2',
+    'T2.7,2,C7,O7,https://a.edu/7,confere,2',
+    'T2.7,2,C8,O8,https://a.edu/8,confere,2',
+    'T2.7,2,C9,O9,https://a.edu/9,confere,2',
+    'T2.7,2,C10,O10,https://a.edu/10,confere,2',
+  ].join('\n');
+  assert.equal(avaliarCsvAlarme(rodada2Com10).ok, true, 'Rodada 2 com 10 fichas distintas confere deve passar no alarme');
+
+  const wf = fs.readFileSync(path.join(root, '.github/workflows/leitura-claude.yml'), 'utf8');
+  assert.match(wf, /Alarme de lote/i, 'Workflow da Regra 25 deve usar o nome alarme de lote');
+  assert.doesNotMatch(wf, /port[aã]o|lote conferido/i, 'Workflow não deve chamar o alarme de portão nem de lote conferido');
 });
 
 
