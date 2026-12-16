@@ -31,6 +31,14 @@ import {
   rodapeInstitucionalHtml,
 } from './seo-jsonld.mjs';
 
+function linkSeguro(u) {
+  return (
+    typeof u === 'string' &&
+    /^https:\/\/[^/\s]/.test(u) &&
+    !/^https:\/\/(?:[^/]+\.)?parana\.pr\.gov\.br(?:\/|$)/i.test(u)
+  );
+}
+
 function cssHub() {
   const conteudo = readFileSync('src/styles/hub.css', 'utf8');
   const caminho = '/assets/hub-' + createHash('sha256').update(conteudo).digest('hex').slice(0, 12) + '.css';
@@ -195,11 +203,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const estudosPendentes = estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao');
     const renderItemPub = (it) => `<li>
               <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}</strong>
-              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
+              <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
             </li>`;
     const renderItemPend = (it) => `<li>
               <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''} (${it.s === 'conferir' ? 'em conferência' : 'complementar'})${it.nc ? ' · Uso não comercial' : ''}</strong>
-              <span>${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
+              <span>${h(it.cr)}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Referência ↗</a>` : ''}</span>
             </li>`;
     const extrasPub = estudosPublicaveis.slice(12);
     const extrasPend = estudosPendentes.slice(8);
@@ -230,7 +238,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <span class="hub-selo">${h(papelLabel)} · ${h(reg.nomeCurto)} · ${h(cid.territorio)}</span>
         <h1>${h(cid.nome)}, Paraná</h1>
         <p class="hub-lead">${h(cid.nome)} integra o <a href="${BASE}/eixo/${h(reg.id)}/">${h(reg.nome)}</a>. ${semLugar ? `A cidade entra no atlas gratuito da NCS pelas pesquisas: são ${estudos.length} referências catalogadas e ainda nenhum lugar no mapa.` : !temVisita ? `${locaisCidade.length === 1 ? 'Há 1 registro em modo leitura' : `São ${locaisCidade.length} registros em modo leitura`}${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS (sem pontos de acesso livre no mapa).` : `${locaisCidade.length === 1 ? 'Há 1 lugar registrado' : `São ${locaisCidade.length} lugares registrados`} (${locaisVisitaveis.length} no mapa)${estudos.length ? ` e ${estudos.length} referências catalogadas` : ''} no atlas gratuito da NCS.`}</p>
-        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${nreInfo?.url ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
+        <p class="hub-aviso" data-territorio-oficial><strong>Território turístico:</strong> <a href="${BASE}/territorio/${h(terrSlug)}/">${h(cid.territorio)}</a> (Secretaria de Turismo do Paraná, Decreto Estadual nº 10.256/2025).${nreNomeLimpo ? ` <span data-nre-cidade><strong>Núcleo Regional de Educação (NRE):</strong> ${linkSeguro(nreInfo?.url) ? `<a href="${h(nreInfo.url)}" target="_blank" rel="noopener noreferrer">NRE ${h(nreNomeLimpo)} ↗</a>` : `NRE ${h(nreNomeLimpo)}`} (SEED-PR).</span>` : ''}${noMapaTurismo ? ` <strong data-mapa-turismo>Integra o Mapa do Turismo Brasileiro 2026</strong> (<a href="https://www.mapa.turismo.gov.br/" target="_blank" rel="noopener noreferrer">Ministério do Turismo ↗</a>, conferido em 15/12/2026).` : ''}</p>
         <div class="hub-acoes">
           ${ibge ? `<a class="hub-btn" href="${BASE}/?cidade=${ibge}">Abrir ${h(cid.nome)} ${temVisita ? 'no mapa' : 'no atlas'}</a>` : `<a class="hub-btn" href="${BASE}/?mapa=1">Abrir mapa do Paraná</a>`}
           ${temVisita ? `<a class="hub-btn-sec" href="${BASE}/bussola/${h(slug)}/">Bússola saindo de ${h(cid.nome)}</a>` : ''}
@@ -255,7 +263,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Para levar a turma</h2>
         <ul class="hub-lista">
           ${lugarTurma ? `<li><strong>Lugar em destaque</strong><span><a href="${BASE}/lugar/${h(lugarTurma.id)}/">${h(lugarTurma.nome)}</a>${lugarTurma.modoLeitura ? ' (somente leitura e pesquisa)' : ''}</span></li>` : ''}
-          ${estudoTurma ? `<li data-estudo-turma data-estudo-turma-tipo="${h(estudoTurma.tipo || '')}"${estudoTurma.u ? ` data-estudo-turma-url="${h(estudoTurma.u)}"` : ''}><strong>${h(rotuloEstudoTurma)}</strong><span>${h(estudoTurma.cr)}${estudoTurma.u ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
+          ${estudoTurma ? `<li data-estudo-turma data-estudo-turma-tipo="${h(estudoTurma.tipo || '')}"${linkSeguro(estudoTurma.u) ? ` data-estudo-turma-url="${h(estudoTurma.u)}"` : ''}><strong>${h(rotuloEstudoTurma)}</strong><span>${h(estudoTurma.cr)}${linkSeguro(estudoTurma.u) ? ` <a href="${h(estudoTurma.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span></li>` : ''}
           ${perguntaTurma ? `<li><strong>Pergunta de estudo</strong><span>${h(perguntaTurma)}</span></li>` : ''}
         </ul>
       </section>` : ''}
@@ -276,7 +284,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Festas da cidade (${fc.length})</h2>
         <p>Festas fixas anuais com fonte oficial. Confira a data deste ano no site da prefeitura ou no <a href="https://www.turismo.pr.gov.br/calendario-eventos" target="_blank" rel="noopener noreferrer">calendário oficial da Secretaria de Turismo do Paraná ↗</a>.</p>
         <ul class="hub-lista">
-          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)} <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>${f.pesquisa?.u ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span></li>`).join('')}
+          ${fc.map(f => `<li><strong>${h(f.mes ? MESES_NOMES[f.mes] : 'Anual')} · ${h(f.nome)}</strong><span>${h(f.oQueCelebra)}${linkSeguro(f.fonte?.url) ? ` <a href="${h(f.fonte.url)}" target="_blank" rel="noopener noreferrer">${h(f.fonte.label)} ↗</a>` : ''}${linkSeguro(f.pesquisa?.u) ? ` · <a href="${h(f.pesquisa.u)}" target="_blank" rel="noopener noreferrer">Pesquisa: ${h(f.pesquisa.cr)} ↗</a>` : ''}${f.aviso ? `<span class="hub-festa-aviso">${h(f.aviso)}</span>` : ''}</span></li>`).join('')}
         </ul>
         <p class="hub-somente-tela"><a class="hub-btn-sec" href="${BASE}/festas/">Ver calendário estadual completo de festas →</a></p>
       </section>`;
@@ -360,7 +368,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <ul class="hub-lista">
           ${(rec.itens || []).map(it => `<li>
             <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.s !== 'pronto' ? ` (${it.s === 'conferir' ? 'em conferência' : 'complementar'})` : ''}${it.nc ? ' · Uso não comercial' : ''}</strong>
-            <span>${it.s === 'pronto' && it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.u ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
+            <span>${it.s === 'pronto' && it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
           </li>`).join('')}
         </ul>
       </section>`).join('') : ''}
@@ -735,14 +743,14 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <ul class="hub-lista">
           <li><strong>Preferências no seu navegador</strong><span>Alto contraste, tamanho de fonte, carimbos do Passaporte e estado do caderno escolar ficam salvos localmente em <code>localStorage</code>/<code>sessionStorage</code> do próprio aparelho e nunca são enviados a servidores.</span></li>
           <li><strong>Localização sob clique</strong><span>A função <em>Perto de mim</em> usa a API de geolocalização do navegador apenas quando você clica e calcula distâncias localmente no aparelho.</span></li>
-          <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap/OpenStreetMap) e as mídias abertas 360° (Wikimedia) só são requisitados quando você abre o recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
+          <li><strong>Serviços externos sob demanda</strong><span>O tradutor oficial VLibras, os mapas externos (OpenFreeMap, OpenStreetMap e visão de satélite Esri ArcGIS), as mídias abertas 360° (Wikimedia) e o envio voluntário por WhatsApp (<code>wa.me</code>) só são requisitados quando você abre ou clica no recurso correspondente — sem Google Fonts nem rastreadores de terceiros.</span></li>
           <li><strong>Proteção a crianças e adolescentes (ECA)</strong><span>Produções escolares, cartões-postais e sugestões de correção dispensam cadastro; orientamos nunca inserir nomes completos, contatos particulares ou imagens de menores.</span></li>
         </ul>
       </section>
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
         <ul class="hub-lista">
-          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${f.url ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
+          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${linkSeguro(f.url) ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
         </ul>
       </section>
       ${rodapeInstitucionalHtml()}
