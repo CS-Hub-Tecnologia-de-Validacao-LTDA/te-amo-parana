@@ -232,7 +232,7 @@ const sitemapInfo = gerarSitemaps({
   outDir: 'dist',
 });
 
-// 2. sitemap-imagens.xml — todas as 159 fotografias sob licença aberta ligadas às fichas canônicas /lugar/<id>/
+// 2. sitemap-imagens.xml — todas as fotografias do cadastro sob licença aberta ligadas às fichas canônicas /lugar/<id>/
 const fotosPorLugar = new Map();
 for (const f of fotos.values()) {
   if (!fotosPorLugar.has(f.espaco)) fotosPorLugar.set(f.espaco, []);
@@ -284,7 +284,7 @@ writeFileSync(
 - Calendário anual de festas fixas por cidade: ${dominio}/festas/
 - Quem ajuda (órgãos e espaços que confirmaram informações): ${dominio}/quem-ajuda/
 - Dados abertos (CSV e GeoJSON sob licença CC BY 4.0): ${dominio}/dados/
-- Versões internacionais (40 lugares prioritários e 14 rotas estaduais): ${dominio}/en/ e ${dominio}/es/
+- Versões internacionais (${atrativos.length} lugares e ${roteiros.length} rotas — mesmo atlas do português, com indicação de tradução pendente onde aplicável): ${dominio}/en/ e ${dominio}/es/
 - Agenda 2030 no Paraná (ODS 4, 8, 10, 11, 12, 15 e 17): ${dominio}/agenda-2030/
 - Sobre o atlas, ética territorial e governança NCS: ${dominio}/sobre/
 

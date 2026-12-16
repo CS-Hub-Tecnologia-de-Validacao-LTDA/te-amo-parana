@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { carregarTraducoes, gerarPaginasIdiomas, hashCamposTexto } from '../scripts/idiomas.mjs';
+import { formatarFonteFotos, resumirFotosPorOrigem } from '../src/lib/resumoFotos.ts';
 
 const PROIBIDAS_3_IDIOMAS =
   /\b(auditoria|auditad[oa]s?|certifica[çc][ãa]o\s+de\s+conformidade|assegura[çc][ãa]o\s+independente|verificad[oa]s?|cidade-dormit[óo]rio|audit|audited|auditing|compliance\s+certification|independent\s+assurance|verified|dormitory\s+town|bedroom\s+community|auditor[íi]a|certificaci[óo]n\s+de\s+conformidad|aseguramiento\s+independiente|ciudad\s+dormitorio)\b/i;
@@ -167,9 +168,18 @@ test('H7: gerarPaginasIdiomas gera EN/ES isolado com og:locale, título único e
         caminhosTraduzidos: new Set(['/', '/sobre/', `/lugar/${leituraReal.id}/`, `/passeios/${rotaComLeitura.id}/`]),
       },
     });
-    assert.equal(res.totalGeradas, 8);
+    const totalRotas = ler('roteiros').length;
+    assert.equal(res.totalGeradas, 2 * (2 + 1 + totalRotas));
 
-    for (const [lang, locale] of [['en', 'en_US'], ['es', 'es_ES']]) {
+    for (const [lang, locale, marcadorPendente] of [
+      ['en', 'en_US', 'translation pending'],
+      ['es', 'es_ES', 'traducción pendiente'],
+    ]) {
+      const homeHtml = readFileSync(path.join(tmp, lang, 'index.html'), 'utf8');
+      assert.ok(homeHtml.includes(marcadorPendente), `Marcador "${marcadorPendente}" ausente em /${lang}/`);
+      assert.ok(homeHtml.includes(`data-total-rotas="${totalRotas}"`), `Total de rotas ausente em /${lang}/`);
+      assert.ok(homeHtml.includes(`data-total-lugares="${atrativos.length}"`), `Total de lugares ausente em /${lang}/`);
+
       const lugarHtml = readFileSync(path.join(tmp, lang, 'lugar', leituraReal.id, 'index.html'), 'utf8');
       assert.ok(lugarHtml.includes(`property="og:locale" content="${locale}"`), `og:locale ${locale} ausente`);
       assert.ok(!lugarHtml.includes('"GeoCoordinates"'), `Regra 7: GeoCoordinates vazou em /${lang}/lugar/${leituraReal.id}/`);
@@ -183,8 +193,25 @@ test('H7: gerarPaginasIdiomas gera EN/ES isolado com og:locale, título único e
       );
       const titulo = rotaHtml.match(/<title>([^<]+)<\/title>/)?.[1] || '';
       assert.equal((titulo.match(/Te Amo Paraná/g) || []).length, 1, `Marca duplicada no título: ${titulo}`);
+
+      const rotaNaoTrad = ler('roteiros').find((r) => r.id !== rotaComLeitura.id);
+      const rotaPendHtml = readFileSync(path.join(tmp, lang, 'passeios', rotaNaoTrad.id, 'index.html'), 'utf8');
+      assert.ok(rotaPendHtml.includes(marcadorPendente), `Rota sem tradução /${lang}/passeios/${rotaNaoTrad.id}/ deve exibir "${marcadorPendente}"`);
     }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
+});
+
+test('P17.10: formatarFonteFotos conta exatamente o cadastro por origem e licença sem números escritos à mão', () => {
+  const fotos = JSON.parse(readFileSync('src/data/fotos.json', 'utf8')).fotos;
+  const resumo = resumirFotosPorOrigem(fotos);
+  assert.equal(resumo.total, fotos.length);
+  assert.equal(resumo.commons + resumo.outras, fotos.length);
+  const somaGrupos = resumo.grupos.reduce((s, g) => s + g.total, 0);
+  assert.equal(somaGrupos, fotos.length);
+  const fmt = formatarFonteFotos(fotos);
+  assert.ok(fmt.titulo.includes(`${fotos.length} fotografias WebP`));
+  assert.ok(fmt.descricao.includes(`${resumo.commons} do Wikimedia Commons`));
+  assert.ok(fmt.descricao.includes(`${resumo.outras} de outra origem`));
 });

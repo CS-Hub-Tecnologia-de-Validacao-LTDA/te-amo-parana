@@ -520,3 +520,139 @@ test('PR-L8: sequência 4+4 em /eixo/, ligação mútua Cidade ↔ Bússola em c
   assert.ok(rotaEn.includes('steamship Pery') && !rotaEn.includes('O vapor Pery foi lançado'), 'Parada EN deve estar traduzida');
   assert.ok(rotaEs.includes('El vapor Pery fue botado') && !rotaEs.includes('O vapor Pery foi lançado'), 'Parada ES deve estar traduzida');
 });
+
+test('P17.10: totais da capa PT batem com EN e ES, 26 rotas em 3 idiomas, fotos com total único, Agenda 2030 sem "com a NCS" e Peabiru 97 (AEN 23/06/2025)', () => {
+  const roteiros = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
+  const eixos = JSON.parse(readFileSync('src/data/eixos-escola.json', 'utf8'));
+  const ptCapa = readFileSync('dist/index.html', 'utf8');
+  const ptMetaDesc = /<meta\s+name="description"\s+content="([^"]*)"/.exec(ptCapa)?.[1] || '';
+
+  const principais = redeParana.resumo.cidades;
+  const regionais = redeParana.resumo.cidadesRegionais || 0;
+  const totalCidades = redeParana.cidades.length;
+  const cidadesMapa = redeParana.resumo.cidadesNoMapa;
+  const totalLugares = atrativos.length;
+  const totalRotas = roteiros.length;
+  const totalFotos = fotos.length;
+  const totalObras = eixos.resumoContagens.obras;
+  const totalPesquisas = eixos.resumoContagens.porTipo?.pesquisa ?? 0;
+
+  // 1. Extrai números da capa PT e exige paridade exata nas capas e /sobre/ em EN e ES
+  const extrairNumero = (txt, re, rotulo) => {
+    const m = re.exec(txt);
+    assert.ok(m, `Número ${rotulo} não encontrado em: ${txt}`);
+    return Number(m[1].replace(/[.,]/g, ''));
+  };
+  const ptTotais = {
+    principais: extrairNumero(ptMetaDesc, /(\d[\d.,]*)\s+cidades\s+\(\+/, 'principais PT'),
+    regionais: extrairNumero(ptMetaDesc, /\+(\d[\d.,]*)\s+reg\./, 'regionais PT'),
+    lugares: extrairNumero(ptMetaDesc, /(\d[\d.,]*)\s+lugares\s+em/, 'lugares PT'),
+    cidadesMapa: extrairNumero(ptMetaDesc, /lugares\s+em\s+(\d[\d.,]*)\s+cidades/, 'cidadesMapa PT'),
+    fotos: extrairNumero(ptMetaDesc, /\((\d[\d.,]*)\s+fotos/, 'fotos PT'),
+    rotas: extrairNumero(ptMetaDesc, /(\d[\d.,]*)\s+rotas/, 'rotas PT'),
+    obras: extrairNumero(ptMetaDesc, /(\d[\d.,]*)\s+refer[êe]ncias/, 'obras PT'),
+  };
+  assert.deepEqual(ptTotais, {
+    principais,
+    regionais,
+    lugares: totalLugares,
+    cidadesMapa,
+    fotos: totalFotos,
+    rotas: totalRotas,
+    obras: totalObras,
+  });
+
+  for (const [lang, marcadorPendente, loc] of [
+    ['en', 'translation pending', 'en-US'],
+    ['es', 'traducción pendiente', 'es-ES'],
+  ]) {
+    const capaLang = readFileSync(`dist/${lang}/index.html`, 'utf8');
+    const sobreLang = readFileSync(`dist/${lang}/sobre/index.html`, 'utf8');
+    const metaLang = /<meta\s+name="description"\s+content="([^"]*)"/.exec(capaLang)?.[1] || '';
+
+    const langTotais = {
+      principais: extrairNumero(metaLang, /(\d[\d.,]*)\s+(?:cities|ciudades)\s+\(\+/, `principais ${lang}`),
+      regionais: extrairNumero(metaLang, /\+(\d[\d.,]*)\s+reg\./, `regionais ${lang}`),
+      lugares: extrairNumero(metaLang, /(\d[\d.,]*)\s+(?:places|lugares)\s+(?:in|en)/, `lugares ${lang}`),
+      cidadesMapa: extrairNumero(metaLang, /(?:places|lugares)\s+(?:in|en)\s+(\d[\d.,]*)\s+(?:cities|ciudades)/, `cidadesMapa ${lang}`),
+      fotos: extrairNumero(metaLang, /\((\d[\d.,]*)\s+(?:photos|fotos)/, `fotos ${lang}`),
+      rotas: extrairNumero(metaLang, /(\d[\d.,]*)\s+(?:routes|rutas)/, `rotas ${lang}`),
+      obras: extrairNumero(metaLang, /(\d[\d.,]*)\s+(?:references|referencias)/, `obras ${lang}`),
+    };
+    assert.deepEqual(langTotais, ptTotais, `Totais da capa /${lang}/ divergem da capa PT`);
+
+    // Verifica todos os números também nos textos visíveis de /{lang}/ e /{lang}/sobre/
+    for (const [nome, val] of [
+      ['totalCidades', totalCidades],
+      ['lugares', totalLugares],
+      ['rotas', totalRotas],
+      ['fotos', totalFotos],
+      ['obras', totalObras],
+      ['pesquisas', totalPesquisas],
+    ]) {
+      const fmtVal = Number(val).toLocaleString(loc);
+      assert.ok(capaLang.includes(fmtVal), `/${lang}/ não exibe ${nome}=${fmtVal}`);
+      assert.ok(sobreLang.includes(fmtVal), `/${lang}/sobre/ não exibe ${nome}=${fmtVal}`);
+    }
+
+    // Todas as 26 rotas listadas e geradas em /{lang}/passeios/<id>/
+    assert.ok(capaLang.includes(marcadorPendente), `/${lang}/ deve exibir "${marcadorPendente}" para itens ainda em português`);
+    for (const r of roteiros) {
+      assert.ok(capaLang.includes(`/${lang}/passeios/${r.id}/`), `Rota ${r.id} ausente na capa /${lang}/`);
+      assert.ok(existsSync(`dist/${lang}/passeios/${r.id}/index.html`), `Página /${lang}/passeios/${r.id}/ ausente`);
+    }
+    // Todos os 335 lugares presentes na capa /{lang}/ (traduzidos ou pendentes)
+    for (const a of atrativos) {
+      assert.ok(
+        capaLang.includes(`/${lang}/lugar/${a.id}/`) || capaLang.includes(`/lugar/${a.id}/`),
+        `Lugar ${a.id} ausente na capa /${lang}/`,
+      );
+    }
+  }
+
+  // 2. Agenda 2030 (Regra 12): zero "com a NCS", selo "Relato de impacto da NCS"
+  const agenda = readFileSync('dist/agenda-2030/index.html', 'utf8');
+  assert.ok(agenda.includes('Relato de impacto da NCS'), 'Selo de /agenda-2030/ deve dizer "Relato de impacto da NCS"');
+  assert.ok(
+    agenda.includes(`${principais} cidades com pesquisa própria e ${regionais} cobertas por estudos regionais no acervo`),
+    'Descrição de /agenda-2030/ deve usar a formulação neutra sem "com a NCS"',
+  );
+
+  // 3. Fotos em /sobre/: um só total + origem + licenças
+  const sobrePt = readFileSync('dist/sobre/index.html', 'utf8');
+  assert.ok(sobrePt.includes(`data-acervo-fotos`), 'Bloco dinâmico de acervo fotográfico ausente em /sobre/');
+  assert.ok(sobrePt.includes(`${totalFotos} fotografias WebP`), 'Total dinâmico de fotos ausente no item de fontes de /sobre/');
+  assert.ok(sobrePt.includes('do Wikimedia Commons') && sobrePt.includes('de outra origem'), 'Discriminação de origem das fotos ausente em /sobre/');
+
+  // 4. Peabiru 97 (AEN, 23/06/2025) preservando "84 municípios no Decreto 8.025/2024"
+  const pbrHtml = readFileSync('dist/lugar/pbr-marco-peabiru/index.html', 'utf8');
+  assert.ok(pbrHtml.includes('84') && pbrHtml.includes('97') && pbrHtml.includes('23/06/2025'), 'Ficha pbr-marco-peabiru deve citar 84 (Decreto) e 97 (AEN, 23/06/2025)');
+  assert.ok(sobrePt.includes('97') && sobrePt.includes('23/06/2025'), '/sobre/ deve citar adesão de 97 municípios (AEN, 23/06/2025)');
+
+  // 5. Varredura global em dist/**/*.html e dist/llms*.txt (aceite P17.10)
+  const PROIBIDOS_P17_10 = [
+    ['com a NCS', /\bcom\s+a\s+NCS\b/i],
+    ['Impacto Estadual NCS', /Impacto\s+Estadual\s+NCS/i],
+    ['40 priority', /\b40\s+priority\b/i],
+    ['14 statewide', /\b14\s+statewide\b/i],
+    ['40 lugares priorit', /\b40\s+lugares\s+priorit/i],
+    ['14 rutas estat', /\b14\s+rutas\s+estat/i],
+    ['159 fotografias', /\b159\s+fotografias\b/i],
+    ['Peabiru 92', /peabiru[^\n<]{0,220}\b92\b|\b92\b[^\n<]{0,220}peabiru|8\.025\/2024[^\n<]{0,140}\b92\b/i],
+  ];
+  const checarConteudo = (caminho, txt) => {
+    for (const [nome, re] of PROIBIDOS_P17_10) {
+      assert.doesNotMatch(txt, re, `P17.10 violado (${nome}) em ${caminho}`);
+    }
+  };
+  const walkDist = (dir) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const full = `${dir}/${e.name}`;
+      if (e.isDirectory()) walkDist(full);
+      else if (e.name.endsWith('.html')) checarConteudo(full, readFileSync(full, 'utf8'));
+    }
+  };
+  walkDist('dist');
+  checarConteudo('dist/llms.txt', readFileSync('dist/llms.txt', 'utf8'));
+  checarConteudo('dist/llms-full.txt', readFileSync('dist/llms-full.txt', 'utf8'));
+});
