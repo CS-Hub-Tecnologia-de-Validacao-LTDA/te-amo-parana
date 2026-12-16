@@ -4594,9 +4594,12 @@
   "itp-balneario-jacutinga": {
     "porQueVisitar": "A praia existe por causa do lago formado pela usina. É um bom lugar para conversar sobre o que o lago trouxe e o que ele cobriu, tema das pesquisas de Fabiane Moser e de Nádia Moccelin.",
     "voceSabia": "Segundo o portal Viaje Paraná, o prato típico da cidade, o dourado no carrossel, é um peixe assado numa churrasqueira em forma de carrossel, e a receita foi criada por um morador local.",
-    "dicaPratica": "Leve protetor solar, água e saco para o lixo; atividades na água só com adultos responsáveis e em área de banho sinalizada.",
-    "situacaoConferencia": "Fonte única: portal Viaje Paraná. Não foi conferido se a entrada é gratuita, se há salva-vidas ou se o banho está liberado; tudo isso precisa de confirmação oficial. Ponto no mapa pelo OpenStreetMap (node/2547272875).",
+    "dicaPratica": "Para grupos escolares, a Prefeitura recomenda combinar a visita antes com a Secretaria Municipal de Turismo e Lazer. Leve protetor solar, água e saco para o lixo; atividades na água só com adultos responsáveis e em área de banho sinalizada.",
+    "situacaoConferencia": "Abertura o ano todo, visita de turmas e acessibilidade confirmadas pela Prefeitura de Itaipulândia por e-mail em 16/12/2026. A resposta não informou horários, cobrança de entrada, salva-vidas nem condições de banho. Ponto no mapa pelo OpenStreetMap (node/2547272875).",
     "fontes": [
+      {
+        "label": "Prefeitura de Itaipulândia, Secretaria Municipal de Turismo e Lazer: resposta por e-mail ao projeto Te Amo Paraná (16/12/2026)."
+      },
       {
         "label": "Fabiane Moser. Linguagem e identidade em Itaipulândia: antes e depois de Itaipu (2013). Universidade Estadual do Oeste do Paraná (UNIOESTE), Programa de Pós-Graduação Stricto Sensu em Letras, Linguagem e Sociedade, dissertação de mestrado.",
         "url": "https://bdtd.ibict.br/vufind/Record/UNIOESTE-1_f53ac2d71662f50afabd4bf6ca984424"
@@ -4610,15 +4613,28 @@
         "url": "https://www.viajeparana.com/print/pdf/node/11293"
       }
     ],
-    "conferidoEm": "2026-12-14",
-    "conferidoRef": "PR #37"
+    "conferidoEm": "2026-12-16",
+    "acessibilidade": {
+      "observacao": "Segundo a Prefeitura, o balneário tem rampas de acesso, circulação para pessoas com mobilidade reduzida e banheiros adaptados.",
+      "fonte": "Prefeitura de Itaipulândia (Secretaria de Turismo e Lazer, e-mail)",
+      "data": "2026-12-16"
+    },
+    "acessibilidadeFonte": "Prefeitura de Itaipulândia, Secretaria de Turismo e Lazer, e-mail de 16/12/2026",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Itaipulândia (Secretaria Municipal de Turismo e Lazer)",
+      "data": "2026-12-16",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "itp-monumento-aparecida": {
     "porQueVisitar": "O monumento lembra a origem do nome antigo do povoado, Aparecidinha, ligado à imagem de Nossa Senhora Aparecida trazida pelo fundador, segundo o portal Viaje Paraná. A pesquisa de Nádia Moccelin conta, com fotos e lembranças de pioneiros, como Aparecidinha d'Oeste virou Itaipulândia.",
     "voceSabia": "Segundo o portal Viaje Paraná, no feriado de 12 de outubro o monumento recebe cerca de 7 mil visitantes.",
-    "dicaPratica": "Evite o feriado de 12 de outubro se quiser um passeio tranquilo com a turma.",
-    "situacaoConferencia": "Fonte única: portal Viaje Paraná. O portal chama o monumento de o maior da América Latina feito em concreto; isso não foi conferido em outra fonte e não entra no texto. Horários e acesso ao interior precisam de confirmação oficial. Ponto no mapa pelo OpenStreetMap (node/2537360960).",
+    "dicaPratica": "Evite o feriado de 12 de outubro e o período das novenas se quiser um passeio tranquilo com a turma. Para grupos escolares, a Prefeitura recomenda agendar antes com a Secretaria Municipal de Turismo e Lazer. Atrás do monumento fica o Balanço da Fé, outro ponto de visita, segundo a Prefeitura.",
+    "situacaoConferencia": "Abertura o ano todo, visita de turmas e acessibilidade confirmadas pela Prefeitura de Itaipulândia por e-mail em 16/12/2026. A resposta não informou horários nem se o interior pode ser visitado. O portal Viaje Paraná chama o monumento de o maior da América Latina feito em concreto; isso não foi conferido em outra fonte e não entra no texto. Ponto no mapa pelo OpenStreetMap (node/2537360960).",
     "fontes": [
+      {
+        "label": "Prefeitura de Itaipulândia, Secretaria Municipal de Turismo e Lazer: resposta por e-mail ao projeto Te Amo Paraná (16/12/2026)."
+      },
       {
         "label": "Nádia Moccelin. Lembranças pioneiras: da transformação de Aparecidinha d'Oeste em Itaipulândia (2018). Universidade Estadual de Londrina (UEL), Programa de Pós-Graduação em Comunicação, dissertação de mestrado.",
         "url": "https://repositorio.uel.br/bitstreams/434788d1-b3db-4d2d-beba-b5715b1a95d1/download"
@@ -4628,8 +4644,18 @@
         "url": "https://www.viajeparana.com/print/pdf/node/11293"
       }
     ],
-    "conferidoEm": "2026-12-14",
-    "conferidoRef": "PR #37"
+    "conferidoEm": "2026-12-16",
+    "acessibilidade": {
+      "observacao": "Segundo a Prefeitura, o espaço tem rampas e áreas de circulação acessíveis para pessoas com mobilidade reduzida. A resposta não informou se há banheiro adaptado.",
+      "fonte": "Prefeitura de Itaipulândia (Secretaria de Turismo e Lazer, e-mail)",
+      "data": "2026-12-16"
+    },
+    "acessibilidadeFonte": "Prefeitura de Itaipulândia, Secretaria de Turismo e Lazer, e-mail de 16/12/2026",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Itaipulândia (Secretaria Municipal de Turismo e Lazer)",
+      "data": "2026-12-16",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "mdn-morro-da-salete": {
     "porQueVisitar": "Do alto dá para ver a paisagem do município e conversar sobre como a cidade cresceu. É também um exemplo de devoção religiosa ligada às famílias que colonizaram a região.",
