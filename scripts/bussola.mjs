@@ -184,7 +184,7 @@ export async function bussola(ctx, lista, gravuras) {
     return `<article data-alvo="${t.id}" data-graus="${rumo ?? ''}">
       <figure>
         <a href="${BASE}/lugar/${t.id}/" aria-label="Conhecer ${h(t.a.nome)}">
-          <img ${i === 0 ? 'fetchpriority="high"' : ''} src="${f ? BASE + '/' + h(f.arquivo) : gravuras.get(t.a.categoria)}" alt="${f ? h(altFoto(f, t.a)) : ''}">
+          <img ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} src="${f ? BASE + '/' + h(f.arquivo) : gravuras.get(t.a.categoria)}" width="${f ? f.largura : 1200}" height="${f ? f.altura : 800}" alt="${f ? h(altFoto(f, t.a)) : ''}">
         </a><figcaption>${credito(f)}</figcaption>
       </figure>
       <div class="bs-local">

@@ -131,14 +131,12 @@ function carregarTrabalhosEmSegundoPlano(dados: IndiceBuscaPayload): void {
 
 async function carregarIndice(): Promise<IndiceBuscaPayload> {
   if (cacheIndice) {
-    carregarTrabalhosEmSegundoPlano(cacheIndice);
     return cacheIndice;
   }
   if (!promessaIndice) {
     promessaIndice = fetchJsonComTimeout<IndiceBuscaPayload>(`${BASE}/busca.json`)
       .then((dados) => {
         cacheIndice = dados;
-        carregarTrabalhosEmSegundoPlano(dados);
         return dados;
       })
       .catch((err) => {
@@ -249,6 +247,9 @@ export function montarBuscaGlobal(): void {
     }
 
     if (seq !== renderSeq || input.value.trim() !== q) return;
+    if (q.length >= 3 && indice.particionado) {
+      carregarTrabalhosEmSegundoPlano(indice);
+    }
 
     const noMapa = estaNoMapa();
     const { total, grupos } = buscarNoIndice(indice.itens, q, 5);

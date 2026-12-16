@@ -242,6 +242,13 @@ test('100% das 171 fotos e 171 miniaturas existem em disco, possuem TASL limpo, 
     }
   }
 
+  // Variantes responsivas (srcset) usadas diretamente na capa (index.html)
+  const htmlCapa = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const m of htmlCapa.matchAll(/\/fotos\/([\w.-]+\.webp)/g)) {
+    assert.ok(fs.existsSync(path.join(root, 'public/fotos', m[1])), `Variante da capa ausente em disco: ${m[1]}`);
+    arquivosReferenciados.add(m[1]);
+  }
+
   for (const entry of fs.readdirSync(path.join(root, 'public/fotos'), { withFileTypes: true })) {
     if (entry.isDirectory()) continue;
     assert.ok(arquivosReferenciados.has(entry.name), `Arquivo órfão em public/fotos/: ${entry.name}`);

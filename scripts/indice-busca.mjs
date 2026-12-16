@@ -7,7 +7,7 @@ import { BASE } from './seo-jsonld.mjs';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
 
-export const LIMITE_GZIP_BYTES = 280 * 1024;
+export const LIMITE_GZIP_BYTES = 120 * 1024;
 
 export function normalizarTermo(s) {
   return String(s || '')

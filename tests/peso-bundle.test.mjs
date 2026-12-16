@@ -1,6 +1,7 @@
 // Testes pós-build da Frente 10: peso de bundles/JSON (<= 300 KB gz), zero MapLibre em SSG, width/height em imagens e JSON-LD em 10 páginas.
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import test from 'node:test';
 
@@ -27,9 +28,13 @@ test('Frente 10 (passos 2 e 5): arquivos JS/JSON carregados na página inicial f
   const atrGz = gzipSync(readFileSync(`dist/assets/${chunkAtrativos}`)).length;
   assert.ok(atrGz <= LIMITE_INICIAL_GZ, `catalogo-atrativos passou de 300 KB gz (${(atrGz / 1024).toFixed(1)} KB)`);
 
-  // Índice de busca dist/busca.json abaixo de 300 KB gz
+  // Índice de busca dist/busca.json particionado abaixo de 120 KB gz + busca-trabalhos.json abaixo de 300 KB gz
   const buscaGz = gzipSync(readFileSync('dist/busca.json')).length;
-  assert.ok(buscaGz <= LIMITE_INICIAL_GZ, `dist/busca.json passou de 300 KB gz (${(buscaGz / 1024).toFixed(1)} KB)`);
+  assert.ok(buscaGz <= 120 * 1024, `dist/busca.json passou de 120 KB gz (${(buscaGz / 1024).toFixed(1)} KB)`);
+  if (existsSync('dist/busca-trabalhos.json')) {
+    const trabGz = gzipSync(readFileSync('dist/busca-trabalhos.json')).length;
+    assert.ok(trabGz <= LIMITE_INICIAL_GZ, `dist/busca-trabalhos.json passou de 300 KB gz (${(trabGz / 1024).toFixed(1)} KB)`);
+  }
 });
 
 test('Frente 10 (passo 4): MapLibre nunca é carregado ou pré-carregado na capa nem em páginas SSG', () => {
@@ -98,4 +103,31 @@ test('Frente 10 (passos 3, 6, 7, 8, 10 e 11): validação de 10 páginas (imagen
   const foz = readFileSync('dist/lugar/foz-cataratas-iguacu/index.html', 'utf8');
   assert.ok(foz.includes('data-conferido-em'), 'Bloco conferidoEm ausente em /lugar/foz-cataratas-iguacu/');
   assert.ok(foz.includes('data-rotas-lugar'), 'Ligações para rotas ausentes em /lugar/foz-cataratas-iguacu/');
+});
+
+test('Lapidação PR-L6: 100% das <img> em todo dist/**/*.html declaram width e height explícitos (zero CLS)', () => {
+  const semDimensao = [];
+  let totalHtml = 0;
+  let totalImgs = 0;
+  const visitar = (dir) => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      const p = join(dir, ent.name);
+      if (ent.isDirectory()) {
+        visitar(p);
+      } else if (ent.isFile() && ent.name.endsWith('.html')) {
+        totalHtml++;
+        const html = readFileSync(p, 'utf8');
+        for (const m of html.matchAll(/<img\b([^>]*)>/gi)) {
+          totalImgs++;
+          if (!/\bwidth\s*=/i.test(m[1]) || !/\bheight\s*=/i.test(m[1])) {
+            semDimensao.push(`${p}: ${m[0].slice(0, 100)}`);
+          }
+        }
+      }
+    }
+  };
+  visitar('dist');
+  assert.ok(totalHtml >= 1000, `Esperadas >= 1000 páginas HTML em dist/, encontradas ${totalHtml}`);
+  assert.ok(totalImgs >= 1000, `Esperadas >= 1000 tags <img> em dist/, encontradas ${totalImgs}`);
+  assert.equal(semDimensao.length, 0, `Encontradas ${semDimensao.length} <img> sem width/height:\n${semDimensao.slice(0, 10).join('\n')}`);
 });

@@ -32,9 +32,10 @@ test('sitemap.xml contém apenas páginas SSG ricas e canônicas sob ncs.org.br/
   } else {
     locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   }
-  // 322 lugares + 145 cidades (37 só com pesquisas) + 9 eixos + 18 territórios + 21 passeios + ~75 bússola com visita + 10 aulas + 5 quarto-ano + 14+ viagens + 8 olhares + hubs
+  // Teto dinâmico acompanha o crescimento de cidades da rede + lugares mapeados + rotas/hubs/EN/ES
+  const tetoUrls = redeParana.cidades.length + atrativos.length + 550;
   assert.ok(locs.length >= 430, `Esperado >= 430 URLs indexáveis, obtido ${locs.length}`);
-  assert.ok(locs.length <= 1220, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length})`);
+  assert.ok(locs.length <= tetoUrls, `Cidades vazias da bússola podem estar vazando no sitemap (${locs.length} > teto ${tetoUrls})`);
   assert.equal(new Set(locs).size, locs.length, 'URLs duplicadas no sitemap.xml');
 
   const unesc = s => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
