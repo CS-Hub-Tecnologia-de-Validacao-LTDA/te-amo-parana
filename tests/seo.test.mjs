@@ -9,6 +9,7 @@ import {
 } from '../src/lib/segundoNivel.ts';
 import { descricaoCapaCurta } from '../scripts/seo-jsonld.mjs';
 import { onRequest as middlewareOnRequest } from '../functions/_middleware.js';
+import { CIDADES_EM_PESQUISA_SLUGS } from '../functions/cidades-em-pesquisa-slugs.js';
 import { cidadeSlug } from '../scripts/bussola.mjs';
 import { parseCsvLine } from '../scripts/conferir-links.mjs';
 import { normalizarUrlConf } from '../scripts/sincronizar-conf.mjs';
@@ -684,10 +685,15 @@ test('P18.3: leituraAprofundada aparece como "Para professores e ensino médio" 
   assert.ok(!cwbEs.includes('data-leitura-aprofundada'), '/es/lugar/cwb-jardim-botanico/ sem leituraAprofundada não deve renderizar seção aprofundada');
 });
 
-test('P18.2: /cidades-em-pesquisa/ sem jargão de processo, 301 em dist/_redirects para 100% das cidades fora e 0 vínculo sem decisão nas 3 listas', () => {
+test('P18.2: /cidades-em-pesquisa/ sem jargão de processo, 301 em dist/_redirects (<= 100 linhas) + middleware para 100% das cidades fora e 0 vínculo sem decisão', async () => {
   assert.ok(existsSync('dist/cidades-em-pesquisa/index.html'), 'Página /cidades-em-pesquisa/ ausente em dist/');
   const html = readFileSync('dist/cidades-em-pesquisa/index.html', 'utf8');
   const redirects = readFileSync('dist/_redirects', 'utf8');
+  const linhasRedirects = redirects.replace(/\r/g, '').split('\n').filter((l) => l.trim() && !l.trim().startsWith('#'));
+  assert.ok(
+    linhasRedirects.length <= 100,
+    `Cloudflare Pages _redirects ignora regras acima da linha 100 (atual: ${linhasRedirects.length})`,
+  );
 
   // Regra 9 e sem promessa de data na página pública
   for (const [rotulo, re] of [
@@ -712,12 +718,28 @@ test('P18.2: /cidades-em-pesquisa/ sem jargão de processo, 301 em dist/_redirec
     const slug = cidadeSlug(mun);
     assert.ok(!naRedeSlugs.has(slug), `Município em sem-pesquisa-suficiente.csv não pode estar na rede: ${mun}`);
     assert.ok(html.includes(`id="${slug}"`), `Município ausente em /cidades-em-pesquisa/: ${mun} (#${slug})`);
+    assert.ok(CIDADES_EM_PESQUISA_SLUGS.has(slug), `Slug ausente em functions/cidades-em-pesquisa-slugs.js: ${slug}`);
     assert.ok(
-      redirects.includes(`/cidade/${slug} /te-amo-parana/cidades-em-pesquisa/#${slug} 301`) &&
-        redirects.includes(`/cidade/${slug}/ /te-amo-parana/cidades-em-pesquisa/#${slug} 301`),
+      redirects.includes(`/cidade/${slug}/ /te-amo-parana/cidades-em-pesquisa/#${slug} 301`),
       `Redirecionamento 301 ausente em dist/_redirects para /cidade/${slug}/`,
     );
   }
+
+  // Middleware responde 301 com e sem barra final para cidades fora da rede e preserva cidades válidas (Curitiba)
+  for (const caminho of ['/cidade/sulina', '/cidade/sulina/', '/cidade/terra-rica', '/cidade/terra-rica/']) {
+    const slugEsp = caminho.includes('sulina') ? 'sulina' : 'terra-rica';
+    const resp = await middlewareOnRequest({
+      request: new Request(`https://ncs.org.br${caminho}`),
+      next: async () => new Response('ok', { status: 200 }),
+    });
+    assert.equal(resp.status, 301, `Middleware deve retornar 301 para ${caminho}`);
+    assert.equal(resp.headers.get('location'), `/te-amo-parana/cidades-em-pesquisa/#${slugEsp}`);
+  }
+  const respCuritiba = await middlewareOnRequest({
+    request: new Request('https://ncs.org.br/cidade/curitiba/'),
+    next: async () => new Response('ok', { status: 200 }),
+  });
+  assert.equal(respCuritiba.status, 200, 'Middleware não pode redirecionar cidade ativa da rede');
 
   // Cidades com lugares no mapa que saíram da rede ligam direto a /cidades-em-pesquisa/#<slug>
   const lugaresForaRede = atrativos.filter((a) => !naRedeSlugs.has(cidadeSlug(a.cidade)));
