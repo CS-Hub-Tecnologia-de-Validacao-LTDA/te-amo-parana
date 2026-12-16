@@ -1,6 +1,6 @@
 # Roteiro curto · Leitura humana independente (60 fichas)
 
-Obrigado por apoiar a conferência independente do **Te Amo Paraná** (`https://ncs.org.br/te-amo-parana/`). Este roteiro orienta a leitura na fonte original das 60 fichas da planilha [amostra-60-fichas.csv](amostra-60-fichas.csv). O formato das colunas é idêntico ao da [Regra 25](../planejamento/modelos/leitura-claude.md) para que a concordância entre revisões possa ser medida com transparência.
+Obrigado por apoiar a conferência independente do **Te Amo Paraná** (`https://ncs.org.br/te-amo-parana/`). Este roteiro orienta a leitura na fonte original das 60 fichas da planilha [amostra-60-fichas.csv](amostra-60-fichas.csv). Quem preferir ler fora do GitHub ou imprimir pode usar diretamente [caderno.html](caderno.html) (Ctrl+P / Salvar como PDF, 1 ficha por página A4) ou [caderno.md](caderno.md). O formato das colunas é idêntico ao da [Regra 25](../planejamento/modelos/leitura-claude.md) para que a concordância entre revisões possa ser medida com transparência.
 
 ---
 
@@ -19,7 +19,7 @@ Obrigado por apoiar a conferência independente do **Te Amo Paraná** (`https://
 | `autoria` | Todas as pessoas autoras aparecem no `credito_site` na ordem da fonte (não só o primeiro autor, nem nome de órgão no lugar de pessoas)? | `ok` ou descrever o que falta/diverge |
 | `ano` | O ano no crédito corresponde ao ano real de defesa ou publicação (e não à data de migração do repositório)? | `ok` ou informar o ano certo |
 | `instituicao` | A universidade, revista ou órgão indicado no crédito corresponde à fonte? | `ok` ou informar a instituição certa |
-| `pertinencia` | Classificação de escopo e pertinência: `lugar` (estuda a cidade ou sua população/território), `regiao` (estuda a região que inclui a cidade), `coleta` (a cidade é apenas ponto de amostragem/ensaio sem tratar do lugar) ou `tema` (estudo geral). | `lugar`, `regiao`, `coleta` ou `tema` (e sinalizar se diverge de `pertinencia_site`) |
+| `pertinencia` | Classificação pela régua D13: `lugar` (descreve o município — território, história, população, economia, ambiente, escolas ou serviços — e conclui sobre ele), `regiao` (estuda dois ou mais municípios juntos), `coleta` (amostra de serviço ou propriedade — UBS, turma, sítio, área de descarte, ponto de coleta — com conclusão geral) ou `tema` (estudo geral). Na dúvida, fica a escolha que afirma menos (`coleta` ou `regiao`). | `lugar`, `regiao`, `coleta` ou `tema` (e sinalizar se diverge de `pertinencia_site`) |
 | `resumo` | O `resumo_site` (`tx`) afirma apenas o que a obra efetivamente sustenta, sem inventar números, datas ou conclusões e sem adivinhar gênero de quem escreveu? | `ok` ou citar o trecho sem amparo na fonte |
 | `leitura_cidade` | A `leitura_cidade_site` (quando cita esta obra) respeita o conteúdo da fonte e nomeia coautores (todos para 2–4 autores; ou "e coautores"/"e equipe" para 5+)? | `ok` (ou `nao_cita` se a leitura usa outras obras da cidade) ou apontar a frase a corrigir |
 

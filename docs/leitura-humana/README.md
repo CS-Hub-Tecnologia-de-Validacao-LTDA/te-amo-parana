@@ -7,6 +7,7 @@ Este diretório reúne o pacote de leitura humana independente previsto no [Plan
 ## Arquivos
 
 - [roteiro-leitura-humana.md](roteiro-leitura-humana.md) — roteiro curto de conferência na fonte original, com os mesmos campos da Regra 25 para permitir cálculo de concordância entre a leitura do Claude e a leitura humana.
+- [caderno.md](caderno.md) e [caderno.html](caderno.html) — versão para imprimir ou ler sem GitHub (gerada por `scripts/gerar-caderno-leitura-humana.mjs`), com **1 ficha por página** no `@media print`, links clicáveis das fontes e campos para marcar nas 88 fichas (60 da amostra + 10 do suplemento de barreiras + 18 reservas).
 - [amostra-60-fichas.csv](amostra-60-fichas.csv) — **60 fichas** sorteadas de forma estratificada e determinística (60 municípios distintos), com os dados exibidos no site, URLs municipais conferidas e colunas de veredito em branco.
 - [reservas-substituicao.csv](reservas-substituicao.csv) — **18 fichas reserva** (2 por eixo territorial) para substituição em ordem caso alguma fonte original esteja indisponível ou bloqueada no dia da leitura (Regra 18).
 - [suplemento-10-barreiras.csv](suplemento-10-barreiras.csv) — **10 fichas suplementares** (semente `20261216`) de fontes com barreira de navegador ou agregadores excluídos da amostra principal, destinadas a leitura por quem tiver acesso humano/institucional (Plano 17, P17.8 / Achado A8).
