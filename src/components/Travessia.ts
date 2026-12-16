@@ -47,7 +47,7 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
   let outra = false;
   let consulta = 0;
   const atual = () => foto(outra ? etapas[idx].outra! : etapas[idx].foto);
-  const pontos = paradas.map((a) => ponto(a.coords));
+  const pontos = paradas.filter((a) => Array.isArray(a.coords)).map((a) => ponto(a.coords!));
   dialog.innerHTML = `
     <div class="via-palco" tabindex="-1" autofocus>
       <button class="via-fundo" type="button" data-cena aria-label="Ampliar a fotografia"></button>
@@ -126,8 +126,10 @@ export function montarTravessia(dialog: HTMLDialogElement, acoes: Acoes) {
       fundo.replaceChildren();
       el('.via-noticia').textContent = 'Imagem indisponível. ' + f.legenda;
     });
-    const pos = ponto(a.coords);
-    svg.querySelector<SVGGElement>('.via-posicao')!.style.transform = `translate(${pos[0]}px,${pos[1]}px)`;
+    if (Array.isArray(a.coords)) {
+      const pos = ponto(a.coords);
+      svg.querySelector<SVGGElement>('.via-posicao')!.style.transform = `translate(${pos[0]}px,${pos[1]}px)`;
+    }
     svg.querySelector('.via-feita')!.setAttribute('points', pontos.slice(0,idx+1).join(' '));
     el('.via-texto').innerHTML = `<div class="via-entrada">
       <div class="via-serie"><b>${numero(idx)} / ${etapas.length.toString().padStart(2,'0')}</b> Do cais aos trilhos</div>

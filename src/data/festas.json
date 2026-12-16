@@ -539,21 +539,6 @@
     }
   },
   {
-    "id": "colombo-procissao-de-nossa-senhora-de-ca",
-    "cidade": "Colombo",
-    "eixo": 7,
-    "nome": "Procissão de Nossa Senhora de Caravaggio",
-    "mes": 5,
-    "periodo": "Maio (26 de maio)",
-    "oQueCelebra": "Segundo o Viaje Paraná, é a maior procissão religiosa do município, realizada na Igreja São Pedro em homenagem à padroeira dos imigrantes italianos, reunindo cerca de 7 mil fiéis.",
-    "linha": "Fé e patrimônio",
-    "fonte": {
-      "label": "Viaje Paraná (SETU) — Colombo",
-      "url": "https://www.viajeparana.com/Colombo",
-      "lidoEm": "2026-12-15"
-    }
-  },
-  {
     "id": "colombo-romaria-de-nossa-senhora-de-cara",
     "cidade": "Colombo",
     "eixo": 7,
@@ -755,22 +740,6 @@
       "url": "https://www.viajeparana.com/Santa-Terezinha-de-Itaipu",
       "lidoEm": "2026-12-15"
     }
-  },
-  {
-    "id": "santa-terezinha-de-festival-de-musica-pop-fespop",
-    "cidade": "Santa Terezinha de Itaipu",
-    "eixo": 6,
-    "nome": "Festival de Música Pop (Fespop)",
-    "mes": 5,
-    "periodo": "Maio — confirmar datas da edição anual na prefeitura",
-    "oQueCelebra": "Festival musical com programação variada de shows que atrai jovens do Paraná, de outros estados e de países vizinhos.",
-    "linha": "Patrimônio e cidade",
-    "fonte": {
-      "label": "Viaje Paraná (SETU) — Calendário Turístico",
-      "url": "https://www.viajeparana.com/Noticia/Agenda-turistica-de-maio-tem-Expoinga-blues-em-Antonina-e-festas-do-pinhao-e-cachaca",
-      "lidoEm": "2026-12-15"
-    },
-    "aviso": "Na matéria de origem, o município aparece grafado como \"Santa Terezinha do Itaipu\"."
   },
   {
     "id": "sao-pedro-do-paran-festa-junina",
@@ -1521,27 +1490,12 @@
     }
   },
   {
-    "id": "curitiba-festival-de-inverno-de-curitiba",
-    "cidade": "Curitiba",
-    "eixo": 7,
-    "nome": "Festival de Inverno de Curitiba",
-    "mes": 8,
-    "periodo": "Inverno (junho a agosto) — confirmar datas da edição anual na prefeitura",
-    "oQueCelebra": "Programação de inverno promovida pelo município com feiras gastronômicas, pratos típicos da estação, apresentações culturais e atividades ao ar livre.",
-    "linha": "Sabores e saberes",
-    "fonte": {
-      "label": "Viaje Paraná (SETU) — Calendário Turístico",
-      "url": "https://www.viajeparana.com/Noticia/Festival-de-Inverno-de-Curitiba-e-outras-atracoes-movimentam-turismo-do-Parana",
-      "lidoEm": "2026-12-15"
-    }
-  },
-  {
     "id": "curitiba-festival-de-inverno-do-centro-hi",
     "cidade": "Curitiba",
     "eixo": 7,
     "nome": "Festival de Inverno do Centro Histórico de Curitiba (FICH)",
     "mes": 8,
-    "periodo": "Agosto — confirmar datas da edição anual na prefeitura",
+    "periodo": "Inverno (junho a agosto) — confirmar datas da edição anual na prefeitura",
     "oQueCelebra": "Feira gastronômica com pratos típicos do inverno paranaense, atrações culturais e apresentações folclóricas na Praça João Cândido.",
     "linha": "Patrimônio e cidade",
     "fonte": {
@@ -2712,27 +2666,12 @@
     "eixo": 1,
     "nome": "Festa de Nossa Senhora do Rocio",
     "mes": 11,
-    "periodo": "Novembro",
+    "periodo": "Novembro — confirmar programação no Santuário Estadual do Rocio",
     "oQueCelebra": "Segundo o Viaje Paraná, é uma das mais tradicionais celebrações religiosas do Estado em louvor à padroeira do Paraná, com novenas, procissão marítima e motorizada e missa campal.",
     "linha": "Fé e patrimônio",
     "fonte": {
       "label": "Viaje Paraná (SETU) — Paranaguá",
       "url": "https://www.viajeparana.com/Paranagua",
-      "lidoEm": "2026-12-15"
-    }
-  },
-  {
-    "id": "paranagua-festa-estadual-de-nossa-senhora",
-    "cidade": "Paranaguá",
-    "eixo": 1,
-    "nome": "Festa Estadual de Nossa Senhora do Rocio",
-    "mes": 11,
-    "periodo": "Novembro — confirmar programação no Santuário Estadual do Rocio",
-    "oQueCelebra": "Romaria anual da Padroeira do Paraná no Santuário Estadual de Nossa Senhora do Rocio, em Paranaguá.",
-    "linha": "Fé e patrimônio",
-    "fonte": {
-      "label": "Viaje Paraná (SETU) — Festa do Rocio",
-      "url": "https://www.viajeparana.com/Noticia/Festa-do-Rocio-atrai-milhares-de-pessoas-Paranagua",
       "lidoEm": "2026-12-15"
     }
   },
@@ -3532,21 +3471,6 @@
     "fonte": {
       "label": "Viaje Paraná (SETU) — Céu Azul",
       "url": "https://www.viajeparana.com/Ceu-Azul",
-      "lidoEm": "2026-12-15"
-    }
-  },
-  {
-    "id": "colombo-festa-da-uva",
-    "cidade": "Colombo",
-    "eixo": 7,
-    "nome": "Festa da Uva",
-    "mes": null,
-    "periodo": "Anual — confirmar mês e datas no site oficial da prefeitura",
-    "oQueCelebra": "Segundo o Viaje Paraná, festa tradicional ligada à expressiva produção de uva e vinho do município, realizada no Parque Municipal da Uva.",
-    "linha": "Sabores e saberes",
-    "fonte": {
-      "label": "Viaje Paraná (SETU) — Colombo",
-      "url": "https://www.viajeparana.com/Colombo",
       "lidoEm": "2026-12-15"
     }
   },

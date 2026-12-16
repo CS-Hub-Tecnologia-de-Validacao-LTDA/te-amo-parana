@@ -1013,7 +1013,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const url = `${SITE_URL}/errata/`;
     const capa = fotos.get('pg-buraco-padre-cach') || fotos.get('pgu-centro-historico-foto');
     const erratas = ler('erratas');
-    const rotulos = { credito: 'Crédito e autoria', escopo: 'Escopo da pesquisa', licenca: 'Licença', linha: 'Linha temática', pertinencia: 'Pertinência', retirada: 'Obra retirada' };
+    const rotulos = { credito: 'Crédito e autoria', escopo: 'Escopo da pesquisa', licenca: 'Licença', linha: 'Linha temática', pertinencia: 'Pertinência', retirada: 'Obra retirada', conteudo: 'Conteúdo e acesso' };
     const itens = [...erratas.itens].sort((a, b) => b.data.localeCompare(a.data));
     const desc = `Erratas do Te Amo Paraná: ${itens.length} correções de crédito, escopo, licença e linha temática feitas depois da publicação, com data.`;
     const html = `<main id="edicao" class="hub-ncs">

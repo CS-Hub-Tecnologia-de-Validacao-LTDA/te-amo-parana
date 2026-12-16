@@ -110,7 +110,7 @@ export function urlRoteiroGoogleMaps(roteiro: Roteiro): string {
   if (roteiro.somenteLeitura || roteiro.paradas.some(id => ATRATIVOS_POR_ID.get(id)?.modoLeitura)) return '';
   const paradas = roteiro.paradas
     .map((id) => ATRATIVOS_POR_ID.get(id))
-    .filter((a): a is Atrativo => Boolean(a && Array.isArray(a.coords)));
+    .filter((a): a is Atrativo & { coords: [number, number] } => Boolean(a && Array.isArray(a.coords)));
   if (paradas.length === 0) return 'https://www.google.com/maps';
   const orig = paradas[0];
   const dest = paradas[paradas.length - 1];

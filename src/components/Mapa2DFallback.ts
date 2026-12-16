@@ -1400,6 +1400,7 @@ export class Mapa2DFallback {
       const avulsos: Atrativo[] = [];
 
       for (const a of atrativosVisiveis) {
+        if (!Array.isArray(a.coords)) continue;
         if (a.id === selecionadoId) {
           avulsos.push(a);
           continue;
@@ -1422,6 +1423,7 @@ export class Mapa2DFallback {
         let sx = 0;
         let sy = 0;
         for (const g of grupo) {
+          if (!g.coords) continue;
           const [gx, gy] = lngLatToWorld(g.coords[0], g.coords[1], zoomGrade);
           sx += gx;
           sy += gy;
@@ -1462,6 +1464,7 @@ export class Mapa2DFallback {
         let sumLng = 0;
         let sumLat = 0;
         for (const g of grupo) {
+          if (!g.coords) continue;
           sumLng += g.coords[0];
           sumLat += g.coords[1];
         }
@@ -1567,6 +1570,7 @@ export class Mapa2DFallback {
       root.appendChild(offsetEl);
       this.markersLayer.appendChild(root);
 
+      if (!atrativo.coords) continue;
       const [mx0, my0] = lngLatToWorld(atrativo.coords[0], atrativo.coords[1], 0);
       this.markers.set(atrativo.id, { root, offsetEl, btn, assinatura, atrativo, prioridade, mx0, my0 });
     }

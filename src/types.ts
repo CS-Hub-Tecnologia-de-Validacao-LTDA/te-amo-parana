@@ -126,7 +126,7 @@ export interface Atrativo {
   cidade: string;
   regiao: RegiaoId;
   categoria: CategoriaId;
-  coords: [number, number]; // [lng, lat]
+  coords?: [number, number]; // [lng, lat] — ausente em registros modoLeitura (Regra 7)
   endereco: string;
   anoMarco: string;
   destaque?: boolean;
