@@ -20471,7 +20471,8 @@
         "tx": "O artigo apresenta o levantamento geológico da Gruta do Portão de Baixo e da Gruta do Portão de Cima, duas cavernas areníticas interligadas por claraboias nas rochas do Grupo Itararé no município de Sengés (PR). Spoladore e Cottas discutem a gênese dessas cavidades naturais em arenitos e a aplicação do conceito de carste a formações não carbonáticas na Bacia Sedimentar do Paraná.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 2",
@@ -21560,7 +21561,8 @@
         "tx": "O estudo analisa o papel do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) no desenvolvimento rural do município de Salgado Filho (PR), combinando levantamento bibliográfico e questionários aplicados a agricultores familiares associados à cooperativa de crédito CRESOL local. Examina como o crédito rural atua no fortalecimento da agricultura familiar e na permanência no campo, ponderando também riscos de endividamento.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -21664,7 +21666,8 @@
         "tx": "A dissertação investiga as relações entre agricultores familiares produtores de leite e a indústria de laticínios no município de São João (PR), por meio de pesquisa de campo com 27 agricultores familiares e levantamento das políticas públicas do setor. Mostra que o leite assegura renda mensal que ajuda a conter o êxodo rural e que, embora as empresas diferenciem produtores por volume e produtividade em desvantagem dos menores, a Cooperativa de Leite de Agricultores Familiares (CLAF) amenizou assimetrias na comercialização.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -22008,7 +22011,8 @@
         "tx": "O trabalho de conclusão de especialização analisa o elevado índice de tabagismo entre a população idosa de Cantagalo (PR), associado a casos oncológicos e a três das cinco principais causas de morte no município segundo dados do DataSUS. Voltado à população atendida na Unidade Básica de Saúde Sede, o plano de intervenção mobilizou equipe multiprofissional (medicina, enfermagem, fisioterapia, odontologia, farmácia, nutrição e psicologia) e realizou o primeiro grupo antitabagismo com 20 participantes na Secretaria Municipal de Saúde entre novembro de 2019 e março de 2020, interrompido pela pandemia de COVID-19.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -23180,7 +23184,8 @@
         "tx": "A pesquisa-ação realizada na Unidade Básica de Saúde do Distrito da Lavrinha, em Pinhalão (PR), baseou-se em diagnóstico situacional de 2018 voltado ao risco cardiovascular entre moradores com hipertensão e diabetes mellitus. Domingues relata a produção de folhetos educativos, encontros sistemáticos e os limites impostos pela sobrecarga da livre demanda na unidade de saúde.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -23724,7 +23729,8 @@
         "tx": "O estudo de caso relata a formação e a consolidação da Associação de Produtores de Frutas Nova Citrus em Nova América da Colina (PR), acompanhada por 14 anos pela extensão rural pública (EMATER Paraná). Sanches analisa como reuniões técnicas, cursos e excursões apoiaram pequenos agricultores a superar entraves de mercado e gerir coletivamente a fruticultura no Norte do Paraná.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -23911,7 +23917,8 @@
         "tx": "O plano de intervenção propõe ações educativas e de acompanhamento na Atenção Básica de Salto do Itararé (PR) voltadas a moradores com diagnóstico de Diabetes Mellitus. Berlanda organiza estratégias para formar grupo de diabéticos, oferecer consultas individuais, difundir orientações de reeducação alimentar e fortalecer a adesão ao tratamento medicamentoso no município.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       }
     ],
     "Santa Cecília do Pavão": [
@@ -26291,7 +26298,8 @@
         "tx": "O artigo analisa como as práticas de lazer e sociabilidade comunitária influenciam a qualidade de vida e a permanência das famílias no meio rural de Saudade do Iguaçu (PR), a partir de entrevistas semiestruturadas com 26 agricultores. Registra que o lazer local se apoia no convívio familiar e comunitário — visitas a vizinhos, festas, celebrações religiosas, futebol, cancha de bocha e salão comunitário — e discute a conservação desses espaços diante do êxodo juvenil e da sucessão rural.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -26554,7 +26562,8 @@
         "tx": "O trabalho de conclusão de curso investiga a herança cultural e arquitetônica da imigração polonesa em Virmond (PR), retomando a formação histórica da antiga Colônia Amola Faca até a constituição do município. A partir do perfil populacional local, de referências da arquitetura polonesa no Brasil e da análise da área de intervenção, formula diretrizes projetuais para um Centro de Cultura Polonesa voltado ao acesso à cultura, ao lazer e ao potencial turístico local.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -27630,7 +27639,8 @@
         "tx": "A monografia analisa os desafios da formação, da organização comunitária e da produção agroecológica entre pequenos agricultores da comunidade Linha Gonçalves, no município de Porto Barreiro (PR). Contextualizando a história agrária brasileira e os impactos da Revolução Verde no Centro-Oeste paranaense, levanta as culturas agrícolas das famílias camponesas (leite, milho, fumo, soja e criação de animais) e discute tecnologias agroecológicas e a Educação do Campo articulada ao Programa Saberes da Terra.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -30205,7 +30215,8 @@
         "tx": "O plano de intervenção aplicado na comunidade de Marquinho (PR) investiga o diagnóstico e o acompanhamento de episódios depressivos e ansiedade generalizada em idosos atendidos na atenção básica. Em duas rodas de conversa realizadas em junho com 33 e 46 participantes (total de 79 idosos), aplicou-se a Escala de Depressão Geriátrica: 35 participantes alcançaram pontuação igual ou superior a 5 e foram encaminhados a consultas individuais na Unidade Básica de Saúde.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -30469,7 +30480,8 @@
         "tx": "O artigo caracteriza a variabilidade anual e mensal das chuvas em Leópolis (PR) a partir de uma série ininterrupta de 42 anos (1976 a 2017) obtida junto ao Instituto das Águas do Paraná. Lima quantifica dias secos e chuvosos e níveis de probabilidade de precipitação, apontando maior volume entre setembro e maio e menor incidência entre junho e agosto, como subsídio ao planejamento agrícola e urbano.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -30722,7 +30734,8 @@
         "tx": "A dissertação investiga o uso do objeto de aprendizagem \"Balança Interativa\" com estudantes da Sala de Apoio à Aprendizagem de Matemática em uma escola pública do município de Abatiá (PR). Apoiada na teoria dos registros de representação semiótica de Raymond Duval, Felix analisa como os estudantes realizam tratamentos e conversões em tarefas mediadas por tecnologia educacional.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       }
     ],
     "Barra do Jacaré": [
@@ -30859,7 +30872,8 @@
         "tx": "A monografia analisa a percepção de vinte professores de diferentes disciplinas do Colégio Estadual Miguel Dias, no município de Joaquim Távora (PR), sobre a aprendizagem na adolescência. A partir de questionários, Parmezan mostra que os docentes destacam metodologias voltadas ao pensamento crítico e à participação ativa dos estudantes, sobretudo entre educadores em formação continuada.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 5",
@@ -32449,7 +32463,8 @@
         "tx": "O plano de intervenção baseado em pesquisa-ação promove ações de educação em saúde para prevenção e rastreio precoce do câncer do colo do útero no município de Foz do Jordão (PR). Em parceria com a equipe da atenção básica e organizações religiosas locais, realiza palestras e rodas de conversa voltadas a mulheres de 25 a 64 anos para esclarecer sobre o exame preventivo e ampliar o acolhimento e a flexibilidade de atendimento no posto de saúde.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -32688,7 +32703,8 @@
         "tx": "O estudo de caso avalia indícios da Síndrome de Burnout entre trabalhadores da Secretaria Municipal de Saúde de Pérola d'Oeste (PR), contextualizando o funcionamento local dos serviços e a ausência de hospital municipal. A partir de 13 questionários voluntários baseados no Maslach Burnout Inventory (MBI), identifica níveis expressivos de esgotamento emocional e despersonalização (100% com pontuação alta em despersonalização) coexistindo com alta percepção de realização profissional.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       }
     ],
     "Pinhal de São Bento": [
@@ -32793,7 +32809,8 @@
         "tx": "O trabalho de conclusão de curso analisa a formação fundiária e a dinâmica agrária da comunidade rural Santa Luzia, em Reserva do Iguaçu (PR), combinando histórico regional do Centro-Sul paranaense e pesquisa de campo. Identifica dois grupos de moradores — pequenos e médios proprietários com maior estabilidade socioeconômica e famílias sem terra residentes em pequenos lotes na sede comunitária — e examina como o acesso à terra e a políticas públicas condiciona o trabalho e a permanência no campo.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       },
       {
         "e": "Eixo 6",
@@ -32851,7 +32868,8 @@
         "tx": "O projeto de intervenção busca qualificar o cuidado à pessoa idosa fragilizada e às famílias cuidadoras na área de abrangência da Unidade Básica de Saúde Terezinha de Albuquerque, em Sulina (PR). Envolve o mapeamento dos idosos de risco, a atualização dos registros clínicos, a implantação da carteira do idoso, atendimento multiprofissional (medicina, enfermagem, odontologia, nutrição, psicologia e fisioterapia) e palestras e rodas de conversa com cuidadores.",
         "tipo": "pesquisa",
         "escopo": "municipio",
-        "pertinencia": "lugar"
+        "pertinencia": "lugar",
+        "conf": "claude"
       }
     ]
   },

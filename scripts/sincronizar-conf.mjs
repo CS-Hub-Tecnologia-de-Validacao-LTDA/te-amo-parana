@@ -16,6 +16,7 @@ export function normalizarUrlConf(u) {
     .replace(/#.*$/, '')
     .replace(/\/+$/, '')
     .replace(/^http:\/\//i, 'https://')
+    .replace(/\/(?:xmlui|jspui)\/handle\//i, '/handle/')
     .toLowerCase();
 }
 

@@ -4234,7 +4234,8 @@
       "tx": "O artigo apresenta o levantamento geológico da Gruta do Portão de Baixo e da Gruta do Portão de Cima, duas cavernas areníticas interligadas por claraboias nas rochas do Grupo Itararé no…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -4810,7 +4811,8 @@
       "tx": "O estudo analisa o papel do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) no desenvolvimento rural do município de Salgado Filho (PR), combinando levantamento…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Sede de Salgado Filho e antigos distritos desmembrados de Barracão",
@@ -4882,7 +4884,8 @@
       "tx": "A dissertação investiga as relações entre agricultores familiares produtores de leite e a indústria de laticínios no município de São João (PR), por meio de pesquisa de campo com 27…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Comunidade Alto Mirim (área de litígio entre São João e Chopinzinho)",
@@ -5064,7 +5067,8 @@
       "tx": "O trabalho de conclusão de especialização analisa o elevado índice de tabagismo entre a população idosa de Cantagalo (PR), associado a casos oncológicos e a três das cinco principais causas de…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -5589,7 +5593,8 @@
       "tx": "A pesquisa-ação realizada na Unidade Básica de Saúde do Distrito da Lavrinha, em Pinhalão (PR), baseou-se em diagnóstico situacional de 2018 voltado ao risco cardiovascular entre moradores com…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Estação Ferroviária e patrimônio histórico de Pinhalão",
@@ -5854,7 +5859,8 @@
       "tx": "O estudo de caso relata a formação e a consolidação da Associação de Produtores de Frutas Nova Citrus em Nova América da Colina (PR), acompanhada por 14 anos pela extensão rural pública (EMATER…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Sede urbana de Nova América da Colina (antigo distrito de São Sebastião da Amoreira)",
@@ -5961,7 +5967,8 @@
       "tx": "O plano de intervenção propõe ações educativas e de acompanhamento na Atenção Básica de Salto do Itararé (PR) voltadas a moradores com diagnóstico de Diabetes Mellitus. Berlanda organiza…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     }
   ],
   "Santa Cecília do Pavão": [
@@ -7103,7 +7110,8 @@
       "tx": "O artigo analisa como as práticas de lazer e sociabilidade comunitária influenciam a qualidade de vida e a permanência das famílias no meio rural de Saudade do Iguaçu (PR), a partir de…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -7227,7 +7235,8 @@
       "tx": "O trabalho de conclusão de curso investiga a herança cultural e arquitetônica da imigração polonesa em Virmond (PR), retomando a formação histórica da antiga Colônia Amola Faca até a…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -7737,7 +7746,8 @@
       "tx": "A monografia analisa os desafios da formação, da organização comunitária e da produção agroecológica entre pequenos agricultores da comunidade Linha Gonçalves, no município de…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -9114,7 +9124,8 @@
       "tx": "O plano de intervenção aplicado na comunidade de Marquinho (PR) investiga o diagnóstico e o acompanhamento de episódios depressivos e ansiedade generalizada em idosos atendidos na atenção…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -9280,7 +9291,8 @@
       "tx": "O artigo caracteriza a variabilidade anual e mensal das chuvas em Leópolis (PR) a partir de uma série ininterrupta de 42 anos (1976 a 2017) obtida junto ao Instituto das Águas do Paraná. Lima…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -9435,7 +9447,8 @@
       "tx": "A dissertação investiga o uso do objeto de aprendizagem \"Balança Interativa\" com estudantes da Sala de Apoio à Aprendizagem de Matemática em uma escola pública do município de Abatiá (PR).…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     }
   ],
   "Barra do Jacaré": [
@@ -9520,7 +9533,8 @@
       "tx": "A monografia analisa a percepção de vinte professores de diferentes disciplinas do Colégio Estadual Miguel Dias, no município de Joaquim Távora (PR), sobre a aprendizagem na adolescência. A…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "leitura de contexto (sem ponto no mapa)",
@@ -10449,7 +10463,8 @@
       "tx": "O plano de intervenção baseado em pesquisa-ação promove ações de educação em saúde para prevenção e rastreio precoce do câncer do colo do útero no município de Foz do Jordão (PR). Em parceria…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     },
     {
       "pt": "Antigo povoado de Vila Segredo (Foz do Jordão)",
@@ -10573,7 +10588,8 @@
       "tx": "O estudo de caso avalia indícios da Síndrome de Burnout entre trabalhadores da Secretaria Municipal de Saúde de Pérola d'Oeste (PR), contextualizando o funcionamento local dos serviços e a…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     }
   ],
   "Pinhal de São Bento": [
@@ -10646,7 +10662,8 @@
       "tx": "O trabalho de conclusão de curso analisa a formação fundiária e a dinâmica agrária da comunidade rural Santa Luzia, em Reserva do Iguaçu (PR), combinando histórico regional do Centro-Sul…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     }
   ],
   "Sulina": [
@@ -10677,7 +10694,8 @@
       "tx": "O projeto de intervenção busca qualificar o cuidado à pessoa idosa fragilizada e às famílias cuidadoras na área de abrangência da Unidade Básica de Saúde Terezinha de Albuquerque, em Sulina…",
       "tipo": "pesquisa",
       "escopo": "municipio",
-      "pertinencia": "lugar"
+      "pertinencia": "lugar",
+      "conf": "claude"
     }
   ]
 }
