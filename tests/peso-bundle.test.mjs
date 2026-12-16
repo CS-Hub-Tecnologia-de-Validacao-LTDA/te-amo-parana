@@ -35,6 +35,17 @@ test('Frente 10 (passos 2 e 5): arquivos JS/JSON carregados na página inicial f
     const trabGz = gzipSync(readFileSync('dist/busca-trabalhos.json')).length;
     assert.ok(trabGz <= LIMITE_INICIAL_GZ, `dist/busca-trabalhos.json passou de 300 KB gz (${(trabGz / 1024).toFixed(1)} KB)`);
   }
+
+  // PR-L7: chunks monolíticos atrativos-detalhes e ficha-estudos eliminados em favor de /dados/detalhes/eixo-{1..9}.json e /dados/eixos/eixo-{1..9}.json
+  assert.ok(!assets.some((a) => /^atrativos-detalhes-.*\.js$/.test(a)), 'Chunk monolítico atrativos-detalhes ainda presente em dist/assets');
+  assert.ok(!assets.some((a) => /^ficha-estudos-.*\.js$/.test(a)), 'Chunk monolítico ficha-estudos ainda presente em dist/assets');
+  for (let i = 1; i <= 9; i++) {
+    const detArq = `dist/dados/detalhes/eixo-${i}.json`;
+    assert.ok(existsSync(detArq), `Detalhe por eixo ausente: ${detArq}`);
+    const detGz = gzipSync(readFileSync(detArq)).length;
+    assert.ok(detGz <= 50 * 1024, `${detArq} passou de 50 KB gz (${(detGz / 1024).toFixed(1)} KB)`);
+  }
+  assert.ok(existsSync('dist/sw.js'), 'Service Worker dist/sw.js ausente');
 });
 
 test('Frente 10 (passo 4): MapLibre nunca é carregado ou pré-carregado na capa nem em páginas SSG', () => {

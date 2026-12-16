@@ -7,7 +7,7 @@ import test from 'node:test';
 import { formatarDataBr, textoConferidoEm } from '../src/lib/conferidoEm.ts';
 import { gerarSitemaps } from '../scripts/sitemap.mjs';
 import { jsonLdCidade } from '../scripts/seo-jsonld.mjs';
-import { dividirEixosSeGrande } from '../scripts/dividir-eixos.mjs';
+import { dividirDetalhesPorEixo, dividirEixosSeGrande } from '../scripts/dividir-eixos.mjs';
 import { coletarUrlsSitemap } from '../scripts/indexnow.mjs';
 import { carregarFalhasAnteriores, coletarLinks, csvCell, parseCsvLine, testarUrl } from '../scripts/conferir-links.mjs';
 import {
@@ -92,6 +92,15 @@ test('Frente 10 (passo 2c): dividirEixosSeGrande particiona eixos-escola por eix
       Object.values(orig.porCidade).reduce((s, l) => s + l.length, 0) +
       Object.values(orig.porRecorte || {}).reduce((s, r) => s + (r.itens || []).length, 0);
     assert.equal(soma, totalOrig, 'Conservação 1:1 dos estudos nos 9 arquivos de eixo');
+
+    const resDet = dividirDetalhesPorEixo({ ler, outDir: dir });
+    assert.equal(resDet.arquivos.length, 9, 'Esperados 9 arquivos de detalhes por eixo');
+    let somaDet = 0;
+    for (let i = 1; i <= 9; i++) {
+      const m = JSON.parse(readFileSync(path.join(dir, `dados/detalhes/eixo-${i}.json`), 'utf8'));
+      somaDet += Object.keys(m).length;
+    }
+    assert.equal(somaDet, ler('atrativos').length, 'Conservação 1:1 dos detalhes nos 9 arquivos de eixo');
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

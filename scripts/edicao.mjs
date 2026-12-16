@@ -10,7 +10,7 @@ import { gerarDadosAbertos } from './dados-abertos.mjs';
 import { carregarTraducoes, gerarPaginasIdiomas, injetarTraducaoNaPaginaPt } from './idiomas.mjs';
 import { gerarIndiceBusca } from './indice-busca.mjs';
 import { gerarSitemaps } from './sitemap.mjs';
-import { dividirEixosSeGrande } from './dividir-eixos.mjs';
+import { dividirDetalhesPorEixo, dividirEixosSeGrande } from './dividir-eixos.mjs';
 import { imprimir } from './gravura.mjs';
 import {
   BASE,
@@ -328,4 +328,5 @@ ${atrativos.map(a => `- ${a.nome} (${a.cidade} · ${a.categoria} · ${a.modoLeit
 
 const buscaInfo = gerarIndiceBusca({ ler, outDir: 'dist' });
 const eixosSplit = dividirEixosSeGrande({ ler, outDir: 'dist', forcar: true });
-console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''} em ${local}`);
+const detalhesSplit = dividirDetalhesPorEixo({ ler, outDir: 'dist' });
+console.log(`${indexaveis.size} páginas indexáveis (${links.size} totais, ${idiomasInfo.totalGeradas} EN/ES), ${fotos.size} fotos, sitemap ${sitemapInfo.particionado ? `índice (${sitemapInfo.arquivos.length} partes)` : 'único'}, índice de busca (${buscaInfo.itens} itens, ${(buscaInfo.gzipBytes / 1024).toFixed(1)} KB gz${buscaInfo.particionado ? ', particionado' : ''})${eixosSplit.dividido ? `, eixos divididos (${eixosSplit.arquivos.length})` : ''}, detalhes divididos (${detalhesSplit.arquivos.length}) em ${local}`);

@@ -583,7 +583,8 @@ test('saúde técnica, segurança CSP, SEO, resiliência pós-deploy e performan
   assert.ok(!mainTs.includes("id: 'acessivel'"), 'Filtro Acessível removido até existir fonte por lugar');
 
   const fichaTs = lerTexto('src/components/FichaAtrativo.ts');
-  assert.ok(fichaTs.includes("import('../data/ficha-estudos.json')"), 'FichaAtrativo deve importar apenas ficha-estudos.json (não EscolaEixosModal)');
+  assert.ok(fichaTs.includes("from '../data/eixosLazy'"), 'FichaAtrativo deve consumir /dados/eixos/eixo-{n}.json via eixosLazy (sem chunk monolítico ficha-estudos)');
+  assert.ok(!fichaTs.includes("import('../data/ficha-estudos.json')"), 'FichaAtrativo não deve importar ficha-estudos.json monolítico');
   assert.ok(!fichaTs.includes("import('./EscolaEixosModal')"), 'FichaAtrativo não deve puxar EscolaEixosModal + modais.css');
 
   const mapaTs = lerTexto('src/components/MapaInterativo.ts');

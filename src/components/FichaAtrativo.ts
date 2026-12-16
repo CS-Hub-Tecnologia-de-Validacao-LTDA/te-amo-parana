@@ -16,7 +16,9 @@ import { ehModoLeitura } from '../lib/modoLeitura';
 import { formatarAcessibilidadeTexto } from '../lib/acessibilidadeLocal';
 import { textoConferidoEm, textoConfirmadoPor, urlSugerirCorrecaoLugar } from '../lib/conferidoEm';
 import { iconeCategoriaSvg, uiIconSvg, vinhetaCartograficaSvg } from '../lib/icones';
-import { carregarDetalhesAtrativos, obterDetalhesEmCache } from '../data/detalhesLazy';
+import { normalizarTexto } from '../lib/texto';
+import { carregarDetalhesEixo, obterDetalheEmCache } from '../data/detalhesLazy';
+import { carregarEixoJson, obterEixoEmCache, type TrabalhoCidadeEscola } from '../data/eixosLazy';
 import type { Atrativo, AtrativoDetalhe, FotoRegistro, RegiaoId } from '../types';
 
 export interface CallbacksFicha {
@@ -49,34 +51,7 @@ const IDS_PILOTO_CILINDRICO = new Set([
   'cwb-parque-tangua',
 ]);
 
-interface EstudoFichaItem {
-  pt: string;
-  tx?: string;
-  cr: string;
-  u: string;
-  nc: boolean;
-  cu?: string;
-}
-
-// Cache em memória dos estudos lazy (0 bytes no boot inicial; 0 ms nas fichas seguintes!)
-let cacheEstudos: Record<string, EstudoFichaItem[]> | null = null;
-let promessaEstudos: Promise<Record<string, EstudoFichaItem[]>> | null = null;
-
-function carregarEstudosFicha(): Promise<Record<string, EstudoFichaItem[]>> {
-  if (cacheEstudos) return Promise.resolve(cacheEstudos);
-  if (!promessaEstudos) {
-    promessaEstudos = import('../data/ficha-estudos.json')
-      .then((mod) => {
-        cacheEstudos = (mod.default || mod) as unknown as Record<string, EstudoFichaItem[]>;
-        return cacheEstudos;
-      })
-      .catch((err) => {
-        promessaEstudos = null;
-        throw err;
-      });
-  }
-  return promessaEstudos;
-}
+// Estudos da ficha consomem /dados/eixos/eixo-{n}.json via cache compartilhado (eixosLazy.ts), sem chunk monolítico.
 
 function formatarCidadeRegiao(cidade: string, regiaoCurta: string): string {
   if (cidade === 'Curitiba' && regiaoCurta === 'Grande Curitiba') return 'Curitiba · Eixo 7';
@@ -295,10 +270,10 @@ export class FichaAtrativo {
       this.estudosTimer = null;
     }
 
-    const cacheDet = obterDetalhesEmCache();
-    const detalheEmCache: AtrativoDetalhe | null = cacheDet ? cacheDet[a.id] || {} : null;
     const cat = CATEGORIAS_POR_ID.get(a.categoria);
     const regiao = REGIOES_POR_ID.get(a.regiao);
+    const eixoNum = regiao?.eixoNumero || 1;
+    const detalheEmCache: AtrativoDetalhe | null = obterDetalheEmCache(a.id, eixoNum);
     const fotos = todasFotosDoAtrativo(a);
     const fotoAtiva = fotos[this.fotoIndex];
     const cor = cat?.cor || '#1B5E42';
@@ -604,9 +579,9 @@ export class FichaAtrativo {
       </div>
     `;
 
-    // Hidrata detalhes lazy (101 KB raw -> ~35 KB gzip, cacheado em RAM após o 1º clique)
+    // Hidrata detalhes lazy particionados por eixo (/dados/detalhes/eixo-{n}.json, ~10-20 KB gz)
     if (!detalheEmCache) {
-      void carregarDetalhesAtrativos()
+      void carregarDetalhesEixo(eixoNum)
         .then((mapa) => {
           if (this.renderSeq !== seq) return;
           const det = mapa[a.id] || {};
@@ -628,7 +603,7 @@ export class FichaAtrativo {
         });
     }
 
-    // Carrega o bloco leve "O que estudar aqui" (ficha-estudos.json ~15 KB gzip, SEM modais.css!)
+    // Carrega o bloco "O que estudar aqui" a partir do mesmo /dados/eixos/eixo-{n}.json usado por Para a escola.
     // Somente após o flyTo estabilizar (420 ms), preservando 60fps durante a animação da câmera!
     const alvoCidade = a.cidade;
     const ehComercial = Boolean(a.comercial);
@@ -643,14 +618,14 @@ export class FichaAtrativo {
           </p>
         `;
       } else {
-        const preencherEstudos = (dados: Record<string, EstudoFichaItem[]>) => {
+        const preencherEstudos = (dados: Record<string, TrabalhoCidadeEscola[]>) => {
           if (this.renderSeq !== seq || !slotCorpo.isConnected) return;
-          const brutos = dados[alvoCidade] || [];
-          const termos = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/);
+          const brutos = (dados[alvoCidade] || []).filter((t) => t.s === 'pronto' || t.s === 'restricao');
+          const termos = (s: string) => normalizarTexto(s).split(/[^a-z0-9]+/);
           const cidade = termos(alvoCidade);
           const chaves = new Set(termos(a.nome).filter((t) => t.length > 3 && !cidade.includes(t)));
           // O recorte do estudo pesa mais que uma menção solta na bibliografia.
-          const peso = (t: EstudoFichaItem) => {
+          const peso = (t: TrabalhoCidadeEscola) => {
             const ponto = termos(t.pt);
             const credito = termos(t.cr);
             return [...chaves].reduce((s, k) => s + (ponto.includes(k) ? 3 : credito.includes(k) ? 1 : 0), 0);
@@ -689,13 +664,14 @@ export class FichaAtrativo {
           `;
         };
 
-        if (cacheEstudos) {
-          preencherEstudos(cacheEstudos);
+        const eixoEmCache = obterEixoEmCache(eixoNum);
+        if (eixoEmCache) {
+          preencherEstudos(eixoEmCache);
         } else {
           this.estudosTimer = window.setTimeout(() => {
             this.estudosTimer = null;
             if (this.renderSeq !== seq || !slotCorpo.isConnected) return;
-            void carregarEstudosFicha()
+            void carregarEixoJson(eixoNum)
               .then(preencherEstudos)
               .catch(() => {
                 if (this.renderSeq === seq && slotCorpo.isConnected) {

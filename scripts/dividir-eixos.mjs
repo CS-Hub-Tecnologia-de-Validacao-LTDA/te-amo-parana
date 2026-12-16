@@ -43,3 +43,29 @@ export function dividirEixosSeGrande({ ler, outDir = 'dist', forcar = false }) {
   }
   return { dividido: true, bytes, arquivos };
 }
+
+export function dividirDetalhesPorEixo({ ler, outDir = 'dist' }) {
+  const atrativos = ler('atrativos');
+  const detalhes = ler('atrativos-detalhes');
+  const regioes = ler('regioes');
+  const eixoPorRegiao = new Map(regioes.map((r) => [r.id, r.eixoNumero || 1]));
+  const porEixo = new Map();
+  for (let i = 1; i <= 9; i++) porEixo.set(i, {});
+
+  for (const a of atrativos) {
+    const det = detalhes[a.id];
+    if (!det) continue;
+    const num = eixoPorRegiao.get(a.regiao) || 1;
+    porEixo.get(num)[a.id] = det;
+  }
+
+  const dir = `${outDir}/dados/detalhes`;
+  mkdirSync(dir, { recursive: true });
+  const arquivos = [];
+  for (const [num, mapa] of porEixo.entries()) {
+    const arq = `eixo-${num}.json`;
+    writeFileSync(`${dir}/${arq}`, JSON.stringify(mapa));
+    arquivos.push(arq);
+  }
+  return { arquivos };
+}

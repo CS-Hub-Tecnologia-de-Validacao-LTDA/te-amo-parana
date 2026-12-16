@@ -10,7 +10,6 @@ import './styles/acessibilidade.css';
 import './styles/passeios.css';
 import { montarBarraAcessibilidade } from './lib/a11yBarra';
 import { montarBuscaGlobal } from './components/BuscaGlobal';
-import { montarPasseios } from './passeios';
 import './styles/quarto-ano.css';
 
 montarBarraAcessibilidade();
@@ -134,7 +133,8 @@ if (retrato && abreAtlas(new URLSearchParams(location.search))) {
   const bilhetes = document.querySelector<HTMLElement>('[data-passeios]');
   if (bilhetes) {
     if (bilhetes.dataset.passeios) registrarUsoNcs('passeio', bilhetes.dataset.passeios);
-    montarPasseios(bilhetes);
+    void import('./passeios').then((m) => m.montarPasseios(bilhetes))
+      .catch(() => tentarRecarregarPorNovaVersao());
   }
   const compartilhar = document.querySelector<HTMLButtonElement>('#enviar');
   const mensagem = document.getElementById('aviso-envio');
@@ -186,3 +186,14 @@ window.addEventListener('afterprint', () => {
   for (const d of abertosNaImpressao) d.open = false;
   abertosNaImpressao = [];
 });
+
+// Service Worker minimalista (apenas em HTTPS) para resiliência em escolas e redes 3G/4G rurais.
+if (typeof window !== 'undefined' && location.protocol === 'https:' && 'serviceWorker' in navigator) {
+  window.addEventListener(
+    'load',
+    () => {
+      void navigator.serviceWorker.register(`${BASE}/sw.js`, { scope: `${BASE}/` }).catch(() => {});
+    },
+    { once: true },
+  );
+}

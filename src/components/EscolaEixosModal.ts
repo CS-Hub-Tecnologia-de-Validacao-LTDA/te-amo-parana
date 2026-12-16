@@ -12,7 +12,9 @@ import {
 } from '../lib/segundoNivel';
 import { uiIconSvg } from '../lib/icones';
 import { ORDEM_TIPOS_OBRA, ROTULO_TIPO_OBRA, type TipoObra } from '../lib/tipoObra';
-import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica, type LinhaTematicaId } from '../lib/linhasTematicas';
+import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica } from '../lib/linhasTematicas';
+import { normalizarTexto } from '../lib/texto';
+import { carregarEixoJson, type TrabalhoCidadeEscola } from '../data/eixosLazy';
 import type { RegiaoId } from '../types';
 
 import { renderAula, type EscolhaAula } from './Aulas';
@@ -84,25 +86,7 @@ function carregarFestasLazy(): Promise<FestaRegistro[]> {
   return promessaFestas;
 }
 
-export type { TipoObra };
-
-export interface TrabalhoCidadeEscola {
-  e: string; // Eixo
-  p: string; // Prioridade A/B/C
-  linha: LinhaTematicaId; // Linha temática canônica
-  sublinha?: string; // Detalhe preservado da linha temática
-  pt: string; // Ponto
-  s: 'pronto' | 'restricao' | 'complementar' | 'conferir';
-  cr: string; // Linha de crédito
-  u: string; // Link
-  nc: boolean; // Uso não comercial
-  us?: string; // Nota especial de uso (quando difere da regra padrão)
-  tx?: string; // Texto-base (pronto, complementar e restricao; nunca em conferir)
-  cu?: string; // Cuidados de uso e ética (somente avisos públicos)
-  escopo?: 'municipio' | 'regiao';
-  recorte?: string;
-  tipo?: TipoObra;
-}
+export type { TipoObra, TrabalhoCidadeEscola };
 
 export interface RecorteAcervoEscola {
   eixo: number;
@@ -175,32 +159,6 @@ const TODOS_ANOS_ACERVO: string[] =
     (a, b) => b.localeCompare(a),
   );
 
-const cachePorEixo = new Map<number, Record<string, TrabalhoCidadeEscola[]>>();
-const promessasPorEixo = new Map<number, Promise<Record<string, TrabalhoCidadeEscola[]>>>();
-
-function carregarEixoJson(numero: number): Promise<Record<string, TrabalhoCidadeEscola[]>> {
-  const cached = cachePorEixo.get(numero);
-  if (cached) return Promise.resolve(cached);
-  let prom = promessasPorEixo.get(numero);
-  if (!prom) {
-    prom = fetch(`${BASE}/dados/eixos/eixo-${numero}.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json() as Promise<Record<string, TrabalhoCidadeEscola[]>>;
-      })
-      .then((mapa) => {
-        cachePorEixo.set(numero, mapa);
-        return mapa;
-      })
-      .catch((err) => {
-        promessasPorEixo.delete(numero);
-        throw err;
-      });
-    promessasPorEixo.set(numero, prom);
-  }
-  return prom;
-}
-
 async function obterMapaEstudosParaFiltro(filtro: string): Promise<Record<string, TrabalhoCidadeEscola[]>> {
   if (TEM_POR_CIDADE_EMBUTIDO) {
     const mapa: Record<string, TrabalhoCidadeEscola[]> = { ...DADOS.porCidade };
@@ -243,12 +201,7 @@ interface DadosRedeParana {
 
 const REDE = redeParanaRaw as unknown as DadosRedeParana;
 
-function normalizarBusca(s: string): string {
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
+const normalizarBusca = normalizarTexto;
 
 // Pré-normalização O(1) em WeakMap: evita normalizar 570 strings a cada tecla digitada!
 const INDICE_BUSCA_ACERVO = new WeakMap<TrabalhoCidadeEscola, string>();

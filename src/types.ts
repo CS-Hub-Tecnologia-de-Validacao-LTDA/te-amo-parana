@@ -146,6 +146,7 @@ export interface Atrativo {
     | 'Ingressos / agendamento';
   acessibilidade?: string;
   acessibilidadeFonte?: string;
+  acessFonte?: boolean;
   situacaoConferencia?: string;
   fontes?: FonteFicha[];
   momentos: MomentoTag[];
