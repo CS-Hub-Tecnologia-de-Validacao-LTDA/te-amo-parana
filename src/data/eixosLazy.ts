@@ -20,6 +20,7 @@ export interface TrabalhoCidadeEscola {
   escopo?: 'municipio' | 'regiao';
   recorte?: string;
   tipo?: TipoObra;
+  conf?: 'agente' | 'claude' | 'humano';
 }
 
 const cachePorEixo = new Map<number, Record<string, TrabalhoCidadeEscola[]>>();

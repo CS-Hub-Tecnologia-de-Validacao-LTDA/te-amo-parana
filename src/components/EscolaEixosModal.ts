@@ -674,6 +674,7 @@ export class EscolaEixosModal {
                         <span class="escola-cidade-pill">${escapeHtml(cidade)}</span>
                         <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(nomeLinhaTematica(item.linha))}${item.tipo ? ` · ${escapeHtml(ROTULO_TIPO_OBRA[item.tipo])}` : ''}</span>
                         ${badgeSit(item.s)}
+                        ${item.conf === 'claude' || item.conf === 'humano' ? `<span class="escola-badge is-pronto" data-conf="${escapeHtml(item.conf)}">Conferida na fonte</span>` : ''}
                         ${item.nc ? '<span class="escola-badge is-nc">Uso não comercial</span>' : ''}
                       </div>
                       ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)}${item.sublinha ? ` · <em>${escapeHtml(item.sublinha)}</em>` : ''}</p>` : ''}

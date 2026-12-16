@@ -12,6 +12,7 @@ import {
   itensDePorRecorte,
 } from './onda/integrar.mjs';
 import { ehPesquisaParaAula } from '../src/lib/tipoObra.ts';
+import { medirPalavrasPorFraseTexto } from './gerar-candidatas-piloto.mjs';
 
 export { RAIZ_SITE_PERMITIDA, classificarLinkRuim, detectarGeneroAdivinhado };
 
@@ -385,12 +386,45 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
   const acervo = ler('acervo-academico');
   const regioes = ler('regioes');
   const distribuicaoLinhas = {};
+  const confPorGrau = { agente: 0, claude: 0, humano: 0 };
   for (const w of todosComRecorte) {
     const id = w.linha || '(sem linha)';
     if (!distribuicaoLinhas[id]) distribuicaoLinhas[id] = { total: 0, semSublinha: 0 };
     distribuicaoLinhas[id].total++;
     if (!w.sublinha) distribuicaoLinhas[id].semSublinha++;
+    const grau = w.conf === 'humano' ? 'humano' : w.conf === 'claude' ? 'claude' : 'agente';
+    confPorGrau[grau]++;
   }
+
+  // Plano 17 (P17.5): legibilidade das leituras (palavras por frase e tamanho da pergunta)
+  const mediasPalavrasFrase = [];
+  let leiturasAte20PalavrasFrase = 0;
+  let perguntasAcima25Palavras = 0;
+  let leiturasComAprofundada = 0;
+  for (const v of Object.values(leituras)) {
+    const txt = typeof v === 'string' ? v : (v?.texto || '');
+    const m = medirPalavrasPorFraseTexto(txt);
+    if (m.frases > 0) {
+      mediasPalavrasFrase.push(m.media);
+      if (m.media <= 20) leiturasAte20PalavrasFrase++;
+    }
+    if (typeof v === 'object' && v) {
+      if (v.leituraAprofundada) leiturasComAprofundada++;
+      const nPerg = String(v.pergunta || '').trim().split(/\s+/).filter(Boolean).length;
+      if (nPerg > 25) perguntasAcima25Palavras++;
+    }
+  }
+  mediasPalavrasFrase.sort((a, b) => a - b);
+  const legibilidadeLeituras = {
+    total: mediasPalavrasFrase.length,
+    medianaPalavrasFrase: mediasPalavrasFrase.length ? mediasPalavrasFrase[Math.floor(mediasPalavrasFrase.length / 2)] : 0,
+    mediaPalavrasFrase: mediasPalavrasFrase.length
+      ? Number((mediasPalavrasFrase.reduce((s, n) => s + n, 0) / mediasPalavrasFrase.length).toFixed(1))
+      : 0,
+    ate20PalavrasFrase: leiturasAte20PalavrasFrase,
+    perguntasAcima25Palavras,
+    comLeituraAprofundada: leiturasComAprofundada,
+  };
   const camposLegados = {
     trabalhosComF: todosComRecorte.filter((w) => Object.hasOwn(w, 'f')).length,
     trabalhosComL: todosComRecorte.filter((w) => Object.hasOwn(w, 'l')).length,
@@ -495,6 +529,8 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       nresDistintosBrutos: nreBrutos.size,
       nresDistintosLimpos: nreLimpos.size,
       nresComPrefixo,
+      confPorGrau,
+      legibilidadeLeituras,
       camposLegados,
     },
   };
@@ -541,6 +577,8 @@ export function executarConferenciaQualidade({
       `| Linhas com resumo \`tx\` repetido — total / mesma cidade (Lista 06) | **${resumo.resumosRepetidosLinhas}** (${resumo.resumosRepetidosMesmaCidade} na mesma cidade) |`,
       `| Cidades da rede sem lugar no mapa (Lista 07) | **${resumo.cidadesSemMapa}** |`,
       `| NREs distintos brutos / limpos / com prefixo \`NRE \` | **${resumo.nresDistintosBrutos}** / **${resumo.nresDistintosLimpos}** / **${resumo.nresComPrefixo}** |`,
+      `| Grau de conferência por vínculo (\`agente\` / \`claude\` / \`humano\` — P17.1) | **${resumo.confPorGrau.agente}** / **${resumo.confPorGrau.claude}** / **${resumo.confPorGrau.humano}** |`,
+      `| Legibilidade das leituras (mediana / média pal. por frase · ≤20 · perguntas >25 — P17.5) | **${resumo.legibilidadeLeituras.medianaPalavrasFrase}** / ${resumo.legibilidadeLeituras.mediaPalavrasFrase} (${resumo.legibilidadeLeituras.ate20PalavrasFrase} ≤ 20; ${resumo.legibilidadeLeituras.perguntasAcima25Palavras} perg. > 25; ${resumo.legibilidadeLeituras.comLeituraAprofundada} com aprofundada) |`,
       `| Campos legados (\`f\` / \`l\` / \`eixos.fase\` / \`papel\` / \`cidade.fase\` / \`papeis\` / \`destaques.fase\` / \`faseLabel\`) | ${leg.trabalhosComF} / ${leg.trabalhosComL} / ${leg.eixosComFase} / ${leg.cidadesComPapel} / ${leg.cidadesComFase} / ${leg.redeComPapeis} / ${leg.destaquesComFase} / ${leg.regioesComFaseLabel} |`,
       '',
     ].join('\n');

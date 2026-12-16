@@ -651,7 +651,7 @@ export class FichaAtrativo {
                   const u = safeHttpsUrl(t.u);
                   return `
                     <li>
-                      <strong>${escapeHtml(t.pt)}</strong>
+                      <strong>${escapeHtml(t.pt)}${t.conf === 'claude' || t.conf === 'humano' ? ` · <span data-conf="${escapeHtml(t.conf)}">Conferida na fonte</span>` : ''}</strong>
                       ${t.tx ? `<p>${escapeHtml(t.tx)}</p>` : ''}
                       <span class="ficha-estudar-cred">
                         Crédito: ${escapeHtml(t.cr)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">ler ${uiIconSvg('external', 11)}</a>` : ''}

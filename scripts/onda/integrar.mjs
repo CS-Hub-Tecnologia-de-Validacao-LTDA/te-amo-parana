@@ -313,6 +313,11 @@ export function normalizarTrabalho(raw, eixoNumero, { exigirEscopo = false } = {
   const tipo = typeof raw.tipo === 'string' && raw.tipo.trim() ? raw.tipo.trim() : undefined;
   const pertinencia =
     raw.pertinencia === 'lugar' ? 'lugar' : raw.pertinencia === 'coleta' ? 'coleta' : undefined;
+  const conf =
+    raw.conf === 'agente' || raw.conf === 'claude' || raw.conf === 'humano' ? raw.conf : undefined;
+  if (raw.conf !== undefined && raw.conf !== '' && !conf) {
+    erros.push(`conf inválido: ${raw.conf}`);
+  }
   if (raw.pertinencia !== undefined && raw.pertinencia !== '' && !pertinencia) {
     erros.push(`pertinencia inválida: ${raw.pertinencia}`);
   }
@@ -391,6 +396,7 @@ export function normalizarTrabalho(raw, eixoNumero, { exigirEscopo = false } = {
   if (recorte) item.recorte = recorte;
   if (tipo) item.tipo = tipo;
   if (pertinencia) item.pertinencia = pertinencia;
+  if (conf && conf !== 'agente') item.conf = conf;
 
   return { ok: true, item, rebaixadoSemPertinencia, prova: typeof raw.prova === 'string' ? raw.prova.trim() : '' };
 }
@@ -678,6 +684,7 @@ export function integrarOnda({
         if (t.tipo) resumo.tipo = t.tipo;
         if (t.escopo) resumo.escopo = t.escopo;
         if (t.pertinencia) resumo.pertinencia = t.pertinencia;
+        if (t.conf && t.conf !== 'agente') resumo.conf = t.conf;
         if (t.cu) resumo.cu = t.cu;
         return resumo;
       });

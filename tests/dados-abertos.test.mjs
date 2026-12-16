@@ -90,6 +90,7 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   const { header: headerRefs, rows: rowsRefs } = parseCsvRows(readFileSync('dist/dados/referencias.csv', 'utf8'));
   assert.ok(headerRefs.includes('tipo'), 'Coluna tipo ausente em referencias.csv');
   assert.ok(headerRefs.includes('pertinencia'), 'Coluna pertinencia ausente em referencias.csv');
+  assert.ok(headerRefs.includes('grau_conferencia'), 'Coluna grau_conferencia ausente em referencias.csv');
   assert.ok(headerRefs.includes('nivel_territorial'), 'Coluna nivel_territorial ausente em referencias.csv');
   assert.ok(headerRefs.includes('sublinha'), 'Coluna sublinha ausente em referencias.csv');
   const totalEsperadoCsv = eixos.resumoContagens.vinculos + (eixos.resumoContagens.vinculosRecorte || 0);
@@ -110,6 +111,9 @@ test('Frente 07: arquivos abertos (/dados/) existem, batem 1:1 com os JSONs, res
   assert.equal(tipoInvalido, undefined, `referencias.csv contém tipo inválido ou vazio: ${JSON.stringify(tipoInvalido)}`);
   const linhaInvalida = rowsRefs.find((r) => !LINHAS_TEMATICAS_IDS.has(r.linha_tematica));
   assert.equal(linhaInvalida, undefined, `referencias.csv contém linha_tematica fora das 9 canônicas: ${JSON.stringify(linhaInvalida)}`);
+  const confValidos = new Set(['agente', 'claude', 'humano']);
+  const confInvalido = rowsRefs.find((r) => !confValidos.has(r.grau_conferencia));
+  assert.equal(confInvalido, undefined, `referencias.csv contém grau_conferencia inválido: ${JSON.stringify(confInvalido)}`);
 
   // 5. Página /dados/ com licença CC BY 4.0, links de download e JSON-LD Dataset
   const html = readFileSync('dist/dados/index.html', 'utf8');
