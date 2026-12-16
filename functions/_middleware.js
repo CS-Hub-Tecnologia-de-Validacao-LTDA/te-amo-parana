@@ -1,3 +1,5 @@
+import { CIDADES_EM_PESQUISA_SLUGS } from './cidades-em-pesquisa-slugs.js';
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (url.hostname === 'teamoparana.com.br' || url.hostname === 'www.teamoparana.com.br') {
@@ -10,6 +12,19 @@ export async function onRequest(context) {
       },
     });
   }
+
+  // Redirecionamento 301 determinístico para qualquer município fora da rede (com ou sem barra final, sem limite de 100 linhas do _redirects)
+  const mCidade = /^(?:\/te-amo-parana)?\/cidade\/([a-z0-9-]+)\/?$/.exec(url.pathname);
+  if (mCidade && CIDADES_EM_PESQUISA_SLUGS.has(mCidade[1])) {
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: `/te-amo-parana/cidades-em-pesquisa/#${mCidade[1]}`,
+        'Cache-Control': 'public, max-age=300',
+      },
+    });
+  }
+
   const response = await context.next();
   if (url.hostname.endsWith('.pages.dev')) {
     const headers = new Headers(response.headers);
