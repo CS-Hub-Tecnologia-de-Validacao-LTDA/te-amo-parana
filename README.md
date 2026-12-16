@@ -30,7 +30,7 @@ O projeto é **pensado para dialogar com** escolas, universidades, a **SETU-PR**
 
 - **Tecnologia:** [Simprax](https://www.simprax.ai) (CS Hub Tecnologia de Validação Ltda. — forma jurídica em atualização).
 - **Uso Público Gratuito & Editais:** [Nossa Comunidade Sustentável (NCS)](https://www.ncs.org.br) (termo escrito entre Simprax e NCS em formalização).
-- **Parceria Metodológica:** Prof.ª Eliane Aparecida Candoti (parceira fundamental da metodologia nascida em Londrina).
+- **Leitura Independente:** em preparação com a Prof.ª Eliane Aparecida Candoti (esta edição estadual ainda não passou por leitura ou revisão dela).
 - **Proteção Ética e LGPD/ECA:** nenhum endereço de terreiro ou casa de matriz africana, terra indígena/tekoha, comunidade quilombola, faxinal, propriedade particular rural, pintura rupestre, garimpo em atividade ou sítio arqueológico vulnerável é publicado. Produções estudantis são anônimas (sem PII nem fotos de menores). Trabalhos com licença não comercial permanecem fora de fichas/páginas comerciais ou patrocinadas.
 
 ## Desenvolvimento Local
