@@ -12,7 +12,7 @@ import {
   itensDePorRecorte,
 } from './onda/integrar.mjs';
 import { ehPesquisaParaAula } from '../src/lib/tipoObra.ts';
-import { medirPalavrasPorFraseTexto } from './gerar-candidatas-piloto.mjs';
+import { medirPalavrasPorFraseTexto, montarCandidatasPiloto } from './gerar-candidatas-piloto.mjs';
 
 export { RAIZ_SITE_PERMITIDA, classificarLinkRuim, detectarGeneroAdivinhado };
 
@@ -396,17 +396,35 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
     confPorGrau[grau]++;
   }
 
-  // Plano 17 (P17.5): legibilidade das leituras (palavras por frase e tamanho da pergunta)
+  // Plano 17 (P17.5) + Plano 18 (P18.3): legibilidade das leituras (candidatas ao piloto separadas do restante)
+  let candidatasPilotoSet = new Set();
+  try {
+    const candidatas = montarCandidatasPiloto({ dataDir });
+    candidatasPilotoSet = new Set((candidatas || []).map((c) => c.municipio));
+  } catch {
+    candidatasPilotoSet = new Set();
+  }
+  const resumirGrupoLegibilidade = (medias) => {
+    const ord = [...medias].sort((a, b) => a - b);
+    return {
+      total: ord.length,
+      medianaPalavrasFrase: ord.length ? ord[Math.floor(ord.length / 2)] : 0,
+      mediaPalavrasFrase: ord.length ? Number((ord.reduce((s, n) => s + n, 0) / ord.length).toFixed(1)) : 0,
+      ate20PalavrasFrase: ord.filter((m) => m <= 20).length,
+    };
+  };
   const mediasPalavrasFrase = [];
-  let leiturasAte20PalavrasFrase = 0;
+  const mediasCandidatas = [];
+  const mediasRestante = [];
   let perguntasAcima25Palavras = 0;
   let leiturasComAprofundada = 0;
-  for (const v of Object.values(leituras)) {
+  for (const [cid, v] of Object.entries(leituras)) {
     const txt = typeof v === 'string' ? v : (v?.texto || '');
     const m = medirPalavrasPorFraseTexto(txt);
     if (m.frases > 0) {
       mediasPalavrasFrase.push(m.media);
-      if (m.media <= 20) leiturasAte20PalavrasFrase++;
+      if (candidatasPilotoSet.has(cid)) mediasCandidatas.push(m.media);
+      else mediasRestante.push(m.media);
     }
     if (typeof v === 'object' && v) {
       if (v.leituraAprofundada) leiturasComAprofundada++;
@@ -414,16 +432,13 @@ export function analisarQualidade({ dataDir = 'src/data' } = {}) {
       if (nPerg > 25) perguntasAcima25Palavras++;
     }
   }
-  mediasPalavrasFrase.sort((a, b) => a - b);
+  const resumoGeralLeg = resumirGrupoLegibilidade(mediasPalavrasFrase);
   const legibilidadeLeituras = {
-    total: mediasPalavrasFrase.length,
-    medianaPalavrasFrase: mediasPalavrasFrase.length ? mediasPalavrasFrase[Math.floor(mediasPalavrasFrase.length / 2)] : 0,
-    mediaPalavrasFrase: mediasPalavrasFrase.length
-      ? Number((mediasPalavrasFrase.reduce((s, n) => s + n, 0) / mediasPalavrasFrase.length).toFixed(1))
-      : 0,
-    ate20PalavrasFrase: leiturasAte20PalavrasFrase,
+    ...resumoGeralLeg,
     perguntasAcima25Palavras,
     comLeituraAprofundada: leiturasComAprofundada,
+    candidatas: resumirGrupoLegibilidade(mediasCandidatas),
+    restante: resumirGrupoLegibilidade(mediasRestante),
   };
   const camposLegados = {
     trabalhosComF: todosComRecorte.filter((w) => Object.hasOwn(w, 'f')).length,
@@ -579,6 +594,7 @@ export function executarConferenciaQualidade({
       `| NREs distintos brutos / limpos / com prefixo \`NRE \` | **${resumo.nresDistintosBrutos}** / **${resumo.nresDistintosLimpos}** / **${resumo.nresComPrefixo}** |`,
       `| Grau de conferência por vínculo (\`agente\` / \`claude\` / \`humano\` — P17.1) | **${resumo.confPorGrau.agente}** / **${resumo.confPorGrau.claude}** / **${resumo.confPorGrau.humano}** |`,
       `| Legibilidade das leituras (mediana / média pal. por frase · ≤20 · perguntas >25 — P17.5) | **${resumo.legibilidadeLeituras.medianaPalavrasFrase}** / ${resumo.legibilidadeLeituras.mediaPalavrasFrase} (${resumo.legibilidadeLeituras.ate20PalavrasFrase} ≤ 20; ${resumo.legibilidadeLeituras.perguntasAcima25Palavras} perg. > 25; ${resumo.legibilidadeLeituras.comLeituraAprofundada} com aprofundada) |`,
+      `| Legibilidade: candidatas ao piloto vs restante (média pal./frase · ≤20 — P18.3) | candidatas (${resumo.legibilidadeLeituras.candidatas.total}): **${resumo.legibilidadeLeituras.candidatas.mediaPalavrasFrase}** (${resumo.legibilidadeLeituras.candidatas.ate20PalavrasFrase} ≤ 20) · restante (${resumo.legibilidadeLeituras.restante.total}): **${resumo.legibilidadeLeituras.restante.mediaPalavrasFrase}** (${resumo.legibilidadeLeituras.restante.ate20PalavrasFrase} ≤ 20) |`,
       `| Campos legados (\`f\` / \`l\` / \`eixos.fase\` / \`papel\` / \`cidade.fase\` / \`papeis\` / \`destaques.fase\` / \`faseLabel\`) | ${leg.trabalhosComF} / ${leg.trabalhosComL} / ${leg.eixosComFase} / ${leg.cidadesComPapel} / ${leg.cidadesComFase} / ${leg.redeComPapeis} / ${leg.destaquesComFase} / ${leg.regioesComFaseLabel} |`,
       '',
     ].join('\n');

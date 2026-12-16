@@ -17,6 +17,7 @@ import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
 import { formatarFonteFotos } from '../src/lib/resumoFotos.ts';
+import { renderSecaoLeituraAprofundada } from '../src/lib/leituraAprofundada.ts';
 import { parseCsvLine } from './conferir-links.mjs';
 import {
   BASE,
@@ -255,7 +256,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>${h(tituloSecaoPesquisas(cid.nome, regional))}</h2>
         ${regional ? `<p class="hub-aviso" role="note" data-aviso-regional>${h(avisoSegundoNivelTexto(cid.nome, qtdPesquisasProprias))} Se você conhece uma pesquisa sobre ${h(cid.nome)}, <a href="${h(urlSugerirPesquisaCidade(cid.nome))}">conte para a gente</a>.</p>` : ''}
         ${textoLeitura ? `<p>${h(textoLeitura)}</p>` : ''}
-        ${leituraAprofundada ? `<details class="hub-leitura-aprofundada"><summary>Leitura aprofundada (professores e ensino médio)</summary><p>${h(leituraAprofundada)}</p></details>` : ''}
+        ${renderSecaoLeituraAprofundada(leituraAprofundada, 'pt', h)}
       </section>` : ''}
       ${linhasPrincipais.length ? `<section data-linhas-tematicas aria-label="Linhas temáticas nas pesquisas de ${h(cid.nome)}">
         <h2>Linhas temáticas em destaque</h2>
