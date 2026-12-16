@@ -16,6 +16,7 @@ import { formatarDataBr, urlSugerirCorrecaoCidade } from '../src/lib/conferidoEm
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
+import { formatarFonteFotos } from '../src/lib/resumoFotos.ts';
 import {
   BASE,
   IRMA_URL,
@@ -662,12 +663,12 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
   {
     const url = `${SITE_URL}/agenda-2030/`;
     const capa = fotos.get('foz-cataratas-garganta') || fotos.get('pg-buraco-padre-cach');
-    const desc = `Atlas Te Amo Paraná e Agenda 2030 (ODS 4, 8, 10, 11, 12, 15, 17): ${atrativos.length} lugares em ${redeParana.resumo.cidadesNoMapa} cidades no mapa e rede de ${redeParana.resumo.cidades} + ${redeParana.resumo.cidadesRegionais || 0} municípios com a NCS.`;
+    const desc = `Agenda 2030 no Te Amo Paraná (7 ODS): ${atrativos.length} lugares, ${redeParana.resumo.cidades} cidades com pesquisa própria e ${redeParana.resumo.cidadesRegionais || 0} cobertas por estudos regionais no acervo.`;
 
     const html = `<main id="edicao" class="hub-ncs">
       ${topoHub()}
       <header class="hub-cabeca">
-        <span class="hub-selo">Agenda 2030 da ONU · Impacto Estadual NCS</span>
+        <span class="hub-selo">Agenda 2030 da ONU · Relato de impacto da NCS</span>
         <h1>Agenda 2030 no Paraná</h1>
         <p class="hub-lead">Cada eixo territorial, ficha histórica e atividade escolar do Te Amo Paraná liga educação pública de qualidade, patrimônio, economia criativa e biodiversidade, em um projeto gratuito e sem fins lucrativos.</p>
         <div class="hub-acoes">
@@ -698,7 +699,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     </main>`;
 
     const jsonLd = jsonLdPaginaSimples({
-      titulo: 'Agenda 2030 no Paraná — ODS e Impacto NCS',
+      titulo: 'Agenda 2030 no Paraná — ODS e Relato de Impacto da NCS',
       descricao: desc,
       url,
     });
@@ -782,7 +783,17 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
         <ul class="hub-lista">
-          ${fontes.map(f => `<li><strong>${h(f.titulo)}</strong><span>${h(f.autoria)} — ${h(f.descricao)}${linkSeguro(f.url) ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`).join('')}
+          ${(() => {
+            const fonteFotosDinamica = formatarFonteFotos(fotos.values());
+            return fontes
+              .map((f) => {
+                const ehFotos = f.id === 'wikimedia-commons';
+                const tit = ehFotos ? fonteFotosDinamica.titulo : f.titulo;
+                const descFonte = ehFotos ? fonteFotosDinamica.descricao : f.descricao;
+                return `<li${ehFotos ? ' data-acervo-fotos' : ''}><strong>${h(tit)}</strong><span>${h(f.autoria)} — ${h(descFonte)}${linkSeguro(f.url) ? ` <a href="${h(f.url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ''}</span></li>`;
+              })
+              .join('');
+          })()}
         </ul>
       </section>
       ${rodapeInstitucionalHtml()}

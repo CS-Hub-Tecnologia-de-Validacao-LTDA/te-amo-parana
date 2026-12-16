@@ -1,5 +1,6 @@
-// Gerador de páginas em Inglês (/en/) e Espanhol (/es/) — Frente 05 (Decisão D4).
-// Sem dependências externas; 40 fichas prioritárias, 14 rotas estaduais, capa e Sobre.
+// Gerador de páginas em Inglês (/en/) e Espanhol (/es/) — Frente 05 (Decisão D4) e P17.10.
+// Sem dependências externas; gerado dos mesmos dados do português (todos os lugares e todas as rotas),
+// sinalizando "translation pending" / "traducción pendiente" nas fichas e rotas ainda em português.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -32,17 +33,20 @@ const UI = {
     seletorLabel: 'Language',
     avisoIa: 'Machine-assisted translation reviewed by AI; confirm opening hours and practical details on the official site.',
     voltarHome: '← Te Amo Paraná (EN)',
-    navLugares: '40 Places',
-    navRotas: '14 Routes',
+    navLugaresLabel: 'Places',
+    navRotasLabel: 'Routes',
     navSobre: 'About',
     navPt: 'Versão completa em português',
     homeSelo: 'Free Cultural & Nature Atlas · Paraná, Brazil',
     homeTitulo: 'Te Amo Paraná — English Guide',
-    homeLead: 'A free, ad-free public atlas of Paraná (Southern Brazil), donated by Simprax to the civil society organization Nossa Comunidade Sustentável (NCS). Explore 40 priority places — including Iguaçu Falls, Curitiba, Coastal Paraná and Campos Gerais — and 14 statewide routes.',
     homeCtaMapa: 'Open interactive map (Portuguese)',
     homeCtaSobre: 'About the atlas',
-    homeSecRotas: '14 Statewide Routes',
-    homeSecLugares: '40 Priority Places in Paraná',
+    homeSecRotasSufixo: 'Routes in Paraná',
+    homeSecLugaresSufixo: 'Places in Paraná',
+    homeSecLugaresTraduzidos: 'Translated place guides',
+    homeSecLugaresPendentes: 'More places in the atlas (translation pending)',
+    traducaoPendente: 'translation pending',
+    avisoRotaPendente: 'Translation pending: this route keeps its original Portuguese text below until translated.',
     verFicha: 'Read place guide →',
     verRota: 'Open route →',
     sobreSelo: 'Digital Public Good · Open Source · Zero Tracking',
@@ -104,17 +108,20 @@ const UI = {
     seletorLabel: 'Idioma',
     avisoIa: 'Traducción automática revisada por IA; confirme horarios y datos prácticos en el sitio oficial del lugar.',
     voltarHome: '← Te Amo Paraná (ES)',
-    navLugares: '40 Lugares',
-    navRotas: '14 Rutas',
+    navLugaresLabel: 'Lugares',
+    navRotasLabel: 'Rutas',
     navSobre: 'Acerca de',
     navPt: 'Versión completa en portugués',
     homeSelo: 'Atlas Cultural y Natural Gratuito · Paraná, Brasil',
     homeTitulo: 'Te Amo Paraná — Guía en Español',
-    homeLead: 'Atlas público gratuito y sin anuncios del estado de Paraná (sur de Brasil), cedido por Simprax a la organización civil Nossa Comunidade Sustentável (NCS). Explore 40 lugares prioritarios — incluidas las Cataratas del Iguazú, Curitiba, el Litoral y Campos Gerais — y 14 rutas estatales.',
     homeCtaMapa: 'Abrir mapa interactivo (portugués)',
     homeCtaSobre: 'Acerca del atlas',
-    homeSecRotas: '14 Rutas Estatales',
-    homeSecLugares: '40 Lugares Prioritarios en Paraná',
+    homeSecRotasSufixo: 'Rutas en Paraná',
+    homeSecLugaresSufixo: 'Lugares en Paraná',
+    homeSecLugaresTraduzidos: 'Fichas traducidas',
+    homeSecLugaresPendentes: 'Más lugares del atlas (traducción pendiente)',
+    traducaoPendente: 'traducción pendiente',
+    avisoRotaPendente: 'Traducción pendiente: esta ruta conserva su texto original en portugués mientras se prepara la traducción.',
     verFicha: 'Abrir ficha del lugar →',
     verRota: 'Abrir ruta →',
     sobreSelo: 'Bien Público Digital · Código Abierto · Sin Rastreo',
@@ -229,9 +236,11 @@ export function carregarTraducoes() {
   const paradasEn = JSON.parse(readFileSync('src/data/i18n/paradas.en.json', 'utf8'));
   const paradasEs = JSON.parse(readFileSync('src/data/i18n/paradas.es.json', 'utf8'));
 
+  const roteirosLista = JSON.parse(readFileSync('src/data/roteiros.json', 'utf8'));
+
   const caminhosTraduzidos = new Set(['/', '/sobre/']);
   for (const id of Object.keys(atrativosEn)) caminhosTraduzidos.add(`/lugar/${id}/`);
-  for (const id of Object.keys(roteirosEn)) caminhosTraduzidos.add(`/passeios/${id}/`);
+  for (const r of roteirosLista) caminhosTraduzidos.add(`/passeios/${r.id}/`);
 
   return { atrativosEn, atrativosEs, roteirosEn, roteirosEs, paradasEn, paradasEs, caminhosTraduzidos };
 }
@@ -301,13 +310,13 @@ function barraIdioma(lang, ptPath) {
 </nav>`;
 }
 
-function topoIdioma(lang) {
+function topoIdioma(lang, { totalLugares, totalRotas }) {
   const ui = UI[lang];
   return `<nav class="hub-topo" aria-label="${ui.nomeSite}">
     <a href="${BASE}/${lang}/">${ui.voltarHome}</a>
     <div class="hub-topo-links">
-      <a href="${BASE}/${lang}/#places">${ui.navLugares}</a>
-      <a href="${BASE}/${lang}/#routes">${ui.navRotas}</a>
+      <a href="${BASE}/${lang}/#places">${totalLugares} ${ui.navLugaresLabel}</a>
+      <a href="${BASE}/${lang}/#routes">${totalRotas} ${ui.navRotasLabel}</a>
       <a href="${BASE}/${lang}/sobre/">${ui.navSobre}</a>
       <a href="${BASE}/" hreflang="pt-BR">${ui.navPt}</a>
     </div>
@@ -404,7 +413,10 @@ export async function gerarPaginasIdiomas({
   const hubCssConteudo = readFileSync('src/styles/hub.css', 'utf8');
   const estilo = `${BASE}/assets/hub-${createHash('sha256').update(hubCssConteudo).digest('hex').slice(0, 12)}.css`;
   const detalhes = ler('atrativos-detalhes');
-  const roteiros = new Map(ler('roteiros').map((r) => [r.id, r]));
+  const atrativosLista = ler('atrativos');
+  const roteirosLista = ler('roteiros');
+  const roteiros = new Map(roteirosLista.map((r) => [r.id, r]));
+  const passeios = new Map(ler('passeios').map((p) => [p.id, p]));
   const fichaEstudos = ler('ficha-estudos');
   const redeParana = ler('rede-parana');
   const eixosEscola = ler('eixos-escola');
@@ -417,51 +429,76 @@ export async function gerarPaginasIdiomas({
   const idsFichas = Object.keys(atrativosEn);
   const idsRotas = Object.keys(roteirosEn);
   const totalCidadesRede = redeParana.cidades.length;
+  const cidadesPrincipais = redeParana.resumo.cidades;
+  const cidadesRegionais = redeParana.resumo.cidadesRegionais || 0;
+  const cidadesMapa = redeParana.resumo.cidadesNoMapa;
+  const totalEixos = redeParana.resumo.eixos;
   const totalLugaresMapa = lugares.size;
   const totalRotasAtlas = roteiros.size;
   const totalFotosAbertas = fotos.size;
+  const fichasComFoto = new Set([...fotos.values()].map((f) => f.espaco)).size;
   const totalObras = eixosEscola.resumoContagens.obras;
   const totalVinculos = eixosEscola.resumoContagens.vinculos;
   const totalPesquisas = eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0;
+  const totaisNav = { totalLugares: totalLugaresMapa, totalRotas: totalRotasAtlas };
   let totalGeradas = 0;
 
   for (const lang of ['en', 'es']) {
     const ui = UI[lang];
+    const fmt = (n) => Number(n).toLocaleString(lang === 'en' ? 'en-US' : 'es-ES');
     const mapaAtr = lang === 'en' ? atrativosEn : atrativosEs;
     const mapaRot = lang === 'en' ? roteirosEn : roteirosEs;
     const mapaParadas = lang === 'en' ? paradasEn : paradasEs;
+    const homeSecRotas = `${totalRotasAtlas} ${ui.homeSecRotasSufixo}`;
+    const homeSecLugares = `${totalLugaresMapa} ${ui.homeSecLugaresSufixo}`;
+    const homeLead =
+      lang === 'en'
+        ? `A free, ad-free public atlas of Paraná (Southern Brazil), donated by Simprax to Nossa Comunidade Sustentável (NCS): ${fmt(totalCidadesRede)} municipalities (${fmt(cidadesPrincipais)} with dedicated research and ${fmt(cidadesRegionais)} through regional research; ${fmt(cidadesMapa)} with mapped places), ${fmt(totalLugaresMapa)} places, ${fmt(totalEixos)} axes, ${fmt(totalRotasAtlas)} routes, ${fmt(totalFotosAbertas)} open-license photos (${fmt(fichasComFoto)} illustrated places), and ${fmt(totalObras)} references (${fmt(totalPesquisas)} research studies).`
+        : `Atlas público gratuito y sin anuncios del estado de Paraná (sur de Brasil), cedido por Simprax a Nossa Comunidade Sustentável (NCS): ${fmt(totalCidadesRede)} municipios (${fmt(cidadesPrincipais)} con investigación propia y ${fmt(cidadesRegionais)} mediante investigación regional; ${fmt(cidadesMapa)} con lugares en el mapa), ${fmt(totalLugaresMapa)} lugares, ${fmt(totalEixos)} ejes, ${fmt(totalRotasAtlas)} rutas, ${fmt(totalFotosAbertas)} fotografías con licencia abierta (${fmt(fichasComFoto)} lugares con foto) y ${fmt(totalObras)} referencias (${fmt(totalPesquisas)} investigaciones).`;
+    const homeMetaDesc =
+      lang === 'en'
+        ? `Paraná Atlas: ${fmt(cidadesPrincipais)} cities (+${fmt(cidadesRegionais)} reg.), ${fmt(totalLugaresMapa)} places in ${fmt(cidadesMapa)} cities (${fmt(totalFotosAbertas)} photos), ${fmt(totalEixos)} axes, ${fmt(totalRotasAtlas)} routes, ${fmt(totalObras)} references.`
+        : `Atlas de Paraná: ${fmt(cidadesPrincipais)} ciudades (+${fmt(cidadesRegionais)} reg.), ${fmt(totalLugaresMapa)} lugares en ${fmt(cidadesMapa)} ciudades (${fmt(totalFotosAbertas)} fotos), ${fmt(totalEixos)} ejes, ${fmt(totalRotasAtlas)} rutas, ${fmt(totalObras)} referencias.`;
+    const lugaresPendentes = atrativosLista.filter((a) => !mapaAtr[a.id]);
 
     // 1. Home /{lang}/
     {
       const ptPath = '/';
       const url = `${dominio}/${lang}/`;
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}">
-        ${topoIdioma(lang)}
+        ${topoIdioma(lang, totaisNav)}
         <header class="hub-cabeca">
           <span class="hub-selo">${h(ui.homeSelo)}</span>
           <h1>${h(ui.homeTitulo)}</h1>
-          <p class="hub-lead">${h(ui.homeLead)}</p>
+          <p class="hub-lead" data-totais-atlas data-total-cidades="${totalCidadesRede}" data-total-principais="${cidadesPrincipais}" data-total-regionais="${cidadesRegionais}" data-total-cidades-mapa="${cidadesMapa}" data-total-lugares="${totalLugaresMapa}" data-total-rotas="${totalRotasAtlas}" data-total-fotos="${totalFotosAbertas}" data-total-eixos="${totalEixos}" data-total-obras="${totalObras}" data-total-pesquisas="${totalPesquisas}">${h(homeLead)}</p>
           <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
           <div class="hub-acoes">
             <a class="hub-btn" href="${BASE}/?mapa=1" hreflang="pt-BR">${h(ui.homeCtaMapa)}</a>
             <a class="hub-btn-sec" href="${BASE}/${lang}/sobre/">${h(ui.homeCtaSobre)}</a>
           </div>
         </header>
-        <section id="routes" aria-label="${h(ui.homeSecRotas)}">
-          <h2>${h(ui.homeSecRotas)}</h2>
-          <ul class="hub-lista">
-            ${idsRotas
-              .map((rid) => {
+        <section id="routes" aria-label="${h(homeSecRotas)}">
+          <h2>${h(homeSecRotas)}</h2>
+          <ul class="hub-lista" data-lista-rotas>
+            ${roteirosLista
+              .map((r) => {
+                const rid = r.id;
                 const tr = mapaRot[rid];
-                const r = roteiros.get(rid);
+                const pas = passeios.get(rid);
                 const rotaLeitura = Boolean(r.somenteLeitura || r.paradas.some((pid) => leitura(lugares.get(pid))));
-                return `<li><a href="${BASE}/${lang}/passeios/${h(rid)}/">${h(tr.tituloPasseio)} — ${h(tr.nome)}</a><span>${h(tr.subtitulo)} · ${r.paradas.length} ${rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span></li>`;
+                const unid = rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas');
+                if (tr) {
+                  return `<li><a href="${BASE}/${lang}/passeios/${h(rid)}/">${h(tr.tituloPasseio)} — ${h(tr.nome)}</a><span>${h(tr.subtitulo)} · ${r.paradas.length} ${unid}</span></li>`;
+                }
+                const titPt = pas?.titulo || r.nome;
+                return `<li data-traducao-pendente><a href="${BASE}/${lang}/passeios/${h(rid)}/"><span lang="pt-BR">${h(titPt)} — ${h(r.nome)}</span> <em>(${h(ui.traducaoPendente)})</em></a><span><span lang="pt-BR">${h(r.subtitulo)}</span> · ${r.paradas.length} ${unid}</span></li>`;
               })
               .join('')}
           </ul>
         </section>
-        <section id="places" aria-label="${h(ui.homeSecLugares)}">
-          <h2>${h(ui.homeSecLugares)}</h2>
+        <section id="places" aria-label="${h(homeSecLugares)}">
+          <h2>${h(homeSecLugares)}</h2>
+          <p>${h(ui.homeSecLugaresTraduzidos)} (${idsFichas.length})</p>
           <div class="hub-grid">
             ${idsFichas
               .map((fid) => {
@@ -478,6 +515,15 @@ export async function gerarPaginasIdiomas({
               })
               .join('')}
           </div>
+          ${lugaresPendentes.length ? `<h3>${h(ui.homeSecLugaresPendentes)} (${lugaresPendentes.length})</h3>
+          <ul class="hub-lista" data-lugares-pendentes>
+            ${lugaresPendentes
+              .map(
+                (a) =>
+                  `<li data-traducao-pendente><a href="${BASE}/lugar/${h(a.id)}/" hreflang="pt-BR" lang="pt-BR">${h(a.nome)} (${h(a.cidade)})</a><span>${h(ui.traducaoPendente)}${leitura(a) ? ` · ${lang === 'en' ? 'Reading only' : 'Solo lectura'}` : ''}</span></li>`,
+              )
+              .join('')}
+          </ul>` : ''}
         </section>
         ${rodapeIdioma(lang)}
       </main>`;
@@ -491,7 +537,7 @@ export async function gerarPaginasIdiomas({
             '@id': `${url}#webpage`,
             url,
             name: normalizarTitulo(ui.homeTitulo),
-            description: normalizarDescricao(ui.homeLead),
+            description: normalizarDescricao(homeMetaDesc),
             inLanguage: lang,
             isPartOf: { '@id': WEBSITE_ID },
             publisher: { '@id': NCS_ID },
@@ -509,7 +555,7 @@ export async function gerarPaginasIdiomas({
         lang,
         ptPath,
         titulo: ui.homeTitulo,
-        descricao: ui.homeLead,
+        descricao: homeMetaDesc,
         estilo,
         htmlMain,
         jsonLd,
@@ -528,19 +574,16 @@ export async function gerarPaginasIdiomas({
     {
       const ptPath = '/sobre/';
       const url = `${dominio}/${lang}/sobre/`;
-      const cidadesPrincipais = redeParana.resumo.cidades;
-      const cidadesRegionais = redeParana.resumo.cidadesRegionais || 0;
-      const cidadesMapa = redeParana.resumo.cidadesNoMapa;
       const textoSobre1Dinamico =
         lang === 'en'
-          ? `The full Portuguese edition covers ${totalCidadesRede} municipalities (${cidadesPrincipais} with dedicated research and ${cidadesRegionais} through regional research; ${cidadesMapa} with mapped places), ${totalLugaresMapa} mapped places, ${totalRotasAtlas} routes, ${totalFotosAbertas} open-license photographs, and ${totalObras.toLocaleString('en-US')} distinct references (${totalPesquisas.toLocaleString('en-US')} research studies and other public sources; ${totalVinculos.toLocaleString('en-US')} city links) for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_EN}`
-          : `La edición completa en portugués reúne ${totalCidadesRede} municipios (${cidadesPrincipais} con investigación propia y ${cidadesRegionais} mediante investigación regional; ${cidadesMapa} con lugares en el mapa), ${totalLugaresMapa} lugares en el mapa, ${totalRotasAtlas} rutas, ${totalFotosAbertas} fotografías con licencia abierta y ${totalObras.toLocaleString('es-ES')} referencias distintas (${totalPesquisas.toLocaleString('es-ES')} investigaciones y otras fuentes públicas; ${totalVinculos.toLocaleString('es-ES')} vínculos por ciudad) para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_ES}`;
+          ? `The atlas covers ${fmt(totalCidadesRede)} municipalities (${fmt(cidadesPrincipais)} with dedicated research and ${fmt(cidadesRegionais)} through regional research; ${fmt(cidadesMapa)} with mapped places), ${fmt(totalLugaresMapa)} mapped places, ${fmt(totalRotasAtlas)} routes, ${fmt(totalFotosAbertas)} open-license photographs, and ${fmt(totalObras)} distinct references (${fmt(totalPesquisas)} research studies and other public sources; ${fmt(totalVinculos)} city links) for public schools — with zero ads, zero paid rankings, zero user accounts, and strict privacy protection (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_EN}`
+          : `El atlas reúne ${fmt(totalCidadesRede)} municipios (${fmt(cidadesPrincipais)} con investigación propia y ${fmt(cidadesRegionais)} mediante investigación regional; ${fmt(cidadesMapa)} con lugares en el mapa), ${fmt(totalLugaresMapa)} lugares en el mapa, ${fmt(totalRotasAtlas)} rutas, ${fmt(totalFotosAbertas)} fotografías con licencia abierta y ${fmt(totalObras)} referencias distintas (${fmt(totalPesquisas)} investigaciones y otras fuentes públicas; ${fmt(totalVinculos)} vínculos por ciudad) para escuelas públicas — sin anuncios, sin rankings pagos, sin registro y con protección de privacidad (LGPD). ${DEFINICAO_PESQUISA_REGIONAL_ES}`;
       const textoSobre3Dinamico =
         lang === 'en'
-          ? `This English edition presents ${idsFichas.length} priority places (including Foz do Iguaçu, Curitiba, Coast, and Campos Gerais) and ${idsRotas.length} statewide routes. Original Portuguese titles, author names, and official citations are preserved as in the source.`
-          : `Esta edición en español reúne ${idsFichas.length} lugares prioritarios (incluidos Foz do Iguaçu, Curitiba, Litoral y Campos Gerais) y ${idsRotas.length} rutas estatales. Los títulos de investigaciones, nombres de autores y citas oficiales se conservan tal como figuran en la fuente original.`;
+          ? `This English edition reflects the same ${fmt(totalLugaresMapa)} places and ${fmt(totalRotasAtlas)} routes as the Portuguese edition: ${idsFichas.length} place guides and ${idsRotas.length} routes have full translations, while the remaining entries show their original Portuguese titles marked "${ui.traducaoPendente}". Original Portuguese research titles, author names, and official citations are preserved as in the source.`
+          : `Esta edición en español refleja los mismos ${fmt(totalLugaresMapa)} lugares y ${fmt(totalRotasAtlas)} rutas de la edición en portugués: ${idsFichas.length} fichas de lugares y ${idsRotas.length} rutas cuentan con traducción completa, mientras que las demás entradas muestran su título original en portugués con la marca "${ui.traducaoPendente}". Los títulos de investigaciones, nombres de autores y citas oficiales se conservan tal como figuran en la fuente original.`;
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}">
-        ${topoIdioma(lang)}
+        ${topoIdioma(lang, totaisNav)}
         <header class="hub-cabeca">
           <span class="hub-selo">${h(ui.sobreSelo)}</span>
           <h1>${h(ui.sobreTitulo)}</h1>
@@ -636,7 +679,7 @@ export async function gerarPaginasIdiomas({
       const mailCorr = `mailto:contato@ncs.org.br?subject=${encodeURIComponent(`${ui.assuntoCorrecao}: ${a.nome} (${id}) — Te Amo Paraná`)}`;
 
       const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-lugar="${h(id)}">
-        ${topoIdioma(lang)}
+        ${topoIdioma(lang, totaisNav)}
         <header class="hub-cabeca">
           <span class="hub-selo">${h(a.cidade)}, Paraná · ${estudo ? (lang === 'en' ? 'Reading & research only' : 'Solo lectura') : h(acessoTrad)}</span>
           <h1>${h(tr.nome)}</h1>
@@ -747,32 +790,41 @@ export async function gerarPaginasIdiomas({
       totalGeradas++;
     }
 
-    // 4. 14 rotas estaduais /{lang}/passeios/<id>/
-    for (const rid of idsRotas) {
-      const r = roteiros.get(rid);
-      const tr = mapaRot[rid];
+    // 4. Todas as rotas /{lang}/passeios/<id>/ (traduzidas + pendentes de tradução)
+    for (const r of roteirosLista) {
+      const rid = r.id;
+      const tr = mapaRot[rid] || null;
+      const pas = passeios.get(rid) || {};
+      const traduzida = Boolean(tr);
+      const nomeRota = traduzida ? tr.nome : r.nome;
+      const tituloPasseio = traduzida ? tr.tituloPasseio : pas.titulo || r.nome;
+      const subtituloRota = traduzida ? tr.subtitulo : r.subtitulo;
+      const conviteRota = traduzida ? tr.convite : pas.convite || r.descricao;
+      const descricaoRota = traduzida ? tr.descricao : r.descricao;
+      const perguntaRota = traduzida ? tr.pergunta : pas.pergunta || '';
       const ptPath = `/passeios/${rid}/`;
       const url = `${dominio}/${lang}${ptPath}`;
       const paradas = r.paradas.map((pid) => lugares.get(pid)).filter(Boolean);
       const rotaLeitura = Boolean(r.somenteLeitura || paradas.some(leitura));
+      const langPtAttr = traduzida ? '' : ' lang="pt-BR"';
 
-      const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-rota="${h(rid)}">
-        ${topoIdioma(lang)}
+      const htmlMain = `<main id="edicao" class="hub-ncs" data-i18n-page="${lang}" data-i18n-rota="${h(rid)}"${traduzida ? '' : ' data-traducao-pendente'}>
+        ${topoIdioma(lang, totaisNav)}
         <header class="hub-cabeca">
-          <span class="hub-selo">${h(tr.nome)} · ${paradas.length} ${rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}</span>
-          <h1>${h(tr.tituloPasseio)}</h1>
-          <p class="hub-lead">${h(tr.subtitulo)}</p>
-          <p class="hub-aviso" role="note" data-aviso-traducao>${h(ui.avisoIa)}</p>
+          <span class="hub-selo"><span${langPtAttr}>${h(nomeRota)}</span> · ${paradas.length} ${rotaLeitura ? (lang === 'en' ? 'readings' : 'lecturas') : (lang === 'en' ? 'stops' : 'paradas')}${traduzida ? '' : ` · ${h(ui.traducaoPendente)}`}</span>
+          <h1${langPtAttr}>${h(tituloPasseio)}</h1>
+          <p class="hub-lead"${langPtAttr}>${h(subtituloRota)}</p>
+          <p class="hub-aviso" role="note" data-aviso-traducao${traduzida ? '' : ' data-traducao-pendente'}>${h(traduzida ? ui.avisoIa : ui.avisoRotaPendente)}</p>
           <div class="hub-acoes">
             <a class="hub-btn" href="${BASE}/passeios/${h(rid)}/" hreflang="pt-BR">${h(ui.rotaVersaoPt)}</a>
             <a class="hub-btn-sec" href="${BASE}/${lang}/">${h(ui.voltarHome)}</a>
           </div>
         </header>
         ${rotaLeitura ? `<p class="hub-aviso" role="note"><strong>${h(ui.rotaModoLeitura)}</strong></p>` : ''}
-        <section aria-label="${h(tr.nome)}">
-          <p>${h(tr.convite)}</p>
-          <p>${h(tr.descricao)}</p>
-          <p class="hub-aviso"><strong>${h(ui.rotaPergunta)}:</strong> ${h(tr.pergunta)}</p>
+        <section aria-label="${h(nomeRota)}">
+          <p${langPtAttr}>${h(conviteRota)}</p>
+          <p${langPtAttr}>${h(descricaoRota)}</p>
+          ${perguntaRota ? `<p class="hub-aviso"><strong>${h(ui.rotaPergunta)}:</strong> <span${langPtAttr}>${h(perguntaRota)}</span></p>` : ''}
         </section>
         <section aria-label="${h(rotaLeitura ? ui.rotaLeituras : ui.rotaParadas)}">
           <h2>${h(rotaLeitura ? ui.rotaLeituras : ui.rotaParadas)} (${paradas.length})</h2>
@@ -785,9 +837,10 @@ export async function gerarPaginasIdiomas({
                 const nomeStop = trStop ? trStop.nome : trParada ? trParada.nome : p.nome;
                 const resStop = trStop ? trStop.resumo : trParada ? trParada.resumo : p.resumo;
                 const temTextoTraduzido = Boolean(trStop || trParada);
+                const notaPendente = trStop ? '' : ` <em>(${h(temTextoTraduzido ? ui.rotaEmPt : ui.traducaoPendente)})</em>`;
                 return `<li>
                   <a href="${href}"${trStop ? '' : ' hreflang="pt-BR"'}${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${String(idx + 1).padStart(2, '0')} · ${h(nomeStop)} (${h(p.cidade)})</a>
-                  <span${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${h(resStop)}${trStop ? '' : ` <em>(${h(ui.rotaEmPt)})</em>`}</span>
+                  <span${temTextoTraduzido ? '' : ' lang="pt-BR"'}>${h(resStop)}${notaPendente}</span>
                 </li>`;
               })
               .join('')}
@@ -803,8 +856,8 @@ export async function gerarPaginasIdiomas({
           {
             '@type': 'TouristTrip',
             '@id': `${url}#trip`,
-            name: tr.tituloPasseio,
-            description: tr.descricao,
+            name: tituloPasseio,
+            description: descricaoRota,
             url,
             inLanguage: lang,
             provider: { '@id': NCS_ID },
@@ -812,7 +865,7 @@ export async function gerarPaginasIdiomas({
           breadcrumb([
             ['NCS', NCS_URL],
             [lang.toUpperCase(), `${dominio}/${lang}/`],
-            [tr.tituloPasseio, url],
+            [tituloPasseio, url],
           ]),
         ],
       };
@@ -821,14 +874,16 @@ export async function gerarPaginasIdiomas({
         modelo,
         lang,
         ptPath,
-        titulo: `${tr.tituloPasseio} — ${tr.nome}`,
-        descricao: `${tr.subtitulo}. ${tr.convite}`,
+        titulo: traduzida ? `${tituloPasseio} — ${nomeRota}` : `${tituloPasseio} (${ui.traducaoPendente})`,
+        descricao: traduzida
+          ? `${subtituloRota}. ${conviteRota}`
+          : `${lang === 'en' ? 'Translation pending.' : 'Traducción pendiente.'} ${nomeRota}: ${subtituloRota}. ${conviteRota}`,
         estilo,
         htmlMain,
         jsonLd,
         h,
         dominio,
-        ogImageAlt: `${tr.tituloPasseio} — ${tr.nome} · Te Amo Paraná`,
+        ogImageAlt: `${tituloPasseio} — ${nomeRota} · Te Amo Paraná`,
       });
       mkdirSync(`${outDir}${pathFinal}`, { recursive: true });
       writeFileSync(`${outDir}${pathFinal}index.html`, doc);
