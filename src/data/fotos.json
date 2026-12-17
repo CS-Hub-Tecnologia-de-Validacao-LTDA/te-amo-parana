@@ -1634,6 +1634,72 @@
       "arquivoThumb": "fotos/thumbs/foz-parque-aves-960-thumb.webp"
     },
     {
+      "id": "foz-pda-arara-vermelha",
+      "espaco": "foz-parque-das-aves",
+      "epoca": "atual",
+      "arquivo": "fotos/foz-pda-arara-vermelha.webp",
+      "legenda": "Arara-vermelha no Parque das Aves — Foz do Iguaçu",
+      "dataTexto": "s.d.",
+      "autor": "Parque das Aves",
+      "acervo": "Banco de imagens do Parque das Aves (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 427,
+      "arquivoThumb": "fotos/thumbs/foz-pda-arara-vermelha-thumb.webp",
+      "cessao": {
+        "quem": "Parque das Aves (Foz do Iguaçu)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos do banco de imagens do parque, com o crédito Parque das Aves"
+      }
+    },
+    {
+      "id": "foz-pda-tucano-toco",
+      "espaco": "foz-parque-das-aves",
+      "epoca": "atual",
+      "arquivo": "fotos/foz-pda-tucano-toco.webp",
+      "legenda": "Tucano-toco no Parque das Aves — Foz do Iguaçu",
+      "dataTexto": "s.d.",
+      "autor": "Parque das Aves",
+      "acervo": "Banco de imagens do Parque das Aves (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 426,
+      "arquivoThumb": "fotos/thumbs/foz-pda-tucano-toco-thumb.webp",
+      "cessao": {
+        "quem": "Parque das Aves (Foz do Iguaçu)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos do banco de imagens do parque, com o crédito Parque das Aves"
+      }
+    },
+    {
+      "id": "foz-pda-jacutinga",
+      "espaco": "foz-parque-das-aves",
+      "epoca": "atual",
+      "arquivo": "fotos/foz-pda-jacutinga.webp",
+      "legenda": "Jacutinga, ave ameaçada da Mata Atlântica, no Parque das Aves — Foz do Iguaçu",
+      "dataTexto": "s.d.",
+      "autor": "Parque das Aves",
+      "acervo": "Banco de imagens do Parque das Aves (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 360,
+      "arquivoThumb": "fotos/thumbs/foz-pda-jacutinga-thumb.webp",
+      "cessao": {
+        "quem": "Parque das Aves (Foz do Iguaçu)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos do banco de imagens do parque, com o crédito Parque das Aves"
+      }
+    },
+    {
       "id": "foz-itaipu-dia",
       "espaco": "foz-usina-itaipu",
       "epoca": "atual",
