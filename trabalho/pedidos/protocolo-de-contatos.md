@@ -27,11 +27,11 @@
 ## Números em 17/12/2026
 
 - **99 pedidos** enviados a 92 instituições de 78 cidades, sobre 145 lugares, entre 11/12/2026 e 16/12/2026.
-- **17 instituições responderam**. 11 mandaram informação de fato e 6 encaminharam o pedido, prometeram ou passaram outro contato.
-- **11 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
+- **18 instituições responderam**. 12 mandaram informação de fato e 6 encaminharam o pedido, prometeram ou passaram outro contato.
+- **12 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
 - **6 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, e 3 pelo Museu de Arqueologia e Etnologia da UFPR.
 - 3 e-mails voltaram por endereço inexistente e 1 teve resposta automática com endereço novo; 78 ainda sem resposta.
-- **17/12/2026:** mais 10 pedidos, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais (total: 109 pedidos; 88 sem resposta).
+- **17/12/2026:** mais 10 pedidos, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais (total: 109 pedidos; 87 sem resposta).
 
 Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53.
 
@@ -50,6 +50,7 @@ Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53.
 | Palotina | IAT (Instituto Água e Terra) (Gestão do Parque Estadual de São Camilo) | Parque Estadual de São Camilo | PR #192 |
 | Matinhos | IAT (Instituto Água e Terra) (Parque Estadual do Rio da Onça) | Parque Estadual do Rio da Onça | PR #206 |
 | Paranaguá | UFPR (Museu de Arqueologia e Etnologia) | Museu de Arqueologia e Etnologia da UFPR (Antigo Colégio dos Jesuítas) | PR #209 (3 fotos cedidas) |
+| Foz do Iguaçu | Parque das Aves | Parque das Aves | PR #212 |
 
 ## Como manter este registro
 
