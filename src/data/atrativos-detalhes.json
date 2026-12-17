@@ -4372,9 +4372,12 @@
   "mtn-parque-rio-da-onca": {
     "porQueVisitar": "A dissertação de Andressa Alves Watanabe (Univali, 2007) estudou como o público usa o parque e o que os visitantes esperam de uma unidade de conservação.",
     "voceSabia": "Segundo o IAT, o parque foi criado em 1981 como 'Parque Florestal' e mudou de categoria em 2012.",
-    "dicaPratica": "Combine com antecedência a visita de grupos; o circuito de trilhas é curto e bom para turmas.",
-    "situacaoConferencia": "Existência, área, ano de criação e estrutura conferidos em estudo técnico do IAT (2022). Entrada, horários e regras para grupos não conferidos: confirme com o IAT. Ponto no mapa pelo OpenStreetMap (way/758597775). O pino fica dentro da área do parque, não na portaria.",
+    "dicaPratica": "Turmas escolares e grupos com mais de 10 pessoas precisam agendar a visita com a administração do parque, segundo o IAT. O circuito de trilhas é curto e bom para turmas.",
+    "situacaoConferencia": "Dias, horário, entrada gratuita, agendamento de turmas e acessibilidade confirmados pelo IAT por e-mail em 17/12/2026. Existência, área, ano de criação e estrutura conferidos em estudo técnico do IAT (2022). Ponto no mapa pelo OpenStreetMap (way/758597775). O pino fica dentro da área do parque, não na portaria.",
     "fontes": [
+      {
+        "label": "Instituto Água e Terra (IAT), Parque Estadual do Rio da Onça: resposta por e-mail ao projeto Te Amo Paraná (17/12/2026)."
+      },
       {
         "label": "Andressa Alves Watanabe. Análise da satisfação dos visitantes do Parque Estadual do Rio da Onça/PR, no contexto do turismo em unidades de conservação (2007). Dissertação de mestrado, Universidade do Vale do Itajaí, Programa de Mestrado Acadêmico em Turismo e Hotelaria.",
         "url": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2020-07/andressa_alves_watanabe.pdf"
@@ -4388,8 +4391,20 @@
         "url": "https://www.viajeparana.com/index.php/en/Matinhos"
       }
     ],
-    "conferidoEm": "2026-12-14",
-    "conferidoRef": "PR #36"
+    "conferidoEm": "2026-12-17",
+    "acessibilidade": {
+      "rampa": "O centro de visitantes ainda não tem rampas de acesso.",
+      "banheiro": "Ainda não há banheiro adaptado para pessoas com deficiência.",
+      "observacao": "Segundo o IAT, o centro de visitantes ainda vai passar por adequações. Para as trilhas, o parque tem duas cadeiras anfíbias, próprias para pessoas com dificuldade de mobilidade.",
+      "fonte": "Instituto Água e Terra (IAT), e-mail",
+      "data": "2026-12-17"
+    },
+    "acessibilidadeFonte": "Instituto Água e Terra (IAT), e-mail de 17/12/2026",
+    "confirmadoPor": {
+      "quem": "Instituto Água e Terra (IAT)",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "mtn-mercado-peixes": {
     "porQueVisitar": "O texto de Antonio Carlos Sant'ana Diegues (Guaju, 2015) liga o mercado à tradição pesqueira caiçara de Matinhos.",
