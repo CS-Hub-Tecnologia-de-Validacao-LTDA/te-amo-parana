@@ -842,6 +842,28 @@
       "arquivoThumb": "fotos/thumbs/pg-buraco-padre-ponte-960-thumb.webp"
     },
     {
+      "id": "pg-mcg-fachada-jasper",
+      "espaco": "pg-museu-campos-gerais",
+      "epoca": "atual",
+      "arquivo": "fotos/pg-mcg-fachada-jasper.webp",
+      "legenda": "Fachada do Museu Campos Gerais, no antigo Fórum de Ponta Grossa",
+      "dataTexto": "02/2025",
+      "autor": "Aline Jasper",
+      "acervo": "Museu Campos Gerais / UEPG (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 427,
+      "arquivoThumb": "fotos/thumbs/pg-mcg-fachada-jasper-thumb.webp",
+      "cessao": {
+        "quem": "Museu Campos Gerais (UEPG)",
+        "data": "2026-12-17",
+        "como": "enviada por e-mail em 17/12/2026 em resposta ao pedido de fotos para publicar no guia, com o crédito Aline Jasper"
+      }
+    },
+    {
       "id": "pg-museu-campos-gerais",
       "espaco": "pg-museu-campos-gerais",
       "epoca": "atual",

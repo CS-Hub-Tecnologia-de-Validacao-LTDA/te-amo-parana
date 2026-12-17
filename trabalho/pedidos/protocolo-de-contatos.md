@@ -27,11 +27,11 @@
 ## Números em 17/12/2026
 
 - **99 pedidos** enviados a 92 instituições de 78 cidades, sobre 145 lugares, entre 11/12/2026 e 16/12/2026.
-- **18 instituições responderam**. 12 mandaram informação de fato e 6 encaminharam o pedido, prometeram ou passaram outro contato.
-- **12 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
-- **9 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, 3 pelo Museu de Arqueologia e Etnologia da UFPR e 3 pelo Parque das Aves, que autorizou em 17/12/2026 o uso do seu banco de imagens com o crédito "Parque das Aves".
+- **20 instituições responderam**. 13 mandaram informação de fato e 7 encaminharam o pedido, prometeram ou passaram outro contato.
+- **13 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
+- **10 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, 3 pelo Museu de Arqueologia e Etnologia da UFPR, 3 pelo Parque das Aves, que autorizou em 17/12/2026 o uso do seu banco de imagens com o crédito "Parque das Aves", e 1 pelo Museu Campos Gerais (UEPG), com o crédito Aline Jasper.
 - 3 e-mails voltaram por endereço inexistente e 1 teve resposta automática com endereço novo; 78 ainda sem resposta.
-- **17/12/2026:** mais 26 pedidos: 10 às 13h41, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais, e 16 entre 14h04 e 14h11, para 14 cidades, no ritmo combinado de até 20 e-mails por hora (total: 125 pedidos; 103 sem resposta).
+- **17/12/2026:** mais 26 pedidos: 10 às 13h41, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais, e 16 entre 14h04 e 14h11, para 14 cidades, no ritmo combinado de até 20 e-mails por hora (total: 125 pedidos; 100 sem resposta). Respostas do mesmo dia: Parque das Aves e Museu Campos Gerais mandaram informação, o Marco das Três Fronteiras encaminhou o pedido ao setor responsável e o endereço do Museu Histórico Padre José Gaertner voltou.
 
 Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53, 17/12/2026: 26.
 
@@ -51,6 +51,7 @@ Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53, 
 | Matinhos | IAT (Instituto Água e Terra) (Parque Estadual do Rio da Onça) | Parque Estadual do Rio da Onça | PR #206 |
 | Paranaguá | UFPR (Museu de Arqueologia e Etnologia) | Museu de Arqueologia e Etnologia da UFPR (Antigo Colégio dos Jesuítas) | PR #209 (3 fotos cedidas) |
 | Foz do Iguaçu | Parque das Aves | Parque das Aves | PR #212 e #214 (3 fotos cedidas) |
+| Ponta Grossa | UEPG (Museu Campos Gerais) | Museu Campos Gerais (Antigo Fórum / UEPG) | PR #215 (1 foto cedida) |
 
 ## Como manter este registro
 

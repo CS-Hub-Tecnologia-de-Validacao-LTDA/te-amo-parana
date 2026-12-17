@@ -642,8 +642,11 @@
   "pg-museu-campos-gerais": {
     "porQueVisitar": "Reúne acervos documentais, arqueológicos e mostras temporárias universitárias que ampliam a leitura histórica dos Campos Gerais.",
     "voceSabia": "Vinculado à UEPG e participante regular da Semana Nacional de Museus (AEN, 08/05/2025), preserva acervos regionais abertos à pesquisa e a visitas escolares.",
-    "dicaPratica": "Entrada gratuita; grupos escolares devem agendar previamente junto à UEPG.",
+    "dicaPratica": "A entrada é gratuita para qualquer pessoa ou grupo, segundo o museu. Só as visitas em grupo, como as de escolas, precisam de agendamento.",
     "fontes": [
+      {
+        "label": "Museu Campos Gerais (UEPG): resposta por e-mail ao projeto Te Amo Paraná (17/12/2026)."
+      },
       {
         "label": "Museu Campos Gerais / UEPG",
         "url": "https://www2.uepg.br/mcg/"
@@ -651,7 +654,22 @@
       {
         "label": "Agência Estadual de Notícias (AEN) — Museus da UEPG na Semana dos Museus (08/05/2025)"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "Rampas para cadeira de rodas.",
+      "banheiro": "Banheiros com acessibilidade.",
+      "observacao": "Elevadores adaptados para cadeira de rodas.",
+      "fonte": "Museu Campos Gerais (UEPG), e-mail",
+      "data": "2026-12-17"
+    },
+    "conferidoEm": "2026-12-17",
+    "situacaoConferencia": "Recesso, entrada gratuita, agendamento de grupos e acessibilidade confirmados pela Assistência de Direção do Museu Campos Gerais por e-mail em 17/12/2026.",
+    "acessibilidadeFonte": "Museu Campos Gerais (UEPG), e-mail de 17/12/2026",
+    "confirmadoPor": {
+      "quem": "Museu Campos Gerais (UEPG)",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "pg-estacao-saudade": {
     "porQueVisitar": "Evoca a relevância histórica de Ponta Grossa como entroncamento ferroviário nos Campos Gerais, em frente ao Parque Ambiental.",
