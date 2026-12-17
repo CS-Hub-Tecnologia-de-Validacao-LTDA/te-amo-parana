@@ -31,6 +31,7 @@
 - **11 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
 - **6 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, e 3 pelo Museu de Arqueologia e Etnologia da UFPR.
 - 3 e-mails voltaram por endereço inexistente e 1 teve resposta automática com endereço novo; 78 ainda sem resposta.
+- **17/12/2026:** mais 10 pedidos, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais (total: 109 pedidos; 88 sem resposta).
 
 Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53.
 
