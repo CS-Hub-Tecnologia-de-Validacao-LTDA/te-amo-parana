@@ -2143,7 +2143,7 @@
     "endereco": "Rua João Lipinski, 1001 — Colônia Murici, São José dos Pinhais",
     "anoMarco": "1878",
     "resumo": "Núcleo da imigração polonesa em São José dos Pinhais, com a Casa da Cultura Polonesa Pe. Karol Dworaczek e a tradição de danças do Wawel Grupo Folclórico Polonês de Colônia Murici (Gondro, Museu Municipal Atílio Rocco).",
-    "horarios": "Segunda a sexta, das 8h30 às 11h30 e das 13h às 16h30; 1º e 3º domingo do mês, das 13h às 17h",
+    "horarios": "Segunda a sexta, das 8h30 às 11h30 e das 13h às 16h30, segundo a Casa da Cultura. Não abre em fins de semana nem feriados. Recesso de 21/12/2026 a 1º/1/2027, com volta em 4/1/2027.",
     "tempoVisita": "1h",
     "acesso": "Gratuito",
     "momentos": [
@@ -2156,6 +2156,12 @@
     ],
     "curadoria": "patrimonio-publico",
     "seloEspecial": "Imigração Polonesa",
+    "fotoPrincipal": "sjp-ccp-fachada-rua",
+    "fotosExtras": [
+      "sjp-ccp-gramado",
+      "sjp-ccp-fachada-bandeira",
+      "sjp-ccp-fachada-lateral"
+    ],
     "faixaPreco": "Gratuito"
   },
   {

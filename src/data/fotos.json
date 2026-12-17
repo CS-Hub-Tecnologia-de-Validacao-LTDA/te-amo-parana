@@ -482,6 +482,94 @@
       "arquivoThumb": "fotos/thumbs/cwb-mercado-municipal-960-thumb.webp"
     },
     {
+      "id": "sjp-ccp-fachada-rua",
+      "espaco": "sjp-colonia-murici",
+      "epoca": "atual",
+      "arquivo": "fotos/sjp-ccp-fachada-rua.webp",
+      "legenda": "Casa da Cultura Polonesa Pe. Karol Dworaczek vista da Rua João Lipinski, na Colônia Murici",
+      "dataTexto": "s.d.",
+      "autor": "Casa da Cultura Polonesa (Prefeitura de São José dos Pinhais)",
+      "acervo": "Casa da Cultura Polonesa Pe. Karol Dworaczek (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Recortada, reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 306,
+      "arquivoThumb": "fotos/thumbs/sjp-ccp-fachada-rua-thumb.webp",
+      "cessao": {
+        "quem": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais)",
+        "data": "2026-12-17",
+        "como": "enviada por e-mail em 17/12/2026 em resposta ao pedido de fotos para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Casa da Cultura"
+      }
+    },
+    {
+      "id": "sjp-ccp-gramado",
+      "espaco": "sjp-colonia-murici",
+      "epoca": "atual",
+      "arquivo": "fotos/sjp-ccp-gramado.webp",
+      "legenda": "Fachada da Casa da Cultura Polonesa vista do gramado, na Colônia Murici",
+      "dataTexto": "07/2025",
+      "autor": "Casa da Cultura Polonesa (Prefeitura de São José dos Pinhais)",
+      "acervo": "Casa da Cultura Polonesa Pe. Karol Dworaczek (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Recortada, reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 426,
+      "arquivoThumb": "fotos/thumbs/sjp-ccp-gramado-thumb.webp",
+      "cessao": {
+        "quem": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais)",
+        "data": "2026-12-17",
+        "como": "enviada por e-mail em 17/12/2026 em resposta ao pedido de fotos para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Casa da Cultura"
+      }
+    },
+    {
+      "id": "sjp-ccp-fachada-bandeira",
+      "espaco": "sjp-colonia-murici",
+      "epoca": "atual",
+      "arquivo": "fotos/sjp-ccp-fachada-bandeira.webp",
+      "legenda": "Fachada da Casa da Cultura Polonesa com a bandeira da Polônia na janela",
+      "dataTexto": "s.d.",
+      "autor": "Casa da Cultura Polonesa (Prefeitura de São José dos Pinhais)",
+      "acervo": "Casa da Cultura Polonesa Pe. Karol Dworaczek (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Recortada, reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 427,
+      "arquivoThumb": "fotos/thumbs/sjp-ccp-fachada-bandeira-thumb.webp",
+      "cessao": {
+        "quem": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais)",
+        "data": "2026-12-17",
+        "como": "enviada por e-mail em 17/12/2026 em resposta ao pedido de fotos para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Casa da Cultura"
+      }
+    },
+    {
+      "id": "sjp-ccp-fachada-lateral",
+      "espaco": "sjp-colonia-murici",
+      "epoca": "atual",
+      "arquivo": "fotos/sjp-ccp-fachada-lateral.webp",
+      "legenda": "Casa da Cultura Polonesa e o muro de tijolos da Rua João Lipinski, em dia de céu aberto",
+      "dataTexto": "s.d.",
+      "autor": "Casa da Cultura Polonesa (Prefeitura de São José dos Pinhais)",
+      "acervo": "Casa da Cultura Polonesa Pe. Karol Dworaczek (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Recortada, reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 309,
+      "arquivoThumb": "fotos/thumbs/sjp-ccp-fachada-lateral-thumb.webp",
+      "cessao": {
+        "quem": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais)",
+        "data": "2026-12-17",
+        "como": "enviada por e-mail em 17/12/2026 em resposta ao pedido de fotos para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Casa da Cultura"
+      }
+    },
+    {
       "id": "sjp-museu-atilio-rocco",
       "espaco": "sjp-museu-atilio-rocco",
       "epoca": "atual",

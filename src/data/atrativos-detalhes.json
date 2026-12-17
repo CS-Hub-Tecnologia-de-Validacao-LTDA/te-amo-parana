@@ -906,13 +906,30 @@
   "sjp-colonia-murici": {
     "porQueVisitar": "Apresenta a memória da imigração polonesa na RMC na Casa da Cultura pública — sem divulgar endereços de casas privadas da colônia.",
     "voceSabia": "Estudo publicado pelo Museu Municipal Atílio Rocco (Gilberto Martins Gondro) documenta as danças folclóricas polonez e krakowiak apresentadas pelo Wawel Grupo Folclórico Polonês de Colônia Murici.",
-    "dicaPratica": "Atenção aos dias de fim de semana: abre apenas no 1º e no 3º domingo do mês à tarde, além dos dias úteis.",
+    "dicaPratica": "A entrada é gratuita, segundo a Casa da Cultura. Grupos turísticos e escolares, a partir de 15 pessoas, agendam a visita pelo serviço 156 da Prefeitura de São José dos Pinhais. A casa não abre em fins de semana nem feriados, e o horário de fim de semana pode mudar em 2027.",
     "fontes": [
+      {
+        "label": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais): resposta por e-mail ao projeto Te Amo Paraná (17/12/2026)."
+      },
       {
         "label": "Gilberto Martins Gondro. Danças folclóricas polonez e krakowiak pelo Wawel Grupo Folclórico Polonês de Colônia Murici. Museu Municipal Atílio Rocco",
         "url": "https://museu.sjp.pr.gov.br/dancas-folcloricas-polonez-e-krakowiak-patrimonios-imateriais-da-polonidade-apresentados-pelo-wawel-grupo-folclorico-polones-de-colonia-murici/"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "banheiro": "Banheiro adaptado para pessoas com deficiência.",
+      "observacao": "Não há elevador para o segundo andar, porque a casa é antiga.",
+      "fonte": "Casa da Cultura Polonesa, e-mail",
+      "data": "2026-12-17"
+    },
+    "conferidoEm": "2026-12-17",
+    "situacaoConferencia": "Horário, recesso, entrada gratuita, agendamento de grupos e acessibilidade confirmados pela Casa da Cultura Polonesa por e-mail em 17/12/2026.",
+    "acessibilidadeFonte": "Casa da Cultura Polonesa, e-mail de 17/12/2026",
+    "confirmadoPor": {
+      "quem": "Casa da Cultura Polonesa Pe. Karol Dworaczek (Prefeitura de São José dos Pinhais)",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "sjp-catedral-sao-jose": {
     "porQueVisitar": "Ponto de abertura para caminhar pelo centro histórico até o Museu Municipal Atílio Rocco (a cerca de 350 m).",
