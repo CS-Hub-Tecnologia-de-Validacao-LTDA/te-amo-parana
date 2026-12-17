@@ -31,6 +31,7 @@ import {
   resumoCidadesRedeTexto,
 } from '../src/lib/segundoNivel.ts';
 import { avisoRevisaoHtml } from '../src/lib/revisao.ts';
+import { textoFotosPorTipo } from '../src/lib/resumoFotos.ts';
 import assert from 'node:assert/strict';
 
 // Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo + barra de acessibilidade.
@@ -234,7 +235,7 @@ const sitemapInfo = gerarSitemaps({
   outDir: 'dist',
 });
 
-// 2. sitemap-imagens.xml — todas as fotografias do cadastro sob licença aberta ligadas às fichas canônicas /lugar/<id>/
+// 2. sitemap-imagens.xml — todas as fotografias do cadastro (licença aberta ou cedidas) ligadas às fichas canônicas /lugar/<id>/
 const fotosPorLugar = new Map();
 for (const f of fotos.values()) {
   if (!fotosPorLugar.has(f.espaco)) fotosPorLugar.set(f.espaco, []);
@@ -275,7 +276,7 @@ writeFileSync(
   'dist/llms.txt',
   `# Te Amo Paraná
 
-> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${cidadesMapaAtrativos} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)} (${redeParana.resumo.cidadesNoMapa} na rede com lugares no mapa), ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${fotos.size} fotografias sob licença aberta e ${eixosCont.obras.toLocaleString('pt-BR')} obras distintas (${(eixosCont.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
+> Atlas cultural, histórico e turístico gratuito do Paraná com ${atrativos.length} lugares em ${cidadesMapaAtrativos} cidades no mapa, dentro de uma rede estadual de ${resumoCidadesRedeTexto(redeParana.resumo)} (${redeParana.resumo.cidadesNoMapa} na rede com lugares no mapa), ${regioes.length} eixos territoriais, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU, Decreto Estadual nº 10.256/2025), ${roteiros.length} roteiros, ${textoFotosPorTipo(fotos.values())} e ${eixosCont.obras.toLocaleString('pt-BR')} obras distintas (${(eixosCont.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosCont.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${DEFINICAO_PESQUISA_REGIONAL} Produto da Simprax cedido gratuitamente à Nossa Comunidade Sustentável (NCS, CNPJ 57.498.583/0001-40).
 
 ## Endereços principais
 - Capa e mapa interativo: ${dominio}/

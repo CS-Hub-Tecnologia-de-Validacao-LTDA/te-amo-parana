@@ -5,6 +5,28 @@ export interface FotoResumoEntrada {
   origem?: string;
   acervo?: string;
   licenca?: string;
+  cessao?: { quem: string; data: string; como: string };
+}
+
+/** Rótulo de licença das fotos cedidas por escrito ao atlas (fora do Wikimedia Commons). */
+export const LICENCA_CEDIDA = 'Cedida ao Te Amo Paraná';
+
+export function ehFotoCedida(f: FotoResumoEntrada): boolean {
+  return String(f?.licenca || '').trim() === LICENCA_CEDIDA;
+}
+
+/** Conta separadamente as fotos de licença aberta e as cedidas por escrito. */
+export function contarFotosPorTipo(fotos: Iterable<FotoResumoEntrada>): { total: number; abertas: number; cedidas: number } {
+  const lista = Array.from(fotos);
+  const cedidas = lista.filter(ehFotoCedida).length;
+  return { total: lista.length, abertas: lista.length - cedidas, cedidas };
+}
+
+/** Frase curta para textos do site: "171 fotografias sob licença aberta e 3 cedidas por quem as produziu". */
+export function textoFotosPorTipo(fotos: Iterable<FotoResumoEntrada>): string {
+  const { abertas, cedidas } = contarFotosPorTipo(fotos);
+  const base = `${abertas.toLocaleString('pt-BR')} fotografias sob licença aberta`;
+  return cedidas > 0 ? `${base} e ${cedidas.toLocaleString('pt-BR')} cedidas por quem as produziu` : base;
 }
 
 export interface GrupoLicencaFoto {
@@ -26,6 +48,7 @@ export interface ResumoFotos {
 }
 
 function classificarOrigemFoto(f: FotoResumoEntrada): string {
+  if (ehFotoCedida(f)) return String(f?.acervo || '').trim() || 'Foto cedida';
   const url = String(f?.origem || '').trim();
   if (/wikimedia\.org/i.test(url)) return 'Wikimedia Commons';
   if (url) {
@@ -101,8 +124,8 @@ export function formatarFonteFotos(fotos: Iterable<FotoResumoEntrada>): {
       : '0 de outra origem';
 
   return {
-    titulo: `Acervo Fotográfico de Licença Livre (${resumo.total} fotografias WebP)`,
-    descricao: `Total no cadastro: ${resumo.total} fotografias — ${parteCommons} e ${parteOutras}. Cada imagem traz autor, licença, data padronizada e link direto à página original (padrão TASL). A conferência das legendas e das licenças é contínua: em 12/12/2026 uma foto saiu do acervo por trazer aviso de direitos reservados na imagem e uma legenda foi corrigida. Viu algo errado? Use o link 'Sugerir correção' por e-mail em qualquer ficha ou página de cidade.`,
+    titulo: `Acervo Fotográfico (${resumo.total} fotografias WebP)`,
+    descricao: `Total no cadastro: ${resumo.total} fotografias — ${parteCommons} e ${parteOutras}. Cada imagem do Commons traz autor, licença, data padronizada e link direto à página original (padrão TASL); cada foto cedida traz o autor e o registro da cessão nesta página. A conferência das legendas e das licenças é contínua: em 12/12/2026 uma foto saiu do acervo por trazer aviso de direitos reservados na imagem e uma legenda foi corrigida. Viu algo errado? Use o link 'Sugerir correção' por e-mail em qualquer ficha ou página de cidade.`,
     resumo,
   };
 }

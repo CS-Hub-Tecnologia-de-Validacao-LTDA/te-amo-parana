@@ -1,5 +1,5 @@
 {
-  "nota": "100% das fotografias publicadas no Te Amo Paraná possuem licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo TASL e link direto para o registro original.",
+  "nota": "As fotografias publicadas no Te Amo Paraná têm licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo TASL e link para o registro original, ou foram cedidas por escrito por quem as produziu, com crédito ao autor e registro da cessão na página Sobre.",
   "fotos": [
     {
       "id": "lnd-museu-historico-2026-prado",
@@ -3038,7 +3038,73 @@
       "alterada": "Redimensionada para 960 px e convertida para WebP",
       "largura": 960,
       "altura": 550
+    },
+    {
+      "id": "itp-balneario-jacutinga-prefeitura",
+      "espaco": "itp-balneario-jacutinga",
+      "epoca": "atual",
+      "arquivo": "fotos/itp-balneario-prefeitura.webp",
+      "legenda": "Praia do Balneário Turístico de Linha Jacutinga, às margens do lago de Itaipu — Itaipulândia",
+      "dataTexto": "s.d.",
+      "autor": "Imprensa da Prefeitura de Itaipulândia",
+      "acervo": "Prefeitura Municipal de Itaipulândia (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Convertida para WebP, sem ampliar",
+      "largura": 524,
+      "altura": 349,
+      "arquivoThumb": "fotos/thumbs/itp-balneario-prefeitura-thumb.webp",
+      "cessao": {
+        "quem": "Prefeitura Municipal de Itaipulândia (Secretaria Municipal de Turismo e Lazer)",
+        "data": "2026-12-17",
+        "como": "envio das fotos por e-mail em 16/12/2026 e confirmação da autoria em 17/12/2026, em resposta ao pedido de fotos para publicar no guia com crédito"
+      }
+    },
+    {
+      "id": "itp-monumento-aparecida-prefeitura",
+      "espaco": "itp-monumento-aparecida",
+      "epoca": "atual",
+      "arquivo": "fotos/itp-monumento-prefeitura.webp",
+      "legenda": "Monumento a Nossa Senhora Aparecida — Itaipulândia",
+      "dataTexto": "s.d.",
+      "autor": "Imprensa da Prefeitura de Itaipulândia",
+      "acervo": "Prefeitura Municipal de Itaipulândia (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Redimensionada e convertida para WebP",
+      "largura": 640,
+      "altura": 360,
+      "arquivoThumb": "fotos/thumbs/itp-monumento-prefeitura-thumb.webp",
+      "cessao": {
+        "quem": "Prefeitura Municipal de Itaipulândia (Secretaria Municipal de Turismo e Lazer)",
+        "data": "2026-12-17",
+        "como": "envio das fotos por e-mail em 16/12/2026 e confirmação da autoria em 17/12/2026, em resposta ao pedido de fotos para publicar no guia com crédito"
+      }
+    },
+    {
+      "id": "itp-balanco-da-fe-prefeitura",
+      "espaco": "itp-monumento-aparecida",
+      "epoca": "atual",
+      "arquivo": "fotos/itp-balanco-prefeitura.webp",
+      "legenda": "Balanço da Fé, atrás do Monumento a Nossa Senhora Aparecida, com vista para o lago de Itaipu — Itaipulândia",
+      "dataTexto": "s.d.",
+      "autor": "Imprensa da Prefeitura de Itaipulândia",
+      "acervo": "Prefeitura Municipal de Itaipulândia (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Redimensionada e convertida para WebP",
+      "largura": 640,
+      "altura": 420,
+      "arquivoThumb": "fotos/thumbs/itp-balanco-prefeitura-thumb.webp",
+      "cessao": {
+        "quem": "Prefeitura Municipal de Itaipulândia (Secretaria Municipal de Turismo e Lazer)",
+        "data": "2026-12-17",
+        "como": "envio das fotos por e-mail em 16/12/2026 e confirmação da autoria em 17/12/2026, em resposta ao pedido de fotos para publicar no guia com crédito"
+      }
     }
   ],
-  "politica": "Todas as fotografias exibidas no Te Amo Paraná possuem licença livre conferida (CC0 1.0, Domínio público, CC BY ou CC BY-SA), crédito completo (autor, título, licença, link direto à fonte no Wikimedia Commons e indicação de redimensionamento/conversão WebP — padrão TASL) e inspeção visual individual. Locais sem foto de licença livre utilizam vinheta cartográfica autoral até receberem contribuição autorizada."
+  "politica": "As fotografias exibidas no Te Amo Paraná têm licença livre conferida (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo (autor, título, licença, link direto à fonte no Wikimedia Commons e indicação de redimensionamento/conversão WebP — padrão TASL) e inspeção visual individual, ou foram cedidas por escrito por quem as produziu (prefeituras, museus, autores), com crédito ao autor e registro da cessão na página Sobre. Fotos cedidas não entram nos dados abertos. Locais sem foto utilizam vinheta cartográfica autoral até receberem contribuição autorizada."
 }

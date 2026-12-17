@@ -83,6 +83,8 @@ export interface FotoRegistro {
   largura: number;
   altura: number;
   objectPosition?: string;
+  /** Foto cedida por escrito (fora do Wikimedia Commons): quem cedeu, quando e por qual meio. */
+  cessao?: { quem: string; data: string; como: string };
 }
 
 export interface DepoimentoLocal {

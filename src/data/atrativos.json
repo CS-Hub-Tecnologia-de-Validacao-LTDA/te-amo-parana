@@ -7637,7 +7637,8 @@
       "ODS11",
       "ODS15"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "itp-balneario-jacutinga-prefeitura"
   },
   {
     "id": "itp-monumento-aparecida",
@@ -7663,7 +7664,11 @@
       "ODS4",
       "ODS11"
     ],
-    "curadoria": "patrimonio-publico"
+    "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "itp-monumento-aparecida-prefeitura",
+    "fotosExtras": [
+      "itp-balanco-da-fe-prefeitura"
+    ]
   },
   {
     "id": "mdn-morro-da-salete",

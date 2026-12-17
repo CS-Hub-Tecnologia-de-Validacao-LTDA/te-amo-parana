@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
+import { textoFotosPorTipo } from '../src/lib/resumoFotos.ts';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { agrupar, posicao, prancha } from './cartografia.mjs';
@@ -161,7 +162,7 @@ export async function atlas(op) {
     </dialog>
     <noscript><p>Para navegar pelo atlas, ative o JavaScript. <a href="${BASE}/passeios/">Ver passeios com fotos</a></p></noscript>
   </main>`;
-  const descricao = 'Veja o ' + local + ' em ' + imagens.length + ' fotografias sob licença aberta. Escolha pelo mapa ou abra a apresentação com trilha sonora.';
+  const descricao = 'Veja o ' + local + ' em ' + textoFotosPorTipo(imagens) + '. Escolha pelo mapa ou abra a apresentação com trilha sonora.';
   const jsonLd = jsonLdColecao({
     titulo,
     descricao,

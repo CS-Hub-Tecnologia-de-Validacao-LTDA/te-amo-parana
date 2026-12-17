@@ -18,7 +18,7 @@ import {
   urlWhatsAppEquipe,
 } from '../data/catalogo';
 import { escapeHtml, safeHttpsUrl } from '../lib/html';
-import { formatarFonteFotos } from '../lib/resumoFotos';
+import { contarFotosPorTipo, formatarFonteFotos } from '../lib/resumoFotos';
 import { uiIconSvg } from '../lib/icones';
 import { IRMA_URL, SITE_URL } from '../lib/rotas';
 import { registrarUsoNcs } from '../lib/usoNcs';
@@ -469,7 +469,7 @@ export class PortfolioComturModal {
           <h3>Política de Imagens, Cobertura e Atribuição TASL</h3>
           <p>${escapeHtml(POLITICA_FOTOS)}</p>
           <div class="licencas-compromisso-nota">
-            <strong>Compromisso de licenças conferidas (${FOTOS.length} fotos abertas em ${comFoto} de ${ATRATIVOS.length} lugares):</strong> publicamos exclusivamente fotografias de licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY e CC BY-SA), com atribuição TASL completa. Nos lugares ainda sem foto livre, exibimos a <strong>Placa Editorial</strong> com link para fotos no Google Maps e convite gratuito para fotógrafos locais, prefeituras e responsáveis cederem registros autorizados.
+            <strong>Compromisso de licenças conferidas (${FOTOS.length} fotos em ${comFoto} de ${ATRATIVOS.length} lugares):</strong> publicamos fotografias de licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY e CC BY-SA), com atribuição TASL completa${contarFotosPorTipo(FOTOS).cedidas > 0 ? `, e ${contarFotosPorTipo(FOTOS).cedidas} fotografias cedidas por escrito por quem as produziu, com crédito ao autor e registro da cessão na página Sobre` : ''}. Nos lugares ainda sem foto livre, exibimos a <strong>Placa Editorial</strong> com link para fotos no Google Maps e convite gratuito para fotógrafos locais, prefeituras e responsáveis cederem registros autorizados.
           </div>
           <div class="creditos-tabela-wrap">
             <table class="creditos-tabela">
