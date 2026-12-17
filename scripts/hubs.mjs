@@ -17,7 +17,7 @@ import { rotuloConf } from '../src/lib/revisao.ts';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
-import { formatarFonteFotos } from '../src/lib/resumoFotos.ts';
+import { formatarFonteFotos, textoFotosPorTipo } from '../src/lib/resumoFotos.ts';
 import { renderSecaoLeituraAprofundada } from '../src/lib/leituraAprofundada.ts';
 import { parseCsvLine } from './conferir-links.mjs';
 import {
@@ -734,7 +734,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <header class="hub-cabeca">
         <span class="hub-selo">Bem Público Digital · Código Aberto · Zero Rastreamento</span>
         <h1>Sobre o Te Amo Paraná</h1>
-        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${fotos.size} fotografias sob licença aberta e ${eixosEscola.resumoContagens.obras.toLocaleString('pt-BR')} referências (${(eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosEscola.resumoContagens.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
+        <p class="hub-lead">Um produto da <strong>Simprax</strong> cedido gratuitamente à <strong>Nossa Comunidade Sustentável (NCS)</strong>, estruturado em ${regioes.length} eixos, ${redeParana.resumo.territorios} territórios turísticos oficiais (SETU), ${h(resumoCidadesRedeTexto(redeParana.resumo))} (${redeParana.resumo.cidadesNoMapa} com lugares no mapa), ${atrativos.length} lugares, ${textoFotosPorTipo(fotos.values())} e ${eixosEscola.resumoContagens.obras.toLocaleString('pt-BR')} referências (${(eixosEscola.resumoContagens.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${eixosEscola.resumoContagens.vinculos.toLocaleString('pt-BR')} vínculos por cidade) para a escola. ${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-acoes">
           <a class="hub-btn" href="${NCS_URL}">Conhecer a NCS ↗</a>
           <a class="hub-btn-sec" href="${NCS_URL}transparencia">Transparência e Estatuto ↗</a>
@@ -784,6 +784,27 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
           <li><strong>Conferida na fonte por pessoa (<code>humano</code> · ${confContagem.humano.toLocaleString('pt-BR')} vínculos)</strong><span>Obra aberta e revisada na fonte por pessoa especialista independente, com planilha pública de vereditos.</span></li>
         </ul>
       </section>
+      ${(() => {
+        const cedidas = [...fotos.values()].filter((f) => f.cessao);
+        if (!cedidas.length) return '';
+        const porQuem = new Map();
+        for (const f of cedidas) {
+          const k = f.cessao.quem;
+          if (!porQuem.has(k)) porQuem.set(k, { cessao: f.cessao, autores: new Set(), fotos: [] });
+          porQuem.get(k).autores.add(f.autor);
+          porQuem.get(k).fotos.push(f);
+        }
+        const dataBr = (iso) => iso.split('-').reverse().join('/');
+        return `<section id="fotos-cedidas" aria-label="Fotos cedidas">
+        <h2>Fotos cedidas (${cedidas.length})</h2>
+        <p>Além das fotografias de licença aberta do Wikimedia Commons, o atlas publica fotos cedidas por escrito por quem as produziu, sempre com o crédito do autor. Fotos cedidas não entram nos dados abertos e não podem ser reutilizadas fora do atlas sem falar com quem as cedeu.</p>
+        <ul class="hub-lista">
+          ${[...porQuem.values()]
+            .map((g) => `<li><strong>${h(g.cessao.quem)} · ${g.fotos.length} ${g.fotos.length === 1 ? 'foto' : 'fotos'}</strong><span>Crédito: ${h([...g.autores].join(', '))}. Cessão registrada em ${h(dataBr(g.cessao.data))}: ${h(g.cessao.como)}. Lugares: ${[...new Set(g.fotos.map((f) => f.espaco))].map((id) => `<a href="${BASE}/lugar/${h(id)}/">${h(atrativos.find((a) => a.id === id)?.nomeCurto || id)}</a>`).join(', ')}.</span></li>`)
+            .join('')}
+        </ul>
+      </section>`;
+      })()}
       <section aria-label="Fontes e referências">
         <h2>Fontes e referências institucionais (${fontes.length})</h2>
         <ul class="hub-lista">

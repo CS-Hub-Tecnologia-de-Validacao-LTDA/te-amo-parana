@@ -20,7 +20,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 - **Hidrografia Principal (`public/geo/rios-parana.geojson`):** OpenStreetMap Contributors (ODbL) & Natural Earth 10m Rivers (Domínio Público).
 - **Mapa Base e Coordenadas:** OpenStreetMap Contributors (ODbL) & OpenFreeMap.
 - **Mapa e Visão de Satélite:** Tiles © Esri, Maxar, Earthstar Geographics e GIS User Community.
-- **Acervo Fotográfico (`public/fotos/` e `src/data/fotos.json`):** 171 fotografias sob licenças abertas conferidas no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA), com crédito completo TASL preservado por registro e 171 miniaturas WebP (280 px).
+- **Acervo Fotográfico (`public/fotos/` e `src/data/fotos.json`):** 174 fotografias e 174 miniaturas WebP (280 px). Dessas, 171 estão sob licenças abertas conferidas no Wikimedia Commons (CC0 1.0, Domínio Público, CC BY, CC BY-SA), com crédito completo TASL preservado por registro. As outras 3 foram cedidas por escrito ao Te Amo Paraná pela Prefeitura Municipal de Itaipulândia (crédito: Imprensa da Prefeitura de Itaipulândia), com o registro da cessão na página Sobre; fotos cedidas não têm licença aberta e não podem ser reutilizadas fora do atlas sem autorização de quem as cedeu.
 
 ## 4. Tipografia (SIL Open Font License 1.1)
 

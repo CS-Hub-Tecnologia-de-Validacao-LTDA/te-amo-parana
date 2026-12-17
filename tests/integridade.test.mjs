@@ -61,6 +61,10 @@ const acervoAcademico = lerJson('src/data/acervo-academico.json');
 const eixosEscola = lerJson('src/data/eixos-escola.json');
 const redeParana = lerJson('src/data/rede-parana.json');
 
+// Fotos cedidas por escrito (fora do Commons) usam um rótulo próprio e não entram na lista de licenças abertas.
+const LICENCA_CEDIDA = 'Cedida ao Te Amo Paraná';
+const URL_FOTOS_CEDIDAS = 'https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas';
+
 const LICENCAS_PERMITIDAS = new Set([
   'Domínio público',
   'CC0 1.0',
@@ -204,9 +208,9 @@ test('26 roteiros (14 estaduais + 12 regionais) cobrem os Eixos 1 a 9, têm cida
   assert.ok(norte && !/dois planos urban[ií]sticos/i.test(JSON.stringify(norte)) && norte.paradas.includes('rld-estacao-museu'), 'Norte Verde coerente com Rolândia');
 });
 
-test('100% das 171 fotos e 171 miniaturas existem em disco, possuem TASL limpo, datas pt-BR íntegras e zero órfãos', () => {
+test('100% das 174 fotos e 174 miniaturas existem em disco, possuem TASL limpo ou cessão registrada, datas pt-BR íntegras e zero órfãos', () => {
   const fotos = fotosPayload.fotos;
-  assert.equal(fotos.length, 171, `Esperadas 171 fotos conferidas, encontradas ${fotos.length}`);
+  assert.equal(fotos.length, 174, `Esperadas 174 fotos conferidas, encontradas ${fotos.length}`);
 
   const idsAtr = new Set(atrativos.map((a) => a.id));
   const idsFoto = new Set();
@@ -224,9 +228,18 @@ test('100% das 171 fotos e 171 miniaturas existem em disco, possuem TASL limpo, 
       reDataValida.test(f.dataTexto),
       `dataTexto truncada ou fora do padrão pt-BR em ${f.id}: "${f.dataTexto}"`,
     );
-    assert.ok(LICENCAS_PERMITIDAS.has(f.licenca), `Licença não permitida em ${f.id}: ${f.licenca}`);
-    assert.ok(/^https:\/\//.test(f.licencaUrl), `licencaUrl inválida em ${f.id}`);
-    assert.ok(/^https:\/\//.test(f.origem), `origem inválida em ${f.id}`);
+    if (f.licenca === LICENCA_CEDIDA) {
+      // Foto cedida por escrito: exige o registro da cessão e aponta para a página Sobre que o publica.
+      assert.ok(f.cessao && f.cessao.quem && f.cessao.como && /^\d{4}-\d{2}-\d{2}$/.test(f.cessao.data), `Foto cedida sem registro completo da cessão em ${f.id}`);
+      assert.ok(!/wikimedia/i.test(`${f.acervo} ${f.origem}`), `Foto cedida não pode se apresentar como do Commons em ${f.id}`);
+      assert.equal(f.licencaUrl, URL_FOTOS_CEDIDAS, `licencaUrl de foto cedida deve apontar para o registro em /sobre/ em ${f.id}`);
+      assert.equal(f.origem, URL_FOTOS_CEDIDAS, `origem de foto cedida deve apontar para o registro em /sobre/ em ${f.id}`);
+    } else {
+      assert.ok(!f.cessao, `Foto de licença aberta não deve trazer registro de cessão em ${f.id}`);
+      assert.ok(LICENCAS_PERMITIDAS.has(f.licenca), `Licença não permitida em ${f.id}: ${f.licenca}`);
+      assert.ok(/^https:\/\//.test(f.licencaUrl), `licencaUrl inválida em ${f.id}`);
+      assert.ok(/^https:\/\//.test(f.origem), `origem inválida em ${f.id}`);
+    }
     assert.ok(f.largura >= 400 && f.altura >= 280, `Dimensões suspeitas em ${f.id}`);
 
     const abs = path.join(root, 'public', f.arquivo);
@@ -543,7 +556,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(!/melhor p[ôo]r do sol/i.test(editorialR5) && !/Burle Marx/i.test(JSON.stringify(atrativosDetalhes['lnd-lago-igapo'])), 'Igapó sem superlativo e sem atribuição a Burle Marx sem fonte');
 
   const licMd = lerTexto('LICENSE.md');
-  assert.ok(licMd.includes('171 fotografias'), 'LICENSE.md deve refletir 171 fotografias');
+  assert.ok(licMd.includes('174 fotografias') && licMd.includes('171 estão sob licenças abertas') && licMd.includes('3 foram cedidas'), 'LICENSE.md deve refletir 174 fotografias, 171 abertas e 3 cedidas');
 });
 
 test('Open Graph, Twitter e descrição dinâmica da capa refletem os números atuais do atlas (13c P11)', () => {
