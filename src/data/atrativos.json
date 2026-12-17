@@ -1545,7 +1545,7 @@
     "endereco": "Rua Engenheiro Schamber, 686 (Antigo Fórum) — Centro, Ponta Grossa",
     "anoMarco": "1950",
     "resumo": "Museu histórico da Universidade Estadual de Ponta Grossa (UEPG), instalado no antigo Fórum, dedicado à história regional dos Campos Gerais, arqueologia e exposições temáticas.",
-    "horarios": "Ter–Sex 9h–12h e 13h30–17h; sábados confirmar horário (em geral manhã) no portal da UEPG",
+    "horarios": "Fechado para recesso, segundo o museu: o expediente volta em 3/2/2027, e a data de reabertura ao público em 2027 ainda não foi definida. Confira no portal da UEPG antes de ir.",
     "tempoVisita": "1h a 1h30",
     "acesso": "Gratuito",
     "momentos": [
@@ -1559,8 +1559,9 @@
     ],
     "curadoria": "patrimonio-publico",
     "destaque": true,
-    "fotoPrincipal": "pg-museu-campos-gerais",
+    "fotoPrincipal": "pg-mcg-fachada-jasper",
     "fotosExtras": [
+      "pg-museu-campos-gerais",
       "pg-museu-cg-acervo"
     ],
     "linkOficial": "https://www2.uepg.br/mcg/",
