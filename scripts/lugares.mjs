@@ -198,7 +198,7 @@ export async function lugaresDaEdicao(ctx) {
             ${apoio(a.linkOficial, 'Site oficial')} ${servico}
           </details>`}
           ${fontes.length ? `<details><summary>Fontes e referências</summary>${fontes.map(s => apoio(s.url, s.label)).join('')}</details>` : ''}
-          <p class="rt-acess" data-conferido-em><strong>Conferência da ficha:</strong> ${h(textoConferidoEm(d))}</p>
+          <p class="rt-acess" data-conferido-em><strong>Revisão da ficha:</strong> ${h(textoConferidoEm(d))}</p>
           ${textoConfirmadoPor(d) ? `<p class="rt-acess" data-confirmado-por>${h(textoConfirmadoPor(d))} <a href="${BASE}/quem-ajuda/">Ver quem ajuda →</a></p>` : ''}
           <p class="rt-acess"><a data-sugerir-correcao href="${h(urlSugerirCorrecaoLugar(a.nome, id))}">Sugerir correção nesta ficha ↗</a></p>
           ${rotasAqui.length ? `<p class="rt-acess" data-rotas-lugar><strong>Roteiros que passam por aqui:</strong> ${rotasAqui.map(r => `<a href="${BASE}/passeios/${h(r.id)}/">${h(r.titulo)}</a>`).join(' · ')}</p>` : ''}

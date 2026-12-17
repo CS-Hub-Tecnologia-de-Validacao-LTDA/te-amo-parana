@@ -1,4 +1,5 @@
 import { memoriaDaFicha } from '../lib/memoria';
+import { rotuloConf } from '../lib/revisao';
 import { BASE, IRMA_URL, SITE_URL } from '../lib/rotas';
 import { registrarUsoNcs } from '../lib/usoNcs';
 import {
@@ -118,7 +119,7 @@ function renderBlocoDetalhes(d: AtrativoDetalhe, modoLeitura = false): string {
         <strong>Acessibilidade:</strong> ${htmlAcess}
       </p>
       <p class="ficha-conferido-em" data-conferido-em>
-        <strong>Conferência da ficha:</strong> ${escapeHtml(textoConferidoEm(d))}
+        <strong>Revisão da ficha:</strong> ${escapeHtml(textoConferidoEm(d))}
       </p>
       ${
         textoConfirmadoPor(d)
@@ -651,7 +652,7 @@ export class FichaAtrativo {
                   const u = safeHttpsUrl(t.u);
                   return `
                     <li>
-                      <strong>${escapeHtml(t.pt)}${t.conf === 'claude' || t.conf === 'humano' ? ` · <span data-conf="${escapeHtml(t.conf)}">Conferida na fonte</span>` : ''}</strong>
+                      <strong>${escapeHtml(t.pt)}${t.conf === 'claude' || t.conf === 'humano' ? ` · <span data-conf="${escapeHtml(t.conf)}">${escapeHtml(rotuloConf(t.conf))}</span>` : ''}</strong>
                       ${t.tx ? `<p>${escapeHtml(t.tx)}</p>` : ''}
                       <span class="ficha-estudar-cred">
                         Crédito: ${escapeHtml(t.cr)}${u ? ` · <a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">ler ${uiIconSvg('external', 11)}</a>` : ''}

@@ -70,6 +70,8 @@ Cada tarefa é um PR. Regras 1 a 25 seguem valendo. Todo PR que mexe em `src/dat
 - Depois da escolha do Guilherme, **todas** as fichas dessas cidades (pesquisas, IBGE, lugares, festas e leitura) são lidas na fonte, sem amostra. O Gemini prepara um CSV por cidade no formato da regra 25, com os campos em branco; o Claude lê e preenche; o que der `corrigir` ou `retirar` vira PR de correção e entra em `/errata/`.
 - Fonte que não abrir (regra 18) sai da página do piloto ou fica marcada como não conferida.
 - **Aceite:** 100% das fichas das cidades do piloto com `conf: claude`; zero `corrigir` aberto.
+- **Escopo (D22, 17/12/2026):** a análise do piloto cobre os 19 municípios do NRE de Londrina. Primeiro lote: as 5 cidades da aula (83 fichas, lidas em 17/12, PR #203). Segundo lote: os outros 13 municípios que estão na rede, com 68 fichas, em `trabalho/piloto/nre-londrina/` (Prado Ferreira não está na rede hoje). Assaí e Jataizinho ficam fora porque a SEED-PR os coloca em outro NRE.
+- **Sinal público (D22):** mesmo depois desta conferência, o site e o mapa continuam mostrando que tudo foi revisado por agente. A marca só muda quando houver revisão humana registrada.
 
 ### P17.5 · Leituras para o 6º ao 9º ano nas cidades do piloto
 

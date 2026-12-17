@@ -30,6 +30,7 @@ import {
   ehCidadeRegional,
   resumoCidadesRedeTexto,
 } from '../src/lib/segundoNivel.ts';
+import { avisoRevisaoHtml } from '../src/lib/revisao.ts';
 import assert from 'node:assert/strict';
 
 // Link para quem navega pelo teclado ou leitor de tela pular direto ao conteúdo + barra de acessibilidade.
@@ -44,7 +45,8 @@ const PULAR = `<a class="pular-conteudo" href="#edicao">Pular para o conteúdo</
   <button type="button" data-a11y-libras aria-pressed="false" title="Carregar tradutor oficial VLibras sob demanda">Libras</button>
   <a href="${BASE}/acessibilidade/">Acessibilidade</a>
   <span class="barra-a11y-status" role="status" aria-live="polite"></span>
-</nav>`;
+</nav>
+${avisoRevisaoHtml('pt')}`;
 
 const cacheJson = new Map();
 const ler = n => {

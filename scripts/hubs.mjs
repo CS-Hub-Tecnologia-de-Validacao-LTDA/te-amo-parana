@@ -13,6 +13,7 @@ import {
   urlSugerirPesquisaCidade,
 } from '../src/lib/segundoNivel.ts';
 import { formatarDataBr, urlSugerirCorrecaoCidade } from '../src/lib/conferidoEm.ts';
+import { rotuloConf } from '../src/lib/revisao.ts';
 import { ehModoLeitura } from '../src/lib/modoLeitura.ts';
 import { rotuloTipoObra, selecionarPesquisaParaAula } from '../src/lib/tipoObra.ts';
 import { nomeLinhaTematica } from '../src/lib/linhasTematicas.ts';
@@ -196,7 +197,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
     const blocoLondrina = cid.nome === 'Londrina'
       ? `<section aria-label="Guias dedicados a Londrina">
           <h2>Explore Londrina em profundidade</h2>
-          <p>Além das fichas estaduais abaixo, Londrina conta com dois projetos dedicados no ecossistema da NCS: o guia municipal completo e o passeio histórico ilustrado em três épocas.</p>
+          <p>Além das fichas estaduais abaixo, Londrina conta com dois projetos dedicados no ecossistema da NCS: o guia municipal completo e o passeio histórico ilustrado em três épocas. A base de estudos sobre Londrina fica no Te Amo Londrina; esta página mostra só as referências do acervo estadual.</p>
           <div class="hub-acoes">
             <a class="hub-btn" href="${IRMA_URL}/">Abrir Te Amo Londrina (121 lugares) ↗</a>
             <a class="hub-btn-sec" href="${L2D_URL}">Passear no Londrina 2D ↗</a>
@@ -206,7 +207,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
 
     const estudosPendentes = estudos.filter(i => i.s !== 'pronto' && i.s !== 'restricao');
     const renderItemPub = (it) => `<li>
-              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}${it.conf === 'claude' || it.conf === 'humano' ? ` · <span class="hub-conf-selo" data-conf="${h(it.conf)}">Conferida na fonte</span>` : ''}</strong>
+              <strong>${h(it.pt || nomeLinhaTematica(it.linha, 'pt'))}${it.tipo ? ` · ${h(rotuloTipoObra(it.tipo, 'pt'))}` : ''}${it.escopo === 'regiao' && it.recorte ? ` · recorte regional: ${h(it.recorte)}` : ''}${it.nc ? ' · Uso não comercial' : ''}${it.conf === 'claude' || it.conf === 'humano' ? ` · <span class="hub-conf-selo" data-conf="${h(it.conf)}">${h(rotuloConf(it.conf))}</span>` : ''}</strong>
               <span>${it.tx ? h(it.tx) + ' ' : ''}${h(it.cr)}${it.cu ? ' <em>Nota: ' + h(it.cu) + '</em>' : ''}${linkSeguro(it.u) ? ` <a href="${h(it.u)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>` : ''}</span>
             </li>`;
     const renderItemPend = (it) => `<li>
@@ -557,7 +558,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
         <h2>Explorar o acervo por cidade (${h(resumoCidadesRedeTexto(redeParana.resumo))})</h2>
         <p>${h(DEFINICAO_PESQUISA_REGIONAL)}</p>
         <div class="hub-rodape-links">
-          ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${ehCidadeRegional(c) ? ' (pesquisa regional)' : ''}${c.trabalhos ? ` (${c.trabalhos})` : ''}</a>`).join('')}
+          ${redeParana.cidades.map(c => `<a href="${BASE}/cidade/${h(cidadeSlug(c.nome))}/">${h(c.nome)}${ehCidadeRegional(c) ? ' (pesquisa regional)' : ''}${c.trabalhos ? ` (${c.trabalhos})` : ''}${c.nome === 'Londrina' ? ' · acervo completo no Te Amo Londrina' : ''}</a>`).join('')}
         </div>
       </section>
       ${rodapeInstitucionalHtml()}
@@ -776,11 +777,11 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       </section>
       <section aria-label="Graus de conferência das fichas" data-graus-conferencia>
         <h2>Graus de conferência das fichas</h2>
-        <p>Nem todas as fichas do acervo passaram pelo mesmo nível de revisão. Para quem consulta ou cita o atlas, cada vínculo em <code>referencias.csv</code> registra o grau real de conferência; no site, apenas as fichas reabertas na fonte recebem a marca <strong>Conferida na fonte</strong>:</p>
+        <p>Todo o conteúdo do atlas foi revisado por agente de inteligência artificial, com leitura nas fontes públicas.${confContagem.humano === 0 ? ' Nenhum vínculo passou ainda por revisão humana.' : ''} Para quem consulta ou cita o atlas, cada vínculo em <code>referencias.csv</code> registra o grau real de conferência; no site, as fichas reabertas na fonte recebem a marca <strong>Conferida na fonte por agente</strong>:</p>
         <ul class="hub-lista">
-          <li><strong>Leitura inicial por agente (<code>agente</code> · ${confContagem.agente.toLocaleString('pt-BR')} vínculos)</strong><span>Resumo e metadados levantados inicialmente em repositórios abertos por agente automatizado, ainda sem releitura independente na fonte.</span></li>
-          <li><strong>Conferida na fonte em releitura independente (<code>claude</code> · ${confContagem.claude.toLocaleString('pt-BR')} vínculos)</strong><span>Obra reaberta diretamente na fonte original por um segundo agente independente (autoria completa, ano, instituição, escopo, pertinência e resumo), com registro público em <code>trabalho/qualidade/</code>.</span></li>
-          <li><strong>Conferida na fonte por leitura humana (<code>humano</code> · ${confContagem.humano.toLocaleString('pt-BR')} vínculos)</strong><span>Obra aberta e revisada na fonte por pessoa especialista independente, com planilha pública de vereditos.</span></li>
+          <li><strong>Revisada por agente, leitura inicial (<code>agente</code> · ${confContagem.agente.toLocaleString('pt-BR')} vínculos)</strong><span>Resumo e metadados levantados inicialmente em repositórios abertos por agente automatizado, ainda sem releitura independente na fonte.</span></li>
+          <li><strong>Conferida na fonte por agente, em releitura independente (<code>claude</code> · ${confContagem.claude.toLocaleString('pt-BR')} vínculos)</strong><span>Obra reaberta diretamente na fonte original por um segundo agente independente (autoria completa, ano, instituição, escopo, pertinência e resumo), com registro público em <code>trabalho/qualidade/</code>.</span></li>
+          <li><strong>Conferida na fonte por pessoa (<code>humano</code> · ${confContagem.humano.toLocaleString('pt-BR')} vínculos)</strong><span>Obra aberta e revisada na fonte por pessoa especialista independente, com planilha pública de vereditos.</span></li>
         </ul>
       </section>
       <section aria-label="Fontes e referências">
@@ -1021,7 +1022,7 @@ export async function gerarHubs({ ler, h, fotos, lugares, publicar, dadosAbertos
       <section aria-label="Uma cidade ou uma ficha">
         <h2>Uma página de cidade ou de lugar</h2>
         <p class="hub-aviso">NOSSA COMUNIDADE SUSTENTÁVEL (NCS); SIMPRAX. Nome da cidade. In: <em>Te Amo Paraná: atlas cultural e turístico do Paraná</em>. Edição ${h(ed.edicao)}. Londrina: NCS, ${h(ano)}. Disponível em: endereço da página. Acesso em: dia mês ano.</p>
-        <p>Cada página mostra a data em que foi conferida. Use essa data junto da citação: o conteúdo pode mudar em edições seguintes, e as correções ficam em <a href="${BASE}/errata/">Erratas</a>.</p>
+        <p>Cada página mostra a data em que foi revisada por agente; nenhuma passou ainda por revisão humana. Use essa data junto da citação: o conteúdo pode mudar em edições seguintes, e as correções ficam em <a href="${BASE}/errata/">Erratas</a>.</p>
       </section>
       <section aria-label="A obra original">
         <h2>A pesquisa original</h2>

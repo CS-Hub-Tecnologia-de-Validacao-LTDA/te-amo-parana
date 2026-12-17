@@ -9,6 +9,7 @@ import { formatarAcessibilidadeTexto } from '../src/lib/acessibilidadeLocal.ts';
 import { DEFINICAO_PESQUISA_REGIONAL_EN, DEFINICAO_PESQUISA_REGIONAL_ES } from '../src/lib/segundoNivel.ts';
 import { ehPesquisaParaAula, rotuloTipoObra } from '../src/lib/tipoObra.ts';
 import { renderSecaoLeituraAprofundada } from '../src/lib/leituraAprofundada.ts';
+import { avisoRevisaoHtml } from '../src/lib/revisao.ts';
 import {
   BASE,
   NCS_ID,
@@ -389,7 +390,7 @@ function montarDocumento({ modelo, lang, ptPath, titulo, descricao, estilo, html
       Object.hasOwn(campos, k) ? `${antes}${h(campos[k])}"` : tag,
     )
     .replace('</head>', () => `    <link rel="stylesheet" href="${h(estilo)}" />\n    ${scriptJsonLd(jsonLd)}\n  </head>`)
-    .replace(/<body>[\s\S]*?<\/body>/, () => `<body>${barraIdioma(lang, ptPath)}${htmlMain}</body>`);
+    .replace(/<body>[\s\S]*?<\/body>/, () => `<body>${barraIdioma(lang, ptPath)}${avisoRevisaoHtml(lang)}${htmlMain}</body>`);
 
   assert(!doc.includes('<base '), `Página ${pathFinal} não deve conter <base>`);
   assert(!doc.includes('id="app"'), `Página ${pathFinal} não deve conter #app`);
