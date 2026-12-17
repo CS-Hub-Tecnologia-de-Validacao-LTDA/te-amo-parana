@@ -1,0 +1,56 @@
+# Protocolo de contatos com quem cuida dos lugares
+
+> Registro de cada conversa do Te Amo Paraná com prefeituras, secretarias de turismo e cultura, museus, parques e outros gestores de espaços. Ele mostra como o guia confere as informações com quem conhece o lugar, além das fontes públicas e das pesquisas.
+
+> **Nenhum envio sem o sim do Guilherme (regra 17).** Endereços de e-mail e nomes de servidores ficam só nas planilhas privadas do Drive (regra 22); este arquivo e o CSV ao lado não trazem nenhum.
+
+## Onde fica o quê
+
+| O quê | Onde | Público? |
+|---|---|---|
+| Uma linha por conversa: cidade, instituição, lugares, data, situação, o que entrou no site, pendência | [`registro-de-contatos.csv`](registro-de-contatos.csv) | sim |
+| A mesma tabela com o e-mail de destino, o resumo da resposta e o identificador da conversa no Gmail | planilha *Te Amo Paraná — Registro de contatos (completo, privado)* na pasta do Drive *Team Olondrina — Expansão Paraná* | não |
+| Lugares ainda sem pedido, por NRE e cidade | [`proximos-contatos.md`](proximos-contatos.md) | sim |
+| Os mesmos lugares com os e-mails institucionais já achados | planilha *Te Amo Paraná — Próximos contatos (privado)* na mesma pasta do Drive | não |
+| Textos dos pedidos | [`docs/planejamento/modelos/mensagens-rede.md`](../../docs/planejamento/modelos/mensagens-rede.md) | sim |
+
+## O protocolo, passo a passo
+
+1. **Escolher o destinatário certo.** O próprio espaço (museu, parque, paróquia) ou o órgão que o administra (secretaria municipal de turismo ou cultura, IAT para parque estadual, ICMBio para parque nacional, universidade para acervo universitário). Só vale e-mail lido numa página oficial, com a página anotada na planilha privada.
+2. **Pedir sempre as mesmas quatro coisas.** Se o lugar está aberto, com dias, horários e entrada; se recebe turmas e se precisa agendar; condições de acessibilidade (rampa, piso, banheiro adaptado); e fotos que possamos publicar com o nome de quem fotografou.
+3. **Enviar só com o sim do Guilherme**, um e-mail por instituição, da conta dele, e registrar a linha no CSV no mesmo dia.
+4. **Quando a resposta chega,** ler o e-mail inteiro, passar para a ficha só o que a instituição afirma, com a fonte "resposta por e-mail ao projeto Te Amo Paraná (data)" e o crédito *Informação confirmada por `<Órgão>`, em DD/MM/AAAA* (regra 12: nunca como parceria). Tudo continua marcado como revisado por agente (regra 26).
+5. **Fotos cedidas** entram com o crédito que a instituição indicar e o registro da cessão na página Sobre (seção *Fotos cedidas*); foto com pessoa reconhecível fica de fora sem autorização escrita (regra 22).
+6. **Responder agradecendo** e mostrando a página no ar, também só com o sim do Guilherme.
+7. **Atualizar a linha do CSV**: situação, data da resposta, PR que levou a informação ao site, fotos e o que ficou pendente.
+
+## Números em 17/12/2026
+
+- **99 pedidos** enviados a 92 instituições de 78 cidades, sobre 145 lugares, entre 11/12/2026 e 16/12/2026.
+- **16 instituições responderam**. 10 mandaram informação de fato e 6 encaminharam o pedido, prometeram ou passaram outro contato.
+- **10 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
+- **3 fotos cedidas** pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons.
+- 3 e-mails voltaram por endereço inexistente e 1 teve resposta automática com endereço novo; 79 ainda sem resposta.
+
+Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53.
+
+## O que as respostas mudaram no site
+
+| Cidade | Quem respondeu | Lugares | Entrou no site |
+|---|---|---|---|
+| Jaguariaíva | Prefeitura de Jaguariaíva (Departamento de Cultura (Secretaria Municipal de Educação, Cultura, Esporte e Lazer)) | Geladeira Matarazzo (antigo Frigorífico Matarazzo); Parque Estadual do Cerrado (orientação municipal) | PR #21 |
+| Campo Largo | Prefeitura de Campo Largo (Secretaria Municipal de Cultura e Turismo) | Parque Histórico do Mate; Parque Cambuí | PR #198 |
+| Ibiporã | IAT (Instituto Água e Terra) (Gestão do Parque Estadual de Ibiporã) | Parque Estadual de Ibiporã (PEI) | PR #39 |
+| Palmeira | Prefeitura de Palmeira (Secretarias Municipais de Cultura e Turismo) | Memorial da Colônia Cecília (Colônia Santa Bárbara) | PR #33 |
+| Prudentópolis | Museu do Milênio (Administração do museu) | Museu do Milênio | PR #31 |
+| Quatro Barras | IAT (Instituto Água e Terra) (Parque Estadual da Serra da Baitaca) | Base do Morro do Anhangava (PESB) | PR #32 |
+| Castro | Prefeitura de Castro (Secretaria Municipal de Cultura (encaminhado pelo Fale Conosco)) | Casa Emília Erichsen; Museu do Tropeiro; Casa de Sinhara | PR #151 e #160 |
+| Itaipulândia | Prefeitura de Itaipulândia (Secretaria Municipal de Turismo e Lazer) | Balneário Turístico de Linha Jacutinga; Monumento a Nossa Senhora Aparecida | PR #201 e #207 (3 fotos cedidas) |
+| Palotina | IAT (Instituto Água e Terra) (Gestão do Parque Estadual de São Camilo) | Parque Estadual de São Camilo | PR #192 |
+| Matinhos | IAT (Instituto Água e Terra) (Parque Estadual do Rio da Onça) | Parque Estadual do Rio da Onça | PR #206 |
+
+## Como manter este registro
+
+- Todo pedido novo ganha uma linha no CSV e na planilha privada no dia do envio.
+- Toda resposta atualiza a linha, e o PR que leva a resposta ao site cita a instituição e a data na descrição.
+- O teste `tests/registro-contatos.test.mjs` impede que o CSV público ganhe endereço de e-mail e confere que toda resposta com informação aponta o PR que a levou ao site.

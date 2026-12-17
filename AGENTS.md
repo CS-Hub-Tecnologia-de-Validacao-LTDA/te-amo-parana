@@ -21,4 +21,5 @@ Combinados do Guilherme em 17/12/2026 (decisão D22, regras 26 e 27):
 
 - Um PR por tarefa, com CI verde (`pnpm check`). PR que mexe em `src/data/` segue o modelo de descrição da regra 24.
 - Nada de e-mail, contato ou publicação em nome do Guilherme (regra 17).
+- Toda conversa com prefeitura, museu, parque ou outro gestor entra no [registro de contatos](trabalho/pedidos/protocolo-de-contatos.md), sem e-mail nem nome de servidor no repositório.
 - Lote de pesquisa ou de leitura só mescla depois do alarme de lote (regra 25).
