@@ -35,7 +35,7 @@ O que está bom e fica: roteiro de 50 minutos e ficha do professor (modo A, sem 
 
 ## Tarefas para o Gemini, em ordem
 
-Cada tarefa é um PR. Regras 1 a 25 seguem valendo. Todo PR que mexe em `src/data/` traz números antes e depois (regra 24).
+Cada tarefa é um PR. Regras 1 a 27 seguem valendo. Todo PR que mexe em `src/data/` traz números antes e depois (regra 24).
 
 ### P17.0 · Devolver o lote 6 (#167) · feito em 16/12
 

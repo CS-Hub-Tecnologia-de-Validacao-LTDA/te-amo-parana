@@ -46,7 +46,7 @@ A tabela abaixo acompanha cada requisito de [17-rumo-ao-piloto.md](../planejamen
 
 Assaí e Jataizinho aparecem perto de Londrina no site, mas a SEED-PR os coloca em outro NRE, por isso ficam fora deste escopo.
 
-**Sinal público:** todas as páginas, a capa, o mapa e as versões em inglês e espanhol mostram o aviso de `src/lib/revisao.ts`. A conferência na fonte por agente (`conf: claude`) não troca esse aviso. Ele só muda quando houver revisão humana registrada (`conf: humano`).
+**Sinal público:** todas as páginas, a capa, o mapa e as versões em inglês e espanhol mostram o aviso de `src/lib/revisao.ts`. A conferência na fonte por agente (`conf: claude`) não troca esse aviso. Ele só sai depois do ok escrito da Prof.ª Eliane e de uma decisão nova do Guilherme em `decisoes.md` (regra 26); até lá, nem as fichas com `conf: humano` tiram a faixa.
 
 ## Critério das cidades do piloto (D21 + P17.4)
 

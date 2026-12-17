@@ -2,6 +2,8 @@
 
 Versão de 16/12/2026, tarde. Origem: pedido do Guilherme depois da mesclagem do PR #191 (*"Faz um trabalho aí maior, para não ficar esses PRzinho pequeno não. Já libera lá uma cota maior de trabalho para ele"*). Medições sobre a `main` 738ece6 (16/12/2026, depois do #191).
 
+> **Atualização de 17/12/2026 (D22):** o piloto ficou no NRE de Londrina (19 municípios; aulas em Londrina, Cambé, Ibiporã, Rolândia e Tamarana). A lista de 15 candidatas abaixo fica como registro do dia 16/12. Regras 26 e 27.
+
 Este plano **continua o plano 17** e não o substitui. O veredito, o que parar e o critério de "pronto para piloto" do [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md) seguem valendo. O que muda é a forma: em vez de um PR por tarefa, **cinco PRs grandes**, cada um com várias horas de trabalho, para o executor trabalhar sem precisar do Guilherme.
 
 ## Onde estamos (16/12/2026, depois do #191)
@@ -38,7 +40,7 @@ A leitura do Claude no #191 achou dois casos em que a cidade aparece no título 
 
 ## Os cinco blocos
 
-Cada bloco é **um PR**. Regras 1 a 25 seguem valendo. Todo PR com `src/data/` traz números antes e depois (regra 24) e as quatro seções da descrição (`## O que mudou`, `## Números`, `## Como foi conferido`, `## O que ficou de fora`).
+Cada bloco é **um PR**. Regras 1 a 27 seguem valendo. Todo PR com `src/data/` traz números antes e depois (regra 24) e as quatro seções da descrição (`## O que mudou`, `## Números`, `## Como foi conferido`, `## O que ficou de fora`).
 
 ### P18.1 · Kit do piloto e mapa das fontes (sem `src/data/`, não espera o Claude)
 
