@@ -14,6 +14,7 @@ import { uiIconSvg } from '../lib/icones';
 import { ORDEM_TIPOS_OBRA, ROTULO_TIPO_OBRA, type TipoObra } from '../lib/tipoObra';
 import { ORDEM_LINHAS_TEMATICAS, nomeLinhaTematica } from '../lib/linhasTematicas';
 import { normalizarTexto } from '../lib/texto';
+import { avisoRevisaoHtml, rotuloConf } from '../lib/revisao';
 import { carregarEixoJson, type TrabalhoCidadeEscola } from '../data/eixosLazy';
 import type { RegiaoId } from '../types';
 
@@ -527,9 +528,10 @@ export class EscolaEixosModal {
       body.innerHTML = `
         <section class="comtur-secao">
           <div class="escola-acervo-nota">
+            ${avisoRevisaoHtml('pt')}
             <p>
               <strong>Acervo educativo sem fins comerciais (${c.obras.toLocaleString('pt-BR')} obras distintas — ${(c.porTipo?.pesquisa ?? 0).toLocaleString('pt-BR')} pesquisas e outras fontes públicas; ${c.vinculos.toLocaleString('pt-BR')} vínculos por cidade${c.vinculosRecorte ? ` + ${c.vinculosRecorte} em recortes regionais` : ''}):</strong>
-              ${c.pronto} vínculos prontos + ${c.complementar} leituras complementares + ${c.restricao} prontos com ressalva de dados + ${c.conferir} em conferência.
+              Situação de uso, todos revisados por agente: ${c.pronto} vínculos liberados para aula + ${c.complementar} leituras complementares + ${c.restricao} liberados com ressalva de dados + ${c.conferir} em conferência.
               Uma obra pode aparecer em mais de uma cidade. Consulte os créditos de cada registro e abra a fonte quando houver link.
               Regra geral de uso: <em>resumo com crédito obrigatório; trecho longo, figura ou foto só com autorização da autoria</em>.
               <strong>Londrina</strong> integra a base própria do <a href="https://ncs.org.br/te-amo-londrina/" target="_blank" rel="noopener noreferrer">Te Amo Londrina</a> e da Prof.ª Eliane Candoti.
@@ -674,7 +676,7 @@ export class EscolaEixosModal {
                         <span class="escola-cidade-pill">${escapeHtml(cidade)}</span>
                         <span class="mono-inline">${escapeHtml(item.e)} · ${escapeHtml(nomeLinhaTematica(item.linha))}${item.tipo ? ` · ${escapeHtml(ROTULO_TIPO_OBRA[item.tipo])}` : ''}</span>
                         ${badgeSit(item.s)}
-                        ${item.conf === 'claude' || item.conf === 'humano' ? `<span class="escola-badge is-pronto" data-conf="${escapeHtml(item.conf)}">Conferida na fonte</span>` : ''}
+                        ${item.conf === 'claude' || item.conf === 'humano' ? `<span class="escola-badge is-pronto" data-conf="${escapeHtml(item.conf)}">${escapeHtml(rotuloConf(item.conf))}</span>` : ''}
                         ${item.nc ? '<span class="escola-badge is-nc">Uso não comercial</span>' : ''}
                       </div>
                       ${item.pt ? `<p class="escola-ponto-tag"><strong>Recorte:</strong> ${escapeHtml(item.pt)}${item.sublinha ? ` · <em>${escapeHtml(item.sublinha)}</em>` : ''}</p>` : ''}

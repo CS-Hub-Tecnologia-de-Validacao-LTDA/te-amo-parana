@@ -2,7 +2,9 @@
 
 Este diretório reúne os materiais de preparação para o piloto em sala de aula do **Te Amo Paraná** no **Modo A**, conforme o [Plano 15 (P6)](../planejamento/15-prova-publica.md), o [Plano 17 (P17.3 a P17.6)](../planejamento/17-rumo-ao-piloto.md), o [Plano 18 (P18.1 a P18.5)](../planejamento/18-preparar-o-piloto.md) e as decisões **D20** e **D21** em [decisoes.md](../planejamento/decisoes.md).
 
-> **Estado atual (16/12/2026):** preparação técnica concluída (Plano 18 fechado). Protocolo, roteiro de 50 minutos (6º ao 9º ano), guia de escrita, 15 cidades candidatas com leituras reescritas (média 16,6 palavras/frase) e CSVs em branco prontos para conferência integral aguardam a escolha de 5 a 10 cidades pelo Guilherme (Regra 23). Nenhum piloto escolar foi aplicado até o momento, e o site não afirma uso nem parceria com escolas, NREs ou secretarias (Regra 12).
+> **Escopo (D22, 17/12/2026):** a análise do piloto cobre os 19 municípios do NRE de Londrina (lista da SEED-PR); as 5 cidades da aula ficam dentro dele. Todo o acervo, inclusive o NRE de Londrina, aparece no site e no mapa como revisado por agente até haver revisão humana registrada.
+>
+> **Estado anterior (16/12/2026):** preparação técnica concluída (Plano 18 fechado). Protocolo, roteiro de 50 minutos (6º ao 9º ano), guia de escrita, 15 cidades candidatas com leituras reescritas (média 16,6 palavras/frase) e CSVs em branco prontos para conferência integral aguardam a escolha de 5 a 10 cidades pelo Guilherme (Regra 23). Nenhum piloto escolar foi aplicado até o momento, e o site não afirma uso nem parceria com escolas, NREs ou secretarias (Regra 12).
 
 ## Arquivos
 
@@ -32,6 +34,19 @@ A tabela abaixo acompanha cada requisito de [17-rumo-ao-piloto.md](../planejamen
 | 12 | **Convite a 2 ou 3 professores e alinhamento com a direção (Regra 17)** | **Pendente** (janeiro/2027, para aplicação em fevereiro/2027) | **Guilherme** |
 
 > **Nota sobre o DOI (P17.8 / D19):** independente do piloto escolar, a publicação do DOI no Zenodo segue travada até a conclusão da leitura humana das 60 fichas (pacote imprimível pronto em `docs/leitura-humana/caderno.html` pelo P18.4; convite à Prof.ª Eliane exclusivo do **Guilherme**, Regra 17).
+
+## Escopo do piloto: NRE de Londrina (D22)
+
+| Grupo | Municípios | Fichas | Estado |
+|---|---|---|---|
+| Cidades da aula (nível principal, D21) | Londrina, Cambé, Ibiporã, Rolândia, Tamarana | 83 | Lidas na fonte em 17/12 (PR #203); 30 `corrigir`, 1 `retirar` e 7 que não abriram ainda abertos |
+| Demais municípios do NRE no nível principal | Bela Vista do Paraíso, Cafeara, Guaraci, Porecatu, Primeiro de Maio, Sertanópolis | 33 | CSVs em branco em `trabalho/piloto/nre-londrina/` |
+| Municípios do NRE no nível regional | Alvorada do Sul, Centenário do Sul, Florestópolis, Jaguapitã, Lupionópolis, Miraselva, Pitangueiras | 35 | CSVs em branco em `trabalho/piloto/nre-londrina/`; a leitura confere se cada pesquisa regional fala do município (D13) |
+| Fora da rede hoje | Prado Ferreira | 0 | Entra só se reunir base própria ou regional |
+
+Assaí e Jataizinho aparecem perto de Londrina no site, mas a SEED-PR os coloca em outro NRE, por isso ficam fora deste escopo.
+
+**Sinal público:** todas as páginas, a capa, o mapa e as versões em inglês e espanhol mostram o aviso de `src/lib/revisao.ts`. A conferência na fonte por agente (`conf: claude`) não troca esse aviso. Ele só muda quando houver revisão humana registrada (`conf: humano`).
 
 ## Critério das cidades do piloto (D21 + P17.4)
 

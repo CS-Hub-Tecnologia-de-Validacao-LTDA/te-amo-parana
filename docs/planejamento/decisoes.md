@@ -1,6 +1,6 @@
 # Decisões do Guilherme
 
-Estado: D1 a D10 fechadas em 14/12/2026 e D12 fechada em 15/12/2026; D11 segue em formalização jurídica; D21 fechada em 16/12/2026. Última revisão: 16/12/2026.
+Estado: D1 a D10 fechadas em 14/12/2026 e D12 fechada em 15/12/2026; D11 segue em formalização jurídica; D21 fechada em 16/12/2026; D22 fechada em 17/12/2026. Última revisão: 17/12/2026.
 
 Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em 14/12/2026, o Guilherme delegou o fechamento técnico das decisões operacionais abertas com a regra: *"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*. Apenas a formalização jurídica do termo Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17) permanecem dependentes de ação direta dele.
 
@@ -23,6 +23,7 @@ Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em
 | D19 | Quem assina a citação e o DOI do conjunto de dados (autoria, editor, instituição) e quando publicar no Zenodo | (a) Guilherme como autor e NCS como editora; (b) Guilherme e coautores convidados; (c) Simprax como editora | Aberta. `CITATION.cff` e `.zenodo.json` ficam prontos com o Guilherme como autor e um aviso de rascunho; criar conta, ligar o repositório e publicar é passo dele | Plano 15, P2 e P4 |
 | D20 | O piloto em escola coleta dados de estudantes para o artigo? | (a) não, só a observação do professor (modo A); (b) sim, com parecer de comitê de ética, termo dos responsáveis e assentimento dos estudantes (modo B) | Aberta. Sem resposta, vale o modo A | Plano 15, P6 |
 | D21 | O que define cidade principal | (a) 2 trabalhos `pronto`, um que não seja o IBGE; (b) 2 ou mais pesquisas próprias `pronto` com `pertinencia: lugar`, sem contar IBGE, regional nem `coleta` | **(b)**, aplicada pelo plano 17 (P17.2) depois da triagem D13; quem não fechar segue a D12 | [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md) | decidida (16/12/2026) |
+| D22 | Escopo do piloto e sinal público de revisão | (a) piloto só nas 5 cidades escolhidas, sem sinal no resto; (b) escopo de análise do piloto no NRE de Londrina e todo o acervo marcado como revisado por agente até a revisão humana | **(b)**. Palavras do Guilherme em 17/12: *"fecha o escopo do que vai ser analisado no piloto, né? Que vai ser aquelas ali alinhadas ao NR de Londrina, mas todo o resto vamos revisar tudo por agente. Vamos deixar tudo com a sinalização, foi revisado por agente, e aí a gente deixa, inclusive, do NR de Londrina revisado por agente, aí depois que a Eliane der o ok pra gente, a gente toca"*. Escopo: os 19 municípios do NRE de Londrina na lista da SEED-PR (`src/data/nre-municipios.json`, lida em 14/12/2026); Londrina, Cambé, Ibiporã, Rolândia e Tamarana seguem como as cidades da aula. Site e mapa mostram em tudo o aviso de `src/lib/revisao.ts`; a marca só muda quando houver revisão humana registrada (`conf: humano`) | [17-rumo-ao-piloto.md](17-rumo-ao-piloto.md), [docs/piloto/README.md](../piloto/README.md) | decidida (17/12/2026) |
 
 ## Já decididas
 

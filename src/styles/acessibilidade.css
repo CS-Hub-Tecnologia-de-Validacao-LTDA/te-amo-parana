@@ -415,3 +415,28 @@ html.a11y-contraste .busca-global-item.is-focado small {
   color: #000000 !important;
 }
 
+
+/* Aviso de revisão por agente (D22): aparece em todas as páginas até haver revisão humana registrada. */
+.aviso-revisao {
+  margin: 0;
+  padding: 0.45rem clamp(0.75rem, 3vw, 2rem);
+  background: #fff4d6;
+  color: #4a3a00;
+  border-bottom: 1px solid #e6cf85;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.escola-acervo-nota .aviso-revisao {
+  border: 1px solid #e6cf85;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+  text-align: left;
+}
+
+html.a11y-contraste .aviso-revisao {
+  background: #000;
+  color: #ffeb3b;
+  border-color: #ffeb3b;
+}

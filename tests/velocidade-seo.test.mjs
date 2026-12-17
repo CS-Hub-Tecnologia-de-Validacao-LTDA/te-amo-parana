@@ -21,10 +21,10 @@ import {
 test('Frente 10 (passo 10): textoConferidoEm formata data real e nunca inventa data quando ausente', () => {
   assert.equal(formatarDataBr('2026-12-14'), '14/12/2026');
   assert.equal(formatarDataBr('invalida'), '');
-  assert.equal(textoConferidoEm({ conferidoEm: '2026-12-14' }), 'Conferido em 14/12/2026');
-  assert.equal(textoConferidoEm({ conferidoEm: '2026-12-14', conferidoRef: 'PR #31' }), 'Conferido em 14/12/2026 (PR #31)');
-  assert.equal(textoConferidoEm({}), 'Data de conferência não registrada');
-  assert.equal(textoConferidoEm(null), 'Data de conferência não registrada');
+  assert.equal(textoConferidoEm({ conferidoEm: '2026-12-14' }), 'Revisado por agente em 14/12/2026');
+  assert.equal(textoConferidoEm({ conferidoEm: '2026-12-14', conferidoRef: 'PR #31' }), 'Revisado por agente em 14/12/2026 (PR #31)');
+  assert.equal(textoConferidoEm({}), 'Revisado por agente, sem data registrada');
+  assert.equal(textoConferidoEm(null), 'Revisado por agente, sem data registrada');
 });
 
 test('Frente 10 (passo 9): gerarSitemaps particiona em sitemapindex quando rede > 300 cidades', () => {

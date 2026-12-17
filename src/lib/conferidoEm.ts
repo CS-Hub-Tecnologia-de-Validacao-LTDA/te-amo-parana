@@ -23,8 +23,8 @@ export function formatarDataBr(iso?: string): string {
 
 export function textoConferidoEm(d?: RegistroConferido | null): string {
   const dataBr = formatarDataBr(d?.conferidoEm);
-  if (!dataBr) return 'Data de conferência não registrada';
-  return d?.conferidoRef ? `Conferido em ${dataBr} (${d.conferidoRef})` : `Conferido em ${dataBr}`;
+  if (!dataBr) return 'Revisado por agente, sem data registrada';
+  return d?.conferidoRef ? `Revisado por agente em ${dataBr} (${d.conferidoRef})` : `Revisado por agente em ${dataBr}`;
 }
 
 export function textoConfirmadoPor(d?: RegistroConferido | null): string {
