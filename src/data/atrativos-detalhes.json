@@ -970,15 +970,19 @@
   "foz-parque-das-aves": {
     "porQueVisitar": "Permite caminhar dentro de viveiros cercados por araras, tucanos, flamingos e espécies ameaçadas de extinção, apoiando programas científicos de resgate e reprodução.",
     "voceSabia": "Mais da metade das aves mantidas no parque chegou por resgate de tráfico ilegal ou maus-tratos em parceria com órgãos ambientais.",
-    "dicaPratica": "Reserve de 2h a 2h30 antes ou depois das Cataratas do Iguaçu — a distância entre as duas portarias é de apenas 300 metros a pé.",
+    "dicaPratica": "Em 17/12/2026, segundo o parque, a inteira custava R$ 120 e a meia-entrada R$ 60; crianças de até 8 anos não pagam e moradores de alguns municípios têm condição especial. Escolas agendam visitas guiadas ou autoguiadas, com condições para grupos, pela página de visitas educativas do parque. Dá para juntar com as Cataratas do Iguaçu no mesmo dia.",
     "acessibilidade": {
-      "banheiro": "Banheiros adaptados e fraldários distribuídos em áreas estratégicas do parque.",
-      "piso": "Trilha autoguiada acessível de 2 km em meio à Mata Atlântica, com bancos de descanso ao longo do trajeto.",
-      "observacao": "Cadeiras de rodas gratuitas para visitantes com dificuldade de locomoção e bebedouros gratuitos ao longo do percurso.",
-      "fonte": "Parque das Aves (portal oficial — Acessibilidade)",
-      "data": "2026-12-15"
+      "rampa": "Rampas de acesso.",
+      "banheiro": "Banheiros adaptados e fraldários.",
+      "piso": "Trilha totalmente pavimentada, onde passam cadeiras de rodas e carrinhos de bebê, com bancos e áreas de descanso no caminho.",
+      "observacao": "Cadeiras de rodas para empréstimo gratuito, conforme disponibilidade, e bebedouros com água gratuita.",
+      "fonte": "Parque das Aves, e-mail",
+      "data": "2026-12-17"
     },
     "fontes": [
+      {
+        "label": "Parque das Aves: resposta por e-mail ao projeto Te Amo Paraná (17/12/2026)."
+      },
       {
         "label": "Parque das Aves — conservação da Mata Atlântica em Foz do Iguaçu",
         "url": "https://www.parquedasaves.com.br/"
@@ -988,7 +992,14 @@
         "url": "https://www.parquedasaves.com.br/acessibilidade/"
       }
     ],
-    "conferidoEm": "2026-12-15"
+    "conferidoEm": "2026-12-17",
+    "situacaoConferencia": "Horário, ingressos, visitas escolares e acessibilidade confirmados pela equipe de comunicação do Parque das Aves por e-mail em 17/12/2026. Valores podem mudar; confira no site oficial antes de ir.",
+    "acessibilidadeFonte": "Parque das Aves, e-mail de 17/12/2026",
+    "confirmadoPor": {
+      "quem": "Parque das Aves",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "foz-usina-itaipu": {
     "porQueVisitar": "Permite compreender não apenas a geração de energia limpa, mas a transformação demográfica e territorial de Foz do Iguaçu, que passou de cerca de 34 mil para 136 mil habitantes nas décadas de 1970 e 1980, durante a construção da usina (Rádio Cultura Foz).",
