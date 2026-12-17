@@ -3104,6 +3104,72 @@
         "data": "2026-12-17",
         "como": "envio das fotos por e-mail em 16/12/2026 e confirmação da autoria em 17/12/2026, em resposta ao pedido de fotos para publicar no guia com crédito"
       }
+    },
+    {
+      "id": "pgu-mae-fachada-frois",
+      "espaco": "pgu-colegio-jesuitas",
+      "epoca": "atual",
+      "arquivo": "fotos/pgu-mae-fachada-frois.webp",
+      "legenda": "Fachada do antigo Colégio dos Jesuítas, sede histórica do MAE-UFPR — Paranaguá",
+      "dataTexto": "s.d.",
+      "autor": "Douglas Fróis",
+      "acervo": "Acervo MAE-UFPR (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 426,
+      "arquivoThumb": "fotos/thumbs/pgu-mae-fachada-frois-thumb.webp",
+      "cessao": {
+        "quem": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos da página Espaços do site do museu, com o crédito Douglas Fróis / Acervo MAE-UFPR"
+      }
+    },
+    {
+      "id": "pgu-mae-claustro-frois",
+      "espaco": "pgu-colegio-jesuitas",
+      "epoca": "atual",
+      "arquivo": "fotos/pgu-mae-claustro-frois.webp",
+      "legenda": "Arcos do claustro do antigo Colégio dos Jesuítas, sede histórica do MAE-UFPR — Paranaguá",
+      "dataTexto": "s.d.",
+      "autor": "Douglas Fróis",
+      "acervo": "Acervo MAE-UFPR (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 426,
+      "arquivoThumb": "fotos/thumbs/pgu-mae-claustro-frois-thumb.webp",
+      "cessao": {
+        "quem": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos da página Espaços do site do museu, com o crédito Douglas Fróis / Acervo MAE-UFPR"
+      }
+    },
+    {
+      "id": "pgu-mae-janela-frois",
+      "espaco": "pgu-colegio-jesuitas",
+      "epoca": "atual",
+      "arquivo": "fotos/pgu-mae-janela-frois.webp",
+      "legenda": "Pátio interno do claustro visto de uma janela da sede histórica do MAE-UFPR — Paranaguá",
+      "dataTexto": "s.d.",
+      "autor": "Douglas Fróis",
+      "acervo": "Acervo MAE-UFPR (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 426,
+      "arquivoThumb": "fotos/thumbs/pgu-mae-janela-frois-thumb.webp",
+      "cessao": {
+        "quem": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR)",
+        "data": "2026-12-17",
+        "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos da página Espaços do site do museu, com o crédito Douglas Fróis / Acervo MAE-UFPR"
+      }
     }
   ],
   "politica": "As fotografias exibidas no Te Amo Paraná têm licença livre conferida (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo (autor, título, licença, link direto à fonte no Wikimedia Commons e indicação de redimensionamento/conversão WebP — padrão TASL) e inspeção visual individual, ou foram cedidas por escrito por quem as produziu (prefeituras, museus, autores), com crédito ao autor e registro da cessão na página Sobre. Fotos cedidas não entram nos dados abertos. Locais sem foto utilizam vinheta cartográfica autoral até receberem contribuição autorizada."

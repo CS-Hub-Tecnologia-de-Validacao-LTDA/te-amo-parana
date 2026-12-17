@@ -1447,13 +1447,36 @@
   "pgu-colegio-jesuitas": {
     "porQueVisitar": "Essencial para escolas e visitantes compreenderem a ocupação pré-colonial do litoral (povos sambaquieiros e indígenas) por meio de acervo universitário público.",
     "voceSabia": "O edifício jesuítico do século XVIII abriga desde 1963 o museu da Universidade Federal do Paraná, com exposições dedicadas à arqueologia litorânea e aos povos originários.",
-    "dicaPratica": "Confirme dias e horários de abertura e agendamento escolar no portal do MAE-UFPR antes da visita.",
+    "dicaPratica": "Turmas escolares fazem visitas mediadas e oficinas com agendamento prévio, em geral de terça a sexta, pelo formulário da página Visitas em Grupos do site do museu. O MAE-UFPR também tem um espaço expositivo em Curitiba, no subsolo do Prédio Histórico da UFPR (Praça Santos Andrade), aberto de segunda a sexta.",
     "fontes": [
+      {
+        "label": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR): resposta por e-mail ao projeto Te Amo Paraná (17/12/2026)."
+      },
+      {
+        "label": "MAE-UFPR, página Espaços",
+        "url": "https://mae.ufpr.br/espacos/"
+      },
       {
         "label": "Museu de Arqueologia e Etnologia (MAE-UFPR)",
         "url": "https://mae.ufpr.br/"
       }
-    ]
+    ],
+    "situacaoConferencia": "Dias, horário, entrada gratuita, agendamento de turmas e acessibilidade confirmados pela equipe do MAE-UFPR por e-mail em 17/12/2026 e conferidos na página Espaços do site do museu. As fotos são de Douglas Fróis, do acervo do MAE-UFPR, publicadas com autorização do museu.",
+    "acessibilidade": {
+      "rampa": "Entrada por rampa e elevador. A sede histórica passou por reforma.",
+      "banheiro": "Tem banheiro adaptado.",
+      "piso": "Piso adequado para cadeira de rodas.",
+      "observacao": "Segundo o museu, as exposições mais novas estão sendo feitas com audiodescrição para pessoas cegas.",
+      "fonte": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR), e-mail",
+      "data": "2026-12-17"
+    },
+    "acessibilidadeFonte": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR), e-mail de 17/12/2026",
+    "conferidoEm": "2026-12-17",
+    "confirmadoPor": {
+      "quem": "Museu de Arqueologia e Etnologia da UFPR (MAE-UFPR)",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "pgu-santuario-rocio": {
     "porQueVisitar": "Marco da religiosidade popular paranaense e da história pesqueira da Baía de Paranaguá.",
