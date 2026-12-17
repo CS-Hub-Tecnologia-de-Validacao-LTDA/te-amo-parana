@@ -15,7 +15,7 @@ Versionado **antes da primeira aplicação** (Plano 17, P17.6). Todo resultado c
 
 ## 2. Cidades do piloto (5 a 10 municípios)
 
-> **Pendente de escolha do Guilherme (Regra 23):** a lista nominal das 5 a 10 cidades será registrada aqui logo após a escolha sobre `docs/piloto/cidades-candidatas.md` (P17.3) e antes da primeira aula.
+> **Escolhidas pelo Guilherme em 17/12/2026 (Regra 23):** 5 municípios do NRE de Londrina, a partir das 15 candidatas de `docs/piloto/cidades-candidatas.md` (P17.3). A escolha está registrada em `docs/planejamento/decisoes.md`.
 
 Requisitos obrigatórios para cada município listado neste protocolo:
 1. Cumprir integralmente a decisão **D21** (nível principal com **2 ou mais pesquisas próprias `pronto` com `pertinencia: "lugar"`**, sem contar IBGE, dado oficial, pesquisa regional nem `coleta`).
@@ -24,7 +24,11 @@ Requisitos obrigatórios para cada município listado neste protocolo:
 
 | # | Município escolhido | NRE | Pesquisas próprias (`lugar`) | 100% `conf: claude`? | Leitura ≤ 20 pal./frase? |
 |---:|---|---|---:|---|---|
-| — | *(aguardando escolha de 5 a 10 cidades pelo Guilherme após P17.3)* | — | — | — | — |
+| 1 | Londrina | Londrina | 2 | Não (P17.4 em andamento) | Sim |
+| 2 | Cambé | Londrina | 4 | Não (P17.4 em andamento) | Sim |
+| 3 | Ibiporã | Londrina | 2 | Não (P17.4 em andamento) | Sim |
+| 4 | Rolândia | Londrina | 6 | Não (P17.4 em andamento) | Sim |
+| 5 | Tamarana | Londrina | 3 | Não (P17.4 em andamento) | Sim |
 
 ## 3. Metas fixadas antes da aplicação
 
@@ -44,7 +48,7 @@ Nenhuma aula do piloto é agendada ou aplicada antes de todos os 5 critérios ab
 - [ ] **P17.0 a P17.6** mesclados em `main` e conferidos no ar com `?v=`.
 - [ ] **100%** das fichas das 5 a 10 cidades escolhidas com `conf: "claude"` e zero correção aberta.
 - [ ] Crédito da Prof.ª Eliane resolvido pelo Guilherme (**P17.7**).
-- [ ] Este protocolo (`docs/piloto/protocolo.md`) atualizado com a lista nominal das cidades escolhidas antes da primeira aula.
+- [x] Este protocolo (`docs/piloto/protocolo.md`) atualizado com a lista nominal das cidades escolhidas antes da primeira aula (17/12/2026).
 - [ ] Termo jurídico Simprax–NCS (**D11**) assinado, caso o piloto envolva escola ou NRE fora da rede própria do Guilherme.
 
 ## 5. Registro de resultados após a aplicação
