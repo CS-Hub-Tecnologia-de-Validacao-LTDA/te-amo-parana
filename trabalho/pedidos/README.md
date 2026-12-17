@@ -6,6 +6,10 @@
 > Modelos oficiais de redação: [docs/planejamento/modelos/mensagens-rede.md](../../docs/planejamento/modelos/mensagens-rede.md).
 
 
+## Registro do que já foi enviado
+
+O [protocolo de contatos](protocolo-de-contatos.md) explica como cada pedido é feito e registrado. O [`registro-de-contatos.csv`](registro-de-contatos.csv) tem uma linha por conversa (99 pedidos entre 11/12 e 16/12/2026). A lista [`proximos-contatos.md`](proximos-contatos.md) traz os lugares que ainda não receberam pedido. Os e-mails ficam nas planilhas privadas do Drive.
+
 ## Resumo dos lotes preparados (15/12/2026)
 
 | Arquivo | Público | Volume listado | Modelo | Dependência |
