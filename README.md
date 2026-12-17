@@ -2,7 +2,7 @@
 
 **No ar:** [ncs.org.br/te-amo-parana](https://ncs.org.br/te-amo-parana/) · **Projeto irmão municipal:** [ncs.org.br/te-amo-londrina](https://ncs.org.br/te-amo-londrina/)
 
-**Norte do projeto:** [docs/NORTE.md](docs/NORTE.md). Ele diz para quem é o site, o que nos faz diferentes, até onde vamos e quais narrativas antigas não valem mais. **Plano:** [docs/planejamento/](docs/planejamento/README.md).
+**Antes de mexer:** [AGENTS.md](AGENTS.md) (o que não pode regredir). **Norte do projeto:** [docs/NORTE.md](docs/NORTE.md). Ele diz para quem é o site, o que nos faz diferentes, até onde vamos e quais narrativas antigas não valem mais. **Plano:** [docs/planejamento/](docs/planejamento/README.md).
 
 [Do cais aos trilhos](https://ncs.org.br/te-amo-parana/?viagem=paranagua) leva de Paranaguá à estação de Londrina. A viagem continua no [atlas de Londrina](https://ncs.org.br/te-amo-londrina/?viagem=estacao). Use [?mapa=1](https://ncs.org.br/te-amo-parana/?mapa=1) para ir direto ao mapa. Na busca [Minha cidade](https://ncs.org.br/te-amo-parana/?cidade=4113700), os 399 municípios podem escolher imagens e montar uma atividade. As 121 cidades com ficha no mapa têm também acesso direto ao conteúdo local. A seleção usa o código municipal e as regiões imediata e intermediária do [IBGE](https://servicodados.ibge.gov.br/api/v1/localidades/estados/41/municipios).
 

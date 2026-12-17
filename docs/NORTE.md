@@ -1,6 +1,6 @@
 # Norte do Te Amo Paraná
 
-Versão de 16/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
+Versão de 17/12/2026. Este é o texto que orienta todos os outros. Se um documento do repositório, um texto do site ou um dado disser outra coisa, vale o que está aqui, e o outro texto deve ser corrigido ou marcado como superado no mesmo PR que o encontrar.
 
 ## Em uma frase
 
@@ -16,11 +16,13 @@ Cada linha traz as palavras do Guilherme. A lista completa, com datas, está em 
    - **nível principal (D21)**: a cidade entra com **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (IBGE, dado oficial, pesquisa regional e `coleta` não contam para o mínimo);
    - **segundo nível**: a cidade que ainda não fecha esse mínimo entra pelas pesquisas da sua região, com aviso claro na página. "Segundo nível". Regras em [planejamento/01b-segundo-nivel.md](planejamento/01b-segundo-nivel.md).
 4. **Como uma cidade entra.** Pela pesquisa, nunca pelo mapa. "Entrar pelas pesquisas". Lugar no mapa é um extra que vem depois, em PR separado, só com fonte e ponto confiável.
-5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 25 regras estão em [planejamento/regras.md](planejamento/regras.md).
+5. **Verdade.** "Fake é inadmissível." Só entra o que foi lido numa fonte aberta. Sem fonte, o texto diz o que conferir antes de ir. As 27 regras estão em [planejamento/regras.md](planejamento/regras.md).
 6. **Ambição.** "Vamos superar o que tem de melhor no estado hoje. Em todos os aspectos." Cada aspecto tem número de hoje, meta e forma de medir no [placar](planejamento/placar.md), incluindo onde ainda estamos atrás.
 7. **Como o trabalho anda.** O plano fica versionado neste repositório, e a execução em escala fica com o Guilherme: "em vez de você implementar, faz os planejamentos e deixa isso versionado no repositório". A ordem das frentes está em [planejamento/README.md](planejamento/README.md).
 8. **Quem é quem.** "Simprax dona da tecnologia. NCS recebe a tecnologia para uso gratuito. Prof. Eliane parceira fundamental." O termo escrito entre Simprax e NCS ainda está em formalização (decisão D11). Nenhuma prefeitura, universidade ou órgão público apoiou ou validou o projeto; o site não afirma parceria com ninguém.
-9. **Onde está no ar.** `https://ncs.org.br/te-amo-parana/` é o endereço canônico (os testes barram o domínio antigo nas páginas geradas). O projeto irmão de Londrina está em `https://ncs.org.br/te-amo-londrina/`.
+9. **Revisado por agente até a revisão humana (D22).** Todo o conteúdo, inclusive o das cidades do NRE de Londrina, aparece no site como revisado por agente, com uma faixa em todas as páginas, até o ok da Prof.ª Eliane: *"Vamos deixar tudo com a sinalização, foi revisado por agente [...] aí depois que a Eliane der o ok pra gente, a gente toca"*. Regra 26.
+10. **Onde é o piloto (D22).** O piloto analisa os 19 municípios do NRE de Londrina, com aulas em Londrina, Cambé, Ibiporã, Rolândia e Tamarana: *"fecha o escopo do que vai ser analisado no piloto, né? Que vai ser aquelas ali alinhadas ao NR de Londrina"*. Regra 27.
+11. **Onde está no ar.** `https://ncs.org.br/te-amo-parana/` é o endereço canônico (os testes barram o domínio antigo nas páginas geradas). O projeto irmão de Londrina está em `https://ncs.org.br/te-amo-londrina/`.
 
 ## Fase atual: profundidade e prova
 
@@ -36,9 +38,11 @@ Análise de 16/12/2026, manhã: a base ainda não sustenta o piloto em escola. O
 
 Tarde de 16/12/2026: com o critério D21 aplicado (#191), o trabalho segue em cinco blocos grandes no [plano 18](planejamento/18-preparar-o-piloto.md), que prepara tudo para as cidades candidatas sem escolher por ele.
 
+Manhã de 17/12/2026, decisão D22: o escopo do piloto está fechado no NRE de Londrina (19 municípios; aulas em Londrina, Cambé, Ibiporã, Rolândia e Tamarana), e o site inteiro passa a dizer que foi revisado por agente e ainda não passou por revisão humana (PR #204). O que vem agora é conferir na fonte as fichas dessas 19 cidades (lote 1 com 83 fichas, lote 2 com 68) e esperar a leitura da Prof.ª Eliane. A lista de 15 candidatas do plano 18 vira registro histórico.
+
 ## O que ainda é do Guilherme
 
-As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). No mesmo dia decidiu a D13: pesquisa de saúde, agrárias ou engenharia só conta como base da cidade quando fala da cidade (território, população ou ambiente), e não quando a cidade é só lugar de coleta; o critério está em [planejamento/13c-plano-avaliacao-15-12.md](planejamento/13c-plano-avaliacao-15-12.md), P3. Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11) e qualquer envio externo de e-mail (regra 17).
+As decisões técnicas D2 a D10 foram delegadas pelo Guilherme em 14/12/2026 (*"minha regra é que você decide tudo por boas práticas e espelhando os cases de sucesso"*) e estão registradas em [planejamento/decisoes.md](planejamento/decisoes.md). Em 15/12/2026 ele decidiu a D12: cidade principal que perder a base na revisão da frente 13 passa ao segundo nível ou sai da rede (*"Segundo nível ou sai"*). No mesmo dia decidiu a D13: pesquisa de saúde, agrárias ou engenharia só conta como base da cidade quando fala da cidade (território, população ou ambiente), e não quando a cidade é só lugar de coleta; o critério está em [planejamento/13c-plano-avaliacao-15-12.md](planejamento/13c-plano-avaliacao-15-12.md), P3. Em 17/12/2026 decidiu a D22: piloto no NRE de Londrina e todo o conteúdo marcado como revisado por agente até a revisão humana (regras 26 e 27). Seguem sob ação direta dele a assinatura do termo jurídico Simprax–NCS (D11), qualquer envio externo de e-mail (regra 17), o pedido de leitura à Prof.ª Eliane e a decisão de tirar a faixa de aviso depois do ok dela.
 
 A série Higiene H1 a H8 (PRs #78 a #87) e a rodada de Unificação Metodológica e Narrativa M1 a M8 (PRs #92 a #101), concluídas em 15/12/2026, são a referência para o código, os testes, o CI, a taxonomia do acervo e o saneamento estrutural dos dados. Onde elas e um plano tratarem do mesmo ponto, valem a higiene e a unificação, e o plano se ajusta no mesmo PR que notar a diferença. Todo PR novo roda `pnpm check` e não afrouxa as guardas que elas criaram.
 
@@ -56,7 +60,11 @@ Os números de cada palavra mudam a cada onda e ficam só em [planejamento/00-es
 | Cidade no mapa | Cidade da rede com pelo menos um lugar com ponto (`noMapa: true`). |
 | Nível principal / segundo nível | Ver item 3 acima. |
 | Onda | Um lote de municípios pesquisados, revisados e integrados num PR (frente 01). Substitui a antiga ideia de "fases" por eixo. |
-| Conferido | Palavra a usar no site para o que foi checado na fonte. As palavras proibidas estão na regra 8. |
+| Revisada por agente | Nível de toda ficha sem `conf`: lida por agente na coleta inicial. É o que o site diz de todo o conteúdo enquanto a faixa de aviso estiver no ar (regra 26). |
+| Conferida na fonte por agente | Ficha com `conf: "claude"`: releitura independente na fonte (regra 25). Ainda não é revisão humana. |
+| Conferida na fonte por pessoa | Ficha com `conf: "humano"`, com nome de quem leu e data. Única que conta como revisão humana. |
+| Conferido | Nunca sozinho no site: sempre com "por agente" ou "por pessoa". As palavras proibidas estão na regra 8. |
+| Piloto | Os 19 municípios do NRE de Londrina (D22, regra 27); aulas em 5 deles. |
 
 Os números de partida ficam só em [planejamento/00-estado-atual.md](planejamento/00-estado-atual.md).
 
@@ -77,6 +85,8 @@ Estas ideias aparecem em textos antigos. Não valem mais.
 | Chegar a quase todo o estado "depende da decisão D1" | Plano, versão 2 | D1 decidida em 14/12/2026: segundo nível |
 | Listas de pendências "das 79 cidades" | Drive, rodadas de 11/12/2026 | Registro histórico; o que ainda vale está na frente 11 |
 | "Passou na regra 25 = lote conferido" / "todas as fichas conferidas na fonte" | Textos anteriores ao Plano 17 (15/12/2026) | A regra 25 é um **alarme de lote** (5 fichas na 1ª rodada; 10 novas se voltar). Passar no alarme não marca o restante do lote como conferido; o grau real de conferência fica registrado por ficha (Plano 17, P17.1 e P17.9) |
+| "Piloto nas 15 cidades candidatas" / "o projeto escolhe as cidades do piloto" | Plano 18 e `docs/piloto/cidades-candidatas.md` (16/12/2026) | D22 (17/12/2026): piloto no NRE de Londrina, 19 municípios, aulas em 5. A lista de candidatas fica como registro do dia |
+| "Fichas conferidas" sem dizer por quem / "pesquisa conferida" como selo do acervo inteiro | Site e textos anteriores ao PR #204 | Todo o conteúdo é **revisado por agente**; "conferida na fonte" só com "por agente" ou "por pessoa" (regra 26) |
 | "Nível principal fecha com 1 pesquisa própria + 1 ficha do IBGE" (Opção A antiga) | `01b-segundo-nivel.md`, `NORTE.md` e `integrar.mjs` anteriores ao Plano 17 | Critério único **D21** (Plano 17, P17.2): cidade principal exige **2 ou mais pesquisas próprias `pronto` com `escopo: "municipio"` e `pertinencia: "lugar"`** (IBGE, dado oficial, pesquisa regional e `coleta` não contam para o mínimo); quem não fecha desce ao segundo nível ou sai para `sem-pesquisa-suficiente.csv` (D12) |
 
 ## Os 9 eixos atuais

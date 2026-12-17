@@ -51,3 +51,46 @@ test('o escopo do piloto está registrado e as cinco cidades estão no NRE de Lo
   assert.match(readme, /NRE de Londrina/);
   for (const c of ['Londrina', 'Cambé', 'Ibiporã', 'Rolândia', 'Tamarana']) assert(lista.includes(c), c);
 });
+
+// Combinados de 17/12/2026 fixados na documentação (regras 26 e 27), para não regredir.
+test('as regras 26 e 27 estão em regras.md com os nomes dos três níveis e o escopo do piloto', () => {
+  const regras = ler('docs/planejamento/regras.md');
+  assert.match(regras, /^26\. \*\*Todo o conteúdo é "revisado por agente" até a revisão humana\.\*\*/m);
+  assert.match(regras, /^27\. \*\*O piloto é o NRE de Londrina\.\*\*/m);
+  for (const nome of ['Revisada por agente', 'Conferida na fonte por agente', 'Conferida na fonte por pessoa']) {
+    assert(regras.includes(`**${nome}**`), `regras.md deve nomear o nível "${nome}"`);
+  }
+  assert.match(regras, /19 municípios do Núcleo Regional de Educação de Londrina/);
+  assert.match(regras, /Prado Ferreira/);
+  assert.match(regras, /te-amo-londrina/);
+  // os nomes da regra são os mesmos que o site mostra
+  assert.equal(rotuloConf(undefined), 'Revisada por agente');
+  assert.equal(rotuloConf('claude'), 'Conferida na fonte por agente');
+  assert.equal(rotuloConf('humano'), 'Conferida na fonte por pessoa');
+});
+
+test('o NORTE e o AGENTS.md trazem os combinados de 17/12 (D22)', () => {
+  const norte = ler('docs/NORTE.md');
+  assert.match(norte, /Revisado por agente até a revisão humana \(D22\)/);
+  assert.match(norte, /Onde é o piloto \(D22\)/);
+  assert.match(norte, /As 27 regras/);
+  const agents = ler('AGENTS.md');
+  for (const t of ['revisao-agente.test.mjs', 'NRE de Londrina', 'Prof.ª Eliane', 'te-amo-londrina', 'conf: "humano"']) {
+    assert(agents.includes(t), `AGENTS.md deve citar ${t}`);
+  }
+  assert.match(ler('README.md'), /\[AGENTS\.md\]\(AGENTS\.md\)/);
+});
+
+test('a faixa de aviso só pode sair com decisão registrada depois da revisão humana', () => {
+  const decisoes = ler('docs/planejamento/decisoes.md');
+  // Enquanto não houver decisão com a marca abaixo, a faixa e o rótulo seguem obrigatórios.
+  const liberada = /revisão humana concluída: faixa de aviso retirada/i.test(decisoes);
+  if (liberada) return;
+  assert(ler('index.html').includes('data-aviso-revisao'), 'capa e mapa sem a faixa de aviso');
+  assert.match(ler('scripts/edicao.mjs'), /avisoRevisaoHtml\('pt'\)/);
+  assert.match(ler('scripts/idiomas.mjs'), /avisoRevisaoHtml\(lang\)/);
+  assert.match(ler('src/lib/conferidoEm.ts'), /Revisado por agente/);
+  assert.match(ler('src/components/FichaAtrativo.ts'), /rotuloConf/);
+  assert.match(ler('scripts/hubs.mjs'), /rotuloConf/);
+  assert.match(ler('scripts/hubs.mjs'), /acervo completo no Te Amo Londrina/);
+});
