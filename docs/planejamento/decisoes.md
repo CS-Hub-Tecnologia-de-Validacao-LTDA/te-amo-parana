@@ -28,6 +28,7 @@ Este é o único lugar onde ficam as decisões que orientam e travam o plano. Em
 
 | Data | Decisão | Nas palavras do Guilherme |
 |---|---|---|
+| 17/12/2026 | Cidades do piloto escolar: Londrina, Cambé, Ibiporã, Rolândia e Tamarana, todas do NRE de Londrina | "Essas cinco" |
 | 16/12/2026 | Plano 18: trabalho em blocos grandes para o executor, sem esperar por ele | "Faz um trabalho aí maior, para não ficar esses PRzinho pequeno não. Já libera lá uma cota maior de trabalho para ele" |
 | 16/12/2026 | Plano 17 e D21: análise crítica aprovada para execução; base mais estreita e conferida antes do piloto | "Pode mesclar e coloca todas as suas considerações no repositório para eu pedir para o gemini executar" |
 | 15/12/2026 | D16: Ângulo e Nova Fátima ficam regionais; sobem pela regra se a leitura na fonte confirmar a pertinência das pesquisas delas | "Siga nessa toada e entregue o plano brutal" |

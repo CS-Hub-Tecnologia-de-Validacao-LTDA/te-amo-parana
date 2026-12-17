@@ -22,10 +22,10 @@ A tabela abaixo acompanha cada requisito de [17-rumo-ao-piloto.md](../planejamen
 | 2 | **P17.1 · Grau de conferência por ficha (`agente`/`claude`/`humano`)** | **Feito** (#189, #195, #199 · 22 `claude` / 0 `humano`) | — |
 | 3 | **P17.2 · Critério único D21 + triagem completa D13/02b/02c** | **Feito** (#191, #195 · 250 principais + 78 regionais; 0 desvios no CI) | — |
 | 4 | **P17.3 · Lista de até 15 candidatas reproduzível (`cidades-candidatas.md`)** | **Feito** (#194, #196 · 15 candidatas + 15 CSVs em branco) | — |
-| 5 | **Escolha de 5 a 10 cidades do piloto (Regra 23)** | **Pendente** (bloqueia P17.4) | **Guilherme** |
-| 6 | **P17.4 · 100% das fichas das cidades escolhidas com `conf: "claude"` e zero `corrigir` aberto** | **Pendente** (CSVs em branco prontos em `trabalho/piloto/candidatas/`) | **Claude** (leitura na fonte) + **Gemini** (PRs de correção/errata e sync `conf`) após item 5 |
+| 5 | **Escolha de 5 a 10 cidades do piloto (Regra 23)** | **Feito** (17/12/2026 · Londrina, Cambé, Ibiporã, Rolândia e Tamarana, NRE de Londrina) | — |
+| 6 | **P17.4 · 100% das fichas das cidades escolhidas com `conf: "claude"` e zero `corrigir` aberto** | **Em andamento** (83 fichas em `trabalho/qualidade/2026-12-17/piloto-*.csv`: Londrina 21, Cambé 16, Ibiporã 15, Rolândia 23, Tamarana 8) | **Claude** (leitura na fonte) + **Gemini** (PRs de correção/errata e sync `conf`) |
 | 7 | **P17.5 · Leituras 6º–9º ano (≤ 20 pal./frase), perguntas ≤ 25 pal. e `leituraAprofundada` PT/EN/ES** | **Feito** (#196 · 15/15 candidatas com média 16,6 pal./frase; 0 perguntas > 25; 10/10 `confere`) | — |
-| 8 | **P17.6 · Roteiro 50 min (6º–9º ano) e protocolo com 4 metas versionados antes da 1ª aula** | **Feito** (#187 · atualizar lista final de cidades no `protocolo.md` após item 5) | **Gemini / Claude** (apenas registrar a lista escolhida no `protocolo.md` após item 5) |
+| 8 | **P17.6 · Roteiro 50 min (6º–9º ano) e protocolo com 4 metas versionados antes da 1ª aula** | **Feito** (#187; lista final das 5 cidades registrada no `protocolo.md` em 17/12/2026) | — |
 | 9 | **P17.7 · Crédito da Prof.ª Eliane resolvido** | **Feito** (#184) | — |
 | 10 | **P17.9 e P17.10 · Alarme de lote (regra 25) e 4 erros da rodada 11 corrigidos no ar** | **Feito** (#186, #190, #194) | — |
 | 11 | **Termo escrito Simprax–NCS (D11)** *(obrigatório se envolver escola ou NRE fora da própria rede)* | **Pendente** | **Guilherme** |
