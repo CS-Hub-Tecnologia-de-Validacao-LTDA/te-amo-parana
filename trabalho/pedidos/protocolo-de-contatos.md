@@ -29,7 +29,7 @@
 - **99 pedidos** enviados a 92 instituições de 78 cidades, sobre 145 lugares, entre 11/12/2026 e 16/12/2026.
 - **18 instituições responderam**. 12 mandaram informação de fato e 6 encaminharam o pedido, prometeram ou passaram outro contato.
 - **12 respostas viraram correções no site**, uma por uma, por PR (tabela abaixo).
-- **6 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, e 3 pelo Museu de Arqueologia e Etnologia da UFPR.
+- **9 fotos cedidas**: 3 pela Prefeitura de Itaipulândia, as primeiras do guia fora do Wikimedia Commons, 3 pelo Museu de Arqueologia e Etnologia da UFPR e 3 pelo Parque das Aves, que autorizou em 17/12/2026 o uso do seu banco de imagens com o crédito "Parque das Aves".
 - 3 e-mails voltaram por endereço inexistente e 1 teve resposta automática com endereço novo; 78 ainda sem resposta.
 - **17/12/2026:** mais 26 pedidos: 10 às 13h41, para lugares de Foz do Iguaçu, Ponta Grossa, Maringá e São José dos Pinhais, e 16 entre 14h04 e 14h11, para 14 cidades, no ritmo combinado de até 20 e-mails por hora (total: 125 pedidos; 103 sem resposta).
 
@@ -50,10 +50,11 @@ Pedidos por dia: 11/12/2026: 29, 14/12/2026: 7, 15/12/2026: 10, 16/12/2026: 53, 
 | Palotina | IAT (Instituto Água e Terra) (Gestão do Parque Estadual de São Camilo) | Parque Estadual de São Camilo | PR #192 |
 | Matinhos | IAT (Instituto Água e Terra) (Parque Estadual do Rio da Onça) | Parque Estadual do Rio da Onça | PR #206 |
 | Paranaguá | UFPR (Museu de Arqueologia e Etnologia) | Museu de Arqueologia e Etnologia da UFPR (Antigo Colégio dos Jesuítas) | PR #209 (3 fotos cedidas) |
-| Foz do Iguaçu | Parque das Aves | Parque das Aves | PR #212 |
+| Foz do Iguaçu | Parque das Aves | Parque das Aves | PR #212 e #214 (3 fotos cedidas) |
 
 ## Como manter este registro
 
 - Todo pedido novo ganha uma linha no CSV e na planilha privada no dia do envio.
 - Toda resposta atualiza a linha, e o PR que leva a resposta ao site cita a instituição e a data na descrição.
+- Toda autorização de uso de foto entra na mesma linha, com a data, quem autorizou e o crédito pedido, e o crédito vai junto da foto na ficha (decisão do Guilherme em 17/12/2026: o registro fica arquivado como base de consulta).
 - O teste `tests/registro-contatos.test.mjs` impede que o CSV público ganhe endereço de e-mail e confere que toda resposta com informação aponta o PR que a levou ao site.

@@ -2344,7 +2344,12 @@
     "linkOficial": "https://www.parquedasaves.com.br/",
     "seloEspecial": "Conservação Mata Atlântica",
     "faixaPreco": "$$",
-    "comercial": true
+    "comercial": true,
+    "fotosExtras": [
+      "foz-pda-arara-vermelha",
+      "foz-pda-tucano-toco",
+      "foz-pda-jacutinga"
+    ]
   },
   {
     "id": "foz-usina-itaipu",
