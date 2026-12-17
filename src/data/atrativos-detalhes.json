@@ -1628,9 +1628,12 @@
   "grq-superagui-salto-morato": {
     "porQueVisitar": "Abriga biodiversidade ameaçada da floresta costeira (como o mico-leão-da-cara-preta e o papagaio-de-cara-roxa) e paisagens de baías preservadas.",
     "voceSabia": "O Parque Nacional do Superagui foi criado em 1989 pelo Decreto 97.688 e ampliado em 1997 pela Lei 9.513/1997 (ICMBio). Este guia não divulga endereços particulares de pescadores nem de comunidades tradicionais.",
-    "dicaPratica": "Confira regras de acesso, barcos saindo de Paranaguá e condições da estrada PR-405 antes de viajar; contrate condutores locais autorizados.",
-    "situacaoConferencia": "Unidade de conservação federal (ICMBio): acesso depende de condições marítimas/estrada PR-405; respeite as comunidades caiçaras locais.",
+    "dicaPratica": "Segundo o ICMBio, a entrada no Parque Nacional do Superagui é gratuita e não há portaria. Turmas escolares são recebidas com agendamento prévio, por e-mail, com o núcleo do ICMBio em Antonina e Guaraqueçaba. Confira os barcos que saem de Paranaguá e as condições da PR-405 antes de viajar, e contrate condutores locais autorizados.",
+    "situacaoConferencia": "Abertura, entrada gratuita, agendamento de turmas e acessibilidade do Parque Nacional do Superagui confirmados pelo ICMBio por e-mail em 17/12/2026. A Reserva Salto Morato não foi consultada. Respeite as comunidades caiçaras locais.",
     "fontes": [
+      {
+        "label": "ICMBio, Núcleo de Gestão Integrada Antonina-Guaraqueçaba (Coordenação de Uso Público): resposta por e-mail ao projeto Te Amo Paraná sobre o Parque Nacional do Superagui (17/12/2026)."
+      },
       {
         "label": "Aparecida Camargo. Da terra ao mar: turismo de base comunitária no espaço vivido de Superagüi - Guaraqueçaba, Paraná (2015). UFPR, Programa de Pós-Graduação em Turismo.",
         "url": "https://hdl.handle.net/1884/40923"
@@ -1642,7 +1645,22 @@
         "label": "Valéria de Meira Albach; Suelen Marquardt; Zulmeia Ferreira Pinheiro. Aprendizados na elaboração de planos de uso público e turismo: caso do Parque Nacional do Superagui/PR (2022). Biodiversidade Brasileira (ICMBio), v. 12, n. 3, p. 195-207.",
         "url": "https://revistaeletronica.icmbio.gov.br/BioBR/article/download/1991/1370/11918"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "Não há rampas.",
+      "piso": "Não há piso adequado para cadeira de rodas.",
+      "banheiro": "Não há banheiro adaptado.",
+      "observacao": "Segundo o ICMBio, o Parque Nacional do Superagui ainda não tem equipamentos de acessibilidade. A resposta não trata da Reserva Salto Morato.",
+      "fonte": "ICMBio (NGI Antonina-Guaraqueçaba), e-mail",
+      "data": "2026-12-17"
+    },
+    "conferidoEm": "2026-12-17",
+    "acessibilidadeFonte": "ICMBio (NGI Antonina-Guaraqueçaba), e-mail de 17/12/2026",
+    "confirmadoPor": {
+      "quem": "ICMBio, NGI Antonina-Guaraqueçaba (Parque Nacional do Superagui)",
+      "data": "2026-12-17",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "plm-colonia-witmarsum": {
     "porQueVisitar": "Combina campos nativos, gastronomia rural, memória tropeira e a trajetória histórica dos imigrantes menonitas e dos colonos de Palmeira.",
