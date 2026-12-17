@@ -3419,7 +3419,7 @@
     "anoMarco": "Século XVIII / 1963",
     "seloEspecial": "Acervo UFPR · Sambaquis",
     "resumo": "Sediado no antigo Colégio dos Jesuítas em Paranaguá, o MAE-UFPR preserva acervos de arqueologia dos sambaquis, etnologia indígena e cultura popular paranaense.",
-    "horarios": "Confirmar horários atualizados no portal do MAE-UFPR",
+    "horarios": "Terça a domingo, das 8h às 20h, inclusive feriados, segundo o MAE-UFPR. No fim de ano, confira os avisos de recesso no site do museu.",
     "tempoVisita": "1h30",
     "acesso": "Gratuito",
     "momentos": [
@@ -3433,7 +3433,12 @@
     ],
     "curadoria": "patrimonio-publico",
     "linkOficial": "https://mae.ufpr.br/",
-    "faixaPreco": "Gratuito"
+    "faixaPreco": "Gratuito",
+    "fotoPrincipal": "pgu-mae-fachada-frois",
+    "fotosExtras": [
+      "pgu-mae-claustro-frois",
+      "pgu-mae-janela-frois"
+    ]
   },
   {
     "id": "pgu-santuario-rocio",
