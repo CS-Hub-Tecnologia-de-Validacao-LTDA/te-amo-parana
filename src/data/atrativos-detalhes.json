@@ -3061,9 +3061,12 @@
   "cst-casa-de-sinhara": {
     "porQueVisitar": "O artigo de Samara Hevelize de Lima (Ateliê de História, UEPG, 2015) traz a ficha da casa entre os quatro prédios tombados pelo Estado em Castro e discute as políticas de preservação.",
     "voceSabia": "Castro nasceu às margens do rio Iapó, em torno de uma capela de Sant'Anna, e virou cidade em 1857, segundo a mesma pesquisa.",
-    "dicaPratica": "Combine com o Museu do Tropeiro, na mesma praça. Turmas escolares agendam a visita por telefone com a Secretaria Municipal de Cultura, segundo a Prefeitura.",
-    "situacaoConferencia": "Acessibilidade e agendamento de turmas confirmados pela Secretaria Municipal de Cultura de Castro por e-mail em 15/12/2026. O horário segue o portal da Prefeitura.",
+    "dicaPratica": "A Casa de Sinhara está em revitalização, e o acervo está exposto na Casa Mariinha até a reabertura, prevista para 2027, segundo a Secretaria Municipal de Cultura de Castro. Turmas escolares agendam a visita por telefone com a Secretaria, segundo a Prefeitura.",
+    "situacaoConferencia": "Revitalização da casa e exposição do acervo na Casa Mariinha informadas pela Secretaria Municipal de Cultura de Castro por e-mail em 18/12/2026. Acessibilidade e agendamento de turmas confirmados por ela em 15/12/2026.",
     "fontes": [
+      {
+        "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: e-mail ao projeto Te Amo Paraná sobre a revitalização da Casa de Sinhara e o acervo na Casa Mariinha (18/12/2026)."
+      },
       {
         "label": "Prefeitura de Castro, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (15/12/2026)."
       },
@@ -3086,10 +3089,10 @@
       "data": "2026-12-15"
     },
     "acessibilidadeFonte": "Prefeitura de Castro, Secretaria de Cultura, e-mail de 15/12/2026",
-    "conferidoEm": "2026-12-15",
+    "conferidoEm": "2026-12-18",
     "confirmadoPor": {
       "quem": "Prefeitura de Castro (Secretaria Municipal de Cultura)",
-      "data": "2026-12-15",
+      "data": "2026-12-18",
       "como": "resposta oficial por e-mail"
     }
   },

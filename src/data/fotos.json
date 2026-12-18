@@ -2,6 +2,72 @@
   "nota": "As fotografias publicadas no Te Amo Paraná têm licença aberta conferida no Wikimedia Commons (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo TASL e link para o registro original, ou foram cedidas por escrito por quem as produziu, com crédito ao autor e registro da cessão na página Sobre.",
   "fotos": [
     {
+      "id": "cst-casa-mariinha-sinhara",
+      "espaco": "cst-casa-de-sinhara",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-casa-mariinha-sinhara.webp",
+      "legenda": "Casa Mariinha, em Castro, onde está exposto o acervo da Casa de Sinhara durante a revitalização da casa",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura de Castro",
+      "acervo": "Prefeitura Municipal de Castro (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 399,
+      "arquivoThumb": "fotos/thumbs/cst-casa-mariinha-sinhara-thumb.webp",
+      "cessao": {
+        "quem": "Secretaria Municipal de Cultura de Castro (Diretoria de Comunicação Social e Promoção Cultural)",
+        "data": "2026-12-18",
+        "como": "enviada por e-mail em 18/12/2026 em resposta ao pedido de fotos dos espaços para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Secretaria"
+      }
+    },
+    {
+      "id": "cst-emilia-erichsen-secult",
+      "espaco": "cst-casa-emilia-erichsen-leitura",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-emilia-erichsen-secult.webp",
+      "legenda": "Casa da Cultura Emília Erichsen, na esquina das ruas Doutor Jorge Xavier da Silva e Benjamin Constant, em Castro",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura de Castro",
+      "acervo": "Prefeitura Municipal de Castro (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 425,
+      "arquivoThumb": "fotos/thumbs/cst-emilia-erichsen-secult-thumb.webp",
+      "cessao": {
+        "quem": "Secretaria Municipal de Cultura de Castro (Diretoria de Comunicação Social e Promoção Cultural)",
+        "data": "2026-12-18",
+        "como": "enviada por e-mail em 18/12/2026 em resposta ao pedido de fotos dos espaços para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Secretaria"
+      }
+    },
+    {
+      "id": "cst-museu-tropeiro-secult",
+      "espaco": "cst-museu-do-tropeiro",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-museu-tropeiro-secult.webp",
+      "legenda": "Museu do Tropeiro, casarão de esquina na Praça Getúlio Vargas, em Castro",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura de Castro",
+      "acervo": "Prefeitura Municipal de Castro (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 402,
+      "arquivoThumb": "fotos/thumbs/cst-museu-tropeiro-secult-thumb.webp",
+      "cessao": {
+        "quem": "Secretaria Municipal de Cultura de Castro (Diretoria de Comunicação Social e Promoção Cultural)",
+        "data": "2026-12-18",
+        "como": "enviada por e-mail em 18/12/2026 em resposta ao pedido de fotos dos espaços para publicar no guia, sem o nome de quem fotografou; o crédito fica com a Secretaria"
+      }
+    },
+    {
       "id": "lnd-museu-historico-2026-prado",
       "espaco": "lnd-museu-historico",
       "epoca": "atual",
