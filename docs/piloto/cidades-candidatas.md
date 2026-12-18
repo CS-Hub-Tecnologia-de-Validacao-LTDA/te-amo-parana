@@ -24,7 +24,7 @@ Gerado automaticamente por `node scripts/gerar-candidatas-piloto.mjs` em 2026-12
 | 7 | **Rolândia** | Londrina | 5 | 6 | 16 / 0 / 0 / 2 / 4 / 1 | 23 | 16/17 (1 com barreira/erro) | 16.7 |
 | 8 | **Cambé** | Londrina | 5 | 4 | 9 / 1 / 1 / 2 / 1 / 1 | 15 | 15/16 (1 com barreira/erro) | 16.5 |
 | 9 | **Porecatu** | Londrina | 5 | 2 | 3 / 0 / 0 / 2 / 2 / 1 | 8 | 5/6 (1 com barreira/erro) | 16.8 |
-| 10 | **Ibiporã** | Londrina | 5 | 2 | 8 / 1 / 1 / 2 / 2 / 1 | 15 | 11/13 (2 com barreira/erro) | 16.3 |
+| 10 | **Ibiporã** | Londrina | 5 | 2 | 8 / 1 / 1 / 2 / 2 / 1 | 15 | 12/14 (2 com barreira/erro) | 16.3 |
 | 11 | **Londrina** | Londrina | 5 | 2 | 3 / 0 / 0 / 11 / 5 / 1 | 20 | 17/18 (1 com barreira/erro) | 17.2 |
 | 12 | **Marilândia do Sul** | Apucarana | 9 | 2 | 2 / 1 / 0 / 0 / 0 / 1 | 4 | 3/3 | 16.2 |
 | 13 | **Faxinal** | Apucarana | 9 | 2 | 2 / 1 / 0 / 0 / 2 / 1 | 6 | 4/4 | 16.3 |
