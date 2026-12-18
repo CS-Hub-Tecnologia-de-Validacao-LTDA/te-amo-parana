@@ -33,7 +33,7 @@ Atualmente **17 fichas** possuem acessibilidade estruturada com fonte conferida 
 | 22 | Ponta Grossa | Villa Hilda (Museu Aristides Spósito) | Sim | https://ncs.org.br/te-amo-parana/lugar/pg-mansao-vila-hilda/ |
 | 23 | Ponta Grossa | Museu de Ciências Naturais & CDPH (Campus Uvaranas / UEPG) | Não (pedir cessão CC BY/CC0) | https://ncs.org.br/te-amo-parana/lugar/pg-museu-ciencias-uepg/ |
 | 24 | Carambeí | Parque Histórico de Carambeí | Sim | https://ncs.org.br/te-amo-parana/lugar/cmb-parque-historico-carambei/ |
-| 25 | Castro | Centro Cultural Castrolanda (Moinho De Immigrant, Memorial da Imigração Holandesa e Museu Histórico) | Sim | https://ncs.org.br/te-amo-parana/lugar/cst-moinho-castrolanda/ |
+| 25 | Castro | Centro Cultural Castrolanda (Moinho De Immigrant, Memorial da Imigração Holandesa e Museu Histórico) | Sim | https://ncs.org.br/te-amo-parana/lugar/cst-centro-cultural-castrolanda/ |
 | 26 | Cascavel | Catedral Metropolitana Nossa Senhora Aparecida | Sim | https://ncs.org.br/te-amo-parana/lugar/cac-catedral-cascavel/ |
 | 27 | Cascavel | Parque Ecológico Paulo Gorski (Lago Municipal) | Sim | https://ncs.org.br/te-amo-parana/lugar/cac-lago-municipal/ |
 | 28 | Cascavel | Teatro Municipal Sefrin Filho | Sim | https://ncs.org.br/te-amo-parana/lugar/cac-teatro-municipal/ |

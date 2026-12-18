@@ -23,7 +23,7 @@ export const temas = [
   ['verde', 'Ao ar livre', a => a.categoria === 'natureza' || (a.categoria === 'lazer' &&
     (!!a.cidade || ['aterro-igapo', 'zerao', 'praca-dos-viajantes'].includes(a.id)))],
   ['memoria', 'Memória', a => ['patrimonio', 'cultura'].includes(a.categoria) ||
-    ['cmb-parque-historico-carambei', 'cst-moinho-castrolanda', 'gpv-museu-entre-rios', 'heimtal', 'capela-divino-espirito-santo', 'venda-dos-pretos'].includes(a.id)],
+    ['cmb-parque-historico-carambei', 'cst-centro-cultural-castrolanda', 'gpv-museu-entre-rios', 'heimtal', 'capela-divino-espirito-santo', 'venda-dos-pretos'].includes(a.id)],
   ['mesa', 'À mesa', a => ['boemia', 'sabores'].includes(a.categoria) ||
     ['sjp-caminho-do-vinho', 'bit-enoturismo', 'cafe-colonial-vila-da-nata'].includes(a.id)],
   ['gratis', 'Grátis', a => a.acesso === 'Gratuito' && !a.comercial],
