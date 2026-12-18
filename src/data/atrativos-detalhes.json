@@ -753,12 +753,16 @@
     ]
   },
   "cst-moinho-castrolanda": {
-    "porQueVisitar": "Marca a paisagem da Colônia Castrolanda nos Campos Gerais e dialoga com o Museu do Tropeiro no centro de Castro.",
-    "voceSabia": "Com 37 metros de altura (O Antagonista), o Moinho De Immigrant integra o complexo cultural da Colônia Castrolanda; o Memorial da Imigração Holandesa funciona como espaço próprio voltado à memória dos colonos neerlandeses chegados a partir de 1951.",
-    "dicaPratica": "Abre de sexta a domingo (confirme horários de visitação interna e funcionamento do café antes de se deslocar pela PR-340).",
+    "porQueVisitar": "Os dois prédios do Centro Cultural Castrolanda contam a imigração holandesa nos Campos Gerais, do moinho que marca a paisagem da colônia ao museu de história, e a visita dialoga com o Museu do Tropeiro, no centro de Castro.",
+    "voceSabia": "Com 37 metros de altura (O Antagonista), o Moinho De Immigrant abriga o Memorial da Imigração Holandesa desde 2001. O Museu Histórico de Castrolanda, no mesmo complexo, foi inaugurado em 2016, segundo o Centro Cultural Castrolanda.",
+    "dicaPratica": "A partir de 1º/1/2027, a inteira custa R$ 30 e a meia, R$ 15, com comprovação (professores, estudantes, profissionais da saúde, pessoas acima de 60 anos ou em tratamento oncológico, mesários e doadores de sangue e medula). No último fim de semana do mês, a entrada popular sai por R$ 15 a inteira e R$ 7,50 a meia. Não pagam crianças até 6 anos, pessoas com deficiência e acompanhante, guias de turismo, moradores da Colônia Castrolanda e estudantes e professores de escolas de Castro, segundo o Centro Cultural. Turmas a partir de 10 pessoas agendam pelo formulário de reservas do site, que oferece ação educativa mediada.",
     "fontes": [
       {
-        "label": "Centro Cultural Castrolanda — Moinho De Immigrant e Memorial da Imigração Holandesa"
+        "label": "Centro Cultural Castrolanda: informações de horários, ingressos, agendamento e acessibilidade enviadas ao projeto Te Amo Paraná (18/12/2026)."
+      },
+      {
+        "label": "Centro Cultural Castrolanda · Reservas para visitação",
+        "url": "https://centroculturalcastrolanda.com.br/pt/reservas/visitacao/"
       },
       {
         "label": "O Antagonista — registro de 37 m do Moinho de Castrolanda"
@@ -767,7 +771,21 @@
         "label": "Ana Cristina Costa Siqueira. Paisagens da diáspora em museus de imigrantes holandeses nos Campos Gerais do Paraná (2024). UEPG, Doutorado em Geografia.",
         "url": "https://ri.uepg.br/bitstreams/d1b57373-e34c-4d5b-9b0d-844bba6322ad/download"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "O prédio do Museu Histórico de Castrolanda tem acessibilidade física.",
+      "observacao": "O Memorial da Imigração, dentro do moinho, tem escadas para os andares de cima e não é acessível. Quem não sobe pode visitar os andares do moinho com óculos de realidade virtual.",
+      "fonte": "Centro Cultural Castrolanda, documento enviado ao projeto",
+      "data": "2026-12-18"
+    },
+    "acessibilidadeFonte": "Centro Cultural Castrolanda, documento de 18/12/2026",
+    "conferidoEm": "2026-12-18",
+    "situacaoConferencia": "Horários e ingressos a partir de 1º/1/2027, agendamento de grupos e acessibilidade informados pelo Centro Cultural Castrolanda em documento enviado ao projeto em 18/12/2026.",
+    "confirmadoPor": {
+      "quem": "Centro Cultural Castrolanda",
+      "data": "2026-12-18",
+      "como": "documento oficial de informações enviado ao projeto"
+    }
   },
   "cac-catedral-cascavel": {
     "porQueVisitar": "Marco arquitetônico na Avenida Brasil, reunindo o projeto arquitetônico de Gustavo Gama Monteiro e as esculturas da Última Ceia de Dirceu Rosa.",

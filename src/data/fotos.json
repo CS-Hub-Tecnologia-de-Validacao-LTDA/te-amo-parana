@@ -1162,6 +1162,94 @@
       "arquivoThumb": "fotos/thumbs/cst-moinho-castrolanda-960-thumb.webp"
     },
     {
+      "id": "cst-ccc-museu-moinho",
+      "espaco": "cst-moinho-castrolanda",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-ccc-museu-moinho.webp",
+      "legenda": "Museu Histórico de Castrolanda, casa de tijolos com jardim, e o Moinho De Immigrant ao fundo, na Colônia Castrolanda (Castro)",
+      "dataTexto": "s.d.",
+      "autor": "Centro Cultural Castrolanda",
+      "acervo": "Centro Cultural Castrolanda (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 480,
+      "arquivoThumb": "fotos/thumbs/cst-ccc-museu-moinho-thumb.webp",
+      "cessao": {
+        "quem": "Centro Cultural Castrolanda",
+        "data": "2026-12-18",
+        "como": "enviada pelo Centro Cultural Castrolanda em 18/12/2026, na pasta de fotos indicada no documento de informações para o guia, sem o nome de quem fotografou; o crédito fica com o Centro Cultural. Uso não comercial, como pede a política de imagem do Moinho"
+      }
+    },
+    {
+      "id": "cst-ccc-patio-museu",
+      "espaco": "cst-moinho-castrolanda",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-ccc-patio-museu.webp",
+      "legenda": "Pátio do Centro Cultural Castrolanda, com o prédio do Museu Histórico e latões de leite expostos (Castro)",
+      "dataTexto": "s.d.",
+      "autor": "Centro Cultural Castrolanda",
+      "acervo": "Centro Cultural Castrolanda (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 480,
+      "arquivoThumb": "fotos/thumbs/cst-ccc-patio-museu-thumb.webp",
+      "cessao": {
+        "quem": "Centro Cultural Castrolanda",
+        "data": "2026-12-18",
+        "como": "enviada pelo Centro Cultural Castrolanda em 18/12/2026, na pasta de fotos indicada no documento de informações para o guia, sem o nome de quem fotografou; o crédito fica com o Centro Cultural. Uso não comercial, como pede a política de imagem do Moinho"
+      }
+    },
+    {
+      "id": "cst-ccc-mos-moinho",
+      "espaco": "cst-moinho-castrolanda",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-ccc-mos-moinho.webp",
+      "legenda": "Mós de pedra e saco de farinha do Moinho De Immigrant, no Memorial da Imigração Holandesa (Castro)",
+      "dataTexto": "s.d.",
+      "autor": "Centro Cultural Castrolanda",
+      "acervo": "Centro Cultural Castrolanda (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 480,
+      "arquivoThumb": "fotos/thumbs/cst-ccc-mos-moinho-thumb.webp",
+      "cessao": {
+        "quem": "Centro Cultural Castrolanda",
+        "data": "2026-12-18",
+        "como": "enviada pelo Centro Cultural Castrolanda em 18/12/2026, na pasta de fotos indicada no documento de informações para o guia, sem o nome de quem fotografou; o crédito fica com o Centro Cultural. Uso não comercial, como pede a política de imagem do Moinho"
+      }
+    },
+    {
+      "id": "cst-ccc-tamancos",
+      "espaco": "cst-moinho-castrolanda",
+      "epoca": "atual",
+      "arquivo": "fotos/cst-ccc-tamancos.webp",
+      "legenda": "Tamancos holandeses pintados com o moinho de Castrolanda, no Centro Cultural Castrolanda (Castro)",
+      "dataTexto": "s.d.",
+      "autor": "Centro Cultural Castrolanda",
+      "acervo": "Centro Cultural Castrolanda (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 480,
+      "arquivoThumb": "fotos/thumbs/cst-ccc-tamancos-thumb.webp",
+      "cessao": {
+        "quem": "Centro Cultural Castrolanda",
+        "data": "2026-12-18",
+        "como": "enviada pelo Centro Cultural Castrolanda em 18/12/2026, na pasta de fotos indicada no documento de informações para o guia, sem o nome de quem fotografou; o crédito fica com o Centro Cultural. Uso não comercial, como pede a política de imagem do Moinho"
+      }
+    },
+    {
       "id": "lpa-matriz-santo-antonio",
       "espaco": "lpa-centro-historico-lapa",
       "epoca": "atual",
