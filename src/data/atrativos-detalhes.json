@@ -5672,9 +5672,12 @@
   "mcr-museu-padre-gaertner": {
     "porQueVisitar": "A pesquisa de Ariane Costa Hollmann (2026) usa o museu para discutir como a memória oficial da colonização é montada. A turma pode comparar o que o museu mostra com o que a pesquisa questiona.",
     "voceSabia": "Segundo o portal Viaje Paraná, o acervo tem peças do antigo Porto Mendes Gonçalves, hoje coberto pelo Lago de Itaipu. Segundo Hollmann, o imóvel do museu foi comprado pela Itaipu Binacional em 1981 e cedido à prefeitura em 1982.",
-    "dicaPratica": "Agende a visita com antecedência e leve perguntas sobre o porto que ficou debaixo d'água.",
-    "situacaoConferencia": "Local e datas conferidos na dissertação de Hollmann (Unioeste, 2026). Acervo conferido só no portal Viaje Paraná. Rua e horários não foram encontrados; confirmar com a prefeitura. A avenida vem do OpenStreetMap. Ponto no mapa pelo OpenStreetMap (node/10128310861).",
+    "dicaPratica": "O museu está fechado à visitação enquanto o prédio é reconstruído, e ainda não há data para a reabertura, segundo a Secretaria Municipal de Cultura. Antes de planejar uma visita com a turma, confirme com a Secretaria se já reabriu.",
+    "situacaoConferencia": "Fechamento para reconstrução, sem previsão de reabertura, informado pela Secretaria Municipal de Cultura de Marechal Cândido Rondon por e-mail em 18/12/2026. Datas da história do museu conferidas na dissertação de Hollmann (Unioeste, 2026); acervo conferido só no portal Viaje Paraná. A avenida e o ponto no mapa vêm do OpenStreetMap (node/10128310861).",
     "fontes": [
+      {
+        "label": "Prefeitura de Marechal Cândido Rondon, Secretaria Municipal de Cultura: resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
       {
         "label": "Ariane Costa Hollmann. Lugares de memória, espelhos de poder: o Museu Padre José Gaertner e a institucionalização de narrativas identitárias em Marechal Cândido Rondon (PR) (2026). Universidade Estadual do Oeste do Paraná (Unioeste), campus Marechal Cândido Rondon.",
         "url": "https://tede.unioeste.br/handle/tede/8626"
@@ -5688,8 +5691,12 @@
         "url": "https://www.viajeparana.com/print/pdf/node/11641"
       }
     ],
-    "conferidoEm": "2026-12-14",
-    "conferidoRef": "PR #41"
+    "conferidoEm": "2026-12-18",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Marechal Cândido Rondon (Secretaria Municipal de Cultura)",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "mcr-parque-annita-wanderer": {
     "porQueVisitar": "Mostra como o Lago de Itaipu mudou a paisagem e o lazer da região. Combina com a visita ao museu de Porto Mendes, no mesmo distrito.",
