@@ -3461,9 +3461,12 @@
   "pru-salto-sao-joao": {
     "porQueVisitar": "Carlos Alexandre Rogoski (UEPG, 2020) inventariou 19 geossítios de Prudentópolis para o geoturismo, e Evandro Del Negro da Silva (Revista de Geografia, UFPE, 2021) estudou a rede de turismo do município.",
     "voceSabia": "A pesquisa de Silva apontou problemas de sinalização, de infraestrutura e de proteção da mata ciliar nos pontos turísticos.",
-    "dicaPratica": "Fique nos mirantes e trilhas indicados e não se aproxime da borda do cânion.",
-    "situacaoConferencia": "Grupos com mais de dez pessoas precisam agendar. Confirme as condições das trilhas e dos mirantes com a administração.",
+    "dicaPratica": "A entrada é gratuita. Para chegar, siga as placas de turismo desde a cidade: a Secretaria Municipal de Turismo recomenda não usar o GPS, que pode indicar caminhos ruins. Drones e animais de estimação são proibidos, porque é uma unidade de conservação de proteção integral, administrada pela Prefeitura com o Instituto Água e Terra (IAT). Turmas escolares e outros grupos agendam a visita antes com a Secretaria, que envia um formulário próprio para cada tipo de grupo.",
+    "situacaoConferencia": "Horários, entrada gratuita, agendamento de grupos, acesso e acessibilidade confirmados pela Secretaria Municipal de Turismo de Prudentópolis por e-mail em 18/12/2026.",
     "fontes": [
+      {
+        "label": "Prefeitura de Prudentópolis, Secretaria Municipal de Turismo: resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
       {
         "label": "Evandro Del Negro da Silva. O turismo sob a perspectiva geográfica: uma análise da rede de turismo e os segmentos turísticos de Prudentópolis - PR (2021). Revista de Geografia (UFPE), Recife, v. 38, n. 3, p. 191-218.",
         "url": "https://doi.org/10.51359/2238-6211.2021.249277"
@@ -3480,7 +3483,21 @@
         "label": "IAT · Monumento Natural Salto São João",
         "url": "https://www.iat.pr.gov.br/Pagina/Monumento-Natural-Salto-Sao-João-MNSJ"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "O primeiro mirante, a cerca de 140 metros do Centro de Visitantes, tem percurso acessível para cadeirantes e pessoas com mobilidade reduzida.",
+      "observacao": "O segundo mirante, junto à cabeceira da cachoeira de 84 metros, fica no fim de uma trilha natural de cerca de 1.140 metros, sem acessibilidade para cadeirantes. O local tem Centro de Visitantes e sanitários.",
+      "estacionamento": "Estacionamento para carros e ônibus.",
+      "fonte": "Prefeitura de Prudentópolis (Secretaria Municipal de Turismo), e-mail",
+      "data": "2026-12-18"
+    },
+    "acessibilidadeFonte": "Prefeitura de Prudentópolis, Secretaria Municipal de Turismo, e-mail de 18/12/2026",
+    "conferidoEm": "2026-12-18",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Prudentópolis (Secretaria Municipal de Turismo)",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "pru-museu-do-milenio": {
     "porQueVisitar": "O artigo de Cecilia Hauresko, Marquiana Gomes e Emerson Gomes (Ambiência, Unicentro, 2016) relaciona paisagem e território ucraíno-brasileiro em Prudentópolis, com igrejas, escola paroquial, bordado e culinária.",
