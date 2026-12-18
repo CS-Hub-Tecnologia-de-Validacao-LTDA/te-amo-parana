@@ -5689,6 +5689,7 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "cst-museu-tropeiro-secult",
     "faixaPreco": "Gratuito"
   },
   {
@@ -5705,7 +5706,7 @@
     "endereco": "Praça Getúlio Vargas, 6 — Centro, Castro (localização pelo OpenStreetMap)",
     "anoMarco": "Primeira metade do século XIX",
     "resumo": "Casa da primeira metade do século XIX na Praça Getúlio Vargas, tombada pelo Estado. Funciona como museu desde 2004, segundo a pesquisa de 2015.",
-    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 17h. Sábados, domingos e feriados, das 9h às 13h.",
+    "horarios": "Fechada para revitalização, com reabertura prevista para 2027, segundo a Secretaria Municipal de Cultura de Castro (18/12/2026). Enquanto isso, o acervo está exposto na Casa Mariinha: confirme o horário com a Secretaria.",
     "tempoVisita": "45 min",
     "acesso": "Gratuito",
     "momentos": [
@@ -5716,6 +5717,7 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "cst-casa-mariinha-sinhara",
     "faixaPreco": "Gratuito"
   },
   {
@@ -5743,9 +5745,12 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
+    "fotoPrincipal": "cst-emilia-erichsen-secult",
+    "fotosExtras": [
+      "cst-emilia-erichsen"
+    ],
     "seloEspecial": "Eixo 2",
-    "faixaPreco": "Gratuito",
-    "fotoPrincipal": "cst-emilia-erichsen"
+    "faixaPreco": "Gratuito"
   },
   {
     "id": "cst-matriz-santana",
