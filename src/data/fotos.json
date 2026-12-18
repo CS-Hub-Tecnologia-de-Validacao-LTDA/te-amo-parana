@@ -1145,7 +1145,7 @@
     },
     {
       "id": "cst-moinho-castrolanda",
-      "espaco": "cst-moinho-castrolanda",
+      "espaco": "cst-centro-cultural-castrolanda",
       "epoca": "atual",
       "arquivo": "fotos/cst-moinho-castrolanda-960.webp",
       "legenda": "Moinho De Immigrant (37 m), marco da Colônia Castrolanda, ao lado do Memorial da Imigração Holandesa (Castro)",
@@ -1163,7 +1163,7 @@
     },
     {
       "id": "cst-ccc-museu-moinho",
-      "espaco": "cst-moinho-castrolanda",
+      "espaco": "cst-centro-cultural-castrolanda",
       "epoca": "atual",
       "arquivo": "fotos/cst-ccc-museu-moinho.webp",
       "legenda": "Museu Histórico de Castrolanda, casa de tijolos com jardim, e o Moinho De Immigrant ao fundo, na Colônia Castrolanda (Castro)",
@@ -1185,7 +1185,7 @@
     },
     {
       "id": "cst-ccc-patio-museu",
-      "espaco": "cst-moinho-castrolanda",
+      "espaco": "cst-centro-cultural-castrolanda",
       "epoca": "atual",
       "arquivo": "fotos/cst-ccc-patio-museu.webp",
       "legenda": "Pátio do Centro Cultural Castrolanda, com o prédio do Museu Histórico e latões de leite expostos (Castro)",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": "cst-ccc-mos-moinho",
-      "espaco": "cst-moinho-castrolanda",
+      "espaco": "cst-centro-cultural-castrolanda",
       "epoca": "atual",
       "arquivo": "fotos/cst-ccc-mos-moinho.webp",
       "legenda": "Mós de pedra e saco de farinha do Moinho De Immigrant, no Memorial da Imigração Holandesa (Castro)",
@@ -1229,7 +1229,7 @@
     },
     {
       "id": "cst-ccc-tamancos",
-      "espaco": "cst-moinho-castrolanda",
+      "espaco": "cst-centro-cultural-castrolanda",
       "epoca": "atual",
       "arquivo": "fotos/cst-ccc-tamancos.webp",
       "legenda": "Tamancos holandeses pintados com o moinho de Castrolanda, no Centro Cultural Castrolanda (Castro)",
