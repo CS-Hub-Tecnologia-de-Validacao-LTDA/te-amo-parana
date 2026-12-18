@@ -24,7 +24,7 @@ Total: **172 lugares visitáveis em 77 cidades** ainda sem pedido enviado e sem 
 - **Ponta Grossa** (9): Cachoeira da Mariquinha (sem foto); Catedral Sant'Ana & Praça Marechal Floriano Peixoto; Clube Literário e Recreativo 13 de Maio (sem foto); Igreja Sagrado Coração de Jesus ("Igreja dos Polacos"); Museu Campos Gerais (Antigo Fórum / UEPG); Museu de Ciências Naturais & CDPH (Campus Uvaranas / UEPG) (sem foto); Parque Estadual de Vila Velha (Arenitos, Furnas e Lagoa Dourada); Parque de Natureza Buraco do Padre; Villa Hilda (Museu Aristides Spósito)
 - **Carambeí** (3): Igreja Matriz Imaculada Conceição (sem foto); Moinho do Artesão (sem foto); Parque Histórico de Carambeí
 - **Palmeira** (2): Colônia Witmarsum & Centro Histórico de Palmeira; Ponte dos Papagaios (Recanto dos Papagaios)
-- **Castro** (1): Moinho De Immigrant & Memorial da Imigração Holandesa (Castrolanda)
+- **Castro** (1): Centro Cultural Castrolanda (Moinho De Immigrant, Memorial da Imigração Holandesa e Museu Histórico)
 - **Piraí do Sul** (1): Santuário Nossa Senhora das Brotas
 - **Tibagi** (1): Museu Histórico Desembargador Edmundo Mercer Júnior (Tibagi) (sem foto)
 
