@@ -1764,8 +1764,8 @@
     ],
     "endereco": "Rua do Moinho, 244 — Colônia Castrolanda, Castro (ponte dos Campos Gerais)",
     "anoMarco": "2001",
-    "resumo": "Moinho holandês de 37 metros de altura em Castrolanda (Castro), ao lado do Memorial da Imigração Holandesa (espaço distinto que narra a chegada dos colonos a partir de 1951).",
-    "horarios": "Sexta a domingo, das 13h às 18h (confirmar agenda sazonal no portal do Centro Cultural Castrolanda)",
+    "resumo": "O Centro Cultural Castrolanda, na Colônia Castrolanda (Castro), reúne o Moinho De Immigrant, de 37 metros, que abriga o Memorial da Imigração Holandesa desde 2001, e o Museu Histórico de Castrolanda, aberto em 2016. Os dois guardam a memória dos colonos neerlandeses chegados a partir de 1951.",
+    "horarios": "A partir de 1º/1/2027: sexta a domingo e feriados, das 10h às 17h, com venda de ingressos até 16h30, segundo o Centro Cultural Castrolanda. Grupos de mais de 10 pessoas agendam outros dias e horários pelo site do Centro Cultural. Até 31/12/2026, o site informa sexta a domingo e feriados, das 13h às 18h.",
     "tempoVisita": "1h30",
     "acesso": "Ingressos / agendamento",
     "momentos": [
@@ -1779,10 +1779,16 @@
     ],
     "curadoria": "curadoria-editorial",
     "destaque": true,
-    "fotoPrincipal": "cst-moinho-castrolanda",
-    "linkOficial": "https://www.castrolanda.coop.br/",
+    "fotoPrincipal": "cst-ccc-museu-moinho",
+    "fotosExtras": [
+      "cst-ccc-patio-museu",
+      "cst-ccc-mos-moinho",
+      "cst-ccc-tamancos",
+      "cst-moinho-castrolanda"
+    ],
+    "linkOficial": "https://centroculturalcastrolanda.com.br/pt/pagina-inicial/",
     "seloEspecial": "Moinho de 37 m · Castrolanda",
-    "faixaPreco": "$",
+    "faixaPreco": "$$",
     "comercial": true
   },
   {
