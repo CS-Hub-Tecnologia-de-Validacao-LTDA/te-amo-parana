@@ -2190,13 +2190,35 @@
   "ibp-museu-do-cafe": {
     "porQueVisitar": "A cidade cresceu à volta da estação: as primeiras 15 quadras ficavam perto dela.",
     "voceSabia": "No projeto Contos e Causos, a estação foi o lugar mais lembrado pelos pioneiros, à frente da praça central; a pesquisa de Jaime Kaster reuniu 11 fotos de 1936 a 1954.",
-    "dicaPratica": "Fotos de acervos particulares e depoimentos só com autorização.",
+    "dicaPratica": "A entrada é gratuita e não precisa de agendamento, segundo a Divisão de Museus. Escolas e grupos de 10 pessoas ou mais agendam a visita com a Divisão de Museus; as escolas são o principal público do museu. Fotos de acervos particulares e depoimentos só com autorização.",
     "fontes": [
+      {
+        "label": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã: resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
+      {
+        "label": "Prefeitura de Ibiporã. Museu do Café (antiga estação ferroviária). Portal Mais Cultura e Turismo de Ibiporã.",
+        "url": "https://portalmaisculturaeturismo.ibipora.pr.gov.br/patrimonios/museu-do-cafe-antiga-estacao-ferroviaria-4"
+      },
       {
         "label": "Jaime dos Santos Kaster. A fotografia na recuperação da história e preservação da memória: a ferrovia e a estação ferroviária de Ibiporã (PR) (2017). Universidade Estadual de Londrina (UEL), PPG em Comunicação.",
         "url": "https://repositorio.uel.br/bitstreams/15d34a84-14ef-4ae7-b15c-0ccee4611e85/download"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "Rampas de acesso para cadeirantes e pessoas com deficiência.",
+      "piso": "Piso tátil para pessoas com deficiência visual.",
+      "banheiro": "Banheiros adaptados.",
+      "fonte": "Divisão de Museus de Ibiporã, e-mail",
+      "data": "2026-12-18"
+    },
+    "conferidoEm": "2026-12-18",
+    "situacaoConferencia": "Endereço, horário, entrada gratuita, agendamento de grupos e acessibilidade confirmados pela Divisão de Museus de Ibiporã por e-mail em 18/12/2026.",
+    "acessibilidadeFonte": "Divisão de Museus de Ibiporã, e-mail de 18/12/2026",
+    "confirmadoPor": {
+      "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "cl-rondinha-leitura": {
     "porQueVisitar": "Liga imigração, religião e identidade; outro estudo lembra que tropeirismo e erva-mate moldaram a economia do município, com cerca de 11 donos de engenhos de mate por volta de 1880.",

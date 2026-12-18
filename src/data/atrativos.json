@@ -4667,12 +4667,12 @@
       -51.04356,
       -23.27127
     ],
-    "endereco": "Rua São Vicente de Paulo — Centro, Ibiporã (localização pelo OpenStreetMap)",
+    "endereco": "Av. Mário de Menezes, 1113 — Centro (antiga estação ferroviária), Ibiporã",
     "anoMarco": "1936",
     "resumo": "A estação de madeira abriu em 15/07/1936; o prédio de alvenaria que a substituiu por volta de 1952 — único bem da cidade tombado pelo Estado segundo Kaster (2017) — foi restaurado de 2010 a 2012 e reabriu como Museu do Café.",
-    "horarios": "Confirmar horários de visita do museu com a Prefeitura de Ibiporã",
+    "horarios": "Segunda a sexta, das 8h às 12h e das 13h às 16h30, segundo a Divisão de Museus de Ibiporã. Entrada gratuita, sem necessidade de agendamento.",
     "tempoVisita": "45 min",
-    "acesso": "Fachada / área externa",
+    "acesso": "Gratuito",
     "momentos": [
       "gratuito"
     ],
@@ -4681,6 +4681,14 @@
       "ODS11"
     ],
     "curadoria": "patrimonio-publico",
+    "linkOficial": "https://portalmaisculturaeturismo.ibipora.pr.gov.br/patrimonios/museu-do-cafe-antiga-estacao-ferroviaria-4",
+    "fotoPrincipal": "ibp-mc-fachada-por-do-sol",
+    "fotosExtras": [
+      "ibp-mc-exposicao",
+      "ibp-mc-fachada-palmeiras",
+      "ibp-mc-plataforma",
+      "ibp-mc-graos-cafe"
+    ],
     "faixaPreco": "Gratuito"
   },
   {

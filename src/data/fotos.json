@@ -3500,6 +3500,116 @@
         "data": "2026-12-17",
         "como": "autorização por e-mail em 17/12/2026 para publicar no guia as fotos da página Espaços do site do museu, com o crédito Douglas Fróis / Acervo MAE-UFPR"
       }
+    },
+    {
+      "id": "ibp-mc-fachada-por-do-sol",
+      "espaco": "ibp-museu-do-cafe",
+      "epoca": "atual",
+      "arquivo": "fotos/ibp-mc-fachada-por-do-sol.webp",
+      "legenda": "Museu do Café, na antiga estação ferroviária de Ibiporã, entre palmeiras ao pôr do sol",
+      "dataTexto": "s.d.",
+      "autor": "Ailton de Jesus (Prefeitura Municipal de Ibiporã)",
+      "acervo": "Museu do Café de Ibiporã (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 480,
+      "arquivoThumb": "fotos/thumbs/ibp-mc-fachada-por-do-sol-thumb.webp",
+      "cessao": {
+        "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+        "data": "2026-12-18",
+        "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
+      }
+    },
+    {
+      "id": "ibp-mc-fachada-palmeiras",
+      "espaco": "ibp-museu-do-cafe",
+      "epoca": "atual",
+      "arquivo": "fotos/ibp-mc-fachada-palmeiras.webp",
+      "legenda": "Fachada amarela da antiga estação ferroviária de Ibiporã, hoje Museu do Café, com uma carroça antiga no gramado",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura e Turismo de Ibiporã",
+      "acervo": "Museu do Café de Ibiporã (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 425,
+      "arquivoThumb": "fotos/thumbs/ibp-mc-fachada-palmeiras-thumb.webp",
+      "cessao": {
+        "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+        "data": "2026-12-18",
+        "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
+      }
+    },
+    {
+      "id": "ibp-mc-exposicao",
+      "espaco": "ibp-museu-do-cafe",
+      "epoca": "atual",
+      "arquivo": "fotos/ibp-mc-exposicao.webp",
+      "legenda": "Exposição do Museu do Café, com peneiras de café no teto e painéis sobre o terreirão e a Igreja Matriz Nossa Senhora da Paz",
+      "dataTexto": "s.d.",
+      "autor": "Divulgação Prefeitura de Ibiporã",
+      "acervo": "Museu do Café de Ibiporã (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 425,
+      "arquivoThumb": "fotos/thumbs/ibp-mc-exposicao-thumb.webp",
+      "cessao": {
+        "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+        "data": "2026-12-18",
+        "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
+      }
+    },
+    {
+      "id": "ibp-mc-plataforma",
+      "espaco": "ibp-museu-do-cafe",
+      "epoca": "atual",
+      "arquivo": "fotos/ibp-mc-plataforma.webp",
+      "legenda": "Plataforma da antiga estação, com floreiras junto ao gradil e a linha férrea ao lado",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura e Turismo de Ibiporã",
+      "acervo": "Museu do Café de Ibiporã (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 425,
+      "arquivoThumb": "fotos/thumbs/ibp-mc-plataforma-thumb.webp",
+      "cessao": {
+        "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+        "data": "2026-12-18",
+        "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
+      }
+    },
+    {
+      "id": "ibp-mc-graos-cafe",
+      "espaco": "ibp-museu-do-cafe",
+      "epoca": "atual",
+      "arquivo": "fotos/ibp-mc-graos-cafe.webp",
+      "legenda": "Grãos de café numa gamela de madeira, entre um saco de café e outros objetos do acervo do Museu do Café",
+      "dataTexto": "s.d.",
+      "autor": "Secretaria Municipal de Cultura e Turismo de Ibiporã",
+      "acervo": "Museu do Café de Ibiporã (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 425,
+      "arquivoThumb": "fotos/thumbs/ibp-mc-graos-cafe-thumb.webp",
+      "cessao": {
+        "quem": "Divisão de Museus, Secretaria Municipal de Cultura e Turismo de Ibiporã",
+        "data": "2026-12-18",
+        "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
+      }
     }
   ],
   "politica": "As fotografias exibidas no Te Amo Paraná têm licença livre conferida (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo (autor, título, licença, link direto à fonte no Wikimedia Commons e indicação de redimensionamento/conversão WebP — padrão TASL) e inspeção visual individual, ou foram cedidas por escrito por quem as produziu (prefeituras, museus, autores), com crédito ao autor e registro da cessão na página Sobre. Fotos cedidas não entram nos dados abertos. Locais sem foto utilizam vinheta cartográfica autoral até receberem contribuição autorizada."

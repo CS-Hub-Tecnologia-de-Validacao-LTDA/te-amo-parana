@@ -208,9 +208,9 @@ test('26 roteiros (14 estaduais + 12 regionais) cobrem os Eixos 1 a 9, têm cida
   assert.ok(norte && !/dois planos urban[ií]sticos/i.test(JSON.stringify(norte)) && norte.paradas.includes('rld-estacao-museu'), 'Norte Verde coerente com Rolândia');
 });
 
-test('100% das 192 fotos e 192 miniaturas existem em disco, possuem TASL limpo ou cessão registrada, datas pt-BR íntegras e zero órfãos', () => {
+test('100% das 197 fotos e 197 miniaturas existem em disco, possuem TASL limpo ou cessão registrada, datas pt-BR íntegras e zero órfãos', () => {
   const fotos = fotosPayload.fotos;
-  assert.equal(fotos.length, 192, `Esperadas 192 fotos conferidas, encontradas ${fotos.length}`);
+  assert.equal(fotos.length, 197, `Esperadas 197 fotos conferidas, encontradas ${fotos.length}`);
 
   const idsAtr = new Set(atrativos.map((a) => a.id));
   const idsFoto = new Set();
@@ -556,7 +556,7 @@ test('rigor factual das 4 rodadas de revisão + modo leitura ético + camada Par
   assert.ok(!/melhor p[ôo]r do sol/i.test(editorialR5) && !/Burle Marx/i.test(JSON.stringify(atrativosDetalhes['lnd-lago-igapo'])), 'Igapó sem superlativo e sem atribuição a Burle Marx sem fonte');
 
   const licMd = lerTexto('LICENSE.md');
-  assert.ok(licMd.includes('192 fotografias') && licMd.includes('171 estão sob licenças abertas') && licMd.includes('21 foram cedidas'), 'LICENSE.md deve refletir 192 fotografias, 171 abertas e 21 cedidas');
+  assert.ok(licMd.includes('197 fotografias') && licMd.includes('171 estão sob licenças abertas') && licMd.includes('26 foram cedidas'), 'LICENSE.md deve refletir 197 fotografias, 171 abertas e 26 cedidas');
 });
 
 test('Open Graph, Twitter e descrição dinâmica da capa refletem os números atuais do atlas (13c P11)', () => {
