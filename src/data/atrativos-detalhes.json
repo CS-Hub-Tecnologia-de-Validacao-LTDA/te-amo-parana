@@ -726,13 +726,33 @@
   "pg-museu-ciencias-uepg": {
     "porQueVisitar": "Excelente parada pedagógica para entender a geologia de Vila Velha e a biodiversidade dos campos nativos; no mesmo campus fica o CDPH/UEPG (acervo histórico agendado).",
     "voceSabia": "A coleção paleontológica exibe fósseis marinhos de cerca de 400 milhões de anos encontrados na própria região de Ponta Grossa e Jaguariaíva.",
-    "dicaPratica": "Entrada gratuita de terça a sexta; o Centro de Documentação e Pesquisa em História (CDPH) atende segunda a sexta (14h–21h) mediante agendamento.",
+    "dicaPratica": "O Museu de Ciências Naturais tem entrada gratuita de terça a sexta. O CDPH atende de graça: recebe pesquisadores às quartas e quintas, das 13h30 às 21h, com agendamento prévio por e-mail (o horário pode mudar no início de 2027), e agenda visitas técnicas de segunda a sexta para turmas escolares e universitárias acompanhadas de professor, segundo o CDPH.",
     "fontes": [
+      {
+        "label": "Centro de Documentação e Pesquisa em História (CDPH) da UEPG: resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
       {
         "label": "Museu de Ciências Naturais — Universidade Estadual de Ponta Grossa (UEPG)",
         "url": "https://www2.uepg.br/mcn/"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "rampa": "Rampas de acesso.",
+      "piso": "Piso tátil.",
+      "banheiro": "Banheiros adaptados.",
+      "estacionamento": "Vagas preferenciais.",
+      "observacao": "Informação do CDPH sobre o prédio do CDPH, no Campus Uvaranas. O Museu de Ciências Naturais ainda não respondeu.",
+      "fonte": "CDPH/UEPG, e-mail",
+      "data": "2026-12-18"
+    },
+    "conferidoEm": "2026-12-18",
+    "situacaoConferencia": "Atendimento gratuito, dias e horários de consulta, visitas técnicas para turmas e acessibilidade do CDPH confirmados pelo CDPH por e-mail em 18/12/2026. Os horários do Museu de Ciências Naturais ainda não foram confirmados pelo museu.",
+    "acessibilidadeFonte": "CDPH/UEPG, e-mail de 18/12/2026",
+    "confirmadoPor": {
+      "quem": "Centro de Documentação e Pesquisa em História (CDPH) da UEPG",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "cmb-parque-historico-carambei": {
     "porQueVisitar": "A cerca de 25 km de Ponta Grossa, apresenta a história da colônia holandesa e da cultura leiteira e de tortas em Carambeí.",

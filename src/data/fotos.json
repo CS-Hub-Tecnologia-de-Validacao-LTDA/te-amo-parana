@@ -3610,6 +3610,28 @@
         "data": "2026-12-18",
         "como": "enviada pela Divisão de Museus da Secretaria Municipal de Cultura e Turismo de Ibiporã em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito indicado no nome do arquivo"
       }
+    },
+    {
+      "id": "pg-cdph-estantes",
+      "espaco": "pg-museu-ciencias-uepg",
+      "epoca": "atual",
+      "arquivo": "fotos/pg-cdph-estantes.webp",
+      "legenda": "Estudante entre as estantes do acervo do Centro de Documentação e Pesquisa em História (CDPH) da UEPG, durante uma ação educativa",
+      "dataTexto": "07/2026",
+      "autor": "Deisy Anne Coimbra de Araújo",
+      "acervo": "Centro de Documentação e Pesquisa em História da UEPG (foto cedida)",
+      "licenca": "Cedida ao Te Amo Paraná",
+      "licencaUrl": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "origem": "https://ncs.org.br/te-amo-parana/sobre/#fotos-cedidas",
+      "alterada": "Reduzida e convertida para WebP",
+      "largura": 640,
+      "altura": 360,
+      "arquivoThumb": "fotos/thumbs/pg-cdph-estantes-thumb.webp",
+      "cessao": {
+        "quem": "Centro de Documentação e Pesquisa em História (CDPH) da UEPG",
+        "data": "2026-12-18",
+        "como": "enviada pelo CDPH por e-mail em 18/12/2026, em resposta ao pedido de fotos para publicar no guia, com o crédito de Deisy Anne Coimbra de Araújo; das 5 fotos enviadas, entrou só a que não mostra rostos"
+      }
     }
   ],
   "politica": "As fotografias exibidas no Te Amo Paraná têm licença livre conferida (CC0 1.0, Domínio público, CC BY ou CC BY-SA), com crédito completo (autor, título, licença, link direto à fonte no Wikimedia Commons e indicação de redimensionamento/conversão WebP — padrão TASL) e inspeção visual individual, ou foram cedidas por escrito por quem as produziu (prefeituras, museus, autores), com crédito ao autor e registro da cessão na página Sobre. Fotos cedidas não entram nos dados abertos. Locais sem foto utilizam vinheta cartográfica autoral até receberem contribuição autorizada."
