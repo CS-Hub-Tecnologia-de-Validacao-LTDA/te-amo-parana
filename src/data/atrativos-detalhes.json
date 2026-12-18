@@ -1951,23 +1951,50 @@
   "gur-museu-sete-quedas": {
     "porQueVisitar": "Conecta diretamente Guaíra a Foz do Iguaçu no Eixo 6, mostrando o que existia no Rio Paraná antes do Lago de Itaipu.",
     "voceSabia": "A formação do lago de Itaipu em 1982 transformou profundamente a paisagem e a economia de Guaíra. Por rigor ético, aldeias Avá-Guarani e comunidades tradicionais da região nunca têm coordenadas divulgadas neste guia.",
-    "dicaPratica": "Confirme horários do Museu Sete Quedas e da Igreja de Pedra junto à Prefeitura de Guaíra antes de viajar.",
+    "dicaPratica": "A entrada é gratuita todos os dias, segundo a Diretoria de Cultura de Guaíra, que cuida do Museu Municipal Sete Quedas. Turmas escolares agendam a visita antes com a Diretoria, por e-mail ou WhatsApp. No fim de ano o horário muda, então confirme antes de viajar.",
     "fontes": [
+      {
+        "label": "Prefeitura de Guaíra, Diretoria de Cultura (Secretaria Municipal de Turismo, Esporte e Cultura): resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
       {
         "label": "Edson Belo Clemente de Souza; José Flávio Marques da Silva. A (re)organização do espaço em Guaíra após o fim das Sete Quedas (2007). RA'E GA (UFPR), n. 14, p. 85-95.",
         "url": "https://revistas.ufpr.br/raega/article/download/8152/9096/44884"
       }
-    ]
+    ],
+    "acessibilidade": {
+      "banheiro": "Banheiros adaptados para pessoas com deficiência física.",
+      "observacao": "O museu tem condições de acessibilidade, segundo a Diretoria de Cultura.",
+      "fonte": "Prefeitura de Guaíra (Diretoria de Cultura), e-mail",
+      "data": "2026-12-18"
+    },
+    "acessibilidadeFonte": "Prefeitura de Guaíra, Diretoria de Cultura, e-mail de 18/12/2026",
+    "conferidoEm": "2026-12-18",
+    "situacaoConferencia": "Horários, entrada gratuita, agendamento de turmas e acessibilidade confirmados pela Diretoria de Cultura de Guaíra por e-mail em 18/12/2026.",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Guaíra (Diretoria de Cultura)",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "gur-parna-ilha-grande": {
     "porQueVisitar": "Permite observar a grandiosidade do Rio Paraná na divisa com Mato Grosso do Sul e a importância ecológica da várzea preservada.",
     "voceSabia": "Criado em 1997, o Parque Nacional de Ilha Grande protege ecossistemas de várzea e fauna ameaçada no Rio Paraná (ICMBio).",
-    "dicaPratica": "Passeios náuticos e visitas às ilhas dependem de regras do ICMBio e operadores locais autorizados.",
+    "dicaPratica": "O Parque Nacional de Ilha Grande recebe visitantes de graça todos os dias, e a ida às ilhas é feita com empresas náuticas privadas de Guaíra, segundo a Diretoria de Cultura do município. A Ponte Ayrton Senna liga Guaíra a Mundo Novo (MS) e é muito usada por quem segue para o Paraguai.",
     "fontes": [
+      {
+        "label": "Prefeitura de Guaíra, Diretoria de Cultura (Secretaria Municipal de Turismo, Esporte e Cultura): resposta por e-mail ao projeto Te Amo Paraná (18/12/2026)."
+      },
       {
         "label": "ICMBio — Parque Nacional de Ilha Grande (Decreto de criação de 1997)"
       }
-    ]
+    ],
+    "conferidoEm": "2026-12-18",
+    "situacaoConferencia": "Abertura diária, entrada gratuita e acesso por empresas náuticas informados pela Diretoria de Cultura de Guaíra por e-mail em 18/12/2026. O ICMBio, que administra o parque, ainda não respondeu.",
+    "confirmadoPor": {
+      "quem": "Prefeitura de Guaíra (Diretoria de Cultura)",
+      "data": "2026-12-18",
+      "como": "resposta oficial por e-mail"
+    }
   },
   "mcr-portal-enxaimel": {
     "porQueVisitar": "Articula a memória da colonização teuto-brasileira no portal e no Museu Histórico Padre José Gaertner com a produção historiográfica da Unioeste; no distrito de Porto Mendes (~30 km do centro), o Parque de Lazer Annita Wanderer margeia o Lago de Itaipu.",
